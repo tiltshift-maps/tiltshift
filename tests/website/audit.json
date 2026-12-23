@@ -15114,6 +15114,71 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/ellis-island",
+   "audited": "2026-12-23",
+   "name": "Ellis Island",
+   "description": "Original island ensemble in a rotated NYC footprint frame. Shared survey outlines are split into estimated wings, galleries and wards. Roof elevations are guides only, especially the common 87 ft value over the ferry passage. Tower profiles, shed spans, stack, tank, bays, lighting and minor connections are illustrative. The large mesh keeps both hospital islands, the ferry building and the immigration station together because the municipal outlines span connected buildings.",
+   "checked": "2026-12-23",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 380431 BIN 1089258, DOITT 1014719 BIN 1089256, DOITT 41839 BIN 1089254, DOITT 1282128 BIN 1090052, DOITT 1282127 BIN 1090368, DOITT 1282126 BIN 1090369, DOITT 726694 BIN 1085964, DOITT 230620 BIN 1089253, DOITT 1271672 BIN 1090373, DOITT 1282122 BIN 1090370, DOITT 1282124 BIN 1090372, DOITT 1282123 BIN 1090371, DOITT 704217 BIN 1089257",
+     "use": "NYC Open Data. Rotated plan extents, alignment, replacement masks and roof height guides for all three islands.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1000010201",
+     "use": "Shared lot identification in the generated building records.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "usgs-lidar",
+     "record": "District -2_-3, tile -8_-9, command 2, DOITT 1014719",
+     "use": "Gable classification in the survey record for the small utility building. Data available from U.S. Geological Survey, National Geospatial Program.",
+     "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+     "terms": "US-Public-Domain",
+     "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.tclf.org/ellis-island",
+     "use": "Aerial views of the three entrance arches, roof colors, staggered isolation wards and hospital wings."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nonplused.org/panos/ellis_island/index.html",
+     "use": "Relationship of the ferry passage, main hospital and isolation pavilions."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.focus.it/cultura/storia/ellis-island-la-triste-porta-di-accesso-dei-migranti-al-sogno-americano",
+     "use": "Visual check of tower lanterns, registry roof, rear canopy, courtyard and utilities."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/ellis-island/model.py",
+   "recipeSha256": "d23a872f0341cbf9841606f121af6ff2a6ee13296ca868f37cfba5398fcd7baa",
+   "files": {
+    "landmarks/ellis-island.bkm": "e2ac9309dd7e0783a00fb5ae76abd0182dba31035df9a2af35fcc275fdd08f6c",
+    "landmarks/ellis-island-small.bkm": "49f839de3ac15b4908c16eaf64815a71f93135f4754dea390febee8602a0ee53"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/empire-state",
    "name": "Empire State Building",
@@ -15860,8 +15925,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/high-line",
    "audited": "2026-12-23",
+   "id": "new-york/high-line",
    "name": "The High Line",
    "description": "Original elevated park from NYC Parks M360 and the NYC Planimetric Railroad Line. Simplified and joined survey sections in a rotated local grid. Widths between boundaries, deck elevation and descent, steel bents, retained rails, planting, furniture, overlook and lighting are illustrative estimates. The continuous multi-kilometre deck, repeated support frames and gardens account for the larger mesh. Excludes the separate Moynihan Connector and public art. Crossing shells are simplified for clearance. Wing setbacks, bays, passage heights, soffits, roof lines and planting drifts are estimates. Repeated bay windows and meadow detail along the 2.4 km route exceed building-scale budgets.",
    "checked": "2026-12-23",
@@ -36250,7 +36315,7 @@
  },
  "live": {
   "date": "2026-12-23",
-  "cited": 222,
+  "cited": 235,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -36729,6 +36794,11 @@
     "construction_year": "2005",
     "height_roof": "673"
    },
+   "1085964": {
+    "bin": "1085964",
+    "construction_year": "1900",
+    "height_roof": "87"
+   },
    "1085969": {
     "bin": "1085969",
     "name": "Metropolitan Tower",
@@ -36860,6 +36930,31 @@
     "construction_year": "2018",
     "height_roof": "1265"
    },
+   "1089253": {
+    "bin": "1089253",
+    "construction_year": "1900",
+    "height_roof": "18"
+   },
+   "1089254": {
+    "bin": "1089254",
+    "construction_year": "1900",
+    "height_roof": "12"
+   },
+   "1089256": {
+    "bin": "1089256",
+    "construction_year": "1900",
+    "height_roof": "19"
+   },
+   "1089257": {
+    "bin": "1089257",
+    "construction_year": "1900",
+    "height_roof": "11"
+   },
+   "1089258": {
+    "bin": "1089258",
+    "construction_year": "1900",
+    "height_roof": "34"
+   },
    "1089267": {
     "bin": "1089267",
     "construction_year": "1975",
@@ -36920,6 +37015,11 @@
     "construction_year": "2020",
     "height_roof": "998"
    },
+   "1090052": {
+    "bin": "1090052",
+    "construction_year": "1900",
+    "height_roof": "87"
+   },
    "1090090": {
     "bin": "1090090",
     "height_roof": "42.21"
@@ -36973,6 +37073,36 @@
     "bin": "1090274",
     "construction_year": "2021",
     "height_roof": "1011"
+   },
+   "1090368": {
+    "bin": "1090368",
+    "construction_year": "1900",
+    "height_roof": "87"
+   },
+   "1090369": {
+    "bin": "1090369",
+    "construction_year": "1900",
+    "height_roof": "53"
+   },
+   "1090370": {
+    "bin": "1090370",
+    "construction_year": "1900",
+    "height_roof": "53"
+   },
+   "1090371": {
+    "bin": "1090371",
+    "construction_year": "1900",
+    "height_roof": "53"
+   },
+   "1090372": {
+    "bin": "1090372",
+    "construction_year": "1900",
+    "height_roof": "53"
+   },
+   "1090373": {
+    "bin": "1090373",
+    "construction_year": "1900",
+    "height_roof": "53"
    },
    "1090391": {
     "bin": "1090391",
