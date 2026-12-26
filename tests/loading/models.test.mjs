@@ -50,17 +50,45 @@ test('a distant host is not a stalled one, and a stall still backs off',()=>{
 
 test('HTTP/1.1 keeps to the six connections of the browser',t=>{
   const pace=new Pace();
-  let nextHopProtocol='h2';
-  t.mock.method(performance,'getEntriesByName',()=>[
-    {startTime:performance.now(),encodedBodySize:4000,transferSize:4300,nextHopProtocol}
-  ]);
-  pace.arrived(150,4000,'https://tiles.test/a.bkt');
+  let log=[{startTime:performance.now(),encodedBodySize:4000,transferSize:4300,nextHopProtocol:'h2'}];
+  t.mock.method(performance,'getEntriesByName',()=>log);
+  pace.arrived(150,4000,'https://old.test/a.bkt');
   assert.equal(pace.models,24);
-  nextHopProtocol='http/1.1';
-  pace.arrived(150,4000,'https://tiles.test/a.bkt');
+  log[0].nextHopProtocol='http/1.1';
+  pace.arrived(150,4000,'https://old.test/a.bkt');
   assert.equal(pace.models,6);
-  for(let i=0;i<30;i++)pace.arrived(150,4000,'https://tiles.test/a.bkm',true);
+  for(let i=0;i<30;i++)pace.arrived(150,4000,'https://old.test/a.bkm',true);
   assert.equal(pace.models,6);
+  // A later stream still knows once the timing log is full.
+  log=[];
+  const next=new Pace();
+  for(let i=0;i<30;i++)next.arrived(150,4000,'https://old.test/b.bkm',true);
+  assert.equal(next.models,6);
+  const other=new Pace();
+  other.arrived(150,4000,'https://tiles.test/b.bkm',true);
+  assert.equal(other.models,24);
+});
+
+test('one quick answer does not make a distant host look stalled for good',()=>{
+  // Without Timing-Allow-Origin this may have come from the disk cache.
+  const pace=new Pace();
+  pace.arrived(25,4000);
+  for(let i=0;i<4;i++)pace.arrived(330,4000,'',true);
+  assert.equal(pace.models,6);
+  for(let i=0;i<40;i++)pace.arrived(330,4000,'',true);
+  assert.equal(pace.models,24);
+  assert.equal(pace.roomy,false);
+});
+
+test('slow extra models leave a wide window alone',()=>{
+  const pace=new Pace();pace.window=24;
+  for(let i=0;i<8;i++)pace.arrived(400,14000,'',true,18,true);
+  // One that waits behind the whole burst does not count as late either.
+  pace.arrived(5000,4000,'',true,18,true);
+  assert.equal(pace.window,24);
+  assert.equal(pace.models,24);
+  pace.arrived(400,14000,'',true,18);
+  assert.equal(pace.window,22);
 });
 
 test('a burst of 24 on a 1.5 Mbps link collapses neither limit',()=>{
@@ -163,6 +191,31 @@ test('an extra model that is left behind does not count as a stall',async t=>{
   for(const r of s.busy.values())r.sent-=5000;
   leave();
   assert.equal(s.pace.models,12);
+});
+
+test('a stream tells the pace how many extra models shared the wire',async t=>{
+  const {stream:s}=scene(t),answer=new Map(),real=globalThis.fetch;
+  delete s.fetch;
+  globalThis.fetch=url=>new Promise(done=>answer.set(url,()=>done({ok:true,url,arrayBuffer:async()=>new ArrayBuffer(4000)})));
+  t.after(()=>{globalThis.fetch=real;});
+  const told=[];
+  s.pace.arrived=(ms,bytes,url,model,beside,extra)=>told.push([url,beside,!!extra]);
+  s.pace.models=24;
+  s.queue=models(24).map(m=>({...m,url:m.key}));s.pump();
+  const come=async key=>{answer.get(key)();await new Promise(done=>setTimeout(done));};
+  await come('m/0');await come('m/23');
+  assert.deepEqual(told,[['m/0',18,false],['m/23',18,true]]);
+  // A file that starts now does not share the wire with the one that is done.
+  s.queue=[{landmark:'late',key:'m/late',url:'m/late',priority:0}];s.busy.delete('m/0');s.pump();
+  await come('m/late');
+  assert.deepEqual(told[2],['m/late',17,false]);
+});
+
+test('the stream after a preview keeps a reduced model limit',t=>{
+  const {stream:first}=scene(t),{stream:next}=scene(t);
+  first.pace.models=6;next.pace.models=24;
+  next.inherit(first);
+  assert.equal(next.pace.models,6);
 });
 
 test('opening, moving and recently paused views keep their normal request limits',t=>{

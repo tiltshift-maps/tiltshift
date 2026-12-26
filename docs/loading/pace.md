@@ -19,7 +19,7 @@ Landmarks usually rank ahead of the blocks beneath them, and Manhattan shows mor
 
 A small model can spend more time waiting for a round trip than sending data. After the first ground mesh, the loader can overlap more of those requests while the camera is still. A separate limit starts at 24. Models usually have only a few kB, and a limit that has to grow first is no use on a distant host, where every answer looks slow.
 
-The quickest answer so far, up to 600 ms, counts as the round trip. A file that takes longer than that plus twice its usual allowance halves the limit, down to six. So does a file that was given up on. Each model smaller than 12 kB that takes at least 20 ms, and no longer than the round trip plus its allowance, adds one again. A cache hit does not increase it.
+The quickest recent answer, up to 600 ms, counts as the round trip. Each answer can raise it by up to 10 ms, so one from the browser cache, or a move to a slower network, doesn't count for good. A file that takes longer than that plus twice its usual allowance halves the limit, down to six. So does a file that was given up on. Each model smaller than 12 kB that takes at least 20 ms, and no longer than the round trip plus its allowance, adds one again. A cache hit does not increase it.
 
 The models beyond the usual limit are extra, and must hold up no one:
 
@@ -27,7 +27,7 @@ The models beyond the usual limit are extra, and must hold up no one:
 - They don't count against the usual limit. A tile that becomes urgent, or the first request of a gesture, goes out as if they weren't there.
 - They are sent last and wait longest, so a slow one never narrows a limit. Other files get 40 ms more for each extra model that shared the wire before they count as late.
 
-A browser opens only six connections to a host on HTTP/1.1, and more requests would just queue there. The limit stays at six once resource timing shows that protocol. It can't for a host on another origin that sends no `Timing-Allow-Origin`. The next tile can then wait for up to three more round trips. The public tile host sends no such header, but it uses HTTP/2.
+A browser opens only six connections to a host on HTTP/1.1, and more requests would just queue there. Once resource timing shows that protocol, the limit stays at six for that host until the page closes, even after the browser's timing log is full. Resource timing hides the protocol of a host on another origin that sends no `Timing-Allow-Origin`. There the next tile can wait for up to three more round trips. The public tile host sends no such header, but it uses HTTP/2.
 
 The extra models have the same fetch priority as other files. With a low one, Chrome held them back in about half of the test runs until the other models had arrived.
 
