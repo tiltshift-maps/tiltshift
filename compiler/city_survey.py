@@ -88,11 +88,11 @@ def features(path):
             yield row
 
 
-def wing_masks(config, models):
-    """Only cut a shared survey roof when both IDs have been reviewed."""
+def wing_masks(config, models, field="retainedWings"):
+    """Select building masks only for explicitly reviewed pairs of IDs."""
     by_id = {m["id"]: m for m in models}
     cuts = {}
-    for key, site in config.get("retainedWings", {}).items():
+    for key, site in config.get(field, {}).items():
         if site not in by_id or site not in config.get("worldReplacements", []):
             raise ValueError(f"{key}: unknown shared roof landmark {site}")
         mask = sh.union_all(
@@ -102,6 +102,14 @@ def wing_masks(config, models):
             raise ValueError(f"{key}: no building masks for {site}")
         cuts[key] = mask
     return cuts
+
+
+def check_fragment(key, shape, mask):
+    # Some surveys divide a stadium into individual strips. A tall edge
+    # strip can have its centroid outside the authored roof. Do not apply
+    # a more aggressive overlap rule to unrelated buildings nearby.
+    if shape.area < 5 or shape.area > mask.area / 2 or shape.intersection(mask).area < shape.area * 0.1:
+        raise ValueError(f"{key}: footprint no longer matches the reviewed landmark fragment")
 
 
 def retain_wings(key, shape, mask):
@@ -155,6 +163,9 @@ def ingest(city, db, rows, stats, window=None, models=()):
     fields.update(city.config.get("fields", {}))
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[city.config.get("unit", "m")]
     cuts = wing_masks(city.config, models)
+    fragments = wing_masks(city.config, models, "landmarkFragments")
+    if fragments.keys() & cuts.keys():
+        raise ValueError("A landmark fragment cannot also have retained wings")
     sections = city.config.get("wingSections", {})
     if not sections.keys() <= cuts.keys():
         raise ValueError("Roof sections require a reviewed shared roof")
@@ -182,6 +193,10 @@ def ingest(city, db, rows, stats, window=None, models=()):
         if not shape.is_valid:
             stats["repaired"] += 1
             shape = sh.make_valid(shape)
+        if fragments and str(key) in fragments:
+            check_fragment(key, shape, fragments.pop(str(key)))
+            stats["landmark_fragments"] += 1
+            continue
         reviewed = None
         if cuts and str(key) in cuts:
             shape = retain_wings(key, shape, cuts.pop(str(key)))
@@ -208,6 +223,8 @@ def ingest(city, db, rows, stats, window=None, models=()):
             stats["with_height" if h else "without_height"] += 1
     if cuts and window is None:
         raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
+    if fragments and window is None:
+        raise ValueError("Missing reviewed landmark fragment: " + ", ".join(sorted(fragments)))
     if not stats["indexed"]:
         raise ValueError("No usable buildings in the requested area")
 
