@@ -14,7 +14,7 @@ Before filtering tiny polygons and replacing overlaps with custom models, 2,010 
 
 ## Adjoining roofs
 
-The source outline joins five neighboring campus buildings to Gilman Hall with covered walks. The four ranges face one another across the lawn and a fifth wraps around a court to the southeast. Keep their individual roof heights while leaving the walks and lawn open.
+The source outline joins five neighboring campus buildings to Gilman Hall with covered walks. The four ranges face one another across the lawn and a fifth wraps around a court to the southeast. Keep their individual roof heights while leaving the walks and lawn open. A second outline also connects Oriole Park to the long warehouse to the east. Recover the warehouse as a separate roof along the survey edge and keep Eutaw Street open.
 
 The survey uses the point returns from `USGS 3DEP USGS_LPC_MD_PA_SandySupp_2014_LAS_2016` at the same depth as the city pass. Each block digest was checked against the city receipt. The reviewed WGS84 windows in `wingSections` select portions of the source outlines. They cannot extend a footprint or cover a building mask. After the 0.6 m landmark setback the compiler clips the windows in order, giving earlier sections priority and omitting unselected areas.
 
@@ -27,6 +27,7 @@ The survey uses the point returns from `USGS 3DEP USGS_LPC_MD_PA_SandySupp_2014_
 | gilman-hall | 59541486/southeast-link | 145 | 15.4 m |
 | gilman-hall | 59541486/south-east-range | 242 | 9.1 m |
 | gilman-hall | 59541486/south-court | 519 | 17.5 m |
+| oriole-park | 59644642/warehouse | 1,126 | 27.2 m |
 
 Each estimate is the median height of non-ground returns in the source footprint at least 2 m inside the selected window and away from the model and any preceding sections. Ground elevation at each return comes from the median of its nearest eight classified ground samples. The outlines and heights simplify roof slopes and rooftop equipment. The full-grid audit checks all listed section IDs and heights. Splitting a roof leaves the source count unchanged.
 
