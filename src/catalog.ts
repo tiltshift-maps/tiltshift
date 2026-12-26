@@ -264,6 +264,7 @@ export function survey(map:Host,cities:Region[],inset=0) {
   let probes:LngLat[]|undefined;
   let edge:{region:Region;full:boolean}|undefined;
   let partial:Region|undefined,best=0;
+  let fringe:Region|undefined;
   for(const r of cities) {
     const [x,y]=local(r,ll),[l,b,u,t]=r.bounds;
     if(x<l-reach||y<b-reach||x>u+reach||y>t+reach)continue;
@@ -294,7 +295,14 @@ export function survey(map:Host,cities:Region[],inset=0) {
       if(score>best){partial=r;best=score;}
       continue;
     }
-    if(partial&&small)continue;
+    // Across a municipal boundary the previous city's fade can extend
+    // over an entire venue. Keep that edge unless a survey has actual
+    // roofs here and is opaque at this zoom. Solid city ground still wins.
+    if(!small&&zoom>=12&&center>0&&center<coverageBand(zoom,r)[1]){
+      fringe??=r;
+      continue;
+    }
+    if((partial||fringe)&&small)continue;
     if(zoom<12||cities.length===1||scene.full||center>0)return scene;
     if(small){
       // All visible lots share a scene. Leave room for the streets between
@@ -305,6 +313,7 @@ export function survey(map:Host,cities:Region[],inset=0) {
     }
     edge??=scene;
   }
+  if(fringe&&(!partial||best<1+coverageBand(zoom,partial)[1]))return {region:fringe,full:false};
   return partial?{region:partial,full:false}:edge;
 }
 

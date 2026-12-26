@@ -42,3 +42,18 @@ test('actual source cells take precedence over a deep but empty survey margin',(
   const island={...empty,coverage:{...region.coverage,values:Buffer.alloc(1024,90).toString('base64'),occupied:full.toString('base64')}};
   for(const cities of [[empty,island],[island,empty]])assert.equal(survey(host,cities).region,island);
 });
+
+test('an occupied building survey beats a fading city edge, but not its solid ground',()=>{
+  const bits=Buffer.alloc(32);
+  bits[17]=1;
+  const at=level=>({...region,coverage:{...region.coverage,values:Buffer.alloc(1024,level).toString('base64')}});
+  const edge=at(75),strong=at(255);
+  const roofs={...region,surveyContext:true,coverage:{...region.coverage,occupied:bits.toString('base64')}};
+  const gap={...region,surveyContext:true};
+  const weak={...roofs,coverage:{...at(40).coverage,occupied:bits.toString('base64')}};
+  for(const [city,other,winner] of [[edge,roofs,roofs],[strong,roofs,strong],[edge,gap,edge],[edge,weak,edge]]){
+    for(const cities of [[city,other],[other,city]])assert.equal(survey(host,cities).region,winner);
+  }
+  assert.equal(survey(host,[edge]).region,edge);
+  assert.equal(survey(host,[roofs,edge]).full,false);
+});
