@@ -236,3 +236,26 @@ test('measure from approval through activation and ledger confirmation separatel
     assert.equal(approvalTiming(invalid,click+5,click+7,'76'),'')
   }
 })
+
+test('only a confirmed advance supersedes a site preview before restore',async t=>{
+  const workflow=await readFile('.github/workflows/release.yml','utf8')
+  const step=workflow.split('      - id: restore_site\n')[1].split('      - id: stage_site\n')[0]
+  const guard=step.split('        run: |\n')[1].split('          git fetch')[0]
+  const cwd=await mkdtemp(join(tmpdir(),'preview-base-'))
+  t.after(()=>rm(cwd,{recursive:true,force:true}))
+  const git=(...args)=>execFileSync('git',args,{cwd,encoding:'utf8'}).trim()
+  git('init','-qb','main')
+  const commit=()=>git('-c','user.name=Test','-c','user.email=test@example.org','commit','--no-gpg-sign','-qm','change','--allow-empty')
+  commit()
+  const first=git('rev-parse','HEAD')
+  commit()
+  const second=git('rev-parse','HEAD')
+  const out=join(cwd,'outputs')
+  const check=base=>execFileSync('bash',['-ec',guard+'echo restore'],{cwd,encoding:'utf8',
+    env:{...process.env,BASE:base,GITHUB_OUTPUT:out},stdio:'pipe'}).trim()
+  assert.equal(check(second),'restore')
+  assert.match(check(first),/Skipping the superseded/)
+  assert.equal(await readFile(out,'utf8'),'obsolete=true\n')
+  git('checkout','-q',first)
+  assert.throws(()=>check(second))
+})

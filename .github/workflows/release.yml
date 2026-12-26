@@ -57,7 +57,6 @@ jobs:
     timeout-minutes: 45
     permissions: {contents: read, pull-requests: write, actions: read, checks: write}
     outputs:
-      batch: ${{ steps.batch.outputs.enabled }}
       kind: ${{ steps.cached.outputs.catalog_run && 'catalog' || steps.plan.outputs.kind }}
       site: ${{ steps.plan.outputs.site }}
       base: ${{ steps.plan.outputs.base }}
@@ -117,16 +116,6 @@ jobs:
         run: node scripts/release-comment.mjs report building
         env: &token
           GH_TOKEN: ${{ github.token }}
-
-      # This step belongs to the trusted planner. Other jobs verify the
-      # successful step, exact revision and workflow through the Actions API.
-      - id: batch
-        name: Batchable model artifact ${{ steps.cached.outputs.run || github.run_id }}
-        if: >-
-          inputs.operation == 'release' && inputs.approved_at && !inputs.bulk_review &&
-          !inputs.fork_model && github.run_attempt == 1 &&
-          steps.plan.outputs.kind == 'model' && !steps.cached.outputs.catalog_run
-        run: echo 'enabled=true' >> "$GITHUB_OUTPUT"
 
   # The candidate runs without any release credentials.
   build:
@@ -250,10 +239,10 @@ jobs:
   # Validate the prepared files and upload immutable assets with zero traffic.
   stage:
     needs: [plan, build]
-    # Keep builds and unapproved preparations parallel. Only the collector
-    # for already-approved models queues behind another collector.
+    # GitHub requires one PR per protected push (GH013). Serialize model
+    # releases so each can stage from fresh main. Previews stay parallel.
     concurrency:
-      group: ${{ needs.plan.outputs.batch == 'true' && 'approved-model-catalog' || format('stage-{0}', github.run_id) }}
+      group: ${{ inputs.operation == 'release' && needs.plan.outputs.kind == 'model' && 'approved-model-catalog' || format('stage-{0}', github.run_id) }}
       queue: max
     if: >-
       always() && !cancelled() && needs.plan.result == 'success' &&
@@ -300,7 +289,6 @@ jobs:
         if: needs.plan.outputs.kind == 'model'
         run: |
           export DELIVERY_SEED="$RUNNER_TEMP/delivery"
-          export BATCH_MODE="${{ needs.plan.outputs.batch }}"
           export MODEL_STAGE="$RUNNER_TEMP/catalog"
           npm run release -- --publish "$RUNNER_TEMP/release" --pull "$PULL" --head "$HEAD"
         env:
@@ -318,18 +306,24 @@ jobs:
           run-id: ${{ needs.plan.outputs.artifact_run || github.run_id }}
           name: code-${{ inputs.pull_request }}-${{ inputs.head }}-${{ needs.plan.outputs.tree }}
           path: ${{ runner.temp }}/prepared
-      - if: needs.plan.outputs.kind == 'code'
+      - id: restore_site
+        if: needs.plan.outputs.kind == 'code'
         env:
           BASE: ${{ needs.plan.outputs.base }}
           TREE: ${{ needs.plan.outputs.tree }}
         run: |
-          test "$(git rev-parse HEAD)" = "$BASE"
+          if [[ "$(git rev-parse HEAD)" != "$BASE" ]]; then
+            git merge-base --is-ancestor "$BASE" HEAD
+            echo 'Main advanced during preparation. Skipping the superseded site preview.'
+            echo 'obsolete=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git fetch --quiet origin "refs/pull/$PULL/head"
           test "$(git rev-parse FETCH_HEAD)" = "$HEAD"
           npm ci --ignore-scripts --no-audit --no-fund
           node scripts/code-artifact.mjs restore "$RUNNER_TEMP/prepared/site.bundle"
       - id: stage_site
-        if: needs.plan.outputs.kind == 'code'
+        if: needs.plan.outputs.kind == 'code' && steps.restore_site.outputs.obsolete != 'true'
         env:
           OPERATION: ${{ inputs.operation }}
           BASE: ${{ needs.plan.outputs.base }}
@@ -341,7 +335,7 @@ jobs:
       - id: pin
         env:
           MEMBERS: ${{ steps.validate.outputs.members }}
-        if: steps.validate.outputs.rebuild != 'true' && steps.validate.outputs.covered != 'true' && steps.validate.outputs.obsolete != 'true' && steps.stage_site.outputs.obsolete != 'true'
+        if: steps.validate.outputs.rebuild != 'true' && steps.validate.outputs.covered != 'true' && steps.validate.outputs.obsolete != 'true' && steps.restore_site.outputs.obsolete != 'true' && steps.stage_site.outputs.obsolete != 'true'
         run: |
           catalog="$RUNNER_TEMP/catalog/catalog.json"
           base=$(jq -er .base "$catalog")
@@ -351,7 +345,7 @@ jobs:
           if [[ -n "$MEMBERS" ]]; then prefix=batch; fi
           echo "name=$prefix-$PULL-$HEAD-$base-$parent" >> "$GITHUB_OUTPUT"
       - id: bundle
-        if: steps.validate.outputs.rebuild != 'true' && steps.validate.outputs.covered != 'true' && steps.validate.outputs.obsolete != 'true' && steps.stage_site.outputs.obsolete != 'true'
+        if: steps.pin.outputs.name
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: ${{ steps.pin.outputs.name }}

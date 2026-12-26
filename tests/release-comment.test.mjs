@@ -231,25 +231,17 @@ test('a refreshed PR uses the branch tip even when GitHub returns its earlier ba
   assert.deepEqual(stale.log.at(-1)[2].inputs,{pull_request:'7',head})
 })
 
-test('nearby checked boxes route prepared models to staging without authorizing a sibling',async()=>{
+test('nearby checked boxes promote their own signed preparation independently',async()=>{
   const offer=site({body:comment(head)})
   await main(['ready'],{repo,api:offer.api,run:run+'/98',pull:'7',preparedBase:newer,event:{inputs:{head}}})
   const body=offer.log[0][2].body,event=edit(tick(body),body)
   const at=event.comment.updated_at='2026-12-25T12:12:14Z'
-  for(const [other,files,group] of [
-    ['Release checkbox 8',['cities/boston/landmarks/hall/model.py'],true],
-    ['Release checkbox 7',['cities/boston/landmarks/hall/model.py'],false],
-    ['Release checkbox 8',['src/code.ts'],false]]){
-    const s=site({files})
-    const api=(path,...rest)=>path.includes('release-comment.yml/runs')?
-      {workflow_runs:[{display_title:other,created_at:at,status:'queued'}]}:s.api(path,...rest)
-    const result=await main(['promote'],{repo,api,run,pull:'7',event})
-    if(group){
-      assert.equal(result,undefined)
-      assert.deepEqual(s.log.filter(([method])=>method==='POST').map(x=>x[2].inputs),[
-        {pull_request:'7',head,approved_at:at,restage:true}])
-    }else assert.equal(result.approved.prepared_run,'98')
-  }
+  const s=site({files:['cities/boston/landmarks/hall/model.py']})
+  const api=(path,...rest)=>path.includes('release-comment.yml/runs')?
+    {workflow_runs:[{display_title:'Release checkbox 8',created_at:at,status:'queued'}]}:s.api(path,...rest)
+  const result=await main(['promote'],{repo,api,run,pull:'7',event})
+  assert.deepEqual(result.approved,{head,prepared_run:'98',base:newer})
+  assert.equal(s.log.some(([method])=>method==='POST'),false)
 })
 
 test('refresh waits through overlapping approvals including a failed publication and ignores other refreshes',async()=>{
