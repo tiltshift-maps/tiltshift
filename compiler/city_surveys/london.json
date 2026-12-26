@@ -1,0 +1,51 @@
+{
+  "id": "london",
+  "name": "London",
+  "origin": [
+    -0.095,
+    51.504
+  ],
+  "home": {
+    "center": [
+      -0.09015,
+      51.513
+    ],
+    "zoom": 16.45,
+    "bearing": 32,
+    "pitch": 55,
+    "altitude": 0
+  },
+  "sources": [
+    {
+      "name": "OS OpenMap Local TQ and TL",
+      "url": "https://osdatahub.os.uk/downloads/open/OpenMapLocal",
+      "terms": "OGL-3.0",
+      "termsUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "credit": "Contains Ordnance Survey data © Crown copyright and database right 2026. Building outlines adapted for 3D display.",
+      "archives": {
+        "TQ": {
+          "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=TQ&format=ESRI%C2%AE+Shapefile&redirect",
+          "sha256": "0271ac90feaf041d9af7b1f3bab0ec99765e6f843d6f9e24c50500e2a25bb418"
+        },
+        "TL": {
+          "url": "https://api.os.uk/downloads/v1/products/OpenMapLocal/downloads?area=TL&format=ESRI%C2%AE+Shapefile&redirect",
+          "sha256": "89f1cb73b94fb6b47d0797225fbfa6c51ec384b1d76ab13c8d4e386888121098"
+        }
+      }
+    },
+    {
+      "name": "Environment Agency National LiDAR Programme, first-return DSM and DTM",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "terms": "OGL-3.0",
+      "termsUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "credit": "© Environment Agency copyright and/or database right 2022. All rights reserved. OGL v3. Heights estimated from lidar. GeoTIFF conversion by Robin Wilson at Rebalance Earth.",
+      "conversion": "https://data.source.coop/rebalance-earth/ea-dem/README.md"
+    }
+  ],
+  "lots": [
+    "London"
+  ],
+  "regions": [],
+  "sha256": "6b362f0a2c9b415e69ccc3bcb2b07f841d75b9bd8a1bd6f6df529b61c86d67c7",
+  "windowsSha256": "488f294a95d34c5552ca703c5118d59ed66575a759381bbba6f9081a1f8d7a13"
+}
