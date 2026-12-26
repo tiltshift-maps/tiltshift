@@ -156,6 +156,21 @@ export function worldStyle(tiles?:string,theme:Theme='day'):StyleSpecification {
     ])};
 }
 
+const expressSize=10.7;
+
+// In detailed surveys a ramp often runs beside both directions of the
+// motorway. Painting three full-width roads buries medians and tree rows.
+// Leave the distant route hierarchy and unclassified directions alone.
+export function roadWidth(size:number,casing:boolean,divided=false):Expr {
+  const major=size>=8;
+  const width=size+(casing?(major?2.3:1.5):0);
+  const detail=(k:number):Expr|number=>divided?
+    ['case',['==',['get','ramp'],1],width*k*.40,
+      ['in',['get','oneway'],['literal',[1,-1]]],width*k*.72,width*k]:width*k;
+  return ['interpolate',['exponential',1.47],['zoom'],
+    5,major?(casing?1.04:.72):.28,9,width*.115,12,width*.12,15,detail(.77),19,detail(7.48),22,detail(53)];
+}
+
 function planetLayers():LayerSpecification[] {
   // Water names can extend to the horizon. Other names stay near the viewer.
   const nearby=(filter:Expr):Expr=>['all',filter,['<=',['distance-from-camera'],labelDepthLimit]];
@@ -210,7 +225,6 @@ function planetLayers():LayerSpecification[] {
     for(const casing of [true,false]){
       if(small&&casing)continue;
       const major=size>=8;
-      const width=size+(casing?(major?2.3:1.5):0);
       const edge=major?lit('#d7d6d3','#504c63'):lit('#e3e0dd','#344975');
       (casing?edges:streets).push({id:'bk-'+id+(casing?'-case':''),type:'line',...base('transportation'),minzoom,
         filter:['all',['==',['geometry-type'],'LineString'],types(...classes)],
@@ -218,15 +232,14 @@ function planetLayers():LayerSpecification[] {
         paint:{'line-color':casing?edge:color,
           'line-blur':casing&&major?lightScale(.4,.5,.9,1.6,2):0,'line-blur-transition':{duration:0},
           'line-opacity':['case',['==',['get','brunnel'],'tunnel'],.29,casing?.66:small?.88:1],
-          'line-width':['interpolate',['exponential',1.47],['zoom'],
-            5,major?(casing?1.04:.72):.28,9,width*.115,12,width*.12,15,width*.77,19,width*7.48,22,width*53]}});
+          'line-width':roadWidth(size,casing)}});
     }
   }
   road('path',13,['track','path','pedestrian','footway','cycleway'],1.6,lit('#f8f3e6','#576486'),true);
   road('lane',11,['service','minor','unclassified','living_street','residential'],4.9,streetScale(lit('#b8bdc1','#40547b'),lit('#a2acb4','#495575')));
   road('secondary',8.25,['secondary','tertiary'],6.7,streetScale(lit('#a1abb3','#85676a'),lit('#a2acb4','#525873')));
   road('primary',6.4,['primary'],8.2,streetScale(lit('#999fa9','#986e60'),lit('#9da7b0','#5e5b6d')));
-  road('express',5,['motorway','trunk'],10.7,streetScale(lit('#919ba6','#b67f60'),lit('#99a3ad','#685f6b')));
+  road('express',5,['motorway','trunk'],expressSize,streetScale(lit('#919ba6','#b67f60'),lit('#99a3ad','#685f6b')));
   const floor:Expr=['coalesce',['get','render_height'],7];
   const houses=(id:string,paint:string,[day,night]:[string,string]):LayerSpecification=>({
     id,type:'fill-extrusion',...base('building'),minzoom:12,
@@ -437,6 +450,8 @@ export function surveyMatcher(){
 /** Only the stock style is managed. Nothing mutates a caller's style. */
 export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,labels=true,_tiles?:string,cover?:string) {
   const layers=planetLayers();
+  const express=layers.filter(l=>l.id==='bk-express'||l.id==='bk-express-case');
+  let divided=false;
   // Balance cool ambient light with the sun so upward-facing roofs stay
   // neutral. Hosts before 6.23 have one light for both, set in worldStyle.
   const [major,minor]=map.version.split('.').map(Number);
@@ -546,6 +561,18 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
     if(!map.getLayer(layer.id))return;
     const infill=!!source&&layer.surveyInfill;
     layer.setWorldInfill(infill);
+    // Only the stock vector source and explicit building surveys opt in.
+    // Set both widths before adding the layers on a direct visit. Change
+    // already-loaded layers only when crossing a survey boundary.
+    const separate=infill&&source===OPENFREEMAP&&layer.infillCity?.surveyContext===true;
+    if(separate!==divided){
+      divided=separate;
+      for(const entry of express)if(entry.type==='line'){
+        const width=roadWidth(expressSize,entry.id==='bk-express-case',divided);
+        entry.paint={...entry.paint,'line-width':width};
+        if(map.getLayer(entry.id))map.setPaintProperty(entry.id,'line-width',width);
+      }
+    }
     const need=!!(source||cover)&&(!layer.covered||infill)&&map.getZoom()>=4.55;
     if(need&&retireTimer){clearTimeout(retireTimer);retireTimer=0;}
     if(!need)deadline=0;
