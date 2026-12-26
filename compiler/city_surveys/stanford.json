@@ -1,0 +1,63 @@
+{
+  "id": "stanford",
+  "name": "Stanford",
+  "origin": [
+    -122.170283,
+    37.424975
+  ],
+  "home": {
+    "center": [
+      -122.17044579,
+      37.42691432
+    ],
+    "zoom": 17.3,
+    "bearing": 25,
+    "pitch": 57,
+    "altitude": 12
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "008ae550334153e2f26734799baf5c464573faf3f65a65b85af17158120b5749"
+    },
+    {
+      "name": "TIGERweb census designated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/5",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0673906",
+      "sha256": "682337a2f4c26e28868b83cfe8e94b5b94780382f4fb04ab7fa95f07e1eec29f"
+    },
+    {
+      "name": "USGS 3DEP CA_SantaClaraCounty_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SantaClaraCounty_2020/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "9440cbf6629437fab94bfe559fc4f48b13a75dbb891ef2c910eec5550172a10f",
+      "nodesSha256": "098a8d09a17baae05fd37dbd4686bf09d6fda9913bf869b25fe4121f785308ef"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "stanford"
+  ],
+  "sha256": "b04498df28ced76c0cceb020581115a9f242c60d25f190d3914a2fba7f5361f0",
+  "packId": "stanford-city",
+  "vegetationRegions": [
+    "stanford"
+  ],
+  "worldReplacements": [
+    "memorial-church",
+    "hoover-tower"
+  ],
+  "retainedWings": {
+    "15587143": "memorial-church"
+  }
+}
