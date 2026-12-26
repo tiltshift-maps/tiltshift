@@ -34,7 +34,7 @@ export interface Job {
   site?:{at?:Point;level:number};
 }
 interface Resident { batch:Batch; frame:number }
-interface Pending {job:Job; controller:AbortController; id:number; sent:number; done?:Promise<void>; plain?:boolean}
+interface Pending {job:Job; controller:AbortController; id:number; sent:number; done?:Promise<void>; plain?:boolean; extra?:boolean}
 interface Decoded {ready?:boolean;plain?:boolean;id:number;mesh?:Geometry;error?:string;expand?:boolean}
 interface Transit {moving?:Camera; until:number; timer:number}
 interface Early {done:Promise<void>; controller?:AbortController; patience?:number}
@@ -54,6 +54,8 @@ export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;co
 export class Stream {
   private predictor=new Predictor();
   private pace=new Pace();
+  /** Models sent beyond the usual limit, and how many of them are done. */
+  private extras={sent:0,done:0};
   private ahead=new Map<string,Early>();
   private rest?:Rest;
   /** During motion the current camera update sets the transfer limit. */
@@ -240,6 +242,7 @@ export class Stream {
     this.received=other.received;
     this.twin=other;other.twin=this;
     this.pace.window=Math.max(this.pace.window,other.pace.window);
+    this.pace.models=Math.min(this.pace.models,other.pace.models);
   }
   /** Read the overview if the preview could not. */
   private async fallback() {
@@ -304,7 +307,7 @@ export class Stream {
       }
       let data=this.cache.copy(job.key);
       if(!data){
-        const start=performance.now();
+        const start=performance.now(),{done}=this.extras;
         const own=new AbortController();
         controller.signal.addEventListener('abort',()=>own.abort(),{once:true});
         let url=job.url;
@@ -332,7 +335,7 @@ export class Stream {
         if(given)own.abort();
         if(this.dead&&!this.lent||controller.signal.aborted)return;
         if(!given){
-          this.pace.arrived(performance.now()-start,data.byteLength,url,!!job.landmark&&!this.transit);
+          this.pace.arrived(performance.now()-start,data.byteLength,url,!!job.landmark&&!this.transit,this.extras.sent-done,req.extra);
           if(job.landmark)this.received.models+=data.byteLength;
           else this.received.tiles+=data.byteLength;
           this.cache.remember(job.key,data);
@@ -430,7 +433,16 @@ export class Stream {
     while (this.queue.length && this.uploads.length<Math.max(10,parallel)) {
       // Keep priority order. Only a run of models at the head of the
       // queue gets the extra slots, with the same upload backpressure.
-      if(this.busy.size>=(this.queue[0].landmark?models:parallel))break;
+      // Those must hold up no one. They wait while ground is on its way,
+      // and don't count against the usual limit. A low fetch priority is
+      // no help. Chrome can then hold them until nothing else is left.
+      let usual=0,ground=false;
+      for(const {job,extra} of this.busy.values()){
+        if(!extra)usual++;
+        if(job.cell&&!job.key.startsWith('paint/'))ground=true;
+      }
+      const extra=usual>=parallel;
+      if(extra&&(ground||!this.queue[0].landmark||this.busy.size>=models))break;
       if(this.transit){
         // Allow only one district-sized transfer at a time. Leave
         // bandwidth for a landmark or a street under the fingers.
@@ -442,9 +454,10 @@ export class Stream {
         }
       }
       const job=this.next(parallel);
-      const req:Pending={job,id:++this.id,sent:performance.now(),controller:new AbortController()};
+      const req:Pending={job,id:++this.id,sent:performance.now(),controller:new AbortController(),extra};
       this.busy.set(job.key,req);
       req.done=this.fetch(req);
+      if(extra){this.extras.sent++;void req.done.then(()=>{this.extras.done++;});}
     }
   }
   /** A dense city has more landmarks in view than transfers. During a pan
@@ -585,12 +598,13 @@ export class Stream {
     // It can load ahead of distant tiles and pavement markings.
     this.queue.sort((a,b)=>a.priority-b.priority);
     let stalled=false;
-    for (const [key,{controller,id,sent}] of this.busy) {
+    for (const [key,{controller,id,sent,extra}] of this.busy) {
       if(key==='overview'||this.wanted.has(key)||this.messages.has(id))continue;
       // Give small responses a chance to finish. A cancelled transfer
       // consumes bandwidth and cannot serve a reverse pan.
       if(now-sent<(this.transit?1650:1100)&&(moving||now-sent>120))continue;
-      if(now-sent>=1100)stalled=true;
+      // An extra model waits behind the others of its burst.
+      if(!extra&&now-sent>=1100)stalled=true;
       controller.abort();this.busy.delete(key);
     }
     if(stalled)this.pace.stalled();

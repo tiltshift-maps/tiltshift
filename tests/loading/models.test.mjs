@@ -7,6 +7,7 @@ const {Stream}=await source('src/stream.ts');
 
 test('small models can overlap round trips without opening the link to predictions',()=>{
   const pace=new Pace();
+  assert.equal(pace.models,24,'the first burst is already wide');
   for(let i=0;i<40;i++)pace.arrived(150,4000,'',true);
   assert.equal(pace.models,24);
   assert.equal(pace.roomy,false);
@@ -18,7 +19,9 @@ test('small models can overlap round trips without opening the link to predictio
 
 test('the model window ignores cache hits, slow responses, large transfers and other files',t=>{
   const pace=new Pace();
+  pace.models=6;
   pace.arrived(3,4000,'',true);
+  pace.arrived(90,4000);
   pace.arrived(235,4000,'',true);
   pace.arrived(110,12000,'',true);
   pace.arrived(110,4000);
@@ -27,6 +30,54 @@ test('the model window ignores cache hits, slow responses, large transfers and o
   ]);
   pace.arrived(110,4000,'https://tiles.test/cached.bkm',true);
   assert.equal(pace.models,6);
+});
+
+test('a distant host is not a stalled one, and a stall still backs off',()=>{
+  const pace=new Pace();
+  for(let i=0;i<60;i++)pace.arrived(310+i%5*20,6000,'',true);
+  assert.equal(pace.models,24);
+  assert.equal(pace.roomy,false);
+  // The link stops for two seconds, then recovers.
+  for(let i=0;i<3;i++)pace.arrived(2300,6000,'',true,18);
+  assert.equal(pace.models,6);
+  for(let i=0;i<18;i++)pace.arrived(330,6000,'',true);
+  assert.equal(pace.models,24);
+  // It counts from the first answer, too.
+  const cold=new Pace();
+  cold.arrived(2300,6000,'',true);
+  assert.equal(cold.models,12);
+});
+
+test('HTTP/1.1 keeps to the six connections of the browser',t=>{
+  const pace=new Pace();
+  let nextHopProtocol='h2';
+  t.mock.method(performance,'getEntriesByName',()=>[
+    {startTime:performance.now(),encodedBodySize:4000,transferSize:4300,nextHopProtocol}
+  ]);
+  pace.arrived(150,4000,'https://tiles.test/a.bkt');
+  assert.equal(pace.models,24);
+  nextHopProtocol='http/1.1';
+  pace.arrived(150,4000,'https://tiles.test/a.bkt');
+  assert.equal(pace.models,6);
+  for(let i=0;i<30;i++)pace.arrived(150,4000,'https://tiles.test/a.bkm',true);
+  assert.equal(pace.models,6);
+});
+
+test('a burst of 24 on a 1.5 Mbps link collapses neither limit',()=>{
+  for(const first of ['usual','extra']){
+    const pace=new Pace();pace.window=8;
+    const order=Array.from({length:24},(_,i)=>first==='usual'?i>=6:i<18);
+    order.forEach((extra,i)=>pace.arrived(150+(i+1)*6000/187.5,6000,'',true,18,extra));
+    assert.equal(pace.models,24);
+    assert.equal(pace.window,8);
+    // So does a tile that shares the wire with them.
+    pace.arrived(150+(18*6000+27000)/187.5,27000,'',false,18);
+    assert.equal(pace.window,8);
+    assert.equal(pace.models,24);
+  }
+  const pace=new Pace();pace.window=8;
+  pace.arrived(882,6000,'',true);
+  assert.equal(pace.window,4,'without company the same file is late');
 });
 
 function scene(t){
@@ -58,6 +109,60 @@ test('an extra slot never skips past ground or exceeds the upload limit',t=>{
   assert.ok(s.queue[0].cell);
   s.busy.clear();s.pump();
   assert.equal(s.busy.size,6);
+});
+
+test('extra models stay out of the way of ground and of a gesture',t=>{
+  const {stream:s}=scene(t);
+  const extra=()=>[...s.busy.values()].filter(r=>r.extra).length;
+  s.pace.models=24;
+  s.queue=models(40);s.pump();
+  assert.equal(s.busy.size,24);
+  assert.equal(extra(),18);
+  // Six usual ones hold a gesture up as before, the others don't.
+  for(const [key,r] of s.busy)if(!r.extra)s.busy.delete(key);
+  s.queue=ground(3).map(job=>({...job,priority:0}));s.transit={};s.pump();
+  assert.equal(s.busy.size,20);
+  s.transit=undefined;s.parallel=3;s.pump();
+  assert.equal(s.busy.size,21);
+  // At rest again, more of them wait until the ground has arrived.
+  s.parallel=undefined;s.busy.clear();
+  s.queue=[...ground(1),...models(30)];s.pump();
+  assert.equal(s.busy.size,6);
+  assert.equal(extra(),0);
+  s.busy.delete('2/0_0');s.pump();
+  assert.equal(s.busy.size,24);
+  // Without its extra slots a stalled link gets the usual six.
+  s.busy.clear();s.pace.stalled();s.pace.stalled();
+  s.queue=models(30);s.pump();
+  assert.equal(s.busy.size,6);
+});
+
+test('an extra model that is left behind does not count as a stall',async t=>{
+  const {stream:s}=scene(t),asked=[],real=globalThis.fetch;
+  delete s.fetch;
+  globalThis.fetch=(url,{signal})=>new Promise((_,no)=>{
+    asked.push(url);signal.addEventListener('abort',()=>no(Error('aborted')));
+  });
+  t.after(()=>{globalThis.fetch=real;});
+  s.pace.models=24;
+  s.queue=models(24).map(m=>({...m,url:m.key}));s.pump();
+  assert.equal(asked.length,24);
+  assert.equal(s.extras.sent,18);
+  // Let the camera leave all of them behind.
+  s.module=undefined;
+  const leave=()=>{
+    s.renderer.quality='high';s.predictor.lead=()=>undefined;s.pump=s.wander=()=>{};
+    s.update({city:s.city,target:[0,0,0],width:800,height:600,mpp:1,near:1,focal:800,depth:()=>100,intersects:()=>false,planes:[],view:{zoom:15}});
+  };
+  for(const r of s.busy.values())r.sent-=r.extra?5000:200;
+  leave();
+  assert.equal(s.busy.size,6);
+  assert.equal(s.pace.models,24);
+  await new Promise(done=>setTimeout(done));
+  assert.equal(s.extras.done,18);
+  for(const r of s.busy.values())r.sent-=5000;
+  leave();
+  assert.equal(s.pace.models,12);
 });
 
 test('opening, moving and recently paused views keep their normal request limits',t=>{

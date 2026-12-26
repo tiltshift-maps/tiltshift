@@ -5,20 +5,35 @@ export class Pace {
   /** Transfers that can share the link without holding each other up. */
   window=3;
   /** Small models can overlap more round trips at rest without telling
-   * us the link has room for large tiles or for prediction during a pan. */
-  models=6;
+   * us the link has room for large tiles or for prediction during a pan.
+   * Start wide, since only a wide start helps when latency is high. */
+  models=24;
+  /** HTTP/1.1 opens six connections to a host, so more would only queue. */
+  private most=24;
+  /** The quickest answer so far. A distant host is not a stalled one. */
+  private trip=600;
   private since=0;
   private small=0;
   get roomy(){return this.window>=6;}
-  arrived(ms:number,bytes:number,url='',model=false) {
+  /** `beside` counts the extra models that shared the wire with this file.
+   * Those are `extra` themselves. They are sent last and wait longest,
+   * so only the others can show that the link is late. */
+  arrived(ms:number,bytes:number,url='',model=false,beside=0,extra=false) {
     const entry=latest(url);
+    if(entry?.nextHopProtocol?.startsWith('http/1'))this.models=Math.min(this.models,this.most=6);
     // The browser stops recording once its log is full. Without a record
     // of this transfer, assume that an instant answer was a cached one.
     if(entry&&entry.startTime>=performance.now()-ms-5?cached(entry):ms<20)return;
     // One round trip and a share of about 1.6 Mbps per transfer.
     const due=120+bytes/200;
-    if(model&&bytes<12000&&ms>=20&&ms<=1.5*due)this.models=Math.min(24,this.models+1);
-    if(ms>2*due)this.stalled();
+    // Allow the time that each extra model takes on such a link.
+    const own=ms-40*beside;
+    if(ms>=20)this.trip=Math.min(this.trip,ms);
+    if(!extra){
+      if(own>2*due+this.trip)this.models=Math.max(6,this.models>>1);
+      else if(model&&bytes<12000&&ms>=20&&own<=due+this.trip)this.models=Math.min(this.most,this.models+1);
+    }
+    if(!extra&&own>2*due)this.narrow();
     // A tiny file alone only measures latency. In a dense view several
     // small models can arrive together. Count the whole transfer time
     // from the earliest request, including its round trip.
@@ -43,9 +58,12 @@ export class Pace {
   }
   /** A transfer was given up on because it took too long. */
   stalled(){
+    this.narrow();
+    this.models=Math.max(6,this.models>>1);
+  }
+  private narrow(){
     this.small=0;
     this.window=Math.max(2,this.window>>1);
-    this.models=Math.max(6,this.models>>1);
   }
   /** Start from the city's own files, if the browser will tell. */
   seed(url:string) {
