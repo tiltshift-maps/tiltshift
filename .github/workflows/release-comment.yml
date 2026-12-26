@@ -74,8 +74,6 @@ jobs:
     env:
       MODE: promote
       PULL: ${{ github.event.issue.number }}
-    outputs:
-      live: ${{ steps.activate.outcome == 'success' && !steps.activate.outputs.restaged }}
     steps:
       - *approve
       - id: inputs
@@ -130,20 +128,9 @@ jobs:
           STATE: ${{ steps.activate.outputs.restaged == 'true' && 'queued' || steps.activate.outcome == 'success' && 'live' || 'failed' }}
         run: node "$RUNNER_TEMP/release-comment.mjs" report "$STATE"
 
-  # Refresh other ready PRs after releasing the production lock.
-  refresh:
-    concurrency:
-      group: refresh-idle-releases
-      queue: max
-    needs: publish
-    if: needs.publish.outputs.live == 'true'
-    permissions: {contents: read, pull-requests: write, actions: write}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with: {ref: main, persist-credentials: false, sparse-checkout: scripts}
-      - run: node scripts/release-comment.mjs refresh
+      - name: Schedule background preview refresh
+        if: always() && steps.activate.outcome == 'success' && !steps.activate.outputs.restaged
         continue-on-error: true
+        run: gh workflow run release-refresh.yml --repo "$GITHUB_REPOSITORY" --ref main
         env:
           GH_TOKEN: ${{ github.token }}
