@@ -11,12 +11,12 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 if (!slug.test(name || '') || !out) throw Error('Pass SURVEY and a fresh asset directory')
 const json = async path => JSON.parse(await readFile(path, 'utf8'))
 const config = await json(new URL('./'+name+'.json', import.meta.url))
-const depression = config.localDepression?.region
-if (depression !== undefined && !config.regions.includes(depression))
-  throw Error('Elevation must come from a surveyed region')
 const trees = new Set(config.vegetationRegions ?? [])
 if (trees.size !== (config.vegetationRegions ?? []).length || [...trees].some(id=>!config.regions.includes(id)))
   throw Error('Vegetation must use distinct source regions')
+const depression = config.localDepression?.region
+if (depression !== undefined && !config.regions.includes(depression))
+  throw Error('Elevation must come from a surveyed region')
 const lots = (await json('site/ui/lots.json')).filter(({lot}) => config.lots.includes(lot.name.split(',')[0]))
 const found = await release()
 // Use a local copy only when its bytes match the verified release manifest.
