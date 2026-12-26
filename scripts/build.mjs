@@ -23,7 +23,8 @@ const banner={js:'/*! Earcut\n'+notice+'\n*/'};
 await writeFile(out+'/worker.js',banner.js+'\n'+code);
 // The worker fetches this after the first tiles. Zipped like the tiles, since
 // many hosts don't compress WebAssembly.
-await writeFile(out+'/mesh.bin',gzipSync(await readFile('wasm/mesh.wasm'),{level:9}));
+for(const name of ['mesh','models'])
+  await writeFile(out+'/'+name+'.bin',gzipSync(await readFile('wasm/'+name+'.wasm'),{level:9}));
 // The WebGPU renderer is a file of its own. Only a map that uses it loads it.
 const gpu={name:'gpu',setup:b=>b.onResolve({filter:/^\.{1,2}\/gpu$/},()=>({path:'./webgpu.js',external:true}))};
 for(const [entry,file] of [['index','tiltshift'],['map','map'],['gpu/index','webgpu']])
@@ -34,7 +35,7 @@ for(const [entry,file] of [['index','tiltshift'],['map','map'],['gpu/index','web
 await build({...common,entryPoints:['src/instant.ts'],outdir:out+'/instant',external:['maplibre-gl'],format:'esm',splitting:true,
   chunkNames:'[name]',plugins:[{name:'gpu',setup:b=>b.onResolve({filter:/^\.{1,2}\/gpu$/},()=>({path:'../webgpu.js',external:true}))}],
   define:{__WORKER__:JSON.stringify(code)},banner});
-await cp(out+'/mesh.bin',out+'/instant/mesh.bin');
+for(const file of ['mesh.bin','models.bin'])await cp(out+'/'+file,out+'/instant/'+file);
 // The model cameras use the SDK above. Gallery checks can read the
 // freshly generated license records directly from the working tree.
 if(reviewOnly){

@@ -1,16 +1,23 @@
-//! The writing half of BK03/BP03. It compiles the same model as the decoder,
-//! so the two can't drift apart. scripts/pack.mjs runs this as pack.wasm, and
-//! train.rs learns the prior.
+//! The writing half of BK03/BP03 and BL01. It compiles the same models as the
+//! decoders, so the two can't drift apart. scripts/pack.mjs runs this as
+//! pack.wasm. train.rs and train_models.rs learn the priors.
 extern crate alloc;
 
 #[path = "../../src/lattice.rs"]
 pub mod lattice;
 #[path = "../../src/packed.rs"]
 pub mod packed;
+#[path = "../../src/packed_models.rs"]
+pub mod packed_models;
+#[path = "../../src/pair.rs"]
+pub mod pair;
 #[path = "../../src/rans.rs"]
 pub mod rans;
+#[path = "../../src/solid.rs"]
+pub mod solid;
 #[path = "../../src/stream.rs"]
 pub mod stream;
+pub mod models;
 pub mod math {
     pub fn floor(v: f64) -> f64 {
         v.floor()
@@ -83,8 +90,17 @@ mod host {
     #[unsafe(no_mangle)]
     pub extern "C" fn pack() -> usize {
         STATE.with_borrow_mut(|(prior, data)| {
-            let prior = prior.get_or_insert_with(|| Prior::read(packed::PRIOR).unwrap());
+            let prior = prior.get_or_insert_with(|| Prior::read(packed::PRIOR, stream::CONTEXTS).unwrap());
             *data = if valid(data) { encode(data, grid(data), prior, false).map(|r| r.0).unwrap_or_default() } else { vec![] };
+            data.len()
+        })
+    }
+    /// As `pack`, for a landmark.
+    #[unsafe(no_mangle)]
+    pub extern "C" fn pack_model() -> usize {
+        thread_local! { static PRIOR: Prior = packed_models::prior().unwrap(); }
+        STATE.with_borrow_mut(|(_, data)| {
+            *data = PRIOR.with(|p| models::encode(data, p, false)).map(|r| r.0).unwrap_or_default();
             data.len()
         })
     }

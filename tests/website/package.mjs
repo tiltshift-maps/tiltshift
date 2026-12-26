@@ -53,7 +53,8 @@ try{
   assert.ok(metafile.inputs['node_modules/@tiltshift-maps/sdk/dist/map.js'])
   for(const name of ['maplibre-gl-worker.mjs','maplibre-gl-shared.mjs'])
     await cp(dir+'/node_modules/maplibre-gl/dist/'+name,app+'/'+name)
-  await cp(dir+'/node_modules/@tiltshift-maps/sdk/dist/mesh.bin',app+'/mesh.bin')
+  for(const name of ['mesh.bin','models.bin'])
+    await cp(dir+'/node_modules/@tiltshift-maps/sdk/dist/'+name,app+'/'+name)
 
   await new Promise(done=>site.listen(0,'127.0.0.1',done))
   const root='http://127.0.0.1:'+site.address().port

@@ -7,10 +7,13 @@ export interface Store {
   files?:Record<string,number>;
   /** Folders with smaller copies of the tiles, in the order of `folders`.
    * Only a WebAssembly decoder that knows the format can read those. */
-  packed?:{format:number;folders:string[]};
+  packed?:Packed;
+  /** The same for landmark models. They need a decoder of their own. */
+  models?:Packed;
 }
-/** The one that wasm/ reads. The same number is in scripts/pack.mjs. */
-const FORMAT=1;
+interface Packed {format:number;folders:string[]}
+/** The ones that wasm/ reads. The same numbers are in scripts/pack.mjs. */
+const FORMAT=1,MODELS=1;
 
 /** The address of a file that city.json leads to. A folder without a store,
  * such as a local `tiles` directory, has all of its files in one place. */
@@ -21,8 +24,11 @@ export function tileURL({store}:{store?:Store},root:string,file:string):string {
   return resolve(folder+file,root);
 }
 /** The smaller copy of a tile, if this release has one. */
-export function packedURL({store}:{store?:Store},root:string,file:string):string|undefined {
-  const folder=store?.packed?.format===FORMAT?store.packed.folders[store.files?.[file]??0]:undefined;
+export const packedURL=({store}:{store?:Store},root:string,file:string)=>smaller(store,store?.packed,FORMAT,root,file);
+/** The smaller copy of a landmark model. */
+export const modelURL=({store}:{store?:Store},root:string,file:string)=>smaller(store,store?.models,MODELS,root,file);
+function smaller(store:Store|undefined,copies:Packed|undefined,format:number,root:string,file:string) {
+  const folder=copies?.format===format?copies.folders[store!.files?.[file]??0]:undefined;
   return folder?resolve(folder+file,root):undefined;
 }
 const resolve=(path:string,root:string)=>new URL(path,new URL(root,globalThis.document?.baseURI)).href;

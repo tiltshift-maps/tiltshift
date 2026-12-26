@@ -96,6 +96,60 @@ test('only queued survey tiles can justify fetching a decoder on a busy connecti
   assert.equal(s.queue[0].url,undefined);
 });
 
+test('the reader of packed landmarks waits for enough of them on a slow link at rest',t=>{
+  const {stream:s,city,messages}=scene(t),loads=()=>messages.filter(m=>m.models);
+  const file=n=>Array.from({length:n},(_,i)=>({landmark:'b'+i,key:`m/landmarks/${i}.bkm`,url:`https://tiles.test/landmarks/${i}.bkm`,priority:0}));
+  s.module=undefined;s.reader='models.bin';s.pace.heard=6;
+  city.store.models={format:1,folders:['small/']};
+  s.queue=[...ground(60),...file(47)];s.accelerate();
+  s.queue=[...ground(6),...file(48)];
+  s.started=false;s.accelerate();s.started=true;
+  s.parallel=6;s.accelerate();s.parallel=undefined;
+  s.transit={};s.accelerate();s.transit=undefined;
+  s.paused={};s.accelerate();s.paused=undefined;
+  s.twin={dead:false};s.accelerate();s.twin=undefined;
+  s.pace.window=6;s.accelerate();s.pace.window=3;
+  s.pace.heard=5;s.accelerate();s.pace.heard=6;
+  city.store.models.format=2;s.accelerate();city.store.models.format=1;
+  const {models}=city.store;delete city.store.models;s.accelerate();city.store.models=models;
+  assert.deepEqual(loads(),[]);
+  s.accelerate();s.accelerate();
+  assert.deepEqual(loads(),[{models:'models.bin'}],'once');
+  assert.equal(s.queue[6].url,'https://tiles.test/landmarks/0.bkm','plain until it is there');
+  // Bytes from a shared cache may come first. They say nothing about the files.
+  for(let i=0;i<9;i++)s.doubt(s.queue[6]);
+  s.worker.onmessage({data:{unpacks:true}});
+  assert.equal(s.queue[6].url,'https://tiles.test/small/landmarks/0.bkm');
+  assert.equal(s.queue[0].url,undefined,'tiles have their own switch');
+  for(let i=0;i<3;i++)s.doubt(s.queue[6]);
+  assert.equal(s.queue[6].url,'https://tiles.test/small/landmarks/0.bkm');
+  s.doubt(s.queue[6]);
+  assert.equal(s.queue[6].url,'https://tiles.test/landmarks/0.bkm');
+  assert.equal(s.unpackable,0);
+});
+
+test('a landmark is asked for once more, in the plain format, if its packed copy fails',async t=>{
+  const {stream:s,city}=scene(t),{fetch:real}=globalThis,asked=[];
+  t.after(()=>{globalThis.fetch=real;});
+  delete s.fetch;
+  city.store.models={format:1,folders:['small/']};
+  let gone=false;
+  globalThis.fetch=async url=>{asked.push(url.slice(19));return gone&&url.includes('/small/')?new Response('',{status:404}):new Response(new ArrayBuffer(8));};
+  const turn=()=>new Promise(done=>setTimeout(done,5)),say=data=>s.worker.onmessage({data});
+  const load=async file=>{asked.length=0;s.queue=[{key:'m/'+file,url:s.landmark(file),priority:0,landmark:'x',position:[0,0,0]}];s.pump();await turn();return [...s.messages.keys()].at(-1);};
+  say({unpacks:true});
+  let id=await load('landmarks/a.bkm');
+  assert.deepEqual(asked,['small/landmarks/a.bkm']);
+  assert.equal(s.received.models,8);
+  say({id,plain:true});await turn();
+  assert.deepEqual(asked,['small/landmarks/a.bkm','landmarks/a.bkm']);
+  gone=true;
+  await load('landmarks/b.bkm');
+  assert.deepEqual(asked,['small/landmarks/b.bkm','landmarks/b.bkm']);
+  await load('landmarks/c.bkm');await load('landmarks/d.bkm');await load('landmarks/e.bkm');
+  assert.deepEqual(asked,['landmarks/e.bkm'],'no more after four failures');
+});
+
 test('a quiet connection can still start the decoder in a sparse view',t=>{
   const {stream:s,messages}=scene(t);
   s.accelerate();

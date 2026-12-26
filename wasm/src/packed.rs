@@ -3,7 +3,7 @@
 //! stream. The models start from a prior learned from published tiles, which
 //! is part of the format.
 use crate::rans::{Cdf, Dec, N};
-use crate::stream::{CONTEXTS, Tile, crc};
+use crate::stream::{Tile, crc};
 use alloc::vec::Vec;
 
 /// Similar contexts share one adaptive model.
@@ -18,17 +18,17 @@ pub static PRIOR: &[u8] = include_bytes!("prior.bin");
 impl Prior {
     /// Model count, then by column: map low and high bytes, rates, and symbol
     /// weights in quarter octaves.
-    pub fn read(data: &[u8]) -> Option<Prior> {
+    pub fn read(data: &[u8], contexts: usize) -> Option<Prior> {
         let k = u16::from_le_bytes([*data.first()?, *data.get(1)?]) as usize;
         let d = &data[2..];
-        if d.len() != 2 * CONTEXTS + 17 * k {
+        if d.len() != 2 * contexts + 17 * k {
             return None;
         }
-        let map: Vec<u16> = (0..CONTEXTS).map(|c| d[c] as u16 | (d[CONTEXTS + c] as u16) << 8).collect();
+        let map: Vec<u16> = (0..contexts).map(|c| d[c] as u16 | (d[contexts + c] as u16) << 8).collect();
         if map.iter().any(|m| *m as usize >= k) {
             return None;
         }
-        let d = &d[2 * CONTEXTS..];
+        let d = &d[2 * contexts..];
         let m = (0..k)
             .map(|c| {
                 let mut w = [0u32; N];

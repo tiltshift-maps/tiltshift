@@ -239,11 +239,15 @@ test('the module is fetched after the first tile, once nothing is on the wire',a
 });
 test('the SDK points at the module beside it, and the package ships it',()=>{
   const {files,exports}=JSON.parse(readFileSync('package.json','utf8'));
-  assert.ok(files.includes('dist/mesh.bin')&&exports['./mesh.bin']==='./dist/mesh.bin');
+  for(const name of ['mesh','models']){
+    assert.ok(files.includes(`dist/${name}.bin`)&&exports[`./${name}.bin`]===`./dist/${name}.bin`);
+    assert.ok(readFileSync(`dist/instant/${name}.bin`).equals(readFileSync(`dist/${name}.bin`)));
+  }
+  assert.ok(gunzipSync(readFileSync('dist/models.bin')).equals(readFileSync('wasm/models.wasm')));
   assert.ok(gunzipSync(readFileSync('dist/mesh.bin')).equals(binary));
   for(const name of ['map','tiltshift']) {
     // Bundlers look for this exact form.
-    assert.match(readFileSync(`dist/${name}.js`,'utf8'),/new URL\("\.\/mesh\.bin",import\.meta\.url\)/);
+    for(const file of ['mesh','models'])assert.ok(readFileSync(`dist/${name}.js`,'utf8').includes(`new URL("./${file}.bin",import.meta.url)`));
   }
   for(const name of ['map','tiltshift','worker'])assert.match(readFileSync(`dist/${name}.js`,'utf8'),/Copyright \(c\) \d+, Mapbox/);
 });
