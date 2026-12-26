@@ -24,3 +24,21 @@ test('ordinary city packs, explicitly complete packs and small lots keep their o
   }
   assert.equal(groundMix(17,{...region,bounds:[-128,-128,128,128],surveyContext:true}),1);
 });
+
+test('a neighboring survey fringe cannot take a city center in either catalog order',()=>{
+  const center={...region,surveyContext:true};
+  const fringe={...center,coverage:{...center.coverage,values:Buffer.alloc(1024,26).toString('base64')}};
+  assert.equal(survey(host,[fringe,center]).region,center);
+  assert.equal(survey(host,[center,fringe]).region,center);
+  assert.equal(survey(host,[fringe]).region,fringe);
+  assert.equal(survey(host,[fringe,region]).region,region);
+});
+
+test('actual source cells take precedence over a deep but empty survey margin',()=>{
+  const full=Buffer.alloc(32);
+  // Center is cell (8,8) in the half-resolution occupancy grid.
+  full[17]=1;
+  const empty={...region,surveyContext:true,coverage:{...region.coverage,occupied:Buffer.alloc(32).toString('base64')}};
+  const island={...empty,coverage:{...region.coverage,values:Buffer.alloc(1024,90).toString('base64'),occupied:full.toString('base64')}};
+  for(const cities of [[empty,island],[island,empty]])assert.equal(survey(host,cities).region,island);
+});
