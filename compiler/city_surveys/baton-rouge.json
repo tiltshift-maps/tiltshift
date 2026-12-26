@@ -1,0 +1,83 @@
+{
+  "id": "baton-rouge",
+  "name": "Baton Rouge",
+  "origin": [
+    -91.118103,
+    30.448675
+  ],
+  "home": {
+    "center": [
+      -91.17891173,
+      30.41447592
+    ],
+    "zoom": 17.65,
+    "bearing": -58,
+    "pitch": 59,
+    "altitude": 23.5
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "d022abd51c46dd54a3201ad003f32a9e0809707f89c9883143cc6bf40c10adfc"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "2205000",
+      "sha256": "d6d5fa7fe219ab409a6bdb954013987ebeab8a79a566846543a45de1bafb51a1"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_LA_Amite_2018_LAS_2019",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_LA_Amite_2018_LAS_2019/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -91.2009601,
+          30.3971147,
+          -91.1665863,
+          30.426759
+        ],
+        [
+          -91.1960991,
+          30.3996538,
+          -91.1617244,
+          30.4292981
+        ]
+      ],
+      "sha256": "82a40c64e6f2ea06f0260eca69338f3f6694f99faf5c5a99707ba2eabadda215",
+      "nodesSha256": "0fa9654ac01ca78c307a542d5948b599ed601859e86f53b12217a50d02392d70"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_LA_Amite_2018_LAS_2019",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_LA_Amite_2018_LAS_2019/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "82a40c64e6f2ea06f0260eca69338f3f6694f99faf5c5a99707ba2eabadda215",
+      "nodesSha256": "3ac64aaa7391e4e18021454e13ea3eee3596839e56e46172ae6f1b4b9f154de1"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "lsu"
+  ],
+  "sha256": "dd056f5901846d262406af9e1664d1cab3908f043512106ea05279faefaf2aad",
+  "vegetationRegions": [
+    "lsu"
+  ],
+  "worldReplacements": [
+    "tiger-stadium",
+    "memorial-tower"
+  ]
+}
