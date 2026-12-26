@@ -149,7 +149,7 @@ export async function activateCatalog(folder){
     }
     // Older signed bundles omitted the standalone directory. Rebuild them
     // before merging instead of discovering a missing verification file live.
-    if(lots.length&&!existsSync(join(folder,'site/ui/lots.json'))){
+    if(lots?.length&&!existsSync(join(folder,'site/ui/lots.json'))){
       console.log('Restaging catalog with the standalone directory.')
       requeue({restage:true})
       return
