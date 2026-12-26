@@ -127,14 +127,34 @@ test('a lot between the viewport probes is still found',()=>{
 });
 
 test('small surveys leave overview ground to the host until street scale',()=>{
-  for(const id of ['chicago-lakefront','seattle-sports']){
-    const r=cities.find(city=>city.id===id);
-    assert.ok(r,id);
+  // Keep testing the original 2 km ground transition even when the
+  // catalog has absorbed both example regions into larger surveys.
+  const checkSmall=r=>{
     assert.equal(groundMix(13,r),0);
     assert.equal(groundMix(15,r),.5);
     assert.ok(solidAt(15,r)>1);
     assert.equal(groundMix(16,r),1);
     assert.ok(solidAt(16,r)<1);
+  };
+  checkSmall({bounds:[-1024,-1024,1024,1024],coverage:{width:8,height:8}});
+  for(const [id,city,landmark] of [
+    ['chicago-lakefront','chicago','soldier-field'],
+    ['seattle-sports','seattle','lumen-field']
+  ]){
+    const original=cities.find(r=>r.id===id);
+    const municipal=cities.find(r=>r.id===city);
+    assert.ok(original||municipal,id);
+    assert.ok(!(original&&municipal),'duplicate survey for '+landmark);
+    assert.ok((original||municipal).places.some(p=>p.id===landmark),landmark);
+    if(original)checkSmall(original);
+    else{
+      // Building-only surveys rely on host streets at all zooms.
+      assert.equal(municipal.surveyContext,true);
+      for(const zoom of [13,15,16]){
+        assert.equal(groundMix(zoom,municipal),0);
+        assert.equal(solidAt(zoom,municipal),Infinity);
+      }
+    }
   }
   assert.equal(groundMix(13,somerset()),1);
   assert.equal(groundMix(13,cities.find(city=>city.id==='boston')),1);
