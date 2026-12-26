@@ -1,4 +1,4 @@
-"""Fetch USA Structures as gzip GeoJSON Lines within a Census place.
+"""Fetch USA Structures as gzip GeoJSON Lines within a Census place or subdivision.
 
 Select the complete set of ArcGIS object IDs first. Page those exact IDs
 in sorted order and verify every page. No addresses or population data.
@@ -28,13 +28,16 @@ LAYER = (
 PLACES = (
     "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
 )
+SUBDIVISIONS = PLACES.rsplit("/", 1)[0] + "/1"
+DESIGNATED = PLACES.rsplit("/", 1)[0] + "/5"
+GEOID_LENGTH = {PLACES: 7, DESIGNATED: 7, SUBDIVISIONS: 10}
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 SOURCE = "usa-structures"
 
 
 def register(city):
     cfg = config_for(city)
-    if cfg["sources"][0]["name"] != "USA Structures" or cfg["sources"][1]["url"] != PLACES:
+    if cfg["sources"][0]["name"] != "USA Structures" or cfg["sources"][1]["url"] not in GEOID_LENGTH:
         raise ValueError("Expected a USA Structures survey with a TIGERweb boundary")
     return cfg
 
@@ -134,6 +137,32 @@ def extract(city, output, bbox=None, batch=2000):
         return request_rows(city, cfg, output, bbox, batch, Path(temp) / "extract.gz")
 
 
+def boundary(source, log):
+    """A Census-designated place is not necessarily an incorporated city."""
+    endpoint = source["url"]
+    geoid = source["geoid"]
+    if (
+        endpoint not in GEOID_LENGTH
+        or len(geoid) != GEOID_LENGTH[endpoint]
+        or not geoid.isascii()
+        or not geoid.isdecimal()
+    ):
+        raise ValueError("Invalid TIGERweb layer or GEOID")
+    (place,) = fetch(
+        endpoint + "/query",
+        log,
+        f="geojson",
+        where=f"GEOID='{geoid}'",
+        outFields="GEOID,NAME",
+        returnGeometry="true",
+        outSR=4326,
+        geometryPrecision=7,
+    )["features"]
+    if place["properties"]["GEOID"] != geoid:
+        raise ValueError("Wrong Census area")
+    return place
+
+
 def request_rows(city, cfg, output, bbox, batch, partial):
     full = bbox is None
     audit = {"city": city, "source": SOURCE, "license": LICENSE, "requests": []}
@@ -153,21 +182,9 @@ def request_rows(city, cfg, output, bbox, batch, partial):
     batch = min(batch, layer["maxRecordCount"])
     if batch < 1:
         raise ValueError("Batch size must be positive")
-    geoid = cfg["sources"][1]["geoid"]
-    if not (len(geoid) == 7 and geoid.isdecimal()):
-        raise ValueError("Invalid GEOID")
-    (place,) = fetch(
-        PLACES + "/query",
-        log,
-        f="geojson",
-        where=f"GEOID='{geoid}'",
-        outFields="GEOID,NAME",
-        returnGeometry="true",
-        outSR=4326,
-        geometryPrecision=7,
-    )["features"]
-    if place["properties"]["GEOID"] != geoid:
-        raise ValueError("Wrong municipality")
+    place = boundary(cfg["sources"][1], log)
+    if full and log[-1]["response_sha256"] != cfg["sources"][1]["sha256"]:
+        raise ValueError("Census boundary differs from reviewed snapshot")
     inside = municipal_area(place["geometry"])
     bbox = bbox or extent(place["geometry"])
     if not (-180 <= bbox[0] < bbox[2] <= 180 and -90 <= bbox[1] < bbox[3] <= 90):
