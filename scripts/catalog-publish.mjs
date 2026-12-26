@@ -10,6 +10,7 @@ import {setTimeout as sleep} from 'node:timers/promises'
 import {prepareLedger,previousHead,recordLive} from './authorship.mjs'
 import {checkCatalog,signCatalog,workerVersion} from './promote.mjs'
 import {confirmMember,mergeMembers} from './release-batch.mjs'
+import {phase} from './release-progress.mjs'
 import {verifyChain,canStageSite,checkPull,pushMain,requeue,waitForProduction} from './release-queue.mjs'
 import {pushReview} from './model-pr.mjs'
 import {liveRelease} from './release-check.mjs'
@@ -29,6 +30,7 @@ export async function stageCatalog(folder,{shared,names,review,images,models,lot
   await mkdir(folder,{recursive:true})
   const pr=pull(),base=git('rev-parse','origin/main'),head=process.env.HEAD
   checkPull(pr,head)
+  await phase('site')
   const parent=mergeMembers(base,members)
   git('add','--',...shared)
   const commit=git('commit-tree',git('write-tree'),'-p',parent,'-p',head,'-m','Merge pull request #'+pr.number,'-m','Add '+names)
@@ -84,8 +86,10 @@ async function stageVersion(folder,{pr,base,head,tree,commit,review,images,model
   if(state==='behind')previous=await waitForProduction(base,previousHead)
   const workflow=members.length?JSON.parse(run('gh','api','repos/'+repo+'/actions/workflows/release.yml')).id:undefined
   const credits=members.map(m=>({commit:m.commit,pr:confirmMember(m,workflow,process.env.GITHUB_SHA)}))
+  await phase('authors')
   const ledger=await prepareLedger(previous,{pr,bearer,revision:commit,members:credits})
   await writeFile('.cache/site/authorship-deployment.txt',ledger.release.id)
+  await phase('stage')
   const output=resolve('.cache/worker-version.jsonl')
   await writeFile(output,'')
   const env={...process.env,WRANGLER_OUTPUT_FILE_PATH:output}
@@ -165,6 +169,7 @@ export async function activateCatalog(folder){
       git('fetch','--quiet','origin','+refs/pull/'+member.number+'/head:refs/pull/'+member.number)
       if(git('rev-parse','refs/pull/'+member.number)!==member.head)throw Error('Combined PR changed during promotion')
     }
+    await phase('merge')
     git('bundle','unbundle',resolve(folder,'catalog.bundle'))
     verifyChain(base,head,commit,members)
     if(plan.tree){
@@ -182,7 +187,9 @@ export async function activateCatalog(folder){
   }
   if(live.id!==id){
     if(live.id!==parent)throw Error('The production ledger moved after staging')
+    await phase('activate')
     await workerVersion(version,true)
+    await phase('live')
     await recordLive({release:{id,tiles},bearer:bearer(id),lots},folder+'/site')
   }
   await verifyCatalog(plan,folder+'/site')

@@ -30,3 +30,11 @@ The publish job summary measures from the GitHub checkbox edit. It includes runn
 If the staged parent or deployment changed, expect a new plan. A changed PR requires fresh approval. If a release failed after merging, inspect the publish log and the live revision at `/api/authorship/head` before rerunning failed jobs. Never force a replacement of main.
 
 For a bulk release dispatched with a reviewed archive, an automatic retry carries the original `bulk_review` digest for that PR and commit. A new build checks the archive again. A checkbox edit cannot supply or change the digest.
+
+## Timed PR checks
+
+Open **Checks** on the PR and look for the numbered **Release /** rows. Each row links to its Actions attempt. The timer starts when the phase is requested. GitHub displays elapsed time while it runs. The completed check includes the duration in its title.
+
+For a model, follow validation, the model build, verification, tile preparation, site generation, attribution verification, staging and readiness. A release adds the wait for a slot, merge, activation and live verification. Code PRs only show applicable phases. Setup and artifact transfer are included. A prepared checkbox reports the initial queue and startup time once the protected runner starts. A refreshed build that reuses an artifact keeps the original build result.
+
+The required **Release queue** gate still applies only to the verified merge commit. The numbered checks are informational. A neutral result can mean a newer revision displaced a preparation. Confirm the current **Ready to ship** comment before clicking. See the linked run for failures, retries or work shared with another approved PR.
