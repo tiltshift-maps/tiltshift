@@ -1,0 +1,78 @@
+{
+  "id": "ho-chi-minh-city",
+  "name": "Ho Chi Minh City",
+  "origin": [
+    106.703,
+    10.79
+  ],
+  "home": {
+    "center": [
+      106.69071836,
+      10.78840216
+    ],
+    "zoom": 17.25,
+    "bearing": -110,
+    "pitch": 59,
+    "altitude": 17
+  },
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, 317",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/317_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 317 (CC BY 4.0). Filtered and adapted building outlines for 3D display. https://sites.research.google/gr/open-buildings/",
+      "sha256": "8cda49f8a61e1926aaaf30cc55ef46afbcad24e0def870d867621ba59175a5c7"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2023",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2023 (CC BY 4.0). Adapted height predictions and estimated high-rise contours for 3D display. Contains modified Copernicus Sentinel data 2023.",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/31_EPSG_32648_2023_06_30.json",
+      "sha256": "78b702753c535da825b71be7245a600cbca9c347849ecb60ef17af50226886fa"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2022",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2022 (CC BY 4.0). Used to check high-rise estimates against a second year. Contains modified Copernicus Sentinel data 2022.",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/31_EPSG_32648_2022_06_30.json",
+      "sha256": "a1b295e60159f514b1b4e8b658bab258faec3b5f5885fd0a50e6c9c878a99e01"
+    }
+  ],
+  "lots": [
+    "Ho Chi Minh City"
+  ],
+  "regions": [],
+  "openBuildings": {
+    "bounds": [
+      106.535,
+      10.62,
+      106.875,
+      10.96
+    ],
+    "token": "317",
+    "epsg": 32648,
+    "towerBounds": [
+      684000,
+      1190000,
+      690000,
+      1196000
+    ]
+  },
+  "sha256": "600eaf0c4e014dd70348c8db40a1c4c6ccd62f0953303fafa2421ba37afc3c59",
+  "windowsSha256": "5f013ba35769e898a3f05c0879a651582d2286de5bd47903ccfe40274529795a",
+  "towerWindowsSha256": "f45dd04604f274c33c1d1a8f10da4e591759ef9caa175d10b9592a93274cbc2b",
+  "baseSha256": "0007ffb8a3e79a8f7e5a611e135242cf704fa7f8d7ca4addf190965a95a268c0",
+  "worldReplacements": [
+    "bitexco-financial-tower",
+    "landmark-81",
+    "opera-house",
+    "binh-tay-market",
+    "tan-dinh-church",
+    "museum"
+  ]
+}
