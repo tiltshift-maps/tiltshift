@@ -1,0 +1,92 @@
+{
+  "id": "pasadena",
+  "name": "Pasadena",
+  "origin": [
+    -118.131923,
+    34.184405
+  ],
+  "home": {
+    "center": [
+      -118.12553125,
+      34.13916385
+    ],
+    "zoom": 17.65,
+    "bearing": 18,
+    "pitch": 59,
+    "altitude": 6.5
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "edd15bb0df0e4c999fe6542be65940fc2124db845952edcad6233af9fa5fce4a"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0656000",
+      "sha256": "2341974f47b712dd5e503187ce953991d3503215977b535d25fa77c78afd6583"
+    },
+    {
+      "name": "USGS 3DEP CA_LosAngeles_1_B23",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_LosAngeles_1_B23/ept.json",
+      "depth": 10,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -118.1434394,
+          34.1243417,
+          -118.1076231,
+          34.153986
+        ],
+        [
+          -118.1439701,
+          34.122042,
+          -118.1081549,
+          34.1516862
+        ],
+        [
+          -118.1855958,
+          34.1464961,
+          -118.1497702,
+          34.1761404
+        ]
+      ],
+      "sha256": "191c6f88cb080fae59863aeca00f9da6805e8547ba76c5e43eb8833d0ffc7bbb",
+      "nodesSha256": "5c4fc166415ad5be453d8b41b4349107ed52b9a1c56f8aab0ebc642915f70be2"
+    },
+    {
+      "name": "USGS 3DEP CA_LosAngeles_1_B23",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_LosAngeles_1_B23/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "191c6f88cb080fae59863aeca00f9da6805e8547ba76c5e43eb8833d0ffc7bbb",
+      "nodesSha256": "2d16ff9272c1dfb42307d0db94e47b2b9c5e23f90cd8ad67716117f3662fcb91"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "caltech",
+    "rose-bowl"
+  ],
+  "sha256": "956a41626577458ea0c6973e097750542773ba0d19ec8b353f9ab7a389946919",
+  "vegetationRegions": [
+    "caltech",
+    "rose-bowl"
+  ],
+  "worldReplacements": [
+    "beckman-auditorium",
+    "caltech-hall",
+    "rose-bowl-stadium"
+  ]
+}
