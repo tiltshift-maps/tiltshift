@@ -11,6 +11,12 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 if (!slug.test(name || '') || !out) throw Error('Pass SURVEY and a fresh asset directory')
 const json = async path => JSON.parse(await readFile(path, 'utf8'))
 const config = await json(new URL('./'+name+'.json', import.meta.url))
+const selected = config.regionLandmarks ?? {}
+for (const [id, ids] of Object.entries(selected)) {
+  if (!config.regions.includes(id) || !Array.isArray(ids) || !ids.length ||
+      ids.some(m=>!slug.test(m)) || new Set(ids).size!==ids.length)
+    throw Error('Invalid landmark selection for '+id)
+}
 const trees = new Set(config.vegetationRegions ?? [])
 if (trees.size !== (config.vegetationRegions ?? []).length || [...trees].some(id=>!config.regions.includes(id)))
   throw Error('Vegetation must use distinct source regions')
@@ -60,7 +66,11 @@ async function stage({id,tiles,lot}) {
   const city = JSON.parse(await save('city.json'))
   if (city.id!==id || (lot && (city.landmarks.length!==1 || city.landmarks[0].id!==lot.place.id)))
     throw Error('Model directory mismatch '+id)
-  const models = new Set(city.landmarks.flatMap(m=>[m.file,m.overview].filter(Boolean)))
+  const wanted = selected[id]
+  const entries = wanted ? city.landmarks.filter(m=>wanted.includes(m.id)) : city.landmarks
+  if (wanted && (entries.length!==wanted.length || new Set(entries.map(m=>m.id)).size!==wanted.length))
+    throw Error('Missing or repeated source landmark in '+id)
+  const models = new Set(entries.flatMap(m=>[m.file,m.overview].filter(Boolean)))
   for (const model of models) await save(model)
   if (!lot && trees.has(id)) {
     await save('source.json')
@@ -78,5 +88,6 @@ const cities = catalog.cities.filter(c=>config.regions.includes(c.id))
 if (cities.length!==config.regions.length) throw Error('Unknown source region')
 const index = {survey:name, release:found.pin.id, root:found.base+found.pin.id+'/', cities, lots,
   files:Object.fromEntries(Object.keys(files).sort().map(k=>[k,files[k]]))}
+if (Object.keys(selected).length) index.regionLandmarks = selected
 await writeFile(join(out,'assets.json'),JSON.stringify(index))
 console.log(name, lots.length, 'standalone models,', cities.length, 'regional packs')

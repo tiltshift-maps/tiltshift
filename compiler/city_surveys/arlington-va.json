@@ -1,0 +1,60 @@
+{
+  "id": "arlington-va",
+  "name": "Arlington",
+  "origin": [
+    -77.03,
+    38.89
+  ],
+  "home": {
+    "center": [
+      -77.05594,
+      38.87105
+    ],
+    "zoom": 16.36,
+    "pitch": 48,
+    "bearing": 171,
+    "altitude": 9
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "a6339d16d6bed3cf4b9e65e0e30a00b2fd0f46076208d849bfbba769037ec1b8"
+    },
+    {
+      "name": "TIGERweb census designated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/5",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "5103000",
+      "sha256": "0aa5a4e321ec687ccc093ffc357aa7f5b111654d9e4c3e26a7cda5e658e7f886"
+    },
+    {
+      "name": "USGS 3DEP VA_NorthernVA_1_B22",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/VA_NorthernVA_1_B22/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "32af1b3100a088a2966552a9e780c4f333e512008adf9200b8723d3a789a833d",
+      "nodesSha256": "201a82fb4bd02e5e8fe083e5469ab48da8207233dd627b76a75e97cd0604f7c6"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "washington-dc"
+  ],
+  "sha256": "8e66b1116166fa09215eea684cbf90d5ec41af47352446e81a1d68e04d2aa98c",
+  "worldReplacements": [
+    "pentagon"
+  ],
+  "regionLandmarks": {
+    "washington-dc": [
+      "pentagon"
+    ]
+  }
+}
