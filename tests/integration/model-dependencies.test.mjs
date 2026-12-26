@@ -35,7 +35,7 @@ test('reuse a city render across publisher changes and unrelated registry edits 
     return execFileSync(process.execPath,['--input-type=module','-e',source,base,tip,head],{cwd,encoding:'utf8'}).trim()==='true'
   }
   assert.equal(rebuild({[registry]:{local:['nyc',{}],new:['saigon',{}]},'docs/lot-surveys.md':'added'}),false)
-  assert.equal(rebuild({'scripts/release-queue.mjs':1,'scripts/authorship.mjs':2,'scripts/build-fork-model.sh':3,'tests/authorship.test.mjs':4}),false)
+  assert.equal(rebuild({'scripts/release-queue.mjs':1,'scripts/authorship.mjs':2,'scripts/build-fork-model.sh':3,'tests/authorship.test.mjs':4,'.github/workflows/release-refresh.yml':5}),false)
   assert.ok(rebuild({[registry]:{local:['nyc',{terms:'changed'}]}}))
   assert.ok(rebuild({[registry]:{local:['nyc',{}],another:['nyc',{}]}}))
   assert.ok(rebuild({[registry]:{}}))
