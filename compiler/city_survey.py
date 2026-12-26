@@ -187,6 +187,22 @@ def replacements(model, path, lot):
     return masks
 
 
+def regional_landmarks(config, folder, models):
+    """Borrow named landmarks at a boundary without consuming their whole city."""
+    selection = config.get("regionLandmarks", {})
+    if not set(selection) <= set(config["regions"]):
+        raise ValueError("Unknown landmark source region")
+    if folder not in selection:
+        return models
+    requested = selection[folder]
+    if not isinstance(requested, list) or not requested or len(set(requested)) != len(requested):
+        raise ValueError("Invalid landmark selection for " + folder)
+    found = [m for m in models if m["id"] in requested]
+    if sorted(m["id"] for m in found) != sorted(requested):
+        raise ValueError("Missing or repeated source landmark in " + folder)
+    return found
+
+
 def regions(city, assets):
     """Move source site coordinates into a common frame. Mesh vertices stay model-local."""
     index = json.loads((assets / "assets.json").read_text())
@@ -199,6 +215,8 @@ def regions(city, assets):
         raise ValueError("Mismatched standalone sites")
     if sorted(c["id"] for c in index["cities"]) != sorted(city.config["regions"]):
         raise ValueError("Mismatched source regions")
+    if index.get("regionLandmarks", {}) != city.config.get("regionLandmarks", {}):
+        raise ValueError("Mismatched source landmark selection")
     folders = [c["id"] for c in index["cities"]] + list(lots)
     seen = set()
     for folder in folders:
@@ -222,7 +240,7 @@ def regions(city, assets):
         def move(pt):
             return [round(pt[0] + dx, 3), round(pt[1] + dy, 3), *pt[2:]]
 
-        for model in data["landmarks"]:
+        for model in regional_landmarks(city.config, folder, data["landmarks"]):
             if model["id"] in seen:
                 raise ValueError("Repeated landmark id " + model["id"])
             seen.add(model["id"])
