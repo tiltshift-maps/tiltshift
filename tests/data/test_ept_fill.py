@@ -112,3 +112,45 @@ class Heights(unittest.TestCase):
             ept.refine("needham", self.src, self.dst)
         with self.assertRaisesRegex(ValueError, "separate"):
             ept.refine("needham", self.src, self.src)
+
+    def test_noaa_native_metres(self):
+        lon, lat = -80.27867694, 25.72114815
+        with gzip.open(self.src, "wt") as out:
+            poly = sh.box(lon - 0.0001, lat - 0.0001, lon + 0.0001, lat + 0.0001)
+            row = dict(type="Feature", properties=dict(id="missing", height=0), geometry=sh.geometry.mapping(poly))
+            print(json.dumps(row), file=out)
+        spec = dict(url=ept.NOAA + "/10338/ept.json", depth=1, windows=[[-81, 25, -80, 26]])
+        srs = dict(authority="EPSG", horizontal="6346", vertical="5703")
+        meta = dict(srs=srs, bounds=[572300, 2844950, -50, 572812, 2845462, 462], dataType="laszip")
+
+        def request(url):
+            if url.endswith("ept.json"):
+                return json.dumps(meta).encode()
+            return b'{"0-0-0-0":1}'
+
+        with patch.object(ept, "request", side_effect=request):
+            survey = ept.Survey(spec, lat, self.src.parent)
+            self.assertEqual(survey.scale, 1)
+            self.assertEqual(survey.margin, 130)
+            np.testing.assert_allclose(survey.project(lon, lat), [59.103, 51.035], atol=0.01)
+            records = ept.groups(survey, self.src)
+            ((_, bounds, _),) = next(iter(records.values()))
+            # UTM grid north and geographic north differ. Project all four corners.
+            for x, y in sh.get_coordinates(poly):
+                a, b = survey.transformer.transform(x, y)
+                self.assertTrue(bounds[0] <= a <= bounds[2] and bounds[1] <= b <= bounds[3])
+            points = np.array([(x, y, z, kind) for x in range(52, 66) for y in range(43, 58)
+                               for z, kind in ((2, 2), (14, 6))])
+            with patch.object(ept, "read_cloud", return_value=points):
+                self.assertEqual(ept.fill(survey, records, 1), {"missing": 12})
+
+    def test_noaa_sources_and_units(self):
+        for path in ("/../ept.json", "/10338/ept.json?x", "/abc/ept.json", "/1/2/ept.json"):
+            with self.assertRaises(ValueError), patch.object(ept, "request", side_effect=AssertionError):
+                ept.Survey(dict(url=ept.NOAA + path, depth=8), 35, self.src.parent)
+        for index, (xy, z) in enumerate([(3857, 5703), (6346, 6360), (4326, 5703), (2263, 5703)]):
+            spec = dict(url=f"{ept.NOAA}/{index}/ept.json", depth=9)
+            meta = dict(srs=dict(authority="EPSG", horizontal=xy, vertical=z), dataType="laszip")
+            with patch.object(ept, "request", return_value=json.dumps(meta).encode()):
+                with self.assertRaisesRegex(ValueError, "CRS"):
+                    ept.Survey(spec, 35, self.src.parent)
