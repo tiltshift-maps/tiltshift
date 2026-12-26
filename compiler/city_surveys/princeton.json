@@ -1,0 +1,155 @@
+{
+  "id": "princeton",
+  "name": "Princeton",
+  "origin": [
+    -74.669831,
+    40.34796
+  ],
+  "home": {
+    "center": [
+      -74.65933065,
+      40.34873304
+    ],
+    "zoom": 17.65,
+    "bearing": 138,
+    "pitch": 57,
+    "altitude": 11
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "e0547d6cb8a31960a8ee70971fcfa532436f4321b2974e2af9a5296b0f8a1cf7"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "3460900",
+      "sha256": "12d7d4ab6169bbcc681dacb6d39235034d6aaea2c9e80cb45545e030f25984b5"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_DE_DelawareValley_HD_2015_LAS_2017",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_DE_DelawareValley_HD_2015_LAS_2017/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "337ac530dafee090ca40eae745df8cf3f0db7fd5628d4d720a8cba715432840e",
+      "nodesSha256": "a91961a887151066211f0ee43c708e79eea8fa2112a4725063e5efa445a89018"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "princeton"
+  ],
+  "sha256": "2c71a2126620f680d370cbc844c88ba29e6964c3084911c1f4a28e78ad0e3997",
+  "vegetationRegions": [
+    "princeton"
+  ],
+  "packId": "princeton-city",
+  "worldReplacements": [
+    "nassau-hall",
+    "princeton-university-chapel"
+  ],
+  "retainedWings": {
+    "86126041": "princeton-university-chapel"
+  },
+  "wingSections": {
+    "86126041": [
+      {
+        "name": "corner",
+        "ring": [
+          [
+            -74.65558784,
+            40.34839438
+          ],
+          [
+            -74.65574679,
+            40.34869422
+          ],
+          [
+            -74.6561293,
+            40.34857645
+          ],
+          [
+            -74.65597034,
+            40.3482766
+          ]
+        ],
+        "height": 16.8
+      },
+      {
+        "name": "west",
+        "ring": [
+          [
+            -74.65678392,
+            40.34813266
+          ],
+          [
+            -74.65691197,
+            40.3483742
+          ],
+          [
+            -74.65725076,
+            40.34826988
+          ],
+          [
+            -74.65712271,
+            40.34802834
+          ]
+        ],
+        "height": 14.7
+      },
+      {
+        "name": "east",
+        "ring": [
+          [
+            -74.65569215,
+            40.34871105
+          ],
+          [
+            -74.65599682,
+            40.34928574
+          ],
+          [
+            -74.65649954,
+            40.34913095
+          ],
+          [
+            -74.65619487,
+            40.34855625
+          ]
+        ],
+        "height": 10.6
+      },
+      {
+        "name": "south",
+        "ring": [
+          [
+            -74.655988,
+            40.34830992
+          ],
+          [
+            -74.65613813,
+            40.3485931
+          ],
+          [
+            -74.65691406,
+            40.34835418
+          ],
+          [
+            -74.65676394,
+            40.34807099
+          ]
+        ],
+        "height": 11.7
+      }
+    ]
+  }
+}
