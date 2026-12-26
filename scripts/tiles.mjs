@@ -46,9 +46,10 @@ async function nativeInventory(){
   const options={encoding:'utf8',maxBuffer:64*1024*1024}
   if(!existsSync(binary)){
     await mkdir(cache,{recursive:true,mode:0o700})
-    const temp=binary+'.'+process.pid
+    const start=performance.now(),temp=binary+'.'+process.pid
     await execute('rustc',['--edition=2021','-C','opt-level=2',source,'-o',temp],options)
     await rename(temp,binary)
+    if(process.env.GITHUB_ACTIONS)console.log('Compiled tile scanner in '+Math.round(performance.now()-start)+' ms')
   }
   const {stdout}=await execute(binary,[root],options)
   const fields=stdout.split('\0')
