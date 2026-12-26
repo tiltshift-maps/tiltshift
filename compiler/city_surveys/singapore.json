@@ -1,0 +1,98 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "origin": [
+    103.85,
+    1.34
+  ],
+  "home": {
+    "center": [
+      103.8505,
+      1.2852
+    ],
+    "zoom": 16.4,
+    "bearing": -30,
+    "pitch": 56,
+    "altitude": 0
+  },
+  "sources": [
+    {
+      "name": "Google Research, Open Buildings v3, 31d",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/31d_buildings.csv.gz",
+      "credit": "Google Research, Open Buildings v3, tile 31d (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/",
+      "sha256": "4bd5f70ef9e1b00ee26a8462c48e21e10b55da68250f4ad7385ddf60aa1d2a7f"
+    },
+    {
+      "name": "Google Research Open Buildings Temporal 2023",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings Temporal 2023. CC BY 4.0. Adapted height predictions for 3D display. Contains modified Copernicus Sentinel data 2023.",
+      "manifest": "https://storage.googleapis.com/open-buildings-temporal-data/v1/manifests/31_EPSG_32648_2023_06_30.json",
+      "sha256": "78b702753c535da825b71be7245a600cbca9c347849ecb60ef17af50226886fa"
+    },
+    {
+      "name": "URA Master Plan 2019 Subzone Boundary (No Sea)",
+      "url": "https://data.gov.sg/datasets/d_8594ae9ff96d0c708bc2af633048edfb/view",
+      "terms": "Singapore Open Data Licence",
+      "termsUrl": "https://data.gov.sg/open-data-licence",
+      "credit": "Contains information from URA Master Plan 2019 Subzone Boundary (No Sea), accessed 26 December 2026 from data.gov.sg. Singapore Open Data Licence v1.0.",
+      "sha256": "77e30aa02b1784b649d9b6f23e3b2ebb825af787de554f3a3fb76bbee3013c42"
+    },
+    {
+      "name": "URA Master Plan 2025 Land Use Layer",
+      "dataset": "d_a8c3546b26712e35021f3a681d0353ae",
+      "url": "https://data.gov.sg/datasets/d_a8c3546b26712e35021f3a681d0353ae/view",
+      "terms": "Singapore Open Data Licence",
+      "termsUrl": "https://data.gov.sg/open-data-licence",
+      "credit": "Contains information from URA Master Plan 2025 Land Use Layer, accessed 26 December 2026 from data.gov.sg. Singapore Open Data Licence v1.0. Used to orient and constrain illustrative tower models. The site polygons describe zoning.",
+      "sha256": "69477dedbb67fc557dcb2f8da55486d32cb9938cde8a386c2d5e281e9c02d13c"
+    },
+    {
+      "name": "BCA Green Mark Buildings (GEOJSON)",
+      "dataset": "d_da116ef216e3fb501846e1c9faf7e683",
+      "url": "https://data.gov.sg/datasets/d_da116ef216e3fb501846e1c9faf7e683/view",
+      "terms": "Singapore Open Data Licence",
+      "termsUrl": "https://data.gov.sg/open-data-licence",
+      "credit": "Contains information from BCA Green Mark Buildings (GEOJSON), accessed 26 December 2026 from data.gov.sg. Singapore Open Data Licence v1.0. Building reference points adapted for approximate placement.",
+      "sha256": "51cc6fcdc6e613fd583eba6d08d308ba7f2c76a961d502ac95ff416807c38586"
+    },
+    {
+      "name": "BCA Listing of Building Energy Performance Data for Commercial Buildings",
+      "dataset": "d_16e7a5921aef24f610f808b16d1480ce",
+      "url": "https://data.gov.sg/datasets/d_16e7a5921aef24f610f808b16d1480ce/view",
+      "terms": "Singapore Open Data Licence",
+      "termsUrl": "https://data.gov.sg/open-data-licence",
+      "credit": "Contains information from BCA Listing of Building Energy Performance Data for Commercial Buildings, accessed 26 December 2026 from data.gov.sg. Singapore Open Data Licence v1.0. Gross floor areas adapted to estimate typical floor plates.",
+      "sha256": "7bbebdbc5eb70f7198f42302cee5530d5f28a5ca54b6d4fa95c7667f8f167f5d"
+    },
+    {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Selected Wikidata statements on floor counts, height and location (CC0). Tower outlines are illustrative estimates. Additional facts from the building owners and project teams are documented in the survey review table."
+    }
+  ],
+  "lots": [
+    "Singapore"
+  ],
+  "regions": [],
+  "windowsSha256": "9da24b47e2c6210c6cd332372769f8291bcf3af503993ab1102e3fd6c94839ce",
+  "baseSha256": "6f0d40562501a78db6418e97734aa49f5391fd74a78b78fe34a3721f9e26dc32",
+  "towerReviewSha256": "2273d84070ff0b5f47bfb3141641ba976f27bb89f3f7ea88beb9289a005c8b0d",
+  "sha256": "5a1c58bc4378c9fd38144434338e708647e602d2ed307c8206124d8fe830e37e",
+  "openBuildings": {
+    "epsg": 32648,
+    "bounds": [
+      103.6,
+      1.15,
+      104.11,
+      1.5
+    ],
+    "token": "31d",
+    "boundary": "ura"
+  }
+}
