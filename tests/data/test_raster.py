@@ -2,10 +2,13 @@
 
 from collections import Counter
 from io import BytesIO
+import gzip
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 from pyproj import Transformer
@@ -42,6 +45,36 @@ class RasterTest(unittest.TestCase):
         self.assertIsNone(raster.estimate(roof, 0.80, grid))
         self.assertEqual(raster.estimate(roof, 0.90, grid), 8.0)
         self.assertIsNone(raster.estimate(sh.box(8, 8, 10, 10), 0.9, grid))
+
+    def test_presence_threshold_by_region(self):
+        roof = sh.box(0, 0, 4, 4)
+        presence = np.array([[0.37, 0.36], [0.35, 0.33]], dtype=np.float32)
+        grid = (np.array([[6.0, 9.0], [9.0, 5.0]]), presence, 0, 4, [])
+        self.assertEqual(raster.estimate(roof, 0.8, grid), 9.0)
+        self.assertIsNone(raster.estimate(roof, 0.8, grid, minimum_presence=0.37))
+        self.assertEqual(raster.estimate(roof, 0.9, grid, minimum_presence=0.37), 6.0)
+
+    def test_region_setting_reaches_full_extract(self):
+        def prepare(args, cfg, forward, audit):
+            def read(i, j, bounds):
+                return np.array([[6, 9], [9, 6]]), np.array([[0.38, 0.36], [0.35, 0.3]]), 0, 4, []
+
+            return {(0, 0): [(sh.box(0, 0, 4, 4), "r", 0.9, "test")]}, read
+
+        with TemporaryDirectory() as tmp, patch.object(raster, "__file__", str(Path(tmp) / "raster.py")):
+            path = Path(tmp) / "survey.json"
+            args = SimpleNamespace(output=Path(tmp) / "survey.gz", bbox=None, jobs=1)
+
+            def run(value):
+                path.write_text(json.dumps({"id": "survey", "openBuildings": {"minimumPresence": value}}))
+                raster.extract(args, "survey", 3857, (0, 0, 1, 1), prepare)
+
+            for bad in (-1, 1.1, None, True, "0.37"):
+                with self.assertRaisesRegex(ValueError, "threshold"):
+                    run(bad)
+            run(0.37)
+            with gzip.open(args.output) as f:
+                self.assertEqual(json.loads(f.readline())["properties"]["height"], 6)
 
     def test_real_geotiff_window_and_pin(self):
         with TemporaryDirectory() as tmp:

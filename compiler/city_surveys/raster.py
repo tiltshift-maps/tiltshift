@@ -16,6 +16,9 @@ from pyproj import Transformer
 import rasterio
 import shapely as sh
 
+# Sirko et al., arXiv:2310.11622, Table 11. South/Southeast Asia is the default.
+DEFAULT_PRESENCE = 0.34
+
 
 def file_hash(path):
     with path.open("rb") as src:
@@ -101,7 +104,7 @@ def read_grid(url, crs, bounds, bands, resolution):
         return data, dict(url=url, bounds=bounds, bands=bands, sha256=digest)
 
 
-def estimate(g, score, grid):
+def estimate(g, score, grid, minimum_presence=DEFAULT_PRESENCE):
     """Median height at interior pixel centres. Courtyards and nodata are excluded."""
     values, presence, x0, y1, _ = grid
     left, bottom, right, top = g.bounds
@@ -121,9 +124,8 @@ def estimate(g, score, grid):
     valid = (z >= 2.5) & (z <= 510)
     if presence is not None:
         p = presence[rows[j], cols[i]]
-        # Sirko et al., arXiv:2310.11622, Table 11, South/Southeast Asia.
         # Confidence is uncalibrated. Demand more corroboration for weaker outlines.
-        valid &= p >= 0.34
+        valid &= p >= minimum_presence
         if score < 0.85 and np.count_nonzero(valid) < 0.5 * len(z):
             return None
     z = z[valid]
@@ -144,7 +146,7 @@ def encode(g, inverse, key, height, score, source):
     ).encode()
 
 
-def emit(output, inverse, groups, raster, jobs, audit, height_step):
+def emit(output, inverse, groups, raster, jobs, audit, height_step, minimum_presence=DEFAULT_PRESENCE):
     counts = audit["counts"]
     written = set()
 
@@ -169,7 +171,7 @@ def emit(output, inverse, groups, raster, jobs, audit, height_step):
             grid = tasks.pop(k).result()
             audit["height_windows"].extend(grid[-1])
             for g, key, score, source in groups.pop(k):
-                h = estimate(g, score, grid)
+                h = estimate(g, score, grid, minimum_presence)
                 if h is None:
                     counts["no_reliable_height"] += 1
                     continue
@@ -188,6 +190,9 @@ def extract(args, city, crs, extent, prepare, height_step=None):
     cfg = json.loads(Path(__file__).with_name(city + ".json").read_bytes())
     if cfg["id"] != city:
         raise ValueError("Wrong city config")
+    minimum_presence = cfg.get("openBuildings", {}).get("minimumPresence", DEFAULT_PRESENCE)
+    if type(minimum_presence) not in (int, float) or not 0 <= minimum_presence <= 1:
+        raise ValueError("Expected a building presence threshold between 0 and 1")
     dest = args.output
     receipt = dest.with_suffix(".audit.json")
     if dest.suffix != ".gz" or dest.exists() or receipt.exists():
@@ -207,7 +212,7 @@ def extract(args, city, crs, extent, prepare, height_step=None):
         with path.open("wb") as raw, gzip.GzipFile(
             filename="", mode="wb", fileobj=raw, compresslevel=6, mtime=0
         ) as output:
-            emit(output, inverse, groups, raster, args.jobs, audit, height_step)
+            emit(output, inverse, groups, raster, args.jobs, audit, height_step, minimum_presence)
         windows = json.dumps(audit["height_windows"], sort_keys=True, separators=(",", ":")).encode()
         audit["windows_sha256"] = sha256(windows).hexdigest()
         audit["output_sha256"] = file_hash(path)
