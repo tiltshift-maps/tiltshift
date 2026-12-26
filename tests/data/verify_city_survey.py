@@ -55,6 +55,13 @@ def audit(survey, path, output, assets=None):
             for field in ("file", "overview"):
                 if field in model and files[model[field]] != sha(city / model[field]):
                     raise ValueError("Changed landmark " + model["id"])
+    if "localDepression" in config:
+        from city_surveys.site_relief import local_relief
+
+        if region.get("terrain") != "terrain.bkh" or manifest.get("terrain") != "terrain.bkh":
+            raise ValueError("Missing local terrain")
+        if (city / "terrain.bkh").read_bytes() != local_relief(config, assets, manifest["landmarks"]):
+            raise ValueError("Changed local terrain")
     west, south, east, north = manifest["bounds"]
     w, h = (east - west) // 256, (north - south) // 256
     coverage = region["coverage"]

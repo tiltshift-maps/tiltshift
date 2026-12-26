@@ -1,0 +1,64 @@
+{
+  "id": "glendale",
+  "name": "Glendale",
+  "origin": [
+    -112.306552,
+    33.602849
+  ],
+  "home": {
+    "center": [
+      -112.26220975,
+      33.5271953
+    ],
+    "zoom": 16.3,
+    "bearing": -73,
+    "pitch": 53,
+    "altitude": 14
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "e4493d2bcf270b4da374af2fc0715a93c767831b90490e7f0cf0ed33b7208848"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0427820",
+      "sha256": "b2dafd02133b85e27dadb42762da1a2412af613113f01cbb1b9b55c043186fb6"
+    },
+    {
+      "name": "USGS 3DEP AZ_MaricopaPinal_1_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/AZ_MaricopaPinal_1_2020/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "f21f3b754a706a7f3bf4d06a52375a64d00d672445a0a0774a2676c5c5d6b6b4",
+      "nodesSha256": "dcd0d45ffc2b694500a7e70267016aaa4c5d552485f27d93dd344b6889889604"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "glendale-sports"
+  ],
+  "sha256": "1a2f9fc24754858f2cdacdd28e74a2610d22e79a47095c00e71ee0025ba0bb9f",
+  "vegetationRegions": [
+    "glendale-sports"
+  ],
+  "worldReplacements": [
+    "state-farm-stadium"
+  ],
+  "localDepression": {
+    "region": "glendale-sports",
+    "landmark": "state-farm-stadium",
+    "radius": 370,
+    "fade": 180
+  }
+}
