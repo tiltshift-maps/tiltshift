@@ -161,6 +161,9 @@ export function coverageBand(zoom:number,r?:Region):Point {
 // at city scale. Let the host supply its streets and shoreline until closer.
 export function groundMix(zoom:number,r?:Region) {
   if(!r||compact(r))return 1;
+  // An explicit building-only survey has no streets, parks or water.
+  // Keep the host ground visible even at maximum survey coverage.
+  if(r.surveyContext===true)return 0;
   const [w,s,e,n]=r.bounds;
   return Math.max(e-w,n-s)<=9*cell?ease(clamp((zoom-14)/2,0,1)):1;
 }
