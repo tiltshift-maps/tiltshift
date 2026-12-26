@@ -57,7 +57,6 @@ jobs:
     timeout-minutes: 45
     permissions: {contents: read, pull-requests: write, actions: read}
     outputs:
-      batch: ${{ steps.batch.outputs.enabled }}
       kind: ${{ steps.cached.outputs.catalog_run && 'catalog' || steps.plan.outputs.kind }}
       site: ${{ steps.plan.outputs.site }}
       base: ${{ steps.plan.outputs.base }}
@@ -97,16 +96,6 @@ jobs:
         run: node scripts/release-comment.mjs report building
         env: &token
           GH_TOKEN: ${{ github.token }}
-
-      # This step belongs to the trusted planner. Other jobs verify the
-      # successful step, exact revision and workflow through the Actions API.
-      - id: batch
-        name: Batchable model artifact ${{ steps.cached.outputs.run || github.run_id }}
-        if: >-
-          inputs.operation == 'release' && inputs.approved_at && !inputs.bulk_review &&
-          !inputs.fork_model && github.run_attempt == 1 &&
-          steps.plan.outputs.kind == 'model' && !steps.cached.outputs.catalog_run
-        run: echo 'enabled=true' >> "$GITHUB_OUTPUT"
 
   # The candidate runs without any release credentials.
   build:
@@ -230,10 +219,10 @@ jobs:
   # Validate the prepared files and upload immutable assets with zero traffic.
   stage:
     needs: [plan, build]
-    # Keep builds and unapproved preparations parallel. Only the collector
-    # for already-approved models queues behind another collector.
+    # GitHub requires one PR per protected push (GH013). Serialize model
+    # releases so each can stage from fresh main. Previews stay parallel.
     concurrency:
-      group: ${{ needs.plan.outputs.batch == 'true' && 'approved-model-catalog' || format('stage-{0}', github.run_id) }}
+      group: ${{ inputs.operation == 'release' && needs.plan.outputs.kind == 'model' && 'approved-model-catalog' || format('stage-{0}', github.run_id) }}
       queue: max
     if: >-
       always() && !cancelled() && needs.plan.result == 'success' &&
@@ -272,7 +261,6 @@ jobs:
         if: needs.plan.outputs.kind == 'model'
         run: |
           export DELIVERY_SEED="$RUNNER_TEMP/delivery"
-          export BATCH_MODE="${{ needs.plan.outputs.batch }}"
           export MODEL_STAGE="$RUNNER_TEMP/catalog"
           npm run release -- --publish "$RUNNER_TEMP/release" --pull "$PULL" --head "$HEAD"
         env:
