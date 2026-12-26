@@ -1,6 +1,6 @@
 # West Lafayette, IN building survey
 
-The [West Lafayette register](../../compiler/city_surveys/west-lafayette.json) uses West Lafayette city in IN (Census GEOID `1882862`).  The catalog also separates host footprints under the landmark roofs so they do not obscure the custom meshes. Existing trees are reprojected at both detail levels. Trees too close to a new building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
+The [West Lafayette register](../../compiler/city_surveys/west-lafayette.json) uses West Lafayette city in IN (Census GEOID `1882862`). The catalog also separates host footprints under the landmark roofs so they do not obscure the custom meshes. Each entry in `retainedWings` pairs a USA Structures roof ID with one landmark. Only these records are clipped 0.6 m beyond the building masks in the local frame. The selected portions have individual section IDs under the shared source ID. A missing roof, insufficient overlap or a small residual stops the full build. Existing trees are reprojected at both detail levels. Trees too close to a new building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
 
 The survey retains these custom models — Purdue Memorial Union, Purdue Bell Tower.
 
@@ -11,6 +11,18 @@ The USA Structures selection contains 7,036 footprints. The source supplied 0 us
 - [USGS 3DEP IN_Statewide_Opt2_B2_2017](https://usgs-lidar-public.s3.amazonaws.com/IN_Statewide_Opt2_B2_2017/ept.json) at octree depth 9 for missing heights in the selected area.
 
 Before filtering tiny polygons and replacing overlaps with custom models, 260 records (3.7%) still lack a height. Those records use a footprint-based estimate if retained. Source dates can differ. The façade materials and window layouts are illustrative.
+
+## Adjoining roofs
+
+The source combines Purdue Memorial Union with a northern extension. The extension rises above the adjoining wing. Use its own height and keep the original courtyard clear.
+
+The survey uses the point returns from `USGS 3DEP IN_Statewide_Opt2_B2_2017` at the same depth as the city pass. Each block digest was checked against the city receipt. The reviewed WGS84 windows in `wingSections` select portions of the source outlines. They cannot extend a footprint or cover a building mask. After the 0.6 m landmark setback the compiler clips the windows in order, giving earlier sections priority and omitting unselected areas.
+
+| Model | Section ID | Interior samples | Median height |
+| --- | --- | ---: | ---: |
+| memorial-union | 48782723/north | 1,688 | 18.0 m |
+
+Each estimate is the median height of non-ground returns in the source footprint at least 2 m inside the selected window and away from the model and any preceding sections. Ground elevation at each return comes from the median of its nearest eight classified ground samples. The outlines and heights simplify roof slopes and rooftop equipment. The full-grid audit checks all listed section IDs and heights. Splitting a roof leaves the source count unchanged.
 
 ## Rebuild and inspect
 
