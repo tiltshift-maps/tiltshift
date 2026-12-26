@@ -1,0 +1,110 @@
+{
+  "id": "hadley-township",
+  "name": "Hadley Township",
+  "origin": [
+    -90.316788,
+    38.63233
+  ],
+  "home": {
+    "center": [
+      -90.30501245,
+      38.64800462
+    ],
+    "zoom": 17.65,
+    "bearing": -62,
+    "pitch": 59,
+    "altitude": 9
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "c1b36e9c1774edc291d036293cd435ee8687394df908ac166f7ab8e1f8da7b98"
+    },
+    {
+      "name": "TIGERweb county subdivisions",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "2918929818",
+      "sha256": "b3a8426f0f90e87c4102fe9948104baf15b2c90741c168b541322e4ea08f2c84"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_MO_StLouis_2017_LAS_2018",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MO_StLouis_2017_LAS_2018/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "965cf109f374bbfd8b489f3be12677e3b075c2211f5c57074c6bbf1951c5faf0",
+      "nodesSha256": "d76b44ee81da3eddb6a4742156f5a73fdbff5d319cac3f51a9e84c7396d80792"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "washu"
+  ],
+  "sha256": "503efc5fb1b15fd9dab6745908f1662ce64159fbf709a14db6941e6583379a58",
+  "vegetationRegions": [
+    "washu"
+  ],
+  "worldReplacements": [
+    "brookings-hall",
+    "graham-chapel"
+  ],
+  "retainedWings": {
+    "71087798": "brookings-hall"
+  },
+  "wingSections": {
+    "71087798": [
+      {
+        "name": "north",
+        "ring": [
+          [
+            -90.30494297,
+            38.64849236
+          ],
+          [
+            -90.30488551,
+            38.64885784
+          ],
+          [
+            -90.30619811,
+            38.64898371
+          ],
+          [
+            -90.30625557,
+            38.64861823
+          ]
+        ],
+        "height": 11.1
+      },
+      {
+        "name": "south",
+        "ring": [
+          [
+            -90.30513777,
+            38.64725328
+          ],
+          [
+            -90.30509433,
+            38.64752962
+          ],
+          [
+            -90.30640693,
+            38.6476555
+          ],
+          [
+            -90.30645037,
+            38.64737915
+          ]
+        ],
+        "height": 12.0
+      }
+    ]
+  }
+}
