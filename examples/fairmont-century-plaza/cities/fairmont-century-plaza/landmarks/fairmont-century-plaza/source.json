@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "fairmont-century-plaza/fairmont-century-plaza",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Fairmont Century Plaza, 2025 Avenue of the Stars, Los Angeles, the 1966 crescent hotel restored in 2021. Measured from the 2023 USGS point cloud with zero at the arrival court, 93.1 m: street front on an arc of 179.8 m radius (median residual 4 cm), 24.3 m deep, 136.2 m long at the eave, fourteen balcony rows at 2.69 m from 8.5 m, balcony fronts and glazing lines, eave from 47.1 to 48.9 m, penthouse at 53.4 m, garden side lift tower, arrival canopy and roof plant. Thirty bays of 4.31 m come from a weak repeat in the balcony returns and agree with a count in photographs. The garden side is assumed to share the same bays. From photographs: warm grey concrete piers, bowed balconies with glass rails, fluted tan eave, zinc end walls with one balcony strip, bronze lift tower and tall glass ground floor. Estimated: balcony bow, pier width, ground floor glazing and mid rail, canopy posts, roof pool position from a gap in the returns, colours and lighting. The two lens pavilions in the court, the fountain, planting and the new residential towers are left to the live map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "Point cloud clipped to local x -300..30, y -260..20 m from -118.413489163, 34.059052921 (2,591,793 returns, depth 15)",
+      "use": "Position, angle, arc, depth, balcony levels, eave, penthouse, lift tower, arrival canopy and ground level",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_LosAngeles_1_B23/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+      "use": "USGS aerial imagery, capture date not stated, opened and inspected from overhead. Coarse image that appears to show the site during reconstruction. Position and direction of the crescent only. Not traced or measured.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Century_Plaza,_Century_City,_Los_Angeles.jpg",
+      "use": "2024 street front. Bay count, piers, bowed balconies, glass rails, fluted eave and ground floor.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Fairmont_Century_Plaza_Hotel.jpg",
+      "use": "North end. Zinc end wall with a balcony strip and eave.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Century_Plaza_(10487721463).jpg",
+      "use": "Garden side at night before the restoration. Dark lift tower, piers and scattered lit rooms.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/The_Century_Plaza_Hotel",
+      "use": "Search excerpt only. Names and 2021 reopening.",
+      "terms": "reference-only"
+    }
+  ]
+}
