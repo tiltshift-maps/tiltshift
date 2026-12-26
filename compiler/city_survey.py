@@ -46,6 +46,26 @@ def config_for(name):
     return config
 
 
+def world_replacements(city, models):
+    """Keep explicit masks for open-air sites with little roof coverage.
+
+    The host can merge unrelated roofs of equal height into one feature.
+    Its existing lot splitter needs geographic rings at catalog load time
+    to separate just the footprints covered by these models.
+    """
+    sites = {m["id"]: m for m in models}
+    result = []
+    for key in city.config["worldReplacements"]:
+        if key not in sites:
+            raise ValueError("Missing replacement landmark " + key)
+        rings = [m["ring"] for m in sites[key]["masks"] if "building" in m["layers"]]
+        if not rings:
+            raise ValueError("No building masks for " + key)
+        for ring in rings:
+            result.append([[round(v, 8) for v in city.ll(x, y)] for x, y in ring])
+    return result
+
+
 def number(value):
     if value is None or value == "":
         return 0
@@ -416,6 +436,8 @@ def compile_pack(config, path, assets, output, window=None):
         )
         manifest = dict(common, version=1, ceilings=ceilings, landmarks=models)
         catalog = dict(version=1, cities=[dict(common, coverage=coverage, places=place_links(models))])
+        if assets and config.get("worldReplacements"):
+            catalog["cities"][0]["replace"] = world_replacements(city, models)
         (city.out / "city.json").write_bytes(compact_json(manifest))
         (root / "catalog.json").write_bytes(compact_json(catalog))
         audit = dict(
