@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "constellation-place/constellation-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "Constellation Place, 10250 Constellation Boulevard, Los Angeles, a 35 storey office tower finished in 2003 and first known as MGM Tower. Measured from the 2023 USGS point cloud with zero at the pavement, 84.1 m: a plan that repeats after half a turn (mean mismatch 8 cm), straight long sides 36 m apart that sweep round opposite corners, end walls, low wings at 43.1 and 51.4 m, upper shoulders at 123.9 m, roof at 139.8 m, plant floors to 147.6 and 150 m (492 ft published), storeys of 4.0 m with a strong band every third floor, and piers at 4.5 m that shift half a bay with each group of three. From photographs: blue grey glass, pale bands in a checkered weave, louvred plant floors. Estimated: tall base and lobby bays, spandrel lengths, louvre lines, exact split of the plant floors, colours and lighting. Rooftop signs are left out. The garage next door is left to the live map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "Point cloud clipped to local x -440..-290, y -290..-150 m from -118.413489163, 34.059052921 (341,050 returns, depth 15)",
+      "use": "Position, angle, outline, shoulders, storey height, facade module, roof stages and ground level",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_LosAngeles_1_B23/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Constellation_Place",
+      "use": "Search excerpt only. Name, 35 storeys, early 2000s completion and tenants.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Constellation_Place,_Century_City_from_Westfield_Century_City.JPG",
+      "use": "Curved corner, checkered bands, end wing and louvred crown.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Constellation_Place_over_Westfield.jpg",
+      "use": "Facade groups of three floors, shoulders and plant floors.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+      "use": "USGS aerial imagery, capture date not stated, opened and inspected from overhead. Long tower with a rounded northeast corner and lower ends, beside a garage. Not traced or measured.",
+      "terms": "reference-only"
+    }
+  ]
+}
