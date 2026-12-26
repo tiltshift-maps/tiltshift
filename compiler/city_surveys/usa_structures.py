@@ -114,21 +114,69 @@ def extent(geom):
     return min(x), min(y), max(x), max(y)
 
 
-def ids_for(county, bbox, log):
+# ArcGIS caps returnIdsOnly at one million, independently of maxRecordCount.
+ID_LIMIT = 1_000_000
+MAX_SPLIT_DEPTH = 8
+
+
+def ids_for(county, bbox, log, windows=None):
+    """Return one sorted ID set across overlapping envelope intersections."""
     if county and not (len(county) == 5 and county.isdecimal()):
         raise ValueError("Invalid FIPS")
     where = f"FIPS='{county}'" if county else "1=1"
-    opts = dict(
-        geometry=",".join(map(str, bbox)),
-        geometryType="esriGeometryEnvelope",
-        inSR=4326,
-        spatialRel="esriSpatialRelIntersects",
-    )
-    data = fetch(LAYER + "/query", log, f="json", where=where, returnIdsOnly="true", **opts)
-    ids = sorted(data["objectIds"])
-    if not ids or len(set(ids)) != len(ids) or data.get("exceededTransferLimit"):
-        raise ValueError("Empty, repeated or incomplete object IDs")
-    return ids
+
+    def collect(bounds, depth):
+        opts = dict(
+            f="json",
+            where=where,
+            geometry=",".join(map(str, bounds)),
+            geometryType="esriGeometryEnvelope",
+            inSR=4326,
+            spatialRel="esriSpatialRelIntersects",
+        )
+        result = fetch(LAYER + "/query", log, returnCountOnly="true", **opts)
+        count = result.get("count")
+        if type(count) is not int or count < 0 or result.get("exceededTransferLimit"):
+            raise ValueError("Invalid object count")
+        entry = dict(bbox=bounds, count=count)
+        if windows is not None:
+            windows.append(entry)
+        if not count:
+            return set()
+        if count <= ID_LIMIT:
+            data = fetch(LAYER + "/query", log, returnIdsOnly="true", **opts)
+            if not data.get("exceededTransferLimit"):
+                ids = data.get("objectIds")
+                if not isinstance(ids, list) or len(ids) != count or any(type(i) is not int for i in ids):
+                    raise ValueError("Incomplete or invalid object IDs")
+                unique = set(ids)
+                if len(unique) != count:
+                    raise ValueError("Repeated object IDs in a single envelope")
+                return unique
+
+        if depth >= MAX_SPLIT_DEPTH:
+            raise ValueError("Object ID subdivision limit reached")
+        w, s, e, n = bounds
+        axis = 0 if e - w >= n - s else 1
+        low, high = bounds[axis], bounds[axis + 2]
+        middle = (low + high) / 2
+        if not low < middle < high:
+            raise ValueError("Cannot subdivide object ID envelope")
+        left, right = list(bounds), list(bounds)
+        left[axis + 2] = right[axis] = middle
+        a, b = collect(left, depth + 1), collect(right, depth + 1)
+        # A footprint crossing the seam legitimately appears in both children.
+        # The parent count checks the union independently of either child.
+        entry["overlap"] = len(a) + len(b) - count
+        a.update(b)
+        if len(a) != count:
+            raise ValueError("Object ID union differs from parent count")
+        return a
+
+    ids = collect(bbox, 0)
+    if not ids:
+        raise ValueError("Empty object ID selection")
+    return sorted(ids)
 
 
 def extract(city, output, bbox=None, batch=2000):
@@ -189,7 +237,8 @@ def request_rows(city, cfg, output, bbox, batch, partial):
     bbox = bbox or extent(place["geometry"])
     if not (-180 <= bbox[0] < bbox[2] <= 180 and -90 <= bbox[1] < bbox[3] <= 90):
         raise ValueError("Invalid bounds")
-    ids = ids_for(cfg.get("countyFips"), bbox, log)
+    audit["id_windows"] = []
+    ids = ids_for(cfg.get("countyFips"), bbox, log, audit["id_windows"])
     print(city, len(ids), "candidate footprints", file=sys.stderr, flush=True)
     audit.update(
         place=place["properties"],
