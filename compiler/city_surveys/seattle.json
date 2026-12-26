@@ -1,0 +1,46 @@
+{
+  "id": "seattle",
+  "name": "Seattle",
+  "origin": [
+    -122.334,
+    47.62
+  ],
+  "home": {
+    "center": [
+      -122.3351,
+      47.6086
+    ],
+    "zoom": 16.35,
+    "bearing": -30,
+    "pitch": 57,
+    "altitude": 0
+  },
+  "sources": [
+    {
+      "name": "City of Seattle, Enterprise Data, Building Outlines 2023",
+      "terms": "Seattle-Open-Data",
+      "termsUrl": "https://data.seattle.gov/stories/s/Data-Policy/6ukr-wvup/",
+      "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Building_Outlines_2023/FeatureServer/0?f=json",
+      "credit": "City of Seattle, Enterprise Data. Adapted 2023 building outlines by Eagleview.",
+      "sha256": "686d4bad639347ace9fc15e5bdd97ba66e8f544eb2efdc999175679c5b9f4c0d"
+    },
+    {
+      "name": "USGS 3DEP King County 2021 lidar",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/WA_KingCo_1_2021/ept.json",
+      "credit": "Data available from U.S. Geological Survey, National Geospatial Program. Height estimates from 2021 lidar.",
+      "sha256": "bdd9ad1f7fe2e55c7ac55849e05d7ca4b9c3008004f988d0cec7153775457697",
+      "use": "Estimated roof heights above local ground using King County 2021 USGS 3DEP lidar to EPT depth 8."
+    }
+  ],
+  "lots": [
+    "Seattle"
+  ],
+  "regions": [
+    "seattle-arena",
+    "seattle-sports",
+    "washington"
+  ],
+  "sha256": "f612b243cbd1c753c449d8f9d21e8db2fa0335550af9036a0a59122b7303d493"
+}
