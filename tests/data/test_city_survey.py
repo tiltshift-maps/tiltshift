@@ -163,6 +163,20 @@ class SurveyTests(unittest.TestCase):
         self.assertTrue(replaced(sh.box(15, 2, 22, 10), tree))
         self.assertFalse(replaced(sh.box(19, 0, 55, 23), tree))
 
+    def test_landmark_wings_can_share_a_surveyed_podium(self):
+        def wing(west, east):
+            return dict(ring=list(sh.box(west, -20, east, 40).exterior.coords), layers=["building"])
+
+        left, right = wing(0, 6), wing(14, 20)
+        podium = sh.box(0, 0, 20, 20)
+        model = {"masks": [left, right]}
+        self.assertFalse(replaced(podium, landmark_masks([model])))
+        self.assertTrue(replaced(podium, landmark_masks([model], combine=True)))
+        duplicate = {"masks": [left, left]}
+        self.assertFalse(replaced(podium, landmark_masks([duplicate], combine=True)))
+        adjacent = [{"masks": [left]}, {"masks": [right]}]
+        self.assertFalse(replaced(podium, landmark_masks(adjacent, combine=True)))
+
     def test_shift_published_model_masks_and_reflectors(self):
         assets = self.folder / "assets"
         folder = assets / "one"
