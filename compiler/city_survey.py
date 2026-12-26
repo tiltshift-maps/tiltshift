@@ -230,16 +230,23 @@ def regions(city, assets):
             yield model, data["attribution"]
 
 
-def landmark_masks(models):
+def landmark_masks(models, combine=False):
     """A broad surveyed podium can contain a custom tower but miss its centroid.
     Keep the world map beneath a replaced complex instead of hiding the tower.
     """
-    rings = [
-        sh.Polygon(mask["ring"]).buffer(0)
-        for m in models
-        for mask in m["masks"]
-        if "building" in mask["layers"]
-    ]
+    rings = []
+    for model in models:
+        parts = [
+            sh.Polygon(mask["ring"]).buffer(0)
+            for mask in model["masks"]
+            if "building" in mask["layers"]
+        ]
+        rings.extend(parts)
+        # A single surveyed podium can span several wings of one landmark.
+        # Test the union as well as each wing. Never double-count overlaps or
+        # combine masks belonging to unrelated buildings across a street.
+        if combine and len(parts) > 1:
+            rings.append(sh.union_all(parts))
     return sh.STRtree([ring for ring in rings if not ring.is_empty])
 
 
@@ -298,7 +305,7 @@ def bake(city, db, stats, models, record):
     z = SIZE[1]
     left, bottom, right, top = (v // z for v in city.bounds)
     cells = {}
-    masks = landmark_masks(models)
+    masks = landmark_masks(models, city.config.get("combineBuildingMasks", False))
 
     def save(tile, i, j):
         if len(tile.data) > MAX_BYTES:
