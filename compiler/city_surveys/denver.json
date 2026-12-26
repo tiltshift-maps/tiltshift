@@ -1,0 +1,94 @@
+{
+  "id": "denver",
+  "name": "Denver",
+  "origin": [
+    -104.854753,
+    39.764245
+  ],
+  "home": {
+    "center": [
+      -105.0075333,
+      39.74853391
+    ],
+    "zoom": 17.0,
+    "bearing": -34,
+    "pitch": 58,
+    "altitude": 12
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "43f2943f82b575327212a20272d4e6fdbdbb4d082380ce8d47d157ef99d30e66"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0820000",
+      "sha256": "6ef91b74efd795f3e82c61f83b38f5f35ae043f29bc0d99cc4b86853889d3be9"
+    },
+    {
+      "name": "USGS 3DEP CO_DRCOG_2_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CO_DRCOG_2_2020/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -105.0268114,
+          39.7337118,
+          -104.9882552,
+          39.763356
+        ],
+        [
+          -105.0134435,
+          39.7410518,
+          -104.9748832,
+          39.770696
+        ],
+        [
+          -105.0393818,
+          39.7290698,
+          -105.0008282,
+          39.7587141
+        ]
+      ],
+      "sha256": "8ce1c587f9d99e69bb1c045bf20ffc204f2a3734f2c6af191af7a333e067aecb",
+      "nodesSha256": "7f4777c90beb9e63a324653e34f403239b7de00c2cf73571f8736aabf9b7d314"
+    },
+    {
+      "name": "USGS 3DEP CO_DRCOG_2_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CO_DRCOG_2_2020/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "8ce1c587f9d99e69bb1c045bf20ffc204f2a3734f2c6af191af7a333e067aecb",
+      "nodesSha256": "a18cac47d0cac65f8898979b089fde30ce9b647fda19b4c421a31464b892dbf1"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "denver-arena",
+    "denver-baseball",
+    "denver-sports"
+  ],
+  "sha256": "00ef183a3d22e13b2660a136d87f2a3b18de6686505518fcb7940ce81cdc09cd",
+  "vegetationRegions": [
+    "denver-arena",
+    "denver-baseball",
+    "denver-sports"
+  ],
+  "worldReplacements": [
+    "ball-arena",
+    "coors-field",
+    "empower-field"
+  ]
+}
