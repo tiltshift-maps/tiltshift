@@ -537,6 +537,12 @@ def compile_pack(config, path, assets, output, window=None):
             home=config["home"],
             surveyContext=True,
         )
+        if "localDepression" in config:
+            from city_surveys.site_relief import local_relief
+
+            grid = local_relief(config, assets, models)
+            common["terrain"] = "terrain.bkh"
+            (city.out / common["terrain"]).write_bytes(grid)
         manifest = dict(common, version=1, ceilings=ceilings, landmarks=models)
         catalog = dict(version=1, cities=[dict(common, coverage=coverage, places=place_links(models))])
         if assets and config.get("worldReplacements"):

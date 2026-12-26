@@ -14,6 +14,9 @@ const config = await json(new URL('./'+name+'.json', import.meta.url))
 const trees = new Set(config.vegetationRegions ?? [])
 if (trees.size !== (config.vegetationRegions ?? []).length || [...trees].some(id=>!config.regions.includes(id)))
   throw Error('Vegetation must use distinct source regions')
+const depression = config.localDepression?.region
+if (depression !== undefined && !config.regions.includes(depression))
+  throw Error('Elevation must come from a surveyed region')
 const lots = (await json('site/ui/lots.json')).filter(({lot}) => config.lots.includes(lot.name.split(',')[0]))
 const found = await release()
 // Use a local copy only when its bytes match the verified release manifest.
@@ -48,7 +51,8 @@ async function stage({id,tiles,lot}) {
     throw Error('Unexpected asset root for '+id)
   async function save(file) {
     const regional = !lot && trees.has(id) && /^(source\.json|[23]\/-?\d+_-?\d+\.bkt)$/.test(file)
-    if (!regional && file!=='city.json' && !/^landmarks\/[a-z0-9-]+\.bkm$/.test(file)) throw Error('Unexpected file '+file)
+    const terrain = !lot && depression === id && file === 'terrain.bkh'
+    if (!regional && !terrain && file!=='city.json' && !/^landmarks\/[a-z0-9-]+\.bkm$/.test(file)) throw Error('Unexpected file '+file)
     const path = id+'/'+file
     const data = lot ? await get(tiles+path) : await pinned(path)
     const target = join(out,path)
@@ -62,6 +66,10 @@ async function stage({id,tiles,lot}) {
     throw Error('Model directory mismatch '+id)
   const models = new Set(city.landmarks.flatMap(m=>[m.file,m.overview].filter(Boolean)))
   for (const model of models) await save(model)
+  if (!lot && id === depression) {
+    if (city.terrain !== 'terrain.bkh') throw Error('Missing source terrain for '+id)
+    await save(city.terrain)
+  }
   if (!lot && trees.has(id)) {
     await save('source.json')
     const [w,s,e,n] = city.bounds
