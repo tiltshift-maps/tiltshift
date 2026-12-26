@@ -46,7 +46,7 @@ export function reporter(env,request=fetch,now=Date.now){
   }
   // A handoff lives on the trusted runner or in a trusted job output. Never
   // look up a check by name alone. Two refreshes can target the same commit.
-  return async function move(next,conclusion='success',{since,members=[]}={}){
+  return async function move(next,conclusion='success',{since}={}){
     if(!env.RELEASE_PROGRESS||!token||!dir||repo!=='tiltshift-maps/tiltshift'||
       !/^[1-9]\d*-[1-9]\d*-[1-9]\d*-[a-f0-9]{40}$/.test(key))return
     try{
@@ -56,33 +56,22 @@ export function reporter(env,request=fetch,now=Date.now){
       if(next==='queue'&&old?.key===key&&old.phase==='queue')return
       const at=now(),start=Date.parse(since)
       let started=Number.isFinite(start)&&start<=at?start:at
-      const output=(title,target)=>({title,summary:'PR #'+target.number+' · `'+target.head.slice(0,7)+'` · [View this run]('+url+')'})
+      const output=(title)=>({title,summary:'PR #'+pull+' · `'+head.slice(0,7)+'` · [View this run]('+url+')'})
       const writes=[]
-      let targets=[{number:pull,head}]
-      if(old?.key===key&&names[old.phase]){
+      if(old?.key===key&&names[old.phase]&&Number.isSafeInteger(old.id)){
         const build=!local&&['model','site'].includes(old.phase)
         const end=build?Math.max(old.started,await buildEnd(at)):at
         if(build&&next==='queue')started=end
-        const title=names[old.phase].slice(3)+' · '+elapsed(end-old.started)+' · '+conclusion
-        targets=old.targets
-        for(const target of targets)if(Number.isSafeInteger(target.id)){
-          writes.push(send({status:'completed',completed_at:iso(end),conclusion,output:output(title,target)},target.id))
-        }
-      }
-      // A combined catalog shares the remaining work. Only use the validated
-      // member identities, never their artifact paths or review contents.
-      if(next==='tiles')for(const {number,head} of members){
-        if(/^[1-9]\d*$/.test(number)&&/^[a-f0-9]{40}$/.test(head))targets.push({number,head})
+        const duration=elapsed(end-old.started)
+        writes.push(send({status:'completed',completed_at:iso(end),conclusion,
+          output:output(names[old.phase].slice(3)+' · '+duration+' · '+conclusion)},old.id))
       }
       let current=null
       if(names[next]){
         const name='Release / '+names[next]
-        current={key,phase:next,started,targets:targets.map(({number,head})=>({number,head}))}
-        for(const target of current.targets){
-          writes.push(send({name,head_sha:target.head,external_id:key+'-'+next+'-'+target.number,details_url:url,
-            status:'in_progress',started_at:iso(started),output:output(names[next].slice(3)+' in progress',target)})
-            .then(id=>{target.id=id}))
-        }
+        writes.push(send({name,head_sha:head,external_id:key+'-'+next,details_url:url,
+          status:'in_progress',started_at:iso(started),output:output(names[next].slice(3)+' in progress')})
+          .then(id=>{current={key,id,phase:next,started}}))
       }
       const results=await Promise.allSettled(writes)
       writeFileSync(path,JSON.stringify(current))

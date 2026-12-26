@@ -108,27 +108,6 @@ test('checks are optional, bounded and never run on the untrusted build runner',
   assert.match(build,/permissions: \{contents: read, actions: read\}/)
 })
 
-test('a combined catalog mirrors shared phases across only the accepted commits',async t=>{
-  const {runner,checks,tick}=fixture(t)
-  const stage=runner(),other='b'.repeat(40)
-  await stage.move('verify')
-  await stage.move('tiles','success',{members:[{head:other,number:'18',review:'private'},{head:'main',number:'19'}]})
-  tick(3)
-  await stage.move('queue')
-  assert.doesNotMatch(stage.carry(),/private/)
-  const publish=runner({PREVIOUS_CHECK:stage.carry()})
-  await publish.move('queue')
-  await publish.move('merge')
-  await publish.move('activate')
-  await publish.move('live')
-  await publish.move(null)
-  const peers=[...checks.values()].filter(c=>c.head_sha===other)
-  assert.equal(peers.length,5)
-  assert.equal(checks.size,11)
-  assert.ok(peers.every(c=>c.conclusion==='success'&&c.output.summary.startsWith('PR #18 ')))
-  assert.match(peers.at(-1).name,/Verify live/)
-})
-
 test('workflow handoffs reflect reuse, stale parents and readiness without authorizing publication',async()=>{
   const transition=(step,env)=>reportStep(step,env,async (...args)=>{seen=args})
   let seen

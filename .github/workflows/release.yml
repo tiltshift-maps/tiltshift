@@ -57,7 +57,6 @@ jobs:
     timeout-minutes: 45
     permissions: {contents: read, pull-requests: write, actions: read, checks: write}
     outputs:
-      progress: ${{ steps.planned.outputs.progress }}
       batch: ${{ steps.batch.outputs.enabled }}
       kind: ${{ steps.cached.outputs.catalog_run && 'catalog' || steps.plan.outputs.kind }}
       site: ${{ steps.plan.outputs.site }}
@@ -67,6 +66,7 @@ jobs:
       catalog_run: ${{ steps.cached.outputs.catalog_run }}
       catalog_name: ${{ steps.cached.outputs.catalog_name }}
       delivery_run: ${{ steps.cached.outputs.delivery_run }}
+      progress: ${{ steps.planned.outputs.progress }}
     steps:
       - uses: &checkout actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         # Let checkout retry a stalled HTTPS fetch instead of occupying the
@@ -100,6 +100,19 @@ jobs:
           OPERATION: ${{ inputs.operation }}
           RESTAGE: ${{ inputs.restage }}
         run: node scripts/model-artifact.mjs --wait
+      - id: planned
+        name: Report plan and start the build timer
+        if: always()
+        continue-on-error: true
+        run: node scripts/release-progress.mjs planned
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+          KIND: ${{ steps.plan.outputs.kind }}
+          CATALOG: ${{ steps.cached.outputs.catalog_run }}
+          ARTIFACT: ${{ steps.cached.outputs.run }}
+
       - if: ${{ inputs.operation == 'release' }}
         run: node scripts/release-comment.mjs report building
         env: &token
@@ -114,19 +127,6 @@ jobs:
           !inputs.fork_model && github.run_attempt == 1 &&
           steps.plan.outputs.kind == 'model' && !steps.cached.outputs.catalog_run
         run: echo 'enabled=true' >> "$GITHUB_OUTPUT"
-
-      - id: planned
-        name: Report plan and start the build timer
-        if: always()
-        continue-on-error: true
-        run: node scripts/release-progress.mjs planned
-        env:
-          RELEASE_PROGRESS: '1'
-          GH_TOKEN: ${{ github.token }}
-          RESULT: ${{ job.status }}
-          KIND: ${{ steps.plan.outputs.kind }}
-          CATALOG: ${{ steps.cached.outputs.catalog_run }}
-          ARTIFACT: ${{ steps.cached.outputs.run }}
 
   # The candidate runs without any release credentials.
   build:
@@ -525,14 +525,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ needs.stage.outputs.base }}
       - name: Report readiness or a stopped build
-        if: always() && (inputs.operation != 'release' || needs.build.result == 'failure' || needs.build.result == 'cancelled')
+        if: always() && (inputs.operation != 'release' || needs.plan.result != 'success' || needs.build.result == 'failure' || needs.build.result == 'cancelled')
         continue-on-error: true
         run: node scripts/release-progress.mjs close
         env:
           RELEASE_PROGRESS: '1'
           GH_TOKEN: ${{ github.token }}
           PREVIOUS_CHECK: ${{ needs.stage.outputs.progress || needs.plan.outputs.progress }}
-          RESULT: ${{ needs.build.result == 'failure' && 'failure' || needs.build.result == 'cancelled' && 'cancelled' || job.status }}
+          RESULT: ${{ (needs.plan.result == 'failure' || needs.build.result == 'failure') && 'failure' || (needs.plan.result == 'cancelled' || needs.build.result == 'cancelled') && 'cancelled' || job.status }}
           OBSOLETE: ${{ needs.stage.outputs.catalog_name && !steps.ready.outputs.ready }}
       - id: rebuild
         if: needs.stage.result == 'success' && needs.stage.outputs.rebuild == 'true' && !cancelled()
