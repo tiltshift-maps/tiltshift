@@ -17,6 +17,8 @@ test('the opening pair recovers every place in menu order and the complete serve
   const near=await nearby(out,{pin:{id:'latest'},base:'https://tiles.example/p/',files,folders:['latest','old'],packed:1})
   const original=await read(near.files[near.host])
   assert.ok(near.pairs['new-york'])
+  const large=new Set(original.cities.filter(c=>c.places.filter(p=>p.group!=='detail').length>=10).map(c=>c.id))
+  assert.ok(large.size>1)
   const scene=await firstScene(out,near)
   assert.equal(scene.root,'https://tiles.example/p/latest/new-york/')
   assert.equal(scene.files['city.json'],near.pairs['new-york'])
@@ -31,6 +33,13 @@ test('the opening pair recovers every place in menu order and the complete serve
     assert.deepEqual(city,normal)
     const region=catalog.cities.find(c=>c.id===id)
     region.places=region.places.map(i=>Object.fromEntries(fields.map(key=>[key,city.landmarks[i][key]])))
+    const waiting=catalog.cities.filter(c=>c.later)
+    assert.deepEqual(waiting.map(c=>c.id).sort(),[...large].filter(c=>c!==id).sort())
+    for(const other of waiting){
+      assert.deepEqual(other.places,[])
+      other.places=await read(other.later)
+      delete other.later
+    }
     assert.deepEqual(catalog,original)
   }
 })

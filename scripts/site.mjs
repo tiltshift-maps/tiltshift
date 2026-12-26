@@ -28,11 +28,14 @@ export function address(text,list,base,id){
   return text.replace(/(?<!<s>)(["'`])\/tiles\/([\w./-]*)/g,(_,quote,path)=>
     quote+base+(list.files[path]?placed(list,path):id+'/'+path))
 }
+// The menu of the map lists the same cities, see site/explore.js.
+const many=c=>c.places.filter(p=>p.group!=='detail').length>=10
 // A named city needs the catalog and its manifest together. The catalog's
 // places are a projection of the landmarks in menu order. Keep that order
 // explicitly and let Brotli see just one copy of the names and coordinates.
 // Only make the fast path when it reproduces the actual catalog exactly.
-export function openingPair(catalog,city){
+// Other cities with many places name a file of their own in `later`.
+export function openingPair(catalog,city,later={}){
   const region=catalog.cities.find(r=>r.id===city.id)
   if(!region?.places.length)return
   const fields=Object.keys(region.places[0])
@@ -41,7 +44,8 @@ export function openingPair(catalog,city){
   if(indices.includes(undefined))return
   const check=indices.map(i=>Object.fromEntries(fields.map(key=>[key,city.landmarks[i][key]])))
   if(JSON.stringify(check)!==JSON.stringify(region.places))return
-  const cities=catalog.cities.map(r=>r===region?{...r,places:indices}:r)
+  const cities=catalog.cities.map(r=>r===region?{...r,places:indices}:
+    Object.hasOwn(later,r.id)?{...r,places:[],later:later[r.id]}:r)
   return {catalog:{...catalog,cities},city,fields}
 }
 
@@ -58,6 +62,11 @@ export async function nearby(out,found){
     await writeFile(out+file,data)
     return file
   }
+  // Nearly all places are in a few cities. A map opens with those of its own
+  // city and reads the rest after the first view. An unchanged list keeps its
+  // address, and so its place in the browser cache, from release to release.
+  const later={}
+  for(const c of cities)if(many(c))later[c.id]=await copy(JSON.stringify(c.places),'.json')
   const first=JSON.parse(await readFile('dist/start/first.json','utf8'))
   const names=['catalog.json',...cities.map(c=>c.id+'/city.json'),
     ...Object.values(first).flatMap(home=>home.files.slice(0,2).map(f=>f.replace(/^\/tiles\//,'')))]
@@ -68,7 +77,7 @@ export async function nearby(out,found){
     const url=base+(/\.json$/.test(name)?pin.id+'/'+name:placed(found,name))
     near[url]=await copy(data,extname(name))
     if(name.endsWith('/city.json')){
-      const pair=openingPair(catalog,JSON.parse(data))
+      const pair=openingPair(catalog,JSON.parse(data),later)
       if(pair)pairs[pair.city.id]=await copy(JSON.stringify(pair),'.json')
     }
   }

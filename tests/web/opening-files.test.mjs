@@ -16,7 +16,7 @@ const catalog={version:1,cities:[region,other]}
 const compact={version:1,cities:[{...region,places:[1,0]},other]}
 const bundle='/start/pair.json'
 globalThis.__NEAR__={pairs:{bay:bundle}}
-const {startFiles,initialCatalog}=await import('../../site/ui/startup.js')
+const {startFiles,initialCatalog,fillPlaces}=await import('../../site/ui/startup.js')
 delete globalThis.__NEAR__
 const options={preview:true,windows:{bay:[],river:[]}}
 function serve(t,pair){
@@ -75,4 +75,46 @@ test('place-only links keep the catalog-first path',async t=>{
   startFiles(undefined,{...options,place:'rail'})
   assert.deepEqual(await read(),city)
   assert.deepEqual(requests,['/tiles/catalog.json','/tiles/bay/city.json'])
+})
+
+const stop={id:'mill',name:'Mill',center:[1,2]},address='/start/mill.json'
+const full={version:1,cities:[region,{...other,places:[stop]}]}
+const open=async()=>{
+  startFiles('bay',options)
+  return (await initialCatalog(loadCatalog)).cities.find(c=>c.id==='river')
+}
+function deferred(t,reply){
+  const requests=[]
+  t.mock.method(globalThis,'fetch',async url=>{
+    requests.push(url)
+    if(url===bundle)return Response.json({catalog:{version:1,cities:[compact.cities[0],{...other,later:address}]},city,fields})
+    return reply(url)
+  })
+  return requests
+}
+
+test('places of another city arrive once, in the region that the map already has',async t=>{
+  const requests=deferred(t,()=>Response.json([stop]))
+  const river=await open()
+  assert.deepEqual(river.places,[])
+  const [a,b]=await Promise.all([fillPlaces(river),fillPlaces(river)])
+  assert.ok(a===river&&b===river)
+  assert.deepEqual(river,full.cities[1])
+  await fillPlaces(river)
+  assert.deepEqual(requests,[bundle,address])
+})
+
+test('missing places come from the complete catalog, and a failure can be retried',async t=>{
+  let online=false
+  const requests=deferred(t,url=>{
+    if(!online)throw Error('offline')
+    return url===address?new Response(null,{status:404}):Response.json(full)
+  })
+  const river=await open()
+  await assert.rejects(fillPlaces(river))
+  assert.equal(river.later,address)
+  online=true
+  await fillPlaces(river)
+  assert.deepEqual(river,full.cities[1])
+  assert.deepEqual(requests,[bundle,address,'/tiles/catalog.json',address,'/tiles/catalog.json'])
 })

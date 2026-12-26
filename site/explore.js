@@ -2,7 +2,7 @@ import {enableShare,viewport} from './ui/share.js'
 import {isNight} from './ui/theme.js'
 import {homes} from './ui/homes.js'
 import {mapHeading,mapTitle} from './ui/title.js'
-import {startFiles,initialCatalog,regionAt} from './ui/startup.js'
+import {startFiles,initialCatalog,fillPlaces,regionAt} from './ui/startup.js'
 import {addLocation} from './ui/location.js'
 import {labelAreas} from './ui/label-areas.js'
 import {worldCities,cityView,cityNear} from './ui/world-cities.js'
@@ -163,8 +163,10 @@ async function start(){
   const {createMap,loadCatalog,drawStill}=await import('./instant/instant.js')
   const catalog=await initialCatalog(loadCatalog)
   for(const home of homes())if(!catalog.cities.some(c=>c.id===home.id))catalog.cities.push(home)
+  // The visitor may have picked another city before its places are here.
+  for(let next;(next=catalog.cities.find(c=>c.id===requested))?.later;)await fillPlaces(next)
   redirect=undefined
-  const cities=catalog.cities.filter(c=>c.places.length)
+  const cities=catalog.cities.filter(c=>c.places.length||c.later)
   finder.index(cities)
   if(requested)viewpoint=cityView(requested)??{}
   const at=viewpoint.center&&regionAt(catalog.cities,[...viewpoint.center,viewpoint.zoom])
@@ -179,7 +181,7 @@ async function start(){
   world.disabled=world.hidden=true
   regions=[...cities,...worldCities]
   guest=undefined
-  const main=cities.filter(c=>c.places.filter(p=>p.group!=='detail').length>=enough)
+  const main=cities.filter(c=>c.later||c.places.filter(p=>p.group!=='detail').length>=enough)
   city.replaceChildren(world,...main.map(c=>new Option(c.name,c.id)))
   setCity(region?.places.length?region.id:near())
   function populate(id,browsing=false){
@@ -200,7 +202,32 @@ async function start(){
   }
   let pendingPlace=false
   place.onchange=()=>{pendingPlace=true}
-  city.onchange=()=>{populate();place.onchange()}
+  // A city can be chosen before its places are here. The last choice wins.
+  let filling
+  const withPlaces=done=>{
+    const next=cities.find(c=>c.id===city.value)
+    filling=next?.later&&next
+    if(!filling){done();return}
+    populate()
+    notify('Opening '+next.name+'…')
+    fillPlaces(next).then(()=>{
+      if(filling!==next)return
+      filling=undefined
+      notify('')
+      done()
+    },()=>{
+      if(filling!==next)return
+      filling=undefined
+      notify('Could not load '+next.name+'. Choose it again to retry.')
+    })
+  }
+  let filled
+  const fillRest=()=>filled??=Promise.allSettled(cities.filter(c=>c.later).map(async c=>{
+    await fillPlaces(c)
+    // The map can get to a city before the list of its places does.
+    if(city.value===c.id&&!filling&&!place.value)populate(undefined,true)
+  })).then(list=>{if(list.length)finder.index(cities)})
+  city.onchange=()=>withPlaces(()=>{populate();place.onchange()})
   const {altitude,...view}=viewpoint
   // The city can be dragged before the rest of the page is ready.
   let touched=false
@@ -231,6 +258,7 @@ async function start(){
     attributionControl:false,terrainWindows:windows,onFirstView(first){
       styleHost()
       if(!first)return
+      fillRest()
       status.hidden=true
       scene=first
       refreshLabels()
@@ -267,6 +295,7 @@ async function start(){
   // A world view has no preview. Start its stylesheet alongside the host.
   if(!$('map').querySelector('canvas'))styleHost()
   const map=await openingMap
+  fillRest()
   const library=await import('maplibre-gl')
   drag.abort()
   window.map=map
@@ -449,7 +478,10 @@ async function start(){
     finally{choosing=false}
     updateURL()
   }
-  city.onchange=()=>{setCity(city.value);populate();go()}
+  city.onchange=()=>{
+    setCity(city.value)
+    withPlaces(()=>{populate();go()})
+  }
   place.onchange=go
   $('next').onclick=()=>step(1)
   $('prev').onclick=()=>step(-1)
@@ -464,7 +496,7 @@ async function start(){
   map.on('dblclick',()=>clearTimeout(clickTimer))
   layer.addEventListener('region',()=>{
     credit(layer.regions)
-    if(layer.city&&city.value!==layer.city&&cities.some(r=>r.id===layer.city)&&!map.isMoving()){
+    if(!filling&&layer.city&&city.value!==layer.city&&cities.some(r=>r.id===layer.city)&&!map.isMoving()){
       setCity(layer.city);populate(undefined,true);refreshLabels();updateURL()
     }
   })
@@ -482,6 +514,7 @@ async function start(){
   }
   finder.connect(item=>{
     if(!item)return pin.clear()
+    filling=undefined
     clearTimeout(clickTimer)
     const to=item.city??regionAt(cities,[...item.center,17])?.id??'',away=city.value!==to
     setCity(to)
