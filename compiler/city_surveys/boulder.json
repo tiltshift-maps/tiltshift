@@ -1,0 +1,83 @@
+{
+  "id": "boulder",
+  "name": "Boulder",
+  "origin": [
+    -105.239902,
+    40.025664
+  ],
+  "home": {
+    "center": [
+      -105.2733392,
+      40.0092065
+    ],
+    "zoom": 17.65,
+    "bearing": -32,
+    "pitch": 56,
+    "altitude": 14
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "c01e4f7397e776c30015426de3bd64000d763163714b51fad51dd239e7325f86"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0807850",
+      "sha256": "cf4917edb270d23955da7f3f5ef448b2f047be6b98bc306a2bef21bed97205d1"
+    },
+    {
+      "name": "USGS 3DEP CO_DRCOG_1_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CO_DRCOG_1_2020/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -105.2861381,
+          39.9946005,
+          -105.2474349,
+          40.0242448
+        ],
+        [
+          -105.2926907,
+          39.9943844,
+          -105.2539877,
+          40.0240286
+        ]
+      ],
+      "sha256": "c699b504e1c1a4e337ecd1eaf3ceebc104d652127d7539e3a41d9c86de30eec4",
+      "nodesSha256": "70477a89fa217096fc401255bafda5402de05d2e73f6f719af65d579fc823f19"
+    },
+    {
+      "name": "USGS 3DEP CO_DRCOG_1_2020",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CO_DRCOG_1_2020/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "c699b504e1c1a4e337ecd1eaf3ceebc104d652127d7539e3a41d9c86de30eec4",
+      "nodesSha256": "95c813e35cb9ecf7645a6f20960400edd1fb1c51d51ef2b84e9f4affe339d4b0"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "colorado"
+  ],
+  "sha256": "d797cb00a2462b34846567990533d29569539adb214ee7d77ad3508a3a8284df",
+  "vegetationRegions": [
+    "colorado"
+  ],
+  "worldReplacements": [
+    "folsom-field",
+    "old-main"
+  ]
+}
