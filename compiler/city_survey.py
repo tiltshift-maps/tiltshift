@@ -88,11 +88,39 @@ def features(path):
             yield row
 
 
-def ingest(city, db, rows, stats, window=None):
+def wing_masks(config, models):
+    """Only cut a shared survey roof when both IDs have been reviewed."""
+    by_id = {m["id"]: m for m in models}
+    cuts = {}
+    for key, site in config.get("retainedWings", {}).items():
+        if site not in by_id or site not in config.get("worldReplacements", []):
+            raise ValueError(f"{key}: unknown shared roof landmark {site}")
+        mask = sh.union_all(
+            [sh.Polygon(m["ring"]).buffer(0) for m in by_id[site]["masks"] if "building" in m["layers"]]
+        )
+        if mask.is_empty:
+            raise ValueError(f"{key}: no building masks for {site}")
+        cuts[key] = mask
+    return cuts
+
+
+def retain_wings(key, shape, mask):
+    # Inputs are projected in metres. A small setback keeps the quantized
+    # wall from coinciding with a custom wall. Preserve existing courtyards.
+    if shape.intersection(mask).area < 0.1 * mask.area:
+        raise ValueError(f"{key}: landmark no longer occupies the shared roof")
+    result = shape.difference(mask.buffer(0.6, join_style="mitre"))
+    if result.area < max(100, 0.1 * shape.area):
+        raise ValueError(f"{key}: no substantial building wings remain")
+    return result
+
+
+def ingest(city, db, rows, stats, window=None, models=()):
     """Write the same municipal record read by buildings.match and pack.py."""
     fields = dict(id="id", height="height", levels="levels", year="year", role="role")
     fields.update(city.config.get("fields", {}))
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[city.config.get("unit", "m")]
+    cuts = wing_masks(city.config, models)
     for row in rows:
         stats["input"] += 1
         props = row["properties"]
@@ -117,6 +145,9 @@ def ingest(city, db, rows, stats, window=None):
         if not shape.is_valid:
             stats["repaired"] += 1
             shape = sh.make_valid(shape)
+        if cuts and str(key) in cuts:
+            shape = retain_wings(key, shape, cuts.pop(str(key)))
+            stats["shared_roofs"] += 1
         height = number(props[fields["height"]]) * factor
         levels = int(number(props.get(fields["levels"])))
         year = int(number(props.get(fields["year"])))
@@ -136,6 +167,8 @@ def ingest(city, db, rows, stats, window=None):
             db.add("building", poly, [key, round(height, 2), year, levels, role, []])
             stats["indexed"] += 1
             stats["with_height" if height else "without_height"] += 1
+    if cuts and window is None:
+        raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
     if not stats["indexed"]:
         raise ValueError("No usable buildings in the requested area")
 
@@ -413,7 +446,7 @@ def compile_pack(config, path, assets, output, window=None):
         stats["landmarks"] = len(models)
         db = Index(city, "survey", write=True)
         with closing(db.cx):
-            ingest(city, db, features(path), stats, window)
+            ingest(city, db, features(path), stats, window, models)
             db.cx.commit()
             bounds = db.cx.execute("SELECT min(west),min(south),max(east),max(north) FROM boxes").fetchone()
             trees, tree_sources = vegetation.load(city, assets, db, models, stats, window)
