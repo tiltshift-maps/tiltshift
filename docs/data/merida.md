@@ -1,6 +1,6 @@
 # Mérida building survey
 
-The [city register](../../compiler/city_surveys/merida.json) covers central Mérida, its suburbs and parts of neighboring municipalities in Yucatán. The release has 571,024 building polygons with estimated heights before custom landmark replacement. The compiler keeps the existing cathedral and theatre models.
+The [city register](../../compiler/city_surveys/merida.json) covers central Mérida, its suburbs and parts of neighboring municipalities in Yucatán. The release has 571,024 building polygons with estimated heights before custom landmark replacement. The compiler keeps the existing cathedral, theatre and Gran Parque La Plancha models.
 
 ## Reproduce the extract
 
@@ -19,6 +19,20 @@ python -m unittest discover -s tests/data -p 'test_open_buildings.py'
 
 Continue with [compile, check and photograph](city-surveys.md#compile-check-and-photograph). A fresh output with `--bbox -89.631 20.960 -89.614 20.976` is useful for inspecting the centre. Only the complete extract can pass the compiler fingerprint check.
 
+### Reproduce the three-landmark inventory
+
+The reviewed directory includes [Gran Parque La Plancha](https://github.com/tiltshift-maps/tiltshift/pull/263), which reached main after this branch was created. Its open-air amphitheatre has little roof coverage. A host tile can group the amphitheatre with unrelated buildings of the same height. The original three replacement rings in the catalog let the existing plot splitter separate those features. This prevents the host extrusion from covering the seating.
+
+Use the following staging commands in place of the shared asset step if the branch predates this park. Fetch main first if the commit is missing locally.
+
+```sh
+repo="$PWD"
+git archive e63ba0c42a413e98e79ffdfa792feda4ae5f24e8 site/ui/lots.json tiles.json | tar -x -C "$work"
+(cd "$work" && node "$repo/compiler/city_surveys/assets.mjs" merida assets)
+```
+
+Continue at the compiler command in the [shared workflow](city-surveys.md#compile-check-and-photograph).
+
 ## Heights and coverage
 
 The reader selects [Open Buildings v3](https://sites.research.google/gr/open-buildings/) tile 8f5 outlines with an area of at least 15 m² and detection score of at least 0.70. It takes the median of supported interior height predictions from [Open Buildings Temporal 2023](https://sites.research.google/gr/open-buildings/temporal/). The Latin America building presence threshold is 0.37, following [Sirko et al., Table 11](https://arxiv.org/abs/2310.11622). Outlines scoring below 0.85 need support under at least half the sampled area. Detection scores are uncalibrated. Dense blocks can merge, newer buildings can be absent and the height model tops out at 100 m.
@@ -27,7 +41,7 @@ The release uses 113 windows from 14 EPSG:32616 rasters. The audit records the s
 
 ## Independent central Mérida check
 
-For sheet F16C52A1, subtract the [INEGI terrain model](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551140758) from the [surface model](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551133323) over the aligned 4,717 × 3,969 cells. The surface file has one extra southern row. Both use 1.5 m photogrammetry in ITRF08 UTM 16N. Keep only polygons wholly within the shared extent, inset by 1.5 m and take the median of at least four valid pixel centres. Across 80,754 matched polygons, the median absolute difference was 0.83 m and 96.65% were within 3 m. This compares two estimates in one central sheet. Trees, rooftop equipment and imagery differences can affect either estimate. The independent check contributes no heights to the release.
+For sheet F16C52A1, subtract the [INEGI terrain model](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551140758) from the [surface model](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551133323) over the aligned 4,717 × 3,969 cells. The surface file has one extra southern row. Both use 1.5 m photogrammetry in ITRF08 UTM 16N. Keep only polygons wholly within the shared extent, inset by 1.5 m and take the median of at least four valid pixel centres. Across 80,754 matched polygons, the median absolute difference was 0.83 m and 96.65% were within 3 m. Low-rise buildings dominate the sample. For the 769 matches where either estimate reached 10 m, the median absolute difference was 3.57 m. This compares two estimates in one central sheet. Trees, rooftop equipment and imagery differences can affect either estimate. The independent check contributes no heights to the release.
 
 ## Credits
 
