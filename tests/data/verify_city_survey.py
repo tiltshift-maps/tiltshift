@@ -88,6 +88,13 @@ def audit(survey, path, output, assets=None):
             expected[key] = None
     if len(expected) != counts["input"]:
         raise ValueError("Survey count differs")
+    fragments = config.get("landmarkFragments", {})
+    if fragments:
+        excluded = [key for key in expected if str(key) in fragments]
+        if len(excluded) != len(fragments) or counts.get("landmark_fragments") != len(fragments):
+            raise ValueError("Landmark fragment count differs")
+        for key in excluded:
+            del expected[key]
     missing = set()
     for parent, parts in sections.items():
         if parent not in parents or parent not in config.get("retainedWings", {}) or not parts:
