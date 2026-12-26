@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: pablogcloud/tiltshift
-          ref: 6c2d1d2cc5c8d3aff69768e027ee389636ab192a
+          ref: a9342a0bd2e06f401cddf07ab69b767eaa327545
           sparse-checkout: examples
           path: reviewed-input
           persist-credentials: false
@@ -30,7 +30,7 @@ jobs:
           import concurrent.futures, os, pathlib, subprocess
           root = pathlib.Path.cwd()
           projects = sorted(pathlib.Path("examples").glob("monterrey-*"))
-          assert len(projects) == 113
+          assert len(projects) == 131
           def compile(project):
               city = next((project / "cities").iterdir()).name
               env = {"PATH": os.environ["PATH"], "LD_LIBRARY_PATH": os.environ.get("LD_LIBRARY_PATH", ""), "TILTSHIFT_PROJECT": str(project), "TILTSHIFT_OUT": str(root / "reviewed-lots" / project.name)}
