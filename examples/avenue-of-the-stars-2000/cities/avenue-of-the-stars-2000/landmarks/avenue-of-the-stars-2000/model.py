@@ -10,9 +10,8 @@ PLACE = dict(
     view=[0, 0, 28, 17.3, 60, 74], detail=70, frame=470,
     replace=[[(-85, -19), (85.5, -19), (88.2, -17), (88.2, 17), (80.3, 19), (80.3, 35.8),
               (43, 35.8), (43, 19.3), (-85, 19.3)]],
-    lot=dict(ground=[(-85.6, -19.6), (42.4, -19.6), (42.4, -28),
-                     (81, -28), (81, -19.6), (86.2, -19.6), (88.5, -17.6), (88.5, 17.8), (86.4, 20), (81.2, 20), (81.2, 36.6), (42, 36.6),
-                     (42, 20.2), (-85.6, 20.2)], surface="plaza"))
+    lot=dict(ground=[(-87.4, -39.6), (50.5, -39.6), (56, -37.8), (81.9, -36.8), (83.4, -22), (86.2, -19.6), (88.4, -17.4), (88.4, 17.8),
+                     (86.4, 20.2), (81.2, 20.2), (81.2, 36.4), (42, 36.4), (42, 20.2), (-87.4, 20.2)], surface="plaza"))
 
 WEST, EAST, SIDE = -81, 85.3, 18.95      # main block
 SKIRT, GLAZED = 7.6, 9.7                 # soffit and first office floor
@@ -23,6 +22,9 @@ SLOT_W, SLOT_E = -13.3, 15.5             # way through
 DECK, CEILING = 13.9, 47.0
 COLUMNS = [-79.9, -70.3, -60.7, -51.1, -41.5, -31.9, 34.4]
 
+# Trees on the forecourt from the survey: x, y, height.
+TREES = [(70.6, -35.0, 5.9), (79.8, -35.0, 6.1), (57.8, -34.6, 5.5), (53.4, -31.0, 5.8), (83.0, -29.4, 5.1), (82.2, -22.6, 6.6)]
+
 PANEL = "c9ccd0"
 FIN = "e3e6e8"
 GLASS = glass("58748f")
@@ -31,6 +33,12 @@ SEAM = metal("6f8298")
 SOFFIT = "6d7074"
 ROOF = "c6c5c0"
 STEEL = metal("a9adb1")
+ASPHALT = "8b9198"
+PAVING = "dcd7cc"
+WALK = "e9e4d8"
+GRASS = "a9cd86"
+HEDGE = "7fae68"
+WALL = "d5d0c6"
 ROOMS = [warm("6f675a"), warm("6a665f"), warm("756c5d")]
 
 
@@ -176,6 +184,65 @@ def base(m):
         front.panel(18.6, 1, 34, 4.6, SHADE, .05)
 
 
+# Survey reflectivity separates the paving of the forecourt. All in metres.
+DRIVE = [(-40, -31.6), (-31, -31.6), (-21.5, -30.9), (-26, -34.4), (-31, -37.6), (-35, -39.5), (-20.7, -39.5),
+         (-18.6, -37), (-12, -33.6), (-3, -31.3), (5, -30.6), (12, -30.9), (22, -32.7), (29, -35.6), (32.9, -39.5),
+         (49.4, -39.5), (47.5, -36.5), (41, -30.6), (35, -26.6), (28, -23.8), (20, -22.6), (-12, -22.6),
+         (-21, -23.8), (-30, -25.1), (-40, -26.6)]
+ISLAND = [(-18.6, -39.3), (-16.2, -37), (-11, -34.8), (-3, -32.8), (5, -32.1), (12, -32.4), (21, -34.1),
+          (27, -36.6), (30.5, -39.3)]
+BED = [(-9, -39.4), (-4, -36.3), (3.5, -34.7), (12, -34.7), (19.5, -36.2), (25.5, -39.4)]
+PLANTER = [(-86.2, -39.2), (-66, -39.2), (-50, -37.4), (-42.3, -33.6), (-42.3, -27.2), (-56, -29), (-83, -31.6)]
+
+
+def flat(m, ring, z, tint):
+    area = sum(a[0]*b[1]-b[0]*a[1] for a, b in zip(ring, ring[1:]+ring[:1]))
+    m.cap(ring if area > 0 else ring[::-1], z, tint)
+
+
+def raised(m, ring, h, tint, side=WALL):
+    area = sum(a[0]*b[1]-b[0]*a[1] for a, b in zip(ring, ring[1:]+ring[:1]))
+    m.prism(ring if area > 0 else ring[::-1], 0, h, side, cap=tint)
+
+
+def forecourt(m):
+    """The crescent drive under the canopy, its island, planters and terrace."""
+    flat(m, [(-87, -39.4), (50.3, -39.4), (56, -37.6), (81.7, -36.7), (83.4, -24), (87.8, -19), (-87, -19)], .03, PAVING)
+    flat(m, DRIVE, .07, ASPHALT)
+    raised(m, ISLAND, .4, WALK, WALK)
+    raised(m, BED, .7, GRASS)
+    raised(m, PLANTER, .75, GRASS)
+    # A clipped edge along the raised lawn.
+    for (x0, y0), (x1, y1) in (((-83, -32.2), (-56, -29.7)), ((-56, -29.7), (-43, -28))):
+        w = m.wall((x0, y0), (x1, y1))
+        w.box(w.length/2, .75, w.length, .8, .5, HEDGE, -.5)
+    # Garage ramp beside the drive, between two parapets.
+    flat(m, [(-39.6, -31.2), (-24, -30.6), (-24, -25), (-39.6, -27)], .09, "7b8188")
+    for a, b in (((-40, -26.7), (-20, -23.9)), ((-41.4, -33.2), (-21.5, -31))):
+        w = m.wall(a, b)
+        w.box(w.length/2, 0, w.length, .4, 1.3, WALL)
+    m.box(-40.6, -29.9, 0, .5, 6.6, 1.3, WALL, bottom=False)
+    m.box(-39.6, -29.2, 0, 1.6, 4.1, 1.05, "3c4046", bottom=False)
+    # Shallow terrace steps climb toward the lobby.
+    for k in range(11):
+        x = -83+3.54*k
+        y = -30.8+.093*(x+83)
+        m.box(x, (y-19.6)/2, .03, .55, -19.6-y, .45, "a39e94", bottom=False)
+    # Planting and low walls at the southeast corner.
+    raised(m, [(53, -36.6), (81.6, -36), (81.6, -31.6), (53, -31.6)], .6, GRASS)
+    m.box(67.2, -30.9, 0, 28.6, .5, 1.5, WALL, bottom=False)
+    m.box(53.2, -30.5, 0, .5, 6, 5.6, PANEL, bottom=False)
+    for x, y, h in TREES:
+        m.tree(x, y, .4, h, "platanus" if h > 7 else "")
+    if m.detail:
+        # Bollards along the drop off and small lamps on the island.
+        for i in range(14):
+            m.column(-26+i*4, -22.1, .05, .13, .95, STEEL, 6)
+        for x in (-6, 6, 18):
+            m.column(x, -33.6, .1, .07, 3.6, STEEL, 5)
+            m.light(x, -33.6, 3.8, 6, "ffdca8", True)
+
+
 def roof(m):
     m.cap([(WEST, -SIDE), (EAST, -SIDE), (EAST, SIDE), (WEST, SIDE)], 56, ROOF)
     outer = [(WEST, -SIDE), (EAST, -SIDE), (EAST, SIDE), (WEST, SIDE)]
@@ -201,4 +268,5 @@ def build(m):
     ends(m)
     opening(m)
     base(m)
+    forecourt(m)
     roof(m)
