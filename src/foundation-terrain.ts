@@ -1,3 +1,4 @@
+import {standaloneLot} from './lot';
 import type {Region} from './catalog';
 import type {LngLat,Point} from './types';
 
@@ -14,7 +15,7 @@ const south=(y:number)=>.5-Math.asinh(Math.tan(y*Math.PI/180))/(2*Math.PI);
 const deltaLng=(x:number,origin:number)=>wrap(x-origin+180,360)-180;
 
 function footing(region:Region):Footing|undefined {
-  if(region.terrain||!region.replace?.length)return;
+  if(region.terrain||!standaloneLot(region))return;
   const [lng,lat]=region.origin,[sx,sy]=region.scale;
   const rings=region.replace.filter(r=>r.length>=3).map(r=>r.map(([x,y]):Point=>[deltaLng(x,lng)*sx,(y-lat)*sy]));
   if(!rings.length)return;

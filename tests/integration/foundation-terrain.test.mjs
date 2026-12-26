@@ -15,7 +15,7 @@ test('level inside rigid foundations, then blend continuously into the original 
 });
 
 test('the terrain index covers tile boundaries and honors later catalog additions',()=>{
-  const regions=[{...lot,terrain:'survey.bkh'},{...lot,replace:undefined}];
+  const regions=[{...lot,terrain:'survey.bkh'},{...lot,replace:undefined},{...lot,surveyContext:true}];
   const index=foundationIndex(()=>regions),mid=2**14;
   assert.equal(index({z:15,x:mid,y:mid}).length,0);
   regions.push(lot);

@@ -21,6 +21,17 @@ test('US local views use world terrain except inside survey frames',()=>{
   assert.equal(usTerrain(139.7,35.7,16,cities),false);
 });
 
+test('survey replacement rings hide roofs without enabling world terrain',()=>{
+  const frame={origin:[-83.74,42.28],scale:[83000,111000],bounds:[-3000,-3000,3000,3000],
+    replace:[[[-83.74,42.28],[-83.741,42.28],[-83.741,42.281]]]};
+  const city={...frame,surveyContext:true};
+  for(const scope of ['us','global']){
+    assert.equal(hasTerrain(...frame.origin,17,[frame],scope),true);
+    assert.equal(hasTerrain(...city.origin,17,[city],scope),false);
+    assert.equal(hasTerrain(-84,42.28,17,[city],scope),true);
+  }
+});
+
 test('global terrain covers views abroad and still skips survey frames',()=>{
   const world=(...args)=>hasTerrain(...args,'global');
   const {lot}=json('site/ui/lots.json').find(item=>item.lot.id==='paris-eiffel-tower');
