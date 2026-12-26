@@ -79,6 +79,21 @@ export async function waitForArtifact(read,pending,until){
   return id
 }
 
+// site.mjs determines the shape of every city's start files. Key the
+// archive by the tested merge tree, not the workflow's main SHA (which can
+// serve many different PRs). Individual files still require byte equality.
+export function deliveryKey(tree){
+  if(!/^[a-f0-9]{40}$/.test(tree))throw Error('Expected a merge tree')
+  return 'delivery-br-v2-'+git('rev-parse','--verify',tree+':scripts/site.mjs')
+}
+
+export function deliverySeed(key,base,lookup){
+  for(const name of new Set([key,base,'delivery-br-v1'])){
+    const match=lookup(name).find(a=>a.name===name&&!a.expired&&a.workflow_run?.head_branch==='main')
+    if(match)return {name,id:match.workflow_run.id}
+  }
+}
+
 if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
   const {GITHUB_REPOSITORY:repo,HEAD:head,BASE:tip,PULL:pull,GITHUB_RUN_ID:current}=process.env
   const kind=process.env.KIND||'model',tree=process.env.TREE
@@ -86,10 +101,14 @@ if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
   const workflow=api(root+'/workflows/release.yml')
   // Content is checked by decoding every entry against the file to ship.
   // A missing performance cache never blocks the full build.
-  try{
-    const {artifacts}=api(root+'/artifacts?per_page=100&name=delivery-br-v1')
-    const seed=artifacts.find(a=>!a.expired&&a.workflow_run?.head_branch==='main')
-    if(seed)appendFileSync(process.env.GITHUB_OUTPUT,'delivery_run='+seed.workflow_run.id+'\n')
+  if(process.argv.includes('--wait'))try{
+    const key=deliveryKey(tree)
+    appendFileSync(process.env.GITHUB_OUTPUT,'delivery_key='+key+'\n')
+    const seed=deliverySeed(key,deliveryKey(tip),name=>api(root+'/artifacts?per_page=100&name='+name).artifacts)
+    if(seed){
+      console.log('Compression cache '+seed.name+' from run '+seed.id+(seed.name===key?' (same site generator)':' (fallback)'))
+      appendFileSync(process.env.GITHUB_OUTPUT,'delivery_run='+seed.id+'\ndelivery_name='+seed.name+'\n')
+    }
   }catch(error){console.warn('Compression cache lookup failed. Building from source.')}
   const suffix=' pull request '+pull+' at '+head
   const titles=new Set(['Prepare'+suffix,'Stage'+suffix,'Release'+suffix])

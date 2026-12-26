@@ -66,6 +66,8 @@ jobs:
       catalog_run: ${{ steps.cached.outputs.catalog_run }}
       catalog_name: ${{ steps.cached.outputs.catalog_name }}
       delivery_run: ${{ steps.cached.outputs.delivery_run }}
+      delivery_name: ${{ steps.cached.outputs.delivery_name }}
+      delivery_key: ${{ steps.cached.outputs.delivery_key }}
     steps:
       - uses: &checkout actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         # Let checkout retry a stalled HTTPS fetch instead of occupying the
@@ -136,7 +138,7 @@ jobs:
         with: &delivery
           github-token: ${{ github.token }}
           run-id: ${{ needs.plan.outputs.delivery_run }}
-          name: delivery-br-v1
+          name: ${{ needs.plan.outputs.delivery_name }}
           path: ${{ runner.temp }}/delivery
       - if: needs.plan.outputs.kind == 'code'
         env:
@@ -180,11 +182,11 @@ jobs:
           overwrite: true
           if-no-files-found: error
           retention-days: 7
-      - if: needs.plan.outputs.kind == 'code'
+      - if: needs.plan.outputs.kind == 'code' && needs.plan.outputs.delivery_key
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         continue-on-error: true
         with:
-          name: delivery-br-v1
+          name: ${{ needs.plan.outputs.delivery_key }}
           path: .cache/http/*.br
           include-hidden-files: true
           overwrite: true
