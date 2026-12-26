@@ -125,7 +125,9 @@ jobs:
       - &main
         uses: *checkout
         env: *fetchLimits
-        with: {ref: main, fetch-depth: 0, persist-credentials: false}
+        # Git reads this depth as unlimited. Depth 0 would also download every
+        # other branch. Old file versions arrive only if a command reads them.
+        with: {ref: main, fetch-depth: 2147483647, filter: 'blob:none', persist-credentials: false}
       - *node
       - &python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -361,7 +363,7 @@ jobs:
       - if: needs.plan.outputs.kind == 'code'
         uses: *checkout
         env: *fetchLimits
-        with: {ref: main, fetch-depth: 0, persist-credentials: false}
+        with: {ref: main, fetch-depth: 2147483647, filter: 'blob:none', persist-credentials: false}
       - if: inputs.prepared_run || needs.plan.outputs.kind == 'model' || needs.plan.outputs.kind == 'catalog'
         uses: *checkout
         env: *fetchLimits
