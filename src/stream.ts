@@ -124,6 +124,8 @@ export class Stream {
   }
   get pending(){return this.queue.length+this.busy.size+this.uploads.length+Number(this.groundOnly&&this.groundTiles>0);}
   get errors(){return this.failed.size;}
+  /** Whether the overview can stand in for any missing tile. */
+  get backed(){return this.resident.has('overview');}
   constructor(readonly renderer:Engine, readonly city:CityManifest, private root:string,
     private invalidate:()=>void,private error:(e:Error)=>void,workerURL?:string|URL,overview?:ArrayBuffer,private preview?:Head) {
     // A preview is gone before a second decoder would pay for itself.
