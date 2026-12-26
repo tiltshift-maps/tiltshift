@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "lexington-battle-green/lexington-battle-green",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-25",
+  "description": "Lexington Battle Green, the town common where the first shots of the Revolutionary War were fired on April 19, 1775. The model supplies the Minuteman statue (Henry Hudson Kitson, 1900) on its fieldstone fountain, the 1799 obelisk, the flagpole, the inscribed boulder, a squared stone, benches, paths and trees. It replaces no building. Measured: plan positions from the 2025 aerial; heights above the local ground from 2021 lidar. The statue tops out at 5.4 m, the obelisk at 5.5 m with its ledge at 3.5 m, the flagpole at 31.3 m with crosstrees at 23.2 m, and the boulder at 0.9 m. Tree positions and heights follow the lidar, thinned to one tree per crown and drawn a little lower. Estimated from photos: the split between figure and base, the pose, proportions, clothing and musket of the figure, the number and shape of the stones, the trough, the fence, the flag's size and the tree species. The statue's facing is judged from photos that show the flagpole behind it. The ground varies by about 1 m and the obelisk stands on a low mound; both are drawn flat. Flowers, bench design and night lighting are illustrative. Inscriptions, plaques, signs and the musket carved on the boulder are left out. The 1948 Minute Men relief by Bashka Paeff is left out because it is newer artwork. The two tablets by the flagpole appear in April 2025 photos but not in the aerial, so they are placed by eye. First Parish Church, Buckman Tavern and the visitor center stand across the streets and are not included. The walks along the three streets are left to the map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "position",
+      "record": "Q4257679 revision 2540961150, P625 statement 0D38AB08-6C6A-4EFA-ADBB-80F5FA4641E7",
+      "use": "WGS84 point on the common, used as the origin.",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q4257679.json?revision=2540961150",
+      "terms": "CC0-1.0",
+      "termsUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "MA_CentralEastern_1_2021 EPT, 64 nodes to octree depth 11 around 42.449444, -71.231389. Noise classes 7 and 18 excluded.",
+      "use": "Monument, flagpole and tree heights, and ground levels. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/MA_CentralEastern_1_2021/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "mass-aerial-2025",
+      "record": "Spring 2025 orthoimagery, display tiles at zoom 19 and 20 around 42.449444, -71.231389.",
+      "use": "Edge of the lawn, paths, the square plot of the obelisk, the stone ring, bench pads and tree positions. Source: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS.",
+      "url": "https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery",
+      "terms": "MassGIS-Open",
+      "termsUrl": "https://www.mass.gov/info-details/learn-about-massgis-data"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Lexington_Battle_Green",
+      "use": "History, the monuments' names and dates, and the three bounding streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://freedomsway.org/place/the-lexington-minuteman/",
+      "use": "Unveiled April 19, 1900. Bronze by Henry H. Kitson, fieldstone base, first built as a drinking fountain and watering place, facing the British advance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Minuteman_Statue_on_Lexington_Common.jpg",
+      "use": "Boulder pile, dark top slab, trough, flower bed and stone ring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
+      "use": "Figure from his right: open coat over a buttoned waistcoat, shoulder strap, rolled sleeves, bound gaiters, face, swept and tied hair and how each hand holds the musket."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexington_Minuteman_Statue_-_Henry_Kitson.jpg",
+      "use": "Raised left foot, turned head and the shape of the slab he stands on."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Captain_John_Parker_Statue,_Lexington_MA.jpg",
+      "use": "Statue seen with the flagpole behind, for the direction it faces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Monument_-_Lexington,_MA.JPG",
+      "use": "Obelisk: plinth, shaft with a white tablet, projecting ledge, tapered top and iron fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexington_Battle_Green.JPG",
+      "use": "White flagpole with crosstrees part way up and the flag at the top."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexington_Green_1_wm.jpg",
+      "use": "Shape of the inscribed boulder."
+    }
+  ]
+}
