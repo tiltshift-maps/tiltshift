@@ -96,7 +96,7 @@ async function stageVersion(folder,{pr,base,head,tree,commit,review,images,model
   if(!/^[a-f0-9-]{36}$/.test(version||''))throw Error('Wrangler did not report an uploaded version')
   const index=tree?[]:await json('.cache/share-index.json')
   const places=[...models,...lots.map(l=>[l.city,l.id])]
-  const files=['/instant/chunk.js',...models.map(m=>'/home/license/records/'+m.join('/')+'.json')]
+  const files=['/instant/chunk.js','/ui/lots.json',...models.map(m=>'/home/license/records/'+m.join('/')+'.json')]
   for(const [city,id] of places){
     const place=index.find(c=>c.id===city)?.places.find(p=>p.id===id)
     if(!place)throw Error('Missing share entry '+city+'/'+id)
@@ -145,6 +145,13 @@ export async function activateCatalog(folder){
     if(tip!==base||live.id!==parent||ready&&base!==process.env.BASE){
       requeue()
       console.log('Main advanced. Queued preparation of the catalog against its new parent.')
+      return
+    }
+    // Older signed bundles omitted the standalone directory. Rebuild them
+    // before merging instead of discovering a missing verification file live.
+    if(lots.length&&!existsSync(join(folder,'site/ui/lots.json'))){
+      console.log('Restaging catalog with the standalone directory.')
+      requeue({restage:true})
       return
     }
     // Confirm availability before moving main. An expired version can be
