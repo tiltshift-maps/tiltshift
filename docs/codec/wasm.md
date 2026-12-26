@@ -2,7 +2,7 @@
 
 The worker builds city tiles, overviews and landmark models in Rust, compiled to `wasm/mesh.wasm`. `src/wasm.ts` is the host side. One call takes an unzipped file, with the masks of a tile or the position of a model, and returns every final buffer. Terrain, replaced roads and the sine tables are uploaded once per city.
 
-The module is also the only reader of [packed tiles](packed.md), the smaller copies of a published release. `wasm/encoder/` holds the matching encoder, compiled to `wasm/pack.wasm`.
+The module is also the only reader of [packed tiles](packed.md), the smaller copies of a published release. `wasm/encoder/` holds the matching encoder, compiled to `wasm/pack.wasm`. [Packed landmarks](packed-models.md) have a module of their own, `wasm/models/`, since most views don't need it.
 
 `src/decode.ts` stays the reference. The worker uses it until the module has loaded, when WebAssembly or SIMD is missing, when a page's CSP blocks compilation, after a trap, and for any file the module turns down. It also words the error for a malformed file. After three traps in a row the next 50 files go straight to TypeScript, and then the module gets another try.
 
@@ -19,7 +19,7 @@ A strict CSP needs `'wasm-unsafe-eval'` in the policy that covers the worker. Wi
 You need Rust 1.90.0 with the `wasm32-unknown-unknown` target only to edit `wasm/`. Change the TypeScript and the Rust together, then run the following. A new mask layer has to be added to `layers` in `src/wasm.ts` and to the cuts in `wasm/src/`. The build fails on a layer without a bit.
 
 ```sh
-npm run wasm             # rebuild both binaries and wasm/mesh.sha256
+npm run wasm             # rebuild the three binaries and wasm/mesh.sha256
 npm run wasm -- --check  # compare them with a fresh build
 FUZZ=20000 node --test tests/codec/*.test.mjs
 npm run build && BROWSER=webkit node tests/codec/browser.mjs

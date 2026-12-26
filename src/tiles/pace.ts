@@ -9,12 +9,15 @@ export class Pace {
   models=6;
   private since=0;
   private small=0;
+  /** Downloads so far that came over the network. */
+  heard=0;
   get roomy(){return this.window>=6;}
   arrived(ms:number,bytes:number,url='',model=false) {
     const entry=latest(url);
     // The browser stops recording once its log is full. Without a record
     // of this transfer, assume that an instant answer was a cached one.
     if(entry&&entry.startTime>=performance.now()-ms-5?cached(entry):ms<20)return;
+    this.heard++;
     // One round trip and a share of about 1.6 Mbps per transfer.
     const due=120+bytes/200;
     if(model&&bytes<12000&&ms>=20&&ms<=1.5*due)this.models=Math.min(24,this.models+1);

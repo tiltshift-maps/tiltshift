@@ -15,7 +15,7 @@ pub trait Io {
 
 /// Every symbol keeps at least 1/32768 because the target steps by FLOOR.
 const FLOOR: i32 = 4;
-static TARGET: [Cdf; N] = {
+pub static TARGET: [Cdf; N] = {
     let mut t = [[0i16; N]; N];
     let mut s = 0;
     while s < N {
@@ -49,7 +49,7 @@ impl<'a> Dec<'a> {
     }
     /// Refill below 2^16. Taken about once in four symbols, so do without the branch.
     #[inline(always)]
-    fn fill(&mut self, x: u32) {
+    pub fn fill(&mut self, x: u32) {
         let need = (x < 1 << 16) as u32;
         let w = match self.src.get(self.p..self.p + 2) { Some(b) => u16::from_le_bytes([b[0], b[1]]) as u32, None => 0 };
         self.x = x << (16 * need) | (w & need.wrapping_neg());

@@ -379,7 +379,7 @@ Use a server that exposes the full `tiles/` folder, including `catalog.json`, th
 
 Pass the URL as `tiles`. For your own host, permit cross-origin reads if the origin differs from the app. Keep [data credits and licenses](../../NOTICE.md) with your distribution. `createMap` adds a link to them. If you pass `attributionControl: false`, show `map.tiltshift.dataAttribution` yourself. Detailed coverage currently includes New York, Boston and San Francisco. By default the world basemap also requests external data. `world: false` uses the included overview and city packs.
 
-The decoder uses a blob worker by default. If required by your content security policy, copy `dist/worker.js` to your origin and pass its path as `workerURL`. MapLibre has a separate worker. Serve `dist/mesh.bin` beside the emitted SDK module for optional WebAssembly acceleration. A strict policy may require `'wasm-unsafe-eval'` for that decoder. The TypeScript fallback runs without it.
+The decoder uses a blob worker by default. If required by your content security policy, copy `dist/worker.js` to your origin and pass its path as `workerURL`. MapLibre has a separate worker. Serve `dist/mesh.bin` beside the emitted SDK module for optional WebAssembly acceleration. Put `dist/models.bin` there too. It reads smaller copies of landmarks on a slow connection. A strict policy may require `'wasm-unsafe-eval'` for both. The map looks the same without them.
 
 ## Readiness and cleanup
 

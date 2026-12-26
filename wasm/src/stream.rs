@@ -81,7 +81,7 @@ fn class(v: u32) -> usize { (32 - v.leading_zeros()) as usize }
 
 /// Unsigned below 2^15: class, then up to four leading bits below the top one, then raw.
 #[inline(never)]
-fn unum<I: Io>(io: &mut I, c: usize, v: u32) -> u32 {
+pub fn unum<I: Io>(io: &mut I, c: usize, v: u32) -> u32 {
     let k = io.sym(c, class(v));
     if k < 2 { return k as u32; }
     let n = k as u32 - 1;
@@ -91,7 +91,7 @@ fn unum<I: Io>(io: &mut I, c: usize, v: u32) -> u32 {
 }
 /// Signed, magnitude below 2^15. The second symbol holds the sign and three leading bits.
 #[inline(never)]
-fn num<I: Io>(io: &mut I, c: usize, v: i32) -> i32 {
+pub fn num<I: Io>(io: &mut I, c: usize, v: i32) -> i32 {
     let a = v.unsigned_abs();
     let k = io.sym(c, class(a));
     if k == 0 { return 0; }
@@ -126,7 +126,7 @@ fn cgap<I: Io>(io: &mut I, c: usize, v: u32) -> u32 {
     (1 << t | hi) << (n - t) | io.raw(n - t, v & ((1 << (n - t)) - 1))
 }
 #[inline(never)]
-fn byte<I: Io>(io: &mut I, c: usize, v: usize) -> usize {
+pub fn byte<I: Io>(io: &mut I, c: usize, v: usize) -> usize {
     let h = io.sym(c, v >> 4);
     h << 4 | io.sym(c + 1 + h, v & 15)
 }

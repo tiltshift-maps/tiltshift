@@ -61,7 +61,7 @@
       </div>
       <div><b>Ship</b>
         <a href="#lifecycle" data-find="whenIdle ready remove cleanup update React Vue events error">Readiness and cleanup</a>
-        <a href="#hosting" data-find="tiles city CORS workerURL CSP mesh.bin license world">Host the files</a>
+        <a href="#hosting" data-find="tiles city CORS workerURL CSP mesh.bin models.bin license world">Host the files</a>
         <a href="#trouble" data-find="blank errors debug fallback webgl webgpu fix">Troubleshooting</a>
       </div>
       <p id="none" hidden>No matching topics.</p>
@@ -233,7 +233,7 @@ console.log(stats.activeTiles, stats.errors)</code></pre>
     <section id="hosting">
       <h2>Host the files</h2>
       <p>Serve the complete <code>tiles/</code> directory over HTTP or HTTPS. The root must expose <code>catalog.json</code> and each city folder. Preserve the names of all binary files. For a separate origin, allow cross-origin reads. Keep display credits and the <a href="/home/license/">source notices</a> with your app.</p>
-      <p>The SDK includes its decoder worker. Place <code>dist/mesh.bin</code> beside the emitted SDK module for WebAssembly acceleration. The TypeScript decoder also works on its own. If your content policy restricts blob workers, serve <code>dist/worker.js</code> on your origin and pass its URL as <code>workerURL</code>. Configure the MapLibre worker separately.</p>
+      <p>The SDK includes its decoder worker. Place <code>dist/mesh.bin</code> and <code>dist/models.bin</code> beside the emitted SDK module for WebAssembly acceleration and smaller landmark downloads. The TypeScript decoder also works on its own. If your content policy restricts blob workers, serve <code>dist/worker.js</code> on your origin and pass its URL as <code>workerURL</code>. Configure the MapLibre worker separately.</p>
       <p>If your bundler moves MapLibre into an app chunk, copy <code>maplibre-gl-worker.mjs</code> and <code>maplibre-gl-shared.mjs</code> from <code>node_modules/maplibre-gl/dist/</code> beside the chunk. For a different path, set it before creating the map.</p>
       <pre><code>import { setWorkerUrl } from 'maplibre-gl'
 setWorkerUrl('/assets/maplibre-gl-worker.mjs')</code></pre>

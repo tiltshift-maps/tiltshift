@@ -1,8 +1,9 @@
-// Compile the tile decoder in wasm/ to wasm/mesh.wasm, and the encoder in
-// wasm/encoder/ to wasm/pack.wasm. Both are checked in so that everyone else
+// Compile the tile decoder in wasm/ to wasm/mesh.wasm, the reader of packed
+// landmarks in wasm/models/ to wasm/models.wasm, and the encoder in
+// wasm/encoder/ to wasm/pack.wasm. All are checked in so that everyone else
 // can build the SDK and publish tiles without Rust.
-//   npm run wasm             build and replace the binary
-//   npm run wasm -- --check  fail if the binary doesn't match its source
+//   npm run wasm             build and replace the binaries
+//   npm run wasm -- --check  fail if a binary doesn't match its source
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {readFileSync,readdirSync,writeFileSync} from 'node:fs';
@@ -19,7 +20,7 @@ export function sources() {
   const hash=createHash('sha256').update(VERSION);
   const list=dir=>readdirSync(root+dir).sort().map(f=>dir+'/'+f);
   for(const file of ['Cargo.toml','Cargo.lock','.cargo/config.toml',...list('src'),
-    'encoder/Cargo.toml','encoder/Cargo.lock',...list('encoder/src')])
+    ...['models','encoder'].flatMap(crate=>[crate+'/Cargo.toml',crate+'/Cargo.lock',...list(crate+'/src')])])
     hash.update('\0'+file+'\0').update(file.endsWith('.bin')?readFileSync(root+file):readFileSync(root+file,'utf8').replaceAll('\r\n','\n'));
   return hash.digest('hex');
 }
@@ -31,11 +32,13 @@ export function compiler() {
     && readdirSync(run('--print','sysroot').stdout.trim()+'/lib/rustlib').includes(TARGET);
 }
 const sha=code=>createHash('sha256').update(code).digest('hex');
+const crates={mesh:'',models:'models',pack:'encoder'};
+const each=work=>Object.fromEntries(Object.entries(crates).map(([name,crate])=>[name,work(name,crate)]));
 /** What mesh.sha256 holds: the source, and the binaries built from it. */
-export const record=({mesh,pack})=>`${sources()} source\n${sha(mesh)} mesh.wasm\n${sha(pack)} pack.wasm\n`;
+export const record=code=>`${sources()} source\n`+Object.keys(crates).map(name=>`${sha(code[name])} ${name}.wasm\n`).join('');
 /** The checked-in binaries. */
-export const binaries=()=>({mesh:readFileSync(root+'mesh.wasm'),pack:readFileSync(root+'pack.wasm')});
-export const compile=()=>({mesh:cargo('','tiltshift_mesh'),pack:cargo('encoder','tiltshift_pack')});
+export const binaries=()=>each(name=>readFileSync(root+name+'.wasm'));
+export const compile=()=>each((name,crate)=>cargo(crate,'tiltshift_'+name));
 function cargo(crate,name) {
   // Paths of this checkout must not leak into the binary.
   const target=join(tmpdir(),'tiltshift-wasm-'+createHash('sha256').update(root+crate).digest('hex').slice(0,12));
@@ -52,12 +55,11 @@ if(process.argv[1]===fileURLToPath(import.meta.url)) {
   const code=compile();
   if(process.argv.includes('--check')) {
     const have=binaries();
-    if(!code.mesh.equals(have.mesh)||!code.pack.equals(have.pack)||record(code)!==readFileSync(root+'mesh.sha256','utf8').replaceAll('\r\n','\n'))
+    if(Object.keys(code).some(name=>!code[name].equals(have[name]))||record(code)!==readFileSync(root+'mesh.sha256','utf8').replaceAll('\r\n','\n'))
       throw Error('wasm/ is stale. Run npm run wasm');
   } else {
-    writeFileSync(root+'mesh.wasm',code.mesh);
-    writeFileSync(root+'pack.wasm',code.pack);
+    for(const name in code)writeFileSync(root+name+'.wasm',code[name]);
     writeFileSync(root+'mesh.sha256',record(code));
   }
-  console.log(`mesh.wasm ${code.mesh.length} B · pack.wasm ${code.pack.length} B`);
+  console.log(Object.keys(code).map(name=>`${name}.wasm ${code[name].length} B`).join(' · '));
 }

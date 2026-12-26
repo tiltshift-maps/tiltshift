@@ -140,7 +140,7 @@ test('every tile gets a packed copy, once per format',async t=>{
   const small=await read(`k/1/${id}/boston/3/0_0.bkt`)
   assert.ok(small.subarray(0,4).equals(Buffer.from('BK03'))&&small.length<real.length*.75)
   assert.equal(String(await read(`k/1/${id}/boston/3/1_-4.bkt`)),'tile 1','a file that does not pack keeps its bytes')
-  assert.equal(log.filter(l=>l.file.startsWith('k/')).length,7,'only tiles')
+  assert.equal(log.filter(l=>l.file.startsWith('k/')).length,7,'landmarks go elsewhere')
 
   // The same release as it was before packed copies existed.
   const plain=JSON.stringify({...index,packed:undefined}),old=createHash('sha256').update(plain).digest('hex')
@@ -172,6 +172,73 @@ test('every tile gets a packed copy, once per format',async t=>{
   assert.equal(packedURL({store:{folders:['./']}},root,'3/9_9.bkt'),undefined)
   await call(source,'publish')
   assert.equal((await pin()).id,last,'nothing changed')
+})
+
+test('every landmark gets a packed copy, once per format and apart from tiles',async t=>{
+  const {bucket,url,call,pin,put,source,log,dir}=await setup(t)
+  const read=path=>readFile(join(bucket,path)),l=()=>log.filter(l=>l.file.startsWith('l/')).map(l=>l.file).sort()
+  const k=()=>log.filter(l=>l.file.startsWith('k/')).length
+  const {outputFiles}=await build({entryPoints:['src/tiles/store.ts'],bundle:true,write:false,format:'esm'})
+  const {modelURL,packedURL,tileURL}=await import('data:text/javascript;base64,'+Buffer.from(outputFiles[0].contents).toString('base64'))
+  const look=async(id,file)=>{
+    const root=`${url}p/${id}/boston/`,city=await (await fetch(root+'city.json')).json()
+    return {city,root,plain:tileURL(city,root,file),small:modelURL(city,root,file)}
+  }
+  const model='landmarks/fenway-park-small.bkm',real=await readFile('tiles/boston/'+model)
+  await put(source,'boston/'+model,real)
+  await call(source,'publish')
+  const first=(await pin()).id,index=JSON.parse(await read(`p/${first}.json`))
+  assert.deepEqual([index.packed,index.models],[1,1])
+  assert.deepEqual(l(),[`l/1/${first}/boston/landmarks/fenway-park-small.bkm`,`l/1/${first}/boston/landmarks/fenway.bkm`])
+  const small=await read(`l/1/${first}/boston/${model}`)
+  assert.ok(small.subarray(0,4).equals(Buffer.from('BL01'))&&small.length<real.length*.75)
+  assert.equal(String(await read(`l/1/${first}/boston/landmarks/fenway.bkm`)),'ballpark','a file that does not pack keeps its bytes')
+
+  // The same release as it was before packed landmarks existed.
+  const plain=JSON.stringify({...index,models:undefined}),old=createHash('sha256').update(plain).digest('hex'),before=old.slice(0,16)
+  const strip=text=>text.replace(/,"models":\{[^}]*\}/,'').replaceAll(first,before)
+  for(const {file} of [...log])if(file.startsWith(`p/${first}/`)){
+    const data=await read(file)
+    await put(bucket,file.replace(first,before),file.endsWith('city.json')?strip(String(data)):data)
+  }
+  await put(bucket,`p/${before}.json`,plain)
+  const lock=join(dir,'tiles.json'),earlier=JSON.stringify({...await pin(),id:before,index:old})
+  await writeFile(lock,earlier)
+  assert.equal((await look(before,model)).small,undefined,'a new SDK with an older release')
+  await call(join(dir,'copy'));await call(join(dir,'copy'),'check')
+
+  // A release of models alone packs all of them once. Tiles stay out of it.
+  log.length=0
+  await call(source,'publish','--models')
+  const next=(await pin()).id
+  assert.deepEqual(l(),[`l/1/${before}/boston/landmarks/fenway-park-small.bkm`,`l/1/${before}/boston/landmarks/fenway.bkm`],'under the folder of the original')
+  assert.equal(k(),0)
+  assert.equal((await look(next,model)).small,`${url}l/1/${before}/boston/${model}`)
+  await call(join(dir,'copy'));await call(join(dir,'copy'),'check')
+
+  // Rename one, change another. Only those are packed.
+  log.length=0
+  await rm(join(source,'boston/landmarks/fenway.bkm'))
+  await put(source,'boston/landmarks/park.bkm','ballpark')
+  await assert.rejects(call(source,'publish','--models'),/1 files of .* are missing here/)
+  await put(source,'boston/'+model,await readFile('tiles/boston/landmarks/fenway-park.bkm'))
+  await call(source,'publish','--models','--allow-removals')
+  const last=(await pin()).id
+  assert.deepEqual(l(),[`l/1/${last}/boston/landmarks/fenway-park-small.bkm`,`l/1/${last}/boston/landmarks/park.bkm`])
+  assert.equal(k(),0)
+  const {city,root,small:at}=await look(last,model)
+  assert.equal(at,`${url}l/1/${last}/boston/${model}`)
+  assert.ok((await fetch(at)).ok)
+  assert.equal(packedURL(city,root,'3/0_-4.bkt'),`${url}k/1/${before}/boston/3/0_-4.bkt`,'tiles as before')
+  assert.equal(modelURL({store:{...city.store,models:{...city.store.models,format:2}}},root,model),undefined,'a format from the future')
+  log.length=0
+  await call(source,'publish')
+  assert.deepEqual([(await pin()).id,log.length],[last,0],'nothing changed')
+
+  // Back to the earlier pin: that release is still whole.
+  await writeFile(lock,earlier)
+  assert.equal((await fetch((await look(before,model)).plain)).ok,true)
+  await call(join(dir,'back'));await call(join(dir,'back'),'check')
 })
 
 test('a failed upload leaves the pinned release alone and can run again',async t=>{

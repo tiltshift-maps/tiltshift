@@ -27,11 +27,13 @@ for(const [i,job] of jobs.entries()) {
   job.id=i+1;
   job.want=[mesh.vertices,mesh.indices,mesh.clusters,mesh.water,mesh.field?.values,mesh.wires,...mesh.instances].map(digest);
 }
-// The same tiles once more, packed. Without the module the worker asks for
-// the plain copy.
+// The same tiles and landmarks once more, packed. Without the modules the
+// worker asks for the plain copy.
 const pack=await packer(),packed=new Map();
-for(const job of jobs.filter(j=>j.masks)) {
-  packed.set('/'+root+job.path+'.packed',pack(readFileSync(root+job.path)));
+for(const job of jobs.filter(j=>!j.overview)) {
+  const small=pack(readFileSync(root+job.path),!!job.position);
+  if(!small)continue;
+  packed.set('/'+root+job.path+'.packed',small);
   jobs.push({...job,id:jobs.length+1,path:job.path+'.packed',packed:true});
 }
 function digest(a) {
@@ -56,7 +58,7 @@ const server=http.createServer((req,res)=>{
   const url=new URL(req.url,'http://localhost'),policy=policies[url.pathname.slice(1)];
   if(policy)res.setHeader('Content-Security-Policy',policy);
   if(url.pathname==='/worker.js')res.end(readFileSync('dist/worker.js'));
-  else if(url.pathname==='/mesh.bin'){asked.push(req.url);res.end(readFileSync('dist/mesh.bin'));}
+  else if(/^\/(mesh|models)\.bin$/.test(url.pathname)){asked.push(url.pathname);res.end(readFileSync('dist'+url.pathname));}
   else if(url.pathname==='/bad.bkt')res.end(bad);
   else if(packed.has(url.pathname))res.end(packed.get(url.pathname));
   else if(url.pathname.startsWith('/tiles/')&&jobs.some(j=>url.pathname==='/'+root+j.path))res.end(readFileSync('.'+url.pathname));
@@ -77,8 +79,8 @@ async function run({jobs,terrain,ways,root,rounds}) {
   const code=await (await fetch('/worker.js')).text();
   const worker=new Worker(URL.createObjectURL(new Blob([watch,code],{type:'text/javascript'})));
   let compiled,wake,fail,settle,count={built:0,traps:0};
-  const settled=new Promise(done=>settle=done);
-  worker.onmessage=({data})=>{if('compiled' in data){compiled=data.compiled;settle();}else if('built' in data)count=data;else if(!data.ready)wake(data);};
+  let settled=new Promise(done=>settle=done);
+  worker.onmessage=({data})=>{if('compiled' in data){compiled=data.compiled;settle();}else if('built' in data)count=data;else if(!data.ready&&!data.unpacks)wake(data);};
   worker.onerror=e=>fail(Error(e.message));
   if(terrain.detail)terrain.detail.offsets=new Map(terrain.detail.offsets.map(([k,v])=>[k,Int16Array.from(v)]));
   worker.postMessage({grid:{...terrain,values:Int16Array.from(terrain.values)},ways});
@@ -89,6 +91,9 @@ async function run({jobs,terrain,ways,root,rounds}) {
   await send({...jobs[0],data:await (await fetch('/'+root+jobs[0].path)).arrayBuffer()});
   const early=count.built;
   worker.postMessage({code:new URL('/mesh.bin',location.href).href});
+  await settled;
+  settled=new Promise(done=>settle=done);
+  worker.postMessage({models:new URL('/models.bin',location.href).href});
   await settled;
   await new Promise(done=>setTimeout(done,50));
   for(const {path,packed,...job} of jobs) {
@@ -134,7 +139,7 @@ try {
       assert.deepEqual(after,{built:regular.built+2,traps:2},'the tile after a trap is built by the module');
     } else assert.equal(after.built,0);
     // A browser which won't compile the module doesn't download it either.
-    assert.equal(asked.length,compiled?1:0);
+    assert.deepEqual(asked,compiled?['/mesh.bin','/models.bin']:[]);
     asked.length=0;
     await page.close();
   }

@@ -13,7 +13,7 @@ import {existsSync} from 'node:fs'
 import {glob,mkdir,readFile,rename,stat,writeFile} from 'node:fs/promises'
 import {dirname,extname,join,resolve,sep} from 'node:path'
 import {fileURLToPath} from 'node:url'
-import {FORMAT,pack,tiled} from './pack.mjs'
+import {FORMAT,MODELS,modeled,pack,tiled} from './pack.mjs'
 import {copy,put,ready} from './r2.mjs'
 
 const root=resolve(process.env.TILTSHIFT_OUT||'tiles'),lock='tiles.json'
@@ -105,22 +105,23 @@ export async function release(pin){
 // ones write their own folder as null, since the hash of the list names it.
 export function parse(data,id){
   const doc=JSON.parse(data)
-  return doc.version===2?{files:doc.files,folders:doc.folders.map(f=>f??id),packed:doc.packed}:{files:doc,folders:[id]}
+  return doc.version===2?{files:doc.files,folders:doc.folders.map(f=>f??id),packed:doc.packed,models:doc.models}:{files:doc,folders:[id]}
 }
 export const placed=({files,folders},name)=>folders[files[name][2]??0]+'/'+name
 // The map reads these before or without a city.json, so every release has them.
 export const front=name=>!/^[a-z0-9-]+\/(\d+|paint|landmarks)\//.test(name)
 /** What the map needs to find the shared files of one city. The addresses are
  * relative, so that a mirror of the whole bucket works too. */
-export function store({files,folders,packed},id,city){
+export function store({files,folders,packed,models},id,city){
   const names=Object.keys(files).filter(n=>n.startsWith(city+'/')&&!front(n)),count=new Map()
   for(const n of names){const f=folders[files[n][2]??0];count.set(f,(count.get(f)??0)+1)}
   const order=[...count.keys()].sort((a,b)=>count.get(b)-count.get(a)||(a<b?-1:1))
-  if(!order.length||!packed&&order.length===1&&order[0]===id)return
+  if(!order.length||!packed&&!models&&order.length===1&&order[0]===id)return
   const other={}
   for(const n of names){const i=order.indexOf(folders[files[n][2]??0]);if(i)other[n.slice(city.length+1)]=i}
+  const copies=(top,format)=>({format,folders:order.map(f=>`../../../${top}/${format}/${f}/${city}/`)})
   return {folders:order.map(f=>f===id?'./':`../../${f}/${city}/`),...order.length>1?{files:other}:{},
-    ...packed?{packed:{format:packed,folders:order.map(f=>`../../../k/${packed}/${f}/${city}/`)}}:{}}
+    ...packed?{packed:copies('k',packed)}:{},...models?{models:copies('l',models)}:{}}
 }
 // Added as text at the start, so a download can take out exactly this again.
 const prefix=(list,id,name)=>{
@@ -174,13 +175,12 @@ export async function pullFiles(names,limit,download){
   }
 }
 async function pull(mode){
-  const {pin,files,folders,packed,base,need,extra}=await differences(mode)
-  const list={files,folders,packed}
+  const {need,extra,...found}=await differences(mode),{pin,files}=found
   const bytes=need.reduce((sum,n)=>sum+files[n][1],0)
   console.log(`Tiles ${pin.id} · ${need.length} of ${Object.keys(files).length} files to download · ${(bytes/1e6).toFixed(1)} MB`)
   let done=0
   await pullFiles(need,process.env.GITHUB_ACTIONS?12:48,async name=>{
-    const data=await readPinned({base,pin,...list},name)
+    const data=await readPinned(found,name)
     const file=join(root,name),part=file+'.'+process.pid+'.part'
     await mkdir(dirname(file),{recursive:true})
     await writeFile(part,data)
@@ -198,8 +198,9 @@ async function check(mode){
 }
 /** Publish only what changed since the pinned release. The new folder has the
  * changed files and a small front, and leads to older folders for the rest.
- * A smaller copy of each tile goes to k/FORMAT/, under the folder of the
- * original. Those of older folders are there already, except once per format. */
+ * A smaller copy of each tile goes to k/FORMAT/ and of each landmark model to
+ * l/MODELS/, under the folder of the original. Those of older folders are
+ * there already, except once per format. */
 async function publish(...flags){
   const dry=flags.includes('--dry-run'),force=flags.includes('--allow-removals')
   const sparse=flags.includes('--models'),old=existsSync(lock)?await release():undefined
@@ -231,13 +232,13 @@ async function publish(...flags){
   if(removed.length&&!force)
     throw Error(`${removed.length} files of ${old.pin.id} are missing here, such as ${removed[0]}. Run npm run tiles first, or add --allow-removals`)
   const changed=names.filter(n=>old?.files[n]?.[0]!==have[n][0])
-  if(old&&!changed.length&&!removed.length&&old.packed===FORMAT){console.log('Nothing changed since '+old.pin.id);return}
+  if(old&&!changed.length&&!removed.length&&old.packed===FORMAT&&old.models===MODELS){console.log('Nothing changed since '+old.pin.id);return}
   const used=new Map()
   const where=name=>front(name)||old?.files[name]?.[0]!==have[name][0]?null:old.folders[old.files[name][2]??0]
   for(const n of names)used.set(where(n),(used.get(where(n))??0)+1)
   const folders=[...used.keys()].sort((a,b)=>used.get(b)-used.get(a)||(String(a)<String(b)?-1:1))
   const files=Object.fromEntries(names.map(n=>{const i=folders.indexOf(where(n));return [n,i?[...have[n],i]:have[n]]}))
-  const index=JSON.stringify({version:2,folders,files,packed:FORMAT}),id=sha(index).slice(0,16),list=parse(index,id)
+  const index=JSON.stringify({version:2,folders,files,packed:FORMAT,models:MODELS}),id=sha(index).slice(0,16),list=parse(index,id)
   // Prepare the folder first. Then a failed upload can simply run again.
   const stage=resolve('.cache/release',id),own=names.filter(n=>where(n)===null)
   // The pinned hash excludes the city storage prefix. Only server-copy a
@@ -251,9 +252,12 @@ async function publish(...flags){
     await writeFile(file,wrap(await readFile(join(root,n)),prefix(list,id,n)))
   })
   await writeFile(stage+'.json',index)
-  const small=names.filter(n=>tiled(n)&&(where(n)===null||old?.packed!==FORMAT))
-  const spot=n=>`k/${FORMAT}/${where(n)??id}/${n}`,staged=n=>resolve('.cache/release',spot(n))
-  const saved=await pack(small,n=>readFile(join(root,n)),async(n,data)=>{
+  const fresh=(kind,format,known)=>names.filter(n=>kind(n)&&(where(n)===null||known!==format))
+  const kinds={tiles:fresh(tiled,FORMAT,old?.packed),models:fresh(modeled,MODELS,old?.models)}
+  const small=Object.values(kinds).flat()
+  const spot=n=>`${modeled(n)?'l/'+MODELS:'k/'+FORMAT}/${where(n)??id}/${n}`,staged=n=>resolve('.cache/release',spot(n))
+  const saved={}
+  for(const kind in kinds)saved[kind]=await pack(kinds[kind],n=>readFile(join(root,n)),async(n,data)=>{
     await mkdir(dirname(staged(n)),{recursive:true})
     await writeFile(staged(n),data)
   })
@@ -261,8 +265,10 @@ async function publish(...flags){
   console.log(`Release ${id} · ${names.length} files · ${changed.length} changed · ${send.length} to upload · ${(size/1e6).toFixed(2)} MB`)
   for(const n of changed.slice(0,12))console.log('  '+n)
   if(changed.length>12)console.log(`  and ${changed.length-12} more`)
-  if(small.length)console.log(`Packed ${small.length} tiles · ${(saved.before/1e6).toFixed(2)} to ${(saved.after/1e6).toFixed(2)} MB · ${saved.kept} stay as they are`)
-  if(saved.odd.length)console.log(`Could not pack ${saved.odd.length} tiles, such as ${saved.odd[0]}. They stay gzip, but look at why`)
+  for(const [kind,{files,before,after,kept,odd}] of Object.entries(saved)){
+    if(files)console.log(`Packed ${files} ${kind} · ${(before/1e6).toFixed(2)} to ${(after/1e6).toFixed(2)} MB · ${kept} stay as they are`)
+    if(odd.length)console.log(`Could not pack ${odd.length} ${kind}, such as ${odd[0]}. They stay gzip, but look at why`)
+  }
   const pin=JSON.stringify({version:1,id,index:sha(index),files:names.length,
     bytes:names.reduce((sum,n)=>sum+have[n][1],0),url:old?.pin.url??'https://tiles.tiltshiftmaps.com/'},null,2)+'\n'
   if(dry){console.log('Prepared in '+stage+'. Nothing was uploaded');return}

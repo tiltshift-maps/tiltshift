@@ -35,7 +35,7 @@ fn flat() -> Prior { Prior { m: vec![normal(&[0; 16]); CONTEXTS], rate: vec![5; 
 fn main() {
     let a: Vec<String> = std::env::args().collect();
     let fs = tiles(&a[2]);
-    let mut p = Prior::read(packed::PRIOR).unwrap_or_else(flat);
+    let mut p = Prior::read(packed::PRIOR, CONTEXTS).unwrap_or_else(flat);
     if a[1] == "train" {
         let lambda: f64 = a.get(3).map(|s| s.parse().unwrap()).unwrap_or(40000.);
         p = flat();
@@ -60,7 +60,7 @@ fn main() {
                 }
             }
             // Measure each rate from the prior which will ship.
-            let q = Prior::read(&data).unwrap();
+            let q = Prior::read(&data, CONTEXTS).unwrap();
             let costs = par(&logs, |l| {
                 let mut t = vec![[0f32; 7]; k];
                 let mut m: Vec<[Cdf; 7]> = q.m.iter().map(|m| [*m; 7]).collect();
@@ -84,7 +84,7 @@ fn main() {
             }
             println!("  {k} models, estimate {:.0}", total / 8.);
             std::fs::write(concat!(env!("CARGO_MANIFEST_DIR"), "/../src/prior.bin"), &data).unwrap();
-            p = Prior::read(&data).unwrap();
+            p = Prior::read(&data, CONTEXTS).unwrap();
         }
     }
     let r = par(&fs, |f| {

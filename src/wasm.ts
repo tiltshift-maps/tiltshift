@@ -22,7 +22,7 @@ const LIMIT=32*1024*1024;
 /** After this many traps in a row, leave some files to TypeScript. */
 const TRAPS=3,REST=50;
 /** The smallest module with a SIMD instruction. */
-const PROBE=new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11]);
+export const PROBE=new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11]);
 
 function trig() {
   const out:number[]=[];

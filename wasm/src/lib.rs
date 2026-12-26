@@ -105,7 +105,7 @@ pub unsafe extern "C" fn start(at: *const u8) {
     let full = (cells > 0).then(|| Relief::new([x, y, step, width, height, scale], values, index, patches));
     let relief = [full.map(|r| r.overview(&ARENA)), full.map(Relief::plain), full];
     let mut state = Buf::with_capacity(&ARENA, 1);
-    let prior = Prior::read(packed::PRIOR).map(|p| &*Box::leak(Box::new(p)));
+    let prior = Prior::read(packed::PRIOR, stream::CONTEXTS).map(|p| &*Box::leak(Box::new(p)));
     state.push(State { relief, ways, trig, prior });
     STATE.0.set(Some(&state.finish()[0]));
     BASE.0.set(ARENA.mark());
