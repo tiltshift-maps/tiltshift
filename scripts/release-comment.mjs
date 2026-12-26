@@ -196,7 +196,8 @@ export async function main([action,state],{repo,event,run,pull,preparedBase,api=
     const id=run.split('/').pop()
     const duration=timing(id,nowISO)
     const note=`<!-- prepared ${id} ${preparedBase} -->\n**Ready to ship** · [Staged build](${run}) against \`${preparedBase.slice(0,7)}\`${duration?' · Preparation '+duration:''}\n\n`
-    return write(old,pull,comment(head).replace(empty,note+empty))
+    write(old,pull,comment(head).replace(empty,note+empty))
+    return {ready:true}
   }
   if(action==='start'||action==='promote'){
     const head=ticked(event)
@@ -274,6 +275,7 @@ if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
   if(process.argv[2]==='refresh')await settle('repos/'+repo,id)
   const result=await main(process.argv.slice(2),{repo,pull,request:fetch,preparedBase:process.env.BASE,attempt:process.env.GITHUB_RUN_ATTEMPT,
     event:JSON.parse(await readFile(path,'utf8')),run:`${server}/${repo}/actions/runs/${id}`})
+  if(result?.ready&&process.env.GITHUB_OUTPUT)await appendFile(process.env.GITHUB_OUTPUT,'ready=true\n')
   if(process.argv[2]==='promote'&&result?.approved){
     const {head,prepared_run,base}=result.approved
     await appendFile(process.env.GITHUB_OUTPUT,`head=${head}\nprepared_run=${prepared_run}\nbase=${base}\n`)

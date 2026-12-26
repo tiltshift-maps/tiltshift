@@ -4,6 +4,7 @@ import {execFile,execFileSync} from 'node:child_process'
 import {appendFileSync,readFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import {setTimeout as sleep} from 'node:timers/promises'
+import {phase} from './release-progress.mjs'
 import {forkModel,releasable} from './release-comment.mjs'
 
 const repo='tiltshift-maps/tiltshift'
@@ -177,6 +178,7 @@ async function main(action){
       console.log('Main advanced. Queued the code tests against its new parent.')
       return
     }
+    await phase('merge')
     const {kind,tree}=candidate()
     if(kind!=='code'||tree!==process.env.TREE)throw Error('The tested merge no longer matches this PR')
     const commit=git('commit-tree',tree,'-p',base,'-p',head,'-m','Merge pull request #'+pull)

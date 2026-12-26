@@ -55,8 +55,9 @@ jobs:
     if: github.repository == 'tiltshift-maps/tiltshift' && github.ref == 'refs/heads/main' && !inputs.prepared_run
     runs-on: ubuntu-24.04
     timeout-minutes: 45
-    permissions: {contents: read, pull-requests: write, actions: read}
+    permissions: {contents: read, pull-requests: write, actions: read, checks: write}
     outputs:
+      progress: ${{ steps.planned.outputs.progress }}
       batch: ${{ steps.batch.outputs.enabled }}
       kind: ${{ steps.cached.outputs.catalog_run && 'catalog' || steps.plan.outputs.kind }}
       site: ${{ steps.plan.outputs.site }}
@@ -77,6 +78,12 @@ jobs:
       - &node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: {node-version: 24}
+      - name: Show PR validation
+        continue-on-error: true
+        run: node scripts/release-progress.mjs validate
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
       - id: plan
         run: node scripts/release-queue.mjs plan
         env:
@@ -107,6 +114,19 @@ jobs:
           !inputs.fork_model && github.run_attempt == 1 &&
           steps.plan.outputs.kind == 'model' && !steps.cached.outputs.catalog_run
         run: echo 'enabled=true' >> "$GITHUB_OUTPUT"
+
+      - id: planned
+        name: Report plan and start the build timer
+        if: always()
+        continue-on-error: true
+        run: node scripts/release-progress.mjs planned
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+          KIND: ${{ steps.plan.outputs.kind }}
+          CATALOG: ${{ steps.cached.outputs.catalog_run }}
+          ARTIFACT: ${{ steps.cached.outputs.run }}
 
   # The candidate runs without any release credentials.
   build:
@@ -241,10 +261,14 @@ jobs:
       ((needs.plan.outputs.kind == 'model' && !needs.plan.outputs.catalog_run && inputs.operation != 'prepare') ||
        (inputs.operation == 'prepare' && needs.plan.outputs.site && needs.plan.outputs.base == github.sha))
     environment: release
-    permissions: {contents: read, pull-requests: read, actions: read}
+    permissions: {contents: read, pull-requests: read, actions: read, checks: write}
+    env:
+      RELEASE_PROGRESS: '1'
+      PREVIOUS_CHECK: ${{ needs.plan.outputs.progress }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     outputs:
+      progress: ${{ steps.staged.outputs.progress }}
       covered: ${{ steps.validate.outputs.covered }}
       rebuild: ${{ steps.validate.outputs.rebuild }}
       catalog_name: ${{ steps.pin.outputs.name }}
@@ -252,6 +276,10 @@ jobs:
     steps:
       - *main
       - *node
+      - name: Report the build and start verification
+        continue-on-error: true
+        run: node scripts/release-progress.mjs ${{ needs.plan.outputs.kind == 'model' && 'verify' || 'restore' }}
+        env: *token
       - if: needs.plan.outputs.kind == 'model'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with: {python-version: '3.13'}
@@ -336,6 +364,17 @@ jobs:
         if: steps.validate.outputs.members && steps.bundle.outcome == 'success'
         run: echo 'Staged a combined catalog'
 
+      - id: staged
+        name: Report staging
+        if: always()
+        continue-on-error: true
+        run: node scripts/release-progress.mjs staged
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+          OPERATION: ${{ inputs.operation }}
+          OBSOLETE: ${{ !steps.pin.outputs.name }}
+
   publish:
     needs: [plan, build, stage]
     if: >-
@@ -354,6 +393,8 @@ jobs:
     timeout-minutes: 45
     permissions: {contents: write, pull-requests: write, checks: write, actions: write}
     env:
+      RELEASE_PROGRESS: '1'
+      PREVIOUS_CHECK: ${{ needs.stage.outputs.progress || needs.plan.outputs.progress }}
       APPROVED_AT: ${{ inputs.approved_at }}
       PREPARED_RUN: ${{ inputs.prepared_run || needs.plan.outputs.catalog_run }}
       REPLAN_COUNT: ${{ inputs.replan_count }}
@@ -387,6 +428,10 @@ jobs:
       - if: steps.runtime.outputs.ready != 'true'
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with: {node-version: 24}
+      - name: Report queue time
+        continue-on-error: true
+        run: node scripts/release-progress.mjs publishing
+        env: *token
       - if: needs.plan.outputs.kind == 'code'
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
@@ -451,23 +496,44 @@ jobs:
           npm run site -- deploy-prepared
           node scripts/release-queue.mjs verify
 
+      - name: Report publication
+        if: always()
+        continue-on-error: true
+        run: node scripts/release-progress.mjs close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+          OBSOLETE: ${{ steps.activate.outputs.restaged == 'true' || steps.merge.outputs.restaged == 'true' }}
+
   finished:
     needs: [plan, build, stage, publish]
     if: >-
       always() && github.repository == 'tiltshift-maps/tiltshift' && github.ref == 'refs/heads/main' &&
-      (inputs.operation == 'release' || (needs.stage.result == 'success' && needs.stage.outputs.catalog_name))
+      (inputs.operation == 'release' || needs.stage.outputs.catalog_name ||
+       (needs.stage.result == 'skipped' && needs.plan.outputs.progress && needs.plan.outputs.progress != 'null'))
     runs-on: ubuntu-24.04
     timeout-minutes: 5
-    permissions: {contents: read, pull-requests: write, actions: write}
+    permissions: {contents: read, pull-requests: write, actions: write, checks: write}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         env: *fetchLimits
         with: {ref: main, persist-credentials: false, sparse-checkout: scripts}
-      - if: inputs.operation != 'release' && !cancelled()
+      - id: ready
+        if: inputs.operation != 'release' && needs.stage.outputs.catalog_name && !cancelled()
         run: node scripts/release-comment.mjs ready
         env:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ needs.stage.outputs.base }}
+      - name: Report readiness or a stopped build
+        if: always() && (inputs.operation != 'release' || needs.build.result == 'failure' || needs.build.result == 'cancelled')
+        continue-on-error: true
+        run: node scripts/release-progress.mjs close
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_CHECK: ${{ needs.stage.outputs.progress || needs.plan.outputs.progress }}
+          RESULT: ${{ needs.build.result == 'failure' && 'failure' || needs.build.result == 'cancelled' && 'cancelled' || job.status }}
+          OBSOLETE: ${{ needs.stage.outputs.catalog_name && !steps.ready.outputs.ready }}
       - id: rebuild
         if: needs.stage.result == 'success' && needs.stage.outputs.rebuild == 'true' && !cancelled()
         run: node scripts/release-queue.mjs rebuild

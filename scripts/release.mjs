@@ -9,6 +9,7 @@
 //   npm run release -- --build FOLDER --pull NUMBER      build, without a key
 //   npm run release -- --publish FOLDER --pull NUMBER    take that build live
 // Add --head COMMIT to stop if the pull request has anything newer.
+import {phase} from './release-progress.mjs'
 import {needsRebuild} from './model-artifact.mjs'
 import {readPinned,release} from './tiles.mjs'
 import {pushMain} from './release-queue.mjs'
@@ -305,6 +306,7 @@ async function main(){
       await run(bare,python,'tests/website/audit.py','--bundles')
       await node('tests/website/license.mjs')
     }
+    await phase('tiles')
     say('Uploading the tiles')
     if(models.length)await run(process.env,process.execPath,'scripts/tiles.mjs','publish','--models')
   }else{
