@@ -1,0 +1,132 @@
+{
+  "id": "wellesley",
+  "name": "Wellesley",
+  "origin": [
+    -71.278639,
+    42.29885
+  ],
+  "home": {
+    "center": [
+      -71.30519429,
+      42.29306683
+    ],
+    "zoom": 17.58,
+    "bearing": 62,
+    "pitch": 58,
+    "altitude": 17
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "0151252e0d8541a7ebafbb27ad14b5c319426b2d7f704e9bfa7ef605686924a9"
+    },
+    {
+      "name": "TIGERweb county subdivisions",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "2502174175",
+      "sha256": "2c9d6e8706bf4147f6e6fce911e854914844a8df347634b2f45ae6e3d6984adc"
+    },
+    {
+      "name": "USGS 3DEP MA_CentralEastern_1_2021",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/MA_CentralEastern_1_2021/ept.json",
+      "depth": 9,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "68adfe80e074a89784592e424a49a12eb5a681cc5a8bcb26c46d3e8a08503828",
+      "nodesSha256": "eddc065062388e097b2d46c0a196956165fd6063cc7e8d7b352cd01423366c60"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "wellesley"
+  ],
+  "sha256": "1d9a5834622809207e88e8200147578dcc8a26fb74e904c43ab19191a0fa3ba3",
+  "packId": "wellesley-city",
+  "vegetationRegions": [
+    "wellesley"
+  ],
+  "worldReplacements": [
+    "galen-stone-tower"
+  ],
+  "retainedWings": {
+    "57231495": "galen-stone-tower"
+  },
+  "wingSections": {
+    "57231495": [
+      {
+        "name": "crossing",
+        "ring": [
+          [
+            -71.30554506,
+            42.29239593
+          ],
+          [
+            -71.30536841,
+            42.29263166
+          ],
+          [
+            -71.30547464,
+            42.29267522
+          ],
+          [
+            -71.30565128,
+            42.29243949
+          ]
+        ],
+        "height": 19.1
+      },
+      {
+        "name": "south",
+        "ring": [
+          [
+            -71.30537267,
+            42.29227389
+          ],
+          [
+            -71.30516659,
+            42.29254891
+          ],
+          [
+            -71.30597389,
+            42.29287993
+          ],
+          [
+            -71.30617998,
+            42.29260491
+          ]
+        ],
+        "height": 12.8
+      },
+      {
+        "name": "link",
+        "ring": [
+          [
+            -71.30521497,
+            42.29255847
+          ],
+          [
+            -71.3050501,
+            42.29277849
+          ],
+          [
+            -71.30526255,
+            42.2928656
+          ],
+          [
+            -71.30542742,
+            42.29264558
+          ]
+        ],
+        "height": 14.1
+      }
+    ]
+  }
+}
