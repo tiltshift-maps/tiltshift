@@ -204,6 +204,16 @@ export function solidFootprint(r:Region,corners:Point[],limit:number) {
   return true;
 }
 
+/** Whether a survey hides a whole map tile at this zoom and closer in. The
+ * wider outline leaves room for roofs that lean across the tile's edge. */
+export function hidesTile(r:Region,{z,x,y}:{z:number;x:number;y:number},zoom:number,pad=1/32) {
+  const n=2**z;
+  const at=(u:number,v:number)=>local(r,[u/n*360-180,Math.atan(Math.sinh(Math.PI*(1-2*v/n)))/rad]);
+  const corners=[at(x-pad,y+1+pad),at(x+1+pad,y+1+pad),at(x+1+pad,y-pad),at(x-pad,y-pad)];
+  const limit=solidAt(zoom,r);
+  return corners.every(([u,v])=>coverageAt(r,u,v)>=limit)&&solidFootprint(r,corners,limit);
+}
+
 /** The surveyed rectangle of a lot. The probes below are far enough apart
  * to miss it, so compare it with the outline of the view instead. */
 const lots=new WeakMap<Region,Point[]>();

@@ -7,7 +7,7 @@ import {darkLabels,labelInk,labelDepthLimit} from './labels/type';
 import {plotID} from './plots';
 import {driveway,replaced,share,type Drive} from './access';
 import {coverCredit,coverIndex,hasCover} from './cover';
-import {coverageAt,local,rootURL,solidAt,survey,type Region} from './catalog';
+import {coverageAt,hidesTile,local,rootURL,solidAt,survey,type Region} from './catalog';
 import type {TiltshiftLayer} from './layer';
 import type {LngLat,Theme} from './types';
 
@@ -344,6 +344,7 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
   });
   let live=false,scheduled=false,started=false,earlyBlocks=false;
   let streets=false,openingTimer=0;
+  let skipped:Region|undefined;
   let retireTimer=0,edgeTimer=0,deadline=0;
   const cityNames=['bk-street-names','bk-park-names','bk-station-names'];
   let localNames=false;
@@ -370,6 +371,22 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
       const grid=map.getSource(blocks)!;
       grid.tileSize=256;
       grid.calculateTileZoom=buildingZoom;
+      // This grid only has roofs, and the survey hides them. Test at z12,
+      // where its edge is softest, so zooming can't uncover a skipped tile.
+      // Above 60 degrees a tall roof can lean out past that edge.
+      const known=grid.hasTile?.bind(grid);
+      let region:Region|undefined,hidden=new Map<string,boolean>();
+      grid.hasTile=tile=>{
+        if(known&&!known(tile))return false;
+        const above=layer.opaqueRegion;
+        if(!above||map.getPitch()>60)return true;
+        if(region!==above){region=above;hidden=new Map();}
+        const {canonical}=tile,key=canonical.z+'/'+canonical.x+'/'+canonical.y;
+        let under=hidden.get(key);
+        if(under===undefined)hidden.set(key,under=hidesTile(above,canonical,12));
+        if(under)skipped=above;
+        return !under;
+      };
     }
     for(const entry of layers){
       if((entry.type!=='fill'&&entry.type!=='fill-extrusion')||entry['source-layer']!=='building'||
@@ -612,6 +629,12 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
   };
   let without:number[]=[],drawn='[]',fresh=false;
   const reserve=()=>{
+    // MapLibre asks for tiles when the camera or the data changes. The
+    // city can also leave a still map. Then ask for the skipped roofs.
+    if(skipped&&layer.opaqueRegion!==skipped){
+      skipped=undefined;
+      map.fire('data',{dataType:'source',sourceId:blocks});
+    }
     if(!live||!source)return;
     // The horizon can need world tiles even when the city already labels
     // the foreground. Don't fill its intentional gaps with a second layout.

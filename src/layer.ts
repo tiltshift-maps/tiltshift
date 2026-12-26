@@ -206,6 +206,14 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
   private worldInfill=false;
   setWorldInfill(active:boolean){this.worldInfill=active;}
   get covered(){return this.full;}
+  /** @internal The city whose ground hides the flat world inside its survey.
+   * It needs the overview, or a fast pan can still uncover the world. */
+  get opaqueRegion(){
+    const {map}=this;
+    if(!map||this.alpha!==1||!this.stream?.backed||this.surveyInfill||this.sites.length||
+      map.getTerrain()||map.getLayer(this.id)?.isHidden(map.getZoom()))return;
+    return this.region;
+  }
   /** @internal Space occupied by local names in the stock world style. */
   get captions():Labels['placements']{return this.labels.placements;}
   getTheme(){return this.theme;}

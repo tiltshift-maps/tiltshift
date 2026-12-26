@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {json,source} from '../modules.mjs';
 
-const {coverageAt,coverageBand,groundMix,field,local,sample,solidAt,survey}=await source('src/catalog.ts');
+const {coverageAt,coverageBand,hidesTile,groundMix,field,local,sample,solidAt,survey}=await source('src/catalog.ts');
 const {lotRegion}=await source('src/lot.ts');
 const somerset=()=>lotRegion(json('examples/somerset/cities/somerset/landmarks/colonial/lot.json'));
 const {cities}=json('tiles/catalog.json');
@@ -138,4 +138,20 @@ test('small surveys leave overview ground to the host until street scale',()=>{
   }
   assert.equal(groundMix(13,somerset()),1);
   assert.equal(groundMix(13,cities.find(city=>city.id==='boston')),1);
+});
+
+test('a skipped roof tile stays under the opaque survey at every zoom that uses it',()=>{
+  const ny=cities.find(c=>c.id==='new-york'),n=2**13;
+  const lngLat=(x,y)=>[x/n*360-180,Math.atan(Math.sinh(Math.PI*(1-2*y/n)))*180/Math.PI];
+  let hidden=0,shown=0;
+  for(let x=2405;x<2422;x++)for(let y=3070;y<3090;y++){
+    if(!hidesTile(ny,{z:13,x,y},12)){shown++;continue;}
+    hidden++;
+    for(let i=0;i<=24;i++)for(let j=0;j<=24;j++){
+      const depth=coverageAt(ny,...local(ny,lngLat(x+i/24,y+j/24)));
+      for(const zoom of [12,12.25,12.5])assert.ok(depth>=solidAt(zoom,ny),`${x}/${y} at z${zoom}`);
+    }
+  }
+  assert.ok(hidden>=4&&shown>hidden,`${hidden} hidden, ${shown} shown`);
+  assert.ok(!hidesTile(ny,{z:13,x:2411,y:3080},12),'Hoboken and the Hudson keep their roofs');
 });
