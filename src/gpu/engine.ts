@@ -324,7 +324,8 @@ export class Renderer implements Engine {
     const shared={light:this.light,sun:this.sun,night,groundOnly:!!frame.groundOnly,time:frame.time,
       waterRegion:waterRegion(c.city),bounds:c.city.bounds,mpp:c.mpp,cssFocal:c.focal,
       detail:clamp(1.4-c.mpp*.94,0,1),horizon:sky,haze:c.haze,farEnd:c.shot?.visibility?c.far:0,
-      texel:1/this.resolution,shadows:useShadow,span:this.shadowSpan,hasCover:!!this.land};
+      texel:1/this.resolution,shadows:useShadow,span:this.shadowSpan,hasCover:!!this.land,
+      surveyPaving:c.city.surveyContext===true};
     const phase=night===0?1 as const:night===1&&!useShadow?2 as const:undefined;
     if(mirror){
       const scale=Math.min(quality==='high'?.8:.5,2048/Math.max(w,h));
