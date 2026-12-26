@@ -1,0 +1,112 @@
+{
+  "id": "amherst-ma",
+  "name": "Amherst",
+  "origin": [
+    -72.505485,
+    42.367637
+  ],
+  "home": {
+    "center": [
+      -72.51801592,
+      42.3708623
+    ],
+    "zoom": 17.65,
+    "bearing": 52,
+    "pitch": 59,
+    "altitude": 14
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "294e9ba2439bbce3df20d759b6f852013a48e95ba71f342a12b8f93bdc09c73a"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "2501370",
+      "sha256": "fe4e5225e41365209c24e4c722cd73dd0ce6e042403b375869712fb856b5cf6f"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_MA_ME_MA_QL1_UTM18_L1_2015_LAS_2018/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "f3cf0f2112cc7ea66bd4a09fe7b64aa1e495f9c1f345def6814f8244da05ea1a",
+      "nodesSha256": "11b0591f324d4d373b35573ab7f1fa4f9f5ba2fa714e2505d4734a592f45fbec"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "amherst",
+    "umass"
+  ],
+  "sha256": "ba8fe6185040664db444415d5f75d228820d09a12069079f6c2f0fb319e127a4",
+  "vegetationRegions": [
+    "amherst",
+    "umass"
+  ],
+  "worldReplacements": [
+    "johnson-chapel",
+    "du-bois-library"
+  ],
+  "retainedWings": {
+    "57331887": "johnson-chapel"
+  },
+  "wingSections": {
+    "57331887": [
+      {
+        "name": "north",
+        "ring": [
+          [
+            -72.51797944,
+            42.37095253
+          ],
+          [
+            -72.51797944,
+            42.37139268
+          ],
+          [
+            -72.51824693,
+            42.37139268
+          ],
+          [
+            -72.51824693,
+            42.37095253
+          ]
+        ],
+        "height": 12.3
+      },
+      {
+        "name": "south",
+        "ring": [
+          [
+            -72.51797944,
+            42.3703956
+          ],
+          [
+            -72.51797944,
+            42.37077287
+          ],
+          [
+            -72.51824693,
+            42.37077287
+          ],
+          [
+            -72.51824693,
+            42.3703956
+          ]
+        ],
+        "height": 12.8
+      }
+    ]
+  }
+}
