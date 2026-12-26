@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "wilson-farm/wilson-farm",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-25",
+  "description": "Wilson Farm, 10 Pleasant Street, East Lexington, a family farm stand founded in 1884. The model covers the glass-fronted market, the two crossed barns behind it, six glasshouse bays, the flower shop, kiosk, yard barns, car park and the fields that run south and east to the woods, with their irrigation ditches. Measured: outlines, ridges and eaves come from 2021 lidar and state roofprints. The barn ridges are 9.1 and 9.3 m above the car park, the glasshouses 5.4 m above theirs. The car park, bays, lanes, fields and ditches follow the 2025 aerial. The site drops about 4 m from the car park to the glasshouses and rear yard. It is drawn flat, with each part measured from its own ground, so the barns' lower storey at the back is not shown and the store room behind them is drawn about 4 m lower than it stands there. Estimated from photos: windows, doors, stone base, dormer details, cupolas, rooster weathervane, awnings and colours. Where no photo was found, notably the yard barns, wall details are guesses. Illustrative: the autumn pumpkin display, flower stands, crops and their colours, potted beds, compost bins, tractors, crates, the llama's paddock, plants under glass, parked cars, trailers and night lighting. The lot takes in the farm's own driveways and car-park lanes, which the map also draws as service roads; no public street is touched. About 31 KB compressed, over the 17 KB target, because it draws a whole farm: ten buildings, six glazed glasshouse bays, twelve fields of crop rows and a car park. Signs, lettering and the date on the gable are left out. The pond to the east is left to the map.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "MA_CentralEastern_1_2021 EPT, 46 nodes to octree depth 12 around 42.42709, -71.206353. Noise classes 7 and 18 excluded.",
+      "use": "Roof shapes and heights, dormers, glasshouse bays, trees and ground levels. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/MA_CentralEastern_1_2021/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "massgis-structures",
+      "record": "STRUCT_ID 224145_908580 (market and barns), 224124_908569, 224188_908526, 224184_908517, 224180_908509, 224180_908540, 224154_908620, 224171_908628, 224135_908623 and 224220_908622.",
+      "use": "Outer roof outlines. Source: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS.",
+      "url": "https://www.mass.gov/info-details/massgis-data-building-structures-2-d",
+      "terms": "MassGIS-Open",
+      "termsUrl": "https://www.mass.gov/info-details/learn-about-massgis-data"
+    },
+    {
+      "kind": "data",
+      "dataset": "mass-aerial-2025",
+      "record": "Spring 2025 orthoimagery, display tiles at zoom 19 and 20 around 42.42709, -71.206353.",
+      "use": "Origin, roof materials, car park, lanes, fields, trailers and sidewalk edge. Source: MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS.",
+      "url": "https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery",
+      "terms": "MassGIS-Open",
+      "termsUrl": "https://www.mass.gov/info-details/learn-about-massgis-data"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wilsonfarm.com/",
+      "use": "Name and founding date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilson_Farm_March_2016.jpg",
+      "use": "Market front: fieldstone base, window bands, metal roof, skylights, entrance gable, cupolas, rooster and red kiosk."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_of_pumpkins_at_Wilson_Farm,_East_Lexington_MA.jpg",
+      "use": "South gable: arched doors, windows, crates of pumpkins, and the dormered barn beside it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Greenhouse_at_Wilson_Farm,_East_Lexington_MA.jpg",
+      "use": "Glasshouse frame, glazing, ridge vents and plants inside."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilson_Farm_and_Pleasant_Street.jpg",
+      "use": "The farm seen with its street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilson_Farm_Fields_March_2016.jpg",
+      "use": "Glasshouses, lane and fields."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilson_Farms_Llama.jpg",
+      "use": "White clapboard on a yard barn, and the farm's llama."
+    }
+  ]
+}

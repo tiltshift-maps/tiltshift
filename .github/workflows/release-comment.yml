@@ -111,6 +111,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HEAD: ${{ steps.approval.outputs.head }}
           BASE: ${{ steps.approval.outputs.base }}
+          RELEASE_PROGRESS: '1'
           PREPARED_RUN: ${{ steps.approval.outputs.prepared_run }}
           APPROVED_AT: ${{ github.event.comment.updated_at }}
           DOWNLOAD: ${{ steps.inputs.outputs.download }}
@@ -121,7 +122,18 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/trusted"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node scripts/release-progress.mjs publishing || true
           node scripts/catalog-publish.mjs "$RUNNER_TEMP/catalog"
+      - name: Report publication
+        if: always() && steps.approval.outputs.prepared_run
+        continue-on-error: true
+        env:
+          RELEASE_PROGRESS: '1'
+          GH_TOKEN: ${{ github.token }}
+          HEAD: ${{ steps.approval.outputs.head }}
+          RESULT: ${{ job.status }}
+          OBSOLETE: ${{ steps.activate.outputs.restaged == 'true' }}
+        run: node "$RUNNER_TEMP/trusted/scripts/release-progress.mjs" close
       - if: always() && steps.approval.outputs.prepared_run
         env:
           GH_TOKEN: ${{ github.token }}

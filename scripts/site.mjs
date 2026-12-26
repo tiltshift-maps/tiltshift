@@ -240,12 +240,18 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
     }
     if(deploy||rehearsal){
       const {prepareLedger,previousHead,recordLive}=await import('./authorship.mjs')
+      const {phase}=await import('./release-progress.mjs')
+      if(deploy)await phase('authors')
       const ledger=await prepareLedger(await previousHead())
       await writeFile(out+'/authorship-deployment.txt',ledger.release.id)
+      if(deploy)await phase('activate')
       run('npx',['wrangler@4.176.0','deploy','--config','hosting/wrangler.jsonc',
         // Automation has a token instead of a person's login.
         ...rehearsal?['--dry-run','--outdir','.cache/worker-rehearsal']:process.env.CLOUDFLARE_API_TOKEN?[]:['--profile','tiltshift']])
-      if(deploy)await recordLive(ledger)
+      if(deploy){
+        await phase('live')
+        await recordLive(ledger)
+      }
     }
   }catch(error){console.error(error.message);process.exitCode=1}
 }

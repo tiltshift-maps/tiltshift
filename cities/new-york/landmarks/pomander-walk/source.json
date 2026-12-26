@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "new-york/pomander-walk",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-25",
+  "description": "Original model of the full 1921 Pomander Walk complex. It includes 3–10 and 15–22 Pomander Walk, 261, 263, 265 and 267 West 94th Street, and 260, 262, 264, 266, 270, 272 and 274 West 95th Street. All 27 NYC footprints match generated buildings in tiles 3/3_11 and 3/3_12. Each has its own replacement mask. No separately modeled landmarks overlap this lot. Survey outlines simplified on a 29° grid give two roughly 48 m rows of cottages facing a 5.8 m court, with a separate wing toward West End Avenue. Survey roof heights range from 7.4 to 12.0 m above grade. The raised terrace, stair rises, roof profiles and fixtures, address order along the walk, facade colors, individual windows, planting and lighting are estimates. The city aerial is heavily shaded over the east row, whose roof details follow the west row.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "base_bbl 1012420009, all 27 BINs 1080405–1080406, 1080412–1080431, 1083297–1083299, 1085744–1085745",
+      "use": "NYC OTI footprints and elevations, simplified in the local street grid for the anchor, house outlines, individual replacement masks and roof heights.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "Manhattan block 1242 lot 9, BBL 1012420009",
+      "use": "NYC Department of City Planning lot check for 261 West 94 Street, 27 buildings, year built 1921 and residential use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1279.pdf",
+      "terms": "reference-only",
+      "use": "NYC Landmarks Preservation Commission LP-1279 (1982). Address list, six gabled cottages, doorway types, Tudor framing, stone gates, raised gardens and lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_NY/83001739.pdf",
+      "terms": "reference-only",
+      "use": "National Register of Historic Places, Pomander Walk District, 1983, section 7. Cross-check of street groupings, roof parapets, painted shutters, sentry box and secondary service gate."
+    },
+    {
+      "kind": "reference",
+      "url": "https://westsiderambler.com/blog/2020/4/17/pomander-walk-a-storybook-community",
+      "terms": "reference-only",
+      "use": "Pamela Ajhar, 2020. Street and courtyard photographs checked for corner roof and dormers, painted woodwork, hedges, stairs, lamps and gate details."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI, NYC Orthos 2024. North-up visual check at zoom 20, columns 308823–308826 and rows 393930–393933. Flat divided roof decks with repeated small roof lights on the west row, a separate pitched west wing and narrow open court. Deep shadow obscures much of the east row. No imagery traced or included."
+    }
+  ]
+}
