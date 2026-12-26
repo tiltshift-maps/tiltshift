@@ -144,11 +144,24 @@ class Heights(unittest.TestCase):
             with patch.object(ept, "read_cloud", return_value=points):
                 self.assertEqual(ept.fill(survey, records, 1), {"missing": 12})
 
+    def test_noaa_sacramento_delta(self):
+        # Project 8834 uses NAD83(NSRS2007) / UTM zone 10N and NAVD88 metres.
+        spec = dict(url=ept.NOAA + "/8834/ept.json", depth=9)
+        meta = dict(
+            dataType="laszip", bounds=[563591, 4165440, -53197, 670457, 4272306, 53669],
+            srs=dict(authority="EPSG", horizontal="3717", vertical="5703"),
+        )
+        with patch.object(ept, "request", return_value=json.dumps(meta).encode()):
+            survey = ept.Survey(spec, 38.55, self.src.parent)
+            self.assertEqual(survey.scale, 1)
+            self.assertEqual(survey.step, 106866 / 512)
+            np.testing.assert_allclose(survey.project(-121.5453, 38.5414), [63186.18, 101450.15], atol=1.5)
+
     def test_noaa_sources_and_units(self):
         for path in ("/../ept.json", "/10338/ept.json?x", "/abc/ept.json", "/1/2/ept.json"):
             with self.assertRaises(ValueError), patch.object(ept, "request", side_effect=AssertionError):
                 ept.Survey(dict(url=ept.NOAA + path, depth=8), 35, self.src.parent)
-        for index, (xy, z) in enumerate([(3857, 5703), (6346, 6360), (4326, 5703), (2263, 5703)]):
+        for index, (xy, z) in enumerate([(3857, 5703), (3717, 6360), (6346, 6360), (4326, 5703), (2263, 5703)]):
             spec = dict(url=f"{ept.NOAA}/{index}/ept.json", depth=9)
             meta = dict(srs=dict(authority="EPSG", horizontal=xy, vertical=z), dataType="laszip")
             with patch.object(ept, "request", return_value=json.dumps(meta).encode()):
