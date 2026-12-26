@@ -1,0 +1,131 @@
+{
+  "id": "mansfield",
+  "name": "Mansfield",
+  "origin": [
+    -72.236552,
+    41.782146
+  ],
+  "home": {
+    "center": [
+      -72.25440699,
+      41.8052891
+    ],
+    "zoom": 17.65,
+    "bearing": -46,
+    "pitch": 59,
+    "altitude": 13
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "6b12ac964b6e3359b53c10f3b87e060dfb39d5bdf1c94842274812c4275602ba"
+    },
+    {
+      "name": "TIGERweb county subdivisions",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/1",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "0911044910",
+      "sha256": "97215a5e1637c0eaa491378f139949d613cc1c368c9285543fb04d1e58967a89"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_CT_Statewide_B8_2016",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_CT_Statewide_B8_2016/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "1a3661b85f27bfa60d9fcd0cf0684f957d00ee399390ddda44b83365fc481d1d",
+      "nodesSha256": "15552b272ca3f13f47a4f1c0ac13be93d1dcdea091f420a42dd70f9c2e767650"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "uconn"
+  ],
+  "sha256": "b0d170c152e6480ccd48f5825ebbdd9485f43febd73fa566bff968737f113ef5",
+  "vegetationRegions": [
+    "uconn"
+  ],
+  "worldReplacements": [
+    "gampel-pavilion"
+  ],
+  "retainedWings": {
+    "23157524": "gampel-pavilion"
+  },
+  "wingSections": {
+    "23157524": [
+      {
+        "name": "west",
+        "ring": [
+          [
+            -72.25627325,
+            41.80634797
+          ],
+          [
+            -72.25549135,
+            41.80685462
+          ],
+          [
+            -72.25643186,
+            41.80766108
+          ],
+          [
+            -72.25721376,
+            41.80715444
+          ]
+        ],
+        "height": 8.5
+      },
+      {
+        "name": "middle",
+        "ring": [
+          [
+            -72.25555088,
+            41.8056738
+          ],
+          [
+            -72.25476898,
+            41.80618045
+          ],
+          [
+            -72.25552771,
+            41.80683105
+          ],
+          [
+            -72.25630962,
+            41.80632441
+          ]
+        ],
+        "height": 7.9
+      },
+      {
+        "name": "link",
+        "ring": [
+          [
+            -72.25527789,
+            41.80512489
+          ],
+          [
+            -72.25435051,
+            41.80572581
+          ],
+          [
+            -72.25483263,
+            41.80613921
+          ],
+          [
+            -72.25576,
+            41.8055383
+          ]
+        ],
+        "height": 9.8
+      }
+    ]
+  }
+}
