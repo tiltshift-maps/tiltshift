@@ -51,7 +51,9 @@ function checkWorkflows(tip,tree){
   const include=rev=>{for(const entry of workflows(rev))needed.delete(entry)}
   include(tip)
   if(!needed.size)return
-  // The planning job fetches all branches. A pull ref alone does not count.
+  // The publishing checkout holds only main, so fetch the other branches here.
+  // A pull ref alone does not count.
+  git('fetch','--quiet','--prune','--no-tags','--filter=blob:none','origin','+refs/heads/*:refs/remotes/origin/*')
   const refs=new Set(git('for-each-ref','--format=%(objectname)','refs/remotes/origin/').split('\n').filter(Boolean))
   if(refs.delete(head))include(head)
   for(const ref of refs){
