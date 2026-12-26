@@ -2,6 +2,10 @@ import { historyShader } from './history';
 import { facades } from './facades';
 import { shoreShader, waterMark, waterShader } from './water';
 
+// Reserve the first nonzero byte for model paving on a building-only survey.
+// It still receives native lines, but stays visible over the host ground.
+export const pavingMark='1./255.';
+
 // WebGL 2. Surfaces, walls, small objects and independently contributed models
 // share one vertex layout, one light rig and a predictable number of passes.
 export const vertex = `#version 300 es
@@ -287,6 +291,7 @@ uniform highp sampler2D mirrorImage;
 uniform highp sampler2D coverImage;
 uniform highp sampler2D foliage;
 uniform bool hasCover;
+uniform bool surveyPaving;
 uniform float mpp;
 uniform float cssFocal;
 uniform bool shadows;
@@ -836,6 +841,7 @@ vec4 surfaceColor(vec3 v) {
   // on paths and elevated roads without painting the walls in front.
   bool receiver=(k<32||deck||k==93||k==95)&&n.z>.52;
   float alpha=receiver&&reflectance>=0.?0.:1.;
+  if(surveyPaving&&k>=32&&alpha==0.)alpha=${pavingMark};
   if(pane)alpha=.133+.355*pow(max(0.,1.-abs(dot(n,v))),2.7);
   return vec4(c,alpha);
 }
