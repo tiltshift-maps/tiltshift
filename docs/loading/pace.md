@@ -33,7 +33,7 @@ The extra models have the same fetch priority as other files. With a low one, Ch
 
 Only models at the front of the queue can use the extra slots. The upload limit, the opening streets and the transfer budget during a gesture stay the same. Resident buildings keep their place in the view and the cache without recalculating a request priority.
 
-A full map with at least six eligible survey tiles waiting can also start its low-priority decoder download after the first ground mesh. It keeps fetching ordinary tiles until the worker is ready. Four failed packed tiles switch the queue back to ordinary files. The preview needs no decoder download.
+A full map with at least six eligible survey tiles waiting can also start its low-priority decoder download after the first ground mesh. It keeps fetching ordinary tiles until the worker is ready. Four missing or damaged packed tiles switch the queue back to ordinary files. A dropped connection counts once for all the downloads it takes along, and four of those only matter if no packed tile arrives in between. The preview needs no decoder download.
 
 [Packed landmarks](../codec/packed-models.md) need another decoder, a download of 25 kB. The stream asks for it only when at least 48 landmarks still wait at rest, on a link that six downloads have not shown to be quick.
 

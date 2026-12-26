@@ -41,7 +41,7 @@ The stream asks for it when all of these hold:
 - At least 48 landmarks still wait. A packed one saves 1.1 to 1.7 kB on average, so this many pay for the download about twice.
 - Six downloads have come over the network, and they have not shown the link to be quick. On a quick link, unpacking takes a phone longer than the bytes it saves.
 
-Until the worker has the module, and in every other case, landmarks come in the plain format. If the module is missing or a policy forbids it, that is all that happens. If a packed file can't be fetched or read, the stream fetches the original instead. After four of these it stops asking. This count is apart from the one for tiles.
+Until the worker has the module, and in every other case, landmarks come in the plain format. If the module is missing or a policy forbids it, that is all that happens. If a packed file can't be fetched or read, the stream fetches the original instead. After four of these it stops asking. A [dropped connection](../loading/pace.md#many-buildings-at-rest) counts once, however many downloads it takes along. This count is apart from the one for tiles.
 
 A return visit costs some of this again. The browser cache then holds most landmarks only in the packed format, and the stream asks for plain ones until the reader is there. In a view of Midtown with 268 landmarks, whose first visit saves about 300 kB with the reader included, the next visit fetched 12 to 18 plain ones, 54 to 96 kB. If the link counts as quick from the start, the reader is never asked for, and all 251 came again, 1.02 MB. That happens once, since both copies are then in the cache.
 

@@ -308,6 +308,39 @@ test('a landmark is asked for once more, in the plain format, if its packed copy
   assert.deepEqual(asked,['landmarks/e.bkm'],'no more after four failures');
 });
 
+test('a dropped connection counts once, and only a lasting block stops packed files',async t=>{
+  const {stream:s,city}=scene(t),{fetch:real}=globalThis;
+  t.after(()=>{globalThis.fetch=real;});
+  delete s.fetch;
+  city.store.models={format:1,folders:['small/']};
+  s.worker.onmessage({data:{unpacks:true}});
+  const waiting=[],turn=()=>new Promise(done=>setTimeout(done,5));
+  globalThis.fetch=url=>url.includes('/small/')?new Promise((answer,drop)=>waiting.push({
+    drop:()=>drop(new TypeError('Failed to fetch')),answer:()=>answer(new Response(new ArrayBuffer(8)))})):Promise.resolve(new Response(new ArrayBuffer(8)));
+  let n=0;
+  const send=async count=>{
+    await turn();
+    for(let i=0;i<count;i++){
+      const key='m/landmarks/'+n+++'.bkm',job={key,url:s.landmark(key.slice(2)),priority:0,landmark:key,position:[0,0,0]};
+      void s.fetch({job,controller:new AbortController(),id:1000+n,sent:0});
+    }
+    await turn();
+  };
+  const end=async how=>{for(const w of waiting.splice(0))w[how]();await turn();};
+  await send(24);await end('drop');
+  assert.equal(s.modelPacks,true,'24 files on one connection');
+  // A trip with many short gaps.
+  for(let i=0;i<6;i++){await send(6);await end('drop');await send(1);await end('answer');}
+  assert.equal(s.modelPacks,true);
+  // Something lets only the ordinary files through.
+  for(let i=0;i<3;i++){await send(6);await end('drop');}
+  assert.equal(s.modelPacks,true);
+  await send(6);await end('drop');
+  assert.equal(s.modelPacks,false);
+  assert.equal(s.unpackableModels,0);
+  assert.equal(s.errors,0);
+});
+
 test('a quiet connection can still start the decoder in a sparse view',t=>{
   const {stream:s,messages}=scene(t);
   s.accelerate();

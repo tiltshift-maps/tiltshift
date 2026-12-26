@@ -28,6 +28,8 @@ const cases={
   one:{reader:true,packed:true,spoil:n=>n===0},
   damaged:{reader:true,spoil:()=>true},
   missing:{reader:true,gone:true},
+  dropped:{reader:true,packed:true,cut:n=>n>=12&&n<18}, // every download at that moment
+  blocked:{reader:true,cut:()=>true},
   future:{format:MODELS+1,reader:false},
   'no module':{reader:true,module:404},
   'not a module':{reader:true,module:'<!doctype html>'},
@@ -40,7 +42,7 @@ const only=process.argv.slice(2);
 
 await session(async(browser,_,family)=>{
   let reference;
-  for(const [mode,{store=true,format=MODELS,view=dense,delay=300,reader,packed:used,spoil,gone,module,csp}] of Object.entries(cases)){
+  for(const [mode,{store=true,format=MODELS,view=dense,delay=300,reader,packed:used,spoil,gone,cut,module,csp}] of Object.entries(cases)){
     if(only.length&&mode!=='plain'&&!only.includes(mode))continue;
     const site=server(),[serve]=site.listeners('request');
     const plain=[],packed=[],modules=[];
@@ -63,6 +65,10 @@ await session(async(browser,_,family)=>{
         const name=path.slice((base+'small/').length),data=readFileSync('tiles/new-york/'+name),small=pack(data,true);
         packed.push(name);
         if(gone)return res.writeHead(404).end();
+        if(cut?.(packed.length-1)){
+          res.writeHead(200,{'Content-Length':data.length}).write(data.subarray(0,99));
+          return setTimeout(()=>res.destroy(),20);
+        }
         const n=packed.length-1,body=spoil?.(n)?damage[n%damage.length](Buffer.from(small??data)):small??data;
         bytes+=body.length;saved+=data.length-body.length;
         return res.end(body);
@@ -85,7 +91,7 @@ await session(async(browser,_,family)=>{
       assert.equal(stats.errors,0);
       assert.equal(stats.pending,0);
       // A missing file and a refused compilation leave a note in the console.
-      if(!gone&&!module&&!csp)assert.deepEqual(errors,[]);
+      if(!gone&&!cut&&!module&&!csp)assert.deepEqual(errors,[]);
       // Not every browser applies the policy of a page to a worker.
       const loads=csp&&family!=='chromium'?modules.length:Number(reader);
       assert.equal(modules.length,loads,mode+' asked for the module '+modules.length+' times');
@@ -99,6 +105,8 @@ await session(async(browser,_,family)=>{
         for(const name of bad)assert.equal(plain.filter(p=>p===name).length,1,name);
         if(bad.length>1)assert.ok(bad.length>=4&&bad.length<40,bad.length+' bad files before the switch');
       }
+      if(mode==='dropped')assert.ok(packed.length>100,'one drop must not stop packed files');
+      if(mode==='blocked')assert.ok(packed.length>=4&&packed.length<60,packed.length+' files cut off before the switch');
       assert.equal(new Set(plain).size,plain.length);
       console.log(family,mode+':',plain.length,'plain,',packed.length,'packed,',saved,'bytes saved,',modules.length,'module,',visible.length,'visible batches');
     }finally{

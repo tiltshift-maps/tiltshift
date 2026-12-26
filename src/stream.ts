@@ -89,6 +89,8 @@ export class Stream {
   private reader=reader();
   private modelPacks=false;
   private unpackableModels=0;
+  // Lost connections since a packed file last arrived, and when the latest was noticed.
+  private lost={tiles:{times:0,at:0},models:{times:0,at:0}};
   private version=0;
   private id=0;
   private started=false;
@@ -308,6 +310,17 @@ export class Stream {
     if(job?.landmark){if(this.modelPacks&&++this.unpackableModels===4)this.usePackedModels(false);}
     else if(++this.unpackable===4)this.usePacked(false);
   }
+  /** Only the packed copy got no answer. A connection that drops takes every
+   * request on it along, so those count as one. If no packed file gets through
+   * between four of them, something blocks the packed copies. */
+  private lose(job:Job,sent:number){
+    const lost=this.lost[job.landmark?'models':'tiles'];
+    if(sent<lost.at)return;
+    lost.at=performance.now();
+    if(++lost.times<4)return;
+    if(job.landmark)this.usePackedModels(false);
+    else this.usePacked(false);
+  }
   /** Ask for the plain copy instead. */
   private unpacked(req:Pending) {
     req.plain=true;
@@ -343,19 +356,26 @@ export class Stream {
         controller.signal.addEventListener('abort',()=>own.abort(),{once:true});
         let url=job.url;
         const load=async()=>{
+          let refused=false;
           const get=async()=>{
             const response=await fetch(req.job.url,{signal:own.signal});
-            if(!response.ok)throw Error('HTTP '+response.status);
+            if(!response.ok){refused=true;throw Error('HTTP '+response.status);}
             url=response.url;
             return response.arrayBuffer();
           };
-          try {return await get();}
+          const packed=this.packable(job)&&job.url!==this.plain(job);
+          try {
+            const data=await get();
+            if(packed)this.lost[job.landmark?'models':'tiles'].times=0;
+            return data;
+          }
           catch(e) {
-            if(own.signal.aborted||!this.packable(job)||job.url===this.plain(job))throw e;
+            if(own.signal.aborted||!packed)throw e;
+            const missing=refused;
             this.unpacked(req);
             const data=await get();
-            // It was the packed copy, not the connection.
-            this.doubt(job);
+            if(missing)this.doubt(job);
+            else this.lose(job,start);
             return data;
           }
         };

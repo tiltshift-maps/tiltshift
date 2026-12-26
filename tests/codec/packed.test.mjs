@@ -169,6 +169,10 @@ test('the stream asks for packed tiles once they can be read, and falls back',as
     await load('3/0_3');
     assert.deepEqual(asked,[K+'3/0_3.bkt',P+'3/0_3.bkt']);
     offline=false;
+    assert.equal(stream.unpackable,2,'no answer says little about the file');
+    missing=true;
+    await load('3/0_6');
+    missing=false;
     // Something else entirely, such as a page with status 200.
     id=await load('3/0_4');
     say({id,error:'Unsupported tile version'});await turn();

@@ -27,7 +27,7 @@ Landmarks have [a format and a decoder of their own](packed-models.md). Terrain 
 
 ## In the browser
 
-The stream uses the originals until the worker says the module is ready, so the first picture never waits for it. After that it asks for packed tiles. If one can't be fetched or read for any reason, the stream fetches the original instead. After four of these it stops asking. A `tiles` folder without `store.packed` in its `city.json`, such as a local one, works as before. So does one with a `format` that the SDK doesn't know.
+The stream uses the originals until the worker says the module is ready, so the first picture never waits for it. After that it asks for packed tiles. If one can't be fetched or read for any reason, the stream fetches the original instead. After four of these it stops asking. A [dropped connection](../loading/pace.md#many-buildings-at-rest) counts once. A `tiles` folder without `store.packed` in its `city.json`, such as a local one, works as before. So does one with a `format` that the SDK doesn't know.
 
 ## Publishing
 
