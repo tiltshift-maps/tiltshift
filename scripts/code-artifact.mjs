@@ -26,9 +26,13 @@ async function codeArtifact(action,bundle,{BASE:base,HEAD:head,TREE:tree}=proces
         const have=new Set()
         for(const parent of [base,head]){
           for(const entry of git(['ls-tree','-r','--format=%(objecttype) %(objectname)',parent]).split('\n'))
-            if(entry.startsWith('blob '))have.add('^'+entry.slice(5))
+            if(entry.startsWith('blob '))have.add(entry.slice(5))
         }
-        git(['bundle','create',bundle,ref,'^'+base,'^'+head,'--stdin'],env,[...have].join('\n')+'\n')
+        // A checkout without old file versions would download each one just to
+        // leave it out. The site was added above, so all its files are here.
+        const local=git(['cat-file','--batch-check=%(objectname)'],{...env,GIT_NO_LAZY_FETCH:'1'},[...have].join('\n')+'\n')
+          .split('\n').filter(line=>/^[a-f0-9]{40}$/.test(line))
+        git(['bundle','create',bundle,ref,'^'+base,'^'+head,'--stdin'],env,local.map(id=>'^'+id).join('\n')+'\n')
       }
       finally{git(['update-ref','-d',ref,built])}
     }finally{await rm(folder,{recursive:true,force:true})}
