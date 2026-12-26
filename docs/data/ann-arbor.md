@@ -1,6 +1,6 @@
 # Ann Arbor, MI building survey
 
-The [Ann Arbor register](../../compiler/city_surveys/ann-arbor.json) uses Ann Arbor city in MI (Census GEOID `2603000`). The survey combines the two Michigan campus and stadium regions with the standalone Burton Memorial Tower model. Existing trees are reprojected at both detail levels. Trees too close to a new building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
+The [Ann Arbor register](../../compiler/city_surveys/ann-arbor.json) uses Ann Arbor city in MI (Census GEOID `2603000`). The survey combines the two Michigan campus and stadium regions with the standalone Burton Memorial Tower model. The catalog also separates host footprints under the landmark roofs so they do not obscure the custom meshes. Existing trees are reprojected at both detail levels. Trees too close to a new building or an authored tree are omitted. [Tree import and source details](us-city-surveys.md#preserve-campus-and-venue-trees).
 
 The survey retains these custom models — Michigan Union, Michigan Stadium, Burton Memorial Tower.
 
