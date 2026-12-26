@@ -39,7 +39,10 @@ aside{top:var(--top);right:var(--edge)}
 }
 #zoom{right:var(--edge);flex-direction:column;top:50%;transform:translateY(-50%)}
 nav{bottom:var(--bottom);left:50%;transform:translateX(-50%)}
-nav label{border-inline:1px solid #90909055;width:clamp(210px,calc(100vw - var(--edge) * 2 - var(--h) * 2 - 4px),265px)}
+nav label{border-inline:1px solid #90909055;width:min(265px,calc(100vw - var(--edge) * 2 - var(--h) * 3 - 5px))}
+#orbit svg{width:20px;height:20px}
+#orbit:disabled{opacity:.42;pointer-events:none}
+#orbit:not([aria-pressed=true]) .halt,#orbit[aria-pressed=true] .turn{display:none}
 #status{left:50%;top:50%;transform:translate(-50%,-50%);max-width:85%;padding:.8em 1.35em;font-weight:500}
 @media(max-width:510px){:root{--edge:12px;--h:44px}}
 @media(max-height:440px){:root{--edge:10px;--h:44px}}
@@ -61,7 +64,6 @@ nav label{border-inline:1px solid #90909055;width:clamp(210px,calc(100vw - var(-
   left:50%;transform:translateX(-50%);font-size:15px;text-align:center;pointer-events:none}
 :root{--location:#0a6ded}
 body.night{--location:#62baff}
-@media(max-width:365px){nav label{min-width:0;width:calc(100vw - var(--edge) * 2 - var(--h) * 2 - 4px)}}
 #zoom,aside,#locate{right:calc(var(--edge) + env(safe-area-inset-right))}
 /* Keep the right stack above the landmark bar in short, narrow windows.
    Location fits under Share on the left. */

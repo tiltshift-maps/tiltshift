@@ -10,6 +10,7 @@ import {loadStations,placesFor,stationCredit} from './ui/places.js'
 import {addSearch} from './ui/search.js'
 import {addPin} from './ui/found.js'
 import {fillStrip} from './ui/strip.js'
+import {addOrbit} from './ui/orbit.js'
 
 const $=id=>document.getElementById(id)
 // Before anything measures the map.
@@ -127,6 +128,7 @@ function loadCredits(){
 function updateURL(){
   loadCredits()
   ride.hidden=place.value!=='roosevelt-tram'
+  $('orbit').disabled=!window.map?.tiltshift||!place.value
   const search=new URLSearchParams()
   if(city.value)search.set('city',city.value)
   if(place.value)search.set('place',place.value)
@@ -354,7 +356,16 @@ async function start(){
   })()
   const compass=()=>north(map.getBearing())
   let riding,clickTimer,choosing=false
-  enableShare(map,()=>privateView||locating()||riding,notify)
+  const orbit=addOrbit(map,$('orbit'),{
+    aim(){
+      const region=cities.find(r=>r.id===city.value),spot=region?.places.find(p=>p.id===place.value)
+      return spot&&!pendingPlace?{place:spot,region,own:layer.viewFor(spot.id,region.id)}:undefined
+    },
+    start:()=>stopRide(),
+    stop(){if(!privateView&&!locating()){viewpoint=layer.getView();updateURL()}}
+  })
+  const touring=()=>riding||orbit.active
+  enableShare(map,()=>privateView||locating()||touring(),notify)
   if(query.has('still')){
     document.body.classList.add('still')
     layer.whenIdle().then(()=>requestAnimationFrame(()=>document.body.dataset.ready='yes'))
@@ -364,9 +375,11 @@ async function start(){
     cancelAnimationFrame(riding)
     riding=undefined
     ride.textContent='Ride the tram'
+    orbit.stop()
   }
   ride.onclick=async()=>{
     if(riding){stopRide();return}
+    orbit.stop()
     await layer.whenIdle()
     if(!layer.landmarks.some(l=>l.id===place.value&&l.motion))return
     let elapsed=0,last
@@ -390,7 +403,7 @@ async function start(){
     if(event.originalEvent||event.geolocateSource)stopRide()
   })
   function clearDistantPlace(){
-    if(!place.value||pendingPlace||riding||choosing)return
+    if(!place.value||pendingPlace||touring()||choosing)return
     const spot=cities.find(r=>r.id===city.value)?.places.find(p=>p.id===place.value)
     if(!spot)return
     const box=map.getContainer(),base=map.project(spot.center)
@@ -407,7 +420,7 @@ async function start(){
     if(!map.getLayer(layer.id))return
     clearDistantPlace()
     // A location fix should never turn into a share link.
-    if(riding||privateView||event.geolocateSource||locating())return
+    if(touring()||privateView||event.geolocateSource||locating())return
     viewpoint=layer.getView()
     if(cityView(city.value)&&!near()){setCity();populate(undefined,true)}
     updateURL()
@@ -415,7 +428,7 @@ async function start(){
   if(touched)viewpoint=layer.getView()
   clearDistantPlace();compass();updateURL()
   styleControls(layer)
-  $('north').onclick=()=>map.resetNorth({duration:450})
+  $('north').onclick=()=>{orbit.stop();map.resetNorth({duration:450})}
   // Continue a burst of taps from its intended zoom. A finger, wheel or
   // named flight ends that movement and starts afresh at the visible view.
   let zoomTarget
@@ -455,6 +468,7 @@ async function start(){
   $('prev').onclick=()=>step(-1)
   map.on('click',e=>{
     clearTimeout(clickTimer)
+    if(orbit.held)return
     const landmark=layer.landmarkAt([e.point.x,e.point.y])
     if(!landmark||landmark.id===place.value&&!viewpoint.center)return
     // A double tap belongs to zoom. Don't launch two landmark flights first.
