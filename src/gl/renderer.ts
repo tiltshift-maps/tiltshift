@@ -643,6 +643,7 @@ export class Renderer implements Scene.Engine {
       gl.uniform1i(l.coverImage,5);
       gl.uniform1i(l.foliage,6);
       gl.uniform1i(l.hasCover,+!!this.land);
+      gl.uniform1i(l.surveyPaving,+(c.city.surveyContext===true));
       gl.uniform1i(l.blockers,3);
       gl.uniform1f(l.span,this.shadowSpan);
       gl.uniform1i(l.soft,quality==='high'?2:post?1:0);

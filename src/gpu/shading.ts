@@ -1,7 +1,7 @@
 // Generated from src/gl by scripts/wgsl.mjs. Edit the GLSL and run it again.
 export interface Shading {uniforms:Record<string,string>;code:string}
 
-export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
+export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","surveyPaving":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
 var<private> tinted:bool;
 var<private> transform:mat4x4f;
 var<private> instanced:bool;
@@ -23,6 +23,7 @@ var<private> reflectance:f32;
 var<private> plane:vec3f;
 var<private> resolution:vec2f;
 var<private> hasCover:bool;
+var<private> surveyPaving:bool;
 var<private> mpp:f32;
 var<private> cssFocal:f32;
 var<private> shadows:bool;
@@ -1098,6 +1099,9 @@ fn surfaceColor(v_in:vec3f)->vec4f{
   }
   var receiver:bool=(k < 32 || deck || k == 93 || k == 95) && n.z > .52;
   var alpha:f32=select(1.,0.,receiver && reflectance >= 0.);
+  if(surveyPaving && k >= 32 && alpha == 0.){
+    alpha=1. / 255.;
+  }
   if(pane){
     alpha=.133 + .355 * pow(max(0.,1. - abs(dot(n,v))),2.7);
   }
@@ -1559,6 +1563,10 @@ fn fragment_main(){
   var range:f32=origin.z / min(ray.z, - .001);
   var alpha:f32=select(weight(origin.xy + range * ray.xy),0.,lots > 0);
   var scene:vec4f=sample_image(st);
+  var paved:bool=ground < 1. && lots == 0 && abs(scene.a - 1. / 255.) < .00195;
+  if(paved){
+    scene.a=0.;
+  }
   var z:f32=range;
   var paint:bool=drape && scene.a < 1. && abs(scene.a - 254. / 255.) > .00195;
   if(hasDepth && (paint || alpha < 1. || ground < 1. || host.x > 0.)){
@@ -1599,7 +1607,7 @@ fn fragment_main(){
   }else {
     alpha=max(alpha,1. - smoothstep(.105,.204, - ray.z));
     if(ground < 1.){
-      var object:f32=select(0.,scene.a,hasDepth && z < clip.y * .999 && abs(scene.a - 254. / 255.) > .00195);
+      var object:f32=select(0.,(select(scene.a,1.,paved)),hasDepth && z < clip.y * .999 && abs(scene.a - 254. / 255.) > .00195);
       alpha*=mix(object,1.,ground);
     }
   }

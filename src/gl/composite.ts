@@ -4,7 +4,7 @@ import {atlas,crowd,register,type Site} from '../neighbors';
 import type {Compositor,HostDepth} from './scene';
 import {waterMark} from './water';
 import {rippleShader} from './ripples';
-import {fullScreen} from './shaders';
+import {fullScreen,pavingMark} from './shaders';
 import {Program,ImageTarget,texture} from './renderer';
 
 /** Reconstruct the ray of a CSS pixel on the ground. Cross-fade at the edge
@@ -43,6 +43,11 @@ void main(){
   float range=origin.z/min(ray.z,-.001);
   float alpha=lots>0?0.:weight(origin.xy+range*ray.xy);
   vec4 scene=texture(image,st);
+  // A model can supply its own track, courtyard or plaza. Its paving
+  // takes native route ink like a road, but belongs to the model when
+  // the host supplies the rest of the ground.
+  bool paved=ground<1.&&lots==0&&abs(scene.a-${pavingMark})<.00195;
+  if(paved)scene.a=0.;
   float z=range;
   bool paint=drape&&scene.a<1.&&abs(scene.a-${waterMark})>.00195;
   if(hasDepth && (paint || alpha<1. || ground<1. || host.x>0.)){
@@ -82,7 +87,7 @@ void main(){
   }else{
     alpha=max(alpha,1.-smoothstep(.105,.204,-ray.z));
     if(ground<1.){
-      float object=hasDepth&&z<clip.y*.999&&abs(scene.a-${waterMark})>.00195?scene.a:0.;
+      float object=hasDepth&&z<clip.y*.999&&abs(scene.a-${waterMark})>.00195?(paved?1.:scene.a):0.;
       alpha*=mix(object,1.,ground);
     }
   }
