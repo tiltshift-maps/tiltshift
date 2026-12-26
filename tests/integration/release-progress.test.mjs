@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {mkdtempSync,readFileSync,rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
-import {elapsed,reporter} from '../../scripts/release-progress.mjs'
+import {elapsed,reporter,reportStep} from '../../scripts/release-progress.mjs'
 
 const head='a'.repeat(40),base='https://api.github.com/repos/tiltshift-maps/tiltshift/'
 function fixture(t){
@@ -64,7 +64,7 @@ test('report timed checks on the PR commit from trusted runners across a credent
 test('prepared approval includes runner wait and closes only its own attempt',async t=>{
   const {runner,checks,tick}=fixture(t)
   const publish=runner()
-  await publish.move('queue','success','2026-12-26T00:59:41Z')
+  await publish.move('queue','success',{since:'2026-12-26T00:59:41Z'})
   const other=runner({PREVIOUS_CHECK:publish.carry(),GITHUB_RUN_ATTEMPT:'2'})
   await other.move(null,'failure')
   assert.equal(checks.get(1).status,'in_progress')
@@ -106,4 +106,45 @@ test('checks are optional, bounded and never run on the untrusted build runner',
   const build=workflow.split('\n  build:\n')[1].split('\n  stage:\n')[0]
   assert.doesNotMatch(build,/checks: write|RELEASE_PROGRESS|release-progress\.mjs/)
   assert.match(build,/permissions: \{contents: read, actions: read\}/)
+})
+
+test('a combined catalog mirrors shared phases across only the accepted commits',async t=>{
+  const {runner,checks,tick}=fixture(t)
+  const stage=runner(),other='b'.repeat(40)
+  await stage.move('verify')
+  await stage.move('tiles','success',{members:[{head:other,number:'18',review:'private'},{head:'main',number:'19'}]})
+  tick(3)
+  await stage.move('queue')
+  assert.doesNotMatch(stage.carry(),/private/)
+  const publish=runner({PREVIOUS_CHECK:stage.carry()})
+  await publish.move('queue')
+  await publish.move('merge')
+  await publish.move('activate')
+  await publish.move('live')
+  await publish.move(null)
+  const peers=[...checks.values()].filter(c=>c.head_sha===other)
+  assert.equal(peers.length,5)
+  assert.equal(checks.size,11)
+  assert.ok(peers.every(c=>c.conclusion==='success'&&c.output.summary.startsWith('PR #18 ')))
+  assert.match(peers.at(-1).name,/Verify live/)
+})
+
+test('workflow handoffs reflect reuse, stale parents and readiness without authorizing publication',async()=>{
+  const transition=(step,env)=>reportStep(step,env,async (...args)=>{seen=args})
+  let seen
+  for(const [step,env,expected] of [
+    ['planned',{KIND:'model'},['model','success']],
+    ['planned',{KIND:'model',ARTIFACT:'41'},[null,'success']],
+    ['planned',{CATALOG:'103'},['queue','success']],
+    ['planned',{RESULT:'failure'},[null,'failure']],
+    ['staged',{OPERATION:'release'},['queue','success']],
+    ['staged',{OPERATION:'stage'},['ready','success']],
+    ['staged',{OBSOLETE:'true'},[null,'neutral']],
+    ['staged',{OBSOLETE:'true',RESULT:'failure'},[null,'failure']],
+    ['close',{RESULT:'cancelled'},[null,'cancelled']],
+    ['close',{OBSOLETE:'true'},[null,'neutral']]
+  ]){
+    await transition(step,env)
+    assert.deepEqual(seen,expected)
+  }
 })

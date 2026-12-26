@@ -306,7 +306,7 @@ async function main(){
       await run(bare,python,'tests/website/audit.py','--bundles')
       await node('tests/website/license.mjs')
     }
-    await phase('tiles')
+    await phase('tiles','success',{members})
     say('Uploading the tiles')
     if(models.length)await run(process.env,process.execPath,'scripts/tiles.mjs','publish','--models')
   }else{

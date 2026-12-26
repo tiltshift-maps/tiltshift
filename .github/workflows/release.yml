@@ -509,7 +509,7 @@ jobs:
     needs: [plan, build, stage, publish]
     if: >-
       always() && github.repository == 'tiltshift-maps/tiltshift' && github.ref == 'refs/heads/main' &&
-      (inputs.operation == 'release' || needs.stage.outputs.catalog_name ||
+      (inputs.operation == 'release' || (needs.stage.result == 'success' && needs.stage.outputs.catalog_name) ||
        (needs.stage.result == 'skipped' && needs.plan.outputs.progress && needs.plan.outputs.progress != 'null'))
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -519,7 +519,7 @@ jobs:
         env: *fetchLimits
         with: {ref: main, persist-credentials: false, sparse-checkout: scripts}
       - id: ready
-        if: inputs.operation != 'release' && needs.stage.outputs.catalog_name && !cancelled()
+        if: inputs.operation != 'release' && needs.stage.result == 'success' && needs.stage.outputs.catalog_name && !cancelled()
         run: node scripts/release-comment.mjs ready
         env:
           GH_TOKEN: ${{ github.token }}

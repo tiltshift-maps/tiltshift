@@ -46,7 +46,7 @@ export function reporter(env,request=fetch,now=Date.now){
   }
   // A handoff lives on the trusted runner or in a trusted job output. Never
   // look up a check by name alone. Two refreshes can target the same commit.
-  return async function move(next,conclusion='success',since){
+  return async function move(next,conclusion='success',{since,members=[]}={}){
     if(!env.RELEASE_PROGRESS||!token||!dir||repo!=='tiltshift-maps/tiltshift'||
       !/^[1-9]\d*-[1-9]\d*-[1-9]\d*-[a-f0-9]{40}$/.test(key))return
     try{
@@ -56,22 +56,33 @@ export function reporter(env,request=fetch,now=Date.now){
       if(next==='queue'&&old?.key===key&&old.phase==='queue')return
       const at=now(),start=Date.parse(since)
       let started=Number.isFinite(start)&&start<=at?start:at
-      const output=(title)=>({title,summary:'PR #'+pull+' · `'+head.slice(0,7)+'` · [View this run]('+url+')'})
+      const output=(title,target)=>({title,summary:'PR #'+target.number+' · `'+target.head.slice(0,7)+'` · [View this run]('+url+')'})
       const writes=[]
-      if(old?.key===key&&names[old.phase]&&Number.isSafeInteger(old.id)){
+      let targets=[{number:pull,head}]
+      if(old?.key===key&&names[old.phase]){
         const build=!local&&['model','site'].includes(old.phase)
         const end=build?Math.max(old.started,await buildEnd(at)):at
         if(build&&next==='queue')started=end
-        const duration=elapsed(end-old.started)
-        writes.push(send({status:'completed',completed_at:iso(end),conclusion,
-          output:output(names[old.phase].slice(3)+' · '+duration+' · '+conclusion)},old.id))
+        const title=names[old.phase].slice(3)+' · '+elapsed(end-old.started)+' · '+conclusion
+        targets=old.targets
+        for(const target of targets)if(Number.isSafeInteger(target.id)){
+          writes.push(send({status:'completed',completed_at:iso(end),conclusion,output:output(title,target)},target.id))
+        }
+      }
+      // A combined catalog shares the remaining work. Only use the validated
+      // member identities, never their artifact paths or review contents.
+      if(next==='tiles')for(const {number,head} of members){
+        if(/^[1-9]\d*$/.test(number)&&/^[a-f0-9]{40}$/.test(head))targets.push({number,head})
       }
       let current=null
       if(names[next]){
         const name='Release / '+names[next]
-        writes.push(send({name,head_sha:head,external_id:key+'-'+next,details_url:url,
-          status:'in_progress',started_at:iso(started),output:output(names[next].slice(3)+' in progress')})
-          .then(id=>{current={key,id,phase:next,started}}))
+        current={key,phase:next,started,targets:targets.map(({number,head})=>({number,head}))}
+        for(const target of current.targets){
+          writes.push(send({name,head_sha:target.head,external_id:key+'-'+next+'-'+target.number,details_url:url,
+            status:'in_progress',started_at:iso(started),output:output(names[next].slice(3)+' in progress',target)})
+            .then(id=>{target.id=id}))
+        }
       }
       const results=await Promise.allSettled(writes)
       writeFileSync(path,JSON.stringify(current))
@@ -82,22 +93,24 @@ export function reporter(env,request=fetch,now=Date.now){
 }
 
 export const phase=reporter(process.env)
-if(import.meta.url===pathToFileURL(process.argv[1]||'').href){
-  const {RESULT,OBSOLETE,KIND,ARTIFACT,CATALOG,OPERATION,APPROVED_AT}=process.env
+export async function reportStep(step,env,update=phase){
+  const {RESULT,OBSOLETE,KIND,ARTIFACT,CATALOG,OPERATION,APPROVED_AT}=env
   const result=RESULT==='cancelled'?'cancelled':RESULT==='failure'?'failure':OBSOLETE==='true'?'neutral':'success'
-  switch(process.argv[2]){
+  switch(step){
     case 'planned':
-      await phase(result!=='success'?null:CATALOG?'queue':ARTIFACT?null:KIND==='model'?'model':'site',result)
+      await update(result!=='success'?null:CATALOG?'queue':ARTIFACT?null:KIND==='model'?'model':'site',result)
       break
     case 'staged':
-      await phase(result!=='success'?null:OPERATION==='release'?'queue':'ready',result)
+      await update(result!=='success'?null:OPERATION==='release'?'queue':'ready',result)
       break
     case 'publishing':
       // Prepared checkboxes acquire the production lock before a runner starts.
       // Include that wait without spinning up a second runner just for timing.
-      await phase('queue','success',APPROVED_AT)
+      await update('queue','success',{since:APPROVED_AT})
       break
-    case 'close':await phase(null,result);break
-    default:await phase(process.argv[2],result)
+    case 'close':await update(null,result);break
+    default:await update(step,result)
   }
 }
+
+if(import.meta.url===pathToFileURL(process.argv[1]||'').href)await reportStep(process.argv[2],process.env)
