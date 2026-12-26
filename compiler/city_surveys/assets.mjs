@@ -1,4 +1,4 @@
-// Stage published meshes for the survey build without running model recipes.
+// Stage published meshes and optional regional trees without running model recipes.
 // Regional files are verified against tiles.json. Standalone assets are read
 // at the immutable example URLs recorded by this checkout's lot directory.
 import {createHash} from 'node:crypto'
@@ -11,9 +11,20 @@ const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 if (!slug.test(name || '') || !out) throw Error('Pass SURVEY and a fresh asset directory')
 const json = async path => JSON.parse(await readFile(path, 'utf8'))
 const config = await json(new URL('./'+name+'.json', import.meta.url))
+const trees = new Set(config.vegetationRegions ?? [])
+if (trees.size !== (config.vegetationRegions ?? []).length || [...trees].some(id=>!config.regions.includes(id)))
+  throw Error('Vegetation must use distinct source regions')
 const lots = (await json('site/ui/lots.json')).filter(({lot}) => config.lots.includes(lot.name.split(',')[0]))
 const found = await release()
-const catalog = JSON.parse(await readPinned(found, 'catalog.json'))
+// Use a local copy only when its bytes match the verified release manifest.
+async function pinned(path) {
+  const local = join(process.env.TILTSHIFT_OUT || 'tiles',path)
+  let data
+  try { data = await readFile(local) } catch (e) { if (e.code!=='ENOENT') throw e }
+  if (data && createHash('sha256').update(data).digest('hex')===found.files[path]?.[0]) return data
+  return readPinned(found,path)
+}
+const catalog = JSON.parse(await pinned('catalog.json'))
 const inputs = [...config.regions.map(id => ({id})), ...lots.map(({tiles,lot}) => ({id:lot.id,tiles,lot}))]
 if (new Set(inputs.map(i=>i.id)).size !== inputs.length) throw Error('Duplicate site')
 await mkdir(out)
@@ -36,9 +47,10 @@ async function stage({id,tiles,lot}) {
   if (!slug.test(id) || (lot && !/^https:\/\/tiles\.tiltshiftmaps\.com\/examples\/[a-f0-9]+\/$/.test(tiles)))
     throw Error('Unexpected asset root for '+id)
   async function save(file) {
-    if (file!=='city.json' && !/^landmarks\/[a-z0-9-]+\.bkm$/.test(file)) throw Error('Unexpected file '+file)
+    const regional = !lot && trees.has(id) && /^(source\.json|[23]\/-?\d+_-?\d+\.bkt)$/.test(file)
+    if (!regional && file!=='city.json' && !/^landmarks\/[a-z0-9-]+\.bkm$/.test(file)) throw Error('Unexpected file '+file)
     const path = id+'/'+file
-    const data = lot ? await get(tiles+path) : await readPinned(found,path)
+    const data = lot ? await get(tiles+path) : await pinned(path)
     const target = join(out,path)
     await mkdir(dirname(target),{recursive:true})
     await writeFile(target,data,{flag:'wx'})
@@ -50,6 +62,14 @@ async function stage({id,tiles,lot}) {
     throw Error('Model directory mismatch '+id)
   const models = new Set(city.landmarks.flatMap(m=>[m.file,m.overview].filter(Boolean)))
   for (const model of models) await save(model)
+  if (!lot && trees.has(id)) {
+    await save('source.json')
+    const [w,s,e,n] = city.bounds
+    for (const [level,size] of [[2,1024],[3,512]]) {
+      for (let x=Math.floor(w/size);x<Math.ceil(e/size);x++)
+        for (let y=Math.floor(s/size);y<Math.ceil(n/size);y++) await save(level+'/'+x+'_'+y+'.bkt')
+    }
+  }
 }
 
 const queue = inputs.slice()

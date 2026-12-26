@@ -1,4 +1,4 @@
-"""Fill missing USA Structures heights from a pinned USGS 3DEP survey.
+"""Fill missing USA Structures heights from pinned USGS or NOAA EPT surveys.
 
 Read only octree blocks near unmeasured roofs. A local cache can be shared
 between replays. Verify the source, point blocks and normalized output before
@@ -21,6 +21,7 @@ from tempfile import TemporaryDirectory
 
 import laspy
 import numpy as np
+from pyproj import Transformer
 from scipy.spatial import cKDTree
 import shapely as sh
 
@@ -30,6 +31,13 @@ if __package__:
     from .usa_structures import register
 else:
     from usa_structures import register
+
+
+NOAA = "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18"
+NOAA_12B = "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid12b"
+HAWAII_CRS = {
+    NOAA_12B + "/5017/ept.json": "3712",
+}
 
 
 def fingerprint(path):
@@ -55,13 +63,16 @@ def occupied(bounds, origin, step, margin):
 class Survey:
     def __init__(self, spec, latitude, cache):
         url = spec["url"]
-        if not re.fullmatch(re.escape(HOST) + r"/[A-Za-z0-9_.-]+/ept\.json", url):
-            raise ValueError("Expected a USGS EPT URL")
+        hawaii = HAWAII_CRS.get(url)
+        noaa = hawaii or re.fullmatch(re.escape(NOAA) + r"/[0-9]+/ept\.json", url)
+        if not noaa and not re.fullmatch(re.escape(HOST) + r"/[A-Za-z0-9_.-]+/ept\.json", url):
+            raise ValueError("Expected a USGS or NOAA EPT URL")
         self.base = url.removesuffix("ept.json")
         name = url.split("/")[-2]
         if name.startswith("."):
             raise ValueError("Invalid survey name")
-        self.cache = cache / name
+        namespace = "noaa-geoid12b" if hawaii else "noaa-geoid18"
+        self.cache = cache / namespace / name if noaa else cache / name
         self.hashes = {}
         self.depth = spec["depth"]
         if type(self.depth) is not int or not 1 <= self.depth <= 12:
@@ -71,11 +82,28 @@ class Survey:
             if not (-180 <= w < e <= 180 and -90 <= s < n <= 90):
                 raise ValueError("Invalid sampling window")
         info = json.loads(self.fetch("ept.json"))
-        if str(info["srs"]["horizontal"]) != "3857" or info["dataType"] != "laszip":
-            raise ValueError("Expected Web Mercator LAZ tiles")
+        srs = info["srs"]
+        horizontal = str(srs["horizontal"])
+        if info["dataType"] != "laszip":
+            raise ValueError("Expected LAZ tiles")
+        if noaa:
+            # Reviewed NOAA clouds use UTM with horizontal and vertical units in metres.
+            reviewed = {hawaii} if hawaii else {"3717", "3740", "6339", "6346"}
+            if (
+                srs.get("authority") != "EPSG"
+                or horizontal not in reviewed
+                or str(srs.get("vertical")) != "5703"
+            ):
+                raise ValueError("Expected a reviewed NOAA UTM and NAVD88 CRS")
+            self.transformer = Transformer.from_crs(4326, int(horizontal), always_xy=True)
+            self.scale = 1.0
+        else:
+            if horizontal != "3857":
+                raise ValueError("Expected Web Mercator LAZ tiles")
+            self.transformer = mercator
+            self.scale = math.cos(math.radians(latitude))
         self.origin = tuple(info["bounds"][:2])
         self.step = (info["bounds"][3] - self.origin[0]) / (1 << self.depth)
-        self.scale = math.cos(math.radians(latitude))
         self.margin = 130 / self.scale
         self.nodes = defaultdict(list)
         self.counts = {}
@@ -129,7 +157,7 @@ class Survey:
         return sorted(keys)
 
     def project(self, x, y):
-        xx, yy = mercator.transform(x, y)
+        xx, yy = self.transformer.transform(x, y)
         return (xx - self.origin[0]) * self.scale, (yy - self.origin[1]) * self.scale
 
     def checksum(self):
@@ -156,7 +184,8 @@ def groups(survey, source, filled=()):
                 for west, south, east, north in survey.windows
             ):
                 continue
-            bounds = (*mercator.transform(w, s), *mercator.transform(e, n))
+            # In UTM the west and east extrema can be on either diagonal.
+            bounds = survey.transformer.transform_bounds(w, s, e, n, densify_pts=2)
             x = math.floor((bounds[0] + bounds[2]) / (2 * width))
             y = math.floor((bounds[1] + bounds[3]) / (2 * width))
             records[x, y].append((props["id"], bounds, poly))
@@ -288,17 +317,17 @@ def refine(city, source, target, jobs=4, cache=None):
     if fingerprint(source) != cfg["sources"][0]["extractSha256"]:
         raise ValueError("The USA Structures input changed")
     if len(cfg["sources"]) < 3:
-        raise ValueError("Missing USGS survey")
+        raise ValueError("Missing EPT survey")
     heights = {}
     receipts = []
     with TemporaryDirectory(dir=target.parent) as tmp:
         for spec in cfg["sources"][2:]:
             survey = Survey(spec, cfg["origin"][1], cache or Path(tmp))
             if survey.hashes["ept.json"] != spec["sha256"]:
-                raise ValueError("USGS metadata changed")
+                raise ValueError("EPT metadata changed")
             extra = fill(survey, groups(survey, source, heights), jobs)
             if not extra or survey.checksum() != spec["nodesSha256"]:
-                raise ValueError("USGS lidar changed")
+                raise ValueError("EPT lidar changed")
             heights.update(extra)
             receipts.append(dict(url=spec["url"], nodes=survey.hashes, added=len(extra)))
         path = Path(tmp) / "filled.gz"

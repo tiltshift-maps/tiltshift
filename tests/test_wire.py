@@ -28,6 +28,19 @@ class WireTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 decode(packed[:-1])
 
+    def test_point_observer_skips_other_commands(self):
+        tile = Tile(3,-1,0)
+        tile.point("tree",-8,16,12.5,41,form=6)
+        first = bytes(tile.data[-9:])
+        tile.label("Canopy",-3,9,0)
+        tile.point("lamp",-10,9,4.5,2)
+        last = bytes(tile.data[-9:])
+        for raw in (tile.data,encode(tile.data)):
+            points, buildings = [], []
+            self.assertEqual(decode(raw,point_commands=points,building_commands=buildings),tile.data)
+            self.assertEqual(points,[first,last])
+            self.assertEqual(buildings,[])
+
     def test_long_edges_and_corner_cache_wrap(self):
         tile = Tile(3,0,0)
         a = [(i,100+(i%15)) for i in range(500)]
