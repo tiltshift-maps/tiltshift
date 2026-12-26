@@ -1,0 +1,186 @@
+{
+  "id": "cleveland",
+  "name": "Cleveland",
+  "origin": [
+    -81.705864,
+    41.497532
+  ],
+  "home": {
+    "center": [
+      -81.686755,
+      41.49628
+    ],
+    "zoom": 16.47,
+    "bearing": -19,
+    "pitch": 56,
+    "altitude": 19
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "2614493f3c809e445486c43552a1c88306c76314f2914e5b0e27ef67f1c2c5d7"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "3916000",
+      "sha256": "2aec3efe4ee43f5fe2a8f61ffcc68190f175dbe8dd0bb410f230d283c16dcccf"
+    },
+    {
+      "name": "USGS 3DEP OH_Statewide_Phase1_1_2019",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/OH_Statewide_Phase1_1_2019/ept.json",
+      "depth": 10,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "f298147bc84990972a8de173a981a7079b1e958d3ca7a02fae2964f73c83a8d7",
+      "nodesSha256": "eccc280dd7772e7f5a63333eb4cae9d8b339ec7484a5ef387f26c98dea6fb542"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "cleveland-lake",
+    "cleveland-sports"
+  ],
+  "sha256": "00ef180bc2efcb7ed676166d302f8b1c7f349c8e0c00abc957de48abff3628b6",
+  "vegetationRegions": [
+    "cleveland-lake",
+    "cleveland-sports"
+  ],
+  "worldReplacements": [
+    "huntington-bank-field",
+    "progressive-field"
+  ],
+  "retainedWings": {
+    "101599671": "progressive-field"
+  },
+  "wingSections": {
+    "101599671": [
+      {
+        "name": "arena-upper",
+        "ring": [
+          [
+            -81.68886788,
+            41.49634627
+          ],
+          [
+            -81.68876478,
+            41.49681011
+          ],
+          [
+            -81.68836057,
+            41.49703599
+          ],
+          [
+            -81.68766217,
+            41.49659781
+          ],
+          [
+            -81.68796877,
+            41.49621536
+          ],
+          [
+            -81.6883006,
+            41.4961019
+          ]
+        ],
+        "height": 35.4
+      },
+      {
+        "name": "arena",
+        "ring": [
+          [
+            -81.68686803,
+            41.49626218
+          ],
+          [
+            -81.68806185,
+            41.49758783
+          ],
+          [
+            -81.68970249,
+            41.49675897
+          ],
+          [
+            -81.68850867,
+            41.49543331
+          ]
+        ],
+        "height": 25.6
+      },
+      {
+        "name": "west-block",
+        "ring": [
+          [
+            -81.68934434,
+            41.49737334
+          ],
+          [
+            -81.69003514,
+            41.49814042
+          ],
+          [
+            -81.69159624,
+            41.49735176
+          ],
+          [
+            -81.69090543,
+            41.49658467
+          ]
+        ],
+        "height": 17.0
+      },
+      {
+        "name": "garage-north",
+        "ring": [
+          [
+            -81.68629783,
+            41.49699451
+          ],
+          [
+            -81.68731056,
+            41.49811907
+          ],
+          [
+            -81.68792705,
+            41.49780762
+          ],
+          [
+            -81.68691431,
+            41.49668307
+          ]
+        ],
+        "height": 14.4
+      },
+      {
+        "name": "garage-east",
+        "ring": [
+          [
+            -81.6848759,
+            41.49724694
+          ],
+          [
+            -81.68516429,
+            41.49756717
+          ],
+          [
+            -81.6869342,
+            41.49667302
+          ],
+          [
+            -81.68664581,
+            41.49635278
+          ]
+        ],
+        "height": 12.1
+      }
+    ]
+  }
+}
