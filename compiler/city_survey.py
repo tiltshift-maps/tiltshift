@@ -115,12 +115,49 @@ def retain_wings(key, shape, mask):
     return result
 
 
+def roof_parts(city, key, shape, height, sections):
+    """Clip reviewed roof sections in order, after subtracting the landmark.
+
+    The windows only select existing survey geometry. A tower wins over its
+    podium and omitted areas (such as a road between wings) stay clear.
+    """
+    if sections is None:
+        for poly in polygons(shape):
+            yield key, poly, height
+        return
+    if not sections:
+        raise ValueError(f"{key}: empty roof section list")
+    names = set()
+    for section in sections:
+        name = section["name"]
+        if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", name) or name in names:
+            raise ValueError(f"{key}: invalid or duplicate roof section {name}")
+        names.add(name)
+        # Section heights are in metres, independent of the source's unit.
+        h = number(section.get("height", height))
+        if not 1.5 <= h <= 620:
+            raise ValueError(f"{key}/{name}: invalid roof section height")
+        window = sh.Polygon(section["ring"])
+        if not window.is_valid or window.is_empty or not sh.box(-180, -90, 180, 90).covers(window):
+            raise ValueError(f"{key}/{name}: invalid WGS84 roof section")
+        clip = project(city, window)
+        parts = [p for p in polygons(shape.intersection(clip)) if p.area >= 5]
+        if not parts:
+            raise ValueError(f"{key}/{name}: roof section misses the remaining footprint")
+        for poly in parts:
+            yield f"{key}/{name}", poly, h
+        shape = shape.difference(clip)
+
+
 def ingest(city, db, rows, stats, window=None, models=()):
     """Write the same municipal record read by buildings.match and pack.py."""
     fields = dict(id="id", height="height", levels="levels", year="year", role="role")
     fields.update(city.config.get("fields", {}))
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[city.config.get("unit", "m")]
     cuts = wing_masks(city.config, models)
+    sections = city.config.get("wingSections", {})
+    if not sections.keys() <= cuts.keys():
+        raise ValueError("Roof sections require a reviewed shared roof")
     for row in rows:
         stats["input"] += 1
         props = row["properties"]
@@ -145,8 +182,10 @@ def ingest(city, db, rows, stats, window=None, models=()):
         if not shape.is_valid:
             stats["repaired"] += 1
             shape = sh.make_valid(shape)
+        reviewed = None
         if cuts and str(key) in cuts:
             shape = retain_wings(key, shape, cuts.pop(str(key)))
+            reviewed = sections.get(str(key))
             stats["shared_roofs"] += 1
         height = number(props[fields["height"]]) * factor
         levels = int(number(props.get(fields["levels"])))
@@ -154,7 +193,7 @@ def ingest(city, db, rows, stats, window=None, models=()):
         role = str(props.get(fields["role"]) or "")
         if not 1.5 <= height <= 620:
             height = 0
-        for poly in polygons(shape):
+        for ref, poly, h in roof_parts(city, key, shape, height, reviewed):
             if window:
                 lng, lat = city.ll(*poly.centroid.coords[0])
                 if not window[0] <= lng < window[2] or not window[1] <= lat < window[3]:
@@ -164,9 +203,9 @@ def ingest(city, db, rows, stats, window=None, models=()):
                 continue
             if not city.contains(*poly.centroid.coords[0]):
                 raise ValueError(f"{key}: outside the city frame, check CRS and bounds")
-            db.add("building", poly, [key, round(height, 2), year, levels, role, []])
+            db.add("building", poly, [ref, round(h, 2), year, levels, role, []])
             stats["indexed"] += 1
-            stats["with_height" if height else "without_height"] += 1
+            stats["with_height" if h else "without_height"] += 1
     if cuts and window is None:
         raise ValueError("Missing shared survey roof: " + ", ".join(sorted(cuts)))
     if not stats["indexed"]:
