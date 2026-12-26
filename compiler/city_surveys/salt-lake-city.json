@@ -1,0 +1,92 @@
+{
+  "id": "salt-lake-city",
+  "name": "Salt Lake City",
+  "origin": [
+    -111.920935,
+    40.77692
+  ],
+  "home": {
+    "center": [
+      -111.84883573,
+      40.7650081
+    ],
+    "zoom": 17.65,
+    "bearing": 42,
+    "pitch": 49,
+    "altitude": 8
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "4ed3f641a2e45351e95aa926c01502ecfb70fde1aa636abfc951df1775917e6e"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "4967000",
+      "sha256": "ad698c130c646c7d3a58d4cb31666dad2087f65b9ebe1b01bfedbe80006c0363"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_UT_Wasatch_L4_2013_LAS_2016",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_UT_Wasatch_L4_2013_LAS_2016/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -111.8684692,
+          40.7450261,
+          -111.8293325,
+          40.7746704
+        ],
+        [
+          -111.8684056,
+          40.750186,
+          -111.8292658,
+          40.7798302
+        ],
+        [
+          -111.9206128,
+          40.7534835,
+          -111.881471,
+          40.7831278
+        ]
+      ],
+      "sha256": "0ff5edb82fcda02b8ee939950a6ef6b633be7ae151f904425be4b9cb276b9806",
+      "nodesSha256": "bde0b46cf9b47516456fed116cd440c779d99a302f42b6e55ee3c625f2249515"
+    },
+    {
+      "name": "USGS 3DEP USGS_LPC_UT_Wasatch_L4_2013_LAS_2016",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/USGS_LPC_UT_Wasatch_L4_2013_LAS_2016/ept.json",
+      "depth": 6,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "0ff5edb82fcda02b8ee939950a6ef6b633be7ae151f904425be4b9cb276b9806",
+      "nodesSha256": "9d3da37175d3ea79f9d14a2251ab8fbf8f8451fd14ce779259a281067b278de6"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "utah",
+    "utah-arena"
+  ],
+  "sha256": "d742760eda447f2a9a7c1ebac9df00e907712576498a70c6cf7b33259de6e868",
+  "vegetationRegions": [
+    "utah",
+    "utah-arena"
+  ],
+  "worldReplacements": [
+    "rice-eccles-stadium",
+    "park-building",
+    "delta-center"
+  ]
+}
