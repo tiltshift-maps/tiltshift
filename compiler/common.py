@@ -30,18 +30,18 @@ def city_arg(description):
 
 
 class City:
-    def __init__(self, id):
+    def __init__(self, id, *, config=None, cache=CACHE, output=OUTPUT):
         self.path = ROOT / "cities" / id
-        self.config = json.loads((self.path / "city.json").read_text())
+        self.config = config if config is not None else json.loads((self.path / "city.json").read_text())
         self.id = self.config["id"]
         if self.id != id:
             raise ValueError("city.id must match the directory name")
         self.key = self.config.get("survey", id)
         self.origin = tuple(self.config["origin"])
         self.bounds = tuple(self.config["bounds"])
-        self.temp = CACHE / id
+        self.temp = cache / id
         self.temp.mkdir(parents=True, exist_ok=True)
-        self.out = OUTPUT / id
+        self.out = output / id
         self.out.mkdir(parents=True, exist_ok=True)
         phi = math.radians(self.origin[1])
         w2 = 1 - 0.00669437999014 * math.sin(phi)**2

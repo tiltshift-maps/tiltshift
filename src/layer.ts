@@ -1,3 +1,4 @@
+import {standaloneLot} from './lot';
 import {usesSurveyInfill} from './survey-context';
 import {sceneFor,selections} from './camera/selection';
 import {ElevatedRoute} from './camera/elevated';
@@ -58,7 +59,7 @@ type Loaded=Awaited<ReturnType<typeof loadRegion>>;
 // A standalone lot has one rigid model. MapLibre measures elevation from
 // sea level, while the lot's geometry starts at its surveyed anchor.
 function lotGround(map:Host,region:Region|undefined,ll:LngLat) {
-  if(region?.replace?.length&&!region.terrain&&map.getTerrain())return map.queryTerrainElevation(ll)??undefined;
+  if(standaloneLot(region)&&!region.terrain&&map.getTerrain())return map.queryTerrainElevation(ll)??undefined;
 }
 
 function camera(map:Host,city:Loaded['city'],view:View,datum?:number) {
@@ -238,7 +239,7 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
   };
   // A DEM can arrive or refine while the camera is stationary.
   private terrainData=(e:{sourceId:string})=>{
-    if(this.region?.replace&&e.sourceId===this.map?.getTerrain()?.source)this.move();
+    if(standaloneLot(this.region)&&e.sourceId===this.map?.getTerrain()?.source)this.move();
   };
   private finish=()=>{this.destination=undefined;this.move();};
   private retry=()=>{
@@ -819,7 +820,7 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
   }
   /** Host elevation at the zero of the scene. */
   private datum(city:Loaded['city'],frame:{region:Region;level:number}) {
-    const position=frame.region.replace&&city.landmarks[0]?.position;
+    const position=standaloneLot(frame.region)?city.landmarks[0]?.position:undefined;
     const ground=position&&lotGround(this.host(),frame.region,toGeo(city,[position[0],position[1]]));
     return ground===undefined?undefined:ground-frame.level;
   }

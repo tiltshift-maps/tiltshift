@@ -15,7 +15,8 @@ export interface Region extends Pick<CityManifest,'id'|'name'|'home'|'scale'|'or
   access?:Access[];
   /** Footprints of a single lot that stand in for world buildings. */
   replace?:LngLat[][];
-  coverage:{width:number;height:number;values:string};
+  /** Optional occupancy marks real 2×2 groups of coverage cells before edge padding. */
+  coverage:{width:number;height:number;values:string;occupied?:string};
 }
 export interface Catalog {version:1; cities:Region[]}
 export const rootURL=(base='/tiles/')=>base.replace(/\/?$/,'/');
@@ -40,8 +41,9 @@ export async function loadCatalog(root?:string,signal?:AbortSignal,initial?:Init
   const doc:Catalog=await (await get(base+'catalog.json',signal,initial)).json();
   if(doc.version!==1||!Array.isArray(doc.cities))throw Error('Unsupported city catalog');
   for(const c of doc.cities){
-    const {width,height,values}=c.coverage;
-    if(!/^[a-z0-9-]+$/.test(c.id)||atob(values).length!==width*height)
+    const {width,height,values,occupied}=c.coverage;
+    if(!/^[a-z0-9-]+$/.test(c.id)||atob(values).length!==width*height||
+      (occupied!==undefined&&(width%2||height%2||atob(occupied).length!==Math.ceil(width*height/32))))
       throw Error('Invalid region '+c.id);
     if(initial?.has(base+c.id+'/city.json'))arrivals.set(c,initial);
   }
@@ -90,7 +92,7 @@ const cell=256,range=12*cell,fadeInset=2*cell,margin=50;
 // or a blend made for whole neighborhoods swallows the entire site.
 const unit=(r:Region)=>Math.min(1,(r.bounds[2]-r.bounds[0])/r.coverage.width/cell);
 export const compact=(r:Region)=>unit(r)<.25;
-const fields=new WeakMap<Region,{raw:string;depth:Uint8Array<ArrayBuffer>}>();
+const fields=new WeakMap<Region,{raw:string;depth:Uint8Array<ArrayBuffer>;occupied?:string}>();
 function distances(r:Region){
   const cached=fields.get(r);
   if(cached)return cached;
@@ -131,7 +133,7 @@ function distances(r:Region){
         if(depth[k])depth[k]=Math.max(depth[k],Math.round(floor*clamp(3-Math.hypot(i-u,j-v),0,1)));
       }
   }
-  const out={raw,depth};
+  const out={raw,depth,occupied:r.coverage.occupied&&atob(r.coverage.occupied)};
   fields.set(r,out);
   return out;
 }
@@ -161,6 +163,9 @@ export function coverageBand(zoom:number,r?:Region):Point {
 // at city scale. Let the host supply its streets and shoreline until closer.
 export function groundMix(zoom:number,r?:Region) {
   if(!r||compact(r))return 1;
+  // An explicit building-only survey has no streets, parks or water.
+  // Keep the host ground visible even at maximum survey coverage.
+  if(r.surveyContext===true)return 0;
   const [w,s,e,n]=r.bounds;
   return Math.max(e-w,n-s)<=9*cell?ease(clamp((zoom-14)/2,0,1)):1;
 }
@@ -237,6 +242,15 @@ function meets(a:Point[],b:Point[]){
   return true;
 }
 
+function hasRoofs(r:Region,x:number,y:number){
+  const bits=distances(r).occupied;
+  if(!bits)return false;
+  const [w,s,e,n]=r.bounds;
+  const cols=r.coverage.width/2,rows=r.coverage.height/2;
+  const k=Math.floor((y-s)/(n-s)*rows)*cols+Math.floor((x-w)/(e-w)*cols);
+  return !!(bits.charCodeAt(k>>3)&(1<<(k&7)));
+}
+
 /** A very small directory lets us reject a city before requesting any of it.
  * Check the whole frustum, so the opposite bank can enter first during a pan. */
 export function survey(map:Host,cities:Region[],inset=0) {
@@ -249,6 +263,7 @@ export function survey(map:Host,cities:Region[],inset=0) {
   const reach=Math.min(100000,Math.hypot(w,h)*mpp*6);
   let probes:LngLat[]|undefined;
   let edge:{region:Region;full:boolean}|undefined;
+  let partial:Region|undefined,best=0;
   for(const r of cities) {
     const [x,y]=local(r,ll),[l,b,u,t]=r.bounds;
     if(x<l-reach||y<b-reach||x>u+reach||y>t+reach)continue;
@@ -271,7 +286,16 @@ export function survey(map:Host,cities:Region[],inset=0) {
     const scene={region:r,full:min>=limit&&zoom>=11.7&&solidFootprint(r,outline,limit)};
     // A stadium on the horizon can enter the view before downtown. Keep
     // it as a fallback while looking for coverage at the camera center.
-    if(zoom<12||cities.length===1||scene.full||coverageAt(r,x,y)>0)return scene;
+    // Adjacent building surveys overlap along their fading margins.
+    // Prefer the stronger center sample, regardless of catalog order.
+    const center=coverageAt(r,x,y);
+    if(!small&&r.surveyContext===true&&center>0){
+      const score=center+(hasRoofs(r,x,y)?1:0);
+      if(score>best){partial=r;best=score;}
+      continue;
+    }
+    if(partial&&small)continue;
+    if(zoom<12||cities.length===1||scene.full||center>0)return scene;
     if(small){
       // All visible lots share a scene. Leave room for the streets between
       // them so dragging across a block does not switch scenes at each wall.
@@ -281,7 +305,7 @@ export function survey(map:Host,cities:Region[],inset=0) {
     }
     edge??=scene;
   }
-  return edge;
+  return partial?{region:partial,full:false}:edge;
 }
 
 /** The lots in view and just outside it, nearest first. */

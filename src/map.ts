@@ -4,6 +4,7 @@
 import {Map as HostMap,LngLat as Position,type GeoJSONSource,type Map as LibreMap,type MapOptions} from 'maplibre-gl';
 import {bindTerrain,type WorldTerrain} from './world-terrain';
 import {plots} from './plots';
+import {standaloneLot} from './lot';
 import {TiltshiftLayer,type LayerOptions} from './layer';
 import {compactView} from './quality';
 import {coverRoot,coverCredit,dataCredit} from './cover';
@@ -137,7 +138,7 @@ export async function createMap(options:Options,preview?:Handover&{around<T>(mak
   const layer=new TiltshiftLayer({tiles,workerURL,quality,detailFade,sun,terrain,streetDetail,labels,labelOptions,theme,
     id,catalog:directory,onError,landCover:cover});
   layer.preview=preview;
-  if(region&&(place||region.replace?.length)){
+  if(region&&(place||standaloneLot(region))){
     const target=preview?opening(directory,city,place,false,el).view:view;
     if(target)selections.set(layer,{region,center:target.center});
   }

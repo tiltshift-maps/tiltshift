@@ -13,6 +13,12 @@ export interface Lot extends Pick<CityManifest,'id'|'name'|'origin'|'scale'|'att
   driveway?:{path:Point[];width:number;color:string};
 }
 
+/** A city survey can hide the host roofs below several landmarks.
+ * Only a standalone lot shares a single elevation and camera anchor. */
+export function standaloneLot(region:Region|undefined):region is Region&{replace:LngLat[][]} {
+  return !!region?.replace?.length&&region.surveyContext!==true;
+}
+
 const count=256;
 
 export function inside(ring:Point[],x:number,y:number) {
