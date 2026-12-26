@@ -1,8 +1,8 @@
 # Lexington, MA building survey
 
-The [Lexington register](../../compiler/city_surveys/lexington-ma.json) uses Lexington town in MA (Census GEOID `2501735215`). The town boundary includes Buckman Tavern and Lexington High School. This is the Massachusetts survey.
+The [Lexington register](../../compiler/city_surveys/lexington-ma.json) uses Lexington town in MA (Census GEOID `2501735215`). This is the Massachusetts survey.
 
-The survey retains these custom models — Lexington High School, Buckman Tavern.
+The survey retains these custom models — Lexington High School, Buckman Tavern, Lexington Battle Green and Wilson Farm.
 
 ## Source coverage
 
@@ -15,3 +15,15 @@ Before filtering tiny polygons and replacing overlaps with custom models, 334 re
 ## Rebuild and inspect
 
 Follow the [US reader instructions](us-city-surveys.md) with `city=lexington-ma`, then [compile the city, verify every tile and capture both themes](city-surveys.md#compile-check-and-photograph). The register includes source links, digests and credits for each input. The source selection and the imported landmark licenses travel with the catalog.
+
+### Match the reviewed landmarks
+
+The four surveyed models include [Lexington Battle Green](https://github.com/tiltshift-maps/tiltshift/pull/235) and [Wilson Farm](https://github.com/tiltshift-maps/tiltshift/pull/241). Their original replacement rings prevent the host map from covering the custom buildings, including the greenhouses and nearby Buckman Tavern. If using an older branch, fetch main and replace the shared asset staging step with these commands. They read the reviewed lot directory and tile release into the temporary work folder.
+
+```sh
+repo="$PWD"
+git archive 4b9970060f82524da9fcc27f8c2ca6d431ade0ae site/ui/lots.json tiles.json | tar -x -C "$work"
+(cd "$work" && node "$repo/compiler/city_surveys/assets.mjs" lexington-ma assets)
+```
+
+Then run the compiler and verification commands in the [shared workflow](city-surveys.md#compile-check-and-photograph).
