@@ -1,0 +1,21 @@
+name: Refresh PR previews
+run-name: Refresh idle previews after publication
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  refresh:
+    if: github.repository == 'tiltshift-maps/tiltshift' && github.ref == 'refs/heads/main'
+    concurrency:
+      group: refresh-idle-releases
+      queue: max
+    permissions: {contents: read, pull-requests: write, actions: write}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {ref: main, persist-credentials: false, sparse-checkout: scripts}
+      - name: Wait for overlapping releases and refresh idle previews
+        run: node scripts/release-comment.mjs refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
