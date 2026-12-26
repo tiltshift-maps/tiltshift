@@ -157,6 +157,26 @@ class Heights(unittest.TestCase):
             self.assertEqual(survey.step, 106866 / 512)
             np.testing.assert_allclose(survey.project(-121.5453, 38.5414), [63186.18, 101450.15], atol=1.5)
 
+    def test_noaa_hawaii_5017(self):
+        spec = dict(url=ept.NOAA_12B + "/5017/ept.json", depth=9)
+        meta = dict(
+            dataType="laszip", bounds=[178924, 2121585, -65744, 310826, 2253487, 66158],
+            srs=dict(authority="EPSG", horizontal="3712", vertical="5703"),
+        )
+        with patch.object(ept, "request", return_value=json.dumps(meta).encode()):
+            survey = ept.Survey(spec, 19.65, self.src.parent)
+            self.assertEqual(survey.cache, self.src.parent / "noaa-geoid12b" / "5017")
+            self.assertEqual(survey.scale, 1)
+            self.assertEqual(survey.step, 131902 / 512)
+            np.testing.assert_allclose(survey.project(-155.99285887, 19.82782192), [7557.81, 73622.48], atol=1.5)
+        for horiz, vert in [(3717, 5703), (3712, 6360)]:
+            meta["srs"].update(horizontal=horiz, vertical=vert)
+            with patch.object(ept, "request", return_value=json.dumps(meta).encode()):
+                with self.assertRaisesRegex(ValueError, "CRS"):
+                    ept.Survey(spec, 19.65, self.src.parent / str(horiz))
+        with self.assertRaisesRegex(ValueError, "URL"), patch.object(ept, "request", side_effect=AssertionError):
+            ept.Survey(dict(url=ept.NOAA_12B + "/9999/ept.json", depth=9), 19.65, self.src.parent)
+
     def test_noaa_sources_and_units(self):
         for path in ("/../ept.json", "/10338/ept.json?x", "/abc/ept.json", "/1/2/ept.json"):
             with self.assertRaises(ValueError), patch.object(ept, "request", side_effect=AssertionError):

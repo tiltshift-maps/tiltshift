@@ -34,6 +34,10 @@ else:
 
 
 NOAA = "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18"
+NOAA_12B = "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid12b"
+HAWAII_CRS = {
+    NOAA_12B + "/5017/ept.json": "3712",
+}
 
 
 def fingerprint(path):
@@ -59,14 +63,16 @@ def occupied(bounds, origin, step, margin):
 class Survey:
     def __init__(self, spec, latitude, cache):
         url = spec["url"]
-        noaa = re.fullmatch(re.escape(NOAA) + r"/[0-9]+/ept\.json", url)
+        hawaii = HAWAII_CRS.get(url)
+        noaa = hawaii or re.fullmatch(re.escape(NOAA) + r"/[0-9]+/ept\.json", url)
         if not noaa and not re.fullmatch(re.escape(HOST) + r"/[A-Za-z0-9_.-]+/ept\.json", url):
             raise ValueError("Expected a USGS or NOAA EPT URL")
         self.base = url.removesuffix("ept.json")
         name = url.split("/")[-2]
         if name.startswith("."):
             raise ValueError("Invalid survey name")
-        self.cache = cache / "noaa-geoid18" / name if noaa else cache / name
+        namespace = "noaa-geoid12b" if hawaii else "noaa-geoid18"
+        self.cache = cache / namespace / name if noaa else cache / name
         self.hashes = {}
         self.depth = spec["depth"]
         if type(self.depth) is not int or not 1 <= self.depth <= 12:
@@ -82,9 +88,10 @@ class Survey:
             raise ValueError("Expected LAZ tiles")
         if noaa:
             # Reviewed NOAA clouds use UTM with horizontal and vertical units in metres.
+            reviewed = {hawaii} if hawaii else {"3717", "3740", "6339", "6346"}
             if (
                 srs.get("authority") != "EPSG"
-                or horizontal not in {"3717", "3740", "6339", "6346"}
+                or horizontal not in reviewed
                 or str(srs.get("vertical")) != "5703"
             ):
                 raise ValueError("Expected a reviewed NOAA UTM and NAVD88 CRS")
