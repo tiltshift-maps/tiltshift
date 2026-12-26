@@ -24,7 +24,7 @@ jobs:
           python-version: '3.13'
       - run: |
           python -m venv .venv
-          .venv/bin/python -m pip install --disable-pip-version-check --quiet --only-binary ':all:' -r compiler/requirements.txt
+          .venv/bin/python -m pip install --disable-pip-version-check --quiet --only-binary ':all:' -r compiler/model-requirements.txt
           cp -R reviewed-input/examples/monterrey-* examples/
           python - <<'PY'
           import concurrent.futures, os, pathlib, subprocess
