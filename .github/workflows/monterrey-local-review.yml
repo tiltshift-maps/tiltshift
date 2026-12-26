@@ -1,0 +1,47 @@
+name: Compile protected review inputs for Monterrey
+on:
+  push:
+    branches: [review/monterrey-430-runner]
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: pablogcloud/tiltshift
+          ref: 6c2d1d2cc5c8d3aff69768e027ee389636ab192a
+          sparse-checkout: examples
+          path: reviewed-input
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --disable-pip-version-check --quiet --only-binary ':all:' -r compiler/requirements.txt
+          cp -R reviewed-input/examples/monterrey-* examples/
+          python - <<'PY'
+          import concurrent.futures, os, pathlib, subprocess
+          root = pathlib.Path.cwd()
+          projects = sorted(pathlib.Path("examples").glob("monterrey-*"))
+          assert len(projects) == 113
+          def compile(project):
+              city = next((project / "cities").iterdir()).name
+              env = {"PATH": os.environ["PATH"], "LD_LIBRARY_PATH": os.environ.get("LD_LIBRARY_PATH", ""), "TILTSHIFT_PROJECT": str(project), "TILTSHIFT_OUT": str(root / "reviewed-lots" / project.name)}
+              subprocess.run([".venv/bin/python", "compiler/lot.py", city], env=env, check=True)
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              list(pool.map(compile, projects))
+          PY
+          diff -qr --exclude=__pycache__ reviewed-input/examples/monterrey-basilica-del-roble examples/monterrey-basilica-del-roble
+          tar -czf compiled-lots.tgz reviewed-lots
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: compiled-lots
+          path: compiled-lots.tgz
+          retention-days: 2
