@@ -56,6 +56,17 @@ class SurveyTests(unittest.TestCase):
     def bake(self, **args):
         return compile_pack(self.config, self.path, output=self.pack, assets=args.pop("assets", None), **args)
 
+    def test_shared_credit_keeps_all_passes(self):
+        self.stage(feature("roof", self.block))
+        common = self.config["sources"][0]
+        self.config["sources"].extend([dict(common, depth=3), dict(common, termsUrl="https://example.org/other")])
+        result = self.bake()
+        self.assertEqual(len(result["sources"]), 3)
+        for path in ("catalog.json", "sample/city.json"):
+            data = json.loads((self.pack / path).read_bytes())
+            credits = data.get("cities", [data])[0]["attribution"]
+            self.assertEqual([c["href"] for c in credits], ["https://example.org/", "https://example.org/other"])
+
     def records(self):
         with gzip.open(self.folder / "pack.records.jsonl.gz", "rt") as f:
             return [json.loads(line) for line in f]
