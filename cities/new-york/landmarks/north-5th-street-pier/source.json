@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/north-5th-street-pier",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-26",
+  "description": "North 5th Street Pier and Park on the Williamsburg waterfront: the timber pier and curved boardwalk, the long diagonal pier, the short pier with synthetic lawn panels, the ferry landing and the park between them. It replaces no building and leaves the neighboring towers to their own models. Measured: outlines of the piers, bulkhead, gangway and landing, the park boundary and tree positions come from city survey data. Survey deck heights are about 2.35 m for the boardwalk and 3.2 m for the diagonal pier. They are drawn at 1.5 m and 2.45 m because the map's shore is flatter than the real one, which keeps the decks level with the park and their relative order. Estimated from photos and the overhead view: railings, lamps, benches, tables, pile spacing, plank rhythm, lawn and planting shapes, ramps, the steps of the lawn panels, colors, night lighting and the gangway slope. Tree heights are estimated from recorded trunk size. The docked boat is a plain generic passenger ferry, and the mooring piles are placed by eye. Left out: Crescendo, Mark Gibian's steel shade sculpture on the timber pier, because it is recent artwork. Signs and lettering are also left out. The low tower annex beside the boardwalk comes from the neighboring building, so the striped plaza there is only partly shown.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pier",
+      "record": "source_id 19280000173, 19282000188 and 19280000210",
+      "use": "Plan outlines and deck elevations of the piers, bulkhead edge, gangway and ferry landing.",
+      "url": "https://data.cityofnewyork.us/d/6hbv-tek4",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-shore",
+      "record": "source_id 19390000025",
+      "use": "Shoreline between N 4 and N 7 Streets.",
+      "url": "https://data.cityofnewyork.us/d/59xk-wagz",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-park",
+      "record": "gispropnum B536",
+      "use": "Park boundary and name.",
+      "url": "https://data.cityofnewyork.us/d/enfh-gkve",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-trees",
+      "record": "Tree points inside B536, status not Retired or Stump",
+      "use": "Tree positions, species and trunk size.",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397446, 3398150, 3397447 and 3062358",
+      "use": "Neighboring building outlines kept clear.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "Overhead check, NYC 2024 orthophoto: three piers and the ferry landing, four lawn panels, bench pairs, planting beds, lawns and the paved ramp through the park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:North_5th_Street_Pier_and_Park_2023_jeh.jpg",
+      "terms": "reference-only",
+      "use": "Timber planking, mesh railings, dish-topped lamps and backless benches in September 2023."
+    },
+    {
+      "kind": "reference",
+      "url": "https://greenpointers.com/2019/08/01/williamsburgs-north-5th-street-pier-and-park-finally-open/",
+      "terms": "reference-only",
+      "use": "Lawn panels with pale risers, side walks and handrails, and the higher diagonal pier on piles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklynpaper.com/pier-joy-parks-department-to-open-two-williamsburg-piers/",
+      "terms": "reference-only",
+      "use": "Steel benches facing inward along the diagonal pier, paving, grasses and lamps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nycgovparks.org/parks/B536",
+      "terms": "reference-only",
+      "use": "Official park name and extent."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/one-northside-piers-4-north-5th-street/review/42616",
+      "terms": "reference-only",
+      "use": "Identifies the shade structure on the timber pier as a sculpture, which is left out."
+    }
+  ]
+}
