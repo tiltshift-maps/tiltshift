@@ -90,12 +90,25 @@ def audit(survey, path, output, assets=None):
     styles = Counter()
     methods = Counter()
 
+    if [entry["region"] for entry in source.get("vegetation", [])] != config.get("vegetationRegions", []):
+        raise ValueError("Vegetation sources differ")
+    trees = Counter()
+
+    def check_points(level, points):
+        for point in points:
+            _, kind, x, y, h, _, _ = struct.unpack("<BBhhBBB", point)
+            if level < 2 or kind > 2 or not h or max(abs(x), abs(y)) > 4096:
+                raise ValueError("Invalid survey tree")
+        trees[level] += len(points)
+
     @lru_cache(maxsize=16)
     def commands(x, y):
         tile = city / "3" / f"{x}_{y}.bkt"
         data = gzip.decompress(tile.read_bytes())
-        parts = []
-        raw = decode(data, building_commands=parts)
+        parts, points = [], []
+        raw = decode(data, building_commands=parts, point_commands=points)
+        if (x, y) not in sizes:
+            check_points(3, points)
         if struct.unpack_from("<4sBhh", raw) != (b"BK01", 3, x, y):
             raise ValueError(f"Wrong address in {tile}")
         sizes[x, y] = len(parts)
@@ -132,18 +145,25 @@ def audit(survey, path, output, assets=None):
                     if (x, y) not in sizes and commands(x, y):
                         raise ValueError(f"Missing all records for {tile}")
                 else:
-                    raw = decode(gzip.decompress(tile.read_bytes()), building_commands=[])
+                    points = []
+                    raw = decode(gzip.decompress(tile.read_bytes()), building_commands=[], point_commands=points)
+                    check_points(level, points)
                     if struct.unpack_from("<4sBhh", raw) != (b"BK01", level, x, y):
                         raise ValueError(f"Wrong address in {tile}")
+    if trees[3] != counts.get("trees", 0) or trees[2] != counts.get("trees_medium", 0):
+        raise ValueError("Vegetation counts differ")
     if total != counts["tiles"] or storage != counts["tile_bytes"]:
         raise ValueError("Grid count or size differs")
     if seen != sizes or seen.total() != counts["buildings"]:
         raise ValueError("Tile and record counts differ")
     if any(counts.get("height_" + key, 0) != value for key, value in methods.items()):
         raise ValueError("Height counts differ")
-    return dict(
+    results = dict(
         pack=name, commands=seen.total(), tiles=total, detailTiles=len(sizes), styles=styles, heights=methods
     )
+    if source.get("vegetation"):
+        results.update(trees=trees[3], treesMedium=trees[2])
+    return results
 
 
 if __name__ == "__main__":

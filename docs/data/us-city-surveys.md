@@ -35,6 +35,16 @@ The optional [USGS Entwine Point Tiles reader](../../compiler/city_surveys/ept_f
 
 Horizontal coordinates are converted from Web Mercator using a local scale. Withheld points are excluded. The estimator uses classified building points when available, otherwise unclassified returns. It samples inside the roof outline, estimates local grade from the nearest eight ground returns and rejects isolated peaks and poorly supported tall roofs. The result approximates the main roof. Sloped sites, trees, mixed roof levels and differences in acquisition date can affect it. Buildings still lacking a height use the shared compiler’s footprint-based estimate. The adjacent lidar receipt records node hashes and individual estimates.
 
+## Preserve campus and venue trees
+
+List selected IDs from `regions` in `vegetationRegions`, as in [Ann Arbor](../../compiler/city_surveys/ann-arbor.json). Stage a fresh asset directory. The staging command verifies both tree detail levels and the original source ledgers against the release in `tiles.json`. Set `TILTSHIFT_OUT` to an existing tile directory to reuse matching files. The output keeps the regional credits, release ID and lidar and road source records.
+
+The original tree positions were inferred from local peaks in a 2 m surface grid. The compiler transfers positions through longitude and latitude, keeping each tree’s class, height, seed, variant and original zoom membership. It leaves 2.1 m around municipal footprints and landmark masks, and 3.2 m around authored stems and earlier regions’ trees. Region order resolves overlaps. The source receipt counts blocked and overlapping trees. Without `vegetationRegions`, the adapter skips this import.
+
+## Keep landmark roofs visible
+
+The optional `worldReplacements` list names landmark IDs in the compiled survey. It supplies their building outlines to the map’s existing footprint splitter. This lets the host separate a covered footprint even when several roofs share one vector tile feature. For older campus models that lack a building mask, the compiler uses the horizontal outline of the elevated mesh vertices. Inspect other wings of large complexes before accepting the result. The city register keeps the individual source entries even when two lidar passes share a credit.
+
 ## Credits
 
 Retain credits in the register and the compiled catalog alongside those of the original models. [USA Structures](https://openenergyhub.ornl.gov/explore/assets/usa_structures/) is credited to Oak Ridge National Laboratory and the FEMA Geospatial Response Office, adapted for 3D display under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Boundary selection uses [U.S. Census Bureau data](https://www.census.gov/about/policies/open-gov/open-data.html). Where specified, grade and roof estimates use public [U.S. Geological Survey, National Geospatial Program data](https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map). Materials and window arrangements are procedural.
