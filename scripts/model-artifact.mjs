@@ -10,7 +10,7 @@ const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*
 const api=path=>JSON.parse(execFileSync('gh',['api',path],{encoding:'utf8',maxBuffer:16*1024*1024}))
 // A cached render is still decoded and audited by the current publisher.
 // Only ignore paths known to have no effect on rendering or source checks.
-const orchestration=/^(?:\.github\/workflows\/release(?:-comment|-refresh)?\.yml|scripts\/(?:model-artifact|benchmark-model-render|release-batch|release-comment|release-queue|authorship|catalog-publish|promote)\.mjs|scripts\/build-fork-model\.sh|tests\/(?:integration\/[^/]+|authorship|release-comment)\.test\.mjs|AGENTS\.md|README\.md)$/
+const orchestration=/^(?:\.github\/workflows\/release(?:-comment|-refresh)?\.yml|scripts\/(?:model-artifact|code-artifact|benchmark-model-render|release-batch|release-comment|release-queue|authorship|catalog-publish|promote)\.mjs|scripts\/build-fork-model\.sh|tests\/(?:integration\/[^/]+|authorship|code-artifact|release-comment)\.test\.mjs|AGENTS\.md|README\.md)$/
 const generated=/^(?:cities\/[^/]+\/landmarks\/|examples\/[^/]+\/cities\/|site\/home\/license\/(?:records\/|downloads\/|portraits\/|buildings\.json$|datasets\.json$)|hosting\/lot-previews\.json$|hosting\/shares\/|site\/ui\/lots\.json$|tests\/website\/audit\.json$|tiles\.json$)/
 const paths=(...refs)=>git('diff','--no-renames','--name-only','-z',...refs).split('\0').filter(Boolean)
 
