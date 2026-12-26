@@ -1,0 +1,76 @@
+{
+  "id": "portland",
+  "name": "Portland",
+  "origin": [
+    -122.654385,
+    45.542715
+  ],
+  "home": {
+    "center": [
+      -122.666821,
+      45.531568
+    ],
+    "zoom": 16.93,
+    "bearing": -32,
+    "pitch": 59,
+    "altitude": 14
+  },
+  "sources": [
+    {
+      "name": "USA Structures",
+      "url": "https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "USA Structures — Oak Ridge National Laboratory (ORNL) and Federal Emergency Management Agency (FEMA) Geospatial Response Office. Adapted for 3D display under CC BY 4.0.",
+      "extractSha256": "2be5fe4fa5b9c12afa9c8c082915b0fea1d35c86385a49e6483b59e83d9ac8fe"
+    },
+    {
+      "name": "TIGERweb incorporated places",
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "terms": "Public domain",
+      "termsUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "credit": "U.S. Census Bureau, TIGERweb. Used to select the survey area.",
+      "geoid": "4159000",
+      "sha256": "113fa12260df00d41947180504e765d2dfe122b6027e368c1d7dae834f5b5abd"
+    },
+    {
+      "name": "USGS 3DEP OR_OLCMetro_2019",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/OR_OLCMetro_2019/ept.json",
+      "depth": 8,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "windows": [
+        [
+          -122.6879799,
+          45.5167459,
+          -122.6456621,
+          45.5463901
+        ]
+      ],
+      "sha256": "846991d6095396bf287d285a6f156f767d5f4ff0743fc3b5da1be5eb1159e353",
+      "nodesSha256": "88f2e38226d79b30d5cbd5814b3408177dd27ab83fcb61ea779e77001473b917"
+    },
+    {
+      "name": "USGS 3DEP OR_OLCMetro_2019",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/OR_OLCMetro_2019/ept.json",
+      "depth": 7,
+      "terms": "Public domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "credit": "U.S. Geological Survey, National Geospatial Program. Local roof heights estimated from public 3DEP lidar.",
+      "sha256": "846991d6095396bf287d285a6f156f767d5f4ff0743fc3b5da1be5eb1159e353",
+      "nodesSha256": "071899e47e9ac6e17a2b0f780ea42c71106619a77fbdaacca3382a512b40ae56"
+    }
+  ],
+  "lots": [],
+  "regions": [
+    "portland-arena"
+  ],
+  "sha256": "dcf937a3e3838fe312eadf39e362f1b2a50136101845223e6a253120c3f8193f",
+  "vegetationRegions": [
+    "portland-arena"
+  ],
+  "worldReplacements": [
+    "moda-center"
+  ]
+}
