@@ -69,9 +69,13 @@ def audit(survey, path, output, assets=None):
     fields = {"height": "height", "levels": "levels", "id": "id", **config.get("fields", {})}
     factor = {"m": 1, "ft": 0.3048, "us-ft": 1200 / 3937}[config.get("unit", "m")]
     expected = {}
+    sections = config.get("wingSections", {})
+    parents = {}
     for row in features(path):
         props = row["properties"]
         key = props[fields["id"]]
+        if sections and str(key) in sections:
+            parents[str(key)] = key
         if key in expected:
             raise ValueError(f"Duplicate survey ID {key}")
         h = number(props[fields["height"]]) * factor
@@ -84,6 +88,17 @@ def audit(survey, path, output, assets=None):
             expected[key] = None
     if len(expected) != counts["input"]:
         raise ValueError("Survey count differs")
+    missing = set()
+    for parent, parts in sections.items():
+        if parent not in parents or parent not in config.get("retainedWings", {}) or not parts:
+            raise ValueError(f"Unmatched shared roof {parent}")
+        original = expected.pop(parents[parent])
+        for part in parts:
+            key = f"{parent}/{part['name']}"
+            if key in expected:
+                raise ValueError(f"Duplicate roof section {key}")
+            expected[key] = round(round(number(part["height"]), 2) * 10) if "height" in part else original
+            missing.add(key)
 
     sizes = Counter()
     seen = Counter()
@@ -117,6 +132,8 @@ def audit(survey, path, output, assets=None):
     with gzip.open(record) as rows:
         for line in rows:
             x, y, index, key, method = json.loads(line)
+            if missing:
+                missing.discard(key)
             if index != seen[x, y]:
                 raise ValueError(f"Repeated or missing command in {x}_{y}")
             command = commands(x, y)[index]
@@ -132,6 +149,8 @@ def audit(survey, path, output, assets=None):
             styles[style] += 1
             methods[method] += 1
 
+    if missing:
+        raise ValueError(f"Missing roof sections {sorted(missing)}")
     # Check the complete grid, including empty tiles near the edge. A
     # missing empty tile otherwise turns into a late 404 while panning.
     total = storage = 0
