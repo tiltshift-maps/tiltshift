@@ -39,6 +39,7 @@ def fake(url, log, **params):
             editingInfo={"lastEditDate": 1},
         )
     if url == us.PLACES + "/query":
+        log.append({"response_sha256": us.register("philadelphia")["sources"][1]["sha256"]})
         return dict(
             features=[
                 dict(
