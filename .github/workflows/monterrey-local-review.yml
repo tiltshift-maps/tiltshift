@@ -38,7 +38,9 @@ jobs:
           with concurrent.futures.ThreadPoolExecutor(4) as pool:
               list(pool.map(compile, projects))
           PY
-          diff -qr --exclude=__pycache__ reviewed-input/examples/monterrey-basilica-del-roble examples/monterrey-basilica-del-roble
+          for project in reviewed-input/examples/monterrey-*; do
+            diff -qr --exclude=__pycache__ --exclude=.cache "$project" "examples/${project##*/}"
+          done
           tar -czf compiled-lots.tgz reviewed-lots
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
