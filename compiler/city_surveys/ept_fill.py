@@ -84,7 +84,7 @@ class Survey:
             # Reviewed NOAA clouds use UTM with horizontal and vertical units in metres.
             if (
                 srs.get("authority") != "EPSG"
-                or horizontal not in {"6339", "6346", "3740"}
+                or horizontal not in {"3717", "3740", "6339", "6346"}
                 or str(srs.get("vertical")) != "5703"
             ):
                 raise ValueError("Expected a reviewed NOAA UTM and NAVD88 CRS")
