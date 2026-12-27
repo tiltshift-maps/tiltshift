@@ -1,0 +1,1854 @@
+diff --git a/src/gl/scene.ts b/src/gl/scene.ts
+--- a/src/gl/scene.ts
++++ b/src/gl/scene.ts
+@@ -43,6 +43,8 @@
+ }
+ /** Draws the city into an image. One implementation per graphics API. */
+ export interface Engine {
++  readonly meshModule?:WebAssembly.Module;
++  readonly verifyMesh?:boolean;
+   readonly quality:Quality;
+   /** False while shaders compile in the background. */
+   readonly ready?:boolean;
+diff --git a/src/gpu/batch.ts b/src/gpu/batch.ts
+--- a/src/gpu/batch.ts
++++ b/src/gpu/batch.ts
+@@ -32,6 +32,8 @@
+   readonly field:Geometry['field'];
+   readonly vertices:GPUBuffer;
+   readonly indices:GPUBuffer;
++  readonly indexOffset:number;
++  readonly vertexBytes:number;
+   readonly crowd?:NonNullable<ReturnType<Crowds['upload']>>;
+   readonly wires?:{corners:GPUBuffer;spans:GPUBuffer;count:number};
+   landmark?:string;
+@@ -42,19 +44,34 @@
+   constructor(private device:GPUDevice,crowds:Crowds,mesh:Geometry) {
+     const {vertices,indices,clusters,water,field,wires,instances,compact}=mesh;
+     this.compact=!!compact;
+-    this.vertexCount=vertices.byteLength/(compact?16:32);
++    const visible=mesh.prepared?.indexOffset??vertices.byteLength;
++    this.vertexCount=visible/(mesh.prepared?.plain?20:compact?16:32);
+     this.format=indices.BYTES_PER_ELEMENT===2?'uint16':'uint32';
+     this.panes=mesh.paneIndices??0;
+     this.count=indices.length-this.panes;
+     this.clusters=clusters;this.groundIndices=mesh.groundIndices;
+     this.instances=instances;this.labels=mesh.labels;this.water=water;this.field=field;
+-    this.holes=!compact&&hasKind(vertices,CROSSWALK);
+-    const model=!compact&&field&&!field.spans&&!mesh.groundIndices?plainBuffer(device,vertices):undefined;
+-    this.plainModel=!!model;
+-    this.vertices=model??bufferOf(device,vertices,GPUBufferUsage.VERTEX);
+-    this.indices=bufferOf(device,indices,GPUBufferUsage.INDEX);
++    this.holes=mesh.prepared?.crosswalk??(!compact&&hasKind(vertices,CROSSWALK));
++    const model=!mesh.prepared&&!compact&&field&&!field.spans&&!mesh.groundIndices?plainBuffer(device,vertices):undefined;
++    this.plainModel=mesh.prepared?.plain??!!model;
++    const total=Math.ceil((visible+indices.byteLength)/4)*4;
++    if(!model&&visible&&indices.length&&visible%4===0&&total<=device.limits.maxBufferSize){
++      const shared=device.createBuffer({size:total,usage:GPUBufferUsage.VERTEX|GPUBufferUsage.INDEX,mappedAtCreation:true});
++      const dst=new Uint8Array(shared.getMappedRange());
++      dst.set(new Uint8Array(vertices));
++      if(!mesh.prepared?.indexOffset)dst.set(new Uint8Array(indices.buffer,indices.byteOffset,indices.byteLength),visible);
++      shared.unmap();
++      this.vertices=this.indices=shared;
++      this.indexOffset=visible;
++      this.vertexBytes=visible;
++    }else{
++      this.vertices=model??bufferOf(device,mesh.prepared?.indexOffset?vertices.slice(0,visible):vertices,GPUBufferUsage.VERTEX);
++      this.indices=bufferOf(device,indices,GPUBufferUsage.INDEX);
++      this.indexOffset=0;
++      this.vertexBytes=this.vertices.size;
++    }
+     this.crowd=crowds.upload(mesh);
+-    this.bytes=indices.byteLength+this.vertices.size+(clusters?.byteLength??0)+(water?.byteLength??0)+
++    this.bytes=indices.byteLength+this.vertexBytes+(clusters?.byteLength??0)+(water?.byteLength??0)+
+       (field?.values.byteLength??0)+(field?.owners?.byteLength??0)+(field?.spans?.byteLength??0)+
+       (wires?.byteLength??0)+instances.reduce((n,a)=>n+a.byteLength,0);
+     if(wires)this.wires={count:(wires.length-8)/11,
+@@ -76,7 +93,7 @@
+   }
+   destroy() {
+     this.colors?.destroy();
+-    this.vertices.destroy();this.indices.destroy();this.crowd?.buffer.destroy();
++    this.vertices.destroy();if(this.indices!==this.vertices)this.indices.destroy();this.crowd?.buffer.destroy();
+     this.wires?.corners.destroy();this.wires?.spans.destroy();
+   }
+ }
+diff --git a/src/gpu/city.ts b/src/gpu/city.ts
+new file mode 100644
+--- /dev/null
++++ b/src/gpu/city.ts
+@@ -0,0 +1,169 @@
++import {Camera} from '../camera';
++import {compactView} from '../quality';
++import {groundAt} from '../terrain';
++import {reflection,type Reflection} from '../gl/reflection';
++import {eachPool} from '../gl/pools';
++import type {Frame} from '../gl/scene';
++import type {MeshBatch} from './batch';
++import type {Quality,Vec3} from '../types';
++
++type Ptr=()=>number|bigint;
++type Kernel={
++  memory:WebAssembly.Memory;_initialize():void;
++  frame:Ptr; result:Ptr; itemsPtr:Ptr;motionKeys:Ptr;operations:Ptr;additions:Ptr;placement:Ptr;
++  render(n:number,keys:number):number;
++  facades:Ptr;water:Ptr;mirror:Ptr;clipping:Ptr;chooseWall(n:number):number;vote(n:number,final:number):number;
++  totals:Ptr;starts:Ptr;commands:Ptr;reserve(sun:number):number;
++};
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): Kernel {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`City module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected city module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    api._initialize?.();
++    return api;
++}
++let installed:WebAssembly.Module|null=null;
++/** Select the CPU frame renderer before creating a WebGPU kit. */
++export function setCityModule(module:WebAssembly.Module|null){installed=module;}
++export function createCity(){return installed?new City(instantiate(installed)):undefined;}
++
++export const enum Step {
++  Land=1,Upload,Shadow,Target,Mirror,Reflection,ReflectionLights,Main,Sky,Surface,Wires,End,Light,Bloom,Present
++}
++
++/** One reactor per renderer, including private history and shadow state. */
++export class City {
++  private ids=new WeakMap<object,number>();
++  private next=0;
++  private input:Float64Array;
++  private items:Float64Array;
++  private keys:Float64Array;
++  private walls:Float64Array;
++  private water:Float64Array;
++  private selected:Float64Array;
++  private planes:Float64Array;
++  private reduced=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)');
++  readonly values:Float64Array;
++  readonly ops:Int32Array;
++  readonly added:Int32Array;
++  readonly slots:Uint32Array<ArrayBuffer>;
++  readonly counts:Uint32Array;
++  readonly bases:Uint32Array<ArrayBuffer>;
++  readonly order:Uint32Array;
++  length=0;
++  passes=0;
++  mirrors=0;
++  voteFallbacks=0;
++  crowdPasses=0;
++  constructor(private api:Kernel){
++    const b=api.memory.buffer;
++    const doubles=(ptr:Ptr,n:number)=>new Float64Array(b,Number(ptr()),n);
++    this.input=doubles(api.frame,71);
++    this.items=doubles(api.itemsPtr,16384*8);
++    this.keys=doubles(api.motionKeys,65536*4);
++    this.values=doubles(api.result,62);
++    this.ops=new Int32Array(b,Number(api.operations()),24);
++    this.added=new Int32Array(b,Number(api.additions()),16384);
++    this.slots=new Uint32Array(b,Number(api.placement()),16385*4);
++    this.walls=doubles(api.facades,4096*9);
++    this.water=doubles(api.water,8192*5);
++    this.selected=doubles(api.mirror,5);
++    this.planes=doubles(api.clipping,24);
++    this.counts=new Uint32Array(b,Number(api.totals()),8);
++    this.bases=new Uint32Array(b,Number(api.starts()),16);
++    this.order=new Uint32Array(b,Number(api.commands()),16);
++  }
++  private id(obj?:object){
++    if(!obj)return 0;
++    let id=this.ids.get(obj);
++    if(!id)this.ids.set(obj,id=++this.next);
++    return id;
++  }
++  get refining(){return !!(this.values[21]||this.values[22]);}
++  vec(k:number):Vec3{return [this.values[k],this.values[k+1],this.values[k+2]];}
++  render(frame:Frame,quality:Quality,resolution:number,ready:boolean,duration:number,cover?:Uint8Array){
++    const {camera:c,night}=frame,{w,h}=frame.output!,{scale,offset}=c.framing??{};
++    const batches=frame.batches as MeshBatch[],data=this.items;
++    if(batches.length>16384)return false;
++    let count=0;
++    for(let i=0;i<batches.length;i++){
++      const b=batches[i],j=i*8,keys=b.motion;
++      data[j]=b.id;data[j+1]=b.cover?.level??-1;
++      data[j+2]=b.offset?.[0]??0;data[j+3]=b.offset?.[1]??0;data[j+4]=b.offset?.[2]??0;
++      data[j+5]=keys?.length??0;data[j+6]=0;data[j+7]=+!(b.cover||b.motion||b.offset);
++      if(keys){
++        if(keys.length<2||count+keys.length>65536)return false;
++        data[j+6]=Number(!!b.landmark?.startsWith('ambient-'));
++        for(const key of keys)this.keys.set(key,count++*4);
++      }
++    }
++    this.input.set([w,h,c.width,c.height,quality==='high'?2:quality==='low'?0:1,+compactView(quality,c.width,c.height),+!!frame.groundOnly,night,
++      frame.time,frame.ambientTime??0,frame.sun?.[0]??-52,frame.sun?.[1]??51,frame.paintRevision??0,this.id(c),this.id(c.city),this.id(cover),
++      c.mpp,c.focal,c.distance,c.near,c.far,frame.focus,frame.aperture,resolution,
++      c.view.zoom,c.view.bearing,c.view.pitch,+!!c.shot,+!!frame.lots,+ready,this.reduced?.matches?0:duration,performance.now(),
++      +(frame.landCover!==undefined),+!!c.shot?.visibility,scale?.[0]??1,scale?.[1]??1,offset?.[0]??0,offset?.[1]??0,
++      +(frame.ambientTime!==undefined),+(frame.paintRevision!==undefined)]);
++    this.input.set(c.eye,40);this.input.set(c.forward,43);this.input.set(c.right,46);
++    this.input.set(c.up,49);this.input.set(c.target,52);this.input.set(c.matrix,55);
++    this.length=this.api.render(batches.length,count);
++    if(this.length<0)return false;
++    if(count&&!this.values[23])for(let i=0;i<batches.length;i++)if(batches[i].motion){
++      const j=i*8+2;
++      batches[i].offset=[data[j],data[j+1],data[j+2]];
++    }
++    this.passes++;
++    return true;
++  }
++  mirror(c:Camera,batches:MeshBatch[],high:boolean):Reflection|undefined{
++    const fallback=()=>{this.voteFallbacks++;return reflection(c,batches,high);};
++    const ids:string[]=[];
++    if(c.planes.length!==6)return fallback();
++    for(let i=0;i<6;i++)this.planes.set(c.planes[i],i*4);
++    if(c.mpp<=1.7)for(const model of c.city.landmarks){
++      if(!model.reflect?.length||!batches.some(b=>b.landmark===model.id))continue;
++      for(const [a,b] of model.reflect){
++        if(ids.length>=4096)return fallback();
++        const r=model.reflectRange,g=r?groundAt(c.city.relief,(a[0]+b[0])*.5,(a[1]+b[1])*.5):0;
++        this.walls.set([a[0],a[1],b[0],b[1],model.height,g,r?.[0]??0,r?.[1]??0,+!!r],ids.length*9);
++        ids.push(model.id);
++      }
++    }
++    const index=this.api.chooseWall(ids.length);
++    if(index<0){
++      if(c.view.pitch<12)return;
++      let n=0,overflow=false;
++      for(const b of batches)if(b.water)eachPool(c,b.water,(w,i)=>{
++        const j=n*5;
++        this.water[j]=w[i];this.water[j+1]=w[i+1];this.water[j+2]=w[i+2];
++        this.water[j+3]=w[i+4];this.water[j+4]=+!!b.landmark;
++        if(++n===8192){if(this.api.vote(n,0)<0)overflow=true;n=0;}
++      });
++      const vote=this.api.vote(n,1);
++      if(overflow||vote<0)return fallback();
++      if(!vote)return;
++    }
++    this.mirrors++;
++    const [,x,y,d,strength]=this.selected,plane:Vec3=[x,y,d];
++    return {id:ids[index],water:index<0,plane,strength,camera:new Camera(c.city,c.view,c.width,c.height,index<0?d:plane,c.shot,c.framing)};
++  }
++  reserve(sun:boolean){this.crowdPasses++;return this.api.reserve(+sun);}
++}
+diff --git a/src/gpu/composite.ts b/src/gpu/composite.ts
+--- a/src/gpu/composite.ts
++++ b/src/gpu/composite.ts
+@@ -1,3 +1,4 @@
++import {Binding} from './reuse';
+ import type {Camera} from '../camera';
+ import {atlas,crowd,register,type Site} from '../neighbors';
+ import {coverageBand,groundMix,field,type Region} from '../catalog';
+@@ -29,6 +30,7 @@
+ }
+
+ export class Composite implements Compositor {
++  private binding=new Binding();
+   host!:HostFrame;
+   private coverage:GPUTexture;
+   private sites:Site[]=[];
+@@ -89,9 +91,7 @@
+       right:axis(c.right),up:axis(c.up),forward:axis(c.forward),ground:groundMix(c.view.zoom,this.region),opacity});
+     const {pass}=host;
+     pass.setPipeline(pipeline);
+-    pass.setBindGroup(0,device.createBindGroup({layout:pipeline.getBindGroupLayout(0),entries:[
+-      {binding:0,resource:{buffer:this.uniforms.buffer}},{binding:1,resource:this.linear},
+-      ...[this.frame.texture,this.coverage,ink??this.empty,depth,this.table??this.empty].map((t,i)=>({binding:i+2,resource:t.createView()}))]}));
++    pass.setBindGroup(0,this.binding.get(device,pipeline,this.uniforms.buffer,this.linear,this.frame.texture,this.coverage,ink??this.empty,depth,this.table??this.empty));
+     pass.draw(3);
+   }
+   ripple(canvas:HTMLCanvasElement,seconds:number,dx:number,dy:number,night:number) {
+diff --git a/src/gpu/crowd.ts b/src/gpu/crowd.ts
+--- a/src/gpu/crowd.ts
++++ b/src/gpu/crowd.ts
+@@ -1,3 +1,4 @@
++import type {City} from './city';
+ import {drawOrder,shapes as groups} from '../gl/instances';
+ import {crownPixels,tinyPixels} from '../gl/trees';
+ import type {Camera} from '../camera';
+@@ -141,6 +142,8 @@
+
+ /** The instances that one camera or the sun can see. */
+ export class Crowd {
++  city?:City;
++  private ordered:readonly number[]=drawOrder;
+   private uniforms:GPUBuffer;
+   private bases:GPUBuffer;
+   private args:GPUBuffer;
+@@ -163,14 +166,19 @@
+   }
+   private reserve(batches:MeshBatch[],pages:GPUTexture,shadow:boolean) {
+     const {device,viewLayout}=this.crowds;
+-    const counts=new Array<number>(TYPES).fill(0);
++    const counts=this.city?this.city.counts.fill(0):new Array<number>(TYPES).fill(0);
+     for(const b of batches)b.instances.forEach((list,i)=>{counts[i]+=list.length/7;});
+     const totals=counts.join();
+     if(totals!==this.totals){
+       this.totals=totals;
+       let base=0;
+-      const bases=new Uint32Array(16);
+-      groups.forEach(([kind,lod],i)=>{
++      const bases=this.city?.bases??new Uint32Array(16);
++      if(this.city){
++        base=this.city.reserve(shadow);
++        const order=this.city.order;
++        this.ordered=Array.from(order.subarray(1,1+order[0]));
++        for(let i=0;i<groups.length;i++)this.present[i]=!!(order[15]&(1<<i));
++      }else groups.forEach(([kind,lod],i)=>{
+         // The sun sees full trees and one light plane level. A lens sees the rest.
+         const used=shadow?(lod===0&&kind!==GLOWS||i===10||i===12):lod!==3;
+         // Both tiny and shadow crowns may contain every conifer as well.
+@@ -200,6 +208,7 @@
+   /** Record the selection. Draws in the same frame read its result. */
+   select(encoder:GPUCommandEncoder,c:Camera,batches:MeshBatch[],pages:GPUTexture,shadow?:Shadow) {
+     const {device,compute}=this.crowds,crowded=batches.filter(b=>b.crowd);
++    if(!this.city)this.ordered=drawOrder;
+     this.present.fill(false);this.totals='';
+     const group=crowded.length?this.reserve(crowded,pages,!!shadow):undefined;
+     if(!group||!compute)return;
+@@ -223,7 +232,7 @@
+     const {shapes}=this.crowds;
+     let calls=0;
+     let active:GPURenderPipeline|undefined;
+-    for(const i of drawOrder){
++    for(const i of this.ordered){
+       const kind=groups[i][0];
+       if(!this.present[i]||kind===GLOWS)continue;
+       if(!calls++){
+diff --git a/src/gpu/device.ts b/src/gpu/device.ts
+--- a/src/gpu/device.ts
++++ b/src/gpu/device.ts
+@@ -64,12 +64,21 @@
+ export class Uniforms {
+   readonly buffer:GPUBuffer;
+   private data:ArrayBuffer;
++  private words:Uint32Array;
++  private last?:Uint32Array;
+   constructor(private device:GPUDevice,private block:Block) {
+-    this.data=new ArrayBuffer(block.bytes);
++    this.data=new ArrayBuffer(block.bytes);this.words=new Uint32Array(this.data);
+     this.buffer=device.createBuffer({size:block.bytes,usage:GPUBufferUsage.UNIFORM|GPUBufferUsage.COPY_DST});
+   }
+   set(values:Record<string,Value|undefined>) {
+     this.block.write(this.data,values);
++    const {last,words}=this;
++    if(last){
++      let i=0;
++      while(i<words.length&&last[i]===words[i])i++;
++      if(i===words.length)return;
++      last.set(words);
++    }else this.last=words.slice();
+     this.device.queue.writeBuffer(this.buffer,0,this.data);
+   }
+   destroy(){this.buffer.destroy();}
+diff --git a/src/gpu/draw.ts b/src/gpu/draw.ts
+new file mode 100644
+--- /dev/null
++++ b/src/gpu/draw.ts
+@@ -0,0 +1,146 @@
++import type {MeshBatch} from './batch';
++import type {Programs,Paint} from './programs';
++
++type Kernel={
++  memory:WebAssembly.Memory;
++  _initialize():void;
++  metadata():number|bigint;
++  bounds():number|bigint;
++  frustum():number|bigint;
++  output():number|bigint;
++  boundary():number|bigint;
++  plan(n:number,planes:number,clusters:number,ground:number,shadow:number,join:number):number;
++};
++const shapes=['full','compact','painted','model','paintedModel'] as const;
++const shapeId={full:0,compact:1,painted:2,model:3,paintedModel:4};
++type Look=Pick<Paint,'samples'|'clipped'|'phase'|'plain'|'softness'>;
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): Kernel {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Draw module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected draw module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    api._initialize?.();
++    return api;
++}
++
++/** Fixed-size FTLC buffers live for the lifetime of the installed module.
++ * Scene, reflection and shadow passes consume them synchronously. */
++class DrawPlanner {
++  private meta:Int32Array;
++  private bounds:Float32Array;
++  private planes:Float64Array;
++  private draws:Int32Array;
++  private split:Int32Array;
++  private previous:Float32Array[]=[];
++  private staticSlots=new Uint32Array(8192);
++  private variants=new WeakMap<Programs,Map<string,{generation:number,pipelines:GPURenderPipeline[]}>>();
++  private programsFor(programs:Programs,look?:Look){
++    let cache=this.variants.get(programs);
++    if(!cache)this.variants.set(programs,cache=new Map());
++    const key=look?[look.samples,+!!look.clipped,look.phase??0,+!!look.plain,look.softness??''].join('/'):'shadow';
++    let entry=cache.get(key);
++    if(!entry||entry.generation!==programs.generation){
++      entry={generation:programs.generation,pipelines:[]};
++      cache.set(key,entry);
++    }
++    return entry.pipelines;
++  }
++  passes=0;
++  calls=0;
++  triangles=0;
++  constructor(private api:Kernel){
++    const b=api.memory.buffer;
++    this.meta=new Int32Array(b,Number(api.metadata()),8192*5);
++    this.bounds=new Float32Array(b,Number(api.bounds()),65536*8);
++    this.planes=new Float64Array(b,Number(api.frustum()),8*4);
++    this.draws=new Int32Array(b,Number(api.output()),(8192*3+65536+1)*4);
++    this.split=new Int32Array(b,Number(api.boundary()),1);
++  }
++
++  /** The immutable cluster arrays are cached by their packed starting offset.
++   * A changed list invalidates all following offsets, including on overflow. */
++  draw(pass:GPURenderPassEncoder,batches:MeshBatch[],planes:number[][],join:number,programs:Programs,
++    base:MeshBatch,ground:boolean,look?:Look,crowd?:()=>void){
++    const {meta,bounds,previous,draws,staticSlots}=this;
++    if(batches.length>8192||planes.length>8)return false;
++    for(let i=0;i<planes.length;i++){
++      if(planes[i].length!==4)return false;
++      this.planes.set(planes[i],4*i);
++    }
++    let cursor=0,group=0;
++    for(let i=0;i<batches.length;i++){
++      const b=batches[i],c=b.clusters,k=i*5;
++      if(!b.id||staticSlots[i]!==b.id){
++        staticSlots[i]=b.id;
++        meta[k]=b.count;meta[k+1]=b.groundIndices??-1;meta[k+2]=b.panes;
++        meta[k+3]=c?c.length/8:-1;
++      }
++      meta[k+4]=shapeId[b.shape]|(b.holes?8:0)|(b.cover?16:0);
++      if(c){
++        if(cursor+c.length>bounds.length||c.length%8)return false;
++        if(previous[group]!==c){
++          previous.length=group;
++          bounds.set(c,cursor);
++          previous.push(c);
++        }
++        group++;
++        cursor+=c.length;
++      }
++    }
++    previous.length=group;
++    const n=this.api.plan(batches.length,planes.length,cursor/8,+ground,+!look,join);
++    if(n<0)return false;
++    this.passes++;
++    this.calls=n;
++    const split=this.split[0];
++    let slot=-1,indices=0,active:GPURenderPipeline|undefined;
++    const pipelines=this.programsFor(programs,look);
++    for(let i=0;i<n;i++){
++      if(i===split&&crowd){crowd();slot=-1;active=undefined;}
++      const k=i*4,id=draws[k],start=draws[k+1],count=draws[k+2],key=draws[k+3];
++      let pipeline=pipelines[key];
++      if(!pipeline){
++        const shape=shapes[key&7],paged=!!(key&16);
++        pipeline=pipelines[key]=look?programs.paint({shape,paged,holes:!!(key&8),
++          mode:key&64?'pane':key&32?'flat':undefined,...look}):programs.cast({shape,paged});
++      }
++      if(active!==pipeline){pass.setPipeline(pipeline);active=pipeline;}
++      if(id!==slot){
++        const b=id?batches[id-1]:base;
++        pass.setVertexBuffer(0,b.vertices,0,b.vertexBytes);
++        if(b.colors)pass.setVertexBuffer(1,b.colors);
++        pass.setIndexBuffer(b.indices,b.format,b.indexOffset);
++        slot=id;
++      }
++      pass.drawIndexed(count,1,start,0,id);
++      if(id)indices+=count;
++    }
++    if(split===n)crowd?.();
++    this.triangles=indices/3;
++    return true;
++  }
++}
++export let drawPlanner:DrawPlanner|undefined;
++
++/** Install the compiled draw reactor for this WebGPU module, or restore the TS fallback. */
++export function setDrawModule(module:WebAssembly.Module|null){
++  drawPlanner=module?new DrawPlanner(instantiate(module)):undefined;
++}
+diff --git a/src/gpu/engine.ts b/src/gpu/engine.ts
+--- a/src/gpu/engine.ts
++++ b/src/gpu/engine.ts
+@@ -1,3 +1,6 @@
++import {Binding,viewOf} from './reuse';
++import {createCity,Step,type City} from './city';
++import {drawPlanner} from './draw';
+ import {levels,mipmaps,side} from '../gl/foliage';
+ import {clipTime} from '../gl/scene';
+ import {clamp,displacement,rad,type Camera} from '../camera';
+@@ -55,6 +58,7 @@
+
+ /** Everything one viewpoint needs. Its buffers are written once per frame. */
+ class Viewpoint {
++  wireBinding=new Binding();lampBinding=new Binding();
+   readonly surface:Uniforms;
+   readonly lamps:Uniforms;
+   readonly cables:Uniforms;
+@@ -91,7 +95,12 @@
+   destroy(){this.crowds.destroy();this.foliage.destroy();}
+ }
+
++let meshModule:WebAssembly.Module|undefined,verifyMesh=false;
++export function setMeshModule(module:WebAssembly.Module,verify=false){meshModule=module;verifyMesh=verify;}
+ export class Renderer implements Engine {
++  private skyBinding=new Binding();private presentBinding=new Binding();
++  readonly meshModule=meshModule;
++  readonly verifyMesh=verifyMesh;
+   /** The frame being recorded. The layer replaces it before each render. */
+   host!:HostFrame;
+   private device:GPUDevice;
+@@ -109,6 +118,8 @@
+   private skyUniforms?:Uniforms;
+   private bloom?:Bloom;
+   private history:FadeClock;
++  private city=createCity();
++  fallbackFrames=0;
+   private source?:GPUTexture;
+   private draws=new ArrayBuffer(DRAW*256);
+   private written=new Uint32Array(0);
+@@ -124,7 +135,7 @@
+   private calls=0;
+   private triangles=0;
+   private settled?:{camera:Camera;paintRevision?:number;ambientTime?:number;time:number;night:number;azimuth:number;altitude:number;pages?:Uint8Array;ids:number[]};
+-  get refining(){return this.history.active||this.shadowClock.late;}
++  get refining(){return this.city?.refining??(this.history.active||this.shadowClock.late);}
+   get sceneDepth(){return this.target?.depth;}
+   get sceneLight(){return {sun:this.sun,matrix:this.light,shadow:this.shade};}
+
+@@ -134,6 +145,7 @@
+     const release=(b:GPUBuffer)=>this.host.release(b);
+     const viewpoint=()=>new Viewpoint(device,kit.crowds,quality,release);
+     this.views={main:viewpoint(),mirror:viewpoint(),sun:viewpoint()};
++    for(const v of Object.values(this.views))v.crowd.city=this.city;
+     this.empty=device.createTexture({size:[1,1],format:sceneFormat,usage:GPUTextureUsage.TEXTURE_BINDING});
+     this.resolution=Math.min(device.limits.maxTextureDimension2D,quality==='high'?4096:quality==='low'?1024:2048);
+     this.shade=image(device,this.resolution,this.resolution,shadowFormat);
+@@ -209,14 +221,24 @@
+   }
+   private bindMesh(pass:GPURenderPassEncoder,batch:MeshBatch,pipeline:GPURenderPipeline) {
+     pass.setPipeline(pipeline);
+-    pass.setVertexBuffer(0,batch.vertices);
++    pass.setVertexBuffer(0,batch.vertices,0,batch.vertexBytes);
+     if(batch.colors)pass.setVertexBuffer(1,batch.colors);
+-    pass.setIndexBuffer(batch.indices,batch.format);
++    pass.setIndexBuffer(batch.indices,batch.format,batch.indexOffset);
+   }
+   private scene(pass:GPURenderPassEncoder,view:Viewpoint,group:GPUBindGroup,batches:MeshBatch[],c:Camera,
+     look:Pick<Paint,'samples'|'clipped'|'phase'|'plain'|'softness'>,mirror?:Reflection) {
+     const {programs}=this.kit;
+     pass.setBindGroup(0,group);
++    const crowd=()=>{
++      const branches=programs.paint({shape:'object',holes:true,...look});
++      this.calls+=view.crowd.draw(pass,programs.paint({shape:'object',...look}),
++        mirror?branches:programs.paint({shape:'object',holes:true,cull:'back',...look}),branches);
++    };
++    const planes=mirror?mirrorPlanes(mirror):c.planes;
++    if(drawPlanner?.draw(pass,batches,planes,JOIN,programs,this.ground,!mirror?.water,look,crowd)){
++      this.calls+=drawPlanner.calls;this.triangles+=drawPlanner.triangles;
++      return;
++    }
+     if(!mirror?.water){
+       this.bindMesh(pass,this.ground,programs.paint({shape:'full',mode:'flat',...look}));
+       pass.drawIndexed(6);this.calls++;
+@@ -231,10 +253,8 @@
+         this.calls+=2;this.triangles+=batch.count/3;
+       });
+     }
+-    this.meshes(pass,batches,mirror?mirrorPlanes(mirror):c.planes,({shape,holes,cover})=>programs.paint({shape,holes,paged:!!cover,...look}));
+-    const branches=programs.paint({shape:'object',holes:true,...look});
+-    this.calls+=view.crowd.draw(pass,programs.paint({shape:'object',...look}),
+-      mirror?branches:programs.paint({shape:'object',holes:true,cull:'back',...look}),branches);
++    this.meshes(pass,batches,planes,({shape,holes,cover})=>programs.paint({shape,holes,paged:!!cover,...look}));
++    crowd();
+     batches.forEach((batch,n)=>{
+       if(!batch.panes)return;
+       this.bindMesh(pass,batch,programs.paint({shape:batch.shape,mode:'pane',...look}));
+@@ -247,8 +267,7 @@
+     const pipeline=this.kit.programs.cable(t.samples);
+     view.cables.set({transform:c.matrix,focal:c.focal*t.h/c.height,size:[t.w,t.h],night,sky,fog:c.haze});
+     pass.setPipeline(pipeline);
+-    pass.setBindGroup(0,this.device.createBindGroup({layout:pipeline.getBindGroupLayout(0),
+-      entries:[{binding:0,resource:{buffer:view.cables.buffer}}]}));
++    pass.setBindGroup(0,view.wireBinding.get(this.device,pipeline,view.cables.buffer));
+     for(const {wires} of batches)if(wires){
+       pass.setVertexBuffer(0,wires.corners);pass.setVertexBuffer(1,wires.spans);
+       pass.draw(4,wires.count);
+@@ -261,21 +280,16 @@
+     view.lamps.set({pixel:[1/t.w,1/t.h],clip:[c.near,c.far],opacity,scale:[.5*c.width/c.focal,.5*c.height/c.focal],
+       eye:c.eye,camera:[x[0],y[0],z[0],x[1],y[1],z[1],x[2],y[2],z[2]],height:t.h});
+     const pass=t.over(encoder,'lights');
+-    pass.setBindGroup(0,this.device.createBindGroup({layout:street.getBindGroupLayout(0),
+-      entries:[{binding:0,resource:{buffer:view.lamps.buffer}},{binding:1,resource:t.depth.createView()}]}));
++    pass.setBindGroup(0,view.lampBinding.get(this.device,street,view.lamps.buffer,undefined,t.depth));
+     this.calls+=view.crowd.drawLights(pass,street,programs.lamp(t.samples,false));
+     pass.end();
+   }
+
+-  render(frame:Frame) {
+-    const {camera:c,night}=frame,batches=frame.batches as MeshBatch[];
+-    const output=frame.output as ImageTarget,{w,h}=output,{encoder}=this.host,{quality}=this;
+-    if(frame.landCover!==undefined){
++  private replaceLand(source:ImageBitmap|null){
+       this.settled=undefined;
+       this.groups.clear();
+       this.land?.destroy();
+       this.land=undefined;
+-      const source=frame.landCover;
+       if(source){
+         const size=[source.width,source.height];
+         this.land=this.device.createTexture({size,format:sceneFormat,
+@@ -283,6 +297,99 @@
+         this.device.queue.copyExternalImageToTexture({source},{texture:this.land,premultipliedAlpha:true},size);
+       }
+     }
++  /** Execute the frame produced by the C++ renderer. GPU resources stay with their owning device. */
++  private execute(frame:Frame,city:City,cover:Uint8Array<ArrayBuffer>|undefined){
++    const {camera:c,night}=frame,batches=frame.batches as MeshBatch[],output=frame.output as ImageTarget;
++    const {w,h}=output,{encoder}=this.host,{main,mirror:reflected,sun}=this.views;
++    const v=city.values,sky=city.vec(3),phase=(v[8]||undefined) as 1|2|undefined;
++    this.calls=this.triangles=0;
++    this.sun=city.vec(0);
++    let mirror:Reflection|undefined,pass:GPURenderPassEncoder|undefined;
++    const shared=()=>({light:this.light,sun:this.sun,night,groundOnly:!!frame.groundOnly,time:frame.time,
++      waterRegion:waterRegion(c.city),bounds:c.city.bounds,mpp:c.mpp,cssFocal:c.focal,detail:v[9],horizon:sky,
++      haze:c.haze,farEnd:c.shot?.visibility?c.far:0,texel:1/this.resolution,shadows:!!v[6],span:this.shadowSpan,
++      hasCover:!!this.land,surveyPaving:c.city.surveyContext===true});
++    if(!v[23])this.residency(cover,c);
++    const pages=this.pages??this.empty;
++    for(let i=0;i<city.length;i++)switch(city.ops[i]){
++      case Step.Land:this.replaceLand(frame.landCover!);break;
++      case Step.Upload:{
++        const size=(batches.length+1)*DRAW;
++        if(!this.drawBuffer||this.drawBuffer.size<size){
++          if(this.drawBuffer)this.host.release(this.drawBuffer);
++          this.drawBuffer=this.device.createBuffer({size:Math.max(4096,size*2),usage:GPUBufferUsage.STORAGE|GPUBufferUsage.COPY_DST});
++          this.groups.clear();
++        }
++        this.device.queue.writeBuffer(this.drawBuffer,0,city.slots,0,size/4);
++        break;
++      }
++      case Step.Shadow:{
++        const width=v[24],pivot=city.vec(26),added=v[25];
++        this.light.set(v.subarray(29,45));
++        const subset=added?Array.from(city.added.subarray(0,added),j=>batches[j]):batches;
++        this.submitShadows(encoder,sun,subset,c,width,pivot,!!added);
++        break;
++      }
++      case Step.Target:
++        if(this.target?.w!==w||this.target.h!==h){
++          this.target?.destroy();this.bloom?.destroy();this.bloom=undefined;
++          this.target=new Target(this.device,w,h,v[7]);
++        }
++        break;
++      case Step.Mirror:
++        mirror=city.mirror(c,batches,this.quality==='high');
++        break;
++      case Step.Reflection:{
++        if(!mirror)break;
++        const a=v[10],b=v[11],lens=mirror.camera;
++        if(this.mirror?.w!==a||this.mirror.h!==b||this.mirror.samples!==v[7]){
++          this.mirror?.destroy();this.mirror=new Target(this.device,a,b,v[7]);this.groups.delete('maintrue');
++        }
++        const layer=this.mirror;
++        reflected.surface.set({...shared(),transform:lens.matrix,eye:lens.eye,viewRight:lens.right,viewUp:lens.up,
++          plane:mirror.plane,reflectance:-1,soft:0,height:b});
++        reflected.crowd.select(encoder,lens,batches,pages);
++        const reflectedPass=layer.begin(encoder,'reflection',mirror.water?[0,0,0,0]:[...sky,1]);
++        this.scene(reflectedPass,reflected,this.bind('mirror'),batches,lens,{samples:v[7],clipped:true,phase,softness:0},mirror);
++        if(mirror.water)this.wires(reflectedPass,reflected,batches,lens,night,sky,layer);
++        reflectedPass.end();
++        break;
++      }
++      case Step.ReflectionLights:if(mirror)this.lights(encoder,reflected,mirror.camera,this.mirror!,night);break;
++      case Step.Main:
++        main.surface.set({...shared(),transform:c.matrix,eye:c.eye,viewRight:c.right,viewUp:c.up,soft:v[12],height:h,resolution:[w,h],
++          plane:mirror?.plane??[0,0,0],reflectance:mirror?.strength??0});
++        main.crowd.select(encoder,c,batches,pages);
++        pass=this.target!.begin(encoder,'city',[...sky,1]);
++        break;
++      case Step.Sky:this.sky(pass!,c,night,sky,this.target!);break;
++      case Step.Surface:
++        this.scene(pass!,main,this.bind('main',!!mirror),batches,c,
++          {samples:v[7],phase,plain:!mirror&&!c.shot?.visibility,softness:v[12]});
++        break;
++      case Step.Wires:this.wires(pass!,main,batches,c,night,sky,this.target!);break;
++      case Step.End:pass!.end();break;
++      case Step.Light:this.lights(encoder,main,c,this.target!,night);break;
++      case Step.Bloom:
++        this.bloom??=new Bloom(this.kit,w,h);
++        this.bloom.render(encoder,this.target!.color);this.calls+=5;
++        break;
++      case Step.Present:this.show(encoder,frame,this.target!,output,v);break;
++    }
++    return {drawCalls:this.calls,triangles:this.triangles};
++  }
++  render(frame:Frame) {
++    const {camera:c,night}=frame,batches=frame.batches as MeshBatch[];
++    const output=frame.output as ImageTarget,{w,h}=output,{encoder}=this.host,{quality}=this;
++    if(this.city){
++      const pages=batches.find(b=>b.cover)?.cover?.data;
++      if(this.city.render(frame,quality,this.resolution,!!this.source,this.history.duration,pages))return this.execute(frame,this.city,pages);
++      this.fallbackFrames++;
++      this.city=undefined;
++      for(const v of Object.values(this.views))v.crowd.city=undefined;
++      this.written=new Uint32Array(0);
++    }
++    if(frame.landCover!==undefined)this.replaceLand(frame.landCover);
+     this.triangles=this.calls=0;
+     const azimuth=(frame.sun?.[0]??-52)*rad,altitude=clamp(frame.sun?.[1]??51,9,89)*rad;
+     const cover=batches.find(b=>b.cover)?.cover?.data;
+@@ -368,18 +475,25 @@
+     const grid=width/8;
+     const pivot:Vec3=[Math.round(c.target[0]/grid)*grid,Math.round(c.target[1]/grid)*grid,Math.round(c.target[2]/grid)*grid];
+     if(!this.shadowClock.due([angle,width,...pivot,+(c.mpp>.55)].join(':')+pose,batches,c))return;
+-    const m=this.light=lightMatrix(pivot,this.sun,width,this.resolution),k=width*.5;
++    this.light=lightMatrix(pivot,this.sun,width,this.resolution);
++    const added=this.shadowClock.added;
++    this.submitShadows(encoder,view,added?added.map(i=>batches[i]):batches,c,width,pivot,!!added);
++  }
++  private submitShadows(encoder:GPUCommandEncoder,view:Viewpoint,batches:MeshBatch[],c:Camera,width:number,pivot:Vec3,added:boolean){
++    const m=this.light,k=width*.5;
+     this.shadowSpan=width;
+     view.surface.set({transform:m,bounds:c.city.bounds,viewRight:[k*m[0],k*m[4],k*m[8]],viewUp:[k*m[1],k*m[5],k*m[9]]});
+     const shadow:Shadow={pivot,radius:width*.87};
+-    const added=this.shadowClock.added;
+-    if(added)batches=added.map(i=>batches[i]);
++
+     view.crowd.select(encoder,c,batches,this.pages??this.empty,shadow);
+     const pass=encoder.beginRenderPass({label:'shadow',colorAttachments:[],
+       depthStencilAttachment:{view:this.shade.createView(),depthClearValue:1,depthLoadOp:added?'load':'clear',depthStoreOp:'store'}});
+     const {programs}=this.kit;
+     pass.setBindGroup(0,this.bind('sun'));
+-    this.meshes(pass,batches,clipPlanes(m),({shape,cover})=>programs.cast({shape,paged:!!cover}));
++    const planes=clipPlanes(m);
++    if(drawPlanner?.draw(pass,batches,planes,JOIN,programs,this.ground,false)){
++      this.calls+=drawPlanner.calls;this.triangles+=drawPlanner.triangles;
++    }else this.meshes(pass,batches,planes,({shape,cover})=>programs.cast({shape,paged:!!cover}));
+     const object=programs.cast({shape:'object'});
+     this.calls+=view.crowd.draw(pass,object,object);
+     pass.end();
+@@ -390,26 +504,22 @@
+     uniforms.set({night,sun:this.sun,horizon,center:c.forward,east:c.right.map(n=>n*c.width/c.focal),
+       north:c.up.map(n=>n*c.height/c.focal),height:t.h});
+     pass.setPipeline(pipeline);
+-    pass.setBindGroup(0,this.device.createBindGroup({layout:pipeline.getBindGroupLayout(0),
+-      entries:[{binding:0,resource:{buffer:uniforms.buffer}}]}));
++    pass.setBindGroup(0,this.skyBinding.get(this.device,pipeline,uniforms.buffer));
+     pass.draw(3);this.calls++;
+   }
+   /** Contact shade, glow, lens blur and the fade from the last image. */
+-  private show(encoder:GPUCommandEncoder,frame:Frame,target:Target,output:ImageTarget) {
++  private show(encoder:GPUCommandEncoder,frame:Frame,target:Target,output:ImageTarget,v?:Float64Array) {
+     const {camera:c,night}=frame,{w,h}=target,{quality,device}=this;
+-    const fade=this.history.advance(frame,w,h,!!this.source);
+-    this.present.set({keepSurface:true,taps:quality==='high'?24:quality==='low'?6:12,clip:[c.near,c.far],pixel:[1/w,1/h],
+-      radius:clamp(c.mpp*24,2.1,27),focal:c.focal*h/c.height,night,orbit:c.distance,focus:c.distance*frame.focus,
+-      aperture:frame.aperture*h/1080,retain:fade?.retain??0,priorClip:fade?.clip});
++    const fade=v?(v[19]?{retain:v[18],clip:v[20]?Float32Array.from(v.subarray(45,61)):undefined}:undefined):this.history.advance(frame,w,h,!!this.source);
++    this.present.set({keepSurface:true,taps:v?v[13]:quality==='high'?24:quality==='low'?6:12,clip:[c.near,c.far],pixel:[1/w,1/h],
++      radius:v?v[14]:clamp(c.mpp*24,2.1,27),focal:v?v[15]:c.focal*h/c.height,night,orbit:c.distance,focus:v?v[16]:c.distance*frame.focus,
++      aperture:v?v[17]:frame.aperture*h/1080,retain:fade?.retain??0,priorClip:fade?.clip});
+     const pipeline=this.kit.programs.present(target.samples);
+     const prior=fade?.clip?this.source!:this.empty,glow=night>.07&&this.bloom;
+     const pass=encoder.beginRenderPass({label:'present',colorAttachments:[
+-      {view:output.texture.createView(),loadOp:'clear',storeOp:'store'}]});
++      {view:viewOf(output.texture),loadOp:'clear',storeOp:'store'}]});
+     pass.setPipeline(pipeline);
+-    pass.setBindGroup(0,device.createBindGroup({layout:pipeline.getBindGroupLayout(0),entries:[
+-      {binding:0,resource:{buffer:this.present.buffer}},{binding:1,resource:this.kit.linear},
+-      ...[target.color,target.depth,glow?glow.near:this.empty,glow?glow.far:this.empty,prior].map((texture,i)=>
+-        ({binding:i+2,resource:texture.createView()}))]}));
++    pass.setBindGroup(0,this.presentBinding.get(device,pipeline,this.present.buffer,this.kit.linear,target.color,target.depth,glow?glow.near:this.empty,glow?glow.far:this.empty,prior));
+     pass.draw(3);this.calls++;
+     pass.end();
+     if(fade)this.source=output.texture;
+diff --git a/src/gpu/index.ts b/src/gpu/index.ts
+--- a/src/gpu/index.ts
++++ b/src/gpu/index.ts
+@@ -2,3 +2,5 @@
+ export {Composite,Capture,Orbit} from './composite';
+ export {Pointer} from './pointer';
+ export type {HostFrame} from './device';
++export {setDrawModule} from './draw';
++export {setCityModule} from './city';
+diff --git a/src/gpu/programs.ts b/src/gpu/programs.ts
+--- a/src/gpu/programs.ts
++++ b/src/gpu/programs.ts
+@@ -292,16 +292,17 @@
+     if(pipeline)return pipeline;
+     const general=this.pipelines.get(paintKey(generalize(p)));
+     if(!general)return this.get(key,()=>this.surface(p));
+-    void this.compile(key,this.surface(p)).catch(()=>{});
++    void this.compile(key,this.surface(p)).catch(()=>{this.generation++;this.pending.delete(key);});
+     return general;
+   }
++  generation=0;
+   private pending=new Map<string,Promise<void>>();
+   private compile(key:string,descriptor:GPURenderPipelineDescriptor) {
+     let job=this.pending.get(key);
+     if(!job&&!this.pipelines.has(key))this.pending.set(key,job=this.device.createRenderPipelineAsync(descriptor).then(pipeline=>{
+       // A frame can have needed it sooner.
+       if(!this.pipelines.has(key))this.pipelines.set(key,pipeline);
+-      this.pending.delete(key);
++      this.generation++;this.pending.delete(key);
+     }));
+     return job??Promise.resolve();
+   }
+diff --git a/src/gpu/reuse.ts b/src/gpu/reuse.ts
+new file mode 100644
+--- /dev/null
++++ b/src/gpu/reuse.ts
+@@ -0,0 +1,26 @@
++export const counters={groupHits:0};
++const views=new WeakMap<GPUTexture,GPUTextureView>();
++export function viewOf(t:GPUTexture){
++  let v=views.get(t);
++  if(!v)views.set(t,v=t.createView());
++  return v;
++}
++export class Binding {
++  private entries:{pipeline:GPURenderPipeline,resources:object[],group:GPUBindGroup}[]=[];
++  get(device:GPUDevice,pipeline:GPURenderPipeline,buffer:GPUBuffer,sampler?:GPUSampler,...textures:GPUTexture[]){
++    const resources=[buffer,...(sampler?[sampler]:[]),...textures];
++    for(const e of this.entries){
++      if(e.pipeline===pipeline&&e.resources.length===resources.length&&resources.every((r,i)=>e.resources[i]===r)){
++        counters.groupHits++;
++        return e.group;
++      }
++    }
++    const entries:GPUBindGroupEntry[]=[{binding:0,resource:{buffer}}];
++    if(sampler)entries.push({binding:1,resource:sampler});
++    for(const t of textures)entries.push({binding:entries.length,resource:viewOf(t)});
++    const group=device.createBindGroup({layout:pipeline.getBindGroupLayout(0),entries});
++    if(this.entries.length===2)this.entries.shift();
++    this.entries.push({pipeline,resources,group});
++    return group;
++  }
++}
+diff --git a/src/index.ts b/src/index.ts
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -481,3 +481,5 @@
+     this.waiters.clear();this.listeners.clear();
+   }
+ }
++export {setFrameModule} from './tiles/frame';
++export {setLabelKernel} from './labels/pass';
+diff --git a/src/labels/pass.ts b/src/labels/pass.ts
+new file mode 100644
+--- /dev/null
++++ b/src/labels/pass.ts
+@@ -0,0 +1,79 @@
++import type {Box} from './collision';
++
++type Label=Box & {text:string;repeat:number;tier:number;score:number};
++type Reactor={
++  memory:WebAssembly.Memory;
++  inputRows():bigint|number;
++  outputIds():bigint|number;
++  capacity():number;
++  sortRows(n:number,mode:number,c:number,s:number):number;
++  collides(n:number):number;
++  retain(n:number):number;
++};
++let state:{api:Reactor;verify:boolean;data:Float64Array;ids:Int32Array}|undefined;
++
++/** Reuse the initialized paint reactor. All scratch data is consumed before a search can yield. */
++export function setLabelKernel(api?:Reactor,verify=false){
++  state=api?{api,verify,data:new Float64Array(api.memory.buffer,Number(api.inputRows()),api.capacity()*8),
++    ids:new Int32Array(api.memory.buffer,Number(api.outputIds()),api.capacity())}:undefined;
++}
++
++export function rankLabels<T extends Label>(labels:T[]){
++  const original=()=>labels.sort((a,b)=>b.tier-a.tier||b.score-a.score);
++  if(!state||labels.length<2||labels.length>state.ids.length)return original();
++  const {data,api,ids,verify}=state;
++  for(let i=0;i<labels.length;i++){
++    if(!Number.isFinite(labels[i].score))return original();
++    data[i*8]=labels[i].tier;data[i*8+1]=labels[i].score;
++  }
++  if(api.sortRows(labels.length,3,1,0)!==labels.length)return original();
++  const result=labels.map((_,i)=>labels[ids[i]]);
++  if(verify&&original().some((p,i)=>p!==result[i]))throw Error('Label order mismatch');
++  return result;
++}
++
++export function blocked<T extends Label>(p:T,used:T[],test:(a:T,b:T)=>boolean,n=used.length){
++  const original=()=>{
++    for(let i=0;i<n;i++)if(test(p,used[i]))return true;
++    return false;
++  };
++  if(!state||!n||n>=state.ids.length)return original();
++  const {data,api,verify}=state;
++  for(let i=0;i<=n;i++){
++    const q=i?used[i-1]:p,k=i*8;
++    data[k]=q.x;data[k+1]=q.y;data[k+2]=q.h;data[k+3]=q.w;
++    data[k+4]=q.c;data[k+5]=q.s;data[k+6]=q.repeat;data[k+7]=Number(q.text===p.text);
++  }
++  const result=api.collides(n+1);
++  if(result<0)return original();
++  if(verify&&original()!==!!result)throw Error('Label collision mismatch');
++  return !!result;
++}
++
++/** Greedy collision filtering in incumbent order, with one upload for the complete view. */
++export function retainLabels<T extends Label>(labels:T[],test:(a:T,b:T)=>boolean){
++  const original=()=>{
++    const accepted:T[]=[];
++    for(const p of labels)if(!accepted.some(q=>test(p,q)))accepted.push(p);
++    return accepted;
++  };
++  if(!state||labels.length<2||labels.length>state.ids.length)return original();
++  const {data,api,ids,verify}=state;
++  const names=new Map<string,number>();
++  for(let i=0;i<labels.length;i++){
++    const q=labels[i],k=i*8;
++    let id=names.get(q.text);
++    if(id===undefined){id=names.size;names.set(q.text,id);}
++    data[k]=q.x;data[k+1]=q.y;data[k+2]=q.h;data[k+3]=q.w;
++    data[k+4]=q.c;data[k+5]=q.s;data[k+6]=q.repeat;data[k+7]=id;
++  }
++  const count=api.retain(labels.length);
++  if(count<0)return original();
++  const result:T[]=[];
++  for(let i=0;i<count;i++)result.push(labels[ids[i]]);
++  if(verify){
++    const ref=original();
++    if(ref.length!==result.length||ref.some((p,i)=>p!==result[i]))throw Error('Incumbent label mismatch');
++  }
++  return result;
++}
+diff --git a/src/labels/projection.ts b/src/labels/projection.ts
+new file mode 100644
+--- /dev/null
++++ b/src/labels/projection.ts
+@@ -0,0 +1,11 @@
++type Pointer=()=>number|bigint;
++type Kernel={memory:WebAssembly.Memory;view:Pointer;anchors:Pointer;results:Pointer;visible:Pointer;obstacles:Pointer;
++ nameIds:Pointer;trackLabels(n:number,boxes:number):number;projectLabels(n:number):number;placeLabels(n:number,boxes:number):number};
++function create(api:Kernel,check:boolean){
++ const floats=(p:Pointer,n:number)=>new Float64Array(api.memory.buffer,Number(p()),n);
++ return {api,check,rows:0,accepted:0,view:floats(api.view,35),input:floats(api.anchors,256*22),
++ output:floats(api.results,256*16),ids:new Int32Array(api.memory.buffer,Number(api.visible()),256),
++ names:new Int32Array(api.memory.buffer,Number(api.nameIds()),256),boxes:floats(api.obstacles,128*6)};
++}
++export let projection:ReturnType<typeof create>|undefined;
++export function installProjection(api:Kernel,check:boolean){return projection=create(api,check);}
+diff --git a/src/labels.ts b/src/labels.ts
+--- a/src/labels.ts
++++ b/src/labels.ts
+@@ -1,3 +1,5 @@
++import {projection} from './labels/projection';
++import {rankLabels,blocked,retainLabels} from './labels/pass';
+ import {Camera,clamp,mix} from './camera';
+ import type {Batch} from './gl/scene';
+ import type {Landmark,Point,Vec3} from './types';
+@@ -108,6 +110,7 @@
+   private ctx:CanvasRenderingContext2D;
+   private active=new Map<string,Placement>();
+   private metrics=new Map<string,Metric>();
++  private roads=new WeakMap<Caption,{x:number,y:number,angle:number,text:string,side:Caption['side'],key:string,tx:number,ty:number}>();
+   private atlas=new LabelAtlas();
+   private city='';
+   private last=0;
+@@ -145,7 +148,10 @@
+       if(p.alpha>.5&&p.anchor.id&&Math.abs(p.x-x)<p.w&&Math.abs(p.y-y)<p.h)return p.anchor.id;
+     }
+   }
++  readonly reuse={frames:0,skipped:0,painted:0};
++  private inkState:unknown[]=[];
+   private erase() {
++    this.inkState.length=0;
+     this.ctx.resetTransform();
+     this.ctx.clearRect(0,0,this.canvas.width,this.canvas.height);
+   }
+@@ -297,41 +303,138 @@
+     p.score=base-distance*56+p.opacity*strength*40+(this.incumbents.has(key)?36*ramp(0,.6,p.opacity):0)-(alternate?12:0);
+     list.push(p);
+   }
++  // Pending anchors belong to this search, never to the shared WASM scratch buffer.
++  // Flush before yielding so retained labels can use the same memory on every frame.
++  private collector(c:Camera,list:Placement[],track=false){
++    const state=projection;
++    if(!state||this.route||this.areas.length>=128)return {
++      add:(a:Caption,alt=false)=>this.candidate(c,a,list,alt),flush:()=>{}
++    };
++    const {api,input,output,view,boxes,ids,names}=state;
++    const textIds=track?new Map<string,number>():undefined;
++    const anchors:Caption[]=[],variants:boolean[]=[],keys:string[]=[],metrics:Metric[]=[];
++    const flush=()=>{
++      if(!anchors.length)return;
++      view.set([c.width,c.height,c.near,c.distance,c.focal,c.view.zoom,+!!c.framing]);
++      view.set(c.eye,7);view.set(c.forward,10);view.set(c.right,13);view.set(c.up,16);view.set(c.matrix,19);
++      let k=0;
++      const box=(b:Box)=>{boxes.set([b.x,b.y,b.w,b.h,b.c,b.s],k);k+=6;};
++      if(this.marker)box(this.marker);
++      for(const area of this.areas)box(area);
++      const before=list.length;
++      for(let i=0;i<anchors.length;i++){
++        const a=anchors[i],j=i*22,kind=category(a);
++        const dest=a.destination||a.id!==undefined&&this.options.destination===a.id;
++        const pinned=dest||a.id!==undefined&&this.preferred.has(a.id);
++        input[j]=a.x;input[j+1]=a.y;input[j+2]=(a.z??.24)+groundAt(c.city.relief,a.x,a.y);
++        input[j+3]=a.role;input[j+4]=a.rank;input[j+5]=a.leader??0;input[j+6]=+!!(a.id||a.destination||a.stop);
++        input[j+7]=dest?2:pinned?1:0;input[j+8]=a.buildingHeight??0;input[j+9]=+!!a.stop;
++        input[j+10]=kind==='street'?0:kind==='majorRoad'?1:kind==='park'?(a.id?6:2):kind==='district'?3:kind==='transit'?4:5;
++        input[j+11]=+!!a.featured;input[j+12]=a.importance??0;input[j+13]=this.options.priorities?.[kind]??1;
++        input[j+14]=+variants[i];input[j+15]=a.colors?.length??0;
++      }
++      const visible=api.projectLabels(anchors.length);
++      for(let t=0;t<visible;t++){
++        const i=ids[t],a=anchors[i],j=i*22;
++        let road;
++        if(a.role===0&&!a.id){
++          road=this.roads.get(a);
++          if(!road||road.x!==a.x||road.y!==a.y||road.text!==a.text||road.angle!==a.angle||road.side!==a.side){
++            road={x:a.x,y:a.y,angle:a.angle,text:a.text,side:a.side,key:keyFor(a),
++              tx:a.x+Math.cos(a.angle)*6,ty:a.y+Math.sin(a.angle)*6};
++            this.roads.set(a,road);
++          }
++        }
++        const key=keys[i]=road?.key??keyFor(a);
++        input[j+16]=+this.incumbents.has(key);
++        if(!input[j+16]&&output[i*16+6]<.3)continue;
++        input[j+17]=this.active.get(key)?.angle??NaN;
++        const m=metrics[i]=this.measure(a);
++        if(textIds){
++          let id=textIds.get(m.text);
++          if(id===undefined){id=textIds.size;textIds.set(m.text,id);}
++          names[i]=id;
++        }
++        input[j+18]=Number.isFinite(m.inkWidth)?m.inkWidth:m.width;
++        if(a.role===0){
++          const x=road?.tx??a.x+Math.cos(a.angle)*6,y=road?.ty??a.y+Math.sin(a.angle)*6;
++          input[j+19]=x;input[j+20]=y;input[j+21]=.24+groundAt(c.city.relief,x,y);
++        }
++      }
++      const count=track?api.trackLabels(visible,k/6):api.placeLabels(visible,k/6);
++      state.rows+=anchors.length;state.accepted+=count;
++      for(let t=0;t<count;t++){
++        const i=ids[t],a=anchors[i],j=i*16,o=output,key=keys[i],tier=input[i*22+7];
++        const {text,inkWidth}=metrics[i];
++        list.push({anchor:o[j+15]===(a.leader??0)?a:{...a,leader:o[j+15]},text,inkWidth,key,
++          x:o[j+8],y:o[j+1],w:o[j+9],h:o[j+10],c:o[j+11],s:o[j+12],size:o[j+4],repeat:o[j+5],
++          angle:o[j+7],opacity:o[j+13],score:o[j+14],alpha:this.active.get(key)?.alpha??0,
++          tier,limited:input[i*22+10]===5&&!tier});
++      }
++      if(state.check){
++        const ref:Placement[]=[];
++        anchors.forEach((a,i)=>this.candidate(c,a,ref,variants[i]));
++        if(track){
++          const kept:Placement[]=[];
++          for(const p of ref)if(!kept.some(q=>conflicts(p,q)))kept.push(p);
++          ref.splice(0,ref.length,...kept);
++        }
++        if(ref.length!==count)throw Error('Label count '+ref.length+' vs '+count);
++        ref.forEach((p,i)=>{
++          const q=list[before+i];
++          for(const key of Object.keys(p) as (keyof Placement)[]){
++            if(key==='anchor')continue;
++            const x=p[key],y=q[key];
++            if(x!==y&&!(typeof x==='number'&&typeof y==='number'&&Math.abs(x-y)<1e-7))
++              throw Error('Label '+p.key+' '+key+' '+x+' vs '+y);
++          }
++          if(Math.abs((p.anchor.leader??0)-(q.anchor.leader??0))>1e-7)throw Error('Leader mismatch');
++        });
++      }
++      anchors.length=variants.length=0;
++    };
++    return {add:(a:Caption,alt=false)=>{
++      if(!a.destination&&!(a.id!==undefined&&this.options.destination===a.id)&&(this.options.priorities?.[category(a)]??1)<=0)return;
++      anchors.push(a);variants.push(alt);if(anchors.length===256)flush();
++    },flush};
++  }
+   private *plan(c:Camera,batches:Batch[]):Generator<void,Placement[]>{
+     const sight=new SightLines(c,batches);
+     const candidates:Placement[]=[];
+     if(this.route)for(const a of this.route.names)this.candidate(c,a,candidates);
++    const batch=this.collector(c,candidates);
+     let n=0;
+     const sliced=this.slice!==Infinity;
+     for(const a of this.extra??=points(c.city,this.options)){
+-      if(!(++n&15)&&sliced&&performance.now()>this.slice)yield;
+-      this.candidate(c,a,candidates);
++      if(!(++n&15)&&sliced){batch.flush();if(performance.now()>this.slice)yield;}
++      batch.add(a);
+     }
+     for(const m of shownModels(c)){
+-      if(!(++n&15)&&sliced&&performance.now()>this.slice)yield;
++      if(!(++n&15)&&sliced){batch.flush();if(performance.now()>this.slice)yield;}
+       if(this.route&&!this.preferred.has(m.id)&&m.id!==this.options.destination)continue;
+       if(m.group==='detail'&&m.id!==this.options.destination&&!this.preferred.has(m.id))continue;
+       const a=caption(c,m,sight);
+-      this.candidate(c,a,candidates);
++      batch.add(a);
+     }
+     // Even the closest point on the ground has a limited zoom boost.
+     // Reject whole classes of minor roads before sampling the terrain.
+     const maxZoom=c.view.zoom+Math.log2(maxPerspective);
+     for(const b of batches)for(const a of b.labels) {
+-      if(!(++n&15)&&sliced&&performance.now()>this.slice)yield;
++      if(!(++n&15)&&sliced){batch.flush();if(performance.now()>this.slice)yield;}
+       // Survey tiles supply only street and park names by default.
+       if(a.role!==0&&a.role!==1&&!(a.role===2&&this.options.priorities?.district))continue;
+       if(this.route&&(a.role!==0||a.rank<178))continue;
+       if(a.role===0&&maxZoom<=roadStart(a.rank)||a.role===1&&maxZoom<=parkStart(a.rank))continue;
+       if(b.cover?.replaced(a.x,a.y))continue;
+-      this.candidate(c,this.incumbents.match(a),candidates);
++      batch.add(this.incumbents.match(a));
+       if(this.route||!a.run||c.view.zoom<16.45)continue;
+       for(const bound of a.run) {
+         if(Math.abs(bound)<23)continue;
+         const x=a.x+bound*.58*Math.cos(a.angle),y=a.y+bound*.58*Math.sin(a.angle);
+-        this.candidate(c,this.incumbents.match({...a,x,y}),candidates,true);
+-      }
+-    }
++        batch.add(this.incumbents.match({...a,x,y}),true);
++      }
++    }
++    batch.flush();
+     const overview=!this.route&&c.view.zoom<16.5;
+     // Before local streets appear, a single name can span several blocks.
+     // Keep major routes identifiable through gaps in the skyline.
+@@ -340,14 +443,14 @@
+     if(overview)rankRoads(this.city,candidates);
+     // Even a maximum category weight or an incumbent bonus must not
+     // displace guidance, an explicit destination, or a preferred model.
+-    candidates.sort((a,b)=>b.tier-a.tier||b.score-a.score);
++    const ranked=rankLabels(candidates);
+     const used:Placement[]=[];
+     const cap=this.route?5:labelLimit(c);
+     let slots=maxLandmarks;
+     let available=landmarkLimit(cap,c.view.zoom);
+     const roads:Placement[]=[];
+     let stops=stopLimit(c.width,c.height,c.view.zoom);
+-    for(const p of candidates){
++    for(const p of ranked){
+       if(used.length>=cap)break;
+       if(sliced&&performance.now()>this.slice)yield;
+       if(!slots&&countsAsLandmark(p.anchor)||p.limited&&!available)continue;
+@@ -355,7 +458,7 @@
+       if(a.stop&&!stops)continue;
+       const overviewRoad=overview&&a.role===0;
+       if(overviewRoad&&roads.length>=roadCap)continue;
+-      if(used.some(q=>conflicts(p,q)))continue;
++      if(blocked(p,used,conflicts))continue;
+       if(overviewRoad&&!roomForRoad(this.city,roads,p,roadCap))continue;
+       // A stop belongs on the street, so not even an overhead view may
+       // draw it on a roof.
+@@ -407,19 +510,17 @@
+     const used:Placement[]=[];
+     // Only a handful of retained anchors need a new ray between searches.
+     const sight=new SightLines(c,batches,false);
++    const fused=!!projection&&!this.route&&this.areas.length<128&&this.held.length<=256;
++    const batch=this.collector(c,used,fused);
+     for(const {anchor} of this.held){
+       // There are only a few stops. A tower can cross one between searches.
+       if(anchor.stop&&sight.blocked(anchor))continue;
+-      const i=used.length;
++
+       const model=anchor.moving??anchor.roofModel;
+-      this.candidate(c,model?caption(c,model,sight):anchor,used);
+-      // The search can be several frames old. Test the actual screen boxes
+-      // again, in priority order, rather than painting an old arrangement.
+-      if(used.length>i)for(let j=0;j<i;j++){
+-        if(conflicts(used[i],used[j])){used.pop();break;}
+-      }
+-    }
+-    return used;
++      batch.add(model?caption(c,model,sight):anchor);
++    }
++    batch.flush();
++    return fused?used:retainLabels(used,conflicts);
+   }
+   /** Settle text on its own canvas, without touching WebGL, the map host
+    * or tile selection. Each map render supersedes the pending layout. */
+@@ -457,9 +558,7 @@
+     const now=performance.now();
+     const step=this.reduce?.matches?1:clamp(this.last?now-this.last:16,4,34)/157;
+     this.last=now;
+-    this.erase();
+     const ctx=this.ctx;
+-    ctx.scale(this.canvas.width/c.width,this.canvas.height/c.height);
+     const next=new Map<string,Placement>();
+     let changing=false;
+     const hidden=new Set<Placement>();
+@@ -517,23 +616,49 @@
+       }
+       if(!p.alpha){
+         hidden.add(p);
+-        if(leaving.some(q=>conflicts(p,q)))continue;
++        if(blocked(p,leaving,conflicts))continue;
+       }
+       p.alpha+=clamp(p.opacity-p.alpha,-step,step);
+       if(Math.abs(p.alpha-p.opacity)>.001)changing=true;
+     }
+     this.active=next;
+-    ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';
+     // A wide screen shows more names than the smallest atlas can hold and
+     // would evict its own text every frame. 2 MiB on a phone, up to 6 MiB.
+     this.atlas.limit=Math.max(this.atlas.limit,clamp(Math.ceil(labelLimit(c)*.28),8,24));
+     // Drawing the ink of a new name is slow. Bring in a few per frame.
+     const tone=darkLabels(night)?'d':'l',until=performance.now()+1.2;
++    const sx=this.canvas.width/c.width,sy=this.canvas.height/c.height;
++    this.reuse.frames++;
++    const state=this.inkState;
++    let k=0;
++    // Compare the final ordered draw list, after projection, collision and fade.
++    // Only retain scalar values. Placement objects are mutated by the next tick.
++    if(!changing&&!hidden.size&&state.length&&state[0]===sx&&state[1]===sy&&
++      state[2]===tone&&state[3]===opacity&&state[4]===this.canvas.width&&state[5]===this.canvas.height){
++      k=6;
++      for(const p of next.values()){
++        if(!p.alpha)continue;
++        const a=p.anchor;
++        if(state[k++]!==p.text||state[k++]!==p.x||state[k++]!==p.y||state[k++]!==p.angle||
++           state[k++]!==p.size||state[k++]!==p.alpha||state[k++]!==a.role||state[k++]!==a.stop||
++           state[k++]!==a.guide||state[k++]!==a.destination||state[k++]!==a.id||state[k++]!==a.leader||
++           state[k++]!==p.w||state[k++]!==p.h||state[k++]!==p.inkWidth){k=-1;break;}
++      }
++      if(k===state.length){this.reuse.skipped++;return false;}
++    }
++    this.erase();
++    const remember=!changing&&!hidden.size;
++    if(remember)state.push(sx,sy,tone,opacity,this.canvas.width,this.canvas.height);
++    ctx.scale(sx,sy);
++    ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';
+     let fresh=0;
+     for(const p of next.values()){
+       if(!p.alpha)continue;
+       if(hidden.has(p)&&Number.isFinite(p.inkWidth)&&!this.atlas.has(tone+inkKey(p.anchor)+p.text)&&
+          fresh++&&performance.now()>until){p.alpha=0;changing=true;continue;}
++      this.reuse.painted++;
++      const a=p.anchor;
++      if(remember)state.push(p.text,p.x,p.y,p.angle,p.size,p.alpha,a.role,a.stop,a.guide,a.destination,a.id,a.leader,p.w,p.h,p.inkWidth);
+       this.paint(p,night,opacity);
+     }
+     return changing;
+diff --git a/src/map.ts b/src/map.ts
+--- a/src/map.ts
++++ b/src/map.ts
+@@ -126,6 +126,7 @@
+   const plain=!style&&!host.canvasContextAttributes;
+   const device=wantsGPU(renderer,plain)?await patient((HostMap as DeviceSource).requestWebGPUDevice?.()):undefined;
+   settings.webgpuDevice=device;
++  Object.assign(settings,{vectorTileUploadBudget:3,prewarmGlobe:true});
+   // Somebody may have started to drag while the GPU answered.
+   if(device!==undefined)await preview?.quiet();
+   const make=()=>new HostMap(settings);
+diff --git a/src/mesh.ts b/src/mesh.ts
+--- a/src/mesh.ts
++++ b/src/mesh.ts
+@@ -7,6 +7,7 @@
+   run?: [number,number];
+ }
+ export interface Geometry {
++  prepared?:{plain:boolean;crosswalk:boolean;indexOffset?:number};
+   vertices: ArrayBuffer;
+   indices: Uint32Array<ArrayBuffer>|Uint16Array<ArrayBuffer>;
+   clusters?:Float32Array<ArrayBuffer>;
+diff --git a/src/stream.ts b/src/stream.ts
+--- a/src/stream.ts
++++ b/src/stream.ts
+@@ -1,3 +1,5 @@
++import {Transport} from './tiles/transport';
++import {schedule,type Batch as ModelBatch} from './tiles/frame';
+ import {usesSurveyInfill} from './survey-context';
+ import {trailingCars} from './tiles/consist';
+ import type {Camera} from './camera';
+@@ -116,6 +118,7 @@
+   private budget=112*1024*1024;
+   // The stream of a preview and the one that follows share their downloads.
+   private lent=false;
++  private transfer?:Transport;
+   private twin?:Stream;
+   private trailing?:AbortController;
+   cache=new CompressedCache(3*1024*1024);
+@@ -159,6 +162,8 @@
+       throw Error('Invalid pavement index');
+     const url=workerURL || URL.createObjectURL(new Blob([__WORKER__],{type:'text/javascript'}));
+     this.worker=new Worker(url,{name:'Tiltshift mesh decoder'});
++    if(!workerURL&&renderer.meshModule)this.worker.postMessage({meshModule:renderer.meshModule,verifyMesh:renderer.verifyMesh});
++    if(!workerURL&&!preview&&renderer.meshModule)this.transfer=new Transport();
+     const fault=(key:string,message:string)=>{
+       if(this.dead)return;
+       this.workerFault=true;
+@@ -358,6 +363,15 @@
+         const load=async()=>{
+           let refused=false;
+           const get=async()=>{
++            const flight=this.transfer?.request(req.job.url,own.signal);
++            if(flight){
++              const reply=await flight;
++              if(reply){
++                if(!reply.data){refused=true;throw Error('HTTP '+reply.status);}
++                url=reply.url;
++                return reply.data;
++              }
++            }
+             const response=await fetch(req.job.url,{signal:own.signal});
+             if(!response.ok){refused=true;throw Error('HTTP '+response.status);}
+             url=response.url;
+@@ -482,7 +496,7 @@
+       this.busy.delete(key);
+       if(this.wanted.has(key))this.queue.push(job);
+     }
+-    this.queue.sort((a,b)=>a.priority-b.priority);
++    this.queue=schedule(this.queue);
+     until.addEventListener('abort',()=>{
+       if(this.paused!==until||this.dead)return;
+       this.paused=undefined;
+@@ -523,6 +537,9 @@
+         }
+       }
+       const job=this.next(parallel);
++      // The forecast is rebuilt every frame. Only resolve the release URL
++      // when a transfer gets a slot. Keep explicit retry URLs intact.
++      if(!job.url&&job.key.startsWith('m/'))job.url=this.landmark(job.key.slice(2));
+       const req:Pending={job,id:++this.id,sent:performance.now(),controller:new AbortController(),extra};
+       this.busy.set(job.key,req);
+       req.done=this.fetch(req);
+@@ -592,9 +609,9 @@
+       }
+     }
+   }
+-  private model(m:Landmark,c:Camera,compact:boolean,penalty=0):[string,string] {
++  private model(m:Landmark,c:Camera,compact:boolean,penalty=0,scores?:Float64Array,k=0):[string,string] {
+     const [x,y]=m.position;
+-    const {file,pp}=modelAsset(m,c,compact);
++    const {file,pp}=scores?{file:scores[k+1]&&m.overview?m.overview:m.file,pp:scores[k]}:modelAsset(m,c,compact);
+     let paths=this.paths.get(m);
+     if(!paths){
+       const full='m/'+m.file,small=m.overview?'m/'+m.overview:'';
+@@ -605,9 +622,9 @@
+     // A resident model still participates in selection and eviction,
+     // but has no request to rank against the waiting tiles.
+     if(!this.needs(key))return pair;
+-    const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
+-    const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
+-    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
++    const distance=scores?0:Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
++    const priority=scores?scores[k+2]:(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
++    this.queue.push({key,url:'',priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
+       roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
+       site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
+     return pair;
+@@ -636,7 +653,8 @@
+     // Use the incoming view, never the renderer's previous light. Without
+     // that angle, keep the original square just as for reflected views.
+     const trim=small&&(c.sunAltitude??0)>=30;
+-    this.models=shownModels(c,trim).map(m=>this.model(m,c,small));
++    const current:ModelBatch={small};
++    this.models=shownModels(c,trim,current).map((m,i)=>this.model(m,c,small,0,current.scores,i*3));
+     for(const {file,at,level} of grounds??[])this.add({key:'g/'+file,priority:-100,site:{at,level}});
+     this.overlays.clear();
+     for(const cell of this.cells)this.request(cell,c);
+@@ -648,7 +666,9 @@
+       // These blocks can't be evicted, so stop where the memory budget does.
+       const edge=roomy&&!destination&&this.gpuBytes<this.budget;
+       if(!grounds)for(const cell of visibleCells(next,budget))this.request(cell,next,true,edge);
+-      for(const m of shownModels(next,trim))this.model(m,next,small,2);
++      const predicted:ModelBatch={small};
++      const upcoming=shownModels(next,trim,predicted);
++      for(let i=0;i<upcoming.length;i++)this.model(upcoming[i],next,small,2,predicted.scores,i*3);
+     }
+     if(fast&&overview&&!roomy){
+       // Across a fast zoom, favour broad coverage on the way out
+@@ -665,7 +685,7 @@
+     }
+     // Opening streets (-100, -99) come before the featured model (-98).
+     // It can load ahead of distant tiles and pavement markings.
+-    this.queue.sort((a,b)=>a.priority-b.priority);
++    this.queue=schedule(this.queue);
+     let stalled=false;
+     for (const [key,{controller,id,sent,extra}] of this.busy) {
+       if(key==='overview'||this.wanted.has(key)||this.messages.has(id))continue;
+@@ -818,7 +838,7 @@
+   }
+   private hangUp(){
+     for(const {controller} of [...this.ahead.values(),...this.busy.values()])controller?.abort();
+-    this.ahead.clear();this.busy.clear();
++    this.ahead.clear();this.busy.clear();this.transfer?.destroy();
+   }
+   destroy(){
+     this.dead=true;this.trailing?.abort();this.trailing=undefined;
+@@ -830,7 +850,7 @@
+     else {
+       void Promise.allSettled([...this.busy.values(),...this.ahead.values()].map(r=>r.done)).then(()=>{
+         if(twin.twin===this)twin.twin=undefined;
+-        this.busy.clear();this.ahead.clear();
++        this.busy.clear();this.ahead.clear();this.transfer?.destroy();
+       });
+     }
+     if(twin?.dead)twin.hangUp();
+diff --git a/src/tiles/frame.ts b/src/tiles/frame.ts
+new file mode 100644
+--- /dev/null
++++ b/src/tiles/frame.ts
+@@ -0,0 +1,105 @@
++import type {Camera} from '../camera';
++import type {Landmark} from '../types';
++
++type Kernel={
++  memory:WebAssembly.Memory;
++  priorities():number;
++  schedule(n:number):number;
++  capacity():number;
++  catalog():number|bigint;
++  camera():number|bigint;
++  indices():number|bigint;
++  scores():number|bigint;
++  _initialize():void;
++  visible(count:number,rank:number,small:number):number;
++};
++
++function modelKernel(api:Kernel){
++  const max=api.capacity(),buffer=api.memory.buffer;
++  const data=new Float64Array(buffer,Number(api.catalog()),max*9);
++  const view=new Float64Array(buffer,Number(api.camera()),36);
++  const scores=new Float64Array(buffer,Number(api.scores()),max*3);
++  const ids=new Int32Array(buffer,Number(api.indices()),max);
++  let last:Float64Array|undefined,previous:Landmark[]|undefined;
++  return (c:Camera,models:Landmark[],tops:Float64Array,compact:boolean,beyond:(c:Camera,m:Landmark,top:number)=>boolean,batch?:Batch)=>{
++    if(models.length>max||c.planes.length!==6)return;
++    if(last!==tops||previous!==models){
++      for(let i=0;i<models.length;i++){
++        const m=models[i],k=i*9;
++        data[k]=m.position[0];data[k+1]=m.position[1];data[k+2]=tops[i];
++        data[k+3]=m.radius;data[k+4]=Math.max(m.radius,m.height*.5);data[k+5]=+!!m.consist;
++        data[k+6]=m.position[2];data[k+7]=m.height;data[k+8]=m.overview?(m.detail||57):0;
++      }
++      last=tops;previous=models;
++    }
++    for(let i=0;i<6;i++)view.set(c.planes[i],i*4);
++    view.set(c.eye,24);view.set(c.forward,27);view[30]=c.focal;view[31]=c.view.zoom;
++    view[32]=c.near;view[33]=c.target[0];view[34]=c.target[1];view[35]=c.mpp;
++    const count=api.visible(models.length,Number(!!batch),Number(!!batch?.small));
++    if(count<0)return;
++    const visible:Landmark[]=[];
++    for(let i=0;i<count;i++){
++      const index=ids[i],m=models[index];
++      if(compact&&beyond(c,m,tops[index]))continue;
++      if(batch&&visible.length!==i)scores.copyWithin(visible.length*3,i*3,i*3+3);
++      visible.push(m);
++    }
++    // Stream callbacks can reenter selection. Never expose the reactor scratch buffer.
++    if(batch)batch.scores=scores.slice(0,visible.length*3);
++    return visible;
++  };
++}
++
++export let selectModels:ReturnType<typeof modelKernel>|undefined;
++
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): Kernel {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Frame module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected frame module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    api._initialize?.();
++    return api;
++}
++
++export type Batch={small:boolean;scores?:Float64Array};
++
++/** Install a trusted frame reactor or restore TypeScript selection. */
++export function setFrameModule(module:WebAssembly.Module|null){
++  const api=module?instantiate(module):undefined;
++  selectModels=api?modelKernel(api):undefined;
++  queueKernel=api?.priorities?{api,costs:new Float64Array(api.memory.buffer,Number(api.priorities()),api.capacity())}:undefined;
++}
++
++let queueKernel:{api:Kernel,costs:Float64Array}|undefined;
++export function schedule<T extends {priority:number}>(jobs:T[]):T[]{
++  const n=jobs.length;
++  if(queueKernel&&n>=48&&n<=queueKernel.costs.length){
++    const {costs,api}=queueKernel;
++    for(let i=0;i<n;i++)costs[i]=jobs[i].priority;
++    const ptr=Number(api.schedule(n));
++    if(ptr){
++      const order=new Int32Array(api.memory.buffer,ptr,n),result=new Array<T>(n);
++      for(let i=0;i<n;i++)result[i]=jobs[order[i]];
++      return result;
++    }
++  }
++  return jobs.sort((a,b)=>a.priority-b.priority);
++}
+diff --git a/src/tiles/mesh-upload.ts b/src/tiles/mesh-upload.ts
+new file mode 100644
+--- /dev/null
++++ b/src/tiles/mesh-upload.ts
+@@ -0,0 +1,70 @@
++import {shareCorners,type Geometry} from '../mesh';
++import {findRoofs} from '../labels/roofs';
++
++type Api={memory:WebAssembly.Memory;vertices():number|bigint;mapping():number|bigint;
++  combine(n:number,width:number,original:number):number;indexSource():number;
++  prepare(n:number,share:number,plain:number):number;material():number;pack():void};
++let api:Api|undefined,check=false;
++export function installMesh(module:WebAssembly.Module,verify:boolean){
++  // The integer reactor never needs browser services.
++  const wasi:Record<string,()=>number>={};
++  for(const entry of WebAssembly.Module.imports(module))wasi[entry.name]=()=>52;
++  api=new WebAssembly.Instance(module,{wasi_snapshot_preview1:wasi}).exports as unknown as Api;
++  check=verify;
++}
++function same(a:Uint32Array,b:Uint32Array){
++  if(a.length!==b.length||a.some((x,i)=>x!==b[i]))throw Error('GPU mesh bytes differ');
++}
++export function prepareModel(mesh:Geometry,height?:number){
++  const count=mesh.vertices.byteLength/32;
++  if(!api||mesh.compact||mesh.field?.spans||!Number.isInteger(count)||count>262144){
++    shareCorners(mesh);if(height)findRoofs(mesh,height);return;
++  }
++  const ref=check?{...mesh,vertices:mesh.vertices.slice(0),indices:mesh.indices.slice()}:undefined;
++  const mem=api.memory.buffer,ptr=Number(api.vertices());
++  new Uint8Array(mem,ptr,mesh.vertices.byteLength).set(new Uint8Array(mesh.vertices));
++  const n=api.prepare(count,1,+(!!mesh.field&&!mesh.groundIndices));
++  if(n<0)throw Error('Invalid mesh capacity');
++  const flags=api.material(),plain=!!(flags&2);
++  const original=mesh.indices;
++  const remap=()=>{
++    if(n>=count)return;
++    const map=new Uint32Array(mem,Number(api!.mapping()),count);
++    if(n<=65535&&original.BYTES_PER_ELEMENT===4)mesh.indices=new Uint16Array(original.length);
++    for(let i=0;i<original.length;i++)mesh.indices[i]=map[original[i]];
++  };
++  // Roof analysis needs the 32-byte layout before packing.
++  if(height){
++    remap();
++    mesh.vertices=mem.slice(ptr,ptr+n*32);
++    findRoofs(mesh,height);
++  }
++  if(plain)api.pack();
++  const bytes=n*(plain?20:32);
++  let stride=0;
++  if(!height&&api.combine&&original.length<=262144*3&&bytes){
++    new Uint8Array(mem,Number(api.indexSource()),original.byteLength).set(new Uint8Array(original.buffer,original.byteOffset,original.byteLength));
++    stride=api.combine(original.length,original.BYTES_PER_ELEMENT,count);
++  }
++  if(stride){
++    mesh.vertices=mem.slice(ptr,ptr+bytes+stride*original.length);
++    mesh.indices=stride===2?new Uint16Array(mesh.vertices,bytes,original.length):new Uint32Array(mesh.vertices,bytes,original.length);
++  }else{
++    if(!height)remap();
++    if(plain||!height)mesh.vertices=mem.slice(ptr,ptr+bytes);
++  }
++  mesh.prepared={plain,crosswalk:!!(flags&1),indexOffset:stride?bytes:undefined};
++  if(ref){
++    shareCorners(ref);
++    if(ref.indices.BYTES_PER_ELEMENT!==mesh.indices.BYTES_PER_ELEMENT||ref.indices.length!==mesh.indices.length||
++       ref.indices.some((x,i)=>x!==mesh.indices[i]))throw Error('Model index mismatch');
++    const words=new Uint32Array(ref.vertices);
++    let simple=!!(words.length&&ref.field&&!ref.groundIndices),holes=false;
++    for(let i=0;i<words.length;i+=8){
++      if(words[i+5]|words[i+6]|words[i+7])simple=false;
++      if((words[i+4]&255)===24)holes=true;
++    }
++    if(plain!==simple||holes!==mesh.prepared.crosswalk)throw Error('Mesh material mismatch');
++    same(plain?words.filter((_,i)=>i%8<5):words,new Uint32Array(mesh.vertices,0,bytes/4));
++  }
++}
+diff --git a/src/tiles/spatial.ts b/src/tiles/spatial.ts
+--- a/src/tiles/spatial.ts
++++ b/src/tiles/spatial.ts
+@@ -1,3 +1,5 @@
++import {traversal,compareCells} from './traversal';
++import {selectModels,type Batch} from './frame';
+ import type {Camera} from '../camera';
+ import type {CityManifest, Landmark} from '../types';
+ import {groundAt} from '../terrain';
+@@ -69,6 +71,12 @@
+ }
+
+ export function visibleCells(c:Camera,budget=limits):Cell[] {
++  const result=traversal?.select(c,budget,budget===mobile);
++  if(!result)return originalCells(c,budget);
++  if(traversal?.verify)compareCells(result,originalCells(c,budget));
++  return result;
++}
++function originalCells(c:Camera,budget:number[]):Cell[] {
+   const extent=coverage(c.city);
+   const bounds=c.city.bounds;
+   const cells:Cell[]=[];
+@@ -149,7 +157,7 @@
+ // the labels. Only a change of elevation grid can move their tops.
+ type Heights={relief:CityManifest['relief']; tops:Float64Array};
+ const heights=new WeakMap<CityManifest,Heights>();
+-export function shownModels(c:Camera,compact=false):Landmark[] {
++export function shownModels(c:Camera,compact=false,batch?:Batch):Landmark[] {
+   const {city}=c,{relief,landmarks}=city;
+   let known=heights.get(city);
+   if(!known||known.relief!==relief){
+@@ -160,6 +168,9 @@
+     heights.set(city,known={relief,tops});
+   }
+   const {tops}=known;
++  if(batch)batch.scores=undefined;
++  const visible=selectModels?.(c,landmarks,tops,compact,beyond,batch);
++  if(visible)return visible;
+   return landmarks.filter((m,i)=>{
+     // A route can span kilometres even when each car is only two pixels wide.
+     if(m.consist&&c.view.zoom<15.5)return false;
+diff --git a/src/tiles/transport.ts b/src/tiles/transport.ts
+new file mode 100644
+--- /dev/null
++++ b/src/tiles/transport.ts
+@@ -0,0 +1,80 @@
++type Reply={id:number;status:number;url:string;data?:ArrayBuffer;failed?:boolean};
++type Job={complete:(response?:Reply)=>void};
++
++/** Runs in an isolated worker so initiating a burst of city requests does
++ * not compete with camera motion or with the mesh decoder. */
++function downloads(){
++  const pending=new Map<number,AbortController>();
++  self.onmessage=async({data}:{data:{id:number;url?:string;referrer:string}})=>{
++    const {id,url,referrer}=data;
++    if(!url){pending.get(id)?.abort();return;}
++    const abort=new AbortController();
++    pending.set(id,abort);
++    try{
++      const response=await fetch(url,{signal:abort.signal,referrer});
++      const bytes=response.ok?await response.arrayBuffer():undefined;
++      if(!abort.signal.aborted)self.postMessage({id,status:response.status,url:response.url,data:bytes},{transfer:bytes?[bytes]:[]});
++    }catch{
++      if(!abort.signal.aborted)self.postMessage({id,failed:true});
++    }finally{pending.delete(id);}
++  };
++}
++
++/** Keep custom loaders, service workers, cross-origin releases and unsupported
++ * browser configurations on the host fetch path. IDs belong to one stream. */
++export class Transport {
++  private worker?:Worker;
++  private pending=new Map<number,Job>();
++  private serial=0;
++  sent=0;
++  completed=0;
++  constructor(){
++    try{
++      if(!globalThis.document||navigator.serviceWorker?.controller)return;
++      const source='('+downloads.toString()+')()';
++      const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
++      try{this.worker=new Worker(url,{name:'Tiltshift city transfers'});}
++      finally{URL.revokeObjectURL(url);}
++      this.worker.onerror=e=>{e.preventDefault();this.destroy();};
++      this.worker.onmessageerror=()=>this.destroy();
++      this.worker.onmessage=({data}:{data:Reply})=>{
++        const entry=this.pending.get(data.id);
++        if(!entry)return;
++        this.completed++;
++        entry.complete(data);
++      };
++    }catch{this.destroy();}
++  }
++  request(path:string,signal:AbortSignal):Promise<Reply|undefined>|undefined{
++    const worker=this.worker;
++    if(!worker||signal.aborted||navigator.serviceWorker?.controller)return;
++    const url=new URL(path,document.baseURI);
++    if(url.origin!==location.origin||!/^https?:$/.test(url.protocol))return;
++    const id=++this.serial;
++    return new Promise((resolve,reject)=>{
++      const finish=()=>{
++        this.pending.delete(id);
++        signal.removeEventListener('abort',cancel);
++      };
++      const cancel=()=>{
++        finish();
++        worker.postMessage({id});
++        reject(signal.reason);
++      };
++      signal.addEventListener('abort',cancel,{once:true});
++      this.pending.set(id,{complete:reply=>{
++        finish();
++        if(reply?.failed)reject(new TypeError('Failed to fetch'));
++        else resolve(reply);
++      }});
++      try{worker.postMessage({id,url:url.href,referrer:location.href});this.sent++;}
++      catch{finish();resolve(undefined);}
++    });
++  }
++  destroy(){
++    this.worker?.terminate();
++    this.worker=undefined;
++    for(const job of this.pending.values())job.complete();
++    this.pending.clear();
++  }
++}
+diff --git a/src/tiles/traversal.ts b/src/tiles/traversal.ts
+new file mode 100644
+--- /dev/null
++++ b/src/tiles/traversal.ts
+@@ -0,0 +1,55 @@
++import type {Camera} from '../camera';
++import type {Cell} from './spatial';
++import {SIZES} from './grid';
++type Ptr=()=>number|bigint;
++type Api={memory:WebAssembly.Memory;grid:Ptr;camera:Ptr;output:Ptr;
++ load(w:number,s:number,e:number,n:number,data:number):number;traverse(small:number):number};
++export let traversal:ReturnType<typeof installTraversal>|undefined;
++
++export function installTraversal(api:Api,verify=false){
++ const mem=api.memory.buffer;
++ const grid=new Uint8Array(mem,Number(api.grid()),131072);
++ const view=new Float64Array(mem,Number(api.camera()),38);
++ const out=new Float64Array(mem,Number(api.output()),16384*5);
++ let city:Camera['city']|undefined;
++ const state={calls:0,cells:0,verify,select(c:Camera,budget:number[],mobile:boolean){
++  if(c.planes.length!==6||budget.length!==4)return;
++  if(city!==c.city){
++    city=undefined;
++    const bounds=c.city.bounds.map(v=>v/512);
++    if(!bounds.every(x=>Number.isInteger(x)&&Math.abs(x)<100000))return;
++    const [w,s,e,n]=bounds;
++    const bytes=c.city.ceilings?atob(c.city.ceilings):'';
++    if(bytes.length>grid.length||(bytes&&bytes.length!==2*(e-w)*(n-s)))return;
++    for(let i=0;i<bytes.length;i++)grid[i]=bytes.charCodeAt(i);
++    if(api.load(w,s,e,n,+!!bytes)<=0)return;
++    city=c.city;
++  }
++  for(let i=0;i<6;i++)view.set(c.planes[i],i*4);
++  view.set(c.eye,24);view.set(c.forward,27);
++  view[30]=c.focal;view[31]=c.target[0];view[32]=c.target[1];view[33]=c.mpp;
++  view.set(budget,34);
++  const n=api.traverse(+mobile);
++  if(n<0)return;
++  const all:Cell[]=[],roots:Cell[]=[];
++  for(let j=0;j<n;j++){
++    const k=j*5,d=out[k],i=out[k+1],y=out[k+2],parent=out[k+4],size=SIZES[d];
++    const cell:Cell={level:d,key:d+'/'+i+'_'+y,children:[],x:(i+.5)*size,y:(y+.5)*size,size,priority:out[k+3]};
++    all.push(cell);
++    (parent<0?roots:all[parent].children).push(cell);
++  }
++  state.calls++;state.cells+=n;
++  return roots;
++ }};
++ traversal=state;return state;
++}
++
++export function compareCells(actual:Cell[],ref:Cell[]){
++ if(actual.length!==ref.length)throw Error('Tile count mismatch');
++ for(let i=0;i<actual.length;i++){
++   const a=actual[i],b=ref[i];
++   if(a.key!==b.key||a.x!==b.x||a.y!==b.y||a.size!==b.size||Math.abs(a.priority-b.priority)>1e-10)
++     throw Error('Tile selection mismatch '+a.key+' '+b.key);
++   compareCells(a.children,b.children);
++ }
++}
+diff --git a/src/worker.ts b/src/worker.ts
+--- a/src/worker.ts
++++ b/src/worker.ts
+@@ -1,8 +1,8 @@
+ import {withoutSurveyLawn} from './survey-context';
+ import type {CityManifest} from './types';
+-import {findRoofs} from "./labels/roofs";
++import {installMesh,prepareModel} from './tiles/mesh-upload';
+ import {narrow} from './tiles/clusters';
+-import {shareCorners,shift,type Geometry} from './mesh';
++import {shift,type Geometry} from './mesh';
+ import { decodeModel, decodeTile, decodeOverview } from './decode';
+ import {Kernel} from './wasm';
+ import {Unpacker} from './models';
+@@ -13,7 +13,7 @@
+ let replaced=new Set<number>();
+ /** One lot of several in a scene. It has its own origin and ground level. */
+ interface Site {at?:Point;level:number}
+-interface Work { surveyBounds?:CityManifest['bounds']; code?:string; overview?:boolean; grid?:Relief; ways?:number[]; models?:string; id:number; data:ArrayBuffer; masks?:Mask[]; position?:Vec3; roofHeight?:number; site?:Site }
++interface Work { meshModule?:WebAssembly.Module; verifyMesh?:boolean; surveyBounds?:CityManifest['bounds']; code?:string; overview?:boolean; grid?:Relief; ways?:number[]; models?:string; id:number; data:ArrayBuffer; masks?:Mask[]; position?:Vec3; roofHeight?:number; site?:Site }
+
+ const magic=(data:ArrayBuffer)=>String.fromCharCode(...new Uint8Array(data.slice(0,4)));
+ /** BK03 or BP03, which decode.ts can't read. A model can be a BM03. */
+@@ -51,6 +51,7 @@
+ self.onmessage=({data}:MessageEvent<Work>)=>void decode(data);
+ async function decode(job:Work) {
+   const {id,data,masks,position,grid,ways,overview,code,site}=job;
++  if(job.meshModule){installMesh(job.meshModule,!!job.verifyMesh);return;}
+   if(code){void load(code);return;}
+   if(job.models){void equip(job.models);return;}
+   try {
+@@ -70,7 +71,7 @@
+       const ground=level([{x:0,y:0,level:site.level}]);
+       const mesh=position?decodeModel(raw,position,ground):decodeTile(raw,undefined,ground);
+       narrow(mesh);
+-      if(position){shareCorners(mesh);if(job.roofHeight)findRoofs(mesh,job.roofHeight);}else shift(mesh,site.at!);
++      if(position){prepareModel(mesh,job.roofHeight);}else shift(mesh,site.at!);
+       send(id,mesh);
+       return;
+     }
+@@ -93,7 +94,7 @@
+       mesh=overview?decodeOverview(raw):position?decodeModel(raw,position,terrain):decodeTile(raw,masks,terrain,replaced);
+       narrow(mesh);
+     }
+-    if(position&&!overview){shareCorners(mesh);if(job.roofHeight)findRoofs(mesh,job.roofHeight);}
++    if(position&&!overview){prepareModel(mesh,job.roofHeight);}
+     send(id,mesh);
+   } catch (error) {
+     if(error===outside){
+@@ -103,7 +104,7 @@
+   }
+ }
+ function send(id:number,mesh:Geometry) {
+-  const transfer=[mesh.vertices,mesh.indices.buffer,...mesh.instances.map(a=>a.buffer)];
++  const transfer=[mesh.vertices,...(mesh.vertices===mesh.indices.buffer?[]:[mesh.indices.buffer]),...mesh.instances.map(a=>a.buffer)];
+   if(mesh.clusters)transfer.push(mesh.clusters.buffer);
+   if(mesh.field)transfer.push(mesh.field.values.buffer);
+   if(mesh.field?.owners)transfer.push(mesh.field.owners.buffer);
