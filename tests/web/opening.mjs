@@ -7,7 +7,7 @@ import {setTimeout as delay} from 'node:timers/promises';
 import {server} from '../../scripts/serve.mjs';
 import {session,watch,webgpu} from '../engine.mjs';
 
-const host=webgpu?'/maplibre-webgpu/maplibre-gl.mjs':'/maplibre-gl.mjs';
+const host='/maplibre-webgpu/maplibre-gl.mjs';
 await session(async(browser,_url,family)=>{
   const app=server(),[reply]=app.listeners('request');
   app.removeAllListeners('request');
