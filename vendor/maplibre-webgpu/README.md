@@ -1,6 +1,6 @@
 # MapLibre GL JS with a WebGPU backend
 
-An experimental build of [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js). `npm run build` copies `bundle` to `dist/maplibre-webgpu`. This site loads it in desktop browsers with WebGPU. Phones, tablets and the npm package's default use `maplibre-gl` from npm.
+An experimental build of [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js). `npm run build` copies `bundle` to `dist/maplibre-webgpu`. The site loads this build for both WebGPU and WebGL 2. Phones and tablets default to WebGL 2. SDK consumers can still use `maplibre-gl` from npm.
 
 * **Base** · upstream `main` at `09dcd1c14` (6.23.0, 18 December 2026).
 * **Changes** · `maplibre-webgpu.patch`, a `git format-patch` series on that commit. It is in `vendor/maplibre-webgpu` of the [Tiltshift repository](https://github.com/tiltshift-maps/tiltshift).
