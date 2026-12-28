@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/131-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Board of Education headquarters, now NYC public school offices including District 15. One connected survey building including the Red Hook Lane return. PLUTO records 1920 and six floors, historical accounts date the original design to 1900. Plan in pack metres rotated -26.66 degrees, 19.35 m frontage, 49.44 m deep east edge and 49.86 m overall width including diagonal wing. PLUTO lot dimensions are not wall measurements. Main deck at footprint height 78.93 ft (24.06 m), coping at CityGML 24.9 m, lower NE roof 21.2 m, raised roofs 27.3, 30.7, 27.4 and 27.7 m in both meshes. Matched roof corners moved approximately -0.53 m along Livingston and +0.76 m inward to register to the footprint. Tight mask around local 0.03,-0.02 only selects 248. Both walls at pending 129 follow NYC lines x about -0.99 and y about -0.76. Clip only the generated 251 sliver inside our west edge, its rear stops short. 415 Red Hook Lane projection stays separate. Adjust east party edge by up to 4 cm to meet the built 141 Livingston wall x 18.328 to 18.387 in both meshes. Its projections beginning at 26.89 m clear the deck, so inset the east roof house from these. No neighbor replaced. Floor heights, tripartite sashes, air conditioners, entrance, brick and stone colors, pediments, sloping attic and rail estimated from photos. Service faces, garage opening, obscured windows, vents and small equipment illustrative. No lettering or emblems. The east wall adjustment leaves 19.32 m at the street. Estimated door trim extends 0.03 m into masonry and pull backs reach 0.28 m from the wall behind the 0.316 m glazing plane.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000420, DOITT 353820, BBL 3001540001, object 1002150. Adjacency checks BIN 3000429 DOITT 311015, BIN 3000428 DOITT 10285, BIN 3425971 DOITT 1284470",
+      "use": "Position, outline, wall alignment, roof height check, year and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000420, DOITT 353820, BBL 3001540001. 3/0_-11/248. Neighbor checks 251 DOITT 311015 and 246 DOITT 10285",
+      "use": "Six matched CityGML roof faces, registration and adjoining generated surfaces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001540001, Brooklyn block 154 lot 1 (BIN 3000420, DOITT 353820)",
+      "use": "Office class, single building, address, year and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2010/10/131-Liv-1-2.jpg",
+      "terms": "reference-only",
+      "use": "Brownstoner, 2010 publication, capture year unknown. Frontal view shows three round arches, raised spandrel panels, rusticated base and entrance on right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2018/04/P1290577.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten New York, 2018 publication. Oblique Livingston view shows three pedimented dormers, dark sloped attic, iron rail, corbels, AC boxes and blank upper flank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/2018/04/downtown-prospect-heights-part-1/",
+      "terms": "reference-only",
+      "use": "Former headquarters identity, move to 110 Livingston and historical date."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.schools.nyc.gov/schools/K131",
+      "terms": "reference-only",
+      "use": "NYC Public Schools 2026 district contact at 131 Livingston, distinct from school address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/120948/131-Livingston-St-Brooklyn-NY-11201/",
+      "terms": "reference-only",
+      "use": "Board of Ed Central Offices aliases 131–135 Livingston and 409 Red Hook Lane."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2016/04/city-to-launch-request-for-proposals-at-downtown-brooklyn-mixed-use-development-site-131-livingston-street.html",
+      "terms": "reference-only",
+      "use": "2016 proposal, same L-shaped site and Red Hook Lane alias."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a002-ceqraccess.nyc.gov/Handlers/ProjectFile.ashx?file=MjAwM1wwM0RNRTAxNktcZWlzXGRyYWZ0X2Vpc1wwM0RNRTAxNktfRFNFSVMucGRm0&signature=468aa82b99778b37bf54c654da71b173b9acd571#page=399",
+      "terms": "reference-only",
+      "use": "NYC environmental review block 154 lot 1, historical garage use and older 417–423 Red Hook Lane range."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308779–308782 rows 394325–394329. Pale connected L roof, angled lane end, dark square cap and larger offset penthouse on rear wing, shadowed east edge between taller buildings. Visual only."
+    }
+  ]
+}
