@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/438-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Only 438 West 23rd Street, one C6 cooperative in the Fitzroy row. NYC records agree on 1855 and PLUTO gives a 1983 alteration, four units and six floors. Listing dates and floor counts vary. Five street levels plus the recessed high central volume reconcile the photographs and survey. In pack metres the polygon spans 7.385 by 16.676 at -29.05 degrees (collinear vertices simplified to millimetre precision), preferred over nominal 25 by 57 ft PLUTO and inconsistent shape_area metadata. Roof attribute 70.33 ft (21.44 m) is a single value. Tile 3/-2_1 command 409 gives 19.8 rear, 23.5 middle and 20.3 m front, with breaks restored to local y -2.85 and 4.74 after correcting the measured +0.56 x, -0.74 y CityGML displacement. Both detail levels retain those planes and estimated 24.50 m stack caps. Anchor -871.75,891.375 alone in 2 m replacement. West wall x -3.693 meets batch 440 silhouette within rounding. A narrow in-footprint cut clips only generated 410 intrusion there while that proxy exists. 408 starts at x 4.23 to 4.26, leaving a temporary roughly 0.55 m east seam. No extension across the survey line. Entrance, short fenced planting bed, lamp, segmental heads, floor spacing, trim, palette, garden balconies, inferred rear openings, rooflight, equipment and flues are qualitative estimates. No photos measured or reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012705, DOITT 579669, BBL 1007200066",
+      "use": "Photogrammetric outline, position, orientation and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200066, BIN 1012705, DOITT 579669",
+      "use": "Lot 66, address, cooperative class, age, nominal building dimensions and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579669, BIN 1012705, BBL 1007200066. Party-wall checks against DOITT 465544 (BIN 1012704, BBL 1007200065) and DOITT 487821 (BIN 1012706, BBL 1007200067)",
+      "use": "CityGML roof planes, wall offset and generated anchor check in 3/-2_1 commands 409, 408 and 410.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/fitzroy-townhouses-438-west-23rd-street/13803",
+      "use": "CityRealty, Fitzroy Townhouses cooperative identity, address, conversion and garden exposures."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/438-west-23-street-new_york",
+      "use": "StreetEasy confirms address and five-story walk-up description. Unit count and year differ from PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/ba/bac96f19a1c0e5ad8a644360c335a365d689ad44/fitzroy-townhouses-438-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2026. 438 frontal photograph. Ochre cream masonry, left dark door with transom, lamp and shrubs behind the iron fence, three exceptionally tall parlor windows with iron guards, bracketed dark crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/44/44fab8be2367ef0880d9a07386152e38552b5ba1/chelsea-fitzroy-townhouses-436-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2026. 436 street view. At right 438 begins with the low entrance, arched dark sashes, pale arched hoods and lined base beside the square-headed facade of 436."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/71/714800b56408286ea5d9d6babfe1275c6c667e75/440-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2026. 440 street view. Left portion shows the west bays of 438 and confirms five street levels, arched heads and projecting cornice with separated brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/aa/aae559ba4d16b843822cec5d24c306b7c93c7891/fitzroy-townhouses-438-west-23rd-street-06.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2026. 438 garden terrace looking out. Thin black iron railing, privacy screen, overhead balcony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308737–308739 rows 394112–394114. Center falls in tile 308738/394113. Pale central roof between darker side neighbors, dark rectangle toward southwest and small projections to east, separate front and rear roofs and long gardens behind."
+    }
+  ]
+}
