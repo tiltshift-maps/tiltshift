@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/12-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "12 West 23rd Street (12 W 23 St), former Benjamin Nathan house, now commercial. Single 1859 building in Ladies' Mile, five stories per PLUTO. NYC photogrammetric outline projected in pack metres, retaining four corners to millimetres and consolidating collinear points. 10.326 by 24.855 m at -29.001 degrees. PLUTO depth 98 ft exceeds mapped depth, so use the footprint. 68.83 ft (20.98 m) deck, tile 171 roof plane interpreted as parapet at 21.5 m and stepped east rear housing at 25.2 m. Register housing to footprint by shifting CityGML about 0.54 m west and 0.73 m toward 23rd in street axes. A 2 m square selects just anchor 171 near (0,-0.04). Clip only the western generated intrusion from 168 inside the footprint, local x -5.16 to -4.54, y -12.42 to 11.70. At the east rear, 171 and 173 share a CityGML edge. No distinct alley is apparent on the orthophoto. The installed 182 Fifth rear wall retains the survey offset. Both levels bridge about 0.55 m from x 5.163 to x 5.710–5.715 only below its 6.50 m roof, from y -12.428 to -8.110 (4.32 m actual overlap along the wall). The nominal 5.07 m footprint subdivision ends at -7.357, beyond the installed corner. Keep the court open above, without carrying the joint toward 184 Fifth. The street front and upper outline remain surveyed. Batch projections at 14 West 23rd and 186 Fifth meet the side lines within about 1 cm. Estimates include story divisions, iron profiles and colors, unlettered storefront from older views, court and return openings, roof curbs, services and vents. Photographs for qualitative facts only. Close the exposed west party surface on the inside cut plane above our coping to the two adjoining survey levels at 25.5 and 22.3 m. The west cut affects generated surfaces only. The joint adds no mask or neighbor volume.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015567, DOITT 758585, BBL 1008240046",
+      "use": "Photogrammetric plan, center, bearing, year and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008240046, BIN 1015567, DOITT 758585",
+      "use": "Lot identity, building count, class, age and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 758585, BIN 1015567, BBL 1008240046 and west interface DOITT 507408, BIN 1015568, BBL 1008240047",
+      "use": "CityGML via New York tile 3/0_0 commands 171 and 168. Roof levels, stepped bulkhead and party wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:12_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, March 2011. Former Nathan dwelling with commercial cast iron front. Three paired bays, plain second floor, segmental arches above center, layered cornice with brackets, narrow left and wider right entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGKV_7dOJOv8R_KIQF4yN2i960sA4hXM0sHim1PQPKCeCCKFcx9BZI6TUPqVcQWXhVi4jmoW9PUJEt0L_MigsZ5VcYxhCm0JH3lfgTPtrR0pT7TLCRv0B_oez8z7QKngnjjPLcbU4KYC0/s1600/wharton+003.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2011 in From Wharton to Starbucks. No. 12 at left beside the pale five-bay No. 14. Oblique view confirms block courses, projecting capitals and sills, dark sash and recessed shop door by the party line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/12-w-23rd-st-new-york-ny-10010/40853263/",
+      "use": "Showcase office listing accessed 2026. Continued commercial identity at 12 W 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto. Level 20 columns 308774\u2013308776 rows 394132\u2013394135. Pale flat roof between darker roof to west and taller east mass, light front patch, shadowed east rear enclosure and scattered small roof objects. Adjacent lattice structure excluded."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 232206, BIN 1015564, BBL 1008240041",
+      "use": "Tile 3/0_0 command 173 confirms the common edge with 171 and 6.50 m rear extension of 182 Fifth. Final contact follows its installed near and far meshes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
