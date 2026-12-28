@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/158-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1912 twelve-storey office loft, 158–160 West 29th. Footprint ring in pack metres gives 15.15 x 26.50 m at -28.981 degrees with collinear points omitted. Used coordinates over inconsistent shape_area and PLUTO nominal 99 ft depth. Roof 151.16 ft (46.07 m) vs generated 46.2 m. Registered the 48.9 m east and 49.7 m stepped rear CityGML roofs by shifting local tile outlines about -0.55 m across and +0.74 m toward street to align exterior walls. Estimated two tank forms to 55.51 m, hatch, vents, parapets, warm brick colors, storey splits, ornament and sash detail. Side and rear openings inferred, storefront interpreted from historic photos, present shop fit-out unverified. No graphics. 3 m square mask about command 220 anchor (-0.03,0.02), east 223 at (11.03,-0.21) intact. West -1_1/279 tall party wall lies about 0.14 m within masonry in places. Keep shared seam embedded and clear roof fixtures of it, since clipping the continued upper wall would open the neighboring shell. No custom neighbors.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015134, DOITT 104711, BBL 1008040071, objectid 528276",
+      "use": "Photogrammetric ring, orientation, centroid, replacement and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008040071, Manhattan block 804 lot 71",
+      "use": "Address, 1912 construction, office class and twelve floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 104711, BIN 1015134, BBL 1008040071, tile 3/0_1 command 220",
+      "use": "CityGML roof divisions and top elevations, checked against the generated shell.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/jpg/nynyma_rec0040_1_00804_0071.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 tax series, exact year unknown. Oblique lot 71 shows paired loft openings, mostly blind forward east wall and a two-storey decorated crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00804/0071.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s, exact year unknown. Lot 71 view confirms dark divided glazing, light jambs and continuous center pier above base, caption ending in 60 West 29."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00804_0069.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 tax series. At right of lot 69, 158 entrance, decorated pier head and dark relief spandrel across shop floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/158-west-29th-street-manhattan",
+      "use": "2026 office identity and 158–160 address range on same lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/158-west-29th-street-1015134",
+      "use": "2026 occupancy evidence and building identity by BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308768–308770 rows 394110–394112. Dark rectangular roof beside taller through-block building, two unequal round caps toward rear east, pale narrow eastern bulkhead and small light square opposite."
+    }
+  ]
+}
