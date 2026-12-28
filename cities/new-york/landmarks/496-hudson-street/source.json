@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/496-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "496 Hudson Street, Greenwich Village Historic District. One C7 building, four floors, nine residences and shop. PLUTO and BUILDING agree on 1827, PLUTO notes alteration in 2003. Use the address independently of former tenants. Projected NYC vertices in pack metres about the footprint centroid, rotated -7.23 degrees, give 6.72 m frontage, 13.59 m main depth and 21.49 m overall including the chamfered light court and rear wing. Compare nominal PLUTO 22 by 72 feet. Roof at 44.49 ft (13.56 m) vs tiled 13.7 m, wing at surveyed 7 m. Both levels use the NYC edges. Local tile 3/-3_-2 command 4 front x -9.56 vs -9.819, south y -4.595 vs -3.666, north 2.15 vs 3.054. Corrected the roughly +0.25 m depth and -0.91 m cross offset including the wing break at x 3.77. Only anchor (-0.026,0.020) replaced. Commands 1 and 7 anchor at (-1.31,-7.26) and (0.17,6.41). Pending 494 meets the main south edge, leaving a temporary gap to its offset survey. Pending 498 meets the north edge through x 9.98. Cut only inside our north edge for the offset 498 survey intrusion including its wing. No custom neighbors present. Estimated shop finishes from Brodo era, unbranded, current fit-out unknown. Window sizes, rear openings, partial shared escape stopping at lot edge, raised coping, chimney pair and roof lights/vents including peak at 15.02 m are interpretations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009874, DOITT 724090, BBL 1005850047. Adjoining BIN 1009873 DOITT 247673 BBL 1005850046 and BIN 1009875 DOITT 583460 BBL 1005850048",
+      "use": "Photogrammetric outline, placement, wall lines, roof height and year. Check both shared edges against adjoining plans.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005850047, BIN 1009874, DOITT 724090",
+      "use": "Lot 47, address, four floors, one building, C7 use, dimensions and year cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 724090, BIN 1009874, BBL 1005850047. Adjoining DOITT 247673 BIN 1009873 BBL 1005850046 and DOITT 583460 BIN 1009875 BBL 1005850048",
+      "use": "Tile 3/-3_-2 commands 4, 1 and 7. Roof tiers and rear transition, survey offsets, anchor and intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/496-hudson-street/",
+      "use": "PincusCo 2026 registration and alteration record confirms 496 and nine apartments despite 494 in ownership name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/496-hudson-st-new-york-ny-10014/39109881/",
+      "use": "Showcase retail listing viewed 2026. Former Sofia’s Gelato on lot 47. Used for identity only, conflicting construction date disregarded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00585_0047.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940, block 585 lot 47. Left residential door beside display and right shop door, three upper axes, grouped top sash, stepped roofline and fire escape crossing into 494."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://platform.ny.eater.com/wp-content/uploads/sites/6/chorus/uploads/chorus_asset/file/15916788/IMG_3580.0.0.1485400434.jpeg",
+      "use": "Eater NY, West Village Brodo opening 2016. Thin dark uprights, green trough and pale stall riser beside glazed entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3hvzrSlZqlaLQI3JxiY9BKCUMzQZRTn4HSuaJHQ56GbfQiceJasuh8_93Eo7cDDQAHUnNltlO-Utf7LZ5i_tnhicoG-jX-31Nns0CZ3kFbi8FQXb4S4RRaqqKwS3NfTGL29Jihc1KouE/s640/DSC_5036.JPG",
+      "use": "Daytonian in Manhattan, Bennett’s Oyster House, June 2020, DSC_5036. 496 on left with Brodo shop, warm white render, subdivided sashes, slender black escape shared across seam. Fanlight door belongs to 494."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394166–394168 columns 308728–308730 centered on tile 394167/308729. Weathered light roof between dark north and pale south neighbors, small central raised rectangles and party wall stacks, lighter low rear extension with south recess. Visual checks only."
+    }
+  ]
+}
