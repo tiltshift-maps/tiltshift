@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/915-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Broadway Building, southwest corner of East 21st. NYC footprint centroid and 964.8 m² ring rotated -29.5 degrees, 35.85 m along 21st, 4.2 m chamfer and 19.33 m Broadway face with a 7.29 m rear jog. CityGML is about +0.56,-0.74 m in local axes relative to the footprint. Tiers registered back to the footprint. Both detail levels follow the west parcel edge from (-19.56,12.03) to (-19.55,-15.83) without the former 0.60 m notch or soffit through 55.4 m. Finished 141 Fifth Avenue sections supersede generated command 98. Common run about 14.22 m from y=-2.195 to 12.025 (return at -2.145 in the 48.39 m slice), x near -19.555 to -19.560. Preserve the open court behind this return and the existing upper setbacks. Sections simplified to 4 cm, including a slight diagonal at 15.34 and 23.73 m toward projecting trim, so follow the straight survey wall. South wall follows command 16 within tile rounding. Only command 13 at local (-0.011,0.003) falls inside the central 4 m square. No cuts. Footprint roof 252.65 ft (77.01 m) is nominal. Use survey levels 50.6, 61.1, 66.2, 67.2 and 74.8 m and service roofs 78.3, 79.2, 80.8 and 81.1 m. Simplified facets and equipment outlines. Interpret PLUTO 20 stories as three retail levels, nine shaft rows, two arcade levels, four setback levels and two crown floors. Estimate story breaks, entrance, mullions, pier and arch profiles, colors, rear openings, mechanical louvers and tank form within roof envelope. Both scales use identical room positions. No signage or carving reproduced.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/915-broadway-manhattan",
+      "use": "LeaseMark 2026 address and identity check only. Broadway Building, 915–919 Broadway and 10–14 East 21st Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noahre.com/hubfs/Flyers/C/3%2C275%20SF%20-%20915%20Broadway%20%28Partial%20Suite%201406%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate 2025 brochure, capture dates unknown. Upper left street photograph shows pale piers between tall dark retail glazing, clipped entrance bay, tan shaft and staggered shoulders. Lower left entrance photo shows a recessed stone arch with glazed revolving door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/915_Broadway_top.jpg",
+      "use": "Wikimedia Commons, 915 Broadway top, 2011. Street view looking up at paired round heads within broader pale arches, horizontal sash bars, stepped parapets and pointed caps on faceted corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 columns 308775–308777 rows 394139–394142. Pale main deck with street setbacks, rectangular west and southeast equipment, rear tank beside central housing and lower adjoining roof south. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/919-broadway/",
+      "use": "PincusCo, October 2026 office refinancing confirms continuing use of 915 Broadway under the 919 alias."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016226, DOITT 459546, BBL 1008490070",
+      "use": "Photogrammetric perimeter, centroid, west parcel line and nominal roof height. South contact checked at tile 0_0 command 16 (BIN 1016225, DOITT 554300, BBL 1008490068).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016226, DOITT 459546, BBL 1008490070",
+      "use": "1926 office building, lot identity and 20 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016226, DOITT 459546, BBL 1008490070",
+      "use": "Nine CityGML roof faces, heights, setbacks and replacement anchor at new-york/3/0_0 command 13. Command 98 (BIN 1016227, DOITT 772464, BBL 1008497505) checked only for isolated preview context.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
