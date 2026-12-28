@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/24-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "1909 D4 co-op with one park entrance and 12 stories. NYC footprint gives 15.60 m frontage, 28.21 m maximum depth and 150.04 ft (45.73 m) roof. PLUTO's nominal 87 ft depth omits some of the stepped extent. Used the matching CityGML survey as encoded in full-detail tile 1_-1 for placement along both party walls, about 0.9 m offset from the current footprint. Park end west corner is local zero, frontage rotated -28.721 degrees, surveyed plan 15.61 by 28.23 m, roof steps 45.8, 44.2, 47.7 and 44.6 m front to back. Only command 85 at local (7.064,-10.81) in the 3 m square mask. Estimated story divisions, balcony curvature, brick and stone colors, portico projection, casework, side and rear openings, parapets, roof boxes and single rear tank (estimated apex 50.88 m both levels). Two-story stone facing follows the early photo and block association. Photographs used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017932, DOITT 604926, BBL 1008750056",
+      "use": "Check photogrammetric plan, rotation, roof height and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017932, DOITT 604926, BBL 1008750056",
+      "use": "Lot identity, class, floors, year and single-building count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017932, DOITT 604926, BBL 1008750056",
+      "use": "Tile 3/1_-1 command 85, four CityGML roof planes, registered outline and replacement anchor. Check adjoining walls against commands 79 and 86.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13607/24-Gramercy-Park-S-New-York-NY-10003/",
+      "use": "PropertyShark alternate addresses 134-136 E 20th Street and 24-25 Gramercy Park S."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/24-gramercy-park-new_york",
+      "use": "StreetEasy current cooperative listing under 24 Gramercy Park, also 24 Gramercy Park South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/24-gramercy-park-south/",
+      "use": "Gramercy Park Block Association history of the two prior addresses, two-story limestone base and single Doric portico."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/24-gramercy-park-south/entrance.webp",
+      "use": "Beyond My Ken, 2011, via Gramercy Park Block Association. Two pairs of smooth columns, pale lintel, iron railing, shallow steps and fanlight above door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/24-gramercy-park-south/underhill-exterior-c1910-restored.webp",
+      "use": "Underhill, circa 1910 via Gramercy Park Block Association. Three unequal bays, broad divided outer windows, blocked center at six, balcony sequence and exposed upper flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/b1/b1a74738fd03d6cbc27e1012b12bff9260423865/24-gramercy-park-south-00.jpg",
+      "use": "CityRealty exterior photograph, year unspecified, viewed 2026. Warm brick with flared pale heads, curved black rails including stacked center balconies and green bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308787-308790 rows 394149-394151. Wide dark street roof with light rectangular covers, narrower stepped stem, long central cover and round tank near western rear return between lower roofs."
+    }
+  ]
+}
