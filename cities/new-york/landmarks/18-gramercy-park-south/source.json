@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/18-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "1927 Parkside Hotel, later Parkside Evangeline, now 18 Gramercy Park South condominium. Projected NYC ring 397.6 square metres, 11.93 by 39.26 m overall, rotated -29.297 degrees, two 4.785 m deep courts and southwest tail. PLUTO gives nominal 40 by 134 ft. Ring dimensions retained to millimetre rounding, registered +0.56, -0.744 m in building axes from footprint center (-73.9864677, 40.73748971) to CityGML perimeter to meet west party wall. Mask centered on original tile anchor only. Roof planes 51.1/51.3/51.5/52.1/54.5/55/60.8 m, highest equipment at survey maximum in both levels versus footprint roof 195.94 ft (59.72 m). PLUTO lists 19 floors, CityRealty describes 18. Interpreted as 16 visible street tiers with recessed accommodation and service levels. Estimated floor spacing, court screens, openings and trim, portico depth, rooftop plant and parapets. West party wall assumed blind, rear openings estimated from reported southern exposure. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017936, DOITT 307362, BBL 1008757503 (base BBL 1008750065)",
+      "use": "Plan, orientation, anchor, roof height comparison and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008757503",
+      "use": "Lot identity, age, residential class, dimensions and floor count check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 307362, BIN 1017936, BBL 1008757503, tile 3/1_-1 command 70",
+      "use": "Roof heights and setback divisions, registration with party wall in adjacent tile 3/0_-1 commands 241 and 239",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/18-gramercy-park-south/49094",
+      "terms": "reference-only",
+      "use": "CityRealty condominium identity and conversion, alternate addresses 124 East 20th Street and 85 Irving Place, stories and units."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/18-gramercy-park-south/",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association history of Parkside Hotel and Parkside Evangeline and modern condominium, southern and western daylight above nearby clubs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-07-07-26.pdf#page=6",
+      "terms": "reference-only",
+      "use": "NYC City Record July 2026, condominium frontage on south side of park west of Irving Place and west side of Irving."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/17/17a0cf2712963710f67198be611fb4373d58403d/18-gramercy-park-south-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty park photograph, year unspecified. Four park bays, warm brick, pale framing around outer pairs of upper windows, single attic row above band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/0/0e/0e243c4877036cf6d36039b410766972eb4414c4/18-gramercy-park-south-01.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty axial garden photograph, year unspecified. Narrow front with darker recessed crown above cornice, long stepped east face."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/18-gramercy-park-south/irving-place-entrance-ramsa.jpg",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association, RAMSA entrance photograph, capture year unknown. Four pale columns, dark canopy and rooftop railing, low court infill, tall sash flanking two narrow lights on Irving Place."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394148\u2013394150 columns 308785\u2013308788. West of Irving at park corner, two slots along east, light outer terraces and raised spine with light fan bank and grey equipment, small rear projection and adjoining lower roofs west."
+    }
+  ]
+}
