@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/23-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1847 single-family rowhouse on the East 20th Street side of Gramercy Park. PLUTO 27 by 56 ft main building, five levels interpreted as basement plus four. Projected NYC footprint about 164 m², 8.18 by 16.48 m main body, hooked west rear extension to 24.22 m total depth, street axis -28.57 degrees. Used the corresponding CityGML tile outline for the same plan, shifted about +0.55 and -0.74 m in street axes relative to the footprint file, preserving the jogs and matching party lines at 22 and 24 to centimetre rounding. Their custom silhouettes and survey walls agree here. No cuts. Two metre square mask around command 86 anchor (-0.01,0.03), clear of 67 and 85 at (-7.78,-1.64) and (12.05,-1.09). Chose resolved survey levels 15.4 m garden wing, 19.9 m main and 22.1 m west bulkhead over single roof attribute 60.15 ft (18.33 m). Both detail levels peak at 22.1 m. Estimated story spacing, stoop, molding profiles, colors, ironwork, unseen garden glazing, terrace, flue, condensers, planters and possible roof light. Aerial shadow limits detail. Original MIT geometry. NYC inputs remain NYC Open Data.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017933, DOITT 519269, BBL 1008750058",
+      "use": "Photogrammetric footprint, centroid, orientation, rear jogs, roof height and vintage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750058, BIN 1017933, DOITT 519269",
+      "use": "Lot address, class, story and building counts, age and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 519269, BIN 1017933, BBL 1008750058 (3/1_-1/86). Party edges checked against DOITT 651136 BIN 1017934 BBL 1008757502 and DOITT 604926 BIN 1017932 BBL 1008750056",
+      "use": "Matched CityGML roof polygons and heights in full detail tile, shared wall registration and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/23-gramercy-park-south/",
+      "use": "Gramercy Park Block Association, undated. Johnson house history, present single-family use and Greek Revival character. Disregarded conflicting lot 60 in favor of city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/23-gramercy-park-south/facade.webp",
+      "use": "Gramercy Park Block Association, year unknown. Street photograph shows number 23, three bays, red brick, white cornice, short attic sash and western stoop between darker trim and tall neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/23-gramercy-park-south/door.webp",
+      "use": "Gramercy Park Block Association, year unknown. Oblique entrance photograph shows parlor triplet, stone basement, thin iron rails, white pilasters, divided transom and triangular pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/05_18_10.pdf#page=4",
+      "use": "NYC LPC, 2010 item 20 confirms 23 Gramercy Park South on block 875 lot 58, rear addition and flue application."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dkemhji6i1k0x.cloudfront.net/000_clients/219691/page/showtime-showhouse-6c5ef7.pdf#page=5",
+      "use": "Metropolitan Home Showtime House, 2008. Temporary showhouse identity at the same address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394149–394151 columns 308787–308789. Narrow shaded roof between bright roof with broad glazed strip to west and much larger dark apartment roof with tank to east. Lighter rear projections, separate garden space. Qualitative only."
+    }
+  ]
+}
