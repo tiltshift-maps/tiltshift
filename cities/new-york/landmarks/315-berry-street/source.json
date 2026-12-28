@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/315-berry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "315 Berry Street, Brooklyn. One 1929 factory converted to 49 loft residences, seven floors. NYC footprint projected about -73.96397983, 40.71276822 and rotated -25.592 degrees, 35.47 m along Berry, 23.75 m on South Third and 31.14 m across the south. Retained east court and returns, omitting collinear points. Roof 83.647 ft (25.50 m), interpreted 26.5 m survey plane as coping, 30 m L-shaped southwest and 28.9 m northeast stair heads. Tile command 317 has anchor (-0.02,0.03) locally and faces displaced approximately +0.51,-0.77 m in building axes. Registered both raised ends to footprint, replacing only that anchor with a 3 m square. No shared wall, adjacent model or cuts. Original interpretation of industrial frame, dark sash, split spandrels and basement grilles. Floors spaced at an estimated 3.51 m. Current finishes, sash subdivision, door positions and equipment uncertain after conversion. South and court bays extrapolated where obscured. Central roof shadow read as exposed tank support with low housing, estimated peak 30.75 m, no assumption the historic tank survives. Small vents simplified. Both scales retain stair heads, steel frame and room choices.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3063245, DOITT 103977, BBL 3024300002",
+      "use": "Photogrammetric outline, orientation, center and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3063245, DOITT 103977, BBL 3024300002",
+      "use": "CityGML roof tiers and alignment, isolated building anchor in NYC tile 3/4_-6 command 317.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3063245, DOITT 103977, BBL 3024300002",
+      "use": "Brooklyn block 2430 lot 2, address, one building, construction year, units and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/315-berry-street/72231",
+      "use": "CityRealty 2026 listing text only. Current rental identity, former factory, alternate frontage addresses 313–323 Berry (odd) and 96–104 South 3 Street (even)."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/combined_public_hearing_and_board_meeting_notice_2_9_2021.pdf",
+      "use": "Brooklyn Community Board 1, 2021. Confirms block 2430 lot 2 at the Berry and South 3rd corner. Proposed roof work is not evidence of completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02430_0002.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940, Brooklyn 2430 lot 0002. Corner view. Three wide factory lights on South Third and four on Berry, slender stair strip at the far end of each, pivot sashes, basement openings, stepped crown and historic tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/420-jpg/nynyma_rec0040_3_02430_0043.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940, Brooklyn 2430 lot 0043. Looking past the South Fourth row, the solid end of the tall Berry stair rises above the adjoining roofline, followed by broad industrial sash along the south wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02430/0001.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, mid-1980s, adjoining Berry lot 1 looking into the gap. Pale solid corner on left then broad dark windows on the exposed south face."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394243–394245 columns 308850–308853. Pale flat roof flanks a green recess to the east beside the court. Dark raised ends at southwest and northeast, open angular shadow by central square housing and small equipment near southeast return. Open strip to south. Visual observations only."
+    }
+  ]
+}
