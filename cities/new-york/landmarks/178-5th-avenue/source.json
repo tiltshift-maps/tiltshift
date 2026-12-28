@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/178-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "178–180 Fifth Avenue, two joined Italianate houses on the west side between W 22nd and W 23rd. One BIN and lot, four principal stories and attic. Used the 1862 city date corroborated by LPC over the conflicting rental listing. Photogrammetric plan about 11.45 by 29.38 m in map metres, long sides at -29 degrees. PLUTO lot frontage is inconsistent with this outline. Retained the rectangular plan in its CityGML registration, about 0.75 m downtown and 0.54 m toward Fifth from the footprint center. Tile 3/0_0 command 172 spans local x -6.48 to 4.97, y -15.25 to 14.16. Matched the south wall to 170 and allowed about 1–2 cm inside the compiled north party wall of 182 (x 4.95–4.97), explaining the apparent 22.5 square metre overlap before registration. No clipping. Only anchor 204.5625,265.5 within the 3 m square replacement, neighbors at 198.1875,255.1875 and 208.9375,274.625. Roof 21.94 m from footprint height compared with 22.2 m tile surface, rear 4 m drops to 6.5 m in CityGML. Estimated pediment apex around 23.4 m, projecting southern front, cornices, bay depths, story divisions, sash sizes, simplified ornament, colors, rear openings, parapets, skylights, vents and equipment. Roof features interpreted visually, functions uncertain. Generic unlettered shopfronts reflect two retail openings without assuming old tenants remain. Night occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015563, DOITT 157961, BBL 1008240039, object 1045277",
+      "use": "OTI photogrammetric outline, orientation, centroid, 71.97 ft roof and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008240039, Manhattan block 824 lot 39",
+      "use": "DCP lot address, one building, 1862 date, C7 and 4.5 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 157961, BIN 1015563, BBL 1008240039, tile 3/0_0 command 172, adjoining commands 170 and 173",
+      "use": "OTI CityGML roof and party wall registration, rear step, check adjacent faces against compiled 182.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=306",
+      "use": "NYC LPC Ladies’ Mile report pp. 306–307, joined fronts at 178 and 180, historic Fifth Avenue Building designation, recessed simpler north house and contrasting hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:178-180_Fifth_Avenue.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photo. Brownstone, four tall sashes per principal upper tier, southern third-floor pediments, bracketed hoods, short attic, dentils and paired transomed bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fifth_Avenue_Brownstone_(3631425841).jpg",
+      "use": "edenpictures via Wikimedia Commons, 2008 street photograph. Oblique view confirms projecting faceted wooden bays, high triangular southern crown, lower straight northern cornice and adjacency to pale arcaded 182."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/178-fifth-avenue/53296",
+      "use": "April 2026 rental listing confirms continued residential identity under 178 Fifth Avenue. Listing year differs from LPC and city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sprcdn-assets.sprinklr.com/2299/dd3d43f4-db48-4de7-9951-3204c0b5f136-523259641.pdf#page=5",
+      "use": "CBRE Manhattan retail Q1 2023 confirms separate retail addresses 178 and 180 and changes since street photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308774–308777 rows 394133–394136, north up. Pair of light narrow roof runs across Fifth from Flatiron, long dark rectangle on southern half, smaller openings toward avenue, irregular central stacks and cluttered low rear between larger southern roof and narrow 182. Qualitative only."
+    }
+  ]
+}
