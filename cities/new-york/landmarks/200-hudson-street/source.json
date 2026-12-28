@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/200-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "200 Hudson Street, 1927 O6 office loft. The five NYC footprint vertices enclose about 2379 m² with 68.91 m on Hudson, 65.56 m on Canal and 41.95 m on Vestry. CityGML in the tile is about 0.13 m east and 0.91 m south at corresponding corners. Both levels use the footprint, returning the upper chamfer ends to those street lines and shifting rooftop polygons back. The 15.22 and 18.74 m eastern runs meet planned 12 Vestry on both footprint segments. Generated 57 retreats roughly 0.23 and 0.72 m from these lines until replaced. No intrusion to cut. A 5 m square selects only anchor 52 at (0,-0.02), well clear of 57 at (32.25,-19.09). Survey faces give 5.6 m corner, 47.4 m deck and 50.4/52.2 m plant roofs. Footprint roof field 163.79 ft (49.92 m) is a cross-check. Estimated pier tips 49.24 m, tank crown 58.63 m. Twelve floors with estimated 9.37 m two-storey base and 3.74 m upper rhythm. Bay counts including obscured ends, entrances, blind party walls, finishes, roof ducts, fan housings, southwest low roof and tanks are interpretations. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002854, DOITT 807269, BBL 1002210030 and adjoining BIN 1002855, DOITT 838161, BBL 1002210035",
+      "use": "Photogrammetric footprint, common boundary, roof attribute, site and orientation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002210030, BIN 1002854, DOITT 807269",
+      "use": "Office use, address, 1927 construction and twelve floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 807269, BIN 1002854, BBL 1002210030 and adjoining DOITT 838161, BIN 1002855, BBL 1002210035",
+      "use": "Registered roof faces, chamfer and penthouse profiles, anchor and adjacent wall check in level 3 tile -3_-4 commands 52 and 57.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonsquareproperties.com/properties/200-hudson/",
+      "use": "Hudson Square Properties, accessed 2026. Active building name and office use at the northern edge of Tribeca."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/200-hudson-street-manhattan",
+      "use": "LeaseMark 2026 address directory summary. 182–200 Hudson and 18–26 Vestry refer to the same lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/200hudson-1.jpg",
+      "use": "Hudson Square Properties, September 2024 upload, capture unknown. Canal and Hudson street view shows the two-bay cut corner, stepped brown brick fins with dark caps, narrow end windows, pale spandrels and fenced low point."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2024/01/1-00221-0030.Q7nc8tXM.jpg",
+      "use": "Commercial Observer, January 2024 upload, capture unknown. Hudson and Vestry street photograph shows gridded three-tier glazing, buff double base, pale ledge, portal and loading doors along Vestry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/200hudson-carousel-4.jpg",
+      "use": "Hudson Square Properties, 2024 upload, capture unknown. Elevated view along Vestry supports narrow vertical brick ribs and varied sash infill."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308722–308727 rows 394203–394207. Pale clipped wedge, bent duct across north, unequal round tank tops, paired fans southeast, dark southwest rectangle and flush join to lighter Vestry neighbor."
+    }
+  ]
+}
