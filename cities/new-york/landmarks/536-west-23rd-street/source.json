@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/536-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "U-Haul of Chelsea, 536 West 23rd Street, formerly Excelsior Automotive Service. One 1934 garage. The NYC ring projects to 45.74 by 28.865 m at -28.96 degrees, about 1320 m². Use that ring over the nominal PLUTO 150 by 98.75 ft or the inconsistent footprint area attribute. Three actual floors per PLUTO and photos despite six generated levels. Tile -3_2 command 11 has anchor (0.003,-0.034) in frontage coordinates, isolated by 4 m square mask. No cuts. Its 15.3 m deck extends from -22.33 to 23.40 across and -15.18 to 13.71 in depth. Undo about +0.53,-0.74 m registration shift on both levels including the 9.15 by 9.52 m front lift block. Use 64.08 ft (19.53 m) maximum versus rounded tile 19.6 m. Straighten millimetre differences to east x=22.865 along the batch 524 wall (22.865 to 22.862 from y=-12.96 forward), keep the full rear corner and street y=14.4325. Generated 524 starts at 23.40, west command 4 ends at -23.31, rear commands in -3_1 lie behind -15.15. Leave those survey gaps untouched. No planned adjoining lots. White membrane, stepped buff crown, ochre face, dark filled bays, painted piers, unlettered fascia and projecting boxes interpreted from photographs. Bay allocation combines historic rhythm with current partial views. Infill distribution, door widths, material shades, floor divisions, parapet steps, relative lift heights and split, vents, roof seams and unseen rear openings estimated. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012337, DOITT 280349, BBL 1006940058",
+      "use": "Photogrammetric perimeter, placement, orientation, 1934 construction and 64.08 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940058, BIN 1012337, DOITT 280349",
+      "use": "Lot 58 block 694, address, class E7, three stories, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 280349, BIN 1012337, BBL 1006940058, level 3 tile -3_2 command 11",
+      "use": "Roof elevations, headhouse size and position, registration and replacement anchor checked against adjoining tile commands.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Manhattan-NY-10011/803062/",
+      "use": "U-Haul, 2026 listing for operating Chelsea location 803062 at 536 W 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3-media0.fl.yelpcdn.com/bphoto/bHdSTT1mms7nuOLMxkrUmA/o.jpg",
+      "use": "Yelp contributor street photograph, year unknown. 536 on light fascia, dark return doors, white piers, yellow guards, glazed shop and projecting sign at west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/xkpgpau94uef/2mCQ0sj5J91udFin4kgRe5/185d2bcb68ab2036185cb39df80bbf85/Manhattan_Mini_Storage_on_W_23rd_St_NYC.jpg?w=1200",
+      "use": "Manhattan Mini Storage, 524 W 23rd location photo, year unknown. East end touching storage neighbor, narrow multi-light casements, dark infill, ochre brick and pale raised end step."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://londonterracetowers.com/wp-content/uploads/2025/12/London_Terrace_News-Feb-1939.pdf#page=2",
+      "use": "London Terrace News, February 1939 p.2, Excelsior garage advertisement street photo. Same address, two rows of upper apertures, paired center doors and raised middle and ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anniklafarge.com/_Media/uhaul-23rd_5-28-15_dsc01546_med_hr.jpeg",
+      "use": "Annik LaFarge, 2015 street view on foot. Oblique glimpse of projecting case and fascia beside western neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394106–394109 columns 308728–308731. Broad light roof between taller buildings, pale west and dark east covers at street center, small equipment behind and sparse rear pipes. Qualitative only."
+    }
+  ]
+}
