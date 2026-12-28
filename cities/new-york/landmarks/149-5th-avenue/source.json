@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/149-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Bradish Johnson Building, 149–151 Fifth Avenue / 921–925 Broadway at East 21st Street. One 1918 office building, 16 floors. NYC BUILDING ring in city metres, 894.23 m², centered on its centroid, East 21st edge 59.153 m at -28.87°, Fifth 17.913 m and Broadway 19.24 m. Retain the 4.48 m rear step. PLUTO nominal 62 by 190 ft is a cross-check. Use BUILDING 202.12 ft (61.61 m) for cornice spring and CityGML 63.4 m for the parapet, with stepped enclosures at 65.9, 67.4, 67.5 and 69.7 m. Reconcile the displaced CityGML plan by shifting it about -0.56,+0.75 m locally and simplifying against BUILDING. Model the two square roof features as gridded lights and simplify plant. Estimated floor spacing, nine long-side divisions, glazing, ornament, shops, entry locations and sparse rear openings. Central 6 m square selects only tile anchor (220.8125,146.4375). Party walls follow the city ring, including centimetre-scale tile rounding by the five-storey Broadway neighbor. Adjacent Scribner Building stays independent.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016239, DOITT 60754, BBL 1008500001",
+      "use": "Photogrammetric ring, position and rotation, replacement anchor, height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500001",
+      "use": "Address, lot extent cross-check, office class, floor count and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 60754, BIN 1016239, BBL 1008500001, new-york/3/0_0/174",
+      "use": "Five roof planes, including mechanical levels and rear steps, registered to the footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:Bradish_Johnson_Building_(149_Fifth_Avenue)",
+      "use": "Wikimedia Commons, building name, Fifth and Broadway ranges, East 21st Street and height in floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/01/euclidean-capital-lease-149-fifth-avenue/",
+      "use": "Commercial Observer, 2025 office lease confirms continuing use under 149 Fifth Avenue. PropertyShark street photo published 2025, capture date unknown, shows three crown groups on Fifth and light stone shields."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/921_Broadway_(53133769687).jpg",
+      "use": "Wikimedia Commons, 921 Broadway, August 2023. Acute rounded corner, three shop openings with dark awnings, six punched sash axes, grouped central 21st Street windows between tall piers, projecting canopy and gold ornament below the crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Flatiron_District_February_2023_014.jpg",
+      "use": "Wikimedia Commons, Flatiron District February 2023 014. Fifth beside a lower pedimented neighbor, buff brick above stone piers, dark vent, divided sashes and three tiers of grouped crown windows. Dark plain party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/921_Broadway_(4076314175).jpg",
+      "use": "Wikimedia Commons, 921 Broadway, camera date 2008, unconfirmed. Tall ribbed crown pilasters, horizontal window rails and deep cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/images/149-fifth-1.jpg",
+      "use": "Prime Manhattan Realty, undated interior listing photograph, divided window lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394137–394140 columns 308774–308778. Pale roof between Fifth and oblique Broadway, two offset central raised rectangles, square features on both wings, stepped plant at rear adjoining lower roofs. Tank across the intervening roofs belongs elsewhere. Visual observations only."
+    }
+  ]
+}
