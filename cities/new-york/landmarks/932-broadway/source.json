@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/932-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "936 Broadway, commercial condominium on the southeast corner of East 22nd Street. 932 Broadway is the PLUTO billing address (base BBL 1008500068, condo BBL 1008507502). The city records report 1900, not assumed to date the modern facade. All 18 footprint vertices in city metres about the centroid, area 939.17 m², straight Broadway run 29.05 m and 26.41 m on 22nd before the 1.38 m jog and 7.97 m wing. Five floors. Roof slab at the footprint height of 86 ft (26.21 m), street parapet to CityGML 26.7 m. Matched tile 3/0_0 command 205 has main corners about 0.14 m east and 0.90 m south of current footprint, so shift the five raised faces west and north by those amounts. Heights 29.5, 30.2, 30.7, 35.6 and 30.6 m. Small replacement square centered on command 205 (-0.03, 0.01), no cuts. Keep shared east edge with 10 East 22nd unchanged (0.013 m² outline sliver at map precision). Estimates include facade depths and spacing, four upper levels on a 4.71 m pitch, door and shop divisions, finishes, lights, secondary curved roof curb, roof fittings and unlettered billboard on steel frame (about 13.5 by 10.9 m, estimated maximum 42.9 m in both meshes, absent from survey tiers). Shadow limits detail on roof. No artwork or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016277, DOITT 814296, BBL 1008507502",
+      "use": "Survey polygon, centroid, 86 ft roof datum and party lines",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016277, DOITT 814296, BBL 1008507502",
+      "use": "Lot label, single RC building and five floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016277, DOITT 814296, BBL 1008507502",
+      "use": "CityGML roof tiers and registration from new-york/3/0_0 command 205",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noahre.com/hubfs/Flyers/C/Office%20Condos%2018%2C500%20SF%20-%20936%20Broadway%20%28Entire%202nd%20and%203rd%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate, 2025 flyer cover, capture year unspecified. 936 Broadway, rounded corner entrance, layered gray fascia, punched pairs giving way to widening dark mirror steps on East 22nd, service shutter and railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:936_Broadway_(4035292465).jpg",
+      "use": "Eden, Janine and Jim via Wikimedia Commons, 2008. Broadway has four long divided ribbons above the retail base, darker curved corner glazing, silver portal and a raised diagonal advertising panel. Earlier shops differ from 2025."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up aerial, level 20 rows 394137–394140 columns 308777–308780. Rounded northwest tip, pale street parapet, segmented light housing parallel to 22nd, diagonal panel toward Broadway, darker equipment and stepped adjoining roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://regwatch.nyc/address/936-broadway-manhattan-ny",
+      "use": "936 Broadway linked to BIN 1016277, 2026 elevator signoff supports continued occupancy of site."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-936-broadway/",
+      "use": "Text only, address aliases 932–938 Broadway and 8 East 22nd Street, commercial condominium and billboard."
+    }
+  ]
+}
