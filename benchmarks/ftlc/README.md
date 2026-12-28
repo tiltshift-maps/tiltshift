@@ -3,7 +3,14 @@
 This experiment builds the combined Tiltshift and MapLibre implementation into
 `.cache/ftlc-preview`. It leaves the normal build, SDK entry points and deployed
 map unchanged. Use a separate checkout of MapLibre and keep the existing SDK
-checkout on this branch. Do not distribute the preview files.
+checkout on the integrated SDK revision. The patches target main at bfe0fa1d5
+with model bundling. When reviewing PR 462 use GitHub's test merge ref
+`refs/pull/462/merge` in a separate worktree. The original PR base predates
+the SDK changes. Keep generated binaries out of Git.
+
+For the desktop **Worker + FTLC** comparison, continue through the
+[interaction build](interaction/README.md) and [worker guide](interaction/worker/README.md).
+The baseline commands below only build the earlier rendering trial.
 
 ## Build
 

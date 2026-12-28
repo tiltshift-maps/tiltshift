@@ -1292,13 +1292,14 @@ diff --git a/src/mesh.ts b/src/mesh.ts
 diff --git a/src/stream.ts b/src/stream.ts
 --- a/src/stream.ts
 +++ b/src/stream.ts
-@@ -1,3 +1,5 @@
+@@ -1,4 +1,6 @@
+ import {permitted,indexBlocks,verifyBlock,type Block,type BlockCity} from './tiles/blocks';
 +import {Transport} from './tiles/transport';
 +import {schedule,type Batch as ModelBatch} from './tiles/frame';
  import {usesSurveyInfill} from './survey-context';
  import {trailingCars} from './tiles/consist';
  import type {Camera} from './camera';
-@@ -116,6 +118,7 @@
+@@ -121,6 +123,7 @@
    private budget=112*1024*1024;
    // The stream of a preview and the one that follows share their downloads.
    private lent=false;
@@ -1306,7 +1307,7 @@ diff --git a/src/stream.ts b/src/stream.ts
    private twin?:Stream;
    private trailing?:AbortController;
    cache=new CompressedCache(3*1024*1024);
-@@ -159,6 +162,8 @@
+@@ -177,6 +180,8 @@
        throw Error('Invalid pavement index');
      const url=workerURL || URL.createObjectURL(new Blob([__WORKER__],{type:'text/javascript'}));
      this.worker=new Worker(url,{name:'Tiltshift mesh decoder'});
@@ -1315,7 +1316,7 @@ diff --git a/src/stream.ts b/src/stream.ts
      const fault=(key:string,message:string)=>{
        if(this.dead)return;
        this.workerFault=true;
-@@ -358,6 +363,15 @@
+@@ -419,6 +424,15 @@
          const load=async()=>{
            let refused=false;
            const get=async()=>{
@@ -1331,7 +1332,7 @@ diff --git a/src/stream.ts b/src/stream.ts
              const response=await fetch(req.job.url,{signal:own.signal});
              if(!response.ok){refused=true;throw Error('HTTP '+response.status);}
              url=response.url;
-@@ -482,7 +496,7 @@
+@@ -543,7 +557,7 @@
        this.busy.delete(key);
        if(this.wanted.has(key))this.queue.push(job);
      }
@@ -1340,7 +1341,7 @@ diff --git a/src/stream.ts b/src/stream.ts
      until.addEventListener('abort',()=>{
        if(this.paused!==until||this.dead)return;
        this.paused=undefined;
-@@ -523,6 +537,9 @@
+@@ -589,6 +603,9 @@
          }
        }
        const job=this.next(parallel);
@@ -1350,7 +1351,7 @@ diff --git a/src/stream.ts b/src/stream.ts
        const req:Pending={job,id:++this.id,sent:performance.now(),controller:new AbortController(),extra};
        this.busy.set(job.key,req);
        req.done=this.fetch(req);
-@@ -592,9 +609,9 @@
+@@ -658,9 +675,9 @@
        }
      }
    }
@@ -1362,30 +1363,35 @@ diff --git a/src/stream.ts b/src/stream.ts
      let paths=this.paths.get(m);
      if(!paths){
        const full='m/'+m.file,small=m.overview?'m/'+m.overview:'';
-@@ -605,9 +622,9 @@
+@@ -671,10 +688,10 @@
      // A resident model still participates in selection and eviction,
      // but has no request to rank against the waiting tiles.
      if(!this.needs(key))return pair;
 -    const distance=Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
 -    const priority=(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
--    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
-+    const distance=scores?0:Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
++    const distance=scores&&!this.dense?0:Math.hypot(x-c.target[0],y-c.target[1])/Math.max(m.radius,150,c.mpp*420);
 +    const priority=scores?scores[k+2]:(distance<1.8&&pp>35?-4:pp>33?.9:4.5)+distance*.24-Math.min(2,pp/220);
-+    this.queue.push({key,url:'',priority:key===this.preview?.focus?-98:priority+penalty,position:m.position,landmark:m.id,
+     const edge=this.dense&&this.blocks.has(key)&&file===m.overview&&priority>=0?Math.min(2,distance*.65):0;
+-    this.queue.push({key,url:this.landmark(file),priority:key===this.preview?.focus?-98:priority+penalty+edge,position:m.position,landmark:m.id,
++    this.queue.push({key,url:'',priority:key===this.preview?.focus?-98:priority+penalty+edge,position:m.position,landmark:m.id,
        roofHeight:!m.motion&&m.height>=45&&(m.group==='tower'||m.group==='building')?m.height:undefined,
        site:this.city.grounds&&{level:groundAt(this.city.relief,x,y)}});
      return pair;
-@@ -636,7 +653,8 @@
+@@ -703,10 +720,11 @@
      // Use the incoming view, never the renderer's previous light. Without
      // that angle, keep the original square just as for reflected views.
      const trim=small&&(c.sunAltitude??0)>=30;
--    this.models=shownModels(c,trim).map(m=>this.model(m,c,small));
+-    const visible=shownModels(c,trim);
 +    const current:ModelBatch={small};
-+    this.models=shownModels(c,trim,current).map((m,i)=>this.model(m,c,small,0,current.scores,i*3));
-     for(const {file,at,level} of grounds??[])this.add({key:'g/'+file,priority:-100,site:{at,level}});
-     this.overlays.clear();
-     for(const cell of this.cells)this.request(cell,c);
-@@ -648,7 +666,9 @@
++    const visible=shownModels(c,trim,current);
+     // Leave a close-up or a sparse opening on its original schedule.
+     this.dense=visible.length>=2*manyModels;
+-    this.models=visible.map(m=>this.model(m,c,small));
++    this.models=visible.map((m,i)=>this.model(m,c,small,0,current.scores,i*3));
+     // A dense overview pays for the decoder. Start it alongside the first
+     // streets, without holding any individual request for WebAssembly.
+     if(this.blocksAllowed&&this.dense&&this.reader&&!moving&&!this.transit&&!this.paused&&(this.city as BlockCity).packedBlocks?.length&&
+@@ -730,7 +748,9 @@
        // These blocks can't be evicted, so stop where the memory budget does.
        const edge=roomy&&!destination&&this.gpuBytes<this.budget;
        if(!grounds)for(const cell of visibleCells(next,budget))this.request(cell,next,true,edge);
@@ -1396,7 +1402,7 @@ diff --git a/src/stream.ts b/src/stream.ts
      }
      if(fast&&overview&&!roomy){
        // Across a fast zoom, favour broad coverage on the way out
-@@ -665,7 +685,7 @@
+@@ -747,7 +767,7 @@
      }
      // Opening streets (-100, -99) come before the featured model (-98).
      // It can load ahead of distant tiles and pavement markings.
@@ -1405,7 +1411,7 @@ diff --git a/src/stream.ts b/src/stream.ts
      let stalled=false;
      for (const [key,{controller,id,sent,extra}] of this.busy) {
        if(key==='overview'||this.wanted.has(key)||this.messages.has(id))continue;
-@@ -818,7 +838,7 @@
+@@ -913,7 +933,7 @@
    }
    private hangUp(){
      for(const {controller} of [...this.ahead.values(),...this.busy.values()])controller?.abort();
@@ -1414,7 +1420,7 @@ diff --git a/src/stream.ts b/src/stream.ts
    }
    destroy(){
      this.dead=true;this.trailing?.abort();this.trailing=undefined;
-@@ -830,7 +850,7 @@
+@@ -925,7 +945,7 @@
      else {
        void Promise.allSettled([...this.busy.values(),...this.ahead.values()].map(r=>r.done)).then(()=>{
          if(twin.twin===this)twin.twin=undefined;
@@ -1834,16 +1840,18 @@ diff --git a/src/worker.ts b/src/worker.ts
        send(id,mesh);
        return;
      }
-@@ -93,7 +94,7 @@
+@@ -92,9 +93,8 @@
+     if(!mesh){
        mesh=overview?decodeOverview(raw):position?decodeModel(raw,position,terrain):decodeTile(raw,masks,terrain,replaced);
        narrow(mesh);
+-      if(position&&!overview)shareCorners(mesh);
      }
--    if(position&&!overview){shareCorners(mesh);if(job.roofHeight)findRoofs(mesh,job.roofHeight);}
+-    if(position&&!overview&&job.roofHeight)findRoofs(mesh,job.roofHeight);
 +    if(position&&!overview){prepareModel(mesh,job.roofHeight);}
      send(id,mesh);
    } catch (error) {
      if(error===outside){
-@@ -103,7 +104,7 @@
+@@ -104,7 +104,7 @@
    }
  }
  function send(id:number,mesh:Geometry) {

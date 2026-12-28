@@ -13,7 +13,7 @@ await build({...common, banner, stdin:entry('instant.mjs'), outdir:'site/instant
 await build({...common, banner, stdin:entry('gpu.mjs'), outfile:'site/webgpu.js', format:'esm', external:['maplibre-gl']});
 mkdirSync('site/maplibre-webgpu',{recursive:true});
 const bytes = {};
-for (const name of ['frame-opt','passes','upload','culling','encoder','draw','life','mesh','tiles','labels','city']) {
+for (const name of ['frame-opt','passes','upload','culling','encoder','draw','life','mesh','tiles','labels','city',...(process.env.FTLC_PAINT==='1'?['painting']:[])]) {
   bytes[name] = readFileSync('native/'+name+'.wasm').toString('base64');
 }
 writeFileSync('site/trial.js', '(()=>{const bytes='+JSON.stringify(bytes)+';\n'+readFileSync('bootstrap.js','utf8')+'\n})();');

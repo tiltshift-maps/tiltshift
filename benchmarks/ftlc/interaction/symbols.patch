@@ -1,0 +1,60 @@
+--- a/src/render/painter.ts
++++ b/src/render/painter.ts
+@@ -277,6 +277,12 @@
+         const coordsDescending: {[_: string]: OverscaledTileID[]} = {};
+         const coordsDescendingSymbol: {[_: string]: OverscaledTileID[]} = {};
+
++        const symbolSources = new Set<string>();
++        for (const layerId of layerIds) {
++            const layer = style._layers[layerId];
++            if (layer.type === 'symbol') symbolSources.add(layer.source);
++        }
++
+         for (const id in tileManagers) {
+             const tileManager = tileManagers[id];
+             if (tileManager.used) {
+@@ -285,7 +291,7 @@
+
+             coordsAscending[id] = tileManager.getVisibleCoordinates(false);
+             coordsDescending[id] = coordsAscending[id].slice().reverse();
+-            coordsDescendingSymbol[id] = tileManager.getVisibleCoordinates(true).reverse();
++            if (symbolSources.has(id)) coordsDescendingSymbol[id] = tileManager.getVisibleCoordinates(true).reverse();
+         }
+
+         frameRenderContext.opaquePassCutoff = Infinity;
+--- a/src/render/painter.test.ts
++++ b/src/render/painter.test.ts
+@@ -1,4 +1,6 @@
+ import {describe, beforeEach, test, expect, vi, afterEach} from 'vitest';
++import {TileManager} from '../tile/tile_manager.ts';
++import {SymbolStyleLayer} from '../style/style_layer/symbol_style_layer.ts';
+ import {Painter} from './painter.ts';
+ import {FrameRenderContext} from './frame_render_context.ts';
+ import {GlobeProjection} from '../geo/projection/globe_projection.ts';
+@@ -39,6 +41,26 @@
+         expect(() => painter.render(style, projectedCamera, worldCoordinateHelper, renderOptions)).not.toThrow();
+     });
+
++    test('collects fading tiles once per symbol source and drops the request when labels are removed', () => {
++        const manager = new TileManager('streets', {type: 'vector', tiles: []}, style.dispatcher);
++        style.tileManagers.streets = manager;
++        const coordinates = vi.spyOn(manager, 'getVisibleCoordinates').mockReturnValue([]);
++        vi.spyOn(painter, 'renderLayer').mockImplementation(() => {});
++        for (const id of ['road', 'place']) {
++            style._layers[id] = new SymbolStyleLayer({id, type: 'symbol', source: 'streets', 'source-layer': id}, {});
++            style._order.push(id);
++        }
++
++        painter.render(style, projectedCamera, worldCoordinateHelper, renderOptions);
++        expect(coordinates.mock.calls).toEqual([[false], [true]]);
++
++        coordinates.mockClear();
++        style._order = [];
++        style._layers = {};
++        painter.render(style, projectedCamera, worldCoordinateHelper, renderOptions);
++        expect(coordinates.mock.calls).toEqual([[false]]);
++    });
++
+     test('calls terrainDepth', () => {
+         const terrainDepth = vi.spyOn(painter.drawFunctions, 'terrainDepth').mockImplementation(() => {});
+         map.terrain = {tileManager: {anyTilesAfterTime: () => false}};

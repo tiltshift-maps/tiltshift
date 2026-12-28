@@ -1,0 +1,116 @@
+--- a/src/layer.ts
++++ b/src/layer.ts
+@@ -56,6 +56,11 @@
+ }
+ type GL=WebGL2RenderingContext;
+ type Loaded=Awaited<ReturnType<typeof loadRegion>>;
++
++function uploadSchedule(map:Host){
++  const queue=(map as Host & {_vectorUploads?:Parameters<Stream['draw']>[1]})._vectorUploads;
++  return typeof queue?.allowUpload==='function'&&typeof queue.chargeUpload==='function'?queue:undefined;
++}
+
+ // A standalone lot has one rigid model. MapLibre measures elevation from
+ // sea level, while the lot's geometry starts at its surveyed anchor.
+@@ -826,7 +831,7 @@
+     const c=camera(map,city,this.getView(),this.datum(city,members[0]));
+     c.sunAltitude=this.options.sun?.[1]??51;
+     stream.update(c,moving);
+-    stream.draw();
++    stream.draw(undefined,uploadSchedule(map));
+     if(stream.pending||stream.groundOnly)return;
+     this.stream!.destroy();
+     this.stream=stream;this.next=undefined;
+@@ -898,7 +903,7 @@
+       s.update(this.camera,moving,this.destination?camera(map,s.city,this.destination,datum):undefined);
+     }
+     const c=this.camera;
+-    const batches=this.visible=s.draw(this.streets.capture);
++    const batches=this.visible=s.draw(this.streets.capture,uploadSchedule(map));
+     const walls=!s.groundOnly&&this.surveyWalls.draw(this.renderer!,s.city);
+     const scene=this.elevated.size||walls?batches.slice():batches;
+     if(walls)scene.push(walls);
+--- a/src/stream.ts
++++ b/src/stream.ts
+@@ -768,9 +768,12 @@
+   }
+   /** Optional, synchronous observation of new pavement geometry before the
+    * decoded mesh is released. The observer must not keep the mesh alive. */
+-  draw(onPavement?:(batch:Batch,mesh:Geometry)=>void):Batch[] {
++  draw(onPavement?:(batch:Batch,mesh:Geometry)=>void,
++    schedule?:{allowUpload(kind:0):boolean;chargeUpload(kind:0,ms:number):void}):Batch[] {
+     const start=performance.now();
+     while(this.uploads.length) {
++      if(schedule&&!schedule.allowUpload(0))break;
++      const began=schedule?performance.now():0;
+       const {job:{key,landmark,cell},mesh}=this.uploads.shift()!;
+       prepareTrees(mesh.instances,this.city.id,landmark,cell?.level);
+       const batch=this.renderer.upload(mesh);
+@@ -783,7 +786,9 @@
+       }
+       this.resident.set(key,{batch,frame:this.version});
+       this.gpuBytes+=batch.bytes;
+-      if(performance.now()-start>3) break;
++      const end=performance.now();
++      schedule?.chargeUpload(0,end-began);
++      if(end-start>3) break;
+     }
+     this.pump();
+     if(this.uploads.length)this.invalidate();
+--- a/src/labels.ts
++++ b/src/labels.ts
+@@ -543,7 +543,7 @@
+     };
+     // Give a new map render a chance to replace this fade before it
+     // paints the old pose. Once still, continue at display cadence.
+-    if(this.fade(c,used,night,opacity))this.animation=requestAnimationFrame(()=>{
++    if(this.fade(c,used,night,opacity,!moving))this.animation=requestAnimationFrame(()=>{
+       this.animation=requestAnimationFrame(advance);
+     });
+     // A finger can rest on the map without lifting. Finish the search then.
+@@ -554,7 +554,7 @@
+       this.animation=requestAnimationFrame(()=>{used=this.layout(c,batches);advance();});
+     },100);
+   }
+-  private fade(c:Camera,used:Placement[],night:number,opacity:number){
++  private fade(c:Camera,used:Placement[],night:number,opacity:number,cache=true){
+     const now=performance.now();
+     const step=this.reduce?.matches?1:clamp(this.last?now-this.last:16,4,34)/157;
+     this.last=now;
+@@ -633,7 +633,7 @@
+     let k=0;
+     // Compare the final ordered draw list, after projection, collision and fade.
+     // Only retain scalar values. Placement objects are mutated by the next tick.
+-    if(!changing&&!hidden.size&&state.length&&state[0]===sx&&state[1]===sy&&
++    if(cache&&!changing&&!hidden.size&&state.length&&state[0]===sx&&state[1]===sy&&
+       state[2]===tone&&state[3]===opacity&&state[4]===this.canvas.width&&state[5]===this.canvas.height){
+       k=6;
+       for(const p of next.values()){
+@@ -647,7 +647,7 @@
+       if(k===state.length){this.reuse.skipped++;return false;}
+     }
+     this.erase();
+-    const remember=!changing&&!hidden.size;
++    const remember=cache&&!changing&&!hidden.size;
+     if(remember)state.push(sx,sy,tone,opacity,this.canvas.width,this.canvas.height);
+     ctx.scale(sx,sy);
+     ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';
+diff --git a/src/world.ts b/src/world.ts
+index 4fbe71209..cc26b9eb8 100644
+--- a/src/world.ts
++++ b/src/world.ts
+@@ -987,8 +987,12 @@ export function bindWorld(map:Host,layer:TiltshiftLayer,source:WorldSource,label
+     // the foreground. Don't fill its intentional gaps with a second layout.
+     const region=layer.city&&layer.catalog?.cities.find(r=>r.id===layer.city);
+     const useCity=!!region&&coverageAt(region,...local(region,map.getCenter().toArray()))>=solidAt(map.getZoom(),region);
+-    if(owned!==canOwn())queue();
+-    if(!owned)fit(layer.regions);
++    // The first ready batches can arrive during this render. If sync will
++    // hide the stock buildings before the next paint, skip rebuilding their
++    // filters. Keep matching whenever the fallback stays visible.
++    const nextOwned=canOwn();
++    if(owned!==nextOwned)queue();
++    else if(!owned)fit(layer.regions);
+     if(localNames!==useCity){
+       localNames=useCity;
+       for(const id of cityNames)show(id,labels);

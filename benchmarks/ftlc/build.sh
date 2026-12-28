@@ -6,12 +6,24 @@ fork=$(cd "$MAPLIBRE_DIR" && pwd)
 test -s "$fork/dist/maplibre-gl.mjs"
 test -s "$fork/dist/maplibre-gl-worker.mjs"
 out=.cache/ftlc-preview
+if [ "${FTLC_INTERACTION:-0}" = 1 ]; then out=.cache/ftlc-interaction; fi
 mkdir -p .cache
 work=$(mktemp -d .cache/ftlc-build.XXXXXX)
 trap 'rm -rf "$work"' EXIT
 cp -R src tsconfig.json benchmarks/ftlc/native benchmarks/ftlc/bootstrap.js benchmarks/ftlc/*.mjs "$work/"
 git apply --directory="$work" benchmarks/ftlc/tiltshift.patch
+if [ "${FTLC_INTERACTION:-0}" = 1 ]; then
+  git apply --directory="$work" benchmarks/ftlc/interaction/sdk.patch
+  if [ "${FTLC_MATCHER:-0}" = 1 ]; then
+    sh benchmarks/ftlc/interaction/worker/matcher/build.sh
+    node benchmarks/ftlc/interaction/worker/matcher/instrument.mjs "$work/src/world.ts"
+  fi
+fi
 cp -R "$fork/native" "$work/fork"
+if [ "${FTLC_PAINT:-0}" = 1 ]; then
+  cp "$fork/.paint/painting.wasm" "$work/native/"
+  grep -q setPaintingModule "$fork/dist/maplibre-gl.mjs" || exit 1
+fi
 (
   cd "$work"
   ../../node_modules/.bin/tsc --noEmit

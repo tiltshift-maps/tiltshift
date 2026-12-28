@@ -1,0 +1,1039 @@
+diff --git a/.gitignore b/.gitignore
+index 74467c9c2..7c9099542 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -37,4 +37,5 @@ npm-debug.log
+ .idea
+ *.iml
+ /.vs/
+-.*.swp
+\ No newline at end of file
++.*.swp
++/.paint/
+diff --git a/native/basemap/build.sh b/native/basemap/build.sh
+index 9d14fd2c5..20bfcc468 100644
+--- a/native/basemap/build.sh
++++ b/native/basemap/build.sh
+@@ -2,6 +2,7 @@
+ set -eu
+ cd "$(dirname "$0")"
+ set -- -O3 -mexec-model=reactor
++if [ "${FTLC_PAINT:-0}" = 1 ]; then set -- "$@" -DFTLC_PAINT -Wl,--export=replay; fi
+ for name in compilePass records ranges uniforms output; do
+  set -- "$@" "-Wl,--export=$name"
+ done
+diff --git a/native/basemap/encoder.cpp b/native/basemap/encoder.cpp
+index 97b9660bc..8e7592716 100644
+--- a/native/basemap/encoder.cpp
++++ b/native/basemap/encoder.cpp
+@@ -74,3 +74,42 @@ extern "C" int compilePass(int count,int total){
+     }
+     return used;
+ }
++
++#ifdef FTLC_PAINT
++// Browser graphics handles never leave the host. Only the calls requiring
++// WebGPU cross this boundary, in pass order, with resolved scalar arguments.
++#define GPU(name) extern "C" __attribute__((import_module("gpu"),import_name(#name))) void name
++GPU(pipeline)(Word);
++GPU(uniformsAt)(Word,Word);
++GPU(texture)(Word);
++GPU(stencil)(Word);
++GPU(viewport)(double,double);
++GPU(vertex)(Word,Word);
++GPU(indices)(Word);
++GPU(indexed)(Word,Word,Word);
++#undef GPU
++
++extern "C" int replay(int count, int total){
++    if(count<0||count>capacity||total<0||total>segmentLimit)return -1;
++    int draws=0;
++    for(int i=0;i<count;i++){
++        const Row& r=rows[i];
++        if(r.slots>16||r.first>Word(total)||r.length>Word(total)-r.first)return -1;
++        const Word mask=r.changed;
++        if(mask&1)pipeline(r.pipeline);
++        if(mask&2)uniformsAt(r.projection,r.offset);
++        if(mask&4)texture(r.texture);
++        if(mask&8)stencil(r.stencil);
++        if(mask&16)viewport(r.low,r.high);
++        for(Word j=0;j<r.slots;j++)if(mask&(64u<<j))vertex(j,r.vertices[j]);
++        if(mask&32)indices(r.index);
++        for(Word j=r.first;j<r.first+r.length;j++){
++            const auto s=segments[j];
++            if(!s.count)continue;
++            indexed(s.count,s.first,s.base);
++            draws++;
++        }
++    }
++    return draws;
++}
++#endif
+diff --git a/native/painting/README.md b/native/painting/README.md
+new file mode 100644
+index 000000000..6a4da677f
+--- /dev/null
++++ b/native/painting/README.md
+@@ -0,0 +1,23 @@
++# FTLC painting trial
++
++Use the existing TypeScript install, FTLC 0.4.26 for wasm32-wasi and Binaryen 123.
++Set FTLC_WASM and WASM_OPT to the compiler and optimizer executables.
++
++```sh
++sh native/painting/build.sh
++FTLC_PAINT=1 sh native/basemap/build.sh
++node native/painting/verify.mjs
++FTLC_PAINT=1 npm run build-prod
++sh native/lifecycle/build.sh
++sh native/z12/build.sh
++node_modules/.bin/vitest run --config vitest.paint.ts --maxWorkers=4
++```
++
++Register the matching painting and basemap modules before creating a map. The normal build retains the original renderer. The FTLC variant can run without registration and falls back to the original functions if the generated binding revision differs. The two Wasm reactors are independent.
++
++- frame.hpp runs the pass loop. Each frame has independent local state. frame.inc is the adapter inserted at the entry to Painter.render.
++- layers.hpp and driver.cpp implement layer decisions, depth and state keys. layers.mjs maps native actions to the fork's style, tile and program APIs.
++- lower.mjs emits procedures.inc and bindings.json for the remaining structured control flow. It only targets the pinned source tree. The browser evaluates expressions and executes straight-line statements. Some leaf functions are entirely host work. This is a mixed implementation.
++- The basemap reactor compiles and replays WebGPU batches. Its gpu imports operate on the actual WebGPU handles. The web application retains shader compilation, uniform construction, resource objects and user callbacks.
++
++Run the SDK screenshot comparison on any change to the lowering rules or upstream draw code. In particular the generator snapshots loop limits, lifts local variables and assumes iteration values are not captured across iterations. Check generated bindings and add regression cases when changing these assumptions. The application must not mix main and worker bundles from different revisions.
+diff --git a/native/painting/build.sh b/native/painting/build.sh
+new file mode 100644
+index 000000000..a7ecf9deb
+--- /dev/null
++++ b/native/painting/build.sh
+@@ -0,0 +1,7 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")/../.."
++node native/painting/lower.mjs
++out=.paint
++"${FTLC_WASM:-ftlc-wasm32-wasi}" -O3 -mexec-model=reactor -I"$out" -Wl,--export=version -Wl,--export=drive -Wl,--export=aboveCutoff -Wl,--export=bottomDepth -Wl,--export=planeDepth -Wl,--export=pipelineKey -Wl,--export=paintStyle -Wl,--export=layerPass -Wl,--export=symbolPasses -Wl,--export=lineShader native/painting/driver.cpp -o "$out/driver.wasm"
++"${WASM_OPT:-wasm-opt}" -O3 --enable-tail-call --enable-multivalue --enable-bulk-memory --enable-sign-ext --enable-nontrapping-float-to-int --enable-mutable-globals "$out/driver.wasm" -o "$out/painting.wasm"
+diff --git a/native/painting/driver.cpp b/native/painting/driver.cpp
+new file mode 100644
+index 000000000..52b6b10bb
+--- /dev/null
++++ b/native/painting/driver.cpp
+@@ -0,0 +1,33 @@
++// The generated functions have native control flow. A binding reads the
++// current host objects, issues graphics operations or returns a scalar.
++extern "C" __attribute__((import_module("paint"),import_name("op")))
++double op(int binding, int index=0);
++enum Layer {Symbol=1,Circle,Heatmap,Line,Fill,Extrusion,Hillshade,Relief,Raster,Background,Custom};
++static void paintLayer(){
++    const int flags=int(op(0));
++    const int kind=flags&15;
++    if(!kind || (!(flags&16) && kind!=Background && kind!=Custom))return;
++    if(op(1))op(2,kind);
++}
++extern "C" int aboveCutoff(double layer,double cutoff){return layer<cutoff;}
++extern "C" double bottomDepth(double count,double planes,double epsilon){
++    return 1-((count+2)*planes*epsilon);
++}
++extern "C" double planeDepth(double layer,double sub,double planes,double epsilon){
++    return 1-(((1+layer)*planes+sub)*epsilon);
++}
++#include "layers.hpp"
++#include "frame.hpp"
++#include "procedures.inc"
++
++// Dynamic stencil reference and depth range are deliberately absent.
++extern "C" double pipelineKey(int mode, int blend, int r,int g,int b,int a,
++        int depth,int write,int test,int readMask,int writeMask,int fail,int depthFail,
++        int pass,int cull,int face,int winding){
++    double key=blend*16+r+2*g+4*b+8*a;
++    key=key*16+(depth-0x200)*2+write;
++    key=key*32+(test-0x200)*4+2*readMask+writeMask;
++    key=key*8+4*(fail==0x1e01)+2*(depthFail==0x1e01)+(pass==0x1e01);
++    key=key*8+4*cull+2*(face==0x404)+(winding==0x901);
++    return key*8+mode;
++}
+diff --git a/native/painting/frame.hpp b/native/painting/frame.hpp
+new file mode 100644
+index 000000000..ad9f3c728
+--- /dev/null
++++ b/native/painting/frame.hpp
+@@ -0,0 +1,65 @@
++// Synchronous frame state stays on the Wasm stack so custom layers may
++// render another map without overwriting the outer pass or fog position.
++enum FrameOp {
++    Lost, Begin, InspectLayer, SourceCount, PrepareSource, Cutoff,
++    Depth, PrepareTerrain, StartPlan, EndOffscreen, EndOpaque, EndTranslucent,
++    PlanIndex, InspectOffscreen, PaintOffscreen, Clear, Sky, MainDepth,
++    Opaque, Select, Clip, DrawAscending, Translucent, FogIndex, Drape,
++    Fog, GlobeDepth, DrawDescending, FinishLayers, Atmosphere, TileDebug,
++    Padding, ReleaseTerrain, End
++};
++enum FrameFlags {
++    Terrain=1, HasSky=2, Globe=4, HasDEM=8, Boundaries=16, ShowPadding=32, Moving=64
++};
++static void paintFrame(){
++    if(op(Lost))return;
++    const int count=int(op(Begin));
++    int cutoff=count;
++    for(int i=0;i<count;++i)op(InspectLayer,i);
++    for(int i=0,n=int(op(SourceCount));i<n;++i)op(PrepareSource,i);
++    for(int i=0;i<count;++i){
++        if(op(Cutoff,i)){cutoff=i;break;}
++    }
++    const int flags=int(op(Depth,cutoff));
++    if(flags&Terrain){op(PrepareTerrain);cutoff=0;}
++    const bool planned=op(StartPlan);
++    const int a=planned?int(op(EndOffscreen)):count;
++    const int b=planned?int(op(EndOpaque)):count;
++    const int c=planned?int(op(EndTranslucent)):count;
++    for(int i=planned?3:0;i<a;++i){
++        const int layer=planned?int(op(PlanIndex,i)):i;
++        const int bits=int(op(InspectOffscreen,layer));
++        if((bits&1) && (bits&2))op(PaintOffscreen);
++    }
++    op(Clear);
++    if(flags&HasSky)op(Sky);
++    op(MainDepth);
++    if(!(flags&Terrain)){
++        op(Opaque);
++        for(int i=planned?a:0;i<b;++i){
++            const int layer=planned?int(op(PlanIndex,i)):count-1-i;
++            if(!op(Select,layer))continue;
++            op(Clip);
++            op(DrawAscending);
++        }
++    }
++    op(Translucent);
++    int fog=int(op(FogIndex));
++    bool needsDepth=(flags&Globe)&&!(flags&HasDEM);
++    for(int i=planned?b:0;i<c;++i){
++        const int layer=planned?int(op(PlanIndex,i)):i;
++        if(!op(Select,layer))continue;
++        if((flags&Terrain)&&op(Drape))continue;
++        if(fog>=0&&layer>fog){op(Fog);fog=-1;}
++        if(needsDepth&&layer>=cutoff){op(GlobeDepth);needsDepth=false;}
++        op(Clip);
++        op(DrawDescending);
++    }
++    op(FinishLayers,count);
++    if(fog>=0)op(Fog);
++    if(flags&Globe)op(Atmosphere);
++    if(flags&Boundaries)op(TileDebug);
++    if(flags&ShowPadding)op(Padding);
++    if((flags&Terrain)&&!(flags&Moving))op(ReleaseTerrain);
++    op(End);
++}
+diff --git a/native/painting/frame.inc b/native/painting/frame.inc
+new file mode 100644
+index 000000000..7ec6d4fb7
+--- /dev/null
++++ b/native/painting/frame.inc
+@@ -0,0 +1,108 @@
++const ids = style._order, managers = style.tileManagers;
++const asc = {}, desc = {}, symbols = {}, sources = new Set();
++let ctx, keys, layer, plan, fogOpacity, manager, coords;
++__ftRun(__ID__, (operation, index) => {
++    switch (operation) {
++    case Lost: return +this.context.gl.isContextLost();
++    case Begin:
++        this.context.beginFrame(!!this.renderToTexture);
++        ctx = new FrameRenderContext({
++            projectedCamera, worldCoordinateHelper, terrain: style.map.terrain ?? null,
++            data, context: this.context, programCache: this.programCache,
++            currentPass: 'offscreen', projection: style.projection
++        });
++        this.lineAtlas = style.lineAtlas;
++        this.patternAtlas = style.patternAtlas;
++        updateFrameUniformBuffer(this.context.frameUniformBuffer, projectedCamera, data);
++        style.imageManager.beginFrame();
++        releaseProjectionUniformBuffers(this.context);
++        return ids.length;
++    case InspectLayer:
++        layer = style._layers[ids[index]];
++        if (layer.type === 'symbol') sources.add(layer.source);
++        break;
++    case SourceCount:
++        keys = Object.keys(managers);
++        return keys.length;
++    case PrepareSource: {
++        const key = keys[index];
++        const source = managers[key];
++        if (source.used) source.prepare(this.context);
++        asc[key] = source.getVisibleCoordinates(false);
++        desc[key] = asc[key].slice().reverse();
++        if (sources.has(key)) symbols[key] = source.getVisibleCoordinates(true).reverse();
++        break;
++    }
++    case Cutoff:
++        layer = style._layers[ids[index]];
++        return +(layer.is3D() || layerBlendsInShader(layer));
++    case Depth:
++        ctx.opaquePassCutoff = index === ids.length ? Infinity : index;
++        this.maybeDrawDepth(ctx);
++        return +!!this.renderToTexture | (+!!data.sky << 1) | (+!!data.isRenderingGlobe << 2) |
++            (+!!ctx.terrain << 3) | (+!!data.showTileBoundaries << 4) |
++            (+!!data.showPadding << 5) | (+!!data.moving << 6);
++    case PrepareTerrain:
++        this.renderToTexture.prepareForRender(style, projectedCamera.zoom, data.moving);
++        ctx.opaquePassCutoff = 0;
++        break;
++    case StartPlan:
++        ctx.currentPass = 'offscreen';
++        plan = planLayers(style, projectedCamera.zoom, !!this.renderToTexture);
++        return +!!plan;
++    case EndOffscreen: return plan[0];
++    case EndOpaque: return plan[1];
++    case EndTranslucent: return plan[2];
++    case PlanIndex: return plan[index];
++    case InspectOffscreen:
++        layer = style._layers[ids[index]];
++        if (!plan && (!layer.hasOffscreenPass() || layer.isHidden(projectedCamera.zoom))) return 0;
++        coords = desc[layer.source];
++        return 1 | ((layer.type === 'custom' || coords.length) ? 2 : 0);
++    case PaintOffscreen: this.renderLayer(this, managers[layer.source], layer, coords, ctx); break;
++    case Clear:
++        this.context.viewport.set([0, 0, this.width, this.height]);
++        this.context.bindFramebuffer.set(null);
++        this.context.clear({color:data.showOverdrawInspector ? Color.black : Color.transparent, depth:1});
++        ctx.clearStencil();
++        break;
++    case Sky: this.drawFunctions.sky(this.skyMesh, ctx); break;
++    case MainDepth: ctx.setDepthRangeFor3D(style._order.length); break;
++    case Opaque: ctx.currentPass = 'opaque'; break;
++    case Select:
++        ctx.currentLayer = index;
++        layer = style._layers[ids[index]];
++        if (!plan && layer.isHidden(projectedCamera.zoom)) return 0;
++        manager = managers[layer.source];
++        return 1;
++    case Clip: ctx.renderTileClippingMasks(layer, asc[layer.source]); break;
++    case DrawAscending: this.renderLayer(this, manager, layer, asc[layer.source], ctx); break;
++    case Translucent: ctx.currentPass = 'translucent'; break;
++    case FogIndex:
++        fogOpacity = getGroundFogOpacity(data.sky, projectedCamera, data.projectionTransition);
++        return fogOpacity > 0 ? getLastDrapedLayerIndex(ids, style._layers, projectedCamera.zoom) : -1;
++    case Drape: return +!!this.renderToTexture.renderLayer(layer, style, ctx);
++    case Fog: this.drawFunctions.fog(this.skyMesh, fogOpacity, ctx); break;
++    case GlobeDepth: this._renderTilesDepthBuffer(ctx); break;
++    case DrawDescending:
++        coords = (layer.type === 'symbol' ? symbols : desc)[layer.source];
++        this.renderLayer(this, manager, layer, coords, ctx);
++        break;
++    case FinishLayers: ctx.currentLayer = index; break;
++    case Atmosphere: this.drawFunctions.atmosphere(this.skyMesh, ctx); break;
++    case TileDebug: {
++        const source = selectDebugSource(style, projectedCamera.zoom);
++        if (source) this.drawFunctions.debug(this, source, source.getVisibleCoordinates(), ctx);
++        break;
++    }
++    case Padding: this.drawFunctions.debugPadding(ctx); break;
++    case ReleaseTerrain: this.clearRTTPool(); break;
++    case End:
++        this.context.setDefault();
++        this.context.endFrame();
++        break;
++    default: throw Error('Invalid frame operation');
++    }
++    return 0;
++});
++return;
+diff --git a/native/painting/layers.hpp b/native/painting/layers.hpp
+new file mode 100644
+index 000000000..334f30666
+--- /dev/null
++++ b/native/painting/layers.hpp
+@@ -0,0 +1,47 @@
++// A returned mask describes the ordered draws for one layer. The binding
++// provides style values and resolves JS-owned textures, buckets and shaders.
++enum Pass {Offscreen,PassOpaque,PassTranslucent};
++enum Action {Prepare=1, Body=2, Outline=4, DepthOnly=8, Stencil=16, Finish=32};
++extern "C" int layerPass(int kind,int pass){
++    switch(kind){
++        case Symbol: case Circle: case Line: case Extrusion: case Relief: case Raster:
++            return pass==PassTranslucent;
++        case Hillshade: case Heatmap: case Custom:
++            return pass!=PassOpaque;
++        default:return 1;
++    }
++}
++extern "C" int paintStyle(int kind,int pass,double opacity,double groupOpacity,
++        double width,int blend,int pattern,double alpha,int opaqueAllowed){
++    if(!layerPass(kind,pass)||opacity==0||groupOpacity==0)return 0;
++    if(kind==Extrusion){
++        return opacity==1&&!pattern?Body:DepthOnly|Stencil;
++    }
++    if(kind==Line && width==0)return 0;
++    if(kind==Background){
++        const bool solid=!pattern&&alpha==1&&opacity==1&&opaqueAllowed;
++        return pass==(solid?PassOpaque:PassTranslucent)?Body:0;
++    }
++    const bool composite=blend||groupOpacity<1;
++    if(kind==Fill){
++        const bool solid=!composite&&opaqueAllowed&&!pattern&&alpha==1&&opacity==1;
++        if(pass==PassOpaque)return solid?Body:0;
++        if(pass!=PassTranslucent)return 0;
++        if(solid)return Outline;
++        return Body|Outline|(composite?Prepare|Finish:0);
++    }
++    return Body|(composite?Prepare|Finish:0);
++}
++extern "C" int symbolPasses(int pass,int variable,double icon,double text,int debug){
++    if(pass!=PassTranslucent)return 0;
++    return variable|(icon!=0?2:0)|(text!=0?4:0)|(debug?8:0);
++}
++extern "C" int lineShader(int pattern,int dash,int gradient){
++    return pattern?4:(dash?2:0)+(gradient?1:0);
++}
++static bool circleVisible(double opacity,double stroke,double strokeAlpha){
++    return opacity!=0||(stroke!=0&&strokeAlpha!=0);
++}
++static int backgroundPass(bool image,double alpha,double opacity,bool allowed){
++    return !image&&alpha==1&&opacity==1&&allowed?PassOpaque:PassTranslucent;
++}
+diff --git a/native/painting/layers.mjs b/native/painting/layers.mjs
+new file mode 100644
+index 000000000..aa9881d02
+--- /dev/null
++++ b/native/painting/layers.mjs
+@@ -0,0 +1,66 @@
++const pass = "frameRenderContext.currentPass==='opaque'?1:frameRenderContext.currentPass==='translucent'?2:0";
++const begin = 'const passId='+pass+', native=__ftMath(), paint=layer.paint;';
++const args = 'tileManager,layer,coords,frameRenderContext';
++const styles = {
++ draw_line_drawLine: begin+`
++ if (!native.layerPass(4,passId)) return;
++ const opacity=paint.get('line-layer-opacity'), blend=paint.get('line-layer-blend');
++ const actions=native.paintStyle(4,passId,paint.get('line-opacity').constantOr(1),opacity,
++   paint.get('line-width').constantOr(1),+(blend!=='normal'),0,0,0);
++ if (!actions) return;
++ const target=actions&1?prepareDrawLayerComposite(painter,${args}):null;
++ drawLineTiles(painter,${args});
++ if(actions&32) drawLayerComposite(painter,opacity,blend,target,layer,frameRenderContext);
++ return;`,
++ draw_raster_drawRaster: begin+`
++ if (!native.layerPass(9,passId)||!tileIDs.length) return;
++ const blend=paint.get('raster-layer-blend');
++ const actions=native.paintStyle(9,passId,paint.get('raster-opacity'),1,1,+(blend!=='normal'),0,0,0);
++ if(!actions)return;
++ const target=actions&1?prepareDrawLayerComposite(painter,tileManager,layer,tileIDs,frameRenderContext):null;
++ drawRasterTiles(tileManager,layer,tileIDs,frameRenderContext);
++ if(actions&32)drawLayerComposite(painter,1,blend,target,layer,frameRenderContext);
++ return;`,
++ draw_fill_drawFill: begin+`
++ const opacity=paint.get('fill-layer-opacity'),blend=paint.get('fill-layer-blend');
++ const actions=native.paintStyle(5,passId,paint.get('fill-opacity').constantOr(.5),opacity,1,
++    +(blend!=='normal'),+!!paint.get('fill-pattern').constantOr(1),
++    paint.get('fill-color').constantOr(Color.transparent).a,+frameRenderContext.opaquePassEnabledForLayer());
++ if(!actions)return;
++ const target=actions&1?prepareDrawLayerComposite(painter,${args}):null;
++ if(actions===2){
++   const color=frameRenderContext.colorModeForRenderPass();
++   const depth=frameRenderContext.getDepthModeForSublayer(1,DepthMode.ReadWrite);
++   drawFillTiles(tileManager,layer,coords,depth,color,false,frameRenderContext);
++ } else if(actions===4) drawOutline(${args});
++ else drawFillAndOutline(${args});
++ if(actions&32)drawLayerComposite(painter,opacity,blend,target,layer,frameRenderContext);
++ return;`,
++ draw_fill_extrusion_drawFillExtrusion: begin+`
++ if (!native.layerPass(6,passId)) return;
++ const actions=native.paintStyle(6,passId,paint.get('fill-extrusion-opacity').constantOr(.5),1,1,0,
++    +!!paint.get('fill-extrusion-pattern').constantOr(1),0,0);
++ if(!actions)return;
++ const ctx=frameRenderContext;
++ const depth=new DepthMode(ctx.context.gl.LEQUAL,DepthMode.ReadWrite,ctx.depthRangeFor3D);
++ if(actions&8)drawExtrusionTiles(tileManager,layer,coords,depth,StencilMode.disabled,ColorMode.disabled,ctx);
++ drawExtrusionTiles(tileManager,layer,coords,depth,actions&16?ctx.stencilModeFor3D():StencilMode.disabled,ctx.colorModeForRenderPass(),ctx);
++ return;`
++};
++
++/** Reuse the exact host calls, including style-specific arguments, for each native symbol pass. */
++export function styleBody(name,body,code,ts){
++ if(styles[name])return styles[name];
++ if(name==='draw_symbol_drawSymbols'){
++  const calls=body.statements.filter(ts.isIfStatement).slice(1);
++  if(calls.length!==4)throw Error('Unexpected symbol passes');
++  return begin+`
++  if (!native.layerPass(1,passId))return;
++  const __vstencilMode=StencilMode.disabled,__vcolorMode=frameRenderContext.colorModeForRenderPass();
++  const layout=layer._unevaluatedLayout;
++  const actions=native.symbolPasses(passId,+!!(layout.hasValue('text-variable-anchor')||layout.hasValue('text-variable-anchor-offset')),
++    paint.get('icon-opacity').constantOr(1),paint.get('text-opacity').constantOr(1),+!!tileManager.map.showCollisionBoxes);
++  ${calls.map((s,i)=>'if(actions&'+(1<<i)+')'+code(s.thenStatement)).join('\n')}
++  return;`;
++ }
++}
+diff --git a/native/painting/lower.mjs b/native/painting/lower.mjs
+new file mode 100644
+index 000000000..4ecf9dc8e
+--- /dev/null
++++ b/native/painting/lower.mjs
+@@ -0,0 +1,270 @@
++// Generate both halves of one ABI from the checked-in draw routines. No
++// runtime eval. Nested browser callbacks retain their original JS closures.
++import {styleBody} from './layers.mjs';
++import ts from 'typescript';
++import fs from 'node:fs';
++import path from 'node:path';
++import {createHash} from 'node:crypto';
++
++const drawDir='src/webgl/draw/';
++const files=[
++ 'src/webgl/program.ts','src/webgpu/webgpu_program.ts','src/webgpu/webgpu_context.ts',
++ 'src/webgpu/draw_encoder.ts','src/webgpu/pipeline_state.ts','src/webgpu/uniform_block.ts',
++ 'src/render/painter.ts','src/render/frame_render_context.ts','src/webgl/render_to_texture.ts',
++ ...fs.readdirSync(drawDir).filter(f=>/^draw_\w+\.ts$/.test(f)).sort().map(f=>drawDir+f)
++];
++const program=ts.createProgram(files,{noLib:true,noResolve:true,target:ts.ScriptTarget.ESNext});
++const checker=program.getTypeChecker();
++const units={}, procs=[], names=[];
++const printer=ts.createPrinter({removeComments:true});
++const tsCode=(node,sf)=>printer.printNode(ts.EmitHint.Unspecified,node,sf);
++function eachBinding(n,fn){
++ if(ts.isIdentifier(n))fn(n);
++ else for(const e of n.elements)if(e.name)eachBinding(e.name,fn);
++}
++
++// Lift locals into one binding activation. Distinct lexical scopes must stay
++// distinct, especially when consecutive tile loops reuse the same identifier.
++function lift(body,sf){
++ const ids=new Map(),used=new Set();
++ function collect(n){
++  if(ts.isFunctionLike(n))return;
++  if(ts.isVariableDeclaration(n))eachBinding(n.name,id=>{
++   const sym=checker.getSymbolAtLocation(id);
++   if(!sym)throw Error('Unbound variable '+id.text);
++   let key='__v'+id.text;
++   if(used.has(key))key+='$'+ids.size;
++   used.add(key);ids.set(sym,key);
++  });
++  ts.forEachChild(n,collect);
++ }
++ collect(body);
++ const result=ts.transform(body,[ctx=>{
++  const f=ctx.factory;
++  function visit(n){
++   if(ts.isShorthandPropertyAssignment(n)){
++    const id=ids.get(checker.getShorthandAssignmentValueSymbol(n));
++    if(id&&id!==n.name.text)return f.createPropertyAssignment(n.name,f.createIdentifier(id));
++   }
++   if(ts.isBindingElement(n)&&ts.isIdentifier(n.name)&&ts.isObjectBindingPattern(n.parent)&&!n.propertyName){
++    const id=ids.get(checker.getSymbolAtLocation(n.name));
++    if(id&&id!==n.name.text)return f.updateBindingElement(n,n.dotDotDotToken,n.name,f.createIdentifier(id),n.initializer);
++   }
++   if(ts.isIdentifier(n)){
++    const id=ids.get(checker.getSymbolAtLocation(n));
++    if(id&&id!==n.text)return f.createIdentifier(id);
++   }
++   return ts.visitEachChild(n,visit,ctx);
++  }
++  return n=>ts.visitNode(n,visit);
++ }]);
++ const code=tsCode(result.transformed[0],sf);
++ result.dispose();
++ const tree=ts.createSourceFile('lift.ts',code,ts.ScriptTarget.Latest,true);
++ return {body:tree.statements[0],locals:used,code:n=>tsCode(n,tree)};
++}
++
++let kinds;
++function lower(fn,sf,unit){
++ const {body,locals,code}=lift(fn.body,sf);
++ const id=names.length, name=unit+'_'+fn.name.text;
++ // Specialize dispatch so a layer doesn't need a Wasm round trip for
++ // every unsuccessful type guard. Keep each host call's exact signature.
++ if(name==='painter_renderLayer'){
++  kinds=['symbol','circle','heatmap','line','fill','fill-extrusion','hillshade','color-relief','raster','background','custom'];
++  const methods=['symbol','circle','heatmap','line','fill','fillExtrusion','hillshade','colorRelief','raster','background','custom'];
++  const cases=methods.map((m,k)=>{
++   const call='draw.'+m+'(' + ([1,5].includes(k)?'':'painter, ')+'tileManager, layer, coords, frameRenderContext)';
++   if(!sf.text.includes(call))throw Error('Layer ABI changed: '+m);
++   return 'case '+(k+1)+': this.drawFunctions.'+m+call.slice(call.indexOf('('))+';return 0;';
++  });
++  procs.push('static void '+name+'(){paintLayer();}');
++  names.push(name);
++  return `
++if (__ftActive(__REVISION__)) {
++ __ftRun(${id}, (__pc,__index)=>{
++   if (__pc===0) return layer.isHidden(frameRenderContext.projectedCamera.zoom) ? 0 : ((__ftKinds[layer.type] || 0) | (coords?.length ? 16 : 0));
++   if (__pc===1) return +this.context.supportsLayer(layer);
++   switch(__index){${cases.join('\n')}default:return 0;}
++ });
++ return;
++}
++`;
++ }
++ if(name==='pipeline_state_getPipelineStateKey'){
++  return `
++if (__ftActive(__REVISION__)) {
++ const rgba=color.mask;
++ return __ftMath().pipelineKey(drawMode,getBlendId(color.blendFunction[0],color.blendFunction[1]),
++   +!!rgba[0],+!!rgba[1],+!!rgba[2],+!!rgba[3],depth.func,+!!depth.mask,
++   stencil.test.func,+!!stencil.test.mask,+!!stencil.mask,stencil.fail,stencil.depthFail,
++   stencil.pass,+!!cull.enable,cull.mode,cull.frontFace);
++}
++`;
++ }
++ const math={
++  frame_render_context_opaquePassEnabledForLayer:['aboveCutoff','this.currentLayer,this.opaquePassCutoff'],
++  frame_render_context_setDepthRangeFor3D:['bottomDepth','layerCount,NUM_SUBLAYERS,DEPTH_EPSILON'],
++  frame_render_context_getDepthModeForSublayer:['planeDepth','this.currentLayer,n,NUM_SUBLAYERS,DEPTH_EPSILON']
++ }[name];
++ if(math){
++  const [expr,args]=math;
++  const body=expr==='aboveCutoff'?'return !!value;':expr==='bottomDepth'?'this.depthRangeFor3D=[0,value];return;':'return new DepthMode(func || this.context.gl.LEQUAL,mask,[value,value]);';
++  return `
++if (__ftActive(__REVISION__)) {
++ ${expr==='planeDepth'?'if (!this.opaquePassEnabledForLayer()) return DepthMode.disabled;':''}
++ const value=__ftMath().${expr}(${args});
++ ${body}
++}
++`;
++ }
++ if(name==='painter_render'){
++  const header=fs.readFileSync('native/painting/frame.hpp','utf8');
++  const ops=header.split('enum FrameOp {')[1].split('}')[0].split(',').map(s=>s.trim());
++  const binding=fs.readFileSync('native/painting/frame.inc','utf8').replace('__ID__',id)
++   .replace(/case (\w+):/g,(_,key)=>{
++    if(!ops.includes(key))throw Error('Unknown frame op '+key);
++    return 'case '+ops.indexOf(key)+':';
++   });
++  procs.push('static void painter_render(){paintFrame();}');
++  names.push(name);
++  return '\nif (__ftActive(__REVISION__)) {\n'+binding+'\n}\n';
++ }
++ const style=styleBody(name,body,code,ts);
++ if(style)return '\nif (__ftActive(__REVISION__)) {\n'+style+'\n}\n';
++ const bindings=[];
++ let serial=0;
++ function op(js,value='0',index='0'){
++  const k=bindings.length;
++  bindings.push('case '+k+':{'+js+'\nreturn '+value+';}');
++  return 'op('+k+','+index+')';
++ }
++ function fail(n){throw Error(name+' cannot lower '+ts.SyntaxKind[n.kind]+': '+code(n).slice(0,150));}
++ function assign(list){
++  return list.declarations.map(d=>'('+code(d.name)+' = '+(d.initializer?code(d.initializer):'undefined')+');').join('\n');
++ }
++ function block(stmt){
++  const list=ts.isBlock(stmt)?stmt.statements:[stmt];
++  const lines=[];
++  let pending='';
++  function flush(){if(pending){lines.push(op(pending)+';');pending='';}}
++  function test(n){
++   const pre=pending;pending='';
++   const condition=code(n);
++   const passValue="frameRenderContext.currentPass==='opaque'?1:frameRenderContext.currentPass==='translucent'?2:0";
++   const match=condition.match(/^frameRenderContext.currentPass (===|!==) '(opaque|offscreen|translucent)'$/);
++   if(match){
++    const target={opaque:'PassOpaque',translucent:'PassTranslucent',offscreen:'Offscreen'}[match[2]];
++    return '('+op(pre,passValue)+(match[1]==='==='?'==':'!=')+target+')';
++   }
++   if(name==='draw_circle_drawCircles'&&condition.startsWith('__vopacity.constantOr(1) === 0 &&')){
++    if(pre)lines.push(op(pre)+';');
++    const opacity=op('','__vopacity.constantOr(1)');
++    const width=op('','__vstrokeWidth.constantOr(1)');
++    const alpha=op('','__vstrokeOpacity.constantOr(1)');
++    return '!circleVisible('+opacity+','+width+','+alpha+')';
++   }
++   return op(pre,'+!!('+condition+')');
++  }
++  for(const n of list){
++   if(name==='draw_background_drawBackground'&&ts.isVariableStatement(n)&&code(n.declarationList.declarations[0].name)==='__vpass'){
++    flush();
++    const image=op('','+!!__vimage'),alpha=op('','__vcolor.a'),opacity=op('','__vopacity');
++    const allowed=op('','+frameRenderContext.opaquePassEnabledForLayer()');
++    lines.push(op("__vpass=__index===1?'opaque':'translucent';",'0','backgroundPass('+image+','+alpha+','+opacity+','+allowed+')')+';');
++    continue;
++   }
++   if(ts.isVariableStatement(n)){pending+=assign(n.declarationList)+'\n';continue;}
++   if(ts.isThrowStatement(n)){pending+=code(n)+'\n';continue;}
++   if(ts.isSwitchStatement(n)){
++    const expr=code(n.expression);
++    const arms=n.caseBlock.clauses;
++    const choice=testSwitch();
++    function testSwitch(){
++     const select=arms.map((c,i)=>ts.isCaseClause(c)?'case '+code(c.expression)+':return '+i+';':'default:return '+i+';').join('');
++     const result=op(pending+'switch('+expr+'){'+select+'}','-1');
++     pending='';
++     return result;
++    }
++    lines.push('switch(int('+choice+')){');
++    arms.forEach((c,i)=>lines.push('case '+i+':'+block(ts.factory.createBlock(c.statements))));
++    lines.push('}');continue;
++   }
++   if(ts.isExpressionStatement(n)){pending+=code(n)+'\n';continue;}
++   if(ts.isEmptyStatement(n))continue;
++   if(ts.isReturnStatement(n)){
++    if(n.expression)pending+='__answer=('+code(n.expression)+');';
++    flush();lines.push('return;');continue;
++   }
++   if(ts.isIfStatement(n)){
++    if(name==='draw_line_drawLineTiles'&&code(n.expression)==='__vimage'&&code(n.thenStatement)==="__vprogramId = 'linePattern';"){
++     pending+=`__vprogramId=['line','lineGradient','lineSDF','lineGradientSDF','linePattern'][__ftMath().lineShader(+!!__vimage,+!!__vdasharray,+!!__vgradient)];`;
++     continue;
++    }
++    const condition=test(n.expression);
++    lines.push('if ('+condition+') '+block(n.thenStatement)+(n.elseStatement?' else '+block(n.elseStatement):''));
++    continue;
++   }
++   flush();
++   if(ts.isContinueStatement(n)||ts.isBreakStatement(n)){if(n.label)fail(n);lines.push(code(n));continue;}
++   if(ts.isBlock(n)){lines.push(block(n));continue;}
++   if(ts.isForOfStatement(n)||ts.isForInStatement(n)){
++    if(!ts.isVariableDeclarationList(n.initializer)||n.awaitModifier)fail(n);
++    const item=code(n.initializer.declarations[0].name);
++    const array='__items'+serial++,idx='i'+serial;
++    locals.add(array);
++    const value=ts.isForInStatement(n)?'Object.keys('+code(n.expression)+')':'('+code(n.expression)+')';
++    const count=op(array+'='+value+';if(!Array.isArray('+array+'))'+array+'=Array.from('+array+');',array+'.length');
++    const get=op('('+item+'='+array+'[__index]);','0',idx);
++    lines.push('for(int '+idx+'=0,end'+idx+'=(int)'+count+';'+idx+'<end'+idx+';++'+idx+'){'+get+';'+block(n.statement)+'}');
++    continue;
++   }
++   if(ts.isForStatement(n)){
++    if(!ts.isVariableDeclarationList(n.initializer)||!ts.isBinaryExpression(n.condition)||!ts.isPostfixUnaryExpression(n.incrementor))fail(n);
++    const d=n.initializer.declarations[0],v=code(d.name),idx='i'+serial++;
++    const sign=code(n.condition.operatorToken);
++    if(!['<','>='].includes(sign)||code(n.condition.left)!==v||code(n.incrementor.operand)!==v)fail(n);
++    const from=op('',code(d.initializer)),to=op('',code(n.condition.right));
++    const put=op(v+'=__index;','0',idx);
++    lines.push('for(int '+idx+'=(int)'+from+',end'+idx+'=(int)__builtin_ceil('+to+');'+idx+sign+'end'+idx+';'+(sign==='<'?'++':'--')+idx+'){'+put+';'+block(n.statement)+'}');
++    continue;
++   }
++   fail(n);
++  }
++  flush();
++  return '{\n'+lines.join('\n')+'\n}';
++ }
++ const cpp=block(body);
++ procs.push('static void '+name+'() '+cpp);
++ names.push(name);
++ return '\nif (__ftActive(__REVISION__)) {\nlet __answer,'+[...locals,'__unused'].join(',')+';\n__ftRun('+id+',(__pc,__index)=>{switch(__pc){'+bindings.join('\n')+'default: throw Error("Invalid '+name+' binding");}});return __answer;\n}\n';
++}
++for(const file of files){
++ const sf=program.getSourceFile(file);
++ let source=sf.text;
++ const unit=path.basename(file,'.ts');
++ const edits=[];
++ function scan(n){
++  if((ts.isFunctionDeclaration(n)||ts.isMethodDeclaration(n))&&n.body){
++   if(unit==='program' && n.name.text!=='draw')return;
++   if(unit==='pipeline_state' && n.name.text!=='getPipelineStateKey')return;
++   if(unit==='webgpu_context' && ['destroy','drawCustomLayer','getCustomLayerFrame'].includes(n.name.text))return;
++   if(unit==='painter'&&!['render','renderLayer','_renderTilesDepthBuffer','maybeDrawDepth','clearRTTPool','setBaseState','acquireRTT','bindRTT','releaseRTT'].includes(n.name.text))return;
++   if(!ts.isIdentifier(n.name))throw Error('Unexpected function name');
++   edits.push([n.body.getStart()+1,lower(n,sf,unit)]);
++  }else ts.forEachChild(n,scan);
++ }
++ scan(sf);
++ for(const [pos,insert] of edits.reverse())source=source.slice(0,pos)+insert+source.slice(pos);
++ let dep=path.relative(path.dirname(file),'src/render/painting_runtime.ts');
++ if(!dep.startsWith('.'))dep='./'+dep;
++ units[file]='import {paintingActive as __ftActive,runPainting as __ftRun,paintingMath as __ftMath} from "'+dep+'";\n'+(unit==='painter'?'const __ftKinds='+JSON.stringify(Object.fromEntries(kinds.map((k,i)=>[k,i+1])))+';\n':'')+source;
++}
++const version=createHash('sha256').update(JSON.stringify([units,procs])).digest().readUInt32LE();
++for(const file of files)units[file]=units[file].replaceAll('__REVISION__',String(version));
++const out='.paint';
++fs.mkdirSync(out,{recursive:true});
++fs.writeFileSync(out+'/bindings.json',JSON.stringify(units));
++fs.writeFileSync(out+'/names.json',JSON.stringify(names,null,2));
++fs.writeFileSync(out+'/procedures.inc',procs.join('\n')+'\nextern "C" unsigned version(){return '+version+'u;}\nextern "C" void drive(int id){switch(id){\n'+names.map((n,i)=>'case '+i+': '+n+'();return;').join('\n')+'\ndefault:__builtin_trap();}}\n');
++console.log(files.length,'units',names.length,'paint procedures',version);
+diff --git a/native/painting/test-setup.ts b/native/painting/test-setup.ts
+new file mode 100644
+index 000000000..36bcf41af
+--- /dev/null
++++ b/native/painting/test-setup.ts
+@@ -0,0 +1,4 @@
++import {readFileSync} from 'node:fs';
++import {setPaintingModule} from '../../src/render/painting_runtime.ts';
++
++setPaintingModule(new WebAssembly.Module(readFileSync('.paint/painting.wasm')));
+diff --git a/native/painting/verify.mjs b/native/painting/verify.mjs
+new file mode 100644
+index 000000000..280bd8d61
+--- /dev/null
++++ b/native/painting/verify.mjs
+@@ -0,0 +1,57 @@
++import assert from 'node:assert/strict';
++import {readFileSync} from 'node:fs';
++
++/** Instantiate the release reactor with a deterministic empty WASI environment. */
++function reactor(file,host) {
++    const wasm = new WebAssembly.Module(readFileSync(file));
++    const wasi = {};
++    for (const item of WebAssembly.Module.imports(wasm)) {
++        if (item.module === 'wasi_snapshot_preview1') wasi[item.name] = () => 52;
++    }
++    const empty = (x,y) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(x,0,true);
++        view.setUint32(y,0,true);
++        return 0;
++    };
++    Object.assign(wasi,{args_sizes_get:empty,environ_sizes_get:empty,fd_prestat_get:()=>8,
++        random_get:()=>0,proc_exit:()=>assert.fail('Unexpected WASI exit')});
++    const api = new WebAssembly.Instance(wasm,{wasi_snapshot_preview1:wasi,...host}).exports;
++    api._initialize?.();
++    return api;
++}
++
++const p=reactor('.paint/painting.wasm',{paint:{op:()=>assert.fail('Unexpected host call')}});
++for(let i=0;i<8;i++) {
++    const pattern=i&1, dash=i&2, gradient=i&4;
++    assert.equal(p.lineShader(pattern,dash,gradient),pattern?4:dash?gradient?3:2:gradient?1:0);
++}
++let cases=0;
++for(const pass of [0,1,2]) for(const opacity of [0,0.5,1]) for(const group of [0,0.5,1])
++for(const blend of [0,1]) for(const pattern of [0,1]) for(const alpha of [0,1]) for(const opaque of [0,1]) {
++    const compose=group<1||blend;
++    const solid=!compose&&opaque&&!pattern&&alpha===1&&opacity===1;
++    const fill=!group||!opacity?0:pass===1&&solid?2:pass!==2?0:solid?4:compose?39:6;
++    assert.equal(p.paintStyle(5,pass,opacity,group,1,blend,pattern,alpha,opaque),fill);
++    const road=pass!==2||!group||!opacity?0:compose?35:2;
++    assert.equal(p.paintStyle(4,pass,opacity,group,1,blend,pattern,alpha,opaque),road);
++    assert.equal(p.paintStyle(4,pass,opacity,group,0,blend,pattern,alpha,opaque),0);
++    assert.equal(p.paintStyle(6,pass,opacity,1,1,0,pattern,0,0),pass!==2||!opacity?0:opacity===1&&!pattern?2:24);
++    cases+=4;
++}
++
++const events=[];
++const gpu=Object.fromEntries(['pipeline','uniformsAt','texture','stencil','viewport','vertex','indices','indexed']
++    .map(name=>[name,(...args)=>events.push([name,...args])]));
++const b=reactor('native/basemap/encoder.wasm',{gpu});
++const rows=new Uint32Array(b.memory.buffer,Number(b.records()),64);
++const segments=new Uint32Array(b.memory.buffer,Number(b.ranges()),9);
++for(let i=0;i<2;i++) rows.set([1,2,256,5,3,1,4,4,i*2,2-i,0,0,4],i*32);
++segments.set([2,0,0,0,2,0,4,2,1]);
++assert.equal(b.compilePass(2,3),64);
++assert.equal(b.replay(2,3),2);
++assert.deepEqual(events,[['pipeline',1],['uniformsAt',256,0],['texture',2],['stencil',5],
++    ['viewport',0,0],['vertex',0,4],['indices',3],['indexed',6,0,0],['indexed',12,6,1]]);
++assert.equal(b.replay(1025,0),-1);
++assert.equal(b.replay(2,1),-1);
++console.log({cases,commands:events.length});
+diff --git a/rolldown.config.ts b/rolldown.config.ts
+index 5e5efe195..13a8622e3 100644
+--- a/rolldown.config.ts
++++ b/rolldown.config.ts
+@@ -1,3 +1,5 @@
++import {readFileSync} from 'node:fs';
++import {relative} from 'node:path';
+ import {defineConfig, type RolldownOptions} from 'rolldown';
+ import {dts} from 'rolldown-plugin-dts';
+ import banner from './build/banner';
+@@ -23,6 +25,7 @@ const dtsBundle: RolldownOptions = {
+  * the worker, see https://github.com/maplibre/maplibre-gl-js/issues/8621.
+  */
+ const bundleOptions: RolldownOptions = {
++    plugins: process.env.FTLC_PAINT === '1' ? [paintPlugin()] : [],
+     platform: 'browser',
+     treeshake: production,
+     output: {
+@@ -42,3 +45,14 @@ const config: RolldownOptions[] = defineConfig(typesOnly ? [dtsBundle] : [
+ ]);
+
+ export default config;
++
++
++function paintPlugin() {
++    const units = JSON.parse(readFileSync('.paint/bindings.json','utf8'));
++    return {
++        name: 'ftlc-painting',
++        transform(_code: string, id: string) {
++            return units[relative(process.cwd(), id)] ?? null;
++        }
++    };
++}
+diff --git a/src/index.ts b/src/index.ts
+index 568bb892c..afe2e52ec 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -463,3 +463,4 @@ export {setBasemapModule} from './webgpu/basemap_encoder.ts';
+ export {setPassKernel} from './render/pass_kernel.ts';
+ export {setResourceModule} from './webgpu/lifecycle.ts';
+ export {setLineUploadModule} from './webgpu/line_upload.ts';
++export {setPaintingModule} from './render/painting_runtime.ts';
+diff --git a/src/render/painting_runtime.ts b/src/render/painting_runtime.ts
+new file mode 100644
+index 000000000..540ef5849
+--- /dev/null
++++ b/src/render/painting_runtime.ts
+@@ -0,0 +1,69 @@
++type Dispatch = (operation: number, index: number) => number;
++type Driver = {
++    layerPass(kind: number, pass: number): number;
++    paintStyle(...args: number[]): number;
++    symbolPasses(...args: number[]): number;
++    lineShader(...args: number[]): number;
++    pipelineKey(...args: number[]): number;
++    aboveCutoff(layer: number, cutoff: number): number;
++    bottomDepth(count: number, planes: number, epsilon: number): number;
++    planeDepth(layer: number, sub: number, planes: number, epsilon: number): number;
++    drive(id: number): void; version(): number};
++let driver: Driver | undefined;
++let current: Dispatch | undefined;
++let counts: Uint32Array | undefined;
++let revision = 0;
++
++/** Only used after the generated ABI check. */
++export function paintingMath(): Driver { return driver; }
++
++/** One synchronous binding frame per call. A custom layer may start a nested render. */
++export function runPainting(id: number, dispatch: Dispatch): void {
++    const previous = current;
++    current = dispatch;
++    if (counts) counts[id]++;
++    try {
++        driver.drive(id);
++    } finally {
++        current = previous;
++    }
++}
++
++/** A build and its FTLC reactor must agree on the order of all host bindings. */
++export function paintingActive(version: number): boolean {
++    return !!driver && version === revision;
++}
++
++/** Register a trusted bundled reactor. Optional counters are only for validation. */
++export function setPaintingModule(module?: WebAssembly.Module, counters?: Uint32Array): void {
++    if (current) throw new Error('Cannot replace the painter while drawing');
++    driver = undefined;
++    counts = undefined;
++    if (!module) return;
++    const wasi: Record<string, WebAssembly.ImportValue> = {};
++    const empty = (a: number, b: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(a, 0, true);
++        view.setUint32(b, 0, true);
++        return 0;
++    };
++    for (const item of WebAssembly.Module.imports(module)) {
++        if (item.module === 'paint' && item.name === 'op') continue;
++        if (item.module !== 'wasi_snapshot_preview1' || item.kind !== 'function') throw new Error('Unexpected painter import');
++        wasi[item.name] = () => 52;
++    }
++    Object.assign(wasi, {
++        fd_prestat_get: () => 8, args_sizes_get: empty, environ_sizes_get: empty,
++        random_get: (p: number,n: number) => {crypto.getRandomValues(new Uint8Array(api.memory.buffer,p,n));return 0;},
++        proc_exit: () => {throw new Error('FTLC painter exited');}
++    });
++    const instance = new WebAssembly.Instance(module, {
++        paint: {op: (operation: number, index: number) => current(operation,index)},
++        wasi_snapshot_preview1: wasi
++    });
++    const api = instance.exports as unknown as Driver & {memory: WebAssembly.Memory; _initialize?(): void};
++    api._initialize?.();
++    revision = api.version() >>> 0;
++    driver = api;
++    counts = counters;
++}
+diff --git a/src/webgpu/basemap_encoder.ts b/src/webgpu/basemap_encoder.ts
+index fa870ef35..a930919a7 100644
+--- a/src/webgpu/basemap_encoder.ts
++++ b/src/webgpu/basemap_encoder.ts
+@@ -10,8 +10,52 @@ type Kernel = {
+     ranges(): number | bigint;
+     uniforms(): number | bigint;
+     output(): number | bigint;
++    replay?(count: number, total: number): number;
+     compilePass(count: number, segments: number): number;
+ };
++type ReplayState = {encoder: DrawEncoder; objects: Resource[]; arena: UniformArena; offsets: Uint32Array; base: number};
++const replayStates = new WeakMap<Kernel, {active?: ReplayState}>();
++
++/** Each reactor gets independent host bindings, including when two maps share a module. */
++function gpuBindings(state: {active?: ReplayState}) {
++    return {
++        pipeline(id: number) {
++            const {encoder, objects} = state.active;
++            encoder.pass.setPipeline(objects[id - 1] as GPURenderPipeline);
++        },
++        uniformsAt(projection: number, offset: number) {
++            const {encoder, offsets, arena, base} = state.active;
++            offsets[0] = projection;
++            offsets[2] = base + offset;
++            encoder.pass.setBindGroup(0, arena.bindGroup, offsets, 0, 3);
++        },
++        texture(id: number) {
++            const {encoder, objects} = state.active;
++            encoder.pass.setBindGroup(1, objects[id - 1] as GPUBindGroup);
++        },
++        stencil(ref: number) { state.active.encoder.pass.setStencilReference(ref); },
++        viewport(low: number, high: number) {
++            const {pass, width, height} = state.active.encoder;
++            pass.setViewport(0, 0, width, height, low, high);
++        },
++        vertex(slot: number, id: number) {
++            const {encoder, objects} = state.active;
++            const v = objects[id - 1] as Binding;
++            if ('gpu' in v) encoder.pass.setVertexBuffer(slot, v.gpu, v.offset, v.bytes);
++            else encoder.pass.setVertexBuffer(slot, v);
++        },
++        indices(id: number) {
++            const {encoder, objects} = state.active;
++            const v = objects[id - 1] as Binding;
++            if ('gpu' in v) encoder.pass.setIndexBuffer(v.gpu, 'uint16', v.offset, v.bytes);
++            else encoder.pass.setIndexBuffer(v, 'uint16');
++        },
++        indexed(count: number, first: number, base: number) {
++            state.active.encoder.pass.drawIndexed(count >>> 0, 1, first >>> 0, base >>> 0);
++        }
++    };
++}
++
+ /** FTLC's reactor starts with no arguments, environment, or filesystem. */
+ function instantiate(module: WebAssembly.Module): Kernel {
+     const empty = (count: number, bytes: number) => {
+@@ -30,12 +74,16 @@ function instantiate(module: WebAssembly.Module): Kernel {
+         },
+         proc_exit: (code: number) => { throw new Error(`Basemap module exited with code ${code}`); }
+     };
++    const state = {};
++    const gpu = gpuBindings(state);
+     for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module === 'gpu' && Object.hasOwn(gpu, entry.name) && entry.kind === 'function') continue;
+         if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected basemap module import');
+         wasi[entry.name] ??= () => 52;
+     }
+-    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi, gpu}).exports as unknown as Kernel;
+     api._initialize?.();
++    if (api.replay) replayStates.set(api, state);
+     return api;
+ }
+
+@@ -162,6 +210,20 @@ export class BasemapEncoder {
+         stats.batches++;
+         stats.records += this.count;
+         stats.packedBytes += words * 4;
++        if (this.api.replay) {
++            const state = replayStates.get(this.api);
++            state.active = {encoder, objects, arena, offsets, base};
++            try {
++                const draws = this.api.replay(this.count, this.total);
++                if (draws < 0) throw new Error('Invalid replay bounds');
++                stats.draws += draws;
++            } finally {
++                state.active = undefined;
++                encoder.reset();
++                this.discard();
++            }
++            return;
++        }
+         for (let i = 0; i < this.count; i++) {
+             const k = i * 32;
+             const mask = rows[k + 10];
+diff --git a/vitest.paint.ts b/vitest.paint.ts
+new file mode 100644
+index 000000000..408ab93e7
+--- /dev/null
++++ b/vitest.paint.ts
+@@ -0,0 +1,9 @@
++import config from './vitest.config.unit.ts';
++import {readFileSync} from 'node:fs';
++import {relative} from 'node:path';
++const bindings=JSON.parse(readFileSync('.paint/bindings.json','utf8'));
++export default {
++    ...config,
++    plugins:[{name:'ftlc',enforce:'pre',transform(_:string,id:string){return bindings[relative(process.cwd(),id.split('?')[0])] ?? null;}}],
++    test:{...config.test,setupFiles:[...config.test.setupFiles,'./native/painting/test-setup.ts']}
++};

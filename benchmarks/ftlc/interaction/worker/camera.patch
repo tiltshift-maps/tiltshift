@@ -1,0 +1,119 @@
+diff --git a/native/painting/build.sh b/native/painting/build.sh
+index a7ecf9deb..c78b415c1 100644
+--- a/native/painting/build.sh
++++ b/native/painting/build.sh
+@@ -3,5 +3,5 @@ set -eu
+ cd "$(dirname "$0")/../.."
+ node native/painting/lower.mjs
+ out=.paint
+-"${FTLC_WASM:-ftlc-wasm32-wasi}" -O3 -mexec-model=reactor -I"$out" -Wl,--export=version -Wl,--export=drive -Wl,--export=aboveCutoff -Wl,--export=bottomDepth -Wl,--export=planeDepth -Wl,--export=pipelineKey -Wl,--export=paintStyle -Wl,--export=layerPass -Wl,--export=symbolPasses -Wl,--export=lineShader native/painting/driver.cpp -o "$out/driver.wasm"
++"${FTLC_WASM:-ftlc-wasm32-wasi}" -O3 -mexec-model=reactor -I"$out" -Wl,--export=version -Wl,--export=cameraBuffer -Wl,--export=cameraTransform -Wl,--export=drive -Wl,--export=aboveCutoff -Wl,--export=bottomDepth -Wl,--export=planeDepth -Wl,--export=pipelineKey -Wl,--export=paintStyle -Wl,--export=layerPass -Wl,--export=symbolPasses -Wl,--export=lineShader native/painting/driver.cpp -o "$out/driver.wasm"
+ "${WASM_OPT:-wasm-opt}" -O3 --enable-tail-call --enable-multivalue --enable-bulk-memory --enable-sign-ext --enable-nontrapping-float-to-int --enable-mutable-globals "$out/driver.wasm" -o "$out/painting.wasm"
+diff --git a/native/painting/driver.cpp b/native/painting/driver.cpp
+index 52b6b10bb..cf4932ec4 100644
+--- a/native/painting/driver.cpp
++++ b/native/painting/driver.cpp
+@@ -31,3 +31,23 @@ extern "C" double pipelineKey(int mode, int blend, int r,int g,int b,int a,
+     key=key*8+4*cull+2*(face==0x404)+(winding==0x901);
+     return key*8+mode;
+ }
++
++// Input is a column-major pixel matrix. Outputs are copied by the host
++// before any callback, so no reference to this scratch escapes a call.
++namespace {
++double camera[24];
++void transform(double x,double y,double z,double* out){
++    for(int j=0;j<4;j++)
++        out[j]=camera[j]*x+camera[4+j]*y+camera[8+j]*z+camera[12+j];
++}
++}
++extern "C" double* cameraBuffer(){return camera;}
++extern "C" void cameraTransform(double x,double y,double z,double elevation,int ray){
++    transform(x,y,z,camera+16);
++    if(!ray)return;
++    transform(x,y,1,camera+20);
++    for(int i=16;i<=20;i+=4){
++        for(int j=0;j<3;j++)camera[i+j]/=camera[i+3];
++        camera[i+2]+=elevation;
++    }
++}
+diff --git a/native/painting/layers.mjs b/native/painting/layers.mjs
+index aa9881d02..8bd78f2a9 100644
+--- a/native/painting/layers.mjs
++++ b/native/painting/layers.mjs
+@@ -54,8 +54,9 @@ export function styleBody(name,body,code,ts){
+  if(name==='draw_symbol_drawSymbols'){
+   const calls=body.statements.filter(ts.isIfStatement).slice(1);
+   if(calls.length!==4)throw Error('Unexpected symbol passes');
+-  return begin+`
++  return `const passId=${pass},native=__ftMath();
+   if (!native.layerPass(1,passId))return;
++  const paint=layer.paint;
+   const __vstencilMode=StencilMode.disabled,__vcolorMode=frameRenderContext.colorModeForRenderPass();
+   const layout=layer._unevaluatedLayout;
+   const actions=native.symbolPasses(passId,+!!(layout.hasValue('text-variable-anchor')||layout.hasValue('text-variable-anchor-offset')),
+diff --git a/src/camera/mercator_camera_math.ts b/src/camera/mercator_camera_math.ts
+index f102fd916..abe41f72e 100644
+--- a/src/camera/mercator_camera_math.ts
++++ b/src/camera/mercator_camera_math.ts
+@@ -1,3 +1,4 @@
++import {cameraTransform} from '../render/painting_runtime.ts';
+ import {MercatorCoordinate} from '../geo/mercator_coordinate.ts';
+ import Point from '@mapbox/point-geometry';
+ import {clamp, createMat4f64, createIdentityMat4f32, degreesToRadians, zoomScale, type Mat4f32, type Mat4f64} from '../util/util.ts';
+@@ -322,6 +323,8 @@ export function raycastTerrain(projectedCamera: MercatorProjectedCamera, worldCo
+  * all the view shows, as terrain picks need.
+  */
+ function getRaySegmentFromPixel(projectedCamera: MercatorProjectedCamera, p: Point, clipZ: number = 0): RaySegment {
++    const ray = cameraTransform(projectedCamera.pixelMatrixInverse, p.x, p.y, clipZ, projectedCamera.elevation);
++    if (ray) return {near: [ray[16], ray[17], ray[18]], far: [ray[20], ray[21], ray[22]]};
+     const coord0 = [p.x, p.y, clipZ, 1] as vec4;
+     const coord1 = [p.x, p.y, 1, 1] as vec4;
+
+@@ -371,6 +374,8 @@ export function coordinatePoint(projectedCamera: MercatorProjectedCamera, coord:
+  * in front of the camera.
+  */
+ function coordinateClipPoint(projectedCamera: MercatorProjectedCamera, coord: MercatorCoordinate, elevation: number, pixelMatrix: mat4): vec4 {
++    const clip = cameraTransform(pixelMatrix, coord.x * projectedCamera.worldSize, coord.y * projectedCamera.worldSize, elevation);
++    if (clip) return [clip[16], clip[17], clip[18], clip[19]];
+     const p = [coord.x * projectedCamera.worldSize, coord.y * projectedCamera.worldSize, elevation, 1] as vec4;
+     return vec4.transformMat4(p, p, pixelMatrix);
+ }
+diff --git a/src/render/painting_runtime.ts b/src/render/painting_runtime.ts
+index 540ef5849..9672da425 100644
+--- a/src/render/painting_runtime.ts
++++ b/src/render/painting_runtime.ts
+@@ -1,5 +1,8 @@
+ type Dispatch = (operation: number, index: number) => number;
+ type Driver = {
++    memory: WebAssembly.Memory;
++    cameraBuffer?(): number | bigint;
++    cameraTransform(x: number, y: number, z: number, elevation: number, ray: number): void;
+     layerPass(kind: number, pass: number): number;
+     paintStyle(...args: number[]): number;
+     symbolPasses(...args: number[]): number;
+@@ -13,6 +16,16 @@ let driver: Driver | undefined;
+ let current: Dispatch | undefined;
+ let counts: Uint32Array | undefined;
+ let revision = 0;
++let camera: Float64Array | undefined;
++
++/** Transform one camera point or both endpoints of a pick ray. Consume the scratch synchronously. */
++export function cameraTransform(matrix: ArrayLike<number>, x: number, y: number, z: number, elevation?: number): Float64Array | undefined {
++    if (!driver?.cameraBuffer) return;
++    if (camera?.buffer !== driver.memory.buffer) camera = new Float64Array(driver.memory.buffer, Number(driver.cameraBuffer()), 24);
++    camera.set(matrix);
++    driver.cameraTransform(x, y, z, elevation ?? 0, +(elevation !== undefined));
++    return camera;
++}
+
+ /** Only used after the generated ABI check. */
+ export function paintingMath(): Driver { return driver; }
+@@ -37,6 +50,7 @@ export function paintingActive(version: number): boolean {
+ /** Register a trusted bundled reactor. Optional counters are only for validation. */
+ export function setPaintingModule(module?: WebAssembly.Module, counters?: Uint32Array): void {
+     if (current) throw new Error('Cannot replace the painter while drawing');
++    camera = undefined;
+     driver = undefined;
+     counts = undefined;
+     if (!module) return;
