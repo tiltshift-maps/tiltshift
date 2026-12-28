@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/108-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "108 Waverly Place, the altered stone townhouse associated with Richard Harding Davis. One residential building, two units in PLUTO. The studio attic accounts for the fourth level. No separate street number found. Original geometry. Projected NYC polygon 6.4335 by 24.0305 m at -32.8485 degrees, party edges linearized within millimetres. PLUTO 22 by 36 ft describes approximately the front house alone. Tile 3/-2_-2 command 400 gives 12.6 m front, 16.4 m main roof and 6.3 m rear, preferred to single 52 ft height. Registered back to NYC lines from local offsets about +0.59 x and -0.69 y, breaks at y 9.64 and 0.96. Studio slope interprets front tier. Replacement targets local anchor (-0.024,-0.001), excludes commands 397 (6.74,-0.10) and 398 (-6.62,-2.70). Planned 110 meets negative X edge throughout, its generated walls reach x -2.60 so clip inside our side. Planned 106 meets positive X except its light well from y -3.48 to 3.42, tiny cuts for tile rounding on shared stretches. No adjacent custom surfaces in supplied evidence. Estimated masonry relief, openings, trim, steps, colors, rear fenestration and parapets. Roof details interpret indistinct light and dark areas as compact plant, stack, light and dark inset deck, counts and sizes conjectural, peak 17.46 m. Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008890, DOITT 148230, BBL 1005520054; adjoining BIN 1008891 DOITT 641501 BBL 1005527502 and BIN 1008889 DOITT 492690 BBL 1005520053",
+      "use": "Footprint, placement, 52 ft roof check, common lines with 106 and 110.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520054, BIN 1008890, DOITT 148230",
+      "use": "Address, 1826 date, residential use, four floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 148230, BIN 1008890, BBL 1005520054; adjoining DOITT 492690 BIN 1008889 BBL 1005520053",
+      "use": "Three surveyed roof tiers and check of 110 party wall offset in tile 3/-2_-2 commands 400 and 398.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2018/04/15091513/108-Waverly.jpg",
+      "use": "Village Preservation, published 2018, capture date unknown. Low angle shows rock-faced courses, layered two-centred arch and diamond leading."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/108_Waverly_Place.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2015. Blue left door above short steps, brass plate, planter, single and triple sashes under paired-single-paired row, right downpipe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2013/10/the-unique-stone-house-at-no-108.html",
+      "use": "Daytonian in Manhattan, published 2013, opening photograph. Wide steep studio glazing divided vertically behind notched stone parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2018/04/18/an-unusual-resident-for-an-unusual-house-richard-harding-davis-and-108-waverly-place/",
+      "use": "Village Preservation 2018. Davis association, studio conversion and former garage arch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2024/01/121-Waverly-Pl.-LPC-presentation.pdf#page=8",
+      "use": "Manhattan CB2 hosted LPC presentation, 2024. South row inventory distinguishes altered 108 townhouse with four-over-four sashes from 106 and 110."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394168–394170 columns 308748–308750. Narrow house fronting northeast, bright front band and row of small roof features, shadowed elongated dark rear area between longer west neighbor and notched east neighbor. Deep shadows limit certainty."
+    }
+  ]
+}
