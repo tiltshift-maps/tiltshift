@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/29-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "29 East 21st Street, also 29 E 21st St, Manhattan. Tend Flatiron occupies the shop beside the separate office entrance. Both have number 29. One five-story building in Ladies' Mile, recorded as 1905 by NYC. Original MIT model. The projected photogrammetric ring gives 7.526 by 26.264 m, about 198 square metres by coordinates (inconsistent shape_area ignored), roof 62.13 ft or 18.94 m. PLUTO nominal building 25 by 90 ft. Used polygon in preference to nominal depth. Axes follow the frontage to within 0.03 degree at -29.4615 degrees. In that frame original west/east edges near -3.76/+3.76, front/rear -13.132/+13.132. Generated CityGML flanks are offset about +0.55 m in local X and their fronts about 0.74 m forward. Used finished custom neighbor sections instead. Moved facade, sign, rear glazing and roof equipment 0.555 m toward 27, keeping street depth and occupancy seeds. Both levels follow 27 full depth from x -3.760 (ground return -3.775) to -3.770. At 31 the wall runs from x 3.770 to 3.765 at y 8.020, then continues exposed to the survey rear at x 3.755. Trim ends fitted at both corners. Isolated previews retain offset generated neighbors until integration. Tile anchors in local metres 34 (-0.01,-0.04), 32 (-7.44,0.29), 37 (7.65,-2.53). Only 34 inside 2 m square replacement. No cuts. Estimated sash proportions, relief, brick and iron colors, floor divisions, A/C, back windows, parapets and dark roof details including right bulkhead, low hatch and rear plant. Roof treated as one deck to surveyed depth without a separately measured rear step. Estimated maximum 21.37 m at both levels. Omitted temporary scaffolding and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016248, DOITT 781216, BBL 1008500023, object 1045428. Flanks BIN 1016247 DOITT 502262 BBL 1008500022 and BIN 1016249 DOITT 825991 BBL 1008500024",
+      "use": "Photogrammetric plan, rotation, roof height and identifiers. Check adjoining outlines and tile 3/0_0 anchors 32, 34, 37 for replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500023 (BIN 1016248, DOITT 781216), Manhattan block 850 lot 23",
+      "use": "Address, single building, five floors, O5 commercial class, district and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjoining BIN 1016247 DOITT 502262 BBL 1008500022 and BIN 1016249 DOITT 825991 BBL 1008500024 flanking BIN 1016248 DOITT 781216 BBL 1008500023",
+      "use": "Check CityGML offset at commands 32 and 37 in tile 3/0_0 against the footprint and finished neighbor sections. Command 34 uses footprint height.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.avisonyoung.us/properties/29-east-21st-street",
+      "use": "Avison Young sale listing viewed 2026, confirms current identity, ground-floor Tend and four commercial upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hellotend.com/site/studios/flatiron",
+      "use": "Tend Dental studio page, viewed 2026. Confirms current 29 E 21st St address and Flatiron tenant name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hellotend.com/files/studios/tend-new-york-city-flatiron-exterior.jpg",
+      "use": "Tend Dental exterior photograph, year unknown, viewed 2026. Charcoal shop, high transoms over twin displays, recessed glazed doors with brass pulls and paneled bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.rimarketplace.com/images/listing/124618/20240429_29East21stSt_1818.jpg",
+      "use": "RI Marketplace listing 124618, Avison Young, EXIF 2026-04-29 despite filename. Street context, taller scaffolded neighbor left and lighter paired-window facade at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.rimarketplace.com/images/listing/124618/20240429_29East21stSt_1829.jpg",
+      "use": "RI Marketplace listing 124618, Avison Young, EXIF 2026-04-29 despite filename. Frontal view between 27 and 31. Four upper bays, narrower center pair, four recessed panels in upper belt, plain high parapet and dark cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.rimarketplace.com/images/listing/124618/20240429_29East21stSt_1844.jpg",
+      "use": "RI Marketplace listing 124618, Avison Young, EXIF 2026-04-29 despite filename. Oblique view shows projecting AC units, thin ledges, raised party ends and tall brick piers across middle two tiers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.rimarketplace.com/images/listing/124618/20240429_29East21stSt_1854.jpg",
+      "use": "RI Marketplace listing 124618, Avison Young, EXIF 2026-04-29 despite filename. Ground floor close view, number 29 on shop and inset office door at right, separate ornate iron posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 north-up orthophoto, level 20 columns 308779\u2013308781 rows 394140\u2013394142. Survey center falls in column 308780 row 394141. Dark narrow roof between higher skylit west roof and shorter light east neighbor. Greenish raised rectangle near street on right, small central light feature and clutter toward rear. Qualitative only."
+    }
+  ]
+}
