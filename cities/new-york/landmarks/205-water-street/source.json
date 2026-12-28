@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/205-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "205 Water Street condominium, DUMBO, one through-block property with Water lobby and Plymouth garage, no separate Plymouth building identified. PLUTO lists 65 homes, nine floors and 2010. NYC footprint at its centroid, rotated -2.7 degrees, 27.42 m south front, 35.45 m north front, 60.54 m deep, 8.04 m west step. Straight runs consolidated to centimetre precision. Registered CityGML moved about 0.16 m west and 0.91 m north in block axes to fit that outline. Roof survey simplified to 5.9 m courtyard, Water 19.1/25.9/28.6 m, Plymouth 18.6/21/24.2 m with 27.3/30.7 m return and 34 m core (footprint height 33.33 m), estimated plant to 34.76 m. Steel duplex interpreted within west roof projection from photos, its bracing, openings, floor intervals, concealed returns, terrace finishes and equipment estimated. Replace only anchor 116 near local zero. No existing or planned adjoining custom mesh in adjacency check. Generated 113 at x -19.2 to -19.16 intrudes about 0.15-0.19 m on west from y -3.91 to 27.44, cut inside this strip of our parcel only. Its lower Water annex ends near -11.68. East 123 starts at 16.23-16.30. Leave small registration gaps on those sides and retain both neighbors.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000037, DOITT 1257493, BBL 3000317503, object 67733",
+      "use": "Photogrammetric perimeter, placement, constructed status and 109.343 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000317503, BIN 3000037, DOITT 1257493",
+      "use": "Brooklyn block 31 lot 7503, identity, residential count, nine floors and 2010 year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257493, BIN 3000037, BBL 3000317503, tile 3/1_-8 command 116. Side checks 113 (DOITT 650213 BIN 3000036) and 123 (DOITT 611019 BIN 3335864)",
+      "use": "CityGML tiers, setbacks, replacement anchor and checks of adjoining generated walls",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/qm/qmw4wl7r0mc9nrze.jpg",
+      "use": "S9 Architecture via Archinect, capture year unknown. Two glazed stories behind rust steel diagonals, deep upper fascia and adjacent concrete parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/e7/e7fzzpf9mzh5f0hr.jpg",
+      "use": "S9 Architecture via Archinect, capture year unknown. Plymouth oblique, four high bays then two stepped down and three beneath penthouse, paired steel inserts and garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/0g/0g2eujyigbmjw09w.jpg",
+      "use": "S9 Architecture via Archinect, capture year unknown. Street view up past brick party wall, projecting open braced frame and solid soffit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/xo/xo7g6fth03195m0b.jpg",
+      "use": "S9 Architecture via Archinect, capture year unknown. Water Street at dusk, 205 entry at left, vertical screens, shallow canopy and dark gridded windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.com/firms/project/149938824/205-water-street-brooklyn/149985992",
+      "use": "S9 project attribution, cast concrete and identification of Plymouth cantilever."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/BUILDING_EDITOR/putImages/cf5d6c50-8337-4ca0-aa56-6dd70149ea5a/1c37267b-d2d6-4ad1-b34d-b3e4a9457580/origin.jpg",
+      "use": "Compass, undated Water frontage. Bronze door between screened openings, double height entry adjoining low brick building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/f058f8f36e3fda7b7cde572b9501ed17-full.webp",
+      "use": "Zillow-hosted photograph, year unknown. Water west three bays seven stories, adjacent front steps down two stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/finance/downloads/pdf/rolling_sales/rollingsales_brooklyn.pdf#page=108",
+      "use": "NYC Finance rolling sales to October 2026, continued use of 205 Water Street for block 31 condo parking."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up, level 20 rows 394278-394282 columns 308786-308790. Two pale roof bars across a dark courtyard, west core to north, small southwest headhouse on Water wing, east terrace and divided roof gardens. Broader Plymouth frontage abuts large glazed roof neighbor on west. Visual observations only."
+    }
+  ]
+}
