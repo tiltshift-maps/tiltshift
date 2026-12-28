@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/60-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1871 five-storey loft condominium with retail, also addressed as 58–60 Greene. NYC footprint corners in the city frame give 15.306 by 28.88 m on a 122.745 degree inward bearing, centered at -74.00088668, 40.72282505. Used this outline over nominal PLUTO 50 by 92 ft. Footprint roof 92 ft (28.04 m) agrees with CityGML penthouse at 28 m. Command 186 has front y -13.85 vs -14.44 and left edge x -6.97 vs -7.653 in street-facing axes. Shifted roof breaks about -0.69 x and -0.58 y, snapping perimeter to footprint at both scales. Front terrace 24.2 m, rear 24.4 m, rear one-storey strip 5.2 m. Simplified small survey jogs. Center mask isolates 186 near (0,0). Pending 62 Greene shares left footprint line, so cut only the interior 0.8 m strip there where generated 189 projects to x -6.92. Opposite side matches 468 Broome batch silhouette at x 7.65 to y -1.26 within rounding. Its generated substitute 181 stops around x 8.33, leaving a temporary seam before integration. No neighboring custom cuts. Estimated facade subdivisions, projecting ironwork, stairs, lighting, rear glazing, terrace finishes, roof fixtures and three skylights reaching 28.91 m. No signage or art reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007255, DOITT 59924, mapPLUTO BBL 1004857502, object 1083569. Shared edge with BIN 1007256, DOITT 265165, BBL 1004850003",
+      "use": "Constructed outline, position, orientation, party line, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004857502, BIN 1007255, DOITT 59924",
+      "use": "Lot label, single building, residential mix, floor count, age and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 59924, BIN 1007255, BBL 1004857502. Tile 3/-2_-4 commands 186, adjoining 189 (DOITT 265165, BIN 1007256, BBL 1004850003) and 181 (DOITT 639023, BIN 1007280, BBL 1004850040)",
+      "use": "Roof subdivisions and heights, registration, anchor isolation and generated party wall checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/60-greene-street",
+      "use": "Roebling Team, undated. Address range 58–60, condo lot and penthouse history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.watchesofswitzerland.com/pages/showrooms/wos-soho",
+      "use": "Watches of Switzerland, current SoHo showroom listing checked 2026. Confirms retail address 60 Greene."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/b50db0c58a3e321e998f74061536c628-se_large_800_400.webp",
+      "use": "StreetEasy via Zillow, 60 Greene Street building photograph, capture year unknown. Six bays across four diminishing upper rows, pale bracketed cornice, rusticated edges and off-center light fire escape between pale iron and red brick neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hodinkee-production.s3.amazonaws.com/uploads/images/1604263604961-teoedfux9s-938bc53bccd93f8b06896ba62c0ec7d0/WOS_Soho_Exterior2.jpg",
+      "use": "Hodinkee, 2020 upload, capture year unknown. Oblique storefront photo shows fluted upper shafts over smooth bases, relief panels, dark steps and slender rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.watchesofswitzerland.com/cdn/shop/files/SoHo_Exterior.jpg?v=1733505721&width=880",
+      "use": "Watches of Switzerland SoHo exterior, capture year unknown. Paired display panes, doors to right, transoms, pale capitals and barred balcony above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394204–394207 columns 308743–308745. North-up photo shows dark inset roof with three bright radial lights and repeated edge units, lower front and back strips. Brown roof with tank and four lights belongs to 62 on the north side. Qualitative only."
+    }
+  ]
+}
