@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/57-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "RH Guesthouse New York at 55 Gansevoort, also 57–61, PLUTO 57. H2 five stories. RH and PLUTO give 1887 versus footprint 1910. The full city footprint in pack metres gives 334.16 m², 31.86 m straight frontage at 0.38 degrees and 15.32 m west depth. Used the 62.36 ft (19.01 m) roof and CityGML 18.5 m main plane as cornice limits. Command 17 roof displaced roughly +0.11 east, -0.92 north relative to footprint, so both levels follow the footprint throughout. Its old 22.9 m east bulkhead is absent on the 2024 pool deck. Estimated rear plant up to 22.39 m instead. Only anchor (-0.02,-0.02) masked. Commands 16 and 33 meet west and tip boundaries within survey rounding without intrusion, no custom or planned adjoining meshes listed. No cuts. Full-height blind lot walls assumed where unverified. Original estimates for bay spacing, sash, trim, dining enclosure, canopy, plant, pools and furnishings. No imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+      "use": "Full photogrammetric plan, coordinates, roof height and shared edges",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+      "use": "Lot address, H2 class, floor count and age comparison",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+      "use": "Registered roof levels, offset check and neighboring survey context in 3/-3_0 command 17",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/07/RH-one-pager_david-002.jpg?quality=80&w=685",
+      "use": "Meridian Investment Sales via Commercial Observer, July 2023 publication, capture date unknown. Daylight oblique shows weathered reddish brick, four upper sash rows, rounded single-window end, black bracketed cornice and long suspended canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/wlzmdirin2hy/6yUOkCBfRyNdTyvTrPbEaS/38cf14b06e4e58ef5bc0a412d1d47ba5/RH_Guesthouse_New_York_HOS3_Straight_on_facade_CU_front_doors_0056_MHHOSPITALITY-scaled.jpg",
+      "use": "LUXE Interiors + Design, published 2024, capture year unknown. Straight-on evening photograph shows center opening in framed glass enclosure, hanging lanterns, iron posts, vertically divided sashes and rectangular stone heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://uncrate.com/assets_c/2022/09/rh-guesthouse-1-thumb-960xauto-151111.jpg",
+      "use": "Uncrate, September 2022 image directory, capture year unknown. Oblique view shows projecting cornice bands, regular brackets, rooftop clipped trees and glazed canopy rods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ir.rh.com/news-events/detail/10/rh-announces-the-opening-of-rh-guesthouse-new-york",
+      "use": "RH 2022 release confirms 55 Gansevoort, triangular loft conversion, roof garden and pool, dining and private residence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9661/57-61-Gansevoort-St-New-York-NY-10014/",
+      "use": "Hotel address alias 57–61 for 55 Gansevoort."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308725–308728 rows 394140–394142. North up. Long pool on south edge, small blue basin at east tip, light terrace and repeated furniture, grouped mechanical equipment behind on northwest wedge, lower adjoining roofs and dark street canopy."
+    }
+  ]
+}
