@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/69-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "69 Greene Street, west side of Greene, one five-storey loft and retail building. NYC coordinates in pack metres give 11.414 by 25.335 m at 57.253 degrees, retaining the intermediate wall vertices. PLUTO's 100 ft depth is not the roof outline. Using the polygon rather than the inconsistent area field. The 77.35 ft (23.58 m) footprint roof figure falls near the upper window heads. Use the more detailed tile roof planes at 25.4 and 28.8 m as parapet and bulkhead tops, estimating deck 0.53 m below coping. Command 247 anchor within 2 cm of origin, removed alone with 3 m square. CityGML local x -6.41 to 5.0 and y -13.29 to 12.06 imply correction +0.71 across and +0.61 inward, also applied to the front left 4.34 by 2.66 m enclosure. Both levels meet planned 67 and 71 at surveyed x about +/-5.707. Generated 200 ends near -6.42 (temporary gap), 249 starts about +5.71 within tile rounding. No cut or custom neighbor. Rear court remains open. Floor divisions, warm painted iron, dark escape, raised entries, arch returns and panes estimated by eye. Rear bays, small plant, seams and roof finishes conjectural. No interior connection modeled. Construction dates differ between city (1877) and architect (1860), not used for geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007294, DOITT 275603, BBL 1004860025; adjoining BIN 1007295 DOITT 361699 BBL 1004860026 and BIN 1007293 DOITT 807795 BBL 1004860023",
+      "use": "Photogrammetric footprint, alignment, roof datum and shared edges at 67 and 71 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860025, BIN 1007294, DOITT 275603",
+      "use": "Address, five storeys, residential units and district. Lot dimensions checked separately from footprint.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275603, BIN 1007294, BBL 1004860025; adjacent DOITT 361699 BIN 1007295 BBL 1004860026",
+      "use": "Roof faces, bulkhead, heights and alignment check against generated commands 247 and 200 in 3/-2_-4.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2026/09/69-Greene-Facade.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2026 upload path, capture undated. Five bays with blind left panels, one further infill on second floor, four stacked balconies, rounded corners, stepped cornice and raised mass above left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/09/Ken-Bernstein-69-Greene-St-credit-Propertyshark.jpg",
+      "use": "PropertyShark via Commercial Observer, 2026 publication, capture date unknown. Street photo at right shows dark stair flights rising right, pale columns, central double entry between displays and separate doors at right, dark steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/09/acadia-buys-soho-69-71-greene-street/",
+      "use": "Commercial Observer 2026 sale distinguishes interconnected but separate 69 and 71–73 Greene buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.burton.com/store/101869/burton-flagship-nyc",
+      "use": "Burton NYC flagship listed at 69 Greene St, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?res-area_page=soho",
+      "use": "Architect identifies masonry and iron facade and residential conversion at 69."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394202–394204 columns 308743–308745. At tile 308744.38,394203.84, pale flat rectangular roof between parallel buildings, raised shaded block near southern street end, small fixtures near frontage, clear rear break. Qualitative only."
+    }
+  ]
+}
