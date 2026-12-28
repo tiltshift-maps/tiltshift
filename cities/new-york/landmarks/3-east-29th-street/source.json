@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/3-east-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Church of the Transfiguration (Little Church Around the Corner), public entrance 1 East 29th Street, PLUTO label 3 East 29 Street. One connected church only. Separate west rectory, garden gate, statuary and modern parish house at Sky House excluded. NYC footprint rotated -28.97 degrees, about 50.19 by 30.35 m overall, retaining steps and curved apse to centimetre rounding. Single surveyed 32.62 ft (9.94 m) roof used for east service range. Four PLUTO floors are a lot attribute. No matched church CityGML planes. Estimated nave eaves 6.7 m and ridge 11.85 m, crossing 12.7 m, canted belfry roof 15.05 m plus 0.4 m crest, west tower including cross 19.41 m. Bay sizes, hidden roofs, flues and plant illustrative. Tile anchor near local (-0.01,-0.03) isolated in 3 m mask. West and rear generated walls intrude about 0.53 and 0.75 m, clipped on church side only. Both custom Sky House meshes have a 12.4 m soffit over the east wing, with wall at x about 22.62, met by rounding east edge inward 1 cm. Keep the roof below that overhang and leave the street front in place. Five inferred garden trees retained at tile positions with estimated 3.4–6.4 m heights to reduce crown interference.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016926, DOITT 416956, BBL 1008590006, object 1055576, 3/1_1/157",
+      "use": "Photogrammetric perimeter, orientation, origin, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590006, BIN 1016926, DOITT 416956",
+      "use": "Tax label, 1849 construction, M1 class and four reported floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent 3/1_1 commands 155 (DOITT 679466 BIN 1016925 BBL 1008590005), 158 (DOITT 314492 BIN 1016945 BBL 1008590083), 160 (DOITT 314007 BIN 1016944 BBL 1008590077)",
+      "use": "Survey neighbor offsets for clipping intrusions at the west and rear lot lines only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.littlechurch.org/welcome",
+      "terms": "reference-only",
+      "use": "Parish name, nickname, active congregation and public address at 1 East 29th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/site/marble-collegiate-church-church-of-the-transfiguration/",
+      "terms": "reference-only",
+      "use": "Historic Districts Council, Gothic Revival red brick and brownstone, tower entrance with cross, distinct rectory and lychgate."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/Church-of-the-Transfiguration-1-E.-29th-Street-3.jpg",
+      "terms": "reference-only",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Three pointed louver openings over large stained glass in the angled tower, green standing seams and round chapel end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/Church-of-the-Transfiguration-1-E.-29th-Street-5.jpg",
+      "terms": "reference-only",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. West tower with paired pointed openings behind gate, separate mansard rectory at left."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/Church-of-the-Transfiguration-1-E.-29th-Street-6.jpg",
+      "terms": "reference-only",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Paired aisle lancets, projecting buttresses and pointed dormer behind gate."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/Church-of-the-Transfiguration-1-E.-29th-Street-8.jpg",
+      "terms": "reference-only",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. West-facing double wood doors beneath pale pointed arch and gable cross, smaller arches on round end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/67c4f1757a9a271c92acd764/e4e873cc-e866-4fc5-bbd8-d63bfed3f3e0/big+city+church+%28marquee%29.jpg?format=1000w",
+      "terms": "reference-only",
+      "use": "Church of the Transfiguration parish courtyard panorama, undated. Confirms sequence of entry, dormer, stepped masonry and louvered tower around open garden."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/little-church-around-the-corner-gets-tower/55",
+      "terms": "reference-only",
+      "use": "Sky House has the new parish house at its base next door."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, NYC Orthos 2024, level 20 rows 394118–394121 columns 308787–308790. North-up view shows long green roof with small projections behind open garden, darker intersecting hips and green-edged polygonal tower, eastern end occluded by adjacent high-rise."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-landcover",
+      "record": "2017 canopy, tile 3/1_1, church garden at BIN 1016926 DOITT 416956 BBL 1008590006, generated tree seeds 195, 65, 131, 179 and 166",
+      "use": "Retain five generated canopy positions using smaller illustrative trees around the nave and chapel.",
+      "url": "https://data.cityofnewyork.us/d/he6d-2qns",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
