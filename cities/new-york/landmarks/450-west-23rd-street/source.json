@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/450-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original Fitzroy townhouse co-op, 450 West 23rd Street only. One 1856 C6 building, five units. Five exposed street levels plus a recessed sixth reconcile the photographs with PLUTO and the survey. NYC footprint about 7.29 by 15.92 m at -29.06 degrees, centered at -74.00339997, 40.74713368. Retain plan and register to the contiguous CityGML row (+0.55 m along local X, -0.75 m Y). Use actual facade endpoints (-3.084,7.191) to (4.188,7.228), rear y -8.71 and party edges interpolated on 452 and 448 to avoid centimetre-scale tile rounding overlaps. No adjacent custom mesh recorded. Only the anchor near (0,-0.033) is masked, others at (-7.115,-1.125) and (8.28,-5.156) remain. Use tile roof heights 19.1, 22.2 and 18.4 m with breaks at y 2.31 and -3.39 in preference to the single 71.3 ft (21.73 m) roof field. Parapets, deck finishes, flues, vent strip, skylight, window dimensions, ornament, fence extent and especially rear and setback openings are estimates. Roof maximum 22.2 m at both details.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012711, DOITT 476273, BBL 1007200072",
+      "use": "Photogrammetric plan, placement, 71.3 ft roof, constructed status and 1856 date. Neighbor outlines at 452 and 448 checked for party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012711, DOITT 476273, BBL 1007200072",
+      "use": "Manhattan 720 lot 72, address, C6 use, units, age and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012711, DOITT 476273, BBL 1007200072",
+      "use": "Registered roof faces and common walls in tile 3/-2_1 command 353. Checked west 352 (DOITT 135709 BIN 1012712 BBL 1007200073) and east 336 (DOITT 390481 BIN 1012710 BBL 1007200071).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/450-west-23rd-street/29103",
+      "use": "CityRealty, December 2026 check of continuing residential co-op identity at 450, Fitzroy row association and five street stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/450-w-23rd-st-manhattan-ny-10011/281910713432170309/",
+      "use": "Compass building gallery associates exterior and doorway with 450 W 23rd St, Manhattan."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/565351842c439f68f17f806f396e3a15798637ec.jpg",
+      "use": "Compass, 17 May 2017 per EXIF. Three bays of pale stone, five street levels, diminishing sash heights, straight projecting lintels, dark paired cornice brackets and entrance on viewer left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/e1fbd2a88b50d9563b998cff1b61ef09901a3d89/640x480.jpg",
+      "use": "Compass entrance close-up, capture year unconfirmed, accessed 2026. Twin glazed wood leaves in recessed stone surround, two small sconces, ironwork and tall lamp at garden rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/smart/400x225/webp/c8/60/450-West-23rd-Street-c86069599c177520c3de4eecc0ac90581352b3f7.jpg",
+      "use": "CityRealty roof terrace listing photograph, capture year unknown, viewed 2026. Low pale parapet with dark coping and paired capped flues."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394111–394113 columns 308736–308738. Short roof between brighter west and deeper east buildings, dark street terrace, pale middle with narrow side equipment, tan rear with rectangular feature. Visual comparison only."
+    }
+  ]
+}
