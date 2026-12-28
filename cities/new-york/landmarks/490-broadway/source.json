@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/490-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "E. V. Haughwout Building, 488–492 Broadway / 440 Broome Street. NYC OTI BUILDING and DCP PLUTO agree on 1857. One five-story store and loft. Photogrammetric plan in city metres rounded to cm, with redundant collinear points suppressed. Broadway 20.22 m and Broome 31.41 m take precedence over PLUTO nominal 60 by 100 ft. Rear leg 11.75 m, return 6.24 m, inset 5.77 m. Roof 75.13 ft (22.90 m). Tile 3/-2_-4/383 anchor (+0.02,+0.01) alone in 3 m square. Both levels retain 25.05 m common line with pending 494 Broadway (384), matching within tile quantization. At 438 Broome the NYC footprints share endpoints but 382's CityGML edge starts (+0.13,-0.94) m from our SE corner and ends (+0.10,-0.92) m from the return, leaving about 0.6 m perpendicular clearance. Preserve the true line and notch without moving the storefront, extending over the boundary or cutting neighbors. Four graduated tiers of nine and fourteen arches. Estimates include floor divisions, warm grey paint, moldings, door layout, stair spacing and concealed masonry. Dark flat roof with inferred twin rooflights, rail, small housings, plant and probable sprinkler tank near the rear Broome corner. Equipment locations and sizes including 29.91 m tank apex are illustrative. No image-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007227, DOITT 107875, BBL 1004830001. Shared edges checked with BIN 1007228, DOITT 479811, BBL 1004830003 and BIN 1007241, DOITT 299907, BBL 1004830038",
+      "use": "Placement, photogrammetric outline, roof height, replacement anchor and shared walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830001 (BIN 1007227, DOITT 107875)",
+      "use": "Lot identity, class O5, single building, age, floor count and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 299907, BIN 1007241, BBL 1004830038, tile 3/-2_-4/382",
+      "use": "Check neighboring survey wall registration only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bblclub.com/property/1-483-1/overview/490-Broadway-Manhattan-Ny-10012",
+      "use": "Alternate addresses 488 and 492 Broadway and 440 Broome for the 490 Broadway lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/17dcp097m_eas.pdf#page=45",
+      "use": "NYC Planning identification of E.V. Haughwout at 488–492 Broadway with two cast iron fronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny0300/ny0379/data/ny0379data.pdf",
+      "use": "Library of Congress HABS NY-5459 text. Nine and fourteen bays, center doors, transoms, flat roof and history of sprinkler tank support."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/E.V._Haughwout_Building%2C_Broadway%2C_New_York.jpg/960px-E.V._Haughwout_Building%2C_Broadway%2C_New_York.jpg",
+      "use": "Kenneth C. Zirkel, Wikimedia Commons, 2017 street corner photograph. Central clock in second tier, four rows of arches, deep bracketed crown, glazed corner and fire stairs on Broome."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/65535/55043280814_cce954149d_b.jpg",
+      "use": "JFCiesla via Flickr, 13 January 2026, DSC03489. Extant pale Broome elevation with light metal escape near Broadway, tall base columns, blocked lower panes and doorway near far end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/10/E.V._Haughwout_Building_1-1024x768.jpg",
+      "use": "SoHo Broadway Initiative reproduction of Wikimedia Commons E.V. Haughwout Building 1, 2008. Close view of main and smaller secondary shafts, keyed arch rings, brown sash divisions and short balustrades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/06/15032059/4354297a3f0a0f92ea494cf5c5b9f408.jpg",
+      "use": "Village Preservation, Carole Teller archive, capture year unverified, posted 2020. Historical view of pedestal panels and crossed escape rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, z20 rows 394208–394211 columns 308747–308750. Dark corner roof northeast of crossing, pale inset perimeter, twin strips leading to light housing by rear notch, plant and round cap near Broome, distinct from long narrow roofs alongside."
+    }
+  ]
+}
