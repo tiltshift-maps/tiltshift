@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/67-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Cast Iron House, 67 Franklin Street (residential lobby), 361 Broadway (James White Building). NYC ring in city metres rotated -30.871459 degrees, omitting two collinear points. Franklin 50.29 m, Broadway 15.90 m, southwest recess 11.77 by 3.60 m, polygon about 742 square metres. 97.4 ft (29.69 m) roof, CityGML 30.1 and 33.3 m planes. Use 30.1 for the glazed roof and 33.3 for the south service core at both levels. Estimate historic cornice at 23.68, terrace, upper setbacks, penthouse framing, roof grilles, vents and light court windows. PLUTO RM, one building, nine levels including internal divisions. Model six exterior storeys plus the two penthouse levels. City records give 1915 but historic sources date the original to 1881-82. No lettering or surface imagery. In axes along the southern boundary, CityGML is displaced about +0.58 m along and -0.72 m across. Use current footprint throughout. Command 1 anchor within 0.03 m of centre, small replacement excludes commands 39 and 0 at about 34 and 12.45 m. Match planned 71 Franklin along C-D, trimming only its generated intrusion with an inboard strip (about 6.47 square metres overlap in full detail). The south survey wall recedes about 0.7 m at full detail and meets the line at level 2. No extension across that seam. Keep west notch open.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001905, DOITT 78020, BBL 1001747505, object 1038667. Shared west line with BIN 1001904, DOITT 582465, BBL 1001740028",
+      "use": "Photogrammetric ring, placement and roof height. Checked construction year and shared boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001747505, BIN 1001905, DOITT 78020",
+      "use": "Lot address, class, floor and building counts and recorded age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 78020, BIN 1001905, BBL 1001747505. Adjacent DOITT 582465 BIN 1001904 BBL 1001740028 and DOITT 840549 BIN 1001906 BBL 1001740033",
+      "use": "Matched CityGML roof elevations and shoulder, survey anchor and boundary checks in 3/-2_-5 commands 1, 39 and 0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1225.pdf",
+      "use": "NYC LPC designation. James White Building, six bays on Broadway, eighteen on Franklin, stepped entablatures and pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://6tocelebrate.org/neighborhoods/tribeca/",
+      "use": "Historic Districts Council distinguishes 359 Broadway from the corner landmark at 361."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/cast-iron-house",
+      "use": "Current condominium name, 67 Franklin and active listings. Disregarded conflicting 359 Broadway alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dma-ny.com/projects/cast-iron-house",
+      "use": "Dean Maltz Architect. 1882 completion, internal duplexes, cantilevered ninth floor above terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architecturalrecord.com/articles/15273-cast-iron-house-by-shigeru-ban-architects",
+      "use": "Architectural Record 2021. Broadway retail, residential lobby moved to Franklin loading dock with glass and steel canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architecturalrecord.com/ext/resources/Issues/2021/09-September/Cast-Iron-House-01-B.jpg",
+      "use": "Architectural Record, Michael Moran, published 2021, capture year unconfirmed. street corner at dusk, dark sash, tall display glazing, high Franklin plinth and end lobby"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architecturalrecord.com/ext/resources/Issues/2021/09-September/Cast-Iron-House-03.jpg",
+      "use": "Architectural Record, Michael Moran, published 2021, capture year unconfirmed. upper oblique, white floating frame, recessed lower glass, terrace and rooftop screen"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2014/05/w-wheeler-smiths-1882-no-361-broadway.html",
+      "use": "Daytonian in Manhattan, Nicolas Lemery Nantel, first photograph (361 Broadway-4.jpg), 2014. Street view during works, paired heavy dentil courses, square end piers and varied column bases. Scaffolding excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394224-394227 columns 308734-308737. North up, southwest corner of intersection, long white rim, inset roof, paired dark gridded fields, south equipment, exposed Broadway terrace and lower western neighbor."
+    }
+  ]
+}
