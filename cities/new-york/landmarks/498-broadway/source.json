@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/498-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "498–500 Broadway, east side between Broome and Spring. PLUTO 498 Broadway, one five-story K4 building dated 1859, retail marketed as 500. NYC footprint projected in pack metres gives 13.814 by 29.975 m, axis into lot 33.09 degrees south of east, nominal 73.16 ft (22.30 m) roof. Use polygon over rounded PLUTO 46 by 92 ft building fields. Survey command 386 has 25.0 m high portion and 9.6 m rear tier about 5.23 m deep. Interpret first as upper envelope, with estimated 23.86 deck, 24.4 dark cornice and 25 m bulkhead and ladder tips at both details. Move CityGML back to footprint, about 0.70 m toward 504 and 0.60 toward Broadway. Match pending 496 and 504 walls throughout, including slight shear. No existing custom contact. Replace only central anchor (-0.01,-0.03 in axes toward 504 and street), clip 504 survey intrusion inside north edge only. Temporary gap to shifted 496 and front misregistration of neighbors until they are replaced. Storey splits, relief, colors, escape, rear openings, roof patch, skylights, service equipment and exact functions estimated. No signs or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007230, DOITT 826802, BBL 1004830005",
+      "use": "Photogrammetric outline and center, nominal roof height and comparison with planned adjoining walls at 496 (BIN 1007229, DOITT 173554, BBL 1004830004) and 504 (BIN 1079922, DOITT 302381, BBL 1004830007).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007230, DOITT 826802, BBL 1004830005",
+      "use": "CityGML survey tiers via tile 3/-2_-4 command 386. Check registration and intrusion against commands 385 (DOITT 173554) and 393 (DOITT 302381).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007230, DOITT 826802, BBL 1004830005",
+      "use": "Lot label, class, age, story and building counts, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.apartments.com/498-500-broadway-new-york-ny/pwm26xs/",
+      "use": "Apartments.com listing, checked 2026. Combined address and retail under residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.victoriassecret.com/us/ny/newyork/lingerie-1987.html",
+      "use": "PINK store directory, 2026. Current storefront identity and use of 500 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailboss.co/wp-content/uploads/2026/06/1778876711488.jpg",
+      "use": "RetailBoss, June 2026 publication. Cream fluted columns, spreading capitals, transoms over five retail bays, central door and dark plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://weismannyc.com/wp-content/uploads/2026/08/498-500-Broadway-New-York-NY-Building-Photo-1-LargeHighDefinition.webp",
+      "use": "Weisman NYC, uploaded 2026, capture undated. Oblique street photograph shows separate right doorway, inset base panels, bracketed hoods, black sashes and left metal stair next to pale arcaded neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/85/85f055515fab38bb0c1739832ea2a78295d722a0/500-broadway.jpg",
+      "use": "CityRealty 500 Broadway exterior, earlier storefront, capture year unknown, consulted 2026. Four tiers with close center pair between two singles on each side, abbreviated attic, edge quoins and heavy dark crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308748–308750 rows 394207–394210. East of Broadway between narrow dark roof and large pale connected roof. Light field with darker square near street, paired dark openings, long parallel runs on north half and cluttered lower rear."
+    }
+  ]
+}
