@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/35-washington-square-w",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "NYU Lipton Hall, formerly Hayden Residence Hall. The 35 Washington Square W lot has one H8 building with its main door at 33 and a secondary Washington Place portal (64 alias). Age is uncertain: both city records say 1955 but historical accounts include earlier construction. The PLUTO 110 by 150 ft frontage/depth accords with a 33.40 by 45.39 m maximum footprint including the stepped rear. Used the photogrammetric ring in local metres, rounded and squared within about 2 cm at -32.8146 degrees. Tile 3/-2_-2 anchor 382 is within 3 cm of origin, levels 1 and 2 within 0.06 m. Only this anchor falls in the 2 m square replacement. Compared street and rear corners and translated CityGML approximately -0.60 local X and +0.70 local Y, snapping outer edges to the footprint throughout. At planned 37 the walls meet on Y -17.16 from X -7.77 to 0.63 and 10.77 to 20.85. Current 380 stops about 0.7 m short. Rear 383 reaches X -23.91 instead of -24.54, clipped only within our rear projection. Batch 135 West 4th silhouette clears by 0.53 m. Roof planes 4.6, 6.9, 10.7, 27.3, 45.6, 49, 51.8 and 60.2 m from tile survey, using the last for the core at both levels (footprints height 199.557 ft or 60.82 m). Interpreted 16 floors including setback, nine on lower street wing. Estimated floor pitches, opening sizes, grille divisions, less visible court and west bays, stonework, parapets, vents, planters, flags and finishes. Minor plant simplified. Original illustration, no image measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008875, DOITT 394078, BBL 1005520024",
+      "use": "Photogrammetric perimeter, orientation, anchor and height check. Also compared shared boundaries with BIN 1008877 DOITT 724426 BBL 1005520026 and BIN 1008874 DOITT 250798 BBL 1005520016.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1008875, DOITT 394078, BBL 1005520024",
+      "use": "Single lot, H8 classification, 16 floors, address and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1008875, DOITT 394078, BBL 1005520024",
+      "use": "Registered roof faces and heights via tile 3/-2_-2 command 382. Compared adjoining planes at 380 (BIN 1008877 DOITT 724426 BBL 1005520026) and 383 (BIN 1008874 DOITT 250798 BBL 1005520016).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://housing.nyu.edu/summer/reserve-space/residence-halls/",
+      "use": "NYU Housing current residence and 33 Washington Square West address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mad-nyc.com/projects/lipton-residence-hall",
+      "use": "Matiz renovation account connects Hayden with Lipton at 33 and describes window replacement. Its 17 stories differ from PLUTO and Turner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/report/1005520024",
+      "use": "LPC address cross-reference on the 35 lot report ties BIN 1008875 to 33 Washington Square West and 64 Washington Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://meet.nyu.edu/wp-content/uploads/2020/06/Lipton-One.jpg",
+      "use": "MEET NYU photograph, posted 2020, capture year unknown. Looking along the park edge: the ornate balcony belongs next door. Lipton has a lower red brick entry range with a light cornice, dark divided windows, two projecting flags and planters. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ep-turnerconstruction-prod-asdcetgubtducba3.z01.azurefd.net/uploads/39636-001.jpg",
+      "use": "Turner Construction photograph, 2023 EXIF. Corner view shows paired wide casements separated by slits, rusticated piers, upper finials, arched park doorway and tall pale secondary door surround beneath two stacked windows. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.turnerconstruction.com/projects/new-york-university-lipton-hall",
+      "use": "Turner identifies the corner photograph and confirms 16 stories at 33."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308747-308750 rows 394170-394173. North-up visual check only. Pale long roof along Washington Place, square raised core towards park, small round vent toward rear, stepped back end and shadowed lower roofs abutting the next building south."
+    }
+  ]
+}
