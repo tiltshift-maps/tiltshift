@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/66-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Two Trees' 66 Water Street (historic 66–72, associated with Benson's sugar refinery), DUMBO. Only BIN 3335868, excluding the adjoining four-story 64 facade even though the LPC lists both under lot 16. The adjacent plan labeled 62 is separate command 8. NYC projected outline rotated -2.55 degrees, collinear points consolidated and rounded to centimeters. Front 27.05 m, main depth 29.49 m versus PLUTO 87.92 by 96.17 feet. Use five floors per LPC, photos and PLUTO despite tile estimate of six. Footprint roof 59 ft (17.98 m), modeled CityGML main deck 18.4 m, southwest 9.61 by 10.24 m wing 14.4 m, two raised roofs 20.5 and 20.7 m. Corrected tile roof displacement about +0.16 m along local X and -0.91 m along Y by using footprint edges throughout and shifting rooftop structures back. Planned west and east contacts at X -12.39 and 14.66, south wing meets 57 Front at Y -21.30. Generated 30 Main starts near 14.8, 57 Front ends near -22.2, leaving temporary gaps until their planned replacements. Southwest wing separated from western neighbor. Only anchor 7 near (0,0) in 3 m square, no cuts. Trim, colors, shop and access details, floor spacing, court openings, parapets, skylights and mechanical cluster are estimates. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3335868, DOITT 510381, BBL 3000360016. Adjacent DOITT 711368, 966280, 1263692 and 254443.",
+      "use": "Footprint, orientation, height comparison and common walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3335868, DOITT 510381, BBL 3000360016. Tile 3/0_-8 command 7, neighbors 6 and 5 (DOITT 966280 and 254443).",
+      "use": "Roof tiers, offset, bulkhead dimensions and survey anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000360016, BIN 3335868, DOITT 510381",
+      "use": "Water Street lot label, five floors and main block size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://twotreesny.com/apartments/66-water",
+      "use": "Two Trees residential listing, checked 2026. Confirms current building identity, loft use and retail below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=148",
+      "use": "NYC LPC DUMBO designation report (2007), historic numbering and distinct 64 facade, four plus one stories, twelve bays, sash, tie rods and ramp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=210",
+      "use": "NYC LPC figure 10 by Christopher D. Brazee, published 2007, capture year unspecified. Street perspective shows taller pale east neighbor, lower west facade, long cornice brackets, iron piers and projecting shop canopies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/89/899293e231350150a55b266b15b55d60362ce7f1/66-water-street-00.jpg",
+      "use": "CityRealty exterior 00, capture year unspecified, viewed 2026. Frontal street photo shows red masonry, pale upper lintels above ochre lower ones, dark sash bars, small cornice teeth and paired cross ties."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024 zoom 20 columns 308771–308773 rows 394280–394283. Pale roof between a shorter narrow west building and tall east terrace, south court, lower southwest return, central oblong cap, transverse west cap and plant toward rear. Qualitative inspection only."
+    }
+  ]
+}
