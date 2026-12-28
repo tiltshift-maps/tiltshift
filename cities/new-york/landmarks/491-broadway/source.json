@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/491-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "491 Broadway (491–493 Broadway / 446 Broome Street), one 12-storey converted loft wrapping the separate 489 corner. PLUTO gives 1896 and footprint 1897. The projected photogrammetric ring measures 358.78 m², 9.58 m on Broadway and 7.74 m on Broome with 38.55 m overall depth. Use polygon centroid and -33.4941° rotation, retaining the clipped west corner and stepped common wall with batch 489 (22.92 m maximum, survey command 169 at 20.9 m) at both levels. Western command 392 meets the bevel. The 0.65 m square selects only 171 at local (-0.015,0.014) in the recess. Registered roof edges run about +0.60 x and -0.69 y from the plan, corrected back to it. Northern edge meets batch 495 at y 5.396 (7–16 mm beyond survey). Clip only the temporary 172 intrusion from y ~4.70 to the survey edge. No street line moved. Footprint roof 165.76 ft (50.52 m), modeled with more detailed CityGML faces at 51.9, 54.2, 55.3 and 56.2 m. Rectified upper rectangles, estimated parapets, tank, skylights, floor spacing, side openings, colors, shop divisions, escape and simplified ornament. Broome escape estimated with eleven wall-braced landings and ten rising flights. Four principal posts per landing remain in overview. Photographs consulted qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007253, DOITT 64355, BBL 1004840026; adjoining BIN 1007254 DOITT 234812 BBL 1004840028, BIN 1007252 DOITT 277186 BBL 1004840024 and BIN 1079142 DOITT 800944 BBL 1004840031",
+      "use": "Placement, plan, roof datum, constructed status and party wall checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004840026, BIN 1007253, DOITT 64355",
+      "use": "Address, building count, age, use and storeys.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 64355, BIN 1007253, BBL 1004840026; neighbor DOITT 277186 BIN 1007252 BBL 1004840024",
+      "use": "Four roof levels and check of generated northern intrusion in tile 3/-2_-4 commands 171 and 172.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/records/pdf/DOB-Drawings_Finding-Aid_REC0074.pdf#page=36",
+      "terms": "reference-only",
+      "use": "NYC Municipal Archives, block 484 lot 26 address range and Broome alias, distinct from 489 and 495."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/491-Broadway.pdf#page=2",
+      "terms": "reference-only",
+      "use": "J. Peu-Duvallon, April 2026 via NYC LPC. Corner view shows exposed brown brick, sparse side sashes and high court rising behind the shorter red corner building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/491-Broadway.pdf#page=6",
+      "terms": "reference-only",
+      "use": "J. Peu-Duvallon, April 2026 via NYC LPC. Broadway overall view shows shop glazing and left entrance, buff masonry, narrow outer bays flanking paired center windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/491-Broadway.pdf#page=7",
+      "terms": "reference-only",
+      "use": "J. Peu-Duvallon, April 2026 via NYC LPC. Upward detail shows radiating fanlight, side pediments, console cornice, attic and three dark peaked dormers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/491-Broadway.pdf#page=12",
+      "terms": "reference-only",
+      "use": "J. Peu-Duvallon, April 2026 via NYC LPC. Broome street photograph at left shows three arches below broad divided loft windows and dark exterior fire stairs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394207–394210 columns 308745–308748. Pale stepped roof behind corner, long raised spine, two dark squares toward Broadway and round tank near Broome return. Equipment interpretation estimated."
+    }
+  ]
+}
