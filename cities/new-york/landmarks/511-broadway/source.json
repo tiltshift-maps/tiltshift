@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/511-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One through-block commercial condominium, 503–511 Broadway (managed as 507 Broadway), also 74–82 Mercer. PLUTO labels the five-storey lot 511 Broadway. Use the photogrammetric corners in the city metre grid (37.756 by 61.176 m, axis 56.516 degrees), consistent with PLUTO 124.84 by 200 ft. Disregard inconsistent stored shape_area and shape_length. Main roof 84.59 ft (25.78 m). CityGML command 173 is centred on the replacement anchor but its wall bounds in the facade frame are about -19.6 to 18.17 and -31.2 to 30.0. Register upper planes +0.70 m along Broadway and +0.60 m toward Mercer, simplify centimetre irregularities, keep 32.1 m penthouse, 33.9 m maximum and 29–30.6 m service roofs. Both levels use NYC footprint walls. Batch custom 84 Mercer projection follows the skew shared edge x=18.866 to 18.892 within rounding except at its court (y=0.86 to 13.86). Keep both facades, use surveyed corners and clip only generated intrusion inside our edge from x=17.99 to 18.865–18.89 where the generated north neighbor reaches 18.14–18.21. The south survey wall at -19.64 to -20.19 leaves a narrow registration gap, left untouched to respect the parcel. Floors, sash and column profiles, doors, colors and occupancy estimated. Mercer brick, stone trim, escape and dark base visible in part only, extended with inferred spacing. Tank, hip lights, plant and roof glazing positions and sizes approximate. Both glass banks inset 4 cm into their respective setback walls at y=-23.59 and -23.40. No lettering or photo-derived dimensions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007251, DOITT 482756, BBL 1004847502, base BBL 1004840017. Adjoining BIN 1083498, DOITT 211907, BBL 1004840001",
+      "use": "Photogrammetric outline, origin, street lines, main roof height and shared boundary with 84 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007251, DOITT 482756, BBL 1004847502",
+      "use": "Confirm lot label, commercial condominium class and five main floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007251, DOITT 482756, BBL 1004847502. Adjacent DOITT 211907 (BIN 1083498, BBL 1004840001) and DOITT 1052726 (BIN 1087558, BBL 1004847501)",
+      "use": "Roof extents, levels and anchor in 3/-2_-4 command 173. Check generated walls of commands 422 and 396 and limit intrusion clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.princerealtyadvisors.com/portfolio/zara-retail-flagship/17",
+      "use": "Prince Realty Advisors confirms both street ranges and cast iron construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hsrcorp.com/507-broadway",
+      "use": "HSR Corp current property and photo gallery, five-story 507 Broadway with entrances on both streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hsrcorp.com/services",
+      "use": "HSR Corp description of added penthouse and elevator core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/67a08090347814694509676c/c2377645-e74c-4cf9-aa19-9b7a8213575b/507+Broadway+-+Exterior+-+Storefront+Street.jpg",
+      "use": "HSR Corp Storefront Street, year unstated. Stepped entry at south end, dark raised bases, transoms and flared capitals, pale divided upper sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/67a08090347814694509676c/d45bc2d4-86a3-4eb0-8a91-59f1af022060/507+Broadway+-+Exterior+-+Front+Facade+-+Axon.jpg",
+      "use": "HSR Corp Front Facade Axon, year unstated. Four pale upper levels in six, six and four bays, projecting pier divisions, bracket rhythm and circular crest ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262057314-O3VD4CWFZMM84C08OBEM/20220812_123311893_iOS.jpg",
+      "use": "Kamen Tall Architects, 2022 per file name. Looking toward 72 Mercer, adjoining building at left shows red brick, pale lintels and sills, black base and metal escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394205–394208 columns 308746–308749. Broad through roof with four hipped lights, pale ribbed setback at Broadway, round tank toward north and equipment clusters toward Mercer. Adjoins the notched roof of 84 Mercer."
+    }
+  ]
+}
