@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/220-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "220 Water Street, the converted Hanan & Son shoe factory and adjoining historic 208 Water addition, one Brooklyn lot and survey shell. 206–220 Water, 195–215 Front and 54–70 Bridge. The projected footprint is about 3808 m², 66.66 by 61.00 m, turned -2.70 degrees with an 8.53 by 30.26 m recess west. Collinear edges simplified to the eight plan corners. PLUTO's 220 by 200 ft lot and single structure agree, but photographs and LPC indicate four tall levels and a partly exposed lower row despite seven administrative floors and the tile's six-level estimate. The 1900 data year is approximate. Used CityGML's 21.7 m main top over the footprint's nominal 63 ft (19.2 m), and its 24.3–27.1 m stepped heads simplified to rectangles. Roof corners shifted about 0.13 m west and 0.91 m north to restore survey fronts. Both levels use NYC walls. Only command 124 at local (0,-0.02) inside 6 m mask. Pending 200 Water (118, anchor -50.62,17.67) meets NW wing at NYC line within 6 cm, recess stays open. Thin internal cut covers 0.12–0.18 m generated intrusion along that wall. SW neighbor 143 (-68.31,-18.02) agrees to tile rounding at corner and stays intact. Estimates include wing split, glazing and sill spacing, grade simplified through lower openings, canopy and service doors, west and court windows, 12 m court deck and skylight, parapets, furniture, conduits, grouped mechanical banks and stack at 35.3 m in both meshes. Photographs consulted qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000095, DOITT 314181, BBL 3000410017",
+      "use": "Survey outline, anchor, height cross-check and adjoining walls (also BIN 3000094 DOITT 475800 and BIN 3413894 DOITT 1283368).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000095, DOITT 314181, BBL 3000410017",
+      "use": "Roof levels and bulkheads, command 124 tile 1_-8, and west interface with DOITT 475800 command 118.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000095, DOITT 314181, BBL 3000410017",
+      "use": "Brooklyn block 41 lot 17, address, one building, year, frontage and administrative floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://220water.com/",
+      "use": "Current leasing site, checked 2026. Residential use, name, factory conversion and tall windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf",
+      "use": "NYC LPC DUMBO designation report 2007. Hanan factory, Bridge frontage and 208 Water addition. Five visible rows, 19 Bridge openings, nine arches and fourteen rectangular openings with pairs and single ends on each cross street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=D1DBE8F4-3B09-4664-BD68-851D9C106BC8&ID=448195&Options=&Search=",
+      "use": "NYC Council 2008 historic district boundary address ranges on all three streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://heritage-consulting.com/project/220-water-street/",
+      "use": "Heritage Consulting Group, original 1893 factory and 1905 expansion, conversion and photo attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://heritage-consulting.com/wp-content/uploads/2014/04/hem-001.jpg",
+      "use": "Sean Hemmerle 2012 via Heritage Consulting Group. Front and Bridge at dusk, two extended corner windows, suspended entry canopy at wing joint, straight pale lintels west, shallow arches east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://heritage-consulting.com/wp-content/uploads/2014/04/hem-002.jpg",
+      "use": "Sean Hemmerle 2012 via Heritage Consulting Group. Close sash and rooftop court views, tie plates, pitched rooflight below two window rows and tall banded cylindrical stack on square base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/18/1800746636fc8a3ada873b75d199ae5ced963320/220-water-street-00.jpg",
+      "use": "CityRealty daytime street photo, capture year unlisted, viewed 2026. Red brick corner, reduced end bay, tall divided dark frames above short low openings and fine corbel course."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/3a/3acee9650990ad4f2bed1b94581feb6a13c662ae/220-water-street-07.jpg",
+      "use": "CityRealty rooftop photo, capture year unlisted, viewed 2026. Warm seating, brick stair enclosure and flue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, z20 columns 308788–308792 rows 394281–394285. West notch, pale roof, long central sunken rooflight, northwestern terrace, southern and western condenser banks, eastern duct runs and row of small hatches."
+    }
+  ]
+}
