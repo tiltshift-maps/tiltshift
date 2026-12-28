@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/36-laight-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "36 Laight Street / 15 Vestry Street, a 1910 Buchman & Fox warehouse converted to lofts. PLUTO lists 14 homes and an alteration in 2003. NYC footprint projected at city scale, rotated -7.32 degrees, collinear nodes simplified to mm precision. Laight 6.64 m, Vestry 6.08 m, depth 53.58 m, east notch 0.50 by 12.74 m and west jog 0.56 m. PLUTO frontage is a lot figure. Roof height 102.16 ft (31.14 m) agrees with 31.1 m CityGML maximum over the north headhouse. Survey terrace 25.8 m, southern elevations 29.8 and 28.5 m, northern shoulder 28.8 m. Roof rectangles regularized and shifted about -0.23 m across and +0.90 m along the building to undo the measured tile displacement. Both scales use NYC lines for planned 34 Laight (east, with separate light courts) and 17 Vestry (northwest). No existing adjacent custom meshes. Generated #58 temporarily stands about 0.24 m east. Two narrow cuts inside the west edge remove only the intrusions of #65 and #55 (about 0.22 and 0.23 m). The 1.2 m square replacement catches #56 at local map offset (-0.03,-0.01) and excludes all neighboring anchors. Estimates include floor spacing, keyed surrounds, cornices, pediment rises, court openings, deck finishes and mechanical units. Vestry glazing and entry layout inferred from historical description and live/work listing. Side walls kept plain where evidence is limited.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002847, DOITT 345805, BBL 1002200027, object 1031720. Adjoining BIN 1002848 DOITT 1078848 BBL 1002200028 and BIN 1002846 DOITT 7555 BBL 1002200026",
+      "use": "Position, stepped perimeter, height and common wall checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002200027 (BIN 1002847, DOITT 345805)",
+      "use": "Lot identity, 1910 date, seven floors, 2003 alteration and residential use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 345805 BIN 1002847 BBL 1002200027, tile 3/-3_-4 #56. Neighbors #55 DOITT 1078848 BIN 1002848 BBL 1002200028, #58 DOITT 7555 BIN 1002846 BBL 1002200026, #65 DOITT 84760 BIN 1086557 BBL 1002207503",
+      "use": "Roof planes, anchor and registration checks, neighboring survey projections for intrusion cuts.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=173",
+      "use": "NYC Landmarks Preservation Commission, Tribeca North report (1992, photo capture year unknown), plate P11 lower street photograph. Narrow pale three-bay front between taller warehouse and lower broad industrial bays, strong top course and older shuttered base. Page 92 and Vestry cross-reference confirm both addresses, materials, pediments and iron piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f5/f5101dd58c1677753b4f5d556174de319086fb66/36-laight-street.jpg",
+      "use": "CityRealty, undated street photo viewed 2026. Slate blue tripartite entrance, fixed left pane, two sets of doors, dark divided sash, tapered pale lintels and sill courses on Laight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/36-laight-street/24062",
+      "use": "Current loft rental identity and roof deck. Prefer LPC and city records for construction date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/36-laight-street-new_york/1",
+      "use": "StreetEasy / Brown Harris Stevens listing ties 15 Vestry live/work entrance to attended 36 Laight lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308724–308727 rows 394206–394209. Narrow through roof west of green roof and east of low Vestry parcel. Pale middle terrace, long dark southern run, darker north structures and small bright equipment clusters near both ends. Qualitative only."
+    }
+  ]
+}
