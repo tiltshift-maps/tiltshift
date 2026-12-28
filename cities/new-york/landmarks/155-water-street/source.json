@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/155-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Six-storey factory now used for offices and events. LPC dates it to 1891 despite the municipal year field of 2000. Projected NYC photogrammetric trapezoid about 432 m², 14.61 m on Water, 21.87 on Pearl, 24.94 on the party line and 24.19 on Anchorage Place. CityGML deck 24.6 m, footprint roof 81.6 ft (24.87 m, used at parapet), 0.27 m brick band starting flush at 24.60 m, coping to 24.96 m and stair house to 27.1 m in both versions. Adjusted CityGML bulkhead about 0.12 m west and 0.93 m north, aligning outer edge to diagonal. Both levels use NYC corners, including common north edge with 140 Plymouth Street. Its batch silhouette follows this line within about 2 cm perpendicular at both ends (0.008 m² reported projected intersection, all elevations combined). Keep the common surveyed wall. The inboard cut applies only to generated geometry in isolated preview. Command 35 anchor (-0.025,-0.012) alone in 2 m square. Command 34 anchor (-5.90,30.99) retained. Its 8.9 m roof reaches from (-14.275,9.675) to (10.663,8.613) on the south edge, about 0.94 and 0.91 m inside the common line. Clip within our north strip only, leaving exterior survey edges untouched. Estimated storey spacing, arch profiles, colours, stair, shutters, rear and bridge-side window positions, roof seams and equipment. Interpret LPC's additional six-bay elevation as the exposed rear over lower adjoining roof, despite its compass label. No painted signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000026, DOITT 209812, BBL 3000290016. Shared boundary with BIN 3000025, DOITT 827415.",
+      "use": "Projected corners, street alignment, roof height and common line with 140 Plymouth.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000026, DOITT 209812, BBL 3000290016. Tile 3/0_-8 commands 35 and adjacent 34 (DOITT 827415, BIN 3000025).",
+      "use": "Roof levels and bulkhead, survey anchor and adjoining wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000290016, BIN 3000026, DOITT 209812",
+      "use": "Brooklyn address, commercial office class and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=99",
+      "terms": "reference-only",
+      "use": "NYC LPC DUMBO Historic District designation report (2007), pp. 94–95 and 106–107. Block 29 lot 16, 56 Pearl (52–56 Pearl, 155–167 Water), Edward Cole history, four and seven principal bays, irregular five on Anchorage, rear openings, belt courses, raised entrance and lower Plymouth neighbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.thedumboloft.com/history/",
+      "terms": "reference-only",
+      "use": "The Dumbo Loft, undated. Current venue identity at 155 Water, connection to the former Cole and L. & H. Stern factory."
+    },
+    {
+      "kind": "reference",
+      "url": "https://greendesk.com/coworking-spaces/brooklyn/155-water-st/",
+      "terms": "reference-only",
+      "use": "Green Desk, undated. Active office location and Brooklyn address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://greendesk.com/wp-content/uploads/2018/01/155Water.JPG.jpg",
+      "terms": "reference-only",
+      "use": "Green Desk, uploaded 2018, capture year unknown. Plaza view shows pale transoms, offset lower sash divisions, dark projecting brick brows, broad blind left margin and red painted base with three shutter boxes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/sbs/images/content/neighborhoods/dumbo-pearl-street-plaza.jpg",
+      "terms": "reference-only",
+      "use": "NYC Small Business Services, Pearl Street Plaza, camera metadata dated 2013. Slightly oblique view confirms continuous dark sill courses, repeating shallow arches, tight Pearl corner and bridge flank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.vmcdn.ca/f/files/bkreader/images/policy-government/2024_01_pearl-street-plaza-22.JPG%3Bw%3D960",
+      "terms": "reference-only",
+      "use": "BK Reader, January 2024 publication path, capture date uncertain. Water entrance on left reaches pavement below infilled brick arch, black base frames and high sills by plaza."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto z20 columns 308781–308784 rows 394279–394282. White seamed flat roof broadens north against dark lower roof, dark diagonal bulkhead toward southwest and clustered mechanical features farther north along bridge side. Qualitative only."
+    }
+  ]
+}
