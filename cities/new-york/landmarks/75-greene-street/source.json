@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/75-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Single 75 Greene Street storefront and office loft, Manhattan block 486 lot 22. No separate facade address found. NYC records give 1877, O5 and six floors. Photogrammetric corners in pack metres give 7.764 by 25.335 m at 57.2533 degrees CCW, consistent with nominal PLUTO 25 by 82 ft building on 25 by 90 ft lot. Used coordinates over inconsistent shape_area. Five street levels visible including retail. Sixth interpreted as the raised roof volume, use uncertain. Footprints height 89.91 ft (27.40 m) is intermediate between matched CityGML planes 26.1 and 29.4 m. Retained those planes at both levels. Local x up Greene, y toward rear. Generated outer roof spans about x -4.59 to 3.16 and y -13.25 to 12.08. Registered back to footprint (roughly +0.72, +0.61 m), straightened upper 6.08 by 6.8 m step against 71 side. Both planned walls meet footprint at x about +/-3.88. Commands 249 and 255 reach -3.91 to -3.88 and 3.86 to 3.88 respectively, within tile rounding. No adjacent custom mesh or significant intrusion. Central 4 by 6 m mask captures only 252 near (-0.025,0.009). Storefront height, diminishing upper stories, cornice, ladder details, rear and upper windows, rooftop service boxes, vent layout and colors are estimates. White roof blends into similar adjacent roofing and the precise current extent of the raised section is uncertain. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007292, DOITT 675077, BBL 1004860022, object 1049686. Party edges with BIN 1007293 DOITT 807795 BBL 1004860023 and BIN 1007291 DOITT 470494 BBL 1004860021",
+      "use": "Plan, street alignment, adjacent boundaries, roof height check and age",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860022 (BIN 1007292, DOITT 675077)",
+      "use": "Address, lot and building dimensions check, construction year, office class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 675077, BIN 1007292, BBL 1004860022, tile 3/-2_-4 command 252",
+      "use": "Roof planes and upper setback mass, registration and replacement check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.isaacsandcompany.com/wp-content/uploads/2024/03/75-Greene-Street-4fl-Office-flyer-6-24.pdf#page=1",
+      "use": "Isaacs and Company, 2024 flyer, photo date unknown. Full street elevation with four three-bay loft tiers over retail, rounded window shoulders, projecting consoles and black central ladders between narrow balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aninebing.com/blogs/locations/anine-bing-soho",
+      "use": "ANINE BING SoHo store listing checked 2026. Current retail address 75 Greene Street and storefront photograph identification."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aninebing.com/cdn/shop/articles/SOHO_1_1.jpg?v=1714149434&width=950",
+      "use": "ANINE BING, 2024 web asset, capture date unknown. Oblique street photograph shows number 75 above central door, white painted columns and dentils, projecting light fabric banner on right and black escape grate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/September%202015/75%20Greene%20St%20LPC.pdf#page=1",
+      "use": "NYC Manhattan Community Board 2, 2015 LPC presentation cover text only. Confirms block 486 lot 22, six floors and retail use. Year differs from current city data."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394202–394204 columns 308743–308745. North up. Narrow white roof between broad light roof of 71 and darker terrace at 77, light square near street on 77 side, smaller rear projection and line of equipment toward 71."
+    }
+  ]
+}
