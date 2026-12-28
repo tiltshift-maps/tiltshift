@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/32-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "London Clay Townhouse at 32 East 22nd Street (PLUTO 32 EAST 22 STREET), one five-storey S3 building recorded as 1920. Local axes rotated -29.43 degrees from east. Footprint frontage 8.28 m at local y 11.92, main depth 20.54 and west rear leg 3.62 by 6.52 m. Roof record 62.4 ft (19.02 m) used for cornice, tile 0_0 #47 planes at 18 and 5.8 m for deck and leg. CityGML shifted about +0.55 across and -0.74 along the local y direction relative to footprint. Restored footprint lines with party wall corrections from adjacent projections at both details. West edge extended 4–6 cm to No. 30 and east side returned behind the front jamb to x 4.96–4.97 at No. 34 (about 0.54 m extra), preserving the facade and yard notch. No pending lots or cuts. Replacement around origin catches survey anchor within 0.14 m, neighboring anchors more than 7 m away. Window divisions, materials, rear fenestration, terrace screens, atrium, furniture, plantings, mechanical boxes and canopy peak 20.68 m are illustrative estimates. No traced images or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016256, DOITT 345037, BBL 1008500056",
+      "use": "Photogrammetric L outline, orientation, site, roof datum and registration against adjacent walls",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016256, DOITT 345037, BBL 1008500056",
+      "use": "CityGML main and rear roof planes and offset check via full tile 0_0 command 47 and adjoining 46 and 48 for wall comparison",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016256, DOITT 345037, BBL 1008500056",
+      "use": "Lot label, five floors, S3 use, building count and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://theamericandeveloper.com/news/london-clay-townhouse-32-east-22nd-street-flatiron-three-residences/",
+      "terms": "reference-only",
+      "use": "The American Developer, December 2026. Restored townhouse identity and three residences over retail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://theamericandeveloper.com/assets/story-images/2026-12-01-london-clay-townhouse-32-east-22nd-flatiron-lct-exterior.webp",
+      "terms": "reference-only",
+      "use": "The American Developer, 2026 publication, capture date unknown. No. 32 between 34 and 30, burgundy shop and parlor surround, right entry, pale masonry and three upper window axes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdngeneral.rentcafe.com/dmslivecafe/3/1889784/4%2820241205205734655%29.jpg?quality=90&width=1024",
+      "terms": "reference-only",
+      "use": "RentCafe 32 East 22nd Street, 2024 file stamp, capture date unknown. Older dark finish, five deep cornice brackets, short attic windows, fluted piers and divided parlor glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://theamericandeveloper.com/assets/story-images/2026-12-01-london-clay-townhouse-32-east-22nd-flatiron-ph-rooftop-2.webp",
+      "terms": "reference-only",
+      "use": "The American Developer, 2026 publication, capture date unknown. Pale paving, horizontal timber privacy screens, potted shrubs and dark framed glass on roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308781–308783 rows 394139–394141. Center tile, south side of street beside pale roof to west. Strong light parallel strips near street, open furnished deck behind with darker edge structures and shaded rear. Qualitative only."
+    }
+  ]
+}
