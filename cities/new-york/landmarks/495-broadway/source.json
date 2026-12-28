@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/495-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "New Era Building, 495–497 Broadway through to 66–68 Mercer Street. NYC records agree on 1893 and eight stories. One photogrammetric footprint centered at -74.00006434, 40.72225574, 14.94 by 61.28 m at 56.5057 degrees, preserving slight skew to millimetre rounding. Roof field uses CityGML 36.4 m at parapet (deck estimated 36.15), above BUILDING 115.43 ft (35.18 m). Stepped south bulkhead 40.0 m and Mercer corner 39.8 m. Local CityGML limits x -8.16 to 6.76 and y -31.25 to 30.03 corrected roughly +0.70 and +0.61 m to footprint. 3 m square mask selects only 172 near (0,0.02). Pending 491 shares x about -7.47 from Broadway to y 5.69. Generated 171 and 205 end near -8.16 leaving temporary seams, 392 and 394/395 meet within tile precision. No cuts or neighbor extensions. Estimated floor divisions, arch profiles, masonry relief, dormer depths, copper color, plain party brick, Mercer openings and infill (no reliable rear elevation), roof fittings and tank elevation 42.93 m at both levels. Reference imagery used visually only. No tracing or borrowed textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007252, DOITT 277186, BBL 1004840024",
+      "use": "Photogrammetric plan, center, common wall with 491 Broadway (BIN 1007253, DOITT 64355, BBL 1004840026), year and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004840024, BIN 1007252, DOITT 277186",
+      "use": "Address, lot, eight floors, commercial class and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277186, BIN 1007252, BBL 1004840024",
+      "use": "Tile 3/-2_-4 command 172 roof planes, height and bulkheads. Checked neighbor 171 (DOITT 64355) for registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_Era_Building_(55379882097).jpg",
+      "use": "Ajay Suresh, Wikimedia Commons, 24 June 2026. Confirms standing building, three storefront openings with lobby at left and shop doors at right, four tiers of paired lights and a row of three arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_Era_Bldg_495_Broadway_1.jpg",
+      "use": "Station1, Wikimedia Commons, 28 July 2011. Oblique Broadway photograph shows exposed dark brick over shorter northern neighbor and taller wall to south, deep copper cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_Era_Bldg_495_Broadway_roof.jpg",
+      "use": "Station1, Wikimedia Commons, 28 July 2011. Sloped green copper cheeks, narrow upper side windows, triangular central pediment and radiating carved stones."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:495_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 publication. Rounded base supports, older storefront, pale panels and dark framing. Through address 66 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/495-broadway-new_york",
+      "use": "Alias check only, both Broadway and Mercer address ranges. Use municipal year instead of listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/fullboard_2004/04april2004.pdf#page=8",
+      "use": "Manhattan CB2 April 2004, confirms 66 Mercer rear storefront and 1892–93 construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.auroracapitalre.com/properties/495-broadway/",
+      "use": "Owner listing confirms retail below seven office stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 orthophoto level 20 rows 394206–394209 columns 308745–308748. Long light flat through roof, part in shadow, pale copper edge on Broadway, tank toward Mercer, corner enclosure and small scattered fittings. Distinct tank on adjoining tan roof excluded."
+    }
+  ]
+}
