@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/79-willow-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Watermark at Brooklyn Heights, originally Leverich Towers Hotel. NYC footprint centered on command 65, 30.36 by 61.46 m at -19.93 degrees. Registered the 24 CityGML faces about 0.44 m west and 0.82 m north onto that perimeter, straightening minor survey jogs. Command 64 starts about 0.44 m beyond the east wall on Clark, consistent with the same offset. No custom or planned adjoining wall and no intrusion to cut. Only the central anchor falls in the 4 m mask. Courts start at 5.3 m, terraces at 33.5, 39.9 and 50.2 m. Interpreted 197.39 ft (60.17 m) as approximate turret peak above 58.2 m lanterns and retained the higher 62.5 m CityGML central maximum. Modeled 15 PLUTO levels plus roof rooms consistent with operator count of 16. Estimated floor spacing, bay rhythm, partly hidden court windows, stonework, canopy, roof pitches, pergolas and simplified plant from visual evidence. Historic district, 1928 per city records.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3001717, DOITT 369905, BBL 3002300001",
+      "use": "Photogrammetric perimeter, bearing, origin, roof and year check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3001717, DOITT 369905, BBL 3002300001, tile 3/-1_-9 command 65. East boundary check against command 64 DOITT 22539 BIN 3001724.",
+      "use": "Roof faces, setbacks, court depths, tower positions and height tiers. Check anchors and adjoining generated wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002300001, BIN 3001717, DOITT 369905",
+      "use": "Lot address, building count, floors, age and district.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://2.bp.blogspot.com/-HM3Cw5x4UOM/V3cXdYaWzxI/AAAAAAAACjc/4QF6cjaCvawLf44n_HvjsIrnz1MrkK5LQCKgB/s1600/Leverich-Towers-Hotel-Entrance.jpg",
+      "use": "Brooklyn Relics, published 2016. Clark Street view shows suspended gold canopy, mixed stone base, paired round heads and pale relief panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://4.bp.blogspot.com/-vn3lcwFPIAQ/V3cW3W6HPkI/AAAAAAAACjU/BROVP30-fw0Eue6h0FFb01R66xWscB9VQCLcB/s1600/Leverich-Towers.jpg",
+      "use": "Brooklyn Relics, published 2016. Upward corner photo shows brick octagon, pale vertical ribs, triple arches and a smaller upper lantern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mycaringplan.s3.amazonaws.com/images_downsized/aNwvdG65FPynp5FFxg4Ce5/BH01-Portrait-900x1400.jpg",
+      "use": "My Caring Plan, undated Watermark entrance portrait. Three separate portals, broad brass fascia, paired sash and contrasting surrounds above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/generated/photo/2016/05/towers-1464202980.jpg/extralarge.jpg",
+      "use": "DNAinfo, 2016. Willow elevation has large recessed pairs, roof pergola, smaller tiled pavilion below the main hip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightssl.com/hubfs/22-BBH-IL-Exterior-0246-.webp",
+      "use": "Watermark, undated eastern oblique. Buff court walls framed in red, grilles and twin rooftop fans, arcaded corner caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightssl.com/",
+      "use": "Operator confirms current name, 21 Clark Street, former Leverich Towers Hotel and 16-story description."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/29-clark-street/",
+      "use": "29 Clark tied to lot 3002300001, 79 Willow and 2026 transaction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://realgraph-dev.herokuapp.com/properties/79-willow-st-brooklyn-ny",
+      "use": "Address endpoints 21 and 29 Clark, 24 and 32 Pineapple, 79 and 97 Willow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dnainfo.com/new-york/20160525/brooklyn-heights/jehovahs-witnesses-selling-historic-former-brooklyn-heights-hotel/",
+      "use": "2016 account of The Towers on Willow between Clark and Pineapple."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394298–394301 columns 308760–308763. Red central hip, smaller west roof, four octagonal lanterns, northeast fan pair, deep eastern notches and lower adjoining southeast roof. All photos qualitative only."
+    }
+  ]
+}
