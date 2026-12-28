@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/1140-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Lowell Building, 1140–1146 Broadway aka 9 West 26th Street. Original 16-story terra-cotta loft model. NYC footprint centered near -73.98871142, 40.74393843, roof reference 231.45 ft (70.55 m). The compiled CityGML outline has the same skew and court but is displaced about 0.15 m east and 0.9 m south relative to the footprint. Used its actual boundary to centimetre precision to meet the taller survey neighbors, with 32.75 m Broadway and 16.00 m West 26th fronts. A 4 m square at the survey origin catches only command 124 (local anchor -0.02,-0.01 m), leaving 84 and 125 over 30 m away. Main deck 62.6 m, raised south, north and east sections 66.6, 67.6 and 69.7 m from roof faces. Estimated vent caps bring both levels to 70.55 m. Estimated three-story base to 14.66 m, 13 upper rows at 3.57 m pitch, pane proportions, relief, colors, concealed court windows, roof fixtures and occupancy. Entrance reflects the photographed 2022 condition, later alterations unverified. No lettering or photo-derived dimensions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015649, DOITT 758711, BBL 1008280033",
+      "use": "Lowell Building identity, placement, plan cross-check and 231.45 ft roof reference",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280033, BIN 1015649, DOITT 758711",
+      "use": "1140 Broadway, one 16-story office building, 1916 and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 758711, BIN 1015649, BBL 1008280033, tile 3/0_1 command 124",
+      "use": "CityGML plan and four roof planes in the compiled survey, anchor and party wall alignment checked against commands 84 and 125",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221213/1140-Broadway.pdf#page=2",
+      "use": "NYC LPC, Montroy DeMarco Architecture, 2022 presentation, upper left street photograph. Pale vertical masonry, tripartite outer windows, central sash, diamond panels, deep projecting crown and taller immediate neighbors. Lower right photo shows the corner granite socle and dark storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221213/1140-Broadway.pdf#page=3",
+      "use": "NYC LPC, Montroy DeMarco Architecture, 2022 existing conditions, left frontal photo. Narrow end bays, three wide shop bays, transoms, paired upper showroom rows and dentils above. Right oblique photo separates the dark north lobby from the adjoining arched entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221213/1140-Broadway.pdf#page=7",
+      "use": "NYC LPC, Montroy DeMarco Architecture, 2022 lobby close-up. 1140 over metal-framed doors, ribbed hood and dark jambs. Individual capture dates unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=48",
+      "use": "NYC LPC Madison Square North designation report, block 828 lot 33. Address range and 9 West 26th alias, 16 stories, terra cotta, five to seven bays on Broadway and three to four on the freight entrance side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/1140-broadway-manhattan",
+      "use": "2026 LeaseMark tax lot and office listing, continued office use and Broadway address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308778–308781 rows 394123–394126. Bright mostly clear wedge deck with raised northern strip and darker equipment along the east, square pale rear roof. Four round tanks and terrace belong to the northern neighbor, green trim to the eastern neighbor."
+    }
+  ]
+}
