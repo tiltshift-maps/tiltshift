@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/40-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original six-story loft at 40 Hudson Street, historically the J. T. Huner Co. Building. City of New York Open Data gives 1898 and a photogrammetric rectangle 7.742 m across by 20.529 m deep, long axis 8.024 degrees south of east. Use this over the nominal PLUTO 25 by 76 ft. Footprint roof height 91.12 ft (27.77 m) used as maximum including estimated plant housing. CityGML terraces at 23.1, 26.1 and 22.5 m from street to rear, interior breaks rounded after shifting roughly 0.26 m toward Hudson and 0.88 m north across lot locally. Both levels meet pending 42 Hudson at y=3.871 and 36 Hudson at -3.871. Tile 3/-3/-5 shows 42 extending to y=2.99 so trim only inside our north edge. Leave temporary south clearance to generated 36 at -4.76. Two metre replacement square catches command 80 near (0.03,-0.01), clear of 81 and 74 at y=7.85 and -13.89. No adjoining custom surface found. Estimated story divisions, stone and metal relief, abstract frieze, 23.9 m cornice, rear openings, atrium, deck, rooflight and equipment layout. No photo geometry or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001563, DOITT 471654, BBL 1001440018. Adjacent BIN 1001573 DOITT 124906 BBL 1001447501 and BIN 1001562 DOITT 766516 BBL 1001447502",
+      "use": "Footprint, orientation, shared edges, height and construction date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001440018, BIN 1001563, DOITT 471654",
+      "use": "Address, loft conversion, construction year and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 471654, BIN 1001563, BBL 1001440018. Adjacent DOITT 124906 BIN 1001573 BBL 1001447501 and DOITT 766516 BIN 1001562 BBL 1001447502",
+      "use": "CityGML roof faces, registration and generated wall intrusion check via level 3 tile -3 -5 commands 80, 81 and 74.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2018/05/the-j-t-huner-co-bldg-40-hudson-street.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2018. Historical J. T. Huner Co. name, loft use and modernized spandrels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh27loxxCN_MGGiQduKEmEBIXg15JUApGx6xHYxBmXSnEpcb5Y0o8W1ZL1tWTfxFnq_me7Swa2HNie8L0I-qq-RrgbUrvK7r_-5vWg0mAEyZsWG_Ip0LiKVwbmkWgfC9schyphenhyphenjhbSE9ZHN0/s640/40+hudson.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2018, capture date unknown. Full street photo shows light fluted pilasters around three rows of four sashes, gray spandrels, three attic lights and a projecting bracket cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMQzDVG6A1CDKqFSbSQQ8QZwR7r5bZ5JT72GuEcHTvbz4P5OSd5eLKWxWh3xgDZl3es1Yw_Qh6f70l7ySuyMCmRTbHrs5Klra5CigfkmeWc3ajFC-phX9nBO00jlByrBPxrnvcGJ286G4/s400/40+hudson+st.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2018, capture date unknown. Second closer street view with passing car shows wood double doors on both sides of a broad display, transoms, blankable central sign panel and studded outer frame."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tribecawine.com/about-us/contact-us/",
+      "terms": "reference-only",
+      "use": "Tribeca Wine Merchants contact page checked 2026 for current storefront and number 40 on Hudson."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/tribeca/40-hudson-street/7337",
+      "terms": "reference-only",
+      "use": "CityRealty, checked 2026. Loft apartments, deck and penthouse atrium facing Duane Park area."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308720–308722 rows 394226–394228. East side of Hudson second roof north from Thomas, between broad angled southern corner and narrow northern roof with white rear equipment. Dark central raised section, long narrow light feature, small southern boxes and lower rear. Neighboring round tank excluded."
+    }
+  ]
+}
