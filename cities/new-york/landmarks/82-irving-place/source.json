@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/82-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "82 Irving Place (also 82–84), one six-storey cooperative. NYC footprint centroid in pack projection, 402.6 m² from coordinates, 15.27 m frontage and 27.82 m overall depth at -28.57 degrees. Used polygon vertices rather than the inconsistent shape_area or nominal PLUTO depth. Preserved all footprint jogs in their registered CityGML positions, about +0.54 m along depth and -0.74 m along frontage versus footprints. Front x -13.08 aligns with both neighbors. South line y -8.836 to -8.846 meets pending 80 Irving's survey to x 1.02, then steps clear. North gap to command 69 about 1.45 m. Only anchor (-0.017,-0.016) masked, no cuts. CityGML deck 19.2 m and notched bulkhead 23.7 m used over single 58.39 ft (17.8 m) footprint value. Estimated floor spacing, metal casements, AC distribution, canopy, planting, trim, parapet, vent and roof service details. Rear and court openings inferred, party wall blind. Photos qualitative only. Original MIT geometry, City of New York data under NYC Open Data terms.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017915, DOITT 26988, BBL 1008750025, objectid 695275. Adjoining BIN 1017916 DOITT 550444 BBL 1008750026",
+      "use": "Photogrammetric plan, center, bearing, roof check and common boundary at 80 Irving Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750025, BIN 1017915, DOITT 26988",
+      "use": "Block 875 lot 25, address, six floors, D4 cooperative, 1950 and 50 ft frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 26988, BIN 1017915, BBL 1008750025 (3/1_-1/66). Neighbors DOITT 550444 BIN 1017916 BBL 1008750026 and DOITT 527748 BIN 1078739 BBL 1008750061",
+      "use": "Registered roof outlines and elevations including lift house, party line and facade alignment checks against commands 65 and 69.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/82-irving-place/1334",
+      "use": "CityRealty, December 2026 listing. Current cooperative, six floors, 82–84 Irving Place alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/7b/7b1324bc34a5fd2b3364943a915a87836a0a84de/82-irving-place-00.jpg",
+      "use": "CityRealty exterior photograph, capture year unknown, viewed 2026. Four groups of divided steel windows across brick upper floors, scattered projecting air conditioners, slender vertical brick lines and thin flat coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/83/83fe3f93bdf444e8be823f5c5cfe1a1c1ba1076e/82-irving-place-01.jpg",
+      "use": "CityRealty exterior photograph, capture year unknown, viewed 2026. Sidewalk view along navy canopy with slender brass-toned poles, paired lanterns and fenced planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/70/70d5034a81e53fb3c9e2c39b6247352c438ec3ec/82-irving-place-02.jpg",
+      "use": "CityRealty exterior photograph, capture year unknown, viewed 2026. 82 on round canopy end, dark glazed entry under third bay, brick sills and adjacent brownstone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308786–308788 rows 394149–394152. Light flat roof with cross seam, offset raised core, clustered stacks and paths toward indented rear. Distinct dark and tan roofs at 80, narrow separation on opposite side."
+    }
+  ]
+}
