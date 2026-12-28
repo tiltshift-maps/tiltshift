@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/71-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "71 Mercer Street (71 Mercer St), single six-story loft and store in SoHo. Number visible at the shop door, no separate facade address found. Former Paige storefront now Cutler and Gross. NYC photogrammetric ring in city metres centers at -74.00054431, 40.72269886. Collinear points reduced to a 7.602 by 28.876 m rectangle within millimetres, 57.2633 degrees CCW, entrance southeast. Use this over PLUTO nominal 25 by 100 ft. Roof 74.76 ft (22.79 m), consistent with 22.8 m tile face. Both levels retain 25.8 m CityGML high point on a 3.1 by 4.52 m front-left bulkhead. Corrected generated plan by about +0.70 local X and +0.61 Y including bulkhead. Replace only 183 at (0.009,-0.026), neighbors 182 and 184 at (-7.63,-0.40) and (11.39,-0.73). No adjoining custom mesh. Meet planned 69 and 73 Mercer at X +/-3.801 (69 negative, 73 positive). Temporary gap to generated 69 at X -4.5 left for its correction. Trim only generated 73 intrusion from X 3.08–3.10 to 3.80 inside our lot. Rear neighbor starts beyond Y 16.8. Floor divisions, recesses, simplified ironwork, low coping, colors, rear openings, two roof curbs and vents estimated. No lettering, imagery or artwork reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007272, DOITT 753676, BBL 1004850032, object 1053584. Shared edges with BIN 1007273 and 1007271",
+      "use": "Center, corners, party lines, orientation and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850032, BIN 1007272, DOITT 753676",
+      "use": "Block 485 lot 32, address, building count, nominal dimensions and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 753676, BIN 1007272, BBL 1004850032. Tile 3/-2_-4 commands 182–184 including adjacent DOITT 651449 and 45582",
+      "use": "Roof elevations and bulkhead plan, registration, generated anchors and intrusion at north wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/a38b01450e72a664afb5bb543f7ba48a-full.webp",
+      "use": "StreetEasy / Zillow, 71 Mercer Street listing, undated former Paige photo. Red brick with two pairs of sash windows, intermittent buff banding, keyed lintels, black right-hand escape and left lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.epengineering.com/wp-content/uploads/2024/06/Cutler-and-Gross-Front-sign-4x5-1-819x1024.jpg",
+      "use": "EP Engineering, June 2024 upload, capture date unknown. Dark iron relief uprights, louver over display, 71 transom at right and striped brick return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/942760b07580bb12ebd281770390547d-full.webp",
+      "use": "StreetEasy / Zillow, 73 Mercer, undated. Left edge shows 71 lower than white neighbor with pale upper brick and simple coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cutlerandgross.com/en-ca/pages/store/new-york",
+      "use": "Cutler and Gross current store directory, checked 2026. Confirms number 71 between Spring and Broome."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308744–308746 rows 394205–394207. Pale narrow roof west of Mercer between deeper shadow and taller white roof at 73. Darker front-side projection and rectangular features along middle and rear. Functions uncertain. Visual comparison only."
+    }
+  ]
+}
