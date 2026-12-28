@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/142-west-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1866 five-storey loft on block 144 lot 26, also 82 Thomas St. Local axes rotated -31 degrees. NYC plan simplified at collinear points gives 15.10 m on West Broadway, 20.58 m on Thomas and a 5.28 m wide rear leg reaching 28.14 m total depth. PLUTO 50 by 66.67 ft refers to main block. Mapped CityGML street edges are about +0.58 x and -0.74 y from footprint in these axes. Used footprint and shifted GML roof elbow back to it. Matched 84 Thomas built mesh edge from x -9.09 to -8.76 (up to 0.17 m adjustment), returning to survey at rear. Kept shared south line with pending 138 West Broadway, whose generated command 76 differs by only centimetres at tile precision. Two metre square removes anchor 77 alone. NYC 75.24 ft roof gives 22.93 m deck, GML 23.5 m rim and 25.6 m maximum at both levels. Estimated floor divisions, finishes, window profiles, door locations, platform, escape, roof deck, vent boxes and hipped skylight. Rear openings illustrative. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+      "use": "Photogrammetric L plan, location, party lines, year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+      "use": "Lot label, building count, age, class, storeys and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+      "use": "Registered roof levels, headhouse outline, horizontal correction and replacement anchor in 3/-3_-5/77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1713.pdf#page=449",
+      "use": "NYC LPC Tribeca West designation report (1991), plate P4, lower street photograph. Six by eight bays, recessed arches, rusticated piers, deep dark cornice and center escape. Printed p.53 confirms aliases, architect Carl Pfeiffer, materials and loading platform."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2019/11/Clic-4.jpg",
+      "use": "Tribeca Citizen, November 2019, Clic exterior. Dark fluted iron columns, large display glass and thin transom bar above ribbed base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/05/youngs-outcolts-1870-no-84-thomas-street.html",
+      "use": "Daytonian in Manhattan, 2020 lead street photo, left edge. Pale warm stone on Thomas with dark sash and base, adjoining red 84 Thomas and platform."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/2026/12/01/2025-shop-local-gift-guide-home-2/",
+      "use": "Tribeca Citizen 2026 shop guide confirms active storefront at 140 W Broadway and Thomas."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308721–308724 rows 394226–394229. Pale L roof around separate southern property, dark deck and service cluster toward 84 Thomas, isolated hood toward avenue and narrow pale rear extension. Qualitative observations only."
+    }
+  ]
+}
