@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/115-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Christopher House, 115 Christopher Street, one mixed-use condominium between 117 and 113. City records give 1903 and seven floors (other accounts give 1904–05). The NYC polygon in pack metres gives 7.29 by 24.958 m turned 12.115 degrees, with sub-mm collinear variation simplified. Used polygon coordinates rather than the inconsistent area attribute or PLUTO lot dimensions. The 79 ft roof datum is 24.08 m, with coping/cornice at the 25.2 m CityGML plane and stepped west bulkhead at 27.9 m in both versions. Corrected roof registration approximately +0.06 across and +0.93 m toward rear in local axes, easing bulkhead edge inside coping. Command 367 anchor (+0.019,+0.017) alone inside 1 m mask. Planned 117 shares west front and rear segments separated by its court, 113 shares east from street to y=9.41. Commands 366/368 follow those lines within roughly 2 cm quantization so no cut. Floor spacing, four-part sash groups, arch and bracket profiles, stair runs, shop finish after tenant change, exposed east and rear windows, roof deck, hatches, vents and small roof structures are estimates. No lettering or imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011176, DOITT 259979, BBL 1006197501 (base BBL 1006190043). Adjoining BIN 1011149 DOITT 462424 and BIN 1011148 DOITT 742280",
+      "use": "Location, orientation, plan, roof datum, construction date and checks along both shared walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006197501",
+      "use": "Address, building count, seven floors, age and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 259979, BIN 1011176, BBL 1006197501, tile 3/-3_-2 command 367",
+      "use": "Main and raised roof planes, stepped bulkhead and survey anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/31/317d6793428982d4a519ad7ba86d7649ece851f7/115-christopher-street.jpg",
+      "use": "CityRealty street photograph, capture year unknown, listing updated 2026. Pale brick, stacked white iron galleries with diagonal flights, rounded top windows and large bracketed cornice above neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/09/Eytan-Sugarman-115-Christopher-St-credit-PropertyShark.jpg",
+      "use": "PropertyShark street photograph published by Commercial Observer in 2025, capture year unknown. Cream banded piers, glazed pair on left, dark gridded commercial opening with right door and folded ladder. Predates new tenant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/09/white-horse-tavern-owner-bringing-new-bar-restaurant-west-village/",
+      "use": "Commercial Observer, 2025. Christopher House alias, seven-story condo and retail address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.timeout.com/newyork/news/this-new-bar-by-the-folks-behind-zero-bond-offers-a-unique-martini-service-122425",
+      "use": "Time Out, December 2025. Dandelion opened at the same 115 address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/115-christopher-street/8282",
+      "use": "CityRealty 2026 listing confirms seven-story condominium on this block and roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 orthophoto level 20 rows 394164–394166 columns 308730–308732. Narrow continuous dark front roof between pale recessed-side neighbor and shorter gray roof. Raised stepped mass on west, transverse light rim near center, lighter rear terrace with bright hatch and east equipment."
+    }
+  ]
+}
