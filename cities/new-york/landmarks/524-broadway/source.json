@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/524-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "524 Broadway only, a through-block 11-story O6 office and retail building. NYC records give 1903, some secondary listings give 1902. Single constructed footprint, 143.26 ft (43.67 m) roof. Rotate -31.91 degrees about its centroid. Broadway 15.74 m, Spring 60.51 m, Crosby 22.10 m. Preserve 3.30 m south jog. Matched CityGML translated approximately -0.59,+0.72 m in local axes from corner differences, snapping perimeter to NYC lines at both details. Main plane 43.9 m with 6.9 m court and simplified headhouses reaching 48.8, 47.3 and 47.4 m. Planned 520 shares 28.99 m at local y -7.72 and short return, 514 shares 26.82 m at -11.02. Generated neighbors generally stop about 0.72 m short pending replacement. Clip only the 3.8 m generated 520 return inside our jog. No custom neighbor in supplied evidence. Two metre anchor square covers only target at all three survey scales. Storey heights, Spring and Crosby counts (12 and 4 paired bays), rear openings, canopy extent, simplified relief, equipment and tank apex 50.21 m are estimates. No graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007238, DOITT 843735, BBL 1004830017 (also adjoining BIN 1007237 DOITT 91248 BBL 1004830015 and BIN 1007235 DOITT 146311 BBL 1004830013)",
+      "use": "Photogrammetric outline, placement, roof height and shared wall checks",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830017, BIN 1007238, DOITT 843735",
+      "use": "Lot name, office class, eleven floors and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843735, BIN 1007238, BBL 1004830017 (adjacent DOITT 91248 BIN 1007237 BBL 1004830015 and DOITT 146311 BIN 1007235 BBL 1004830013)",
+      "use": "Tile 3/-1_-4 command 246 roof planes, podium, registration and anchor. Check neighbors -2_-4/399 and -1_-4/156.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/524-broadway-new_york",
+      "use": "StreetEasy address cross-check only: 524-528 Broadway, 80-88 Spring and 68-72 Crosby, eleven stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wework.com/en-GB/buildings/524-broadway--new-york-city--NY",
+      "use": "WeWork current office listing confirms 524 Broadway identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://northwoodinvestors.com/investment/520-524-broadway/",
+      "use": "Northwood Investors markets adjacent 520 and 524 together at Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://northwoodinvestors.com/wp-content/uploads/2021/06/524-Broadway-New-York-NY-Primary-Photo-1-Large-1.jpg",
+      "use": "Northwood Investors, 2021 upload, capture unknown. Three paired bays facing Broadway, projecting upper cornice and long pale masonry return. Arched bays belong to 520."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/09/Jonathan-Neff-524-Broadway-credit-Propertyshark.jpg",
+      "use": "PropertyShark via Commercial Observer, 2025 publication, capture unknown. Corner photo at right shows black transoms, center canopy, distinct right lobby door and stone panels between shop tiers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/wp-content/uploads/2019/07/524-Broadway.png",
+      "use": "Metro Manhattan, 2019 upload, capture unknown. Six ranks between third-floor belt and two-story pilastered crown, heavy paired brackets and panelled parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/1aemqu6a6t65/740zERfzoMyU7vfZLM2Fqe/0908c36e3c734859cf5011f50da3b013/Balthazar-Soho-Manhattan-NYC-Photo-Lucia-Vazquez.jpg?fit=fill&h=630&q=72&w=1200",
+      "use": "Lucia Vazquez via NYC Tourism, year unknown. Crosby sign and Spring corner, red fabric awnings, dark framed upper shop windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308750–308753 rows 394204–394208. South of Spring between Broadway and Crosby, grey roof widens eastwards, indented south court, round tank west of central pyramidal skylight, oblong eastern penthouse and mechanical clusters. Smaller southern tank appears on adjoining roof."
+    }
+  ]
+}
