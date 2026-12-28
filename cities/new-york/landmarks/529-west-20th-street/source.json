@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/529-west-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "529 Arts at 529 West 20th Street, the 529–535 portion of the former Baker and Williams Warehouses only. PLUTO lists one 1930 O3 building, 11 floors, nominally 100 by 92 ft. NYC footprint centroid and -28.884758 degree frontage give a 30.90 by 28.16 m envelope with an 18.21 by 1.75 m inset. Roof 139.18 ft (42.42 m). Used corresponding tile 3/-3_1 command 7 CityGML perimeter (about +0.56, -0.76 m registration difference in street axes) for shared walls with 8 and 89 and alignment with 10 and 87 behind. 3 m square mask around local origin catches only anchor (0.015,-0.013), other anchors over 27 m away. Survey main deck 42.4 m, west stair 45.3 m, irregular roof house 46.4 m. Estimated cistern apex 51.34 m in both versions. Estimated floor spacing, openings and their distribution across the inset, pale trim, louvers, marquee, parapet, west paving, rear annex and condenser runs. Unconfirmed rear windows interpreted from street rhythm, party walls kept blind. Photos for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012294, DOITT 8706, BBL 1006920015",
+      "use": "Centroid, angle, frontage, depth, street recess and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012294, DOITT 8706, BBL 1006920015",
+      "use": "Lot and building count, address, year, office class and eleven storeys.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012294, DOITT 8706, BBL 1006920015",
+      "use": "Matched roof polygons and heights in new-york/3/-3_1 command 7, shared wall registration against adjacent survey commands.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.energy.gov/sites/default/files/2022-07/NewYorkFactSheet.pdf",
+      "use": "US DOE, 2022 file, page 1. Historical warehouse name, eleven floors and range 529–535 distinct from nine-storey 521–527 and seven-storey 513–519. Older street photo shows loading bay next to gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eaglepointproperties.com/home/529-west-20th-street-ry5kp",
+      "use": "Eagle Point Properties, reviewed 2026. Current gallery and office building name and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/696403291354de665c65d270/f54fec64-01a2-4f93-a1b1-80b9b91458c1/529W20th_14.jpg",
+      "use": "Eagle Point Properties, 529W20th_14, capture year unknown, reviewed 2026. West ground floor has separate tall black-framed panes, inset double gallery doors, shallow transoms and narrow service door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/25/10/529West20thExterior2SiteImage.jpg",
+      "use": "Sinvin, Bartomeu Amengual, October 2025 directory, capture date unknown. Daytime street view shows five paired sash groups, pale shared end sills, scattered grilles, brick, shutter with yellow guards, black 529 Arts canopy, four-light display and separate arched-window neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sinvin.com/listings/529-west-20th-street/",
+      "use": "Sinvin listing reviewed 2026. Renovated lobby and marquee and continued gallery use at 529."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394113–394115 columns 308725–308728. Recess along street, buff west terrace, small west corner bulkhead, round tank above central structure, white eastern deck with rows of plant and lower adjoining roofs."
+    }
+  ]
+}
