@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/464-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "464 Broome Street only, the western half of the 462–464 co-op. Five stories, PLUTO year 1860. Projected BUILDING corners give 7.616 by 28.925 m at -32.736 degrees, consistent with nominal 25 ft frontage. Use full outline including lower rear instead of nominal 94 ft depth or 101 ft lot. Roof field 78.24 ft (23.85 m) informs parapet and end caps. Tile 180 has main deck 23.1 m, rear 5.4 m for last 2.93 m and right-hand enclosure 25.5 m. Local survey front y -15.15 vs -14.46 and sides x -3.24 to 4.41 vs -3.81 to 3.81. Register roof layout by about -0.60 across and +0.69 back. Both levels meet planned 468 (466 frontage) and 462 at footprint lines. Replace anchor (0.012,0.009) only, adjacent anchors x -11.45 and 7.57 excluded. Clip only inside west line to x -3.15 through y 10.82 for generated 181 intrusion including raised roof. Generated 178 leaves temporary ~0.6 m seam until adjoining model. No adjoining custom mesh present. Floor spacing, relief, colors, rear openings, skylights, vents, mechanical units and occupancy illustrative. No imagery copied.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007279, DOITT 173229, BBL 1004850039 (object 1053954)",
+      "use": "Photogrammetric footprint, orientation, registration, party lines and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850039, BIN 1007279, DOITT 173229",
+      "use": "Block 485 lot 39, address, age, five floors, lot and building dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173229, BIN 1007279, BBL 1004850039, tile 3/-2_-4 command 180. Adjacent commands 181 (DOITT 639023, BIN 1007280, BBL 1004850040) and 178 (DOITT 53327, BIN 1007278, BBL 1004850038).",
+      "use": "Three roof planes and levels, anchor and adjoining survey offset and clipping checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/96/96a68e3596780ef66d775a9d5f6b428188da1100/464-broome-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, undated, viewed 2026. Full street elevation between pedimented neighbor and segmental arches. Three bays, buff rusticated piers, rectangular second and fourth floor heads alternating with round keyed arches, pale projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/76/76f9bf46c8157d9a61d375b5e3bcc8b082cbabe1/464-broome-street-01.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, undated, viewed 2026. Storefront detail showing white fluted columns with leafy capitals, gridded transoms, display at left, 464 shop doors and shared 464–462 entrance to right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/464-broome-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy, checked 2026. Joint co-op conversion with 462, separately addressed loft building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://mondayswimwear.com/pages/store-locator",
+      "terms": "reference-only",
+      "use": "Monday Swimwear, 2026. Active SoHo store at 464 Broome confirms current address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://shopping.yahoo.com/style/clothing/articles/monday-swimwear-opens-first-york-040000731.html",
+      "terms": "reference-only",
+      "use": "2026 store opening coverage describes skylit rear retail area."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation, NYC Orthos 2024, level 20 rows 394205–394207 columns 308743–308745. Narrow pale roof with front cross-braced glazing, scattered dark equipment and elongated right structure, between darker western roof and pale eastern roof with two inline lights. Rear lower area shaded. Visual checks only."
+    }
+  ]
+}
