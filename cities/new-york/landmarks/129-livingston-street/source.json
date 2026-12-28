@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/129-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "129 Livingston Street, Downtown Brooklyn. One 1920 O5 building with a shop and two upper floors. No separate facade number confirmed. The 21 by 92 ft PLUTO building fields are nominal. Use the photogrammetric corners in the city plane, 7.286 by 29.414 m at -26.65 degrees, omitting collinear vertices. NYC roof 43.346 ft (13.21 m) taken as parapet, with 12 m main deck and 3.9 m rear extension from CityGML. Shift the latter survey about 0.53 m left and 0.76 m back in facade coordinates to register both sides and street edge. Retain its 4.70 m rear depth. Both levels meet pending 131 on east and north NYC lines. Its generated east wall is temporarily about 0.53 m away. Cut only the rear intrusion within 129 (north edge of cut y=14.705). West custom 415 Red Hook Lane projection stops at x about -3.83 to -4.15 or farther away, leaving a narrow separation widening at back, so no shared surface or cut there. Central 2 m square picks just command 251 and corresponding coarser anchors. Estimated floor spacing, parapet detailing, sash widths, dark unlettered shopfront with separate door, rear openings and colors. Roof mostly shadowed, small pale rear mass interpreted as a service housing, vent shapes and locations conjectural. No image measurements or reproduced decorations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000429, DOITT 311015, BBL 3001540036 (objectid 1000603), adjoining BIN 3000420 DOITT 353820 BBL 3001540001",
+      "use": "Photogrammetric outline, center, facade angle, roof height, shared boundary with 131 Livingston and replacement limits",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 311015, BIN 3000429, BBL 3001540036 (3/0_-11/251), adjoining DOITT 353820 BIN 3000420 BBL 3001540001 (248)",
+      "use": "Roof levels and yard break, survey anchors and registration of adjacent rear wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001540036, BIN 3000429, DOITT 311015",
+      "use": "Brooklyn block 154 lot 36, address, three stories, 1920, commercial classification and 2010 alteration",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1503510704393-UKMLXK1JB823KF79Z0PE/2017_07_13-415+Red+Hook+Lane-28.jpg?format=2500w",
+      "use": "Field Condition, July 2017, photo 28. Oblique street close-up shows the narrow brick building below the tall blank wall of 131, recessed dark sashes, stone belt, projecting sill with dentils and centered light tablet. Decoration omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1503510176358-AN4I9SVA1PK1ZXEW48G8/2017_07_13-415+Red+Hook+Lane-23.jpg?format=2500w",
+      "use": "Field Condition, July 2017, photo 23. Across the road, flat low parapet steps down between the new glazed tower and pedimented neighbor. Trees obscure shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/08/117-119-Livingston-St.-SSpellen-1.jpg",
+      "use": "Suzanne Spellen / Brownstoner, published 2015. Before adjacent construction, exposed pale blank side, two wide rows of dark window groups, narrower outer lights and substantial central span above the shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2018/04/P1290577.jpg",
+      "use": "Forgotten New York, published 2018. Right portion of 129 at left of frame shows dark sash crossbars, brick pier and dentil course against 131."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/bed-stuy-fish-fry/",
+      "use": "Downtown Brooklyn Partnership lists Bed-Stuy Fish Fry at 129 Livingston after relocation from Willoughby. Address retained as building name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308779–308781 rows 394326–394329. Narrow dark flat roof running northeast between the terrace to west and the notched larger roof to east, small light elements toward rear where 131 wraps behind. Visual check only."
+    }
+  ]
+}
