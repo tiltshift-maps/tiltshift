@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/450-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "450 Kent Avenue, Schaefer Landing East Tower only. NYC 2003 record, 140 homes. Centred on 1581 m² plan, about 53 by 50 m overall, 44 m on Kent. Collinear points consolidated to centimetre plan. NYC roof 139 ft (42.37 m), modeled CityGML deck 41.8 plus 0.57 parapet, north wing 16.2 and gallery 7.3, core 45.3 and 48.4 m at both scales. Registered roof points about 0.13 m east and 0.91 south of footprint, corrected west and north and fitted to actual edges. Both levels meet planned 446 Kent on 17.75 m west edge from (-32.43,-15.84) to (-30.83,1.84). Small tapered cut inside that line for generated 446 overrun (about 0.2 m), leaving its 42.6 m roof and all other structures. Replace only command 1 anchor (0.02,-0.01), 446 at (-51.79,-5.2). PLUTO reports 16 floors, generated estimate 13. Interpreted photo as two base levels and thirteen upper window rows including glazed belt. Bay counts, room use, finishes, door positions, open parapet, ducts and vents estimated, especially hidden courtyard and south elevations. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3387990, DOITT 987223, BBL 3021347502",
+      "use": "Survey boundary, center, roof and party wall with DOITT 1254557 BIN 3387991 at 446 Kent",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3387990, DOITT 987223, BBL 3021347502",
+      "use": "Roof tiers, plant and setbacks from 3/3_-7/1 and adjoining wall check against DOITT 1254557 BIN 3387991 command 2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3387990, DOITT 987223, BBL 3021347502",
+      "use": "Brooklyn address, residential count, class, age and reported floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/7b57780ea5069b355dec7cc89455c18e-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, 450 Kent Avenue, capture year unknown. Looking southwest from Kent, paired punched windows in salmon panels flank central linked bays. Teal glazed corners, darker three-row crown above glass belt, projecting two-level pale storefront and open roof frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88719a1fa8636d78305cd126a34b72b0-full.webp",
+      "use": "StreetEasy / Zillow, 440 Kent driveway photo, capture year unknown. At left the east building returns along the drive with a dark plinth, divided glazing, grey rectangular grid and open top rail. Sign distinguishes 446 and 440 beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up, level 20 rows 394257–394261 columns 308836–308839. Flat L roof with scattered vents, tall core near bend and ductwork east. Shadow on north wing, narrow strip toward Kent and distinct furnished roof across west seam."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B5735444C-332C-44C9-AF78-A6EFB4CD4773%7D",
+      "use": "NY DPS case 04-E-0657 identifies Schaefer Landing East Tower at 450 Kent with 140 rentals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nces.ed.gov/surveys/pss/privateschoolsearch/school_detail.asp?ID=A2301765",
+      "use": "NCES 2023–24 school directory confirms Williamsburg Montessori on first floor at 450 Kent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://weverit.com/building/ny/new-york/450-kent-avenue-brooklyn-11249",
+      "use": "October 2026 residential HPD activity confirms continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://section8search.org/new-york/brooklyn/schaefer-brewery-apts/l5ykcgsuytmjm3l2znhf4deg",
+      "use": "Housing listing also uses Schaefer Brewery Apartments at 450 Kent."
+    }
+  ]
+}
