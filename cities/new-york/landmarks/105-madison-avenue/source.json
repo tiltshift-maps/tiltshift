@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/105-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One Kaye Building at the southeast corner of Madison and E 30th. NYC BUILDING outline simplified only at collinear points, 37.94 m Madison by 30.16 m on 30th with a 2.59 m rear jog, rotated -28.98 degrees. NYC roof field 278.14 ft (84.78 m) used at parapet, CityGML deck 84.2 m, south and east blocks 87.7–87.9 m, central raised square 88.5 and 91.5 m. Registered tile roof edges about +0.55 x and -0.73 y in building axes relative to footprint, so shifted planes back and snapped outer edges to survey. Both levels meet planned 99 Madison at y -19.4 to x 9.49 and 30 E 30th at x 15.67 above y 5.34. Their generated edges currently stop at y -20.1 and x 16.2 respectively. No cut. Only command 13 anchor (0.01,0.04) masked. PLUTO 20.5, interpreted as twenty visible levels with partial service space following HDC count. Six Madison divisions and four glazed cross-street divisions plus service end. Floor spacing, shop doors, rear windows, ventilation units, relief, colors and occupancy illustrative. No applied lettering or photo content. The adjoining surveys checked for wall alignment are 99 Madison (BIN 1016929, DOITT 807463, BBL 1008590024) and 30 East 30th (BIN 1080777, DOITT 630862, BBL 1008590026). The narrow gaps to their current offset tile walls are temporary. Both detail levels peak at 91.5 m. Skylight and equipment layouts are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016939, DOITT 551300, BBL 1008590064",
+      "use": "Location, orientation, stepped outline and nominal roof. Shared edges checked against the planned 99 Madison and 30 East 30th footprints.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 551300, BIN 1016939, BBL 1008590064",
+      "use": "Roof tiers and registration in tile 3/1_1 command 13, checked against adjoining commands 10 and 37.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590064, BIN 1016939, DOITT 551300",
+      "use": "Office class, address, 1913 date, floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/105-Madison-Avenue-2.jpg",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Cross street service louvers and dark transoms under shallow arches.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/105-Madison-Avenue-4.jpg",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Corner pier joins two vertical arcades beneath a projecting crown.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/105-Madison-Avenue-7.jpg",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Large upper arches with dark subdivisions and projecting pier caps.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/08/105-Madison-Avenue-8.jpg",
+      "use": "Historic Districts Council, Six to Celebrate, 2014. Triplets, horizontal sash bars and framed relief spandrels.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/site/105-madison-avenue/",
+      "use": "HDC, terra cotta Gothic facade, twenty stories, 1912–13.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/10%2C350%20SF%20-%20105%20Madison%20Avenue%20%28Partial%202nd%20Floor%29.pdf?hsLang=en",
+      "use": "Noah Real Estate flyer, 2019 document, cover photograph date unknown. Six Madison arches, narrow attic below and divided shop heads.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.metro-manhattan.com/buildings/105-madison-avenue-office-space-for-lease/",
+      "use": "Metro Manhattan text, Kaye Building name and office use. Gives 1914 completion, NYC records used for year.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://citytracker.ai/property/105_madison_avenue_manhattan",
+      "use": "Address ranges 105–117 Madison and 26–28 East 30th on this lot.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://bdny.com/news/harmony-creators-since-1959/150657/",
+      "use": "BDNY showroom announcement confirms continuing 105 Madison address.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308790–308793 rows 394119–394122. North-up sheet shows bright corner parapet, stepped square near center, dark southern service roof and equipment lined up toward the narrow eastern court. Visual observations only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fliphtml5.com/fchcc/fuzh/MS25_Binder/77/",
+      "use": "MS25 Manhattan office directory, page 77. Kaye Building, 105 Madison Avenue, freight entrance at 28 East 30th Street."
+    }
+  ]
+}
