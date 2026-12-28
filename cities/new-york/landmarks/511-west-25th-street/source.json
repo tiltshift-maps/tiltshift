@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/511-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Ironworks, 511–519 West 25th Street, the 1917 Francisco & Jacobus factory only. Excludes the red brick 521–537 and 539–541 buildings and High Line. Models the standing exterior before any proposed residential changes. NYC footprint center -74.00387586, 40.74951782, frontage about 30.05 m at -29 degrees, depth 32.75 m, nominal roof 125 ft (38.10 m). Use the matched CityGML outline as encoded in 3/-2_2/77 for shared walls and levels. It shifts about 0.55 m east and 0.75 m toward 25th relative to BUILDING, avoiding intrusion into 78 and 80. Low rear strip at 5.6 m, 35 m main field, 38 m west housing, 38.9 m front and return, 43 and 42.9 m peaks. 2 m square mask at local origin covers the surveyed anchor (-0.02,0.02) alone. Nine floors at street. Opening sizes, four-light central groups following later appearance, ground shop divisions, recesses, corbels, hidden rear sash, flue, single tank and services estimated. No tenant graphics or art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012382, DOITT 559001, BBL 1006970023",
+      "use": "Constructed outline, center and street rotation, 1917 date and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012382, DOITT 559001, BBL 1006970023",
+      "use": "Single building, nine floors, 511 street label, class and date cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012382, DOITT 559001, BBL 1006970023",
+      "use": "Matched roof levels, attached low rear extension, street towers and party edges in tile 3/-2_2 command 77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=112",
+      "use": "NYC LPC, West Chelsea Historic District, Christopher D. Brazee, published 2008, capture year unknown. Fig 3 from West 25th shows the pale five-bay facade, projecting bands, glazed base and tall pedimented ends. Report pp 30–31 confirms address range, block and lot, concrete frame, side openings and history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=113",
+      "use": "NYC LPC, West Chelsea Historic District, Christopher D. Brazee, published 2008, capture year unknown. Fig 5 looking along the street shows the upper west wall and raised tank behind the much lower red brick neighbor. Historic equipment superseded in part by 2024 aerial."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/09/primaryphoto-123.jpg?w=850",
+      "use": "Commercial Observer, published 2018, capture year unknown. High Line side view shows two central banks of industrial sash, blank end strips, dark divided front windows, recessed fourth portal, pale brick and stepped dentil band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2018/09/wework-takes-60k-sf-at-ll-pgims-ironworks-complex-in-chelsea/",
+      "use": "Commercial Observer 2018, identity of 511 within the three-building Ironworks complex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/193309503@N03/52493718429/",
+      "use": "Debbie Vai, Flickr, 16 October 2022, IMG_8849. Looking up at banded buff brick stack against rear corner and steel sash along narrow gap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whitespacechelsea.com/",
+      "use": "White Space Chelsea, 2026 venue listing confirms active 511 address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/beautiful-nyc-lofts-sale-7-upcoming-loft-conversions-including-etage-uws/73944",
+      "use": "CityRealty 2026 reports conversion filings. No completed alteration assumed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 rows 394101–394104 columns 308734–308737. Immediately west of High Line, pale roof with raised street ends, single tank toward rear west, dark square vent and round northeast stack. Dark rear gap separates taller twin-tank neighbor."
+    }
+  ]
+}
