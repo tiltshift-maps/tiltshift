@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/902-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "902 Broadway, the 1913 through-block loft and office building. NYC footprint centroid and vertices in the pack grid give 1485.55 square metres, 29.07 m on Broadway, 34.51 m along East 20th and 15.08 m on East 21st. Local x runs 28.933 degrees clockwise from east. The 4 m square mask surrounds only command 18 at local (0.032, -0.016). The adjoining 920 Broadway and eastern commands 23–25 remain separate. The tile's CityGML outline is offset about 0.55 m east and 0.74 m south in local axes relative to the footprint. Roof forms are regularized and aligned to the footprint, with a 22 m inner court, 82.2 m deck, 84.2–89.4 m rooftop structures and 274.26 ft (83.59 m) footprint roof height interpreted as coping. The round tank and cap reach an estimated 92.33 m at both scales. Three base levels, twelve shaft levels and five crown levels follow the historic description. Story spacing, party-wall exposure and window runs, rear service openings, shop fittings, trim, roof equipment, colors and room occupancy are estimates. Decorative relief simplified to geometric panels. No artwork or text reproduced. The 920 Broadway model (tile command 19 neighbor, anchor at local -17.965, 21.172) includes two artificial party returns. Both compiled scales were checked in local axes. Below 66.75 m only, the hidden heel steps south to y 4.97–5.02 from x -20.54 to -8.78 and the west wall steps east to x about -7.78 from y 6.02 to East 21st. The street ends keep their visible trim with reduced buried depth. Above the joint the full survey outline resumes, with the first party windows at 67.38 m. This fit to existing scenery is not a cadastral correction.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016201, DOITT 398035, BBL 1008490016",
+      "use": "Photogrammetric perimeter, centroid, orientation, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016201, DOITT 398035, BBL 1008490016",
+      "use": "Address, year, office class and story count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016201, DOITT 398035, BBL 1008490016",
+      "use": "Roof levels, court and bulkhead layout from tile 3/0_0 building 18.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=116",
+      "use": "NYC LPC Ladies’ Mile report pp. 112–113, 902–910 Broadway, block 849 lot 16. Lyons, T plan, limestone base, paired Broadway ends, triple East 20th windows, metal crown panels and five single rear bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/902-broadway-manhattan",
+      "use": "Address ranges 902–910 Broadway, 15–21 East 20th Street and 18–20 East 21st Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aqua-nyc.com/contact-us/",
+      "use": "Aqua identifies current entrances at 902 Broadway and 20 East 21st Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/06/fenwick-west-lease-expansion-rosen-902-broadway/",
+      "use": "June 2026 office lease confirms continued use and twenty stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/wp-content/uploads/2019/10/902-Broadway.png.webp",
+      "use": "Metro Manhattan street photo, 2019 upload path, capture year unknown. Pale masonry corner, shallow arches, strong shaft piers, darker recessed crown strips and taller silhouette than adjoining Broadway block."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/902_Broadway_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Street close-up confirms 902, pale projecting portal, gridded black transom and deep arch above doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/09/Max-Koeppel-902-Broadway-credit-Koeppel-Rosen.jpg",
+      "use": "Koeppel Rosen via Commercial Observer, 2025 upload, photograph date unknown. Street view in right panel shows red projecting awnings, dark sash and portals at both Broadway ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394140–394144 columns 308776–308780. Dark broad southern roof with low rectangular rise and corner equipment, light crosswise mechanical house with one pale round tank and long stepped north wing. Twin tan tanks belong to the northwest neighbor."
+    }
+  ]
+}
