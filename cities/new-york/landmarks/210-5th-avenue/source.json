@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/210-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Cross Chambers Building, 210 Fifth Avenue through to 1132 Broadway. NYC footprint and PLUTO list 1902 (record year, not a verified completion date). PLUTO gives one O6 building and 11 floors. The photogrammetric ring projects to 354.56 m² (inconsistent shape_area field), 8.94 m across, 40.45 m on the north side, rotated -28.25444 degrees. Retained its centroid as origin. The CityGML north corners are about +0.53 to +0.55 m along and -0.73 to -0.76 m across relative to this ring. Kept the mapped street planes, bay positions, southern join toward 208 and roof breaks. Extended the north edge alone from Y 3.691 (Broadway) and 3.655 (Fifth) to Y 4.420 at both detail levels, X -21.155 to 19.581 m, up to the 45.1 m roof with coping inside. This matches the finished 212 Fifth Avenue sections in the local contact survey (continuous from X -21.430 to 19.965 at sampled heights through 48.39 m) and agrees with footprint Y 4.418 within rounding. The raised dogleg stays back, leaving the plant row open. Isolated shots retain the offset generated 204 in this strip until integration. Command 203 anchor near (0.02,0.03) alone in 3 m replacement square. South 202 and north 204 remain at (2.24,-8.85) and (-2.22,13.30), no cuts. Main roof 45.1 m and raised dogleg 49.4 m. 162.45 ft gives 49.51 m for maximum at both scales. The projection is represented as a shaped oriel below its survey roof. Interpret 11 levels as two shop tiers, two rounded-bay floors, five polygonal-bay floors, attic and raised roof floor. Estimated facade depths, floor spacing, storefront divisions and door location, side windows, copper and stone profiles, tank and plant dimensions and terrace planting. No imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015623, DOITT 526239, BBL 1008270043",
+      "use": "Photogrammetric perimeter, orientation, center and 162.45 ft height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015623, DOITT 526239, BBL 1008270043",
+      "use": "Through-lot identity, class, 11 floors and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015623, DOITT 526239, BBL 1008270043",
+      "use": "Tile 3/0_0 command 203 roof tiers, street planes and south wall, anchor checks against 202 and 204. Superseded 204 alignment on north by NYC footprint and finished 212 wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:210_Fifth_Avenue",
+      "use": "Wikimedia Commons identification of Cross Chambers and both street numbers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/210-fifth-avenue/61843",
+      "use": "CityRealty listing for 210 Fifth Avenue and building identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_May_2025_098.jpg",
+      "use": "Wikimedia Commons, Madison Square North May 2025 098. Fifth Avenue dark faceted five-window stack with raised spandrels, cream quoins, curved copper-green pediment and bracketed hood."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_April_2026_029.jpg",
+      "use": "Wikimedia Commons, Madison Square North April 2026 029. Broadway has a straight green cap over three attic lights and matching angled oriel between buff panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_October_2022_027.jpg",
+      "use": "Wikimedia Commons, Madison Square North October 2022 027. Broadway balcony rail above dark shop grid, rounded returns and projecting stone brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_November_2024_035.jpg",
+      "use": "Wikimedia Commons, Madison Square North November 2024 035. Red exposed party wall with separated punched lights and rooftop tank near Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394125–394128 columns 308778–308781. Narrow through roof immediately south of the tall corner building. Round tank at Broadway, gray stepped central covers, equipment row along north edge and open area by Fifth. Visual checks only."
+    }
+  ]
+}
