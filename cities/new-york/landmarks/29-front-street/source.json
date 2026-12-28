@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/29-front-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "60 Water Street with the Dock Street School, also Dock Street Condominium. 29 Front Street is the PLUTO label. One 290-unit, 17-floor complex, PLUTO year 2013 versus footprint construction 2016. The supplied NYC polygon and tile agree on a tapered block about 68.83 m on Front, 70.92 m on Water and 61.8 m deep at -2.96 degrees. Used the outline (redundant collinear points omitted), not the inconsistent shape_area attribute. 170 ft roof = 51.82 m. Only command 9 anchor at local (0.01,-0.03) falls in the 4 m square mask. No cut. The east wall stands about 0.14–0.33 m clear of planned 62 Water and 0.36–0.43 m clear of 66 Water. The latter's generated western edge is about 0.15 m farther east and 0.92 m south of its footprint. Neither crosses the wall. Brooklyn Bridge overlaps the SW corner in projection only, no bridge triangles below 26 m there at either level. The 9.82 m school base and inset 13.8 m chamfered roof stay below. Estimated stepped north wing, slab widths, green roofs, garden, screen and equipment (approx 58 m peak), grouped window modules, staggered silver fins, entry locations and sloping apron from qualitative views. Simplified lower floors and less visible east glazing. No imagery sampled or traced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3398406, DOITT 1263692, BBL 3000367504",
+      "use": "Footprint, position, height, year and replacement anchor for command 9 in 3/0_-8.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000367504, BIN 3398406, DOITT 1263692",
+      "use": "Brooklyn lot identity, one building, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3335868 DOITT 510381 and BIN 3391795 DOITT 711368",
+      "use": "Neighbor clearance checks only for 66 and 62 Water.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 510381, BIN 3335868",
+      "use": "Check generated roof projection at 66 Water against east facade.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.twotreesny.com/apartments/60-water",
+      "terms": "reference-only",
+      "use": "Two Trees, current rental identity and 17 stories of glass apartments."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.schools.nyc.gov/schools/K313",
+      "terms": "reference-only",
+      "use": "NYC Public Schools, school name and 19 Dock Street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://apartmentsforsalenyc.com/building/29-front-street-3000367504",
+      "terms": "reference-only",
+      "use": "Dock Street Condominium alias on this tax lot."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.6sqft.com/new-exterior-rendering-released-for-60-water-street-rental-project-in-dumbo/",
+      "terms": "reference-only",
+      "use": "2014 project description of nine-story wing, school and Water Street retail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ettingerengineering.com/images/portfolio/education/education_dockstreetschool01.jpg",
+      "terms": "reference-only",
+      "use": "Ettinger Engineering Associates, photo year unknown. Dock and Water storefront fascia, two zones of folded fins and lower corner step."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ettingerengineering.com/images/portfolio/education/education_dockstreetschool02.jpg",
+      "terms": "reference-only",
+      "use": "Ettinger Engineering Associates, photo year unknown. Front elevation with bright pointed fins in separated groups above the school."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ettingerengineering.com/images/portfolio/education/education_dockstreetschool04.jpg",
+      "terms": "reference-only",
+      "use": "Ettinger Engineering Associates, photo year unknown. Long low school with a sloping silver base and dark louvered roof beside the glass slab."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1410928903438-5ZH2KJ17PZMAWHP81IA7/image-asset.jpeg?format=750w",
+      "terms": "reference-only",
+      "use": "Field Condition, 2014 construction photograph. Northwest curtain wall and projecting operable windows over open retail level."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1410929199742-XPYCYWDX1GSOLRA2PH1N/image-asset.jpeg?format=750w",
+      "terms": "reference-only",
+      "use": "Field Condition, 2014 construction photograph. Northeast glass corner above adjoining brick cornice, blue spandrels and alternating vents."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto L20 columns 308768–308772 rows 394280–394284. East slab with pale roof and long central plant, north terrace with divided beds and west pavilion, low dark roof clipped diagonally near bridge."
+    }
+  ]
+}
