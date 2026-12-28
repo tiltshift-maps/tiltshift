@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/56-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Western Union Building at 60 Hudson, PLUTO 56 Hudson. One freestanding block with no adjoining meshes or planned shared walls. NYC BUILDING outline reduced to significant corners to centimetre precision at -30.9 degrees, about 4610 m², 90.28 m long by 54.87 m across at maximum, with three staggered western faces. Used the polygon rather than inconsistent tabulated area and lot depth. Tile anchor within 0.04 m of origin, isolated by a 4 m square. Registered CityGML to the footprint by subtracting 0.58 local x and adding 0.72 local y from matching east and long edges. Consolidated shallow roof variations around 55.6, 65.2, 83.8, 97.4 and 113.7 m, retained west 99.2 m shoulder and 118.3 m roof house maximum versus BUILDING 117.8 m. Both levels interpret 24 stories including mezzanine and double-height crown per LPC and owner despite PLUTO 23. Estimated bays, stepped entrance screen fitted to surveyed returns, bronze divisions, brick grading, coping, pier folds, dormers, equipment and lattice. The west terrace survey patch at 66.2 m is simplified into the 65.2 m shoulder. All four 2.4 m condenser housings sit directly on that modeled deck in close detail and are omitted at distance. No lettering. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+      "use": "Photogrammetric block outline, orientation, position and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+      "use": "Lot label, 1930 age, office class and floor-count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+      "use": "CityGML roof elevations and setbacks, registration and replacement anchor via tile 3/-3_-5 command 83.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://60hudsonnyc.com/",
+      "use": "60 Hudson, current building site checked 2026. Former Western Union headquarters in active use, 24 stories and entrances on Hudson and West Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dorisarchive.blob.core.windows.net/finding-aids/FindingAidsPDFs/DOB_Drawings_REC0074_FA-MASTER.pdf#page=25",
+      "use": "NYC Municipal Archives DOB finding aid, block 144. 56–70 Hudson, 150–166 West Broadway and 2–24 Worth aliases. Follow LPC for Thomas Street instead of the inconsistent Thompson label."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://60hudsonnyc.com/wp-content/uploads/2026/07/overview-building-810x1024.jpg",
+      "use": "60 Hudson, July 2026 upload, capture unknown. Warm red graded brick, tall paired punched openings and broad blind strips, stepped low street screen and dark storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=19",
+      "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Hudson and Worth street view. Strong recessed vertical strips, stepped piers above the low screen. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=20",
+      "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. West Broadway street view. Closely spaced rectangular steel sash, paired storefront arches below louvers. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=22",
+      "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Hudson entrance close view. Fluted stepped brick head over tall bronze glazing and grouped doors. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=18",
+      "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Distant Thomas view, blind stair strip, successive ledges and shorter top tower. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=21",
+      "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Faceted Hudson parapet piers separating window pairs. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308720–308725 rows 394223–394228. Full block surrounded by streets, chamfered central roof, west cooling bank, north lattice, pale east enclosure and fans on long terraces."
+    }
+  ]
+}
