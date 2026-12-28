@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/303-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Port 10, 303 Tenth Avenue. One D8 lot building with 89 apartments and 13 floors. PLUTO gives 2008 and the footprint gives 2012, so no precise completion date assumed. NYC footprint projected on city scale and rotated into a -29 degree grid, about 30.4 m along Tenth by 30.4 m deep. Split at the rear step. Kept footprint vertices to millimetre rounding and fitted the offset CityGML outer walls to them (roughly 0.55 m west and 0.74 m north), including the south party line beside command 104. Retained the rear split with a simplified straight join and squared the interior roof blocks with similar registration. A 3 m square mask selects only anchor 106 near local (0.04,0), no cuts. CityGML levels 5.2 m rear plant deck, 39.2 m main terrace, 42.8 and 48 m service roofs take precedence over the single footprint roof field of 152.96 ft (46.62 m). Estimated 5.18 m retail and 12 rows at 2.81 m, ledges, canopy, storefronts, masonry joints, parapet, louvres, paving, terrace furniture and plant. Rear bays inferred from avenue rhythm, south upper wall assumed blind like north. Storefront treatment evokes 2019, no branding. Individual room lights are illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090448, DOITT 1116993, BBL 1006990033",
+      "use": "Photogrammetric plan and orientation, shared edge and height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1090448, DOITT 1116993, BBL 1006990033",
+      "use": "Lot identity, residential class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1090448, DOITT 1116993, BBL 1006990033",
+      "use": "Four roof planes via generated tile 3/-2_2 command 106, setbacks and heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m3/cb5447fcfa03123210f5783da58bfc13b8f24853.jpg",
+      "terms": "reference-only",
+      "use": "Compass, 2019 (EXIF August 25). Straight street view shows number 303 beneath a cable-supported canopy on the right, eight groups including paired central glazing, narrow slit and corner stacks, dark vents, striped awnings and projecting fins."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/fa/faa0469198001823aed4ec427995fb3b9d4131db/port-10-303-tenth-avenue-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, capture year unknown. Oblique street photo shows blind north wall with horizontal joints, pale window frames, dark brick and shallow cornice above tall retail. Older low corner neighbor excluded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/chelsea/port-10-303-tenth-avenue/47412",
+      "terms": "reference-only",
+      "use": "2026 listing, building name, 13 floors, iron spot brick and rooftop terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/port-10",
+      "terms": "reference-only",
+      "use": "2026 rental activity, 303 Tenth Avenue and 89 residences."
+    },
+    {
+      "kind": "reference",
+      "url": "https://arielpa.nyc/insights/160719-hudson-yards-race-to-become-residential-area-to-create-13-500-new-residential-units-in-the-area",
+      "terms": "reference-only",
+      "use": "Ariel Property Advisors, 2016. Mixed use frontage also known as 303–309 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/html/mancb4/downloads/pdf/april-2019/02-letter-to-speaker-johnson-re-500w28th-st-related-company-demo-affordable-housing-project.pdf",
+      "terms": "reference-only",
+      "use": "Manhattan Community Board 4, 2019. Separate former corner property at 500 West 28th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308739–308741 rows 394097–394100. Pale terrace near avenue with square raised cap toward north and scattered dark features, shadowed mechanical area toward High Line, lower roofs tight to south and open corner to north. Qualitative only."
+    }
+  ]
+}
