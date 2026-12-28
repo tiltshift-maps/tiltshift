@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/191-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Guardian Angel School and rectory, 191–193 Tenth Avenue, 1930. Only lot 34. Four floors (PLUTO), footprint roof value 50.61 ft (15.43 m). In axes rotated -29.13 degrees the photogrammetric plan rounded to centimetres has 19.42 m street frontage and 30.09 m depth, with a stepped west return and open yard. PLUTO nominal lot 64.75 by 100 ft. Tile 3/-3_1 anchor 100 at local (0,-0.01) alone selected by 2 m mask. CityGML east edge x16.51–16.55 and north y8.39–8.43 vs footprint x15.98 and y9.14. Registered divisions by about -0.55,+0.74 m and snapped to footprint as both adjacent map surfaces already follow it (101 south y9.13–9.15, 99 church north y-14.45 to -14.48). No custom neighbor in adjacent check. Keep 16.7 m main, 14.1 avenue return, 14 west and 6.6 m link. Estimate attic ridge and cap to 18.63 m, parapets, vents, steps, finishes, trim, openings, and especially obscured yard and west fenestration. Omit sculpture, signage and off-parcel connections. Original geometry, photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012312, DOITT 440898, BBL 1006930034",
+      "use": "Photogrammetric perimeter, position, roof height and year. Checked shared edges against BIN 1012313 DOITT 777543 BBL 1006930036 and BIN 1012311 DOITT 519792 BBL 1006930031 in tile 3/-3_1.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006930034, BIN 1012312, DOITT 440898",
+      "use": "Lot identity, class W2, floors, year, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 440898, BIN 1012312, BBL 1006930034",
+      "use": "CityGML roof divisions and heights via tile 3/-3_1 command 100, checked against party lines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://9f3d656b-f184-42c7-8428-d070307ced67.usrfiles.com/ugd/9f3d65_b0242e1ec7fb4e65aae20b8bc36a0c0c.pdf#page=1",
+      "use": "Save Chelsea, September 2026 RFE, cover street photograph (capture year unknown). School right of church, largely blind south return, cream corner blocks and corbel band, gabled attic. Confirms lot 34."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://9f3d656b-f184-42c7-8428-d070307ced67.usrfiles.com/ugd/9f3d65_b0242e1ec7fb4e65aae20b8bc36a0c0c.pdf#page=2",
+      "use": "Save Chelsea 2026, Tenth Avenue frontal street photograph (capture year unknown). Three doorways including red hood, five grouped arches below paired opening, two triplets at attic. Pages 10 and 14 identify rectory and clay roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://catholicschoolsny.org/st-brigid/",
+      "use": "Archdiocesan school directory text for Guardian Angel School gives 193 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chelseacommunitynews.com/2026/10/08/cash-quest-inertia-inform-efforts-to-preserve-irreplaceable-pieces-of-our-neighborhoods/",
+      "use": "Chelsea Community News October 2026 confirms former school still standing at 191, separate from active church at 185."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024 level 20 columns 308730–308733 rows 394112–394114 north up. Pale transverse roof with scattered dark fixtures, narrow red roof along avenue, dark west return by High Line, open internal yard north of distinct red church roof."
+    }
+  ]
+}
