@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/1-union-square-west",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Lincoln Building (One Union Square West, LPC 1–3 Union Square West), NW corner of East 14th Street, Manhattan. Nine stories, 1890. BUILDING polygon centroid, approximately 539 m², long axis 29.014 degrees south of east. Original 35.79 m by up to 15.84 m stepped plan with 14.72 m square frontage. The registered tile is shifted about +0.56 m along and -0.75 m across that plan. Retain footprint street faces at local y -7.57 and x 17.38 and the open rear return at x -6.22 and y 6.14. Intersect with command 161's west party line at x -17.83 to -17.85 and 160's north party wall at y 7.53 to 7.52, following its jog at x 16.54 to 16.51 and y 6.43. Continue that north line across the short free end. Resulting street lengths 35.21 and 14.00 m. No adjoining custom surface in local evidence. Replace only command 159 by a 4 m square around its near-zero anchor, excluding 160 (-2.40,21.96) and 161 (-65.78,2.60). No cuts. BUILDING 119.149 ft gives 36.32 m deck, CityGML 36.7 m coping and 41.3 m maximum on a roughly 4.5 by 2.8 m rear headhouse, squared and inset slightly at party line. Estimated story divisions, equal bay spacing per street, arch profiles, colors, blank shop panels, cornice projections, perimeter roof slope and service units. Carving abstracted as capitals, voussoirs and brackets. No signs or figurative work. Rear court wall simplified. Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016063, DOITT 526783, BBL 1008420021 (object 1053578). Adjoining BIN 1016064, DOITT 823425, BBL 1008420023",
+      "use": "Photogrammetric footprint, origin, street lines, rear steps, roof height and adjoining footprint comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008420021 (BIN 1016063, DOITT 526783)",
+      "use": "Lot address, O6 classification, nine floors, date and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 526783, BIN 1016063, BBL 1008420021. Adjoining DOITT 823425, BIN 1016064, BBL 1008420023 and DOITT 375881, BIN 1016062, BBL 1008420007",
+      "use": "Registered CityGML in new-york/3/0_-1 commands 159, 160 and 161 for roof planes, penthouse, shared walls and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1536.pdf",
+      "use": "NYC LPC LP-1536 (1988), lot, address range, architect, date, seven and four bays, service and office entrances, stone, brick and terracotta, story sequence and attic."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/05/profound-lease-gfp-5-9-union-square-west/",
+      "use": "Commercial Observer, May 2026, continuing office occupancy at 1 Union Square West distinct from neighboring Spingler Building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.commercialsearch.com/commercial-property/us/ny/new-york/lincoln-building/",
+      "use": "CommercialSearch, current Lincoln Building name and East 14th Street retail access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/14th_St_Union_Sq_W_td_%282018-03-22%29_05_-_Lincoln_Building.jpg",
+      "use": "Wikimedia Commons, 22 March 2018, view 05. Rusticated retail piers, black shop hoods and recessed round office doorway on the short return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lincoln_Building_%28Union_Square%2C_Manhattan%29_%2854571206342%29.jpg",
+      "use": "Wikimedia Commons, 2025, photo 54571206342. East 14th Street service bay, repeated tall shop transoms, pale warm masonry, paired lights and short attic over heavy brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/14th_St_Union_Sq_W_td_%282018-03-22%29_04_-_Lincoln_Building.jpg",
+      "use": "Wikimedia Commons, 22 March 2018, view 04. Dark cross mullions in wide arches, alternating small round heads, contrasting smooth and textured courses and slim corner shafts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 columns 308769–308772 rows 394155–394158. Northwest corner of junction, dark inner roof with pale rim turning along both streets, long segmented strip and raised rear element, narrow recess beside stepped pale neighboring roof. Qualitative only."
+    }
+  ]
+}
