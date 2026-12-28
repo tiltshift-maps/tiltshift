@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/30-east-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original model of the landmark Martha Washington Hotel, later Hotel Thirty Thirty, Lola, King & Grove, Redbury New York and 29 E. 29 Hotel (listed closed). The 30 East 30th and 27–31 East 29th fronts share one through lot. NYC footprint projected about -73.98445, 40.74471061 in pack metres, rotated -28.97 degrees, collinear runs consolidated to centimetre precision. Depth 61.50 m, south width 23.02 m, north lip 24.65 m. PLUTO counts 13 floors, interpreted as 11 decorative tiers and upper roof levels. Footprint height 160.75 ft (49 m). Tile 3/1_1 command 37 gives 9 m court, 41.9 m north ledge, 45.1 and 45.4 m end roofs, 48.5 m stair head and 50.8 m center. Simplified roof breaks translated about -0.55,+0.75 m locally to fit survey outline. Shared west lines at x about -13.025 with 99 and 105 Madison preserved at both levels. Batch projections follow this line within about 1 cm apart from intermittent 0.20 m projections at 99, treated as trim above the party wall. No custom mesh is cut. Clip only generated intrusions to x -12.42 along those two runs (commands 10 and 13 reach -12.45). East command 38 clears outline. Two metre square replacement centered on command 37 anchor (-0.017,-0.023). Estimated floor spacing, trim, storefronts, side windows, roof fittings and parapets. Both levels peak at 52.14 m including estimated stacks. Overview uses 0.10 m iron uprights at roughly 1.4 m intervals to connect all 14 rails to their slabs. The 3,240-triangle overview (4,523 compressed bytes) retains the previously reviewed two street elevations, stepped roof and individual court windows for stable night lighting. Of these, 128 triangles support the rails. No signs or temporary features reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1080777, DOITT 630862, BBL 1008590026, object 1030027. Shared sides with BIN 1016929 DOITT 807463 BBL 1008590024 and BIN 1016939 DOITT 551300 BBL 1008590064",
+      "use": "Photogrammetric outline, alignment, roof height check and common lines with pending 99 and 105 Madison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590026, BIN 1080777, DOITT 630862",
+      "use": "1903, landmark hotel, 13 floors, through lot and 30 East 30 Street label.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1080777 DOITT 630862 BBL 1008590026, tile 3/1_1 command 37. Adjacent commands 10, 13 and 38 (DOITT 807463, 551300 and 176078).",
+      "use": "Registered roof divisions, heights and anchor checks against the generated walls on both sides.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2428.pdf#page=14",
+      "use": "NYC LPC, Christopher D. Brazee, 2010. 30th Street central canopy, flanking shops, banded end bays, triple middle windows and deep cornice.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2428.pdf#page=15",
+      "use": "NYC LPC, Christopher D. Brazee, 2010. 29th Street paired outer portals with stairs, raised sills and additional end balconies.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2428.pdf#page=17",
+      "use": "NYC LPC, Christopher D. Brazee, 2012. Contrasting sashes, pedimented fourth floor and grouped bracketed balconies.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2428.pdf#page=8",
+      "use": "NYC LPC 2012 designation, pp. 8–9 and captions. Through-block identity, limestone, tan brick and decorative sequence. Caption and title use 27–31, findings also mention 33.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://29e29hotel.com/",
+      "use": "Operator identifies 29 East 29th and former Redbury name, closed at review.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://uploads-ssl.webflow.com/6525a7d273950cc06eaaa7d8/6525bd8cd290c283f396bcbd_header-29329hotel2-6525a18d03c62.webp",
+      "use": "29 E. 29 Hotel, 2023 website, capture year unknown. Gold brick, paired banded columns, curved pediments and central glass doors on 29th.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Martha_Washington_Hotel",
+      "use": "Historical hotel aliases and alternate street addresses only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394120–394123 columns 308790–308794. Tall dark central rectangle with sparse stacks, narrow bright duct, smaller end roof equipment clusters, shaded east court and western recess opposite taller Madison buildings.",
+      "terms": "reference-only"
+    }
+  ]
+}
