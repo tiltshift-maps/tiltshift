@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/1141-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Flatiron Hotel, 1141–1143 Broadway / 9 West 26th Street, also known as Sonder Flatiron. The name identifies the building without implying a current operator. One 1927 hotel conversion. NYC footprint centered at -73.98924043, 40.74403994, about 278 m² in map metres, 27.9 m along 26th and 13.2 m straight Broadway frontage plus rounded return simplified to facets. Nine original street levels with a setback lounge and plant above, interpreting PLUTO's 11 floors. Footprint height 134.966 ft (41.14 m), tile roof levels 33.7, 38.6 and 41.3 m. Registered upper edges approximately -0.14 m east and +0.91 m north from CityGML using street corners, straightened short facets, snapped north edge to the common footprint with planned 1145 Broadway. Its generated wall clears by about 1–2 cm. No custom contacts. West building 53 intrudes by up to 3 cm at its party edge, clipped inside our footprint only. One metre replacement square around command 119 at (-0.02,0.03), clear of 53 and 121. Floor splits, brick relief, sashes, shop divisions, western entrance, canopy, setback glazing, parapets and fan units estimated. Peak with plant 41.91 m in both versions. Unverified party elevations left plain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015645, DOITT 419959, BBL 1008280025. Wall checks against BIN 1015646 DOITT 852846 BBL 1008280027 and BIN 1015644 DOITT 532056 BBL 1008280024",
+      "use": "Photogrammetric perimeter, centroid, main axes, roof height and party lines compared with tile 3/0_1 commands 119, 121 and 53.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280025, BIN 1015645, DOITT 419959",
+      "use": "Lot label, one hotel building, eleven recorded floors and 1927 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 419959, BIN 1015645, BBL 1008280025",
+      "use": "Four roof faces and replacement anchor decoded from building 119 in 3/0_1, registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20220802/1141-Broadway.pdf#page=4",
+      "use": "NYC LPC presentation, 2022. Address range, nine original floors, commercial origin and hotel conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/2023/07/11/rooftop-bars-in-flatiron-nomad/",
+      "use": "Flatiron NoMad Partnership, updated July 2026. Apotheke penthouse and terrace at 9 West 26th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crescenthotels.com/newsroom/press/flatiron-hotel-nyc---now-managed-by-crescent-hotels-resorts",
+      "use": "Crescent Hotels, 2017 announcement. Flatiron Hotel name and intersection."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Sonder_Flatiron_(54765556952).jpg",
+      "use": "Eden, Janine and Jim via Wikimedia Commons, September 2025. Hotel and street aliases, salmon awnings, dark transoms and single corner sash beneath stepped pale finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_March_2023_041.jpg",
+      "use": "Wikimedia Commons, March 2023 041. Broadway windows in groups of three, three and one. Burgundy frames, double relief panels and diamonds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_November_2024_050.jpg",
+      "use": "Wikimedia Commons, November 2024 050. 26th Street has four four-window groups and a recessed rooftop volume."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Madison_Square_North_October_2022_030.jpg",
+      "use": "Wikimedia Commons, October 2022 030. Oblique corner, two-story pale base and lower red neighbor on Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394123–394125 columns 308777–308779. Tapered corner, pale segmented east terrace cover and rows of plant to its west. Lower roof tight against north party line. Visual observations only."
+    }
+  ]
+}
