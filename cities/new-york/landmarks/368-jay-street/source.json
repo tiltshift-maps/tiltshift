@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/368-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "NYU 370 Jay Street, formerly the Transportation or Transit Building. PLUTO lists one W6 building at 368 Jay with 13 floors. Its 1970 year conflicts with contemporary histories of the earlier transit building. Used the polygon rather than the inconsistent area attribute. Projected area 3683 m², 108.22 m along Jay, south width 25.37 m expanding to 56.60 m north, angle -2.18 degrees. Aligned tile CityGML to footprint by about -0.16 m local X and +0.91 m Y, squaring centimetre noise. Survey planes 47.6 m main, 23.4 m north wing, 59.9 m cross wing (footprint height 194.26 ft or 59.21 m), rear steps 5.7/7.3/13.8/23.8 m. Used the modern roof plant arrangement with approximate heights guided by 51.9 and 27.1–31.3 m survey tiers. Highest equipment estimated at 62.55 m on the cross wing. The 4 m square mask catches command 66 at local (0,0.02) only. Command 67 at (-21.45,-13.37) has a low edge near -5.77, clipped inside our -5.95 wall only. No pending adjoining lots. 25 Willoughby meets -5.95 at the front and its rear extension stands back 0.18 m. No mask over it. Estimated 34 long bays, seven end bays, 12 window rows over the arcade, five over the north lobby, rear openings and blind service walls, entrance and subway recess dimensions, equipment, finishes and shade depths. Simplified mullions and fins. Each detailed shelf spans its window width and seats 0.04 m into the wall at 1.55 m above sill, projecting an estimated 0.32 m on the first three window rows and 0.59 m above. Occupancy illustrative, no signs or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+      "use": "Photogrammetric outline, centroid, bearing, roof height and survey replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+      "use": "Roof levels and terraces from tile 3/0_-10 command 66. Checked adjoining DOITT 367447 BIN 3000261 command 67 for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+      "use": "Brooklyn block 140 lot 111 label, class, building count, frontage, depth and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mitchellgiurgola.com/portfolio/projects/370-jay-street-nyu/",
+      "use": "Renovation architect confirms former MTA headquarters, NYU reuse, new roof mechanical plant and facade upgrades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://itp.nyu.edu/itp/event-itp-ima-winter-show-2026/",
+      "use": "NYU December 2026 event identifies occupied floors and current 370 Jay address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/370_Jay_Street",
+      "use": "Name variants, Jay and Willoughby corner and Pearl Street side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/architecture/building-of-the-day-370-jay-street/",
+      "use": "Earlier construction history, 1950–51."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mitchellgiurgola.com/wp-content/uploads/2018/11/2022AV25-008b-1200x990.jpg",
+      "use": "Albert Vecerka/Esto via Mitchell Giurgola, November 2022. Northeast dusk photo shows seven openings across the end, horizontal transoms, lower plaza wing with five rows above glazed base and pale colonnade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Jay_St_Willoughby_St_td_%282018-07-07%29_07_-_370_Jay_Street.jpg",
+      "use": "Wikimedia Commons, July 2018, Jay and Willoughby view. Pale stone, individual silver horizontal shades on dark openings, thin projecting roof lip and recessed subway corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jay_St_Bklyn_td_10_-_370_Jay_Street.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, March 2018, southern arcade. Square piers at double window cadence, two-tone fascia, glazed subway lift and deep soffit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 19 columns 154390–154393 rows 197159–197161. Long white eastern bar with repeated white housings and dark parallel ducts, transverse pale return with a smaller housing, darker northwest plant and lower service edges beside Willoughby. Visual comparison only."
+    }
+  ]
+}
