@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/120-west-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Satellite Academy High School, NYC building M920. In the city frame the footprint tapers from 19.07 m along West 30th to 15.90 m behind, depth 30.72 m, rotated -28.97 degrees. Collinear survey points merged. PLUTO nominal 18.85 by 31.09 m, six stories. Register the tile roof outline to the footprint by shifting about 0.55 m west and 0.74 m streetward locally. Preserve the 6.9 m deep-lot apron, 23.8 m main deck and 28.4 m raised west portion, with coping to 28.55 m matching 93.67 ft. A two metre square mask catches only command 251 and corresponding coarser anchors. Clip the generated 248 intrusion only in a narrow in-parcel strip along the west party wall. No cut to custom 122, whose projected boundary agrees to rounding (roughly 2 cm), or to the eastern survey neighbor 252, offset east about half a metre at full detail. Historic nine-window rhythm and cornice assumed retained. Modern portal from press photo. Floor heights, colors, remaining shop divisions, rear windows, trim, parapets, roof machinery, skylights, service enclosures and tank-like rear cylinder are estimates. Details and occupancy simplified at distance with the same lit rooms and crest.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015148, DOITT 42155, BBL 1008050071, objectid 725832",
+      "use": "Photogrammetric perimeter, center, street angle, 93.67 ft roof check and survey replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008050071 (BIN 1015148, DOITT 42155)",
+      "use": "One W3 building, 120 West 30 Street lot address, 1920, six floors and nominal 61.83 by 102 ft building check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 42155, BIN 1015148, BBL 1008050071 (new-york/3/0_1/251)",
+      "use": "Matched CityGML planes for roof breaks and heights. Checked adjoining tile commands 248 and 252 for wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.schools.nyc.gov/schools/M570",
+      "use": "NYC Public Schools 2026-27 listing confirms Satellite Academy High School, 120 West 30 Street, M920."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12096/120-W-30-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026-27 text only, alternate addresses 114-120 W 30th Street and school name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00805_0071.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, ca. 1939-41 tax photograph, Manhattan 805 lot 71. Three storefront spans below five rows of nine rectangular windows in threes, light heads, continuous sill courses and closely spaced cornice brackets. Exact capture year unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://themidtowngazette.com/wp-content/uploads/2016/09/FullSizeRender-1-710x947.jpg",
+      "use": "Keenan Chen, The Midtown Gazette, 2016. Number 120 beside recessed school doors at left facing the building, pale piers and red-brown molded cap, black framed tall glazing and transom to right, tan upper brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto, level 20 rows 394110-394112 columns 308773-308776. Pale raised west roof with three dark square lights, service plant to east, darker rear enclosure and round dark form toward rear east. Lower adjoining roof to west and separate long light roof to east. Qualitative only."
+    }
+  ]
+}
