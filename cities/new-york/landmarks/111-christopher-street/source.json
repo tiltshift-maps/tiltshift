@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/111-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "111 Christopher Street, Greenwich Village Historic District. One 1873 five-story apartment house with two shops and a separate center entrance. NYC footprint projected in city axes gives 7.9824 by 21.8907 m (174.74 square metres), 12.11471 degrees CCW, centered at -74.00525337, 40.73342049. Collinear intermediate vertex on east retained in wall alignment. Use polygon over nominal PLUTO 25 by 71 ft building and larger lot, and over inconsistent shape_area attribute. Roof 57.24 ft (17.45 m), taken at parapet with deck estimated 17.11 and bulkhead maximum 18.86 m both levels. Tile 3/-3_-2 command 369 anchor (-0.029,-0.007) alone inside metre-square replace. Both levels use NYC shared line with planned 113 along west and planned 107-109 along front 7.46 m east up to light court. Its rear wing stands clear. No custom meshes adjacent. Generated 368 at (-7.65,-1.63) touches west within rounding. 370 at (10.66,3.12) has CityGML street corner about 0.15 east and 0.90 south of its footprint, about 5 cm across wall. Small internal cuts confined to front ends of west and east party edges for temporary survey incursions. No street shift. Smooth brown facade, four sash bays, stepped lintels and iron galleries informed by archival photo, with later plain parapet. Shop colors and fittings interpret different dates, no branding. Floor spacing, current trim survival, rear openings and escape, vent stacks, skylight and bulkhead sizes and locations estimated. No photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011147, DOITT 570830, BBL 1006190041. Shared edges with BIN 1011148, DOITT 742280, BBL 1006190042 and BIN 1011146, DOITT 148382, BBL 1006190039",
+      "use": "Photogrammetric outline, position, orientation, roof height and shared wall checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006190041, BIN 1011147, DOITT 570830",
+      "use": "Lot address, age, mixed use, floor count and dimensional cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 148382, BIN 1011146, BBL 1006190039 alongside BIN 1011147, DOITT 570830, BBL 1006190041",
+      "use": "Check generated east neighbor alignment and intrusion only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00619_0041.jpg",
+      "use": "NYC Municipal Archives via 1940s NYC, 1939–41 tax photo 1_00619_0041. Center building with four bays, projecting window heads, central iron flights, two storefronts. Former ornate crown superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/villages/west/christopherst/18111christopherst.jpg",
+      "use": "Bridge and Tunnel Club, 2005. Numbered recessed center entrance, red shop door beside black display with tall base, hanging escape ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://irs1.4sqi.net/img/general/width960/77147138_dHMdWeQ8Ojtx5lKUVEuxclNLVNvwpXn0TieN6wSGslA.jpg",
+      "use": "Foursquare contributor 77147138, undated. Projecting dark display frame with deep sill, warm stone above and partial red door. Display contents omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0489.pdf",
+      "use": "NYC LPC Greenwich Village designation report, 1969, north side Hudson to Bleecker. Distinguishes 111 from paired 113 and documents cornice removal and stucco parapet at 111, beside 107–109."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/site/christopher-street/",
+      "use": "NYC LGBTQ Historic Sites Project, Christopher Street. Confirms The Leather Man shop at no. 111."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://traded.co/deals/new-york/retail/lease/111-christopher-street-1/",
+      "use": "Traded, January 2026. Retail lease at 111 Christopher Street confirms continuing commercial use. No assumption of final fit-out."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/111-christopher-street-new_york",
+      "use": "StreetEasy rental building listing under 111 Christopher Street, confirms residential identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394164–394166 columns 308731–308733. Dark narrow roof immediately west of bright waisted 107–109, east of pale 113. Light elongated central feature adjoining dark raised shape and small perimeter projections. Visual interpretation only."
+    }
+  ]
+}
