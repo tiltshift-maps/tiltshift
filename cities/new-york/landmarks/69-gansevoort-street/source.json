@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/69-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Florent / R&L Restaurant at 69 Gansevoort, existing 2026 condition. No proposed extension or mockup. NYC footprint corners give 7.895 by 23.33 m at 0.377 degrees CCW, preferred over nominal PLUTO 25.24 by 75 ft. Two floors at rear. CityGML planes 3.7 and 6.6 m, break 11.08 m from street. 25.65 ft (7.82 m) footprint height used as approximate equipment height, maximum 7.86 m both levels. Parapets (street top 4.93 m), sash spacing, entrance recess, colors, roof fittings and condenser sizes estimated. One lit display pane of four primary storefront panes and one of four openings on each upper face at both levels. Tile 3/-3_0 command 14 anchor about (-0.01,0) alone in 2 m replacement. Shell corners about 0.13 m east and 0.94 m south of footprint. Register both planes to footprint and meet planned 817 Washington west and 67 Gansevoort east there. Cut only 0.18 m inside west boundary to trim generated 817 and rear corner of 823 Washington, keeping anchors (-16.45,0), (-16.01,14.56). Generated 67 anchor (7.74,0.06) retained, temporary east seam until adjoining model. No existing custom neighbor.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012198, DOITT 712520, BBL 1006440064. Shared boundaries with BIN 1012183, DOITT 554597, BBL 1006440030 and BIN 1012197, DOITT 211210, BBL 1006440063",
+      "use": "Photogrammetric corners, center, orientation, party lines and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440064, BIN 1012198, DOITT 712520",
+      "use": "Address, K2 class, two floors, 1949 and 2015 alteration, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 712520, BIN 1012198, BBL 1006440064. Edge comparisons with DOITT 554597, BIN 1012183, BBL 1006440030, DOITT 211210, BIN 1012197, BBL 1006440063 and DOITT 833990, BIN 1012184, BBL 1006440033",
+      "use": "CityGML roof heights and step, anchor and registration check against adjoining survey shells on tile 3/-3_0 commands 14, 13, 15 and 24.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=4",
+      "use": "David Bucovy Architect via NYC LPC, July 2026 presentation, existing south facade photograph. Number 69, green fascia below exposed brick, silver surround, split display, paired entry and recessed right opening. No lettering reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=7",
+      "use": "David Bucovy Architect via NYC LPC, July 2026, photo 3 across Gansevoort shows low shop between canopy and tall red neighbor. Photos 1 and 2 show four rear sashes above three condenser units and a door among the setback openings. Photo capture dates unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=36",
+      "use": "David Bucovy Architect via NYC LPC, July 2026 street photographs from front and east. Masonry cap, panel joints, entrance transom. Temporary orange test structure omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024, level 20 columns 308724–308726 rows 394140–394142. North up. Narrow pale upper roof with equipment toward east, darker lower roof to south between larger west block and gray east roof. Visual check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.villagereader.com/shopping/old-florent-space-to-become-record-store-cafe-and-music-venue/",
+      "use": "Village Reader, December 9 2026. Confirms continued building and planned reuse, R&L Restaurant, Florent and Gansevoort 69 aliases."
+    }
+  ]
+}
