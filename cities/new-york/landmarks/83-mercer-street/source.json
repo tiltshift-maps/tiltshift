@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/83-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "83 Mercer Street, SoHo, one 1872 five-story mixed-use building plus setback penthouse. NYC footprint projects to 7.658 by 26.367 m at 57.2746 degrees CCW, retaining slight skew and simplifying collinear points. PLUTO 25 ft frontage agrees, depth 92 ft superseded by polygon. Roof attribute 86.89 ft (26.48 m) is a single summary. Used matched survey faces 24.2 m front, 25.1 rear, 28 penthouse with estimated skylight caps to 28.32 m at both levels. Local survey offset about -0.71 m across and -0.60 m in depth corrected to footprint on both sides and both ends including the notched upper volume. Replacement centered on command 190 anchor (-0.02,-0.01). Pending 85 Mercer shares right line at x 3.826 to 3.832, anchor (11.48,1.52) retained with only intruding generated shell cut within our perimeter. Open space left toward command 188. No adjacent custom mesh. Estimated floor spacing, iron profiles, finishes, escape structure, shop divisions, blind exposed side, rear windows, parapets, skylights and small mechanical units. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007269, DOITT 191063, BBL 1004857504 (base BBL 1004850027). Adjoining BIN 1007268, DOITT 450182, BBL 1004850025",
+      "use": "Placement, plan, common line at 85, roof attribute and age.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004857504, BIN 1007269, DOITT 191063",
+      "use": "Address, five floors, 1872, mixed condominium and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 191063, BIN 1007269, BBL 1004857504 and DOITT 450182, BIN 1007268, BBL 1004850025",
+      "use": "Tile 3/-2_-4 commands 190 and 193 for terraces, penthouse, height steps, anchors and wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=83-mercer-street",
+      "use": "Joseph Pell Lombardi Architect, undated. Snook store and loft building, 1872, cast iron restoration and penthouse addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2011/07/83Mercer.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2011 upload path, capture year unknown. Three tall glazed shop bays, central door, rounded window shoulders, diminishing upper tiers and large cornice consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/16185096277a16cd09219ffb423c05ad72b00415.jpg",
+      "use": "Compass, street photograph of the row, year unknown. At left of the wider pale neighbor, 83 has warm weathered iron, dark sashes, black balconies across right two bays and parallel diagonal stairs. Open gap to left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fredasalvador.com/pages/stores",
+      "use": "Freda Salvador store directory checked 2026, confirms the active shop address 83 Mercer St. Interior photo shows pale glazed entry and transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto level 20 rows 394204–394206 columns 308745–308747. Narrow gray raised roof with two dark openings, side strip, clutter at ends and shadowed gap south, abutting wider roof north. Visual observations only."
+    }
+  ]
+}
