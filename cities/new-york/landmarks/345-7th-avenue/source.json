@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/345-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "345 Seventh Avenue (345 7th Ave), east side between W 29th and W 30th. PLUTO lists one 1928 O4 building, 25 floors and 101 x 75 ft. Projected footprint 671.9 m², 30.56 m along the avenue by 22.56 m, axes turned -29 degrees. Straight runs squared to within a centimetre, retaining the 1.91 x 5.01 m court and 1.12 m north jog. Tile 3/0_1 command 221 anchor (0.024,-0.006) in rotated metres is alone inside the 5 m square mask. No custom neighbors in adjacent evidence. Kept survey neighbors including north party walls, low south buildings and east return. Centimetric tile rounding at common edges left alone, no cuts. Translated older roof outlines about -0.56,+0.74 m onto the current footprint, regularizing breaks and averaging similar heights across wings. Wing roofs at 62.15, 69.1, 76.7, 83.8 and 90.8 m, center staggered one step. 94.6 m upper deck and 97.9 m service spine compared with footprint roof 318.83 ft (97.18 m). Interpreted highest band as attic above 25 floors. Floor spacing, seven groups of avenue windows, three groups of four on the south with a projecting divider, shop divisions, portal position, sash and stone relief, air conditioners and especially unseen north and rear openings are estimates. Three tanks with estimated supports and conical caps reach 105.03 m at both levels. Fans, machinery, colors and occupancy illustrative. No signage or photo-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015137, DOITT 158303, BBL 1008050003",
+      "use": "Constructed outline, centroid, street axis, rear recesses, replacement and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008050003, BIN 1015137, DOITT 158303",
+      "use": "Block 805 lot 3, address, year, office use, storeys and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 158303, BIN 1015137, BBL 1008050003, tile 3/0_1 command 221",
+      "use": "Matched roof faces for terrace breaks, heights and rooftop service volumes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://345seventhave.com/",
+      "use": "345 Seventh leasing site, checked 2026. Current marketed office name, renovated entry and location between 29th and 30th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kohanleasing.com/assets/345-seventh-avenue",
+      "use": "Kohan Leasing, checked 2026. Distinguishes 341 and 343 Seventh and 167 W 29th as separate properties in the same transaction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://345seventhave.com/wp-content/uploads/2024/01/entrance-1.jpg",
+      "use": "345 Seventh property site, December 2023 photo posted 2024. Street number 345 on pale metal portal with narrow projecting dark canopy, lit jambs and double glass doors between shopfronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/345_Seventh_Avenue_%2851193014566%29.jpg/960px-345_Seventh_Avenue_%2851193014566%29.jpg",
+      "use": "Eden, Janine and Jim via Wikimedia Commons, May 20 2021. Avenue and south elevation showing brick piers between triplet sashes, pale belts at base, taller center staircase of setbacks, four-window side groups and projecting AC units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394107–394110 columns 308768–308770. North up. Long parallel terraces on Seventh, light rear roof, two tan round tops beside a darker larger one and fan toward southern edge. Separate cluster of tanks on neighboring block of roof to northeast."
+    }
+  ]
+}
