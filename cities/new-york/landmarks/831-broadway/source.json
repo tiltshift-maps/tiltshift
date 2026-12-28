@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/831-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "831 Broadway alone, northern four-bay loft of the 827–831 Broadway Buildings. 827–829 is a separate southern neighbor. NYC BUILDING six corners projected in pack metres give an 11.595 m Broadway face and 28.565 / 31.460 m south / north runs with 3.245 m rear return. Prefer that polygon over PLUTO nominal 37.5 ft frontage and 85 ft depth. Four floors, 1867 per PLUTO and BUILDING. Roof 66.29 ft (20.205 m). Command 54 anchor (+0.02,+0.02) alone replaced. CityGML deck 22.8 m and upper face 25.4 m are displaced south by about 0.9 m relative to the current outline. Retain the roughly 9.6 by 2.66 m raised south strip and 2.6 m differential registered to current south wall, yielding 22.805 m maximum for 831 in both versions. A zero-thickness closure at the shared north plane alone reaches 25.4 m in both versions to seal the clipped face up to the adjacent survey roof. Inward north-edge cut about 1.06 m deep trims command 58's roughly 0.9 m intrusion only. Southern shell meets wall within tile precision. No nearby custom projections supplied. Estimated floor splits, profiles, colors, shop depth, rear openings, skylight shapes and vent sizes. Depict observed roof without proposed expansion. Fixed occupancy of 4 of 16 Broadway bays including storefront and 2 of 12 rear bays at both scales. Original forms only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009200, DOITT 136384, BBL 1005640017",
+      "use": "Site, six surveyed vertices and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005640017",
+      "use": "Address, lot identity, four floors, 1867 date and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 136384, BIN 1009200, BBL 1005640017",
+      "use": "Roof rise and location of raised enclosure from matched face in tile 3/0_-2 command 54. Compare survey party lines against adjacent shells.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/reports/2594.pdf",
+      "use": "NYC LPC LP-2594, 2017. Distinguishes 827–829 from 831 in the Griffith Thomas pair built 1866–67. Identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/finance/downloads/pdf/rolling_sales/rollingsales_manhattan.pdf#page=47",
+      "use": "NYC Finance 2026 sale confirms standing office property at 831, block 564 lot 17. Use for current identity only, prefer LPC over sale table for age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/12/06154450/076-827-831-Broadway-711.jpg",
+      "use": "Village Preservation street photograph, October 2023. Right half carries 831 by the left door, dark projecting shop awning, large divided display lights and four upper bays without the Juliet rails on 827."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/04/12180353/827-831-Broadway_April2023.pdf#page=2",
+      "use": "DXA studio, April 2023 LPC presentation hosted by Village Preservation, oblique existing street photograph on project introduction page, capture year unknown. Separate triangular pediment over right half, deep bracketed cornice, corner finials, pale round shafts under eased heads, upper dark paired sash. Ignore proposals and maps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308771–308773 rows 394162–394164. Gray roof between pale southern twin and angled northern building, long dark raised strip toward south, two dark roof lights and small pale fixtures along north, rear northwest projection. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 354661, BIN 1009199, BBL 1005640016",
+      "use": "Tile 3/0_-2 shell 58. Limit the in-footprint cut and close its exposed edge at the shared plane up to the adjoining 25.4 m roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
