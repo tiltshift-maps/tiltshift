@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/275-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Lefcourt Clothing Center (275 Seventh Avenue, UNITE HERE headquarters, formerly ILGWU). LPC and PLUTO agree on 27 stories despite a 28-story leasing account. NYC footprint in pack metres is 59.76 along Seventh by 33.48, with a 1.07 by 4.86 extension on the southeast. Local rotation -28.980487 degrees. The 5 m square mask takes command 199 at (0.02,0.01), leaving eastern neighbors 198 and 201 over 29 m away. Registered rounded CityGML tiers to the footprint by roughly -0.55,+0.76 m locally. Terraces at 63.2, 83.7 and 93.9 m, roof structures 97.5 to 106.1 m, using the highest face rather than the nominal 343.9 ft (104.82 m). Simplified small roof jogs and vents. Estimated floor allocation 17+6+3 plus partial top, entrance positions, rear exposure, bay spacing, relief, colors, equipment and lights. Far glass grouped by bay.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015000, DOITT 313078, BBL 1008010001, object 212488",
+      "use": "Photogrammetric perimeter, centroid, azimuth, nominal roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008010001, BIN 1015000, DOITT 313078",
+      "use": "Block and lot, office class, 1928, address and 27 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 313078, BIN 1015000, BBL 1008010001, new-york 3/-1_1/199",
+      "use": "Twelve CityGML roof faces for setbacks, mechanical volumes and heights. Checked tile anchor against adjacent commands 198 and 201.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2691.pdf#page=19",
+      "use": "NYC LPC, Sarah Eccles, August 2025. View down Seventh from north shows the setback sequence and vertical piers on 26th. Report pp. 4–7 confirms identity, side entries, 11 avenue bays, plainer east and union history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2691.pdf#page=20",
+      "use": "NYC LPC, Sarah Eccles, August 2025. Southwest view shows triple corner sashes with horizontal bands, pronounced base and warm brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2691.pdf#page=21",
+      "use": "NYC LPC, Sarah Eccles, August 2025. Main door marked 275, stone jambs and layered silver fascia over black storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2691.pdf#page=22",
+      "use": "NYC LPC, Sarah Eccles, August 2025. Dark iron three-story showroom panels with narrow mullions and deep spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2691.pdf#page=23",
+      "use": "NYC LPC, Sarah Eccles, August 2025. West 25th entrance has bronze jambs and a divided transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/05/hightouch-lease-275-seventh-avenue/",
+      "use": "Commercial Observer, May 2026. Continued office use at this blockfront and UNITE HERE ownership."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308762–308766 rows 394116–394120. Dark nested terraces around three street fronts, light roof margins and irregular central and eastern plant, separate roofs adjoining east. Qualitative only."
+    }
+  ]
+}
