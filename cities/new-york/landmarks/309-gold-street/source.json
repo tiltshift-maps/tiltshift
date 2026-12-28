@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/309-gold-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "BKLYN AIR, 309 Gold Street, Brooklyn. PLUTO counts 36 stories and 256 residences. The oriented NYC footprint spans about 53 by 31 m with a rounded southwest retail corner and a projecting northwest wing. Retained full plan to centimetre rounding with collinear points merged. Survey anchor within 2 cm of origin, only command 55 inside the 4 m square mask. No adjoining custom or pending party wall or cut. Matched the generated CityGML podium corners to BUILDING by shifting upper plans 0.12 m west and 0.90 m north and regularizing common edges by centimetres. Podium 9 m, south and north shoulders 109.6 and 110.4 m, 30 by 8.2 m central spine. Interpret 114.9 m inner roof and 118.3 and 121.2 m screen levels as an open well and sloped rim, versus 120.7 m nominal roof. Estimated 33 repeated tiers over the two-level storefront, four upper glass tiers above punched windows and a top amenity pavilion. Floor assignments, side and rear bays, vents, entrance, parking openings, pool, landscaping, tanks and mechanical housings are simplified visual estimates. No photographic geometry or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+      "use": "NYC BUILDING object 69728, plan, centroid, bearing, constructed status and 396 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+      "use": "Six roof planes and anchor in new-york/3/1_-10/55, registered to BUILDING using outer podium corners",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+      "use": "Lot identity, 309 Gold Street, one building, D6, 2013 and 36 stories",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/bklyn-air-309-gold-street/56871",
+      "use": "CityRealty listing checked 2026. Current name, 309 Gold, aliases 311 and 313 Gold, Oro 313, 175 Johnson and 78 and 80 Prince, tower and roof amenities."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://spothero.com/facility/3026/309-gold-st-parking?id=3026",
+      "use": "SpotHero garage directions checked 2026. Johnson and Prince access described as 172 Johnson and 89 Prince, distinct from listed lot aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/fd10b5f7a7f058e9c0e1c9ad92def79791020e71.jpg",
+      "use": "Compass, undated street photograph. Gold lobby has a thin projecting canopy next to curved two-story retail glass. Cream south elevation with curved dark window stacks and a narrow western return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/853e8b_a62d2b2025a3411d803bc6054b42d5ec~mv2.jpg/v1/fill/w_650%2Ch_1156%2Cal_c%2Cq_85/oro-brooklyn-ny-primary-photo.jpg",
+      "use": "RGCE 313 Gold Street, undated street photograph. Rounded storefront beneath pale fascia, projecting dark horizontal ledges and small grilles below tripartite windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/bklyn-air_nathaniel-lindsey1.jpg",
+      "use": "Nathaniel Lindsey via CTBUH, undated street photograph. Four punched columns on south face between two curved bays, glass upper band and crown rising to west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8a/8a3b3262d6249ea4bfadef9f7167bd97fd7ac98c/bklyn-air-309-gold-street-00.jpg",
+      "use": "CityRealty, undated elevated photograph. North projection with two punched bays, rounded glazing and exposed glass wings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394311–394314 columns 308795–308799. Pair of circular tank tops west of central equipment block, dark service well east, long pool on south shelf and patterned terrace to east. Separate Oro tower across Gold."
+    }
+  ]
+}
