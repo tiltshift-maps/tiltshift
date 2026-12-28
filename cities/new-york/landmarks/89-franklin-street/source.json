@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/89-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Five-story 1864–65 store and loft on the south side of Franklin between 87 and 91. Single address 89 Franklin Street, also a gallery venue. NYC footprint projected around its centroid measures 7.35 m across by 30.20 m at deepest, 213.82 square metres from vertices (disregard inconsistent shape_area). PLUTO 23.5 by 100 ft lot and nominal 24 by 95 ft building are checks only. Local rotation -30.8568 degrees. CityGML faces 21.6 and 9.5 m, translated about -0.56 across and +0.75 m toward street to register to footprint, putting rear step at y -9.94. Parapet uses footprint height 72.68 ft (22.15 m), estimated vent maximum 22.56 m at both scales. Both levels meet planned 91 Franklin at x -3.672. Clip only generated 137's intrusion inside west edge to x -3.08. East edge extended 0.034 m to x 3.713 to abut existing 87 Franklin west wall checked in both meshes, preserving y 14.565 frontage. No intersection with 73 Leonard. Anchor mask encloses 139 (-0.013,-0.030), excludes 137 (-7.185,-0.456) and 140 (7.299,0.771). Floor and bay proportions, frames, shading, pilaster and molding profiles, gallery and loft entrances, rear fenestration, occupancy, roof fittings and curb sizes estimated. No copied signage or imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001897, DOITT 541780, BBL 1001740020 (objectid 1032165). Adjoining BIN 1001896, DOITT 694686, BBL 1001740019",
+      "use": "Position, stepped footprint, roof datum, date and common wall with planned 91 Franklin.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740020, Manhattan block 174 lot 20 (BIN 1001897, DOITT 541780)",
+      "use": "Address, five floors, 1865 date, S5 class and frontage/depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 541780, BIN 1001897, BBL 1001740020. Adjacent DOITT 694686, BIN 1001896, BBL 1001740019",
+      "use": "Matched roof faces in New York tile 3/-3_-5 commands 139 and 137. Heights, rear step, registration and overlap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=148",
+      "use": "NYC LPC Tribeca East report, no. 89, block 174 lot 20, 1864–65. Marble upper front, diamond keystones and shared brick and limestone base treatment with separate nos. 87 and 91."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.savagewonder.org/recent-press/",
+      "use": "2026 gallery activity at 89 Franklin Street, M-ARCH Projects venue, confirms continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hionasgallery.com/about-1.html",
+      "use": "Hionas Gallery formerly at the same address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_January_2023_058.jpg",
+      "use": "Kidfly182, Wikimedia Commons, January 2023 street photo. Three round heads per floor between fire escape at 87 and flat openings at 91. Dark recessed surrounds, projecting horizontal bands and plain attic edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_January_2023_059.jpg",
+      "use": "Kidfly182, Wikimedia Commons, January 2023 second street exposure. Pale divided lower sash, AC boxes at center of second and fifth and right of third floors, pilaster capitals, brown brick shop fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://susanpenzner.com/wp-content/uploads/2018/10/89-Franklin-st-5.jpg",
+      "use": "Susan Penzner 2018 gallery interior looking out. Glazed paired entry with transom and separate display opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, 2024 north-up orthophoto L20 columns 308731–308733 rows 394223–394226. Gray strip between bright white 91 and gray 87 with its tall front box. Pair of elongated lights near Franklin, small east-side fittings, pale seams and small central patch. Rear shadow obscures low wing details."
+    }
+  ]
+}
