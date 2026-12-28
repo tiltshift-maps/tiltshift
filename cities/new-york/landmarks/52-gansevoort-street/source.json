@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/52-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1905 K2 building on block 643 lot 49, PLUTO 52 Gansevoort, including the 58 storefront. NYC footprint spans 27.51 x 25.81 m at 0.316 degrees in the city projection. Modeled as 27.49 x 25.81 m at 0.317 degrees north of east, centered at -74.00703871, 40.73918796. Collinear points simplified to four corners. Use the footprint rather than rounded PLUTO 92 x 88 ft. Tile -3_0 command 12 anchor (+0.022,+0.022) and coarser anchors inside 2 m square, no others inside. No planned or custom adjoining surfaces. West generated wall agrees within 3 cm at full detail, east wall about 0.15 m east and 0.9 m south of street corner. Keep both NYC lines, no survey shifts or cuts. Coarse quantization and simplified neighbors retained. The generated west neighbor is lower than the taller building visible in the street photos. Stepped lidar proxy 7.2 m front, 4.2 m back split near y=0. Model those levels with estimated terrace break at y=-3.1 for broader plant zone and recessed glass doors. Footprints 27 ft (8.23 m) used for wing parapets, raised center 8.64 plus coping. Rail tops 8.83 m both levels. Estimated 20.54 x 3.85 m projecting canopy, openings, finishes, weathering colors, roof ducts, small roof lights, terrace furnishings and planting. Hidden rear base treated as plain masonry. Camera frame 420 and bearing 236 degrees for the long north storefront in portrait. No lettering or photo textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1080258, DOITT 545165, BBL 1006430049",
+      "use": "Position, footprint, orientation, replacement and 27 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006430049, BIN 1080258, DOITT 545165",
+      "use": "Lot address, K2 class, two stories and 1905 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "District -1_0, tile -3_0 command 12, BIN 1080258, DOITT 545165, BBL 1006430049",
+      "use": "Data available from U.S. Geological Survey, National Geospatial Program. Generated stepped roof estimates for front and terrace.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto L20 rows 394141–394144 columns 308725–308727. North frontage with partial shed, open light roof strip then crowded plant and parallel ducts, pale rear terrace and perimeter planting, adjoining roofs either side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260310/52-54-Gansevoort-Street.pdf#page=3",
+      "terms": "reference-only",
+      "use": "Ana Maria Torres Architect and JPD Preservation Consulting via NYC LPC, March 2026 submission, capture date unknown. Taxi foreground photo of 52–58. Redder end wings with three flat heads each, raised faded center with five segmental heads and double sash under straight lintel, transoms, sconces and shed fascia."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260310/52-54-Gansevoort-Street.pdf#page=2",
+      "terms": "reference-only",
+      "use": "Ana Maria Torres Architect and JPD Preservation Consulting via NYC LPC, March 2026 submission, capture date unknown. Left streetscape looking southeast shows canopy ending before uncovered west shop, separate narrow entry, dark frames, rail above wing and taller building to west."
+    },
+    {
+      "kind": "reference",
+      "url": "https://pastisnyc.com/",
+      "terms": "reference-only",
+      "use": "Pastis NYC restaurant lists 52 Gansevoort Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.audemarspiguet.com/us/en/stores/ap-house-nyc",
+      "terms": "reference-only",
+      "use": "AP House New York at 52, with outdoor terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bottegaveneta.com/en-us/storelocator/newyork-meatpacking",
+      "terms": "reference-only",
+      "use": "Bottega Veneta Meatpacking store at 58 Gansevoort Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://interiordesign.net/projects/ap-house-bonetti-kozerski-architecture-new-york/",
+      "terms": "reference-only",
+      "use": "Interior Design description of second floor and rear glazed terrace doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.audemarspiguet.com/us/en/legal/liste-filiales",
+      "terms": "reference-only",
+      "use": "Audemars Piguet lists APMG (Meatpacking) LLC at the full 52–58 Gansevoort Street range."
+    }
+  ]
+}
