@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/519-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "High Line 519 at 519 West 23rd Street. OTI constructed 2005, base BBL 1006950026, condominium BBL 1006957505. Projected footprint corners give 7.01 by 29.20 m at -28.905 degrees, preferred to nominal PLUTO 25 by 80 ft and inconsistent shape_area. PLUTO R4, 12 floors and 11 units. Prefer five resolved CityGML elevations to the single 135 ft (41.15 m) field. Register tile roof planes to footprint by subtracting about 0.54 m along frontage and adding 0.76 m in depth, squaring centimetre rounding. Low rear 7.6 m, tower depth 20.84 m, street steps at 32.7 and 39.3 m retreat 2.85 and 2.31 m, main cap 43.9 m, L-shaped bulkhead 47.2 m. Both levels retain these heights. Replace only anchor (0,-0.03). West generated wall x -2.97 to -2.91 intrudes, clip only survey within west edge to x -2.88 through y 13.86. East wall x 4.03 or more leaves about half a metre outside parcel unfilled. No adjacent custom intersections listed. Estimated floor division, rounded stainless screen shapes and relief, lobby recess suggested by dark glazing, balcony lengths and offsets, unseen lower rear, rails, parapets, roof plant and finishes. Original geometry, photographic observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087672, DOITT 1107634, BBL 1006957505",
+      "use": "OTI footprint corners, center, orientation, construction and 135 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1087672, DOITT 1107634, BBL 1006957505",
+      "use": "DCP lot address, 12 floors, 11 residential units, age and class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1087672, DOITT 1107634, BBL 1006957505",
+      "use": "OTI roof tiers and setbacks via generated -3_2 command 15, party wall comparison with -3_2 command 13 and -2_2 command 2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-W23-Street-View.jpg",
+      "use": "Lindy Roy Projects, 2023 upload, capture unknown. Street portrait between brick loft and diagonal-framed HL23. Left service bay, glazed entry, right window, eight main glass rows below first terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-W23rd-Street.jpg",
+      "use": "Lindy Roy Projects, 2023 upload, capture unknown. Upward street photograph shows silvery rounded offset screens bridging door heads and sills, slender mullions and dark transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-High-north.jpg",
+      "use": "Lindy Roy Projects, 2023 upload, capture unknown. Rear view shows charcoal panels, horizontal grouped windows and staggered projecting balconies with dropped corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/project/high-line-519/",
+      "use": "Architect identification and distinction between shallow south guards and projecting rear balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/high-line-519-519-west-23rd-street/30861",
+      "use": "CityRealty 2026 transaction and current building identity High Line 519 at 519 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/high-line-519-519-west-23rd-street/review/30861",
+      "use": "CityRealty confirms west of separate High Line 23 and steel screen material."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/99/9966dc8217a957ea9fd15a71b14236b8a1346cc3/high-line-519-519-west-23rd-street-06.jpg",
+      "use": "CityRealty, capture year unknown. Narrow stepped crown with dark rooftop enclosure west of the much taller framed neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308732–308734 rows 394107–394109. Narrow roof between dark three-skylight loft and pale HL23 roof, stepped street end, rooftop machinery towards west, shaded rear extension."
+    }
+  ]
+}
