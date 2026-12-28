@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/222-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "222 Livingston Street, Brooklyn. Former Chandler Piano Company premises, now refaced with a shop, office and two residential floors. PLUTO and BUILDING list 1920, though Brownstoner suggests earlier origins. Unit counts differ between tax information and marketing. The surveyed plan in city metres is 6.57 by 18.78, rotated -26.76 degrees, in preference to PLUTO's nominal 22 by 65 feet. Use 53.129 feet (16.19 m) as the main facade height. Tile 3/1_-11 command 59 is a single flat 16.2 m mass, no CityGML shift. Its anchor is within 3 cm of center, inside a 2 by 3 m replacement. Command 58 at local x 6.50 shares both east endpoints to tile precision (within 3 cm), so retain the NYC line at both levels for planned 224 without a cut. Match the built Hoyt & Horn mesh on the west, widening by about 0.02 m at front and 0.28 m at rear and jogging the southwest corner forward 0.17 m to clear its low return. Keep the narrow rear separation from 211 Schermerhorn. The OTI view shows the narrow pale deck between a wider terrace and a plain dark roof. Floor heights, reveal depths, finishes, back windows, planting, access enclosure (17.90 m peak), service boxes and placement within the roof are estimates. The shadowed rear is particularly uncertain. One shop panel, one third-floor bay and one rear top-floor bay lit at both scales. Photos used by eye only, no tracing or image assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000496, DOITT 734622, BBL 3001657503 (base BBL 3001650013), object 1075201, tile 3/1_-11/59. Shared boundary with BIN 3000497, DOITT 475771, command 58.",
+      "use": "Photogrammetric footprint, orientation, anchor, height and shared wall with 224 Livingston.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001657503, BK block 165 lot 7503 (BIN 3000496, DOITT 734622 via footprint)",
+      "use": "Confirm 222 Livingston Street, four floors, mixed use and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394333–394335 columns 308789–308791. Light terrace, dark clusters along the sides, more clutter toward the rear. Checks adjoining roof sequence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/15296d92c6bfa380fc1592fe4a856b57-full.webp",
+      "use": "StreetEasy / Zillow, Compass unit 4 listing rented 2024, capture date unknown. Street photo shows 222 at the right timber door, salon with left entry, four office lights, narrow side ribbon and three broad upper lights with guard rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/76456a1f5a88cd14e271385cbcad01a7-full.webp",
+      "use": "StreetEasy / Zillow, Matthews units 1–4 listing 2025, capture date unknown. Elevated street-facing photo confirms dark horizontal panels, green terrace, light roof enclosure and position between red brick and tall grey masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-3.jpg",
+      "use": "Brownstoner 2015 street photo. Historic Chandler Piano side wall, four levels, older brick front next to the same red-brick neighbor before redevelopment to the west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/neighborhood/downtown-brooklyn/downtown-brooklyn-222-livingston-st-chandler-piano-company-history/",
+      "use": "Chandler Piano history and earlier rowhouse attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://traded.co/deals/new-york/mixed-use/sale/222-livingston-street/",
+      "use": "2026 sale corroborates continued mixed use at 222 and rooftop deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.apartmentbuildings.com/properties/222-livingston-street/",
+      "use": "Retail below office and two residential floors."
+    }
+  ]
+}
