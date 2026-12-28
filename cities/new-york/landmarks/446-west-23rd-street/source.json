@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/446-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "446 West 23rd Street, the 1857 Italianate house built for Edwin A. Brooks, now a five-unit cooperative. Single street address in the Fitzroy row. LPC and both city datasets agree on 1857. Five levels including garden entry, plus a recessed roof structure. Used the BUILDING polygon midpoint and 7.462 by 16.676 m outline at -29.06 degrees, straightening millimetric variation. PLUTO nominal 25 by 53 ft. Tile 3/-2_1 command 340 has a 21.5 m nominal roof (70.58 ft in BUILDING) but CityGML resolves street, center and garden planes at 19.9, 22.7 and 19.4 m. Shifted those faces about -0.55 x and +0.74 y in building axes to fit the footprint at both detail levels, setting breaks at y 3.39 and -2.83. Roof vent reaches 23.27 m in both. Anchor (-0.011,-0.016) alone replaced. Planned 448 and 444 meet x -3.73 and +3.73 along full depth. No existing custom neighbor. Trim only 448's temporary generated incursion (x to -3.14, front y 7.60) inside our west wall. Leave temporary gap to generated 444 (starts x 4.26) pending its alignment. No adjustment to street line. Estimated floor divisions, bays, brownstone colors, ironwork, sash and cornice profiles, cooling units, garden elevation, terrace guards, roof glazing and vent shapes. No surveyed detail for rear openings or roof fixtures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012709, DOITT 334458, BBL 1007200070. Adjoining BIN 1012710 DOITT 390481 BBL 1007200071 and BIN 1012708 DOITT 687153 BBL 1007200069",
+      "use": "Photogrammetric position, outline, party lines, roof height cross-check and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200070, BIN 1012709, DOITT 334458",
+      "use": "Address, C6 use, five floors and units, lot and building dimensions and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 334458, BIN 1012709, BBL 1007200070. Adjacent DOITT 390481 and 687153",
+      "use": "Roof levels and setbacks, surveyed offsets and intrusion check in tile 3/-2_1 commands 340, 336 and 412.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/446-west-23rd-street/7753",
+      "use": "CityRealty building directory, accessed 2026. Current address, co-op identity and south roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/8c/8c9a5d7b2aa833aa5d292bc186e0069435aeb675/446-west-23rd-street.jpg",
+      "use": "CityRealty street photograph, capture year unknown. Cream three-bay facade immediately left of high stoop at 448, low dark entry at viewer left, black parlor guards, window AC boxes and paired deep cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=40",
+      "use": "NYC Landmarks Preservation Commission, Chelsea Historic District Extension, 1981 report, photograph of 448 with 446 at left, capture year unspecified. Rightmost bay of 446 has lobed arch bands, short sill consoles and a lower cornice than 448. Historical infills superseded by glazed openings. PDF page 39 confirms 444/446 pair, Brooks, 1857 and stoop removal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308737–308738 rows 394111–394113. Pale raised middle with a small dark square feature, darker street setback and rust-colored rear deck between long 448 and striped white roof of 444. Qualitative only."
+    }
+  ]
+}
