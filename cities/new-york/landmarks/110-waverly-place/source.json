@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/110-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Babbo at 110 Waverly Place, an altered 1826 four-story rowhouse. NYC footprint centered at -73.99927637,40.73229048, frontage 6.81 m, depth 29.38 m, street normal 32.85 degrees east of north. Collinear vertices simplified within millimeters. Footprint roof 46.96 ft (14.31 m) used for deck, survey 15 m high front and 9 m rear used for parapets. Local CityGML x about +0.59 m toward 108 and y -0.69 m rearward relative to footprint, so restore shared lines and put roof break 11.09 m behind front. Both levels keep x +3.404 to meet pending 108 down to y -9.34, leaving the temporary generated gap until integration. One metre square mask around 398 includes the coarser anchors. Clip only inside west edge for 112's shifted 15 and 3.4 m sections and centimeter-scale rear survey intrusion. No adjacent custom geometry present. Estimated cornice and shutter profiles, floor spacing, AC unit, planter and lantern details, canopy extension and colors from street references. Rear windows inferred. Shadowed roof equipment, skylight, duct and stack positions and sizes approximate, highest point 15.39 m. Shop treatment based on pre-reopening photographs and may vary. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008889, DOITT 492690, BBL 1005520053",
+      "use": "Placement, full outline, roof datum and common wall with planned 108 (BIN 1008890, DOITT 148230).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520053",
+      "use": "Address, S2 use, floor count and 1826 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 492690, BIN 1008889, BBL 1005520053, tile 3/-2_-2 command 398. Adjoining DOITT 399498 (412) and 148230 (400)",
+      "use": "Two roof heights and break line, correction to footprint, party wall and intrusion checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://babbonyc.com/",
+      "use": "Babbo official website, checked 2026. Current restaurant identity and sole advertised address 110 Waverly Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/fullboard_2002/07july2002.pdf#page=8",
+      "use": "Manhattan CB2 July 2002 item 14, former Coach House identity and alterations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=7",
+      "use": "Village Preservation, 121 Waverly presentation dated 2023, posted 2024. Individual south-side street photograph labeled 110 on p7, capture year unspecified. Gray painted brick, three bays with pale shutters, tall second story, right AC, projecting bracketed cornice between brown stone 108 and brick 112. Page 8 verifies sash type and Federal row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/04/Questionnaire-IRG-Waverly-LLC-dba-Babbo-110-Waverly-Pl_Redacted.pdf#page=10",
+      "use": "IRG Waverly via Manhattan CB2, 2025 submission, street photo date unspecified. Left apartment door, separate stepped black restaurant entrance, ochre surround and two planted windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Babbo_NYC.jpg",
+      "use": "Wikimedia Commons, Babbo NYC, 2024. Lantern scale, grille pattern, three downlights and dark metal base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/112_Waverly_Place.jpg",
+      "use": "Wikimedia Commons, 112 Waverly Place, 2024. Partial 110 on left shows shutter and drainpipe at brick party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://usmenuguide.com/wp-content/uploads/2019/08/BabboRistoranteeEnotecaNewYorkCity6.jpg",
+      "use": "US Menu Guide, 2019 upload, capture year unknown. Extended dark awning covers restaurant entrance and both windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto z20 rows 394168-394170 columns 308748-308750. Center tile 394169/308749. Narrow dark roof on south side of street with pale equipment by front, extended rear reaching farther back than 108, small light and dark rectangular forms toward back. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008889, DOITT 492690, BBL 1005520053. Adjoining BIN 1077270, DOITT 550921, BBL 1005520052",
+      "use": "Check 413 rear party wall rounding and limit west cut to intruding edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
