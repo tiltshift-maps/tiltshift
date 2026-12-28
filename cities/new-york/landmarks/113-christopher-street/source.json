@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/113-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "113 Christopher Street, five-storey C4 walk-up, 16 dwellings and two shops. Both city records give 1873. Projected corner mean -74.005344, 40.73340569, frontage 7.677 m at 12.114 degrees CCW, depth 21.891 m (PLUTO nominal 25 by 71 ft). Sub-mm squareness simplified. Roof 57.93 ft or 17.657 m above grade. No CityGML for 368. One metre square mask takes only its (0.001,0.012) anchor. In frontage axes 367 and 369 anchor at x -7.46 and +7.80. Both planned neighbors meet x +/-3.838 at both levels. West 115 extends deeper, its rendered CityGML edge at -3.89 to -3.91 leaves a temporary 5-7 cm gap. No plan shift. East 111 has the same quantized shared vertices as 368, drifting from x 3.846 to 3.823. Inside-only narrow cut trims back the generated rear intrusion. No existing adjacent custom meshes in local evidence. Storefront treatment interprets the photo period without merchant signs. Estimated 3.6 m base, 3.19 m upper rhythms, sash and cornice profiles, stair and shop recess depths, colors and unseen rear fenestration. Pale roof, paired side stacks and central plant interpreted qualitatively, functions, positions and heights approximate (18.387 m maximum both levels).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011148, DOITT 742280, BBL 1006190042 (object 220380). Shared lines checked with BIN 1011176 DOITT 259979 BBL 1006197501 and BIN 1011147 DOITT 570830 BBL 1006190041",
+      "use": "Projected plan, placement, orientation, roof height, construction year, replacement and shared edges.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006190042, BIN 1011148, DOITT 742280",
+      "use": "Lot identity, class, year and five floors, unit and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 259979, BIN 1011176, BBL 1006197501 (115 Christopher Street)",
+      "use": "Adjacent registered roof position check only, tile -3 -2 command 367.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/87170ad0310f096f62d0ab0c55f9c9ab-full.webp",
+      "use": "StreetEasy via Zillow, 113 Christopher #32, capture year unknown. Oblique street photograph shows rose finish, black bracketed crown and sloping black escape above central entrance, taller cream neighbor on left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/3f8454b5f48fb6e6347b3fa937395fd2-full.webp",
+      "use": "StreetEasy via Zillow, 113 Christopher #28, capture year unknown. Upward street photograph shows four bays with straight raised heads, central pair behind open iron grating, two paneled shop windows and pale left valance. Tree obscures some details."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.stickstonebone.com/",
+      "use": "Merchant confirms 113 Christopher Street for Stick, Stone and Bone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorklovestherosenteam.com/blog/finish-your-west-village-gift-list-on-christopher-street",
+      "use": "2026 Rosen Team guide identifies NUMI and Stick, Stone & Bone sharing 113. No separate building alias established."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/113-christopher-street-new_york",
+      "use": "Rental identity and continued existence. Prefer city year to listing year and visible straight heads to listing prose."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto z20 rows 394164-394166 columns 308730-308732. Survey center in tile 308731,394165. Pale narrow roof with dark central rectangle and lighter equipment in line, side projections, clear streetward span. Shorter depth than 115 to west, same general depth as dark 111 to east."
+    }
+  ]
+}
