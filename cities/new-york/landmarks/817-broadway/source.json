@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/817-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "817 Broadway Building, formerly the Sprague Building. PLUTO lists one O6 building, 1898, 14 floors. Used the eight OTI plan vertices projected around their area centroid (709.85 square metres, Broadway 12.56 m, East 12th 39.39 m), not the inconsistent shape_area attribute. A 2 m square isolates command 41 at local (0.01,-0.01). Narrow cuts inside the west and south edges trim only survey intrusions from commands 42 and 255, whose anchors remain outside. No adjacent custom mesh reported. OTI roof 197.67 ft (60.25 m), modeled deck at CityGML 60.8 m with west, southwest and southeast enclosures at 63.5, 63.7 and 63.8 m. Shifted older roof faces roughly 0.9 m north to register with current plan and simplified inside parapets. Estimated single visible southwest tank to 66.6 m in both levels from roof tier proportions, position inset to keep its base supported, second historic tank unconfirmed. Terrace fittings, fans, relief, floor divisions, ten long-side bays, lobby position and secondary window spacing approximate. Upper arcade spans the twelfth and thirteenth stories. No lettering or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 139331, BIN 1009134, BBL 1005630031",
+      "use": "OTI photogrammetric footprint, centroid, orientation and roof height. Survey anchor check and limits of party-wall cuts.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005630031, BIN 1009134, DOITT 139331",
+      "use": "DCP lot address, office class, construction year and fourteen floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 139331, BIN 1009134, BBL 1005630031",
+      "use": "OTI CityGML roof tiers from New York level 3 tile 0_-2 building 41. Check shared edges with generated walls.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://taconicpartners.com/wp-content/uploads/2019/11/Schenck-Taconic-817-Broadway-2019_10_30-DSC_2439-1024x819.jpg",
+      "use": "Taconic Partners, Schenck, October 30 2019, DSC 2439. Street corner with large paired storefront openings along 12th, banded lower piers, patterned spandrels and uneven room lighting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://taconicpartners.com/wp-content/uploads/2019/11/Schenck-Taconic-817-Broadway-2019_10_30-DSC_2446-683x1024.jpg",
+      "use": "Taconic Partners, Schenck, October 30 2019, DSC 2446. Broadway has one broad glazed base, three bays above, two arched registers and six narrow attic windows under a deep cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://817broadway.com/building",
+      "use": "Property website, undated, reviewed 2026. Restored office building, 12th Street lobby, limestone, Roman brick, terra cotta and roof lounge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2614.pdf",
+      "use": "NYC LPC LP-2614 (2019), aliases 817-819 Broadway and 48-54 East 12th Street, Sprague Building, tripartite composition and arched parapet. Sarah Moses photos June 2019 p.18 show south pipe and five-window group, p.19 shows brown west wall and grouped windows over neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394164-394167 columns 308770-308773. Pale open terrace toward 12th, central rectangular furnishings, service strip along south with paired fans, a round cap at southwest and stepped enclosures. Visual check only."
+    }
+  ]
+}
