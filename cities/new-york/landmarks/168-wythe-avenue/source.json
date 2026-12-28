@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/168-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1910 mixed-use corner, one PLUTO building. Depicts the photographed exterior before restaurant refitting. Current storefront finishes uncertain. The 50 by 100 ft lot agrees with the projected footprint, unlike the partial PLUTO building dimensions and inconsistent shape_area. Used the polygon vertices, 30.169 by 15.198 m (459 m² rounded), -39.245 degrees, collinear runs merged and under 3 mm skew squared. Tile 549 anchor within 2 cm of center. Its roof outline runs about +0.66 local X and -0.64 Y off the footprint. Registered both levels back to the footprint, preserving 4.8 m low L return and 8.3 m side wing. Used 29.93 ft (9.12 m) footprint height for the three-story Wythe block and continued its street parapet over the narrow return. Generated walls at x -15.08 and y -7.60 meet within tile precision. No custom contacts or cuts, only a central 3 m square anchor mask. Estimated gable, shop divisions, colors, fenestration, escape, blank panels, rear openings, roof lights, vents and stack (10.16 m maximum).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062037, DOITT 440994, BBL 3023250018",
+      "use": "Photogrammetric perimeter, orientation, placement and principal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3062037, DOITT 440994, BBL 3023250018",
+      "use": "Matched roof divisions, lower roof height and anchor check via new-york/3/5_-5/549.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3062037, DOITT 440994, BBL 3023250018",
+      "use": "Block 2325 lot 18, address, construction year, mixed use and three-floor check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/property-portfolio/168-170-wythe-ave/",
+      "use": "L3 Capital, 2023 page. Confirms 168–170 and three stories. Owner reports sale before executing redevelopment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/DSC_8098-scaled.jpeg",
+      "use": "L3 Capital, page dated 2023, capture unknown. Corner photograph shows two three-bay upper fronts, green with pale trims and cream with offset iron escape. Paired and single side openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/DSC_8157-1-scaled.jpg",
+      "use": "L3 Capital, page dated 2023, capture unknown. Corner close-up shows dark awning, framed folding windows on raised plinth and plain fascia with lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/DSC_8713-Edit-1-scaled.jpg",
+      "use": "L3 Capital, page dated 2023, capture unknown. Wythe view shows separate 168 door with transom beside broad opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/5a43febd8fd4d204ab5224cc/t/672cd8d5ae56b92c2f7d1f69/1730992348647/168-170%2BWythe%2BAvenue.pdf#page=7",
+      "use": "GoodSpace NYC 2024, upper photograph only, capture unknown. North 7th rusty corrugated wing, raised central peak, narrow upper openings and cross-braced glazed doors. Omitted graphics and ignored proposed renderings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.opentable.com/r/shelter-pizza",
+      "use": "Former Shelter side entrance address 80 N 7th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/88-north-7-street/",
+      "use": "88 North 7 Street alternate listing for same property, 2026 registration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenpointers.com/2025/11/26/mediterranean-chain-motek-to-open-in-williamsburg/",
+      "use": "Greenpointers November 2025 identifies future Motek at 168–170. No assumption of opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394217–394219 columns 308860–308862. Gray paired Wythe roofs, long light North 7th wing with central raised equipment and dark recessed inner roof with multiple glazed-looking rectangles. Party contacts at rear and southwest, open notch between neighbors."
+    }
+  ]
+}
