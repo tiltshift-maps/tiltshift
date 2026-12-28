@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/35-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "35 Union Square West (35 Union Sq W), between the Decker Building and 37. NYC Open Data footprint projected with pack scales gives 9.790 m across by 43.992 m deep, long axis -28.906 degrees from east, collinear survey vertices consolidated. Use the polygon over PLUTO's nominal 30 by 140 ft building dimensions. Roof 61.72 ft (18.81 m) taken as coping, estimated deck 18.25 m and highest plant 20.12 m at both levels. PLUTO lists 1900, altered 2016. Tile 3/0_-1 command 210 matches the four-story rectangle and height. Local 3 m mask catches its anchor (0.013, 0.032), excludes 209 and 213. No cuts. 33's batch wall meets the south edge at -4.895 m. Repeated ~17 cm projections in its all-height outline appear to be upper window trim, precise elevations unavailable. Keep the surveyed wall line without side ornament. Estimated story divisions, brick and stone colors, segmental heads, blank parapet, storefront depth, rear openings and service boxes. Shadow obscures much of roof. Two of nine upper front bays plus the restaurant entry lit at both scales, rear by room_window. No image geometry, textures, branding or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016086, DOITT 773128, BBL 1008440021",
+      "use": "Photogrammetric perimeter, orientation, center, mask and 61.72 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440021, BIN 1016086, DOITT 773128",
+      "use": "Lot identity, K4 mixed use, four floors and recorded age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:31-41_Union_Square_West.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 1 February 2011. Third from left beside Decker, then Heartland Brewery. Red brick, pale belts and end roundels, broad paired outer windows flanking narrow center, shallow arched fourth floor and high parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://image.resy.com/3/003/2/84215/3edcec78d5f07e801ab7be79688045defaceda41/jpg/1%3A1/1600",
+      "use": "Resy, Barn Joo Union Square, 23 February 2024 per EXIF. 35 Union Square West on entrance, private door left, dark round post, inset restaurant door, tall gridded glass and weathered metal fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.opentable.com/restaurant/profile/104296",
+      "use": "2026 Barn Joo Union Square listing confirms restaurant and street address between 16th and 17th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/35-union-square-west-new_york",
+      "use": "Four stories, mixed-use address and 2026 residential listing activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto level 20, rows 394150–394153 columns 308772–308775. Long low roof in deep shadow immediately north of the taller Decker, southeast end facing park. Pale rectangular object near frontage and smaller scattered shapes. No clear major setback or tank on this roof. Equipment layout conjectural."
+    }
+  ]
+}
