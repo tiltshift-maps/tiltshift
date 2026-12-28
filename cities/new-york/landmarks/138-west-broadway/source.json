@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/138-west-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1871–72 store and loft building on the west side between Duane and Thomas. Both doors are numbered 138 W Broadway. The pharmacy is a tenant. NYC footprint in pack metres gives a 7.344 by 14.205 m plan rotated 59.070 degrees, retaining the slight skew. Roof 56.72 ft (17.29 m). PLUTO lists 4 floors, 3 residential units and a shop. Tile 3/-3_-5 anchor 76 is within 4 cm of center. Only that anchor is replaced. In facade coordinates 77 (planned 142 West Broadway) extends to x=2.96 vs shared x=3.67 and begins 0.57 m streetward. Cut just the overlapping strip inside 138 at both levels. Its wraparound rear wall starts 0.52 m beyond this roof. Command 75 stops about 0.70 m short of the south line. Preserve those generated gaps and original street line without extending onto other property. No adjoining custom surface in local check. Painted iron trim profiles, 4.85 m store base, loft floor divisions, colors and segmental crown are interpretations. Party and back walls left plain. Brown forward roof area interpreted as decking, pale angular feature as an access hood with rooflight (estimated peak 19.02 m), small rear forms as vents. Their exact layout, uses and heights are uncertain. Original geometry with no sign graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001567, DOITT 700146, BBL 1001440028 (object 335164). Boundary checks against BIN 1001566 DOITT 78142 BBL 1001440026 and BIN 1001568 DOITT 672685 BBL 1001440029.",
+      "use": "Position, footprint, shared walls, roof datum and generated anchor at 3/-3_-5/76.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001440028, BIN 1001567, DOITT 700146",
+      "use": "Address, four stories, S3 use, single building and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 78142 BIN 1001566 BBL 1001440026 and DOITT 672685 BIN 1001568 BBL 1001440029, tile 3/-3_-5 commands 77 and 75",
+      "use": "Check adjoining generated surfaces and limit intrusion clip to the inside of 138.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1713.pdf#page=58",
+      "use": "NYC Landmarks Preservation Commission, Tribeca West Historic District, printed p. 52. Block 144 lot 28, O’Connor design for Hynes Bros., three bays per loft, paired sash divisions, keystones and arched iron crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://apothecarygroup.com/tribeca/",
+      "use": "Apothecary Group current Tribeca shop listing confirms 138 West Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2018/05/Beverly-Hills-Apothecary-138-WBroadway.jpg",
+      "use": "Tribeca Citizen, May 2018 street photograph. White upper ironwork, pale divided sash, recessed dark fascia panels, same street number on left and right entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2019/08/Tribeca-Apothecary-exterior.jpg",
+      "use": "Tribeca Citizen, August 2019 exterior photograph. Occupied shop with paired right doors, high glazed transoms, broad center display and slim sidelight between charcoal raised-panel posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394227–394229 columns 308722–308724, target on 394228/308723. Narrow roof between larger pale corner roof and dark roof to south, warm forward surface, pale angular central feature and darker back with small light forms. Qualitative only."
+    }
+  ]
+}
