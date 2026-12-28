@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/1147-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1147 Broadway, one five-story commercial building from 1854 refaced circa 1990. NYC footprint projected into the city frame gives a 6.33 m east front, 23.37 m south and 20.93 m north walls, splayed rear (collinear point simplified) and centroid at the model origin. Roof 62.79 ft or 19.14 m above grade. No CityGML shift applied. Command 123 anchor within 0.02 m of center, 2 m square mask excludes neighbors. Pending 1145 shares full south edge at both levels, generated 121 within 0.03 m. Rear 53 clear. Generated 1149 extends roughly 0.9 m south of north line (about 19.7 square metres in plan across both roof tiers). A narrow internal cut removes only this intrusion. Storefront reflects the photographed PLNT Burger period without branding, subsequent fit-out uncertain. Floor spacing, finishes, recessed entrances, parapet, rear service bulkhead and condenser and duct layout estimated. Rear and party walls treated as plain. Both levels peak at 21.01 m. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015647, DOITT 606309, BBL 1008280028",
+      "use": "Footprint, centroid, party lines, roof height and replacement of command 123 in 3/0_1.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280028, BIN 1015647, DOITT 606309",
+      "use": "Broadway address, one commercial building, five floors, construction and alteration years.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015648, DOITT 653237, BBL 1008280029",
+      "use": "Only to test and clip the intrusion from the two roof surfaces of generated 1149 Broadway, command 120.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015646, DOITT 852846, BBL 1008280027 and BIN 1015644, DOITT 532056, BBL 1008280024",
+      "use": "Check southern and rear party edges against commands 121 and 53 and planned 1145 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.commercialcafe.com/images/57FEC4E9-E437-45C3-828E-7BEBDABE0B3B/Building2.jpg",
+      "use": "CommercialCafe, 1149 Broadway listing, undated. At left 1147 has a navy recessed storefront, separate right entry, pale cladding, short third floor and tall divided fourth floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://backlotwebsite.s3.us-east-2.amazonaws.com/uploads/PXL_20230712_161741968-1.jpg?v=1695065267",
+      "use": "Backlot, 1145 Broadway exteriors, July 2023 per filename. 1147 to right of numbered brick neighbor has four lights across, deep silver spandrels and thin dark roof trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 orthophoto level 20 columns 308777–308779 rows 394122–394124. Narrow roof between lighter northern roof and shadowed southern neighbor, open street end and service clutter toward middle and rear. Rear obscured by shadow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=39",
+      "use": "NYC LPC Madison Square North designation report, lot 28 identity, original house and replacement facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/08/yalla-motek-lease-1147-broadway/",
+      "use": "Commercial Observer, August 2026. Recent restaurant lease confirms ongoing commercial use of 1147 address."
+    }
+  ]
+}
