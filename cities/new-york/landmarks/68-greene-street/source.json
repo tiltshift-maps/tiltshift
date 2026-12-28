@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/68-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "68 Greene Street, SoHo. One five-story 1873 store and loft building. No separate facade address identified. NYC BUILDING ring in pack metres measures 9.104 by 26.581 m (242 m²), front toward WNW, angle -122.72454 degrees. Retain its seven points over nominal PLUTO 28 by 90 feet. Roof 76.42 feet = 23.29 m above grade. Both levels use this deck and an estimated 24.765 m maximum at the brick upstand. Command 194 on 3/-2_-4 is the only anchor within the central 2 m square, 0.03 m from origin. 66 (192) matches the south line within tile rounding. Batch custom projections at 66 and 70 follow the shared NYC lines within about 1 cm over the depth. Rounded survey overlaps of 0.06 and 0 m² respectively require no custom clipping. Both levels retain these common walls. Generated north neighbor 70 (196) has registered CityGML inner edge at local x -3.87 to -3.81 instead of about -4.55 and front about 0.59 m back. Clip only the intruding strip inside 68, leaving the neighbor anchor, front and roof steps intact. No shift to the street wall. Four-bay dark iron front with green ladder escape, brick party walls and pale roof. Estimated story splits, iron profiles, shop door positions, glass colors, rear openings, ladder spacing and small vents. Front north brick rise interpreted from oblique views, shape and height uncertain. Occupancy sampled per opening in both versions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007258, DOITT 607410, BBL 1004850006 (object 1025543). Shared edges with BIN 1007257 DOITT 765141 BBL 1004850005 and BIN 1007259 DOITT 755114 BBL 1004857503",
+      "use": "Photogrammetric outline, position, orientation, roof height, year, anchor check and adjoining footprint lines at 66 and 70 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850006 (BIN 1007258, DOITT 607410)",
+      "use": "Address, one building, five floors, 1873, K4 and district. Nominal dimensions for cross-check only.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 755114, BIN 1007259, BBL 1004857503 (70 Greene beside DOITT 607410, BIN 1007258, BBL 1004850006)",
+      "use": "Identify intrusion from the registered adjoining roof planes on tile 3/-2_-4 command 196 for a cut confined to 68.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cast_Iron_Architecture_%2812668490613%29.jpg",
+      "use": "Paul Sableman via Wikimedia Commons, 2014. Looking south past the short red building, the former Diesel shop has four dark bays, softened upper corners, console cornice and exposed brick rising at the north end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Greene_Street_in_Soho%2C_Manhattan%2C_New_York%2C_US.jpg",
+      "use": "Clyde Charles Brown via Wikimedia Commons, 2008. Opposite direction between white iron and low red fronts. Green X-panel landings and straight ladder, thin diagonal struts, projecting dark eave."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dnainfo.com/new-york/20120221/greenwich-village-soho/new-plastic-shoe-store-diesel-shop-open-soho/",
+      "use": "DNAinfo, 2012. Diesel Black Gold at 68 between Spring and Broome identifies the shop in the 2014 street photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.interiordefine.com/locations/new-york",
+      "use": "Interior Define SoHo location listing checked 2026, confirms current 68 Greene St showroom and cast iron building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, L20 columns 308744–308746 rows 394203–394206. Pale long uninterrupted roof with transverse seams, small perimeter features and shadow near street corner, between the lower dark roof with glazing toward Spring and the more mottled roof toward Broome. No clear large central skylight or tank on this roof. Qualitative only."
+    }
+  ]
+}
