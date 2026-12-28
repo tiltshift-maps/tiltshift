@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/96-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One eight-story office and retail corner at Spring and Mercer. NYC footprint spans 29.10 by 18.825 m rotated -33.49349 degrees, retaining slight skew, versus nominal PLUTO 100 by 61 ft. Used footprint roof 111.27 ft (33.915 m) over the tile's 38.4 m main plane, retaining relative 2.4, 4 and 3.2 m rises on simplified east, central and rear roof volumes. CityGML edges displaced about +0.60 and -0.69 m in building axes, corrected back to footprint on both levels. Planned 525 Broadway meets x=14.55 to y=-5.74 and 84 Mercer meets rear y=-9.41 to x=2.11. Their generated walls currently at x=15.12 to 15.18 and y=-10.07 to -10.11 leave temporary gaps. No cuts. Center mask catches only 195 at local (0.01,0.04). Story spacing, stone and buff brick hues, retail doors, rear openings facing court, ornament, parapet, terrace, machinery and two tank sizes and positions are estimates. No copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007247, DOITT 748608, BBL 1004840003. Adjacency only BIN 1083498 DOITT 211907 and BIN 1007248 DOITT 502063",
+      "use": "Constructed footprint, rotation, roof height, center and shared boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004840003, BIN 1007247, DOITT 748608",
+      "use": "One O6 building, eight stories, lot address and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 748608, BIN 1007247, BBL 1004840003. Adjacent DOITT 211907 and 502063",
+      "use": "Tile 3/-2_-4 command 195 roof tiers and anchor. Checked walls and anchors of 422 and 402.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/96-spring-street-new_york",
+      "use": "StreetEasy building record for aliases 96-104 Spring Street and 96-98 Mercer Street and eight-story commercial use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aloyoga.com/en-wf/pages/soho-flagship-store",
+      "use": "ALO current SoHo flagship listing, retail identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.cloudinary.com/view-the-space/image/upload/eh5ymse4sprl7oufhyap.pdf#page=1",
+      "use": "Cushman & Wakefield 2014 flyer, cover street photograph, capture year unknown. Five paired bays on Spring, three turning onto Mercer, large piers, smaller top openings and bracketed projecting crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2019/07/screen-shot-2019-07-24-at-12.26.05-pm.png",
+      "use": "Midwood Investment & Development via Commercial Observer, 2019 publication, capture year unknown. Corner photo shows Alo, dark two-level storefront frames, railings, arched heads, horizontal sash bars and pale upper brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394203-394205 columns 308747-308750. Corner pinkish terrace with larger round tank toward Mercer, smaller one east, narrow dark raised strip, rear metal roof and court behind east end. Visual observations only."
+    }
+  ]
+}
