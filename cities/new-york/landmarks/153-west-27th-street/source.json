@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/153-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1912 Chelsea office loft. NYC footprint vertices give about 804 square metres, 30.16 m frontage at -28.97 degrees and 30.04 m maximum depth with a 13.93 m rear projection. PLUTO reports one 12-storey building, 99 ft wide. Used polygon geometry over inconsistent shape_area. Roof 150.35 ft (45.83 m), modeled at tile height 45.8 m. Tile 3/-1_1/277 anchor (0.008,0.011) alone within 4 m square mask. CityGML relative to footprint is about +0.55 x, -0.74 y locally. Retained footprint street y -13.512 and east x 14.42 against 215, squared to centimetres. West x -15.16 meets pending 301 Seventh at 271 survey edge (-15.21 to -15.165) instead of -15.73. Rear y 15.79 matches 277 and 214 and clears 150 W 28th custom face y 15.80, removing 10.22 square metres of projected overlap from y 16.53. No cuts. Resulting frontage 29.58 m. Raised west and east roof houses 49.2 and 49.0 m from CityGML, fitted inside adjusted edges. Both levels peak at estimated 54.27 m. Tank forms, frames, vents, skylights, parapets, storey divisions including short upper lights, side and rear windows, shop fitouts, colour and mouldings are visual estimates. Rear largely hidden. No lettering or photo material.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015062, DOITT 532805, BBL 1008030007",
+      "use": "Plan, street alignment, height and east wall against DOITT 175606, BIN 1015063, BBL 1008030011",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015062, DOITT 532805, BBL 1008030007",
+      "use": "Lot label, frontage check, office use, year and 12 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015062, DOITT 532805, BBL 1008030007",
+      "use": "Three roof levels and party walls in tile 3/-1_1 commands 277, 271 (DOITT 655487, BIN 1015060, BBL 1008037502) and 214 (DOITT 693884, BIN 1015095, BBL 1008030067)",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12012/153-W-27-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026-27 listing links block 803 lot 7 with 151–159 W 27th and primary 153."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://justinmanagement.com/building/153-159-west-27th-street/",
+      "use": "Justin Management lists active office property as 153–159 West 27th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://justinmanagement.com/wp-content/uploads/2021/01/img_3543-img_3545_2.jpg",
+      "use": "Justin Management, January 2021 upload path, capture year unknown. 153 over the right lobby, twin pairs of columns, arched windows, rusticated courses and blue shop awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://justinmanagement.com/wp-content/uploads/2021/01/img_3540-img_3542_2-1200x1000.jpg",
+      "use": "Justin Management, January 2021 upload path, capture year unknown. Two windows at the ends and four in each central group, diamond spandrels, bronze divisions and scattered AC boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/2%2C497%20SF%20-%20153%20West%2027th%20Street%20%28Partial%20Suite%201101%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co 2025 leasing sheet, photograph undated. Twelve floors, exposed darker east side with sparse window stacks above low neighbor, taller building west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 columns 308766–308769 rows 394113–394116. White roof between taller west and low east buildings, offset back wing, two circular tank-like tops and frame shadows, dark rectangular features and narrow east equipment strip. Qualitative only."
+    }
+  ]
+}
