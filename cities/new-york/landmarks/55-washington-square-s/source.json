@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/55-washington-square-s",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Judson Memorial Church and its attached campanile within one NYC survey polygon. Skyline and arcades original. NYC photogrammetry rotated -32.84 degrees and rounded to cm, retaining the rear step and 5.02 by 4.90 m court. 31.36 m overall frontage including the tower, 30.81 m nave depth. Entrance recessed behind steps. PLUTO five floors treated as lot information. NYC 67.2 ft (20.48 m) general roof and 27 ft grade checked against USGS samples with median ground 8.13 m. Lidar indicates 16 m eaves, 21 m ridge, western cross hip, roughly 10–11 m vestibule, 21–23 m service roofs and 41–43.5 m tower roof. Interpolated planes, 46.22 m finial tip, rear openings, roof equipment, stage heights, colors and arch proportions estimated. No artwork reproduced. Tile 3/-1_-2 command 23 has one anchor within 3 cm of origin. Only this anchor masked. West wall at local -16.62 meets command 19 in 3/-2_-2 within rounding, south edge -16.26 leaves about 0.7 m to command 20. No custom or pending shared wall, cuts or shifts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008717, DOITT 37784, BBL 1005410023. West BIN 1082205 DOITT 476285 BBL 1005410018 and south BIN 1086188 DOITT 989407 BBL 1005417501 for clearance",
+      "use": "Photogrammetric outline, court, position, alignment, roof datum and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005410023, BIN 1008717, DOITT 37784",
+      "use": "1893 M1, lot address, five reported floors and single-building status.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "South neighbor DOITT 989407, BIN 1086188, BBL 1005417501",
+      "use": "Check nearest generated roof edge for clearance only, tile 3/-2_-2 command 20.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "NY_NewYorkCity EPT 7-60-70-63, 6-30-35-31, 5-15-17-15, 4-7-8-7, 3-3-4-3 within local +/-19 m of BIN 1008717 DOITT 37784 BBL 1005410023",
+      "use": "Ground, roof slopes and upper massing heights. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.judson.org/contact",
+      "use": "Judson Church current name and address at 55 Washington Square South, mail at 239 Thompson Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.judson.org/calendar/summer-sing-with-west-village-chorale-7-20-26",
+      "use": "2026 activity and accessible side entrance at 243 Thompson Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/04/15072604/Historic-and-Cultural-Resources-Chapter-from-the-NYU-2031-Final-Environmental-Impact-Statement-2012-10_7_19.pdf#page=35",
+      "use": "NYU 2031 FEIS describes the broader 51–55 Washington Square South complex. Adjoining hall excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Judson_Memorial_Church_%2851660334986%29.jpg/1280px-Judson_Memorial_Church_%2851660334986%29.jpg",
+      "use": "Ajay Suresh via Wikimedia Commons, 2021. Thompson corner photograph shows blind outer bays, pale tablets, three pediment roundels, narrow tower lights and open triple belfry arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.savingplaces.org/2021/11/19/12/25/51/518/cropedexteriorv2.jpg",
+      "use": "Judson Memorial Church via National Trust for Historic Preservation, published 2021, capture date unknown. From the park, red gable and ridge cross, tall square campanile with pyramidal roof, stepped string courses and three glazed front arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://2.bp.blogspot.com/-Rtmd3U1pGFM/UmPf7crVwXI/AAAAAAAARiE/HrxERwo-KZE/s1600/31-HPIM9365.JPG",
+      "use": "Daytonian in Manhattan via Blogspot, December 2013 post, capture date unknown. Close corner view shows rusticated base, concentric archivolts, deep bracketed eaves and columned entrance hood."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/05/15062816/Judson-MC.png",
+      "use": "Village Preservation, 2020 upload, exposure year unknown. Yellow brown masonry with dark glazing, tower at west, white inset medallions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mountainsoftravelphotos.com/USA%20-%20New%20York%20City/20%20Washington%20Square%20Park/slides/18-2%20Judson%20Memorial%20Church%20And%20King%20Juan%20Carlos%20Center%20New%20York%20Washington%20Square%20Park.jpg",
+      "use": "Mountains of Travel Photos, year unknown. Front and tower from Thompson confirm passage between the two masses and slim openings low on campanile."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308750–308753 rows 394176–394178. North-up visual check of long red pitched roof, west-facing cross hip, smaller tower pyramid at northwest, dark court and flat service roofs against western neighbor."
+    }
+  ]
+}
