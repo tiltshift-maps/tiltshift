@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/67-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Maison du KREWE NYC flagship, signed 67 Gansevoort between 69 and the lower restaurant frontage toward 63. PLUTO lists one 1887 O5 building, three floors and nominal 25 by 80 ft dimensions. Projected NYC photogrammetric ring governs: 178.21 m², 7.640 by 23.327 m rotated 0.377 degrees CCW, collinear points simplified. Tile 3/-3_0 command 15 anchor (-0.032,0.010) alone inside 1 m square. Its CityGML street corners sit roughly 0.14 m east and 0.92 m south of the footprint. Restored the entire plan to the footprint at both scales, retaining 18.2 m upper depth and 5.12 m rear return at 4.1 m. Interpreted tile 10.2 m upper plane and 37.26 ft footprint height as a low roof behind higher trim, estimating deck 10.48 and cornice crest 11.36 m. Planned 69 shares the west footprint edge. Its generated two heights extend 0.11–0.15 m inside, east shell agrees within 2 cm, northern angled shell tip intrudes about 0.14 m. Interior-only cut preserves external portions and anchors (-7.78,-0.05), (10.22,-0.36), (2.53,27.32). No adjacent custom mesh identified. Bay sizes, sash and hood depths, suspended open frame, side openings, unseen rear windows, roof curbs, mechanical housings and ducts are interpretive. No graphics or lettering reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012197, DOITT 211210, BBL 1006440063. Adjoining BIN 1012198 DOITT 712520 BBL 1006440064, BIN 1080263 DOITT 731445 and BIN 1080265 DOITT 452190 BBL 1006440043",
+      "use": "Site, outline, roof height and check against adjoining survey walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440063, BIN 1012197, DOITT 211210",
+      "use": "Address, age, floor count, lot dimensions and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 211210, BIN 1012197, BBL 1006440063. Adjacent DOITT 712520 BIN 1012198 BBL 1006440064 and DOITT 452190 BIN 1080265 BBL 1006440043",
+      "use": "Roof break and lower rear height, registration and intrusion checks against decoded 3/-3_0 commands 14–16 and 25.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.krewe.com/pages/maison-du-krewe-nyc",
+      "use": "KREWE, current listing checked 2026. Maison du KREWE NYC flagship at 67 Gansevoort St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=1",
+      "use": "Manhattan Community Board 2, May 2025 painted sign submission, cover photograph. Black left entry marked 67, cream display framing with center doors, suspended canopy and dark paneled bracket cornice beside 69."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=3",
+      "use": "Manhattan Community Board 2, 2025 submission, upper existing-condition photograph looking east. Weathered pale west wall with rearward opening, brick front, four hoods per upper row and projecting canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=3&view=FitH",
+      "use": "Manhattan Community Board 2, 2025 submission, lower existing-condition photograph looking west. Two high windows in exposed buff east flank, raised stacks, pale lintels and lower adjoining restaurant toward 63."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, NYC Orthos 2024, level 20 rows 394140–394142 columns 308724–308726. Gray roof east of patched split roof at 69, paired square curbs toward front, central equipment and northeast cluster, shaded low north end, open street canopy. Visual comparison only."
+    }
+  ]
+}
