@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/21-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "21 Gramercy Park South on East 20th Street, former John Bigelow House. NYC records give 1854 and alteration in 1955, the block association dates the house to about 1851 and completion of the brick refacing to 1956. One six-story apartment building. NYC footprint projects to 7.85 by 26.73 m at -28.567 degrees in the pack frame. PLUTO depth of 78 ft is shorter. Retained the exact tiled CityGML outline (about 7.83 by 26.73 m, displaced about 0.55 m east and 0.75 m back in local axes from the footprint) to follow adjoining walls. Two metre square mask captures only command 68 at local (0.014,0.010), with adjacent anchors at x +7.94, -8.20 and -8.22 m. Interpret 57.64 ft as deck at 17.57 m and survey 18.1 m as coping. West bulkhead about 3.05 by 3.22 m reaches 22 m in both meshes. Storey spacing, opening sizes, colors, grilles, entry rail, minor stacks and vents are estimates. Rear sash pattern and equipment details are illustrative. Party walls left blind. Stable room_window lighting in both meshes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017935, DOITT 202533, BBL 1008750060",
+      "use": "Footprint centroid, street axis, plan and roof height check, construction year and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017935, DOITT 202533, BBL 1008750060",
+      "use": "Address, residential class, six floors, single building and alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017935, DOITT 202533, BBL 1008750060",
+      "use": "CityGML party-wall outline, roof elevations and west bulkhead from tile 3/1_-1 command 68. Check adjoining commands 67, 69 and 71 for mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/21-gramercy-park-south/",
+      "use": "Gramercy Park Block Association, undated. Identity, East 20th Street frontage, historical name, apartment conversion and current brick exterior."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/21-gramercy-park-south/facade.webp",
+      "use": "Gramercy Park Block Association archive, capture year unknown. Park view shows buff brick, five upper rows of paired broad windows, offset black door on viewer right, narrow light beside it, low iron rail and thin coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/22-gramercy-park-south/facade.webp",
+      "use": "Gramercy Park Block Association, capture year unknown. Oblique street photograph of No. 22 includes No. 21 on right. Flush join with red brick neighbor, dark horizontal sash bars, projecting air conditioners on brackets and short brown louver panels below sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 columns 308787–308789 rows 394149–394151. Narrow pale roof in attached row east of Irving Place, interrupted at mid-depth beside western roof and flanked on east by darker stepped roofing. Shadow and roof displacement limit identification of small equipment. Visual comparison only."
+    }
+  ]
+}
