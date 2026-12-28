@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/47-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Schepp Building, 47–53 Hudson / 165–169 Duane with Staple return. NYC projected polygon 716.66 m² rotated -8.961894 degrees, collinear points merged and walls squared within 3 mm. Main rectangle 30.18 by 23.44 m with 6.215 by 6.193 m southeast tower projecting 0.72 east and 0.88 south. Footprint roof 137.715 ft (41.98 m). Tile roof faces give 38.8 m deck, 42 m tower and 42.5 m irregular service roof, simplified and shifted about 0.29 west and 0.88 north in building axes to register with footprints. Small central mask selects only 98 (local 0.03,0.02), not 102 (-0.22,27.63). Both levels meet batch neighbor 55 Hudson at the footprint line y=11.861. Rounded adjacent silhouette runs at y=11.853–11.855, within 1 cm of that line. Its current generated south face reaches y=10.955–11.003 at detail. Clip inside our north boundary only, allowing for tile rounding. Ten stories per PLUTO and LPC with extra tower tier. Estimated story spacing, trim, blind bays, Duane canopy position, dormers, escape, simplified painted Staple windows, tank and ancillary roof fittings. Tank peak estimated 46.17 m. Overview retains seven wall-connected 4.62 m wide landings projecting 1.28 m, sparse posts, top rails, paired stringers and a small cornice landing, all estimated. No photo measurements or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001543, DOITT 770869, BBL 1001430001; adjoining BIN 1001544, DOITT 639668, BBL 1001430004",
+      "use": "NYC OTI photogrammetric outline, location, roof height, projection at southeast and common north wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001430001, BIN 1001543, DOITT 770869",
+      "use": "NYC DCP lot address, D4 class, 1881 date, ten floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 770869, BIN 1001543, BBL 1001430001; adjoining DOITT 639668, BIN 1001544, BBL 1001430004",
+      "use": "NYC OTI CityGML roof divisions and elevations, tile 3/-3_-5 commands 98 and 102 for registration, anchor and intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=93",
+      "use": "NYC LPC Tribeca West designation report (1991), pp. 86–87. Block and lot, aliases, six Duane and five Hudson bays, granite, window changes by floor, two-bay Staple mansard return and identity of northern neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/the-schepp-building-165-duane-street/625",
+      "use": "CityRealty current cooperative and address cross-check in December 2026 for 165 Duane and 53 Hudson. Eleven-story listing interpreted as including tower tier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/e/ef/ef256877ce1603ba5650edf3b2561a5608e4a854/the-schepp-building-165-duane-street-00.jpg",
+      "use": "CityRealty exterior 00, capture year unknown, viewed 2026. Upward street view shows projecting tower with broad top arch, dark stacked escape on Hudson and dormers behind the cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2018/05/165-Duane-by-Daytonian-in-Manhattan.jpg",
+      "use": "Daytonian in Manhattan via Tribeca Citizen, published 2018, capture year unknown. Duane view shows pale segmental base, dark canopy, red brick triplets with blind centers at corner, paired dormers with green caps and western water tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308718–308721 rows 394225–394227. Dark roof directly south of pale adjoining roof between narrow Staple and wide Hudson. Round western tank, long dark central core, equipment either side, green edges and square southeast crown."
+    }
+  ]
+}
