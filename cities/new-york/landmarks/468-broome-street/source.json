@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/468-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Five-storey 1860 corner loft, also 56 Greene. The historic nine-bay composition runs through 464, but only the first six bays from Greene belong to this BIN. NYC plan in pack metres, 15.03 by 30.90 at -32.73642 degrees with 1.85 by 4.90 rear notch, collinear vertices simplified to millimetres. Used coordinates rather than inconsistent shape_area. Footprint height 79.97 ft (24.37 m) corresponds closely to estimated main cornice at 24.38. Tile 181 deck 23.2 and raised plane 26.4 m at both levels. In street axes the generated shell sits roughly +0.59 across and -0.69 in depth relative to the footprint. Returned shell and 3.44 by 5.94 m headhouse to footprint alignment. Central 3 m square selects only anchor (0.00,0.01). Batch silhouettes meet the shared lines within rounding at x 7.65 (464 Broome) and y 15.71 (60 Greene). Generated 464 at x 8.21–8.25 temporarily leaves about 0.6 m beside east edge x 7.65. Rear 60 Greene starts at y 15.02 instead of 15.71, so cut only its intrusion inside our rear edge. The cut affects generated geometry only. Four rear fans sit at 24.08 m and the front fan at 24.14 m on the raised roof finish, with hubs 0.09 m higher. Estimated storey spacing, stone and iron relief, colors, pediment, entry steps, roof finishes, secondary enclosure, possible deck and rooflight, vents and equipment. Night occupancy illustrative. Original geometry, visual references only, no copied imagery or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007280, DOITT 639023, BBL 1004850040. Adjacency checks BIN 1007279 DOITT 173229 BBL 1004850039 and BIN 1007255 DOITT 59924 BBL 1004857502",
+      "use": "Photogrammetric perimeter, notch, shared edges, location, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 639023, BIN 1007280, BBL 1004850040. Tile 3/-2_-4 commands 181, adjoining 180 (DOITT 173229) and 186 (DOITT 59924)",
+      "use": "Roof planes and bulkhead, registration difference, anchor and limits of rear intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850040, BIN 1007280, DOITT 639023",
+      "use": "Lot label, one structure, storeys, era, O5 class and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/65535/48834362662_152c0618fa_b.jpg",
+      "use": "Steve Minor, Flickr, 2010, photo 48834362662. Corner view shows red Greene elevation with paired corner bays and quoins, alternating flat and arched Broome windows, patterned piers and triangular pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2014/07/P1100387.jpg",
+      "use": "Forgotten New York, published 2014. Oblique Broome detail shows stepped black plinth, fluted round and square supports, leafy capitals and projecting bracketed lintel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.goldengoose.com/image/upload/q_auto%2Cf_auto/v1/Asset/E-Commerce/NEW_IMAGES_STORES/NORTHAMERICA/USA/NY-Soho-1-2026",
+      "use": "Golden Goose SoHo store photo, asset labeled 2026. Confirms 468 and 466 doors, pale gray paint, shallow transoms and distinct shop and lobby stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.goldengoose.com/us/en/stores/new-york/23",
+      "use": "Golden Goose 2026 store listing confirms continuing retail use at 468."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=67",
+      "use": "NYC LPC 1973 historic district report. 464–468 Broome / 56 Greene, Aaron Arnold, date, three triplets and ten side bays, stone, brick and iron."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/468-broome-street-new_york",
+      "use": "StreetEasy building listing checked 2026 corroborates 56 Greene alias. Used NYC and LPC for age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up aerial, level 20 rows 394205–394207 columns 308742–308745. Corner facing both streets, dark front roof with elongated ribbed element and rust-colored inset, equipment along east, paler rear below adjoining roof and narrow light court. Interpretation approximate."
+    }
+  ]
+}
