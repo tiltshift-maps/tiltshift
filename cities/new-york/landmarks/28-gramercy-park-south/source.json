@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/28-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Brotherhood Synagogue, formerly the Twentieth Street Friends Meeting House. NYC Open Data 5zhs-2jue in the city frame gives a 20.139 x 28.712 m rectangle centered at -73.9853838, 40.73705513, rotated -29.35913 degrees. Collinear vertices merged and sub-2 mm deviations squared. Used this polygon over PLUTO's nominal 62 x 89 ft building dimensions. One 1859 M1 building on the lot. Three PLUTO levels interpreted as base, sanctuary and gallery behind tall windows. NYC roof field 57.92 ft (17.65 m), compiled USGS gable estimate 13.5 m at eaves and 18 m at ridge, used the latter profile at both levels. Tile 3/1_-1 command 82 anchor about 3 cm from center, 2 m square mask removes only that command. Closest other survey outline over 4.3 m clear, no adjoining custom walls or cuts. Forecourt steps and short iron fence runs, projecting trim, opening sizes, sash divisions, brick hue, chimney heights, roof lights and vents are estimates. Six west bays mirrored on east and five rear bays inferred. Side entrance simplified, access ramp and artwork omitted. Photographs used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017930, DOITT 791064, BBL 1008750053",
+      "use": "Photogrammetric plan, placement, orientation, replacement anchor and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750053, BIN 1017930, DOITT 791064",
+      "use": "Parcel identity, one M1 building, 1859 date and three reported levels.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "District 0_-1, tile 1_-1, command 82, BIN 1017930, DOITT 791064, BBL 1008750053",
+      "use": "Gable direction, eaves and ridge from the compiled roof estimate. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brotherhoodsynagogue.org/our-building.html",
+      "use": "Brotherhood Synagogue identifies the 1859 Quaker meeting house, present use, Dorchester Olive stone, brick and upstairs sanctuary."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brotherhoodsynagogue.org/visiting-brotherhood.html",
+      "use": "Current 28 Gramercy Park South entrance faces East 20th Street. West side access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/brotherhood-synagogue/",
+      "use": "Twentieth Street Meeting House, also 144 East 20th Street. Photo credits and dates."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13605/28-Gramercy-Park-S-New-York-NY-10003/",
+      "use": "Address alias range 140–146 East 20th Street only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/brotherhood/brotherhood-exterior.webp",
+      "use": "Beyond My Ken, 2010 via Gramercy Park Block Association. Honey stone, paired center sash above a segmental door hood, blank lower side panels, gallery bands and brick beyond the stone return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/brotherhood/friends-1965.webp",
+      "use": "Wurts Brothers, 1965 via Gramercy Park Block Association. Six tall openings along west flank, side door, iron forecourt fence, prominent chimneys and deep returning cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394149–394152 columns 308788–308791. Isolated dark gable across from park corner, ridge runs back from street, paired dark roof openings, scattered edge stacks and reddish fixture on eastern front slope."
+    }
+  ]
+}
