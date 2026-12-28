@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/523-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Only 523, the plainer northern three bays of the surviving 521–523 St. Nicholas Hotel fragment, now separate addresses and survey buildings. PLUTO shows one five-story S4 building, 1854. The projected NYC footprint governs over rounded PLUTO dimensions (24 by 90 ft). Center -73.99923653, 40.72295656, local X along Broadway 56.492 degrees CCW from east. Collinear vertices consolidated to 7.575 by 28.336 m within 2 mm. 72.53 ft (22.11 m) taken at cornice. Decoded full tile command 401 gives 21.4 m deck and 7.3 m rear roof. Its front at -14.76 vs -14.168 and sides -4.49/3.08 vs -3.788/3.787 imply corrections +0.71 across and +0.60 inward, placing the break at y 6.69. Both levels meet planned 521 all along the left and planned 525 on the right starting 1.27 m behind Broadway. No adjacent custom mesh supplied. Only 401 anchored in central 2 m square at levels 1–3. Inset right strip x 2.65 to 3.787, y -13.52 to 14.16 clips generated 525 intrusion including coarse rounding. Generated 521 stops about 0.7 m short at full detail until replaced. No filler across boundary. Roof hardware and rear windows estimated, including low roof skylight, fan count, rear-left hatch housing and maximum 22.91 m at its cap. Story divisions, stone tones, cornice, ironwork and older storefront proportions interpreted by eye, current fit-out uncertain. Two of twelve upper street bays, one display and one of nine rear windows lit at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007249, DOITT 469382, BBL 1004840011",
+      "use": "Photogrammetric outline, center, party walls and roof height. Check shared boundaries with DOITT 270867 and 502063.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007249, DOITT 469382, BBL 1004840011",
+      "use": "Address, five floors, mixed use, year and lot check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007249, DOITT 469382, BBL 1004840011",
+      "use": "Tile 3/-2_-4 building 401 roof planes, registration and intrusion checks against 400 and 402 (DOITT 270867 and 502063).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=49",
+      "use": "NYC LPC 1973 via SoHo Broadway Initiative. 521–523 is a six-bay stone remnant of the north wing of the St. Nicholas Hotel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.sunglasshut.com/us/ny/new-york/523-broadway",
+      "use": "Sunglass Hut current store directory checked 2026. Active retail address 523 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/521-523_Broadway_St._Nicholas_Hotel.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2012. Right half has plain rectangular divided sash, descending story heights and two large brown brackets. Separate narrow entry left of shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rumpf.com/img/308affe3-86de-46d6-a1e8-a1edd0d2fa22/-mg-5675-editweb-copy.jpg",
+      "use": "Rumpf Highstreets street photograph, year unknown, viewed 2026. Numbered vestibule identifies 523 between dressed 521 and brick 525. Dark shop surround, transoms and three lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rumpf.com/img/50c0b821-7020-4926-89af-7441c2661e94/14119-2805.jpg?w=750",
+      "use": "Rumpf Highstreets oblique street photo, year unknown, viewed 2026. Four open grating landings span two right bays, repeated ascending stairs and drop ladder at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 north-up orthophoto, level 20 rows 394204–394206 columns 308748–308750. Narrow light roof between shaded 521 and taller white tank roof of 525. Open front, dark central skylight, row of small units toward 525, raised strip opposite, darker lower rectangle behind. Tank belongs to neighbor. Qualitative only."
+    }
+  ]
+}
