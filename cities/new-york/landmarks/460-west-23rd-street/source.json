@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/460-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Only the western house of the Fitzroy 458–460 co-op. 460 West 23rd Street is the single C6 building on lot 77, 11 units, five levels including the garden entrance. Both city tables give 1857, preferred to listing sites' 1900. NYC BUILDING corners projected in the city frame give 6.314 x 17.198 m, -29.06255 degrees, with 63.83 ft (19.46 m) to roof. PLUTO nominal 22 x 54 ft is a cross-check only. Command 348 in 3/-2_1 anchors within 3 cm of center. The 2 x 3 m mask leaves 347 and 349 over 6 m away from center intact. Both adjoining NYC footprint polygons meet this one along exact shared edges with zero area overlap. The generated CityGML proxy for 462 runs about 0.55 m inside that boundary, with faces at 19.6, 22.6 and 19.9 m. Preserve both exact footprint edges. Decoded command 347 crosses 8.94 square metres of 460. Its inboard edge varies from x -2.629 to -2.595 m between the rear line and local y 7.843. A 0.58 x 16.46 m shell cut follows the west edge just inside 460, leaving about 1 mm for coordinate rounding. No cut beyond the rear wall or on lot 78. The east proxy shares quantized corners with 348 (up to 2.2 cm inward), below 460 roof height and left intact. Dark membrane, two low lights, vent box, pipes and terracotta stack interpreted from overhead, estimated maximum 20.60 m at both details. Floor heights, sash divisions, vents, ironwork, short section of forecourt and trim estimated. Use the brown finish and unshuttered sash of the close photo over the cream appearance in the wider one. Exact restoration chronology unknown. Rear three-bay layout inferred from unit description, rear finish and openings simplified. No side windows on common walls.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012716, DOITT 195190, BBL 1007200077; west BIN 1012717, DOITT 637392, BBL 1007200078; east BIN 1012715, DOITT 37879, BBL 1007200076",
+      "use": "Photogrammetric corners, orientation, mask and roof height of 460. Adjacent polygons for shared edge checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200077, BIN 1012716, DOITT 195190",
+      "use": "Address, building count, class C6, year, floor count and nominal dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 637392, BIN 1012717, BBL 1007200078",
+      "use": "Measure the intrusion of generated command 347 across the west party line and limit a shell cut to the portion inside 460.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/38/3879450a8aa7deeeb59496fb7ad02a2ef79bdc0d/460-west-23rd-street-01.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 460 West 23rd Street, capture year unknown. Entrance of right house at its left bay, oval panel, transom, twin round lamps, low arched garden windows, brown facing, sill blocks, grille, hedges and iron rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b2/b24fa6c7b85e1a45591a4bf0dc8afab3b17f62c8/460-west-23rd-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 460 West 23rd Street, capture year unknown. Street pair, 460 on right facing it. Three bays, five levels, decreasing window heights, segmental heads above tall parlor, dark projecting cornice. Cream finish and green shutters in this view."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/chelsea/460-west-23rd-street/4280",
+      "terms": "reference-only",
+      "use": "CityRealty, checked 2026. Current co-op identity, Fitzroy association, facade restoration and photo attribution."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.theroeblingteam.com/buildings/458-460-west-23rd-street",
+      "terms": "reference-only",
+      "use": "The Roebling Team, checked 2026. Two adjacent houses under one cooperative name."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/460-west-23-street-new_york/1b",
+      "terms": "reference-only",
+      "use": "StreetEasy, checked 2026. Rear apartment has three garden-facing windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394111/308736",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308735–308737 rows 394110–394112. Western dark roof in matched pair, between terrace roof and similar dark 458, pale street edge, rectangular features toward front and back, reddish mid-roof projection, no tall penthouse."
+    }
+  ]
+}
