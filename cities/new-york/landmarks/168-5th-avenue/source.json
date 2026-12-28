@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/168-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "168 Fifth Avenue, also 168 5th Avenue, between separate 166 and 170. One five-storey facade uniting two houses. LPC dates the conversion to 1921 despite the 1940 administrative year. NYC footprint projects to 16.03 by 33.22 m at -28.84 degrees around -73.99054953, 40.74081927. PLUTO reports 52 by 110 feet for the building. Retained the survey plan registered to its CityGML wall lines (+0.54 m toward Fifth and 0.75 m downtown in building axes). Straightened centimetre quantization, fitting the south line back by up to 0.14 m along 166's skew and keeping the north face at local 7.25 against 170. No clipping. A 5 by 4 m mask catches only this anchor at tile levels 1 to 3. CityGML gives a 7.6 m L-shaped rear, 17.9 m front deck and irregular 21.7 m upper deck close to the footprint's 70.31 ft (21.43 m). Retained these breaks even where shadow obscures them. Estimated 18.54 m front coping, floor spacing, rear openings, piers, sash, blank fascia, storefront divisions, finishes, individual lights and roof fittings including a 23.15 m bulkhead peak. No tank assigned from the taller adjacent roofs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015537, DOITT 346150, BBL 1008230043",
+      "use": "Photogrammetric outline, orientation, centroid and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230043, BIN 1015537, DOITT 346150",
+      "use": "Five floors, address, lot dimensions and O5 class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 346150, BIN 1015537, BBL 1008230043, new-york/3/0_0/162",
+      "use": "Three roof planes, step positions and common wall registration",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/d/d7/d754e27e002a11a164d724a3067ca930d2183526/168-fifth-avenue-00.jpg",
+      "use": "CityRealty exterior, year unknown. Paired broad second-floor windows over two shops, central entrance, three tiers of buff brick with narrow-wide-narrow windows repeated twice, plain skyline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/166-fifth-avenue/166FifthAvenue_resize.jpg",
+      "use": "NewYorkitecture, published 2015, capture year uncertain. Right edge shows the meeting with 166, golden brick relief and horizontal recessed spandrel lines at 168, parapet near the adjacent dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://studs.com/pages/studio-page/flatiron",
+      "use": "Studs Flatiron current store page checked 2026 confirms 168 Fifth Avenue near Eileen Fisher and Buck Mason."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://studs.com/cdn/shop/files/Flatiron-exterior-SQ_9604d970-fe21-4931-81d0-db21f182e8bc.jpg",
+      "use": "Studs exterior, capture year unknown. Pale molded fascia, recessed dark storefront frame with high transom, pull handle and dark grille below display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=293",
+      "use": "NYC LPC Ladies’ Mile report, 168 Fifth Avenue entry and following page. Two former dwellings unified in 1921 on west side between West 21st and 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto L20 columns 308773–308776 rows 394135–394138. Pale roof south of tall corner building with tanks, irregular shadowed rear adjoining the mansard neighbor, light rectangular housing and small clustered boxes and dark roof openings. Functions uncertain."
+    }
+  ]
+}
