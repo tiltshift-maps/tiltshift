@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/62-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original four-storey counting house, c. 1855, now apartments over retail. Modern 62 (also listed as 62–64) matches LPC's historic 64 by the distinctive facade and position immediately west of 66. Use current city identifiers over LPC's former lot label. NYC outline in pack metres with collinear points collapsed gives 7.685 by 24.781 m, street edge 2.555 degrees clockwise from east. PLUTO frontage 25.22 ft agrees, but its 47.33 ft building depth conflicts with the polygon, tile and long continuous aerial roof. Used the polygon throughout. 52 ft roof interpreted as 15.85 m coping over estimated 15.4 m membrane, vents to 15.97 m. Floor heights, sash and ironwork profiles, colors, rear openings, service boxes and vent placement are estimates. No exposed side fenestration assumed between taller neighbors. Both levels retain the common east footprint line with planned 66 Water. Its generated CityGML front starts about 0.9 m south and its side runs roughly 0.15 m east of the line. Planned 29 Front (glass corner) has a narrow surveyed clearance west, about 0.15–0.34 m. No adjustment or clip. Rear gap about 4.7 m to the return of 66. Tile 3/0_-8 command 8 anchor within 0.01 m of center, isolated by 2 m square. Commands 7 and 9 remain at offsets (15.95,-6.62) and (-39.87,-15.69) m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3391795, DOITT 711368, BBL 3000360015 (object 1077688). Adjoining BIN 3335868, DOITT 510381, BBL 3000360016 and BIN 3398406, DOITT 1263692, base BBL 3000360001, MapPLUTO BBL 3000367504",
+      "use": "Survey placement, wall lines, roof height, year, adjacent clearances and replacement anchor in tile 3/0_-8 commands 8, 7 and 9 respectively.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000360015, Brooklyn block 36 lot 15 (BIN 3391795, DOITT 711368 via footprint)",
+      "use": "Lot address, year, four floors, mixed residential and store use, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 510381, BIN 3335868, BBL 3000360016 at 66 Water Street",
+      "use": "Check only the generated east neighbor wall against the common footprint line, tile 3/0_-8 command 7.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=212",
+      "use": "NYC LPC DUMBO report (2007), Christopher D. Brazee, figure 12 and profile pp. 142–143. Historic 64 Water, then listed under lot 14. Four columns of double-hung divided lights, grey flat heads, end tie plates, stepped brick corbels and dentils. The raised entrance on the left belongs to 66."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bklyner.com/content/images/wp-content/uploads/2017/05/f12160832.jpg",
+      "use": "Pamela Wong / BKLYNER, 2017. Street detail shows 62 transom at viewer right, dark paneled doors, split upper glazing, iron piers, globe light and adjoining glass building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/twotreesny/66_water-1644334851276.jpeg",
+      "use": "Two Trees, 66 Water exterior, capture year unknown (asset timestamp 2022). Right edge shows the adjoining first bay of 62, lower brick crown and different lintels, abutting the taller red facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://themodernchemist.com/pages/stores",
+      "use": "The Modern Chemist, checked 2026. Current DUMBO retail address 62 Water Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/45474489/62-Water-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark, checked 2026. Alternate address range 62–64 Water."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 rows 394280–394282 columns 308770–308772. Narrow pale continuous roof between large mechanical terrace west and broader roof east. Dark rectangles down west margin, small central fixtures and light rear hood, then a gap before transverse rear roof. Visual checks only."
+    }
+  ]
+}
