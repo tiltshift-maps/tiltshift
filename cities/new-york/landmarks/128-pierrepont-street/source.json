@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/128-pierrepont-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "128 Pierrepont at Clinton, Brooklyn Heights. The photogrammetric corners in local metres give a 23.05 m frontage running 19.78 degrees south of east, 26.70 m Clinton return and 5.44 by 0.94 m southwest recess. PLUTO lists one building, 75 by 90 ft, 1878 and five floors. Three exterior window tiers include a tall library arcade, with attic space above. Footprint roof 90.906 ft (27.71 m) agrees with tile main roof 27.8 m. CityGML command 19 gives a northwest pavilion about 7.8 by 7.6 m rising to 32.7 m. Returned its plan 0.43 m west and 0.83 m north in building axes to register with footprint corners. Both levels use the same footprint and peak including finial. Anchor near (-0.02,-0.02) alone replaced. Command 30 western wall at x -11.59 against -11.61 within survey tile quantization, terminates at y -4.05, 17.2 m high. Clear south gap to church. No adjoining custom meshes, cuts or clearance. Estimated 21.55 m eaves, ridge runs, service deck, skylights and boxes, dormers, interior slopes, bay spacing, entrance projections, clock and trim. South and exposed west fenestration conjectural. All materials and lighting illustrative. Reference photos used qualitatively only. The estimated 1.84 m radius dial has a 0.09 m deep uncapped circular return from the wall to the face, with 36 segments near and 20 far.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002006, DOITT 137034, BBL 3002430047",
+      "use": "Photogrammetric plan, bearings, roof height, site position and party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002006, DOITT 137034, BBL 3002430047",
+      "use": "CityGML roof subdivisions and heights in tile 3/0_-10 command 19. Registration and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3002006, DOITT 137034, BBL 3002430047",
+      "use": "Lot identity, frontage and depth cross-check, construction year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bklynlibrary.org/locations/center-for-brooklyn-history",
+      "use": "Brooklyn Public Library confirms current Center for Brooklyn History use at 128 Pierrepont Street and the merger with Brooklyn Historical Society."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bklynlibrary.org/cbh/collections/research-guides/128-pierrepont-street-0",
+      "use": "Brooklyn Public Library history and identity at 128 Pierrepont, formerly Long Island Historical Society and Brooklyn Historical Society."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Center_for_Brooklyn_History",
+      "use": "Text only. Corner streets, original west entrance, modern Pierrepont entry, three visible tiers and tall central library level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Brooklyn_Historical_Society_building.jpg",
+      "use": "Wikimedia Commons, 2012. Corner view with five Clinton arches, paired upper rectangular windows, projecting brackets, slate dormers and iron area railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Brooklyn_Heights_Sep_2026_41.jpg",
+      "use": "Wikimedia Commons, September 2026. Pierrepont approach shows three round openings plus the wide western entrance between granite piers, divided dark frames and red brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Brooklyn_Heights_Sep_2026_52.jpg",
+      "use": "Wikimedia Commons, September 2026. Clock close-up shows warm relief dial under pediment, steep pointed roof, ball finial and bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto level 20 rows 394312–394314 columns 308768–308770. North up. Hipped east range returns along both ends around a dark service roof with pale rectangular lights and plant, northwest pyramidal pavilion, adjoining light western roof and south gap."
+    }
+  ]
+}
