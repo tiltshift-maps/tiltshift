@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/8-union-square-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "8 Union Square South (Claremont Square), 36 East 14th Street at 128 University Place. NYC footprint and PLUTO agree on 2006, with one RM building and 20 residential units. Four surveyed corners rounded to centimetres about the footprint centroid, local rotation -29.8 degrees, about 12.54 m on East 14th, 31.38 m on University and 10.36 m across the south end, about 360 m². Use polygon over nominal lot dimensions. CityGML in tile 3/0_-1 #172 gives 38.2, 49.2, 53.4, 56.8 and 60.1 m above grade. Footprint roof 186 ft (56.69 m) agrees with the plant roof. Shift tier outlines about -0.56 m across and +0.75 m along local axes to fit the street corners, simplifying junctions. West #156 ends within 4 cm of footprint. South #6 is offset with CityGML, so two low party returns close the 0.75 m joint to its registered line below 20.8 and 24.8 m. Coarse tiles generalize that neighbor back to the footprint, burying returns. No adjoining custom geometry. Only target anchors within central 3 m square across levels 1–3, nearest other center about 9.55 m west. No cuts. PLUTO counts 15, StreetEasy 14. Interpret photos as tall retail base, nine principal window rows, three setback rows and high ribbon under screened plant, without assigning legal stories. Estimated floor divisions, panel joints, glass colors, entrance and blank fascia, balcony dimensions, largely blind rear walls with conjectural punched openings, rooftop screens, vents and fans. Original geometry, photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105206, BIN 1087833, BBL 1005717505. West DOITT 555162, BIN 1009397, BBL 1005710020",
+      "use": "Target outline, position, age and roof check. West wall check in tile 3/0_-1 command 156.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005717505, BIN 1087833, DOITT 1105206",
+      "use": "Condominium lot, address, class, year, units and administrative floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1105206, BIN 1087833, BBL 1005717505. South DOITT 804182, BIN 1009399, BBL 1005717504",
+      "use": "Registered roof tiers and south party wall in tile 3/0_-1 commands 172 and 6.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308769–308771 rows 394157–394160. Tapered corner with broad L-shaped terrace to north and east, long dark western service spine, square fan near north end and contiguous lower neighbors south and west."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arpad-baksa-architect.com/archives/portfolios/8-union-square-south",
+      "terms": "reference-only",
+      "use": "Arpad Baksa Architect project description, interlocking precast and recessed glazing, second-floor doorman lobby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arpad-baksa-architect.com/wp/wp-content/uploads/2015/03/IMG_8590-1280-756x1438.jpg",
+      "terms": "reference-only",
+      "use": "Arpad Baksa Architect portfolio, 2015 upload, capture year unknown. Corner from street. Nine punched rows, alternating precast edges, blue glass turning the corner, dark louvers above retail and southern entrance canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arpad-baksa-architect.com/wp/wp-content/uploads/2015/03/IMG_8493-1280-756x1134.jpg",
+      "terms": "reference-only",
+      "use": "Arpad Baksa Architect portfolio, 2015 upload, capture year unknown. From across the square. Offset upper balconies, stacked glass and thin ribbon above north terrace, taller southern return with rectangular opening."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.arpad-baksa-architect.com/wp/wp-content/uploads/2015/03/IMG_5435-1280-756x1210.jpg",
+      "terms": "reference-only",
+      "use": "Arpad Baksa Architect portfolio, 2015 upload, capture year unknown. Looking up at two projecting balconies. Thin metal slab fascia, clear guards with posts and metal top rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/8-union-square-south/32581",
+      "terms": "reference-only",
+      "use": "2026 transactions, precast and blue glazing, Claremont Square alias and alternate address list. Use East per address list and StreetEasy over conflicting West in prose."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/8-union-square-south",
+      "terms": "reference-only",
+      "use": "Current condominium identity, 36 East 14th and reported 14 stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/property/1177215-8-union-square-south-ph2",
+      "terms": "reference-only",
+      "use": "Residential entry at 128 University Place and duplex penthouse."
+    }
+  ]
+}
