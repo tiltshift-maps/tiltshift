@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/36-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "1963 D8 apartment building with six residential rows over shops. NYC BUILDING polygon projected at city scale, 1356.4 square metres, 45.61 m along East 16th by up to 30.21 m, rotated -29.0594 degrees. Use 70 ft (21.34 m) as deck and interpret CityGML 22.2 m as coping, 5.2 m as rear extension and 24.7 m as bulkhead. Register roof steps approximately 0.55 m west and 0.76 m grid north to match current outline. Mask only at command 88 anchor (-0.025,-0.006 m), well clear of 87 and 90. Older generated neighbor 90 extends into the shared low roof edge by about 0.75 m, so its wall conceals this strip while both anchors are retained. Estimated interior roof details, vents and plant, rear openings, sill heights, escape geometry, lobby and garage placement and storefront treatment. Older photos establish the masonry and bay pattern, not present tenant finishes. No photographic dimensions or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017819, DOITT 583046, BBL 1008720001",
+      "use": "Plan polygon, placement, nominal roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017819, DOITT 583046, BBL 1008720001",
+      "use": "Lot address, residential use, construction year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017819, DOITT 583046, BBL 1008720001",
+      "use": "CityGML roof steps and heights from new-york/3/0_-1/88 registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resources.yardimatrix.com/watermark/Manhattan/640x/5341.jpg",
+      "use": "Yardi Matrix, capture year unknown. Corner view shows red brick, dark paired sash and narrow singles, six upper rows, shops wrapping the corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resources.yardimatrix.com/watermark/Manhattan/640x/5342.jpg",
+      "use": "Yardi Matrix, capture year unknown. View from the north shows eight west window axes and off-center stacked fire escape above small storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resources.yardimatrix.com/watermark/Manhattan/640x/5343.jpg",
+      "use": "Yardi Matrix, capture year unknown. 16th Street oblique shows two more fire escapes, pale lines linking window groups and a projecting entrance canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.yardimatrix.com/property-types/multifamily/manhattan/36-union-square-east-36-union-square-east-ny-10003--150443/",
+      "use": "Yardi Matrix gallery identification and 70-unit building at 36 Union Square East."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.openigloo.com/building/nyc/1017819-1008720001/manhattan-gramercy-park-36-union-square-east-10003",
+      "use": "101 East 16th Street residential alias for this BIN and lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/36-42-union-sq-e-new-york-ny-10003/cs24071209",
+      "use": "36–42 Union Square East retail range at the northeast corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.connectcre.com/stories/bank-branches-expand-amid-dwindling-manhattan-retail-supply/",
+      "use": "October 2026 lease report confirms continued commercial use at 36 Union Square East."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 columns 308778–308781 rows 394153–394156. Pale stepped roof south of curved glass crown at 44, darker rear strip, central raised structure and smaller equipment to its east. Paired tanks belong to taller building beyond the east wall."
+    }
+  ]
+}
