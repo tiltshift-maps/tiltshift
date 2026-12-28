@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/41-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Hartford Building at 41 Union Square West and 26 East 17th Street. The 1920 municipal year conflicts with historical accounts of 1895. PLUTO has one O6 building and 16 floors, Brause counts 17. Represented ten visible street stories and six additional west tower levels, with service structures above. Footprint in city metres about the polygon centroid, collinear runs combined to millimetre precision, 60.89 m on 17th and 9.05 m on the square at -28.906 degrees. The 198.31 ft (60.45 m) nominal roof corresponds roughly to the tall wing. CityGML levels 41.3 and 43.6 m at the main roof, 46.3/46.6/49 m smaller projections, 61.4 m west wing, 64/64.3/67.2 m service roofs. Register the compiled roof to the footprint by about -0.55/+0.75 m in building axes. Only the centroid of 3/0_-1/206 is masked. The shifted west neighbor 203 remains at its generated position with the small common seam buried at the party wall. Floor spacing, materials, grouped arcade spacing, ornament, shop divisions, side and tower openings, roof equipment, tank and parapets are estimates. Photos used by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016089, DOITT 350241, BBL 1008440026",
+      "use": "Photogrammetric outline, local frame, roof height cross-check and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440026, BIN 1016089, DOITT 350241",
+      "use": "Lot label, office class, floor and building count, record year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 350241, BIN 1016089, BBL 1008440026. Party wall check against DOITT 636825, BIN 1016090, BBL 1008447502",
+      "use": "Nine compiled roof faces at 3/0_-1 command 206 for roof heights, step locations and headhouses. Check west seam against command 203.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brauserealty.com/41-union-square-west/",
+      "use": "Brause Realty, current property identity, loft use and stated 17 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brauserealty.com/wp-content/uploads/2024/09/41UnionSquareWest.jpg",
+      "use": "Brause Realty photo dated 2022 in file metadata, posted 2024. Three square-facing bays, double-height order with two columns, arched heads, five attic lights and balustrade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/2%2C545%20SF%20-%2041%20Union%20Square%20West%20%28Entire%2016th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate, 2026 leasing sheet, corner photo at top right, capture year unknown. Confirms 16th floor offering, ten-story street wall, five broad arches with paired windows along 17th, retail base and taller narrow west wing with tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/17street3.html",
+      "use": "14 to 42, 2003 Hartford Building entry, two addresses, building name and 1895 origin."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/images/hartfordusw.jpg",
+      "use": "14 to 42, 2003 series, individual capture date uncertain. Pediment, round columns and brass-trimmed arch on the square."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/images/hartford26e17.jpg",
+      "use": "14 to 42, 2003 series, individual capture date uncertain. Deep round arch within square frame at 26 East 17th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/images/hartford.jpg",
+      "use": "14 to 42, 2003 series, individual capture date uncertain. Brick south return and raised end bulkhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/images/hartford-west2.jpg",
+      "use": "14 to 42, 2003 series, individual capture date uncertain. Water tank on exposed frame above west brick wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto, level 20 columns 308771–308775 rows 394148–394152. Bright narrow roof runs along 17th with a step inside the street edge, dark projections along court side, short return and equipment cluster with tank at west. Lower adjoining roofs south and west."
+    }
+  ]
+}
