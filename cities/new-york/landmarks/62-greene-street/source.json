@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/62-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One five-storey loft across 62–64 Greene, PLUTO 62 Greene, 1873 in city records. NYC projected corner spans rounded to 14.925 by 28.87 m at -122.73 degrees, preserving the shared lines rather than using nominal 48 by 92 ft PLUTO dimensions. Use the 75 ft (22.86 m) footprint height for the deck and CityGML 23.3 m for the parapet. Command 189 runs about 0.69 m toward 60 and 0.57 m streetward. Its 4.4 m low front strip conflicts with the continuous tall street wall in photos, so carry all floors to the surveyed facade. Both levels meet planned 60 on the right and 66 on the left (the latter starts about 2.3 m back). No adjacent custom geometry present. Command 186 temporarily falls about 0.68 m short, 192 meets the shared line within rounding. No intrusion cut needed. Central 3 by 4 m mask selects 189 alone, neighboring anchors over 10 m away. Estimated floor divisions, profiles, escape, rear glazing, roof equipment and four skylights. Tank top estimated 29.10 m, identical at both scales. Photos used only for qualitative visual checks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007256, DOITT 265165, BBL 1004850003",
+      "use": "Plan, orientation, shared boundaries with 60 and 66 Greene, roof height and replacement location",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007256, DOITT 265165, BBL 1004850003",
+      "use": "Lot identity, building count, class, storeys and nominal frontage and depth",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007256, DOITT 265165, BBL 1004850003",
+      "use": "Tile 3/-2_-4 command 189, roof elevations and registration against adjacent commands 186 and 192",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20161101/62_Greene_Street.pdf?download=1",
+      "use": "NYC LPC presentation, 2016, page 1 street photograph only. Six bays with wider framed ends, red sashes, curved crown and left zigzag escape. Block 485 lot 3."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c1/c1420dfea1572c3bf9745983c93073d7cb7937e3/62-greene-street.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2026. Close upward view shows dentil brackets, slender columns between central arches and outer doors flanking paired shop windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img-us.didaudo.net/us-locations/US/000/004/4446/24reformation.jpg",
+      "use": "MonaghansRVC via Didaudo, year unknown, reviewed 2026. Cream paint, keystone heads, fourth bay double doors marked 62 and dark plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/62-greene-street-new_york",
+      "use": "StreetEasy, reviewed 2026. One co-op spanning 62 through 64, commercial ground floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rli.uk.com/reformation-opens-soho-flagship/",
+      "use": "Retail & Leisure International, 2023. Reformation storefront identity at 62."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, zoom 20 rows 394204–394206 columns 308743–308746. Reddish roof between narrow mottled roof at 66 and darker roof at 60. Four rear skylights in pairs, tank and low fittings across middle, clear front deck."
+    }
+  ]
+}
