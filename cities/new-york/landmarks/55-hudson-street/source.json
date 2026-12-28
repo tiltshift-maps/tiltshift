@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/55-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1891 American Express warehouse converted in 1983. PLUTO and street views support ten floors. Footprint vertices in the city plane simplify to 30.18 m across Jay by 31.50 m along Hudson, rotated -8.97 degrees. Used the polygon over inconsistent shape_area metadata and approximate PLUTO 102 by 100 ft building dimensions. Footprint height 135.26 ft (41.23 m) agrees with elevated structures. Registered tile shows 37.3 m field and 39.9, 40.5, 41.4 and 41.5 m houses. Shifted survey planes about 0.27 m west and 0.89 m north in street axes and squared centimeter noise to footprint, both levels. South edge joins planned 47 Hudson from (-17.36,-13.20) to (12.45,-17.91) east/north. Current 38.8 m adjoining roof ends 0.86–0.90 m short, with no custom neighbor or intrusion. No cut or extension. Center mask selects only command 102 near (-0.03,0.03), excluding 98 at (0.22,-27.59). Estimated bay and floor spacing, opening divisions and doors, simplified trim, Staple opening count, roof decks, planting, mechanical details and east tank rising to 44.93 m in both versions. Photographs used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001544, DOITT 639668, BBL 1001430004 (object 1026239). Shared edge with BIN 1001543, DOITT 770869, BBL 1001430001",
+      "use": "Center, orientation, four wall lines, constructed status and height cross-check. Common boundary from the prepared adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001430004, BIN 1001544, DOITT 639668",
+      "use": "Lot identity, frontage and depth cross-check, one building, floors, class, construction and alteration years.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 639668, BIN 1001544, BBL 1001430004 and adjoining DOITT 770869, BIN 1001543, BBL 1001430001",
+      "use": "Registered roof surfaces and heights via NYC tile 3/-3_-5 commands 102 and 98. Checked anchors and south wall separation.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/55-hudson-street/196",
+      "use": "CityRealty, checked 2026. Current co-op at 55 Hudson with 57, 59 and 61 Hudson and 2, 4 and 6 Jay aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/55-hudson-street/review/196",
+      "use": "Carter Horsley, CityRealty, undated. Former American Express warehouse, corner, brick parapet and segmental Staple openings with iron lintels. Used visible arch levels from photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/9c/9cedffb071f773b49cbc5787c9cda44018e5b06b/55-hudson-street.jpg",
+      "use": "CityRealty street photograph, year unknown, viewed 2026. Four deep round arches between outer square bays on each main elevation, paired narrower upper openings, light projecting cornice, tall red rooftop wall on Hudson."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/a7a4e6c174f4cbbfbd2e157862a0e7af-se_large_800_400.webp",
+      "use": "StreetEasy via Zillow, street photograph, year unknown, viewed 2026. Dark plinth, horizontally jointed two-story base with radiating lintels, recessed Hudson entry group toward south and separate Jay doorway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394224–394226 columns 308719–308721. Pale roof directly north of darker contiguous roof. SW elbow, west boxes, east round tank, scattered glazing and garden clusters. Visual check only."
+    }
+  ]
+}
