@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/114-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1908 West Village co-op with stores at 114–116. NYC footprint simplified only at collinear vertices and rounded to cm, 15.98 m oblique Christopher frontage, about 29.6 m maximum depth along party walls, versus approximate PLUTO 51 by 92 ft. Six levels. NYC height_roof 66.6 ft (20.30 m) differs from tile 361 CityGML 22.4 m main plane. Treat latter as parapet and projecting cornice top with membrane estimated at 21.55 m. Retain 15.3 m court shoulder and 24.4 m stair/lantern maximum at both scales. Shift roof breaks about -0.13 m east and +0.92 m north from tile faces to register with the footprint. Replace only anchor (-0.007,-0.015). Western 362 anchor (-12.51,-0.64) retained, contact within about 2 cm tile quantization. No adjoining custom mesh. At pending 112 use footprint line (2.53,13.51) to (6.79,3.85), clip only the roughly 0.24 m intrusion of generated 363 (anchor 11.62,1.92), leave rear separation and all street fronts intact. Estimated ten bays from partially obscured paired groups, five residential rows over retail. Shop subdivisions, heights, escape flights, decorative profiles, vents, skylight form and window patterns in yards are interpretations. No tenant graphics. Original geometry, photographs for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1010036, DOITT 597480, BBL 1005880048. Adjoining BIN 1010037, DOITT 826626, BBL 1005880050 and BIN 1010035, DOITT 707865, BBL 1005880047",
+      "use": "Photogrammetric plan, placement, shared walls, roof height and comparison with adjacent survey anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880048, BIN 1010036, DOITT 597480",
+      "use": "One C6 building, six floors, address, 1908 year and approximate dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 597480, BIN 1010036, BBL 1005880048 and adjoining DOITT 826626, BIN 1010037, BBL 1005880050",
+      "use": "Roof steps, bulkhead and party wall comparison on tile 3/-3_-2 commands 361 and 363.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/8009/114-Christopher-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 report confirms alternate range 114–116 on block 588 lot 48."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/114-christopher-street",
+      "use": "Roebling Team building guide, accessed 2026. Current co-op identity and house numbers on the brick frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/bf/bfea5cd413835923896c7726fa4810971e02722a/114-christopher-street.jpg",
+      "use": "CityRealty exterior, undated, listing updated 2025. Buff brick and dark sashes, deep russet cornice on repeated consoles, tall first residential openings and wood-framed retail next to red brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/Addendum-site-plan-photos-Fiaschetteria-West-Ltd-dba-Fiaschetteria-Pistoia-114-Christopher-St_Redacted.pdf#page=7",
+      "use": "Fiaschetteria West filing, Manhattan Community Board 2, May 2025, photo on page 7 (capture date unknown). View along block shows pale open-grate balconies above the eastern shops and pipe rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/Addendum-site-plan-photos-Fiaschetteria-West-Ltd-dba-Fiaschetteria-Pistoia-114-Christopher-St_Redacted.pdf#page=8",
+      "use": "Fiaschetteria West filing, Manhattan Community Board 2, May 2025, photo on page 8 (capture date unknown). Western edge meets red brick, projecting dark shop cap and diagonal escape flight above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/Addendum-site-plan-photos-Fiaschetteria-West-Ltd-dba-Fiaschetteria-Pistoia-114-Christopher-St_Redacted.pdf#page=9",
+      "use": "Fiaschetteria West filing, Manhattan Community Board 2, May 2025, photo on page 9 (capture date unknown). Frontal detail shows splayed light lintels with prominent central keystones, hanging ladder, alternating tall and short sills and dark shop trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394165–394167 columns 308730–308733. Deep red membrane behind light street rim, opposing courts, central pale roof structure with darker inset, small scattered fixtures, jog in rear wing and light adjacent roofs."
+    }
+  ]
+}
