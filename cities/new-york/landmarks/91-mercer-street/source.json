@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/91-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original six-storey model of the 1901 loft building at 91–93 Mercer. NYC photogrammetric corners projected in pack metres give a 15.32 m front and 27.69 m depth, with the depth axis at -32.738546 degrees. Collinear points simplified to four corners. PLUTO's nominal 50 by 96 ft building dimensions and the footprint area field do not control the polygon. The footprint gives 77.8 ft (23.71 m) but the detailed tile resolves a 26.4 m main roof, 27.6 m inset and narrow 31.9 m high rear screen. Used those faces at both scales. Corrected the CityGML front from local x 14.45 to 13.84 and north wall from y 6.96 to 7.66, carrying rear features with them. The 3 m square mask surrounds only command 197 at (-0.01,-0.03). Cut only inside the north edge to trim generated 106 Spring (284) until its planned model meets the common footprint. South command 424 meets y -7.66 to tile precision and stays intact. No adjoining custom mesh or rear contact. Floor spacing, palette, ironwork, south lot-line openings above the low neighbor, rear sash layout and all small roof details are estimates. Interpreted the front corner shadow as a capped shaft and the dark rear triangle as a screened well. Round tank beyond the diagonal appears on the neighboring roof and is omitted. No signage or graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007267, DOITT 614004, BBL 1004850022. Adjoining BIN 1007266, DOITT 615291, BBL 1004850021 and BIN 1088210, DOITT 1037491, BBL 1004850024",
+      "use": "Plan, bearing, roof attribute and common wall checks against the pending north footprint and low south building.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850022, BIN 1007267, DOITT 614004",
+      "use": "Lot label, single six-storey D0 building, district and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 614004, BIN 1007267, BBL 1004850022 and DOITT 615291, BIN 1007266, BBL 1004850021 (3/-2_-4 commands 197 and 284)",
+      "use": "Survey roof planes, corner enclosure, registration to footprint and north wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/91-mercer-street-new_york?unit_type=sales",
+      "use": "StreetEasy identifies the six-floor co-op under both 91 and 93 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20210914/93-Mercer-Street.pdf#page=2",
+      "use": "NYC LPC, September 2021, RAND property notes. Block 485 lot 22, paired address, limestone trim, brick, iron shop, second-floor pediments and deep cornice. Text facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/0c9e8486a8ea7f43c59a97c1b8d06252-se_large_800_400.webp",
+      "use": "StreetEasy / Sotheby’s 3W photo, year unknown. Number 93 on right, service entrance left, rusticated piers, five openings with pediments on the outer pair and ladder left of center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5644ecdae4b06a6c5187158e/1768283011525-1KPIIZ24VX6KAAHHSGM9/IMG_8210.jpeg?format=750w",
+      "use": "The Local Artisan Guide, SoHo 2026 edition, capture date unknown. Current black storefront has two tripartite transoms, central double doors, narrow fluted posts and grilles at the foot of both displays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thelocalartisanguide.com/soho-2026",
+      "use": "2026 retail directory identifies the pictured Aviator Nation storefront at 93 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/03/106-spring-street.jpg?quality=80&w=850",
+      "use": "Commercial Observer, published 2021, capture date unknown. Left of the corner building the pale brick facade rises to a deep dark cornice with stacked escape balconies and a projecting belt below the last floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308746–308748 rows 394203–394205. First full pale roof south of the Spring corner, dark diagonal rear enclosure, central divided skylight, smaller north fixtures and square front south projection. Low dark strip next door. Visual observations only."
+    }
+  ]
+}
