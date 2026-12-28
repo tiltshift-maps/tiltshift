@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/840-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "840 Broadway Building, aka 64–70 East 13th Street. One 1901 twelve-story loft building. NYC footprint projected around its centroid, redundant collinear points simplified within 5 mm, 276.95 m² in pack coordinates. Broadway 12.85 m, chamfer 2.18 m, 13th Street 27.84 m, east return 5.11 m. Roof 161.37 ft (49.19 m) versus CityGML 49.3 m. Retain footprint walls and align the two south-edge CityGML bulkheads to that line with a small parapet inset since the generated roof is displaced about 0.9 m south. Tops 51.3 and 51.7 m in both versions. Two-metre central replacement square catches command 52 and its coarser anchors only. No neighbor cut or extension across the offset to the generated south wall. Heights by floor, opening sizes, relief, colors and rear apertures estimated. LPC mentions a thirteenth floor on secondary walls, interpreted as rooftop service openings given twelve street floors. Roof lights, mechanical boxes and small cylindrical element are approximate, function uncertain. Simplified shop divisions, column bands and relief omit inscriptions and sculpture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009210, DOITT 664379, BBL 1005640041",
+      "use": "Photogrammetric perimeter, centroid, orientation, replacement and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005640041",
+      "use": "Block 564 lot 41 address, age, one building, floors and residential use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 664379, BIN 1009210, BBL 1005640041",
+      "use": "CityGML roof levels and two bulkheads from new-york/3/0_-2/52, checked against adjacent survey edges.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2619.pdf#page=16",
+      "terms": "reference-only",
+      "use": "NYC LPC, Sarah Moses, June 2019, p. 16. Corner shop door and single vertical stack on chamfer, tenth and twelfth floor arches, projecting dark cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2619.pdf#page=17",
+      "terms": "reference-only",
+      "use": "NYC LPC, Sarah Moses, June 2019, p. 17. Broadway four windows arranged as three plus one, shared sills, separate southern lobby and banded crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2619.pdf#page=18",
+      "terms": "reference-only",
+      "use": "NYC LPC, Sarah Moses, June 2019, p. 18. East brick return with isolated sash and tall pipe, pale long street elevation."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2619.pdf#page=19",
+      "terms": "reference-only",
+      "use": "NYC LPC, Sarah Moses, June 2019, p. 19. Upper photo shows four projecting displays and end freight bay on East 13th. Lower photo shows bronze transoms, pink plinth and wood lobby doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2619.pdf#page=4",
+      "terms": "reference-only",
+      "use": "NYC LPC designation LP-2619 (2019), pp. 4–7. Official name, cross street alias, address, material changes, nine upper bays on 13th and exposed secondary wall openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://villagepreservation.org/2025/04/14/landmarks60-mapping-designations-south-of-union-square/",
+      "terms": "reference-only",
+      "use": "Village Preservation, 2025. Continued residential use and distinct neighbor 836 Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/7338/840-Broadway-New-York-NY-10003/",
+      "terms": "reference-only",
+      "use": "PropertyShark listing checked 2026 for alternate name Burnham House and 64–70 E 13th address only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394162–394165 columns 308773–308775. Gray tapering roof southeast of intersection, three spaced light rectangles along street, equipment and round cap along southern seam, lighter adjacent roof. Qualitative only."
+    }
+  ]
+}
