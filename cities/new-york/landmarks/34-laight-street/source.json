@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/34-laight-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One five-storey through-block co-op, 34 Laight aka 13 Vestry, distinct from 36 Laight and 11 Vestry. 1918 per LPC and city records. NYC footprint projected at -74.00734131, 40.72222920 in the pack plane, 8.824 by 53.579 m, rotation -7.315 degrees. Straight edges consolidated to millimetres, retaining the 7.81 m central recesses of 1.51 m west and 1.06 m east. PLUTO 29 by 175 ft agrees approximately. Generated roof coordinates are about 0.25 m east and 0.90 m south in this lot frame. Registered them to both street lines, retaining CityGML 19.5 m main roof, east end houses 22.4 and 22.2 m and smaller 22.2 m south service room. Cap to 22.59 m approximates 74.14 ft footprint height. Mask catches only command 58 at local (0.016,0.026). West clips limited to the intrusion of 56 inside the two straight wall sections pending 36 Laight. No cut east, where 62 (planned 11 Vestry) and 63 sit about 0.24 m beyond the line. Both levels retain the footprint, including the light wells. Brick relief, divisions, doors, dock and planting, parapets, terrace, roof finishes, lights and mechanical units are estimates. Laight base inferred from historic plate and comparable Vestry entrance. No photo measurements or imported imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002846, DOITT 7555, BBL 1002200026, object 637637. Shared boundary checks with DOITT 345805 and 443523.",
+      "use": "Photogrammetric footprint, placement, party walls, roof height and date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002200026, BIN 1002846, DOITT 7555",
+      "use": "Lot identity, five floors, frontage, depth and residential conversion.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 7555, BIN 1002846, BBL 1002200026. Tile 3/-3_-4 command 58, adjacent commands 56, 62, 63 (DOITT 345805, 443523, 310769).",
+      "use": "Four roof surfaces and heights, anchor selection and boundary conflicts.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8d/8daf7ebfffb31a127608b7bdf34dfc1322dd82ff/13-vestry-street-00.jpg",
+      "use": "CityRealty, 13 Vestry Street, photo 00, year unknown. Honey brick, raised east bay, paired and triple groups of dark subdivided sash and stepped corbels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b5/b50cd6f280dcc6564009602c29f2449e3123a267/13-vestry-street-01.jpg",
+      "use": "CityRealty, 13 Vestry Street, photo 01, year unknown. Street number confirms north entrance. Pale double doors, high transoms, X panels, steps and clipped shrubs on former dock."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/13-vestry-street/4284",
+      "use": "CityRealty, reviewed 2026. Residential co-op, alternate Laight address and shared terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=96",
+      "use": "NYC LPC Tribeca North report, 1992. Lot 220/26, Reissmann, 1918, both facade addresses, elevator placement and loading platforms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=173",
+      "use": "NYC LPC, 1992 report plate P11, lower street photograph, exposure year unknown. Laight wide bay west, narrow opening east beneath projecting brick shaft, panelled spandrels and raised dock."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024, level 20 columns 308724\u2013308727 rows 394206\u2013394209. Narrow through roof between long light roof west and split lots east. Green northern surface and roof lights, crowded middle services, dark southern roof and eastern end projections. Qualitative only."
+    }
+  ]
+}
