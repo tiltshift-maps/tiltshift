@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/527-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Tate, 535 West 23rd Street. One through-block building on the 527 lot. Projected footprint about 3432 m², 61.29 m south frontage, 53.55 m north, 59.79 m deep, 7.74 m jog, rotated -28.917°. PLUTO 14 stories and 2001. Tile 3/-3_2 command 16 anchor within 0.02 m of origin. Its CityGML envelope is displaced roughly +0.55 along and -0.73 m across the block. Register tiers to the footprint, keeping both street lines and the east seam x 32.46 at 525 (custom projection 32.455–32.472). Command 14 and 32 anchors outside replacement. Cut only the strip of 17 entering the western edge to x -28.27, retaining its separate mass. Survey 5.1 m court, 31.5 and 21.6 m south street steps, 42.7 m south slab, 17.4–26.2 m north steps and 34.9 m north slab. Follow CityGML maximum 51.6 m vs footprint 168 ft (51.21 m). Simplified roof contours and split mechanical volume into estimated tank and housings. Copings, equipment, garden, colors, lobby, canopy, floor divisions, window widths and less visible courtyard and 24th Street elevations are interpretations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012347, DOITT 850090, BBL 1006950015",
+      "use": "Footprint coordinates, orientation and 168 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006950015, BIN 1012347, DOITT 850090",
+      "use": "Lot label, 2001, D6 and 14 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 850090, BIN 1012347, BBL 1006950015. West interface DOITT 996630, BIN 1012345, BBL 1006957503",
+      "use": "Roof faces of tile 3/-3_2 command 16 and registration against 17 at west boundary.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-tate",
+      "use": "Related Rentals, checked 2026. Current building name and entrance address, terrace and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2021-11/Appendix_I_Phase%20I%20ESA_DEIS_FINAL_Part1.pdf#page=2046",
+      "use": "FRA environmental appendix, 2021. Alternate addresses 527–541 West 23rd and 520–532 West 24th for 535 West 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ettingerengineering.com/brochures/download/Sections/Brochure_RESIDENTIAL.pdf#page=12",
+      "use": "Ettinger Engineering, undated. The Tate under 527, double tower and second-floor courtyard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/ad2ce6e0409af41cc3e19cc82b03e00998453d6e.jpg",
+      "use": "Compass street photograph, 2020 EXIF. 535 on dark canopy with open fins and suspension rods, metal vents and blue glass above lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3-us-west-2.amazonaws.com/transparentcity/uploads/images/000/039/805/original/535_West_23rd_Street_Exterior.jpg",
+      "use": "TransparentCity street photograph, capture year unknown, inspected 2026. Buff brick window groups, inset glazed slot beside narrower east block, dark grilles, red vertical accents and glass crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308729–308734 rows 394104–394108. Parallel gray roofs with vents, central bulkheads, round tank on south wing, shadowed court, higher adjoining roof west and low separate roof east at 525. Qualitative only."
+    }
+  ]
+}
