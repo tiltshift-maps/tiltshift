@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/504-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Bloomingdale’s SoHo, 502–504 Broadway through to 44–52 Crosby. NYC geographic perimeter projected into city metres, rotated 56.8984 degrees, ca. 1434 m², 13.21 m Broadway, 36.15 m Crosby, approximately 61.6 m deep. Use the polygon over nominal PLUTO dimensions and the inconsistent shape_area attribute. PLUTO six floors applies to the north Crosby range. Five visible on Broadway and south Crosby. NYC 87 ft (26.52 m) general roof versus more specific registered CityGML 24.4 and 26 m plates, 3.7 m low return, 26 m south service block and 30.7 m maximum stair bulkhead. Reconciled roof edges to NYC at both details, shifting internal breaks about +0.71 m up block and +0.61 m toward Broadway in local coordinates, simplifying slight wall skews. Only anchor 393 near local (-0.015,0.012) replaced. North edges cut inside footprint for survey intrusions from 388 (x 4.38–4.41 vs 5.11) and 387 (18.55–18.58 vs 19.27). South Crosby meets 397 to about a centimetre. Pending 498 Broadway shares x -8.10 from y 8.41 to 38.38. Current 386 ends near -8.81 so a temporary narrow gap is expected. No custom neighbor recorded. Roof and facade detail, tank, hipped glazing, small plant, door layout, colors and story spacing estimated by eye. Crosby fenestration follows historical bay counts, modern fittings less certain. No image-derived measurements. Original work under MIT, NYC inputs retain city terms.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1079922, DOITT 302381, BBL 1004830007",
+      "use": "NYC BUILDING 1066052. Position, full perimeter including shared line at BIN 1007230 (DOITT 826802, BBL 1004830005), 87 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830007, BIN 1079922, DOITT 302381",
+      "use": "One K3 store, six reported floors, lot address, 1862 record and 2003 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 302381, BIN 1079922, BBL 1004830007",
+      "use": "Registered roof planes and heights from 3/-2_-4 command 393. Checked party walls and anchors against 386 (DOITT 826802, BIN 1007230, BBL 1004830005), 387 (DOITT 273273, BIN 1007239, BBL 1004830029), 388 (DOITT 70571, BIN 1007231, BBL 1004830008) and 397 (DOITT 1282547, BIN 1090398, BBL 1004837503).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bloomingdales.com/stores/ny/newyork/soho_53.html",
+      "terms": "reference-only",
+      "use": "Bloomingdale’s store directory checked 2026. Active SoHo store, 504 Broadway and Crosby access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=83",
+      "terms": "reference-only",
+      "use": "NYC LPC 1973 designation report. 502–504 Broadway marble with iron storefront, 44–46 Crosby five stories and nine bays, 48/50/52 six stories and three bays each, brick and iron. Prefer these addresses over the broader Commons caption. Historical sections dated separately from the city lot year."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:502-504_Broadway_Bloomingdale%27s_SoHo_from_west.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken, Wikimedia Commons, 3 March 2011, Broadway from west. Six round heads at street level, two center doors between display bays, pale scalloped frieze and bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:502-504_Broadway_Bloomingdale%27s_SoHo_from_north.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken, Wikimedia Commons, 3 March 2011, Broadway from north. Red brick flank above lower 506, rusticated margins, projecting slender double-story columns, layered archivolts and rail at skyline."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308748–308752 rows 394207–394210. Plain pale long Broadway roof, notched court behind north neighbor, wider split Crosby roof with round tank-like cap near inner edge, pyramidal light and clustered service equipment on north part. Dark service strip near south edge."
+    }
+  ]
+}
