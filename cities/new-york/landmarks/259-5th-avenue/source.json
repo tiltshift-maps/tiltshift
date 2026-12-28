@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/259-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "261 Fifth Avenue, Buchman & Kahn, 1929. PLUTO calls this single office building 259 5 Avenue. Used the 25-floor city count, treating the high service block separately. NYC footprint 29.94 by 49.06 m with 5.7 by 6.51 m southeast notch, local rotation -29.45 degrees. Registered plan in 3/0_1/149 shifts approximately +0.55 m along East 29th and -0.74 m along Fifth relative to footprint. Kept the notched shape on this registration to align both street walls with the adjoining survey fronts. Rounded tile jitter to common lines at south y=-16.01 (255 Fifth roofs at 21 and 31 m) and east x=25.62 (taller adjoining tower), no adjacent custom mesh. Only the central anchor is replaced within 3 by 3 m, neighbors more than 20 m away. CityGML shoulders from 42.9 to 84 m, 91 m terrace, 98.2 m penthouse and 101.4 m plant roof versus footprint 101.25 m. Small corner teeth simplified. Estimated floor spacing, return bay divisions, secondary openings, colors, relief, blind walls, penthouse glazing, deck, skylight and machinery. Both levels keep room occupancy and roof profile.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016921, DOITT 310700, BBL 1008580078, object 397036",
+      "use": "Photogrammetric plan, corner notch, orientation, origin and 332.17 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580078 (BIN 1016921, DOITT 310700)",
+      "use": "259 5 Avenue lot identity, 1929 O4 offices, 25 floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 310700, BIN 1016921, BBL 1008580078 (3/0_1/149). Adjoining faces DOITT 480117 BIN 1016897 BBL 1008580003 and DOITT 937549 BIN 1087326 BBL 1008580008",
+      "use": "Registered CityGML roof planes, terrace elevations and shared edges checked against 3/0_1/146 and 3/1_1/43.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://feil.com/properties/261-fifth-ave-new-york/",
+      "use": "The Feil Organization, current office name and continued use at 261 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://feil.com/wp-content/uploads/2026/10/261-Fifth-Ave-9-768x512.jpg",
+      "use": "Feil Organization, 2026 upload, capture date unknown. Straight-on view showing five bays, central lobby, two southern retail bays and tripartite windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://feil.com/wp-content/uploads/2026/10/261-Fifth-Ave-8-768x512.jpg",
+      "use": "Feil Organization, 2026 upload, capture date unknown. Corner view along 29th with long shopfront return, pale piers, gold accents and ribbed spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://feil.com/wp-content/uploads/2026/10/261-Fifth-Ave-7-768x512.jpg",
+      "use": "Feil Organization, 2026 upload, capture date unknown. Low angle showing narrow sidelights around broad lower panes and stepped vertical pier tiles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://feil.com/wp-content/uploads/2026/10/261-Fifth-Ave-10-768x512.jpg",
+      "use": "Feil Organization, 2026 upload, capture date unknown. Upper terrace has wood decking, parapet railing and planters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/06/buchman-kahns-1929-art-deco-261-fifth.html",
+      "use": "Daytonian in Manhattan, 2020, DSC_5054, DSC_5053 and DSC_5050. Corner profile and three rows of upper ceramic detailing, blue and plum pendants. Site of 259–263 Fifth and 2–6 East 29th. Historical account also mentions 26 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024, level 20 columns 308784–308788 rows 394119–394122. North-up corner, terraced street edges, deck toward Fifth, pale inset roof with dark skylight, smaller equipment roof to east. Round tanks on southern neighbors excluded."
+    }
+  ]
+}
