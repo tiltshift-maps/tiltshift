@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/555-west-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "IAC Building (InterActiveCorp headquarters), 555 West 18th Street between Eleventh Avenue and the adjoining Chelsea lots, extending to West 19th. One 2007 ten-story office building. NYC footprint projected about its centroid, 68 vertices rounded to cm, 43.86 by 70.93 m east/north extents, about 1819 square metres. Nominal 152 ft (46.33 m) roof. Use matched tile CityGML terrace at 23.8 m, crown at 47.4 m and mechanical floor at 44.6 m, shifted -0.12 east, +0.92 north to align corresponding footprint corners. The 4 m square mask catches only the centroid at levels 1–3 (nearest other full-detail anchor over 30 m away). Estimate floor intervals, five lower folds with up to 2.2 m estimated northward drift, service track topping at 47.61 m, three leaning upper lobes interpolated to roof, frit transitions, joints, door and canopy, fan banks, service track and dark roof panel. Photos inform appearance only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012280, DOITT 996628, BBL 1006900012",
+      "use": "Centroid, complete curved footprint, orientation, nominal roof height and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012280, DOITT 996628, BBL 1006900012",
+      "use": "Office use, lot address, one building, 2007 and ten stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012280, DOITT 996628, BBL 1006900012",
+      "use": "Matched roof contours and heights in New York tile 3/-3_1 command 1, including mechanical well and setback.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://georgetownco.com/iac-building/",
+      "terms": "reference-only",
+      "use": "The Georgetown Company, 2026 project page. Confirms IAC Building, Gehry, headquarters use and 555 West 18th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.unionsquareevents.com/iac-building/",
+      "terms": "reference-only",
+      "use": "Union Square Events, undated. Current West Chelsea ground-floor venue at the same address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkitecture.com/iac-building/",
+      "terms": "reference-only",
+      "use": "NewYorkitecture, 2015. Fritted continuous glass, W 18th main entry under a small glass canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://georgetownco.com/wp-content/uploads/2026/05/AIA4.webp",
+      "terms": "reference-only",
+      "use": "The Georgetown Company, posted 2026, capture year unknown. Street view at dusk across the highway shows five folded lower sails and three upper ones, leaning joints, a taller lobby and pale crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://georgetownco.com/wp-content/uploads/2026/05/AIA-2.webp",
+      "terms": "reference-only",
+      "use": "The Georgetown Company, posted 2026, capture year unknown. Daylight street view along 18th shows the angular end wing, graduated white frit around blue vision strips and a narrowing upper profile."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto L20 rows 394116–394120 columns 308723–308726. Sawtooth west edge, broad end terraces, central inset with three machines abreast and one turned back, hooked service run, dark southwest panel and open separation east."
+    }
+  ]
+}
