@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/299-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "299 Tenth Avenue (299 10th Avenue), Manhattan, the southern building of the historically paired 299–301 frontage. Only 299 is supplied. NYC Open Data lists one C7 building, 1930, 18 residences plus commercial space, five floors. PLUTO nominal building 25 by 84 ft on 24.67 by 100 ft lot. Used the photogrammetric polygon instead, about 7.54 m across and 26.69 m deep in city scales, rotated -28.567 degrees with the avenue at local +X. Retained north court, angled return and deeper notch. Shared corners snapped within about 4 cm to decoded tile seams, including interpolating southwest corner along 102. 2 m square mask around supplied footprint center catches 103 at local (+0.022,+0.010) only. Neighbors 102 (BIN 1012412, DOITT 294351, BBL 1006997501) and 104 (BIN 1012414, DOITT 51145, BBL 1006990032) stand about 7.34 and 7.76 m away by anchor. No cuts. Batch projections for 503 West 27th Street and 301 Tenth Avenue follow the south seam and two north shoulders within about 4 cm of the matched tile edges. These are rounded silhouettes across heights, with no installed wall slices in contacts. Retained the existing seams and open court without clipping either neighbor. Survey roof 57.93 ft (17.66 m), assumed main deck. Estimated 4.6 m commercial base, 3.14 m residential rhythm, 19.50 m maximum including central roof housing at both scales. Four front bays, sash proportions, top arches, lintels, projecting cornice, iron stair pattern and colors interpreted from partial views and historic context. Full upper elevation not clear in the modern photos. Rear and court openings conjectural, party walls blank. The two western court bays on each upper floor face north in the local frame along the surveyed 3.215 m run, leaving the 0.872 m return blank. Centers at 0.84 and 2.32 m leave at least 0.275 m beyond the 1.13 m sills. Roof parapets, housing, flues and small vents approximate in shadow. Blank fascias, simplified access rail, no signage or artwork. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012413, DOITT 62024, BBL 1006990031",
+      "use": "Photogrammetric outline, orientation, placement, roof height and replacement anchor (3/-2_2/103). Shared seams checked against adjoining generated footprint edges 102 and 104.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006990031 (BIN 1012413, DOITT 62024)",
+      "use": "Lot address, one building, five floors, C7 mixed use, residential count, year and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://portenorestaurant.com/contact",
+      "use": "Porteño, current West Chelsea restaurant address 299 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/299-10-avenue-new_york",
+      "use": "StreetEasy, current rental building identity and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.restaurantji.com/ny/new-york/chelsea-deli-/",
+      "use": "Restaurantji 2026 listing locates neighboring Chelsea Deli at 301."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/plans/hudson-yards/app_d_socio_fgeis_final.pdf#page=25",
+      "use": "NYC Planning Hudson Yards FGEIS appendix D (2004), indexed caption and description for paired 299–301 frontage, brick, iron balconies and arched upper trim. Individual allocation of trim estimated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resizer.otstatic.com/v2/photos/large/25131513.jpg",
+      "use": "OpenTable, Porteno Restaurant, night exterior, capture year unknown. Separate glazed entry on left, lit transom, timber upper panel and pierced iron landing above awning, deli beside it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whereyoueat.com/r_gallery_images/rgallery-27810/202404131738402354.jpg",
+      "use": "WhereYouEat, Porteno storefront, 2024 file date, capture year unknown. 299 on central wood post, recessed door, three left and two right glazed divisions, raised wood infill on right, charcoal valance and access rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394098–394100 columns 308738–308741. Middle narrow roof between bright corner roof and lighter northern twin just east of High Line. Shadow across southern part, north recess facing opposite notch, near-center raised rectangle, isolated small vent-like points. No visible tower or major setback."
+    }
+  ]
+}
