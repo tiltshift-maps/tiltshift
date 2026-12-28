@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/69-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "65 North 6th Street (also 65–69, PLUTO 69), one six-storey mixed-use building. NYC footprint projected about its centre, -39.24 degrees, 22.79 m across by 29.1 m plus a 0.91 m central projection, edges rounded to centimetres. Used footprint over PLUTO nominal 75 ft depth. Tile 3/5_-5 command 561 anchor local (0.02,-0.01) alone in 2 m mask. Corrected CityGML approximately -0.67 m along street and +0.64 m inward to align with footprint at both levels. West neighbor 562 anchor (-16.29,-0.10), 6.7 m high, edge x -11.18 to -11.41. Tapered cut inside our west wall trims only its intrusion. No other touching survey shells or adjacent custom or planned meshes. East construction site in aerial left untouched. Nominal 81 ft (24.69 m) roof resolved using survey planes at 6.5, 20.4, 20.7, 21, 23.8, 26.4 and 32.4 m. Retained high right roof plane as service enclosure, purpose and finish uncertain. Estimated terrace divider, parapets, vents, plant, balcony depth, rear openings, floor spacing, garage and shop divisions. No signs or photo textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3396858, DOITT 1257509, BBL 3023250024 and adjoining BIN 3423599 DOITT 1262439",
+      "use": "NYC plan, placement, orientation, 81 ft nominal roof and western party-wall intrusion check against tile 3/5_-5 commands 561 and 562.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257509, BIN 3396858, BBL 3023250024",
+      "use": "Roof planes, wing setbacks, terrace and rooftop heights from New York tile 3/5_-5 command 561.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023250024, BIN 3396858, DOITT 1257509",
+      "use": "Brooklyn block 2325 lot 24, lot address, one D6 building, six floors, year and 75 ft frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308859–308861 rows 394218–394220. Dark roof with inset front terrace, small light block on left, scattered vents, long right wing with equipment at far end, low white roof west and excavation east."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/26/26457fbd82eedff089f49aa64384887c856372e5/65-north-6th-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior 00, capture year unknown, viewed 2026. Right oblique shows three projecting dark rail balconies over the paired windows, plain side, white crowns, stepped centre and canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m3/773e1c855ab26f10f4d72e0bfe1516441bea9f0a/1500x1000.jpg",
+      "terms": "reference-only",
+      "use": "Compass building photo 1, capture year unknown, viewed 2026. Entrance marked 65 beside pale retail surround, three central bays between raised shoulders, dark gridded windows, segmental arches and dark below-window panels in mottled brick."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pincusco.com/property/65-north-6-street/",
+      "terms": "reference-only",
+      "use": "PincusCo matches 65 North 6 Street to parcel 3023250024."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.multihousingnews.com/brooklyn-apartments-sell-for-28m/",
+      "terms": "reference-only",
+      "use": "Multi-Housing News 2013 sale identifies 65–69 address range and parking."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/65-north-6-street-brooklyn",
+      "terms": "reference-only",
+      "use": "StreetEasy current building identity and 28 apartments at 65."
+    },
+    {
+      "kind": "reference",
+      "url": "https://global.maje.com/en-is/store/williamsburg",
+      "terms": "reference-only",
+      "use": "Maje Williamsburg boutique directory corroborates retail address 65."
+    }
+  ]
+}
