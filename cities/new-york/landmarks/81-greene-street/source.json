@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/81-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "81 Greene Street, 1877 per NYC records, single mixed-use loft building. City scale projection of the photogrammetric footprint gives 7.666 by 25.335 m at 57.254 degrees CCW, centered -74.00074748, 40.72369901. Collinear points simplified below 1 cm. PLUTO nominal 25 by 100 ft does not determine built depth. Roof 79.32 ft (24.18 m) used for deck, CityGML 25.4 m upper edge and 29.2 m high front-left enclosure (about 3.35 by 3.61 m) retained in both meshes. Local X toward Spring, Y toward rear. Command 291 anchor within 2 cm of center, replaced alone. Generated faces about 0.71 m toward 79 and 0.61 m streetward of footprint. Registered back onto shared NYC lines for pending 79 (257, DOITT 293225, BIN 1007290, BBL 1004860020) and 83 (292, DOITT 484340, BIN 1007288, BBL 1004860017). No adjacent custom mesh. Temporary gap to 79's generated edge at x -4.53 to -4.56. Cut inside lot at x 3.06 to 3.83 only for intrusion of 83's generated wall at x 3.11 to 3.13. Estimated story breaks, warm ivory finish, shop colors from previous tenancy, window and stair profiles, rear openings, parapets and equipment. No sign lettering or imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007289, DOITT 777866, BBL 1004860019",
+      "use": "Center, party lines with 79 and 83 Greene, depth, orientation, roof datum and limits of cut",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860019",
+      "use": "Address, use, five stories, 1877 and nominal frontage",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 777866, BIN 1007289, BBL 1004860019",
+      "use": "Survey command 291 in tile -2_-4, roof and raised front block, registration and neighbor checks against 257 and 292",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://danielleguiziony.com/pages/stores",
+      "use": "Guizio store directory, reviewed 2026. Current SoHo shop address is 81 Greene Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aninebing.com/cdn/shop/files/Soho_Store_Img_Site_2023_Mobile__16-v3_5b5bdbbc-f908-4817-8564-14666c46d34d.jpg?v=1681240063",
+      "use": "Anine Bing SoHo, 2023 site image. Number 81 on the center and right entries, teal panels and transoms, left display, pale fluted column bases and dark steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/1295/1153418175_b208966089_b.jpg",
+      "use": "Sarah Razak, Greene & Spring, Flickr 1153418175, June 10 2007. Number 81 between red escape building and low corner shop. Quoin strips and a dark projecting landing over two bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/1146/1153536587_a9f833b6b8_b.jpg",
+      "use": "Sarah Razak, Flickr 1153536587, June 10 2007. Upper part of former Kiki storefront building rises above 79 with brick flank, round shafts, rounded window shoulders, stacked escape stairs and deep repeated cornice consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/3163/2746886121_7137b15faf_b.jpg",
+      "use": "Epicharmus, Flickr 2746886121, June 21 2008. Row context, pale upper front at far right beyond lower dark red neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto L20 rows 394201\u2013394203 columns 308744\u2013308746. Narrow dark roof between broad corner complex and bright roof of 79, white square at street end by 79, lighter equipment along that side toward rear. Qualitative only."
+    }
+  ]
+}
