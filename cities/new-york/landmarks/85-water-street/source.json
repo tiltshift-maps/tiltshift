@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/85-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "85 Water Street, Brooklyn. PLUTO lists 1835, four floors, three residences and a 2003 alteration. Original model of the brick house over Almondine. NYC footprint projected in pack metres gives 7.819 by 15.532 m, angle -2.7075 degrees, centered at -73.99120634, 40.7034142. Straight north edge combines collinear segments, sub-2 mm rectangular rounding. Roof field 48.6565 ft taken as 14.83 m coping. Floor heights, sash and lintel proportions, railings, steps, pots, bench and screened plant to 16.45 m are estimates. Rear and west are party walls. East meets planned 16 Main (87 Water entrance) on the common NYC edge in both meshes. Tile 0_-8 building 2 follows that line to tile precision. Only building 3 has its anchor inside the 1 m replacement square (-0.03,-0.03). Building 4 anchor is -42.84,+24.85 m east/north. Its generated 19.1 m shell intrudes about 0.16–0.18 m at west and 0.90–0.91 m at north in building axes. Inset footprint shell cut removes only intrusions, leaving all neighboring mass outside and the Water facade in place. No image measurements or copied elements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000021, DOITT 315763, BBL 3000260038. Adjacent BIN 3000020 DOITT 615778 and BIN 3000019 DOITT 521929",
+      "use": "Photogrammetric outline, location, orientation, height and party wall checks in tile 0_-8, commands 3, 2 and 4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000260038, BIN 3000021, DOITT 315763",
+      "use": "Brooklyn lot label, year, mixed use and storey count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 521929, BIN 3000019 adjoining BIN 3000021 DOITT 315763 BBL 3000260038",
+      "use": "Generated neighbor roof geometry in tile 0_-8 command 4 for checking west and north intrusions.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://twotreesny.com/apartments/85-water",
+      "use": "Two Trees current property page, checked 2026. Body identifies 85 Water and three homes above Almondine despite Washington in page title."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/buildings/",
+      "use": "DUMBO Improvement District entries 10 and 11, house and former pepper factory, distinct from adjoining Stable Building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2025/04/image-11.png",
+      "use": "DUMBO Improvement District, posted 2025, capture unknown. Red three-bay front between shuttered warehouse arches and low pale facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/6c63571a03eed156945ed69ef3df7da4-full.webp",
+      "use": "StreetEasy / Zillow, 85 Water Street Brooklyn, photo year unknown. Nine six-over-six sashes, projecting sills, raised blocks on lower six lintels, dogtooth cornice, rooftop rail and screen. Neighbor door reads 87."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bh-twotreesny.s3.us-east-2.amazonaws.com/201510080735-1649975312971.jpeg",
+      "use": "Two Trees exterior, filename suggests 2015, date unconfirmed. Number 85 in left transom, dark green fascia, separate flights and iron rails flanking bench and planters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bh-twotreesny.s3.us-east-2.amazonaws.com/web_201510090654-1643902867814.jpg",
+      "use": "Two Trees street photograph, filename suggests 2015, unconfirmed. Double right entry, glazed central pair with low guard and paneled bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto z20 columns 308772–308773 rows 394279–394281. Narrow dark roof south of large skylit roof between bank of fans west and broad pale low roof east. Small pale equipment patches, deep shadow, exact layout uncertain."
+    }
+  ]
+}
