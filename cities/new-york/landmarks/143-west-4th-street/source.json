@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/143-west-4th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "143 West 4th Street (West Fourth), Greenwich Village. Only the east portion of the 143–145 pair. PLUTO 1890 C1, 15 units, five stories plus visible basement in photographs. Survey 3/-2_-2/374. Projected the NYC ring into city metres around its centroid, rotating -32.819765 degrees along the street. 8.935 m frontage, 25.396 m overall depth, 7.43 m rear and 199.88 square metres by polygon, using coordinates in preference to inconsistent shape_area metadata. Roof 58.12 ft or 17.71 m. Same outline and estimated 19.91 m stair cap maximum in both levels. Local 2 m square selects anchor (-0.014,0.006) alone. Batch model 145 shares west front and waist at x about -4.49 (command 372 wall quantization within about 0.03 m). Batch model 141 shares east front and waist at x about 4.45. Its current 377 front is about 0.58 m east along the facade and 0.71 m streetward in these axes. Retained both NYC footprint lines without shifting or clipping. Both custom silhouettes meet the shared lines within 0.01 m at supplied precision. Individual views show the generated neighbors, including a temporary gap at 141. Both areaway fences retain five of seventeen full-height uprights in overview, including the ends. Estimated floor levels, sash and arch profiles, ironwork, stoop, trim, colors, rear and light court openings, roof access and vents. Photographic facts only, no lettering or relief art reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008881, DOITT 809206, BBL 1005520033. Adjoining BIN 1008882 DOITT 726562 BBL 1005520034 and BIN 1008880 DOITT 110607 BBL 1005520032",
+      "use": "Plan, siting, roof elevation above grade, replacement anchor and shared wall checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520033 (BIN 1008881, DOITT 809206)",
+      "use": "Lot address, use, year and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent BIN 1008880, DOITT 110607, BBL 1005520032",
+      "use": "Comparison only of generated 141 wall offset in tile -2_-2 command 377.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/db0f4db95c6a53d49ce24d1c246c2236-full.webp",
+      "use": "StreetEasy / Zillow, 145 West Fourth Street unit 8 listing, 2026, capture year unknown. Separate numbered doors. 143 has dark double leaves, fanlight, short stoop, flanking segmental windows and fenced basement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240604/44-West-8th-Street.pdf#page=10",
+      "use": "NYC LPC, Inworkshop Architecture and Higgins Quasebarth & Partners presentation June 2024, center street photograph captioned 143 and 145, capture year unknown. Four upper bays on wider right section, round arch ornament on fourth floor, diagonal iron runs, pale relief panels and dark bracket cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308745–308747 rows 394171–394173. Pale broad front between slimmer pale 145 and shorter 141 roof, pinched courts, separated rear wings, shaded raised block near east rear shoulder and scattered small stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.prnewswire.com/news-releases/silverstone-property-group-sells-143-145-west-4th-street-for-192-million-232849641.html",
+      "use": "Silverstone 2013 sale identifies two contiguous buildings marketed together. Combined six-story description superseded here by visible five main levels and PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/145-west-4-street-new_york/8",
+      "use": "StreetEasy 2026 rental listing for the adjoining address, context for the photograph showing both doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/143-west-4-street-new_york/2fw?similarHDP2=1",
+      "use": "StreetEasy / Compass November 2026 rental for 143 West 4th Street #2FW confirms continuing residential use under the individual address."
+    }
+  ]
+}
