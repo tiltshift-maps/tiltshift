@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/33-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Decker Building (Union Building), 33 Union Square West, Manhattan. PLUTO 33 UNION SQUARE, block 844 lot 19, one 1893 D6 building with eleven floors. Model includes a decorative crown above those floors. Projected OTI outline is rectangular to millimetres, 9.150 m across by 40.606 m deep, axis -28.905743 degrees. Prefer it over nominal PLUTO 30 by 136 feet. Recentered tile 209 roof planes by about -0.56 m along and +0.74 m across to match the footprint. Deck 47.8 m, south service housing approximately 7.17 by 3.04 m up to 49.8 m. Adopted footprint roof figure 167.04 feet (50.914 m) as crown maximum at both scales. Two metre square mask contains only 209 at local (0.003,0.025), clear of 202 (-10.431,-6.807) and 210 (-2.230,9.501). Retains the bank and lower shop. Estimated storey spacing, balcony depths, pier and arch profiles, sloped shoulders, crown depth, brick side and rear window pattern, parapets and small rooftop boxes. Abstract relief and unsigned shopfront. No historic minaret or copied ornament.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016085, DOITT 387126, BBL 1008440019",
+      "use": "OTI plan, position, orientation, roof height and replacement anchor in tile 3/0_-1 command 209.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016085, DOITT 387126, BBL 1008440019",
+      "use": "DCP lot label, story and building counts, class, age and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016085, DOITT 387126, BBL 1008440019",
+      "use": "OTI CityGML roof levels and raised service block from tile 3/0_-1 command 209. Checked adjoining tile building commands 202 and 210 for clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bldg51.com/2026/07/20/decker-building-john-edelmann-blog/",
+      "use": "BLDG51 July 2026 exterior feature confirms continued presence, Union Building alias, street address and former Factory occupancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bldg51.com/wp-content/uploads/2026/07/20260718-IMG_6351-1024x617.jpg",
+      "use": "BLDG51 2026 close photograph shows deeply shadowed warm-toned carved relief at projecting bosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Decker_Building_street_facade.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Recessed entries either side of a display, two slim columns, broad framed second floor opening and bracketed band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/31-41_Union_Square_West.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Narrow pale facade beside taller bank, exposed brick return above lower red shop, central then paired then central balconies, eight arches, three paired upper bays and three crown oculi."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Decker_Building",
+      "use": "Historical context only, confirms removal of the former roof minaret."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308772–308775 rows 394150–394153. Long narrow shadowed strip immediately north of the bright bank roof, small scattered rectangular features and a light street end. Shadow prevents reliable equipment identification. Visual comparison only."
+    }
+  ]
+}
