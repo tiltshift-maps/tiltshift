@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/79-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "79 Greene Street, single four-storey loft with LOEWE storefront. Map projection of the six NYC vertices gives 7.904 by 25.335 m at 57.24 degrees, straight runs simplified within 2 mm. Prefer that outline to nominal PLUTO 25 by 92 feet. Full tile -2/-4 #257 roof runs from local y -13.27 through -1.38 to 12.08 with x center -0.71. Restore +0.71 across and +0.60 inward to footprint at both levels. Keep CityGML 18.6 m street and 12.6 m rear elevations including coping, split at -0.78, rather than flatten to 53.95 ft (16.44 m). Estimated fans and vent reach 18.68 m. Anchor (-0.008,-0.034) only within replacement. Pending 77 and 81 meet x +/-3.952 on their respective sides. Their anchors are -7.60 and +7.78. Inside-only cuts for generated #255 rounding up to 3 cm at left and #291 offset up to 0.725 m at right. Retain 81 street projection outside plan. No adjoining custom mesh in supplied evidence. Floor spacing, trim, stair details, colors, rear openings and roof fixtures estimated. Rear roof heavily shaded. City of New York open data credited below.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007290, DOITT 293225, BBL 1004860020. Shared lines with 77 (BIN 1007291, DOITT 470494, BBL 1004860021) and 81 (BIN 1007289, DOITT 777866, BBL 1004860019)",
+      "use": "Photogrammetric plan, center, orientation, side limits, roof height cross-check and survey mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860020, BIN 1007290, DOITT 293225",
+      "use": "Block 486 lot 20, address, O5 class and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 293225, BIN 1007290, BBL 1004860020 and adjacent DOITT 777866, BIN 1007289, BBL 1004860019",
+      "use": "Matched roof planes, height change and generated neighbor intrusion in full-detail tile -2/-4 commands 257 and 291.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.loewe.com/int/en/storeDetails?StoreCity=new-york&StoreID=US1001018&StoreName=loewe-greene-st&isselectedstores=store-list-onrunning-d9",
+      "use": "LOEWE Greene St, official store listing reviewed 2026. Active retail address 79 Greene St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/September%202015/75%20Greene%20St%20LPC.pdf#page=10",
+      "use": "O’Neil Langan Architects via Manhattan CB2, 2015, bottom left photo. Panelled base, central double doors, raised threshold, reddish escape extending across two bays beside pale 77."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20230328/60-Greene-Street.pdf#page=10",
+      "use": "NYC LPC presentation 2023 photograph 7, capture date unknown. Number 79, black pilasters, high transoms, paired display windows, red stair descending right and greenish sash trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20220628/468-Broome-Street.pdf#page=7",
+      "use": "Anastasio Architects via NYC LPC 2022 presentation, photograph 6, capture year unknown. Red brick, three vertical window axes, projecting window hoods, strong dark bracketed cornice, stacked red landings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/2-6-Greene-Street.pdf#page=12",
+      "use": "NYC Municipal Archives 1940 tax photograph via LPC, left, block 486 lot 20. Lower building between taller facades and diagonal exterior stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308743–308746 rows 394201–394203. Narrow shaded slot between bright 77 roof and dark 81 with a prominent pale street box. Lighter front deck with small objects near transition and dark rear toward block interior. No distinct tower visible."
+    }
+  ]
+}
