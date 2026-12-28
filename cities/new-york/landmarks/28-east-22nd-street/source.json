@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/28-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1903 loft co-op at 28 East 22nd Street. DCP lists nine floors and a 25 by 98 ft building. Used OTI plan instead for geometry, 7.58 by 26.56 m at -29.43 degrees, centered on opposite footprint corners. The PLUTO depth appears closer to lot depth. NYC roof 118.78 ft (36.20 m) taken at parapet, with tile 44 deck 35.7 m and L-shaped service roof 39 m. Tile corners compared in local axes show about +0.55 x and -0.74 y registration error. Corrected both to footprint and inset core edge for coping. Replacement encloses anchor (0.016,0) only. East survey anchor (7.599,1.695) also stays outside. West wall meets batch custom 26 (projected intersection 0.011 square metres at centimetre precision) on shared footprint from rear to street. Clip just the generated 43 intrusion inside our westernmost 0.60 m to y 12.52, leaving its anchor (-8.51,-1.29) intact. East wall follows custom 30 from (3.784,-9.232) to (3.818,12.648), deviation up to 3 cm, returning to actual front and rear. No mask there. Tank and stand estimated to 41.99 m, equipment, hatch, rear transverse curb, finish, window and floor spacing, cornice relief, storefront and lighting approximate. Rear openings inferred and exposed side treated as plain masonry. Street photo dates unknown, shop treatment may have changed.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/28-east-22nd-street/6532",
+      "terms": "reference-only",
+      "use": "CityRealty profile updated 2026 confirms address, 1903 nine-story mixed use co-op, 1983 conversion and roof access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/28-east-22-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy completed D0 building at 28 East 22nd Street with nine stories and nine apartments."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pincusco.com/property/27-east-22-street/",
+      "terms": "reference-only",
+      "use": "PincusCo 2026 records associate L’Elysee Condominium with 27 across the street, a separate parcel."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7d/7dc4595a4eeda530b78d7fe1b95a8184f21f0300/28-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 28 East 22nd Street photo, year unknown. Oblique view of the narrow three-bay facade between low buff brick 30 and four-bay 26. Dark metal spandrels, pale scored piers, projecting upper balcony and cornice, green shop awning."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5a/5a7632d8e4bf050695faac6dbbf1cb456abc6464/30-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 30 East 22nd Street photo, year unknown. Street view centered on 30 shows east portion of 28 at right. Timber double doors, tall transom, pendant stone ornament, metal trim, sash rails and small dentils."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI Orthos 2024 level 20 rows 394139–394141 columns 308780–308782. Target in tile 394140/308781. Tan roof between wider white 26 and lower pale 30. Long stepped east housing, round tank toward east rear, transverse rear division, darker fittings west of tank. Visual observations only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016258, DOITT 345056, BBL 1008500058 (object 865757). West BIN 1016259 DOITT 374818 BBL 1008500059 and east BIN 1016257 DOITT 589077 BBL 1008500057",
+      "use": "NYC OTI plan, orientation, shared walls, 118.78 ft roof and 1903 date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500058 (BIN 1016258, DOITT 345056)",
+      "use": "NYC DCP address, nine floors, D0 loft conversion, year, lot and building dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 345056, BIN 1016258, BBL 1008500058. West check DOITT 374818, BIN 1016259, BBL 1008500059",
+      "use": "NYC OTI CityGML roof and stepped bulkhead via new-york/3/0_0 commands 44 and 43 for registration and west intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
