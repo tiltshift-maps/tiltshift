@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/186-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Western Union Building at the southwest corner, also 2–10 West 23rd. NYC records give 1884 and the BID dates the building to 1883. Seven floors including attic. The projected footprint is 30.56 by 8.69 m, rotated -29.01 degrees. Street walls follow that outline. CityGML command 177 is shifted locally about +0.55 x and -0.74 y. Meet the 12 West 23rd custom surface at x -15.275 and cut only the in-parcel western strip x -15.27 to -14.73 of generated command 171. Extend the concealed south edge to the shared survey seam y -5.08 to -5.11 with command 175, keeping the street corner at x 15.28. Replace only the central anchor (-0.01,-0.01), neighbors at (-20.45,-8.12) and (-0.03,-9.88). NYC height 101.96 ft (31.08 m), survey roof faces 29.8, 31.4, 31.6 and 34 m. Interpret 29.8 as pitched zone average, with estimated 27 m eave, 31.6 ridge, pale rear deck near nominal height and west plant and octagonal stack reaching 34 m. Floor spacing, openings, storefront divisions, fire escape, relief, roof junctions, blind party walls, equipment, colors and night occupancy are estimates. Original geometry. Photography for qualitative checks only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015566, DOITT 407381, BBL 1008247501",
+      "use": "Photogrammetric footprint, street alignment, altitude check and age",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015566, DOITT 407381, BBL 1008247501",
+      "use": "Lot identity, seven stories, age and mixed use",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015566, DOITT 407381, BBL 1008247501",
+      "use": "CityGML roof planes and shared wall comparison with DOITT 542401 and 758585 in compiled tile 3/0_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/history/western-union-building/",
+      "use": "Flatiron NoMad Partnership, 2007 history. Western Union identity, southwest corner, six dormers and octagonal chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/wp-content/uploads/2022/05/western_union_900x480.detail.jpg",
+      "use": "Flatiron NoMad Partnership, 2007 article, 2022 upload path, exposure year unknown. Six broad arches below paired windows on 23rd, relief panels, narrow single-window service stack and tall brick flue at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/186-fifth-avenue/39081",
+      "use": "CityRealty 2026 listing. Condominium identity and 2-10 West 23rd Street alias. Corner orientation checked independently against NYC and BID."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5f/5ff7600bd04965f69ea08e59c34afbcfd5db4b32/186-fifth-avenue.jpg",
+      "use": "CityRealty, 2026 listing, photograph year unknown. Gabled Fifth Avenue end with iron stair and extended attic landing, gray roof, reddish pediments, dark sash, light masonry trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-16926.html",
+      "use": "Bank of America Flatiron branch directory checked 2026, operating address 186 5th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://listings-manager-images.s3.amazonaws.com/locators.bankofamerica.com/locations/16926_Flatiron_Entrance_250719.jpg",
+      "use": "Bank of America exterior photograph dated 19 July 2025. Continuous dark fascia and divided transoms, recessed plinth, avenue glass doors, separate pale portal on 23rd, broad arch above avenue storefront and iron escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308775–308777 rows 394132–394135. North-up view shows six projecting roofs on 23rd, light rear strip with dark fixtures, equipment cluster at west, distinct broad flat roof south and narrow lower neighbor west."
+    }
+  ]
+}
