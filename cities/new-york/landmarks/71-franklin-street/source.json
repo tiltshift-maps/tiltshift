@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/71-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "71–73 Franklin Street, south side of Franklin, one five-storey Tribeca East loft (1861 in both city datasets). The 71 lot label and shed number agree with the listing and the leasing banner gives both addresses. Existing shell only, omitting temporary scaffolding and proposed conversion. Local projection of the photogrammetric vertices gives 337.7 m², 15.55 m frontage at 149.129° CCW, 23.50 m east wall and 21.11 m west run before the rear jog. Used projected ring instead of inconsistent shape_area or nominal lot dimensions. Main deck 23.68 m just under BUILDING 77.89 ft (23.74 m), coping 24.2 m and lower return 6.3 m per tile 3/-2_-5 #39. Its east front corner is about 0.57 m eastward along the facade and 0.73 m rearward in local axes from BUILDING. Registered the two planes to the footprint, fitting the interior step approximately. East meets planned 67 Franklin from A to local (-7.238,0.500), west meets #38 (12.7 m high) to C. Generated #1 falls short on east, #38 agrees within tile rounding. No clipping. The rear clears 91 Leonard. A 3 m square replaces only the central anchor. Estimated storey breaks, stone profiles, ironwork, door placement behind the shed, rear openings, colors, shallow roof slopes, skylights, vents and front stair housing (26.22 m estimated maximum both levels). Night occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001904, DOITT 582465, BBL 1001740028; shared edges with BIN 1001905 DOITT 78020 and BIN 1001903 DOITT 3986",
+      "use": "Photogrammetric outline, origin, angle, roof and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740028, BIN 1001904, DOITT 582465",
+      "use": "Lot identity, five floors, one structure and 1861 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 582465, BIN 1001904, BBL 1001740028; adjoining DOITT 78020",
+      "use": "Roof heights and low rear return, relative alignment and check of east party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/fd0808d0c9d5d66acd5b12a419255af3-full.webp",
+      "use": "Avison Young listing via StreetEasy, active into 2026, exposure date unknown. Straight-on photo shows 71–73 leasing banner, six axes with broader second and fifth openings, heavy keys at the round arches, segmental caps above, dark bracketed cornice and two landings linked by diagonal flights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2023/03/71-Franklin.jpg",
+      "use": "Tribeca Citizen, 6 March 2023. Oblique street photograph shows 71 on the shed, warm light stone, rusticated second floor, slender light metal railings, deep hood projections and lower western neighbor. Storefront largely hidden."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/71-franklin-street-new_york/1",
+      "use": "Avison Young via StreetEasy, listing withdrawn May 2026. Links 71 to 71–73 on the south side between Broadway and Church, five existing floors and a prospective conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20220125/71-Franklin-Street.pdf#page=2",
+      "use": "NYC LPC presentation, January 2022. Existing conditions notes distinguish stone, cast iron storefront, pitched roof, stair housing and skylights from proposed rooftop work. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308733–308735 rows 394224–394226. North-up view: paired gray roof strips between narrow roofs west and large pale eastern neighbor, dark roof lights, raised group near Franklin, irregular rear in shadow. Qualitative only."
+    }
+  ]
+}
