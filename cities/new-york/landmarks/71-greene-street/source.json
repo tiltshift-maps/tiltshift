@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/71-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "71–73 Greene Street, PLUTO 71 Greene, one 1877 D7 loft building on lot 23. NYC footprint in city metres is 11.376 by 25.34 at 57.2444 degrees, collinear points collapsed. Used the polygon over nominal PLUTO depths. Roof 78.97 ft (24.07 m), five floors. Both meshes keep the shared lines with planned 69 and 75. Tile 3/-2_-4 command 249 anchor (-0.04,0.01) alone replaced. In facade coordinates 247 at x=-11.40 ends near -6.4 (temporary gap to -5.688), 252 at x=9.55 starts near 4.98 instead of 5.688, both fronts about 0.6 m forward. Clip generated 75 intrusion within north edge only, retaining projecting street end. No adjacent custom mesh in supplied evidence. Interior connection to 69 excluded. Floor divisions, rounded ironwork, shop ramp, escape, rear brick and sash arrangement, parapets, white membrane, front right and rear left roof enclosures, condensers and small rooflight are interpretive. Bulkhead maximum 27.06 m estimated in both levels. No image measurements or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007293, DOITT 807795, BBL 1004860023; adjoining BIN 1007294 DOITT 275603 BBL 1004860025 and BIN 1007292 DOITT 675077 BBL 1004860022",
+      "use": "Constructed outline, center, party lines and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860023, BIN 1007293, DOITT 807795",
+      "use": "Lot address, single building, class, age and five stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent BIN 1007292 DOITT 675077 BBL 1004860022 and BIN 1007294 DOITT 275603 BBL 1004860025",
+      "use": "Check adjoining generated shells for offset and limit north intrusion cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/07/amiri-soho-01.jpg",
+      "use": "Oui Speak Fashion, July 2026 opening photograph. Five round-shouldered openings, crossed sash bars, black stair and right ladder still present, twin displays and central double doors between dissimilar service entrances, ramp to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/45/457c1e55be23ac31ca50e8bbf581c9abae225f33/71-greene-street.jpg",
+      "use": "CityRealty, capture year unknown, older oblique street photograph. Pale paired loft elevations with rusticated edge piers, projecting black landings, diagonal stairs and plain high roof band on the ONS frontage immediately left of Versus."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://amiri.com/pages/retail-locations",
+      "use": "AMIRI SoHo store directory checked 2026, current frontage 71–73 Greene."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/09/acadia-buys-soho-69-71-greene-street/",
+      "use": "September 2026 sale confirms separate five-story properties with an internal connection at 69 and 71–73."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://therealdeal.com/new-york/2015/04/12/the-ubiquitous-nyc-fire-escape-is-vanishing/",
+      "use": "2015 removal proposal superseded as visual evidence by 2026 opening photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394202–394204 columns 308743–308745. White long roof between similar pale 69 and terraced 75, pale box toward street on Spring side, smaller rear projection and row of units along Broome side. Exact equipment ownership near party line uncertain."
+    }
+  ]
+}
