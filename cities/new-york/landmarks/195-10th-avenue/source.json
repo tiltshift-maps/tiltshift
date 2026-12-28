@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/195-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "195 Tenth Avenue, five-story 1905 C7 walk-up with eight apartments above Pepe Giallo, formerly Printed Matter. PLUTO nominal 25 by 86 ft. Used the photogrammetric ring instead (25.85 m deep by 7.90 m wide, about 204 square metres after dropping collinear points, long axis -29.12 degrees) and 54.88 ft roof (16.73 m). Ignored inconsistent shape_area field. Tile 3/-3_1 command 101 has its anchor within 3 cm of center. Only that anchor is replaced. In local metres the generated school (command 100) has its north roof edge at Y -4.69 to -4.66 and avenue end X +13.49, offset from the footprint junction near -3.95 and +12.92. The batch custom 191 Guardian Angel School instead ends near -3.95 to -3.97. Both levels use Y -3.94, eliminating the draft's 19.09 m² overlap. Recentered bays and cornice, narrowed and refitted the shop and awnings, inset parapets, seams and south vent. Avenue face remains X +12.924. North edge meets Park House footprint around +3.96 to +4.04, returning to +3.948 beside the rear notch of command 110. No cuts. Standalone views show the offset survey school until batch integration. Estimated story spacing, three-bay sash and AC details, escape stairs, cornice relief, storefront proportions and rear windows. Flat pale roof with estimated center bulkhead (18.37 m maximum), hatch, ducts and stacks. Small irregular roof shadows simplified, no surveyed side recess. All photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012313, DOITT 777543, BBL 1006930036. Adjoining BIN 1012312 DOITT 440898 BBL 1006930034, BIN 1078398 DOITT 1296653 BBL 1006937505 and BIN 1078399 DOITT 715085 BBL 1006937504",
+      "use": "Photogrammetric plan, location, roof height, avenue and shared wall alignment, replacement anchor and neighbor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006930036, BIN 1012313, DOITT 777543",
+      "use": "Address, five floors, age, apartment and retail mix, nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 440898, BIN 1012312, BBL 1006930034, tile 3/-3_1 command 100",
+      "use": "Checked generated school offset against footprint and batch custom wall. Excluded shifted school roof edge from placement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pepegiallo.com/",
+      "use": "Pepe Giallo current restaurant address at 195 10th Ave, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/195-10-avenue-new_york",
+      "use": "StreetEasy listing confirms residential identity, age and five floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2022/01/park-house-completes-construction-at-500-west-22nd-street-in-chelsea-manhattan.html",
+      "use": "New York YIMBY identifies adjacent corner Park House as 197 Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/01/image00015-777x491.jpeg",
+      "use": "Michael Young / New York YIMBY, published January 2022. Narrow red building left of Park House, three pale-trimmed sashes across four upper floors, dark zigzag escape and deep bracketed cornice above a separate right entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2025/06/P1260552-507x380.jpg",
+      "use": "Forgotten New York, 10th Avenue Chelsea, June 2025. Pepe Giallo central transom and door, wood frames, twin ochre striped awnings, flower boxes and hanging greenery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Printed_Matter_2009.jpg/960px-Printed_Matter_2009.jpg",
+      "use": "Wikimedia Commons, Printed Matter 2009. Prior bookstore and separate right-hand doorway both numbered 195, iron ladder above. Superseded shop finishes excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto L20 rows 394112–394114 columns 308731–308733. Long light roof immediately south of terraced corner building, weathered ends, central raised cluster, small repeated equipment toward the north edge and open rear toward High Line."
+    }
+  ]
+}
