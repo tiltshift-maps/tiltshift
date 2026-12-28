@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/372-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Gage & Tollner, 372–374 Fulton Street. Single 1875 four-story landmark per PLUTO. Photogrammetric outline simplified at collinear points to 10.64 × 40.22 m, rotated -26.79 degrees. PLUTO 26.3 ft frontage and 55 ft depth do not describe the survey envelope. Use the matching footprint and CityGML width, not lot dimensions. Roof field 56.87 ft (17.33 m), tile decks 17.4, 10.7 and 7.7 m. Translated tile corners about 0.15 m west and 0.93 m north to register both levels with the footprint, keeping the upper rear jog. East wall follows planned 376 shared line. Current generated 252 sits roughly 0.55 m beyond that line, so a temporary gap remains until replacement. West adjoining demolition site has no touching custom or survey mesh. Only anchor 253 near local (0,0) masked, next anchor (7.52,-3.8) outside. Entrance, mouldings, colors, floor spacing, rear openings, roof units and possible skylights estimated. Temporary shoring, signage and interiors omitted. Original geometry, no imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+      "use": "Photogrammetric footprint, shared line with 376 Fulton (BIN 3000427, DOITT 474583), position and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+      "use": "Roof steps and mask anchor check in 3/0_-11 command 253, compared with 252 (DOITT 474583, BIN 3000427)",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+      "use": "Check landmark, floors, year, address and frontage discrepancy",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://order-site-images-dev.imgix.net/04bbdf8b-0f7b-44dc-84e9-bb372ac0e41c/GT_EDIT_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=70&rect=0%2C0%2C6240%2C4160&w=1320",
+      "use": "Order Design, restored storefront photo, 2021 reopening era (capture year unconfirmed). White paired 374 doors left, white column beside glazed bay and dark wood 372 entrance with brass rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://eatthisny.com/wp-content/uploads/2022/07/IMG_4746.jpg",
+      "use": "Eat This NY, July 2022 publication. Close view of 372, pale half curtain, suspended bowl light and horizontal slats over door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://order-site-images-dev.imgix.net/04bbdf8b-0f7b-44dc-84e9-bb372ac0e41c/EXTERIOR_BHS.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=70&rect=0%2C0%2C3000%2C2127&w=2200",
+      "use": "Brooklyn Historical Society via Order, archival photograph, year unknown. Three sash bays above a bracketed continuous frieze projecting over paired round columns, off-center entrance and two shop windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0836.pdf",
+      "use": "NYC LPC LP-0836 (1974), block and lot, 372–374 Fulton, four floors, brownstone trim, corbel sills, modillions and neo-Grec painted storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gageandtollner.com/",
+      "use": "Operator site checked December 2026. Gage & Tollner at 372 Fulton, Sunken Harbor Club upstairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2026/12/excavation-underway-for-443-unit-skyscraper-at-356-fulton-street-in-downtown-brooklyn.html",
+      "use": "NY YIMBY, December 2026, confirms survival and temporary bracing during neighboring excavation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308781–308784 rows 394325–394328. Pale front deck beside darker narrow 376, fixtures along west edge, shadowed stepped back with small rectangular roof features and bright rear plant. Qualitative only."
+    }
+  ]
+}
