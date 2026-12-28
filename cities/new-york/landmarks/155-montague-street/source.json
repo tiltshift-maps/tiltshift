@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/155-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "155 Montague Street, Brooklyn Heights. One mixed-use building, no separate street alias found. PLUTO lists four floors, three homes and two commercial units. The facade reads as a low shop below a raised salon level and three apartment tiers including the mansard. City plan projected onto the map gives 7.62 by 27.20 m (collinear vertices simplified, corners rounded within 5 mm), long axis 19.61 degrees east of north. Used polygon over PLUTO's 55 ft building depth and inconsistent area field. CityGML main roof 16.6 m for about 15.38 m depth, then 4.7 m over rear 11.82 m. Coping reaches footprint roof height 55.58 ft / 16.94 m at both details. Tile command 392 anchor local (0.01,-0.02) alone replaced. Shifted roof plan about -0.43 across and +0.83 m back onto footprint, preserving street line. Planned 151 Montague shares x=-3.81. Generated 393 at (-9.57,-0.72) reaches x=-3.36 to -3.40, so cut only its intrusion inside our footprint to y=12.90, retaining west mass and projecting frontage. East 415 at (7.59,-1.76) starts at x=3.81 to 3.83, no cut. No nearby custom mesh in supplied projections. Estimated floor divisions, details, stoop, roof pitch, fixtures and rear openings. Lower storefront simplified across tenancy changes. No signage reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3001983, DOITT 363612, BBL 3002430010, objectid 1028010. Shared edges checked against BIN 3001984 DOITT 129446 and BIN 3329457 DOITT 431622.",
+      "use": "Position, polygon, bearing, height and party wall alignment. New York tile 3/-1_-10 commands 392, 393 and 415 for anchor separation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3001983, DOITT 363612, BBL 3002430010. West interface with DOITT 129446 BIN 3001984.",
+      "use": "Matched roof heights, step and depth from command 392, west intrusion extent from 393.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3001983, DOITT 363612, BBL 3002430010, Brooklyn block 243 lot 10",
+      "use": "Lot address, frontage, use, floor count and district cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sl-pg.com/portfolio-item/155-montague-street",
+      "use": "SL Property Group portfolio confirms address and identifies full front photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65e0eb485364118ac0628a5f/684c64b07b45794cd7527715_65f9982e4f551949d157dd10_155_Montague_St-1.jpg",
+      "use": "SL Property Group, 2025 asset, capture year unknown. Pink brownstone between low pale storefront and Gothic neighbor. Three cream hooded dormers on red tiled mansard above two ranks of three sash windows, right arched entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/661edf43eaada8d820ea5125_fabio.jpg",
+      "use": "Montague Street BID, 2024 file, capture year unknown. Salon close-up shows radial fanlight, dark gridded sidelights, coursed brownstone and light projecting sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/sminor/4424645813",
+      "use": "lumierefl on Flickr, October 15 2009, https://live.staticflickr.com/2724/4424645813_26b5406857_b.jpg . Former James Weir Floral shop below raised Fabio Scalia glazing, stair on right with black iron rails and broad landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thejacksongrp.com/images/property/aerial/1044.jpg",
+      "use": "The Jackson Group, 2021 file, capture year unknown. Street photo of 151 shows the west edge of 155, stone courses, projecting window air conditioner and iron guard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses",
+      "use": "Montague Street BID directory, reviewed 2026. Fabio Scalia Salon listed at 155 Montague Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wundabar.com/brooklyn-heights",
+      "use": "WundaBar Brooklyn Heights studio lists the same street address in 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/155-montague-street-brooklyn",
+      "use": "Mixed-use identity, 2026 rental history and unit count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394312\u2013394315 columns 308766\u2013308768. Narrow light roof between broader stepped west property and long east roof beside church. Contrasting front apron, scattered small dark rectangles and vents, recessed rear roof in shadow. Rear machinery conjectural. Visual checks only."
+    }
+  ]
+}
