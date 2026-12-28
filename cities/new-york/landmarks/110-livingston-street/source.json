@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/110-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1926 former Brooklyn Elks clubhouse and Board of Education headquarters, now condominiums with a theater. PLUTO gives one building, 2005 alteration and 17 floors. I interpret the elevations as five base levels, seven regular brick rows and an attic plus four setback tiers. Counts are approximate given tall rooms and conflicting conventions. NYC polygon in local metres with redundant straight vertices omitted, about 2564 square metres, 52.9 m along Livingston, 59.6 m on Boerum and 50.4 m on Schermerhorn. Command 275 anchored within 2 cm of origin, replaced with a 3 m square. CityGML corners differ from footprint by about +0.14 east and -0.90 north, so internal steps shifted west and north to fit the footprint. Northwest cut inside our wall removes the roughly 0.4 m overlap of generated 278 only. 147 grazes the other tip by less than 2 cm within tile precision. No adjoining custom or planned walls. Survey planes at 8.3 and 12.5 m over hall, 29.4 and 36.4 south steps, 50.5 cornice, 57.3 rear, 64.9 setback and 68.1–72.6 roof structures. Footprint roof attribute 231.93 ft (70.69 m) is a cross-check. Minor roof jogs and intermediate service levels consolidated. Colors, bays, arch depths, oriels, rear openings, terrace dividers, planters and plant estimated. Maximum 73.87 m including estimated fan relief merged into housings at distance. The street wings wrap two lower hall prisms, with the C–D edge inside the combined footprint. The center service enclosure follows the survey quadrilateral. The compact row runs southwest on the 68.1 m roof, and three larger housings sit inside the 72.6 m equipment court. Equipment layouts and sizes are illustrative. South terrace return rounded outward 2 cm to support the loft.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+      "use": "NYC plan corners, origin, roof height check and constructed status",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+      "use": "Roof planes and heights from full detail 0_-11 command 275, registration and neighbor wall comparison with 278 and 147",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+      "use": "Condominium lot, address, year, alteration and 17-floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/110-livingston-street/46792",
+      "terms": "reference-only",
+      "use": "CityRealty, 2026 transactions confirm current condominium identity, former Elks and education uses, alternate addresses 22–38 Boerum Place and 81–95 Schermerhorn Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://issueprojectroom.org/issues-theater-22-boerum-place",
+      "terms": "reference-only",
+      "use": "ISSUE Project Room confirms theater at 22 Boerum Place in this building and limestone and terra cotta detailing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7e/7eac59f4cc5415140dc224f9cb7401af8f477b94/110-livingston-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photo 00, year unknown. Corner view shows round heads over rectangular openings on both streets, tall paired windows, a regular brick shaft and projecting glazed bays above the cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/WSTM_Zefferus_0055.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, WSTM Zefferus 0055, 2008. Livingston entrance with giant central arch, garage opening at end, two round columns, balusters, brown brick, short attic lights and bracketed eaves."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394327–394330 columns 308774–308778. Open west notch, shaded hall, light L-shaped roof on east and south, darker equipment court toward northeast and smaller west roofs. Visual review only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://twotreesny.com/apartments/110-livingston",
+      "terms": "reference-only",
+      "use": "Two Trees confirms the current residential property at 110 Livingston Street and courtyard."
+    }
+  ]
+}
