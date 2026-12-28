@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/510-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Existing six-story warehouse, before proposed office conversion. NYC footprint in local map metres rotated -28.68 degrees with 22.59 m street frontage (PLUTO nominal 75 ft), 27.04–27.31 m deep plus a 2.94 m wide rear projection to 29.86 m, about 620 m². Used projected vertices over inconsistent shape_area. Roof 73.34 ft = 22.35 m above grade. Estimated 4.42 m base, 3.39 m repeat, parapets, stair and lift housings to 25.76 m, equipment, trim, colors, shutter and window proportions. Rear openings and simplified service escape conjectural, lower side infill inferred. No signage, artwork or scaffolding. Command 46 anchor within 4 cm of center, 3 m replacement square. No pending lots or custom intersection, High Line clears by about 0.70 m. West footprint shares front-side vertex then diverges by about 0.15 m. Command 101 CityGML intrudes 0.41–0.53 m along local y -7.99 to 10.95 vs footprint y -7.22 to 11.74. Clip only within west strip of assigned plan and seal open section with two unadorned vertical faces to 33.9 and 28.8 m (explains mesh maximum at both levels), keeping street line and neighboring steps.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012395, DOITT 832358, BBL 1006980044 and west boundary check BIN 1088519, DOITT 1244459, BBL 1006980047",
+      "use": "Photogrammetric plan, position, height, orientation and west lot interface.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980044, BIN 1012395, DOITT 832358",
+      "use": "Lot address, E1 warehouse, one building, six floors, 1910 and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1088519, DOITT 1244459, BBL 1006980047, tile 3/-2_2 command 101",
+      "use": "Extent and levels of west survey intrusion for local clipping only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=121",
+      "use": "NYC LPC West Chelsea designation report (2008), pp. 57–58 and Christopher D. Brazee photo fig. 19, capture year unknown. Block 698 lot 44, Pearse 1909–10, 510–514, former West Virginia Pulp & Paper occupancy. From west, blind flank, high corner stair, four paired-window bays and red dock level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.harlemrivercrossways.com/blog/wp-content/uploads/2022/03/WSRR-132.jpeg",
+      "use": "Harlem River Crossways, 2021 street photograph. 510 entrance steps and dark rounded canopy, red base, 514 end, steel shutter boxes, brown piers, pale continuous lintels, dark sash rails, slit corner parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.harlemrivercrossways.com/blog/wp-content/uploads/2022/03/WSRR-131.jpeg",
+      "use": "Harlem River Crossways, 2021 street photograph from east. Side by elevated park with shallow arched infilled openings, one glazed stack and raised brick head above it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.connectcre.com/stories/chelsea-warehouse-to-be-redeveloped-into-office-building/",
+      "use": "Connect CRE, 2026. Existing Cahn textile warehouse at 510–514, announced office and penthouse plans excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hoodline.com/2026/09/west-chelsea-warehouse-renovation-proceeds-while-rooftop-plan-awaits-approval/",
+      "use": "Hoodline September 2026, interior renovation reported with exterior changes pending."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394098–394101 columns 308736–308739. Qualitative only. White roof immediately west of High Line opposite skylight grid, dark front west and east side housings, small clusters near street, rear jog and taller west neighbor."
+    }
+  ]
+}
