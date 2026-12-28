@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/186-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "186 Montague Street (184–186), the surviving Lawyers Mortgage Company section, now bank and offices. PLUTO confirms one four-story building in the Borough Hall Skyscraper Historic District. Seven footprint vertices in map metres, about 16.02 by 24.06 m at -20.2 degrees. Prefer matched CityGML roof surfaces 18.8 and 21.5 m over the conflicting 44.39 ft (13.53 m) footprint attribute given the two tall architectural orders. Translate GML about -0.42 across and +0.81 m toward Montague in local axes, including the 5.60 by 4.33 m rear bulkhead. Small replacement around command 12 anchor (0.02,0.01), clear of 13 and 20 at x -22.97 and +15.41. West cut inside our footprint removes only the intrusion of generated 180 (x -7.66 to -7.57). Keep x -8.01 at the pending 180 junction near y 9.68, retaining the projecting street end. Planned west line diverges by up to 0.10 m at rear. East generated party wall is about 0.42 m beyond footprint, retain survey edge pending realignment. No side glazing. Floor divisions, limestone profiles, canopy depths, colors, rear fenestration, parapet and mechanical units are estimates. Omit lettering and sidewalk details.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002106, DOITT 657787, BBL 3002500034, object 485721. West wall comparison BIN 3002105, DOITT 951993",
+      "use": "Photogrammetric footprint, position, shared line, orientation and height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 657787, BIN 3002106, BBL 3002500034. Tile 3/0_-10 commands 12, 13 (DOITT 951993, BIN 3002105), 20 (DOITT 329858, BIN 3329459)",
+      "use": "Roof planes and bulkhead, registration comparison and adjoining generated walls and anchors.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002500034, Brooklyn block 250 lot 34, BIN 3002106, DOITT 657787",
+      "use": "Lot identity, age, district, building and floor counts.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=47",
+      "use": "NYC Landmarks Preservation Commission, 2011 designation report p.41, photograph date uncertain. Identifies block and lot, alias and 1941–42 upper addition. Three blue awnings, left office entrance and central bank door, fluted limestone orders and deep cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/6537eec69927dd2d6849d8bd/t/669a8d033bc8cd5da22732b2/1721404675120/186%2BMontague%2BFlyer%2B2024%2B4th%2Bfloor%2B%2B%281%29.pdf#page=1",
+      "use": "JJ Operating 2024 leasing flyer, street photo capture date unknown. Dark curved awnings, blue central canopy, pale left portal, paired upper windows and dark paneled spandrels. Later visual treatment used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flushingbank.com/about-us/branch-locations/brooklyn-montague-branch/",
+      "use": "Flushing Bank branch directory checked 2026, confirms active branch at 186 Montague Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394316–394318 columns 308770–308772. Shadowed flat roof between tall neighbors, west building steps back at street, equipment toward rear. Shadow limits identification of individual units."
+    }
+  ]
+}
