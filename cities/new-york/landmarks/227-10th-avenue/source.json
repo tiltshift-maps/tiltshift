@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/227-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "227 Tenth Avenue, West Chelsea, between West 23rd and 24th. Four floors (restaurant, commercial and residential), 1920 per municipal records, historical date uncertain. NYC footprint projected in pack metres is 7.60 across by 15.984 deep, 121.5 square metres, local east rotated -28.906 degrees. Retained south break 3.53 m from rear. PLUTO depth is for the lot. Footprint roof 52 ft (15.85 m), using detailed CityGML planes 16.5 and 18.7 m for the profile. In this frame tile 3/-2_2 #0 outer bounds are about -7.47 to 8.54 and -4.54 to 3.06. Registered that roof back to the footprint (-0.54,+0.74 m), including the roughly 11.24 by 2 m north enclosure. Both lower neighbors use single footprint planes in the pack. North #1 begins at +3.8 and south 3/-2_1 #310 ends at -3.79 for the front 12.45 m. No adjoining custom mesh in the supplied projection, 229 pending. Only the central anchor (~0,0.03) is masked, not (-7.25,7.59) or (1.77,-6.78). No cuts. Original estimated floor spacing, facade relief and colors, stair and escape projections, plain exposed party walls, inferred rear openings, parapets, mechanical boxes and vents. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012355, DOITT 742045, BBL 1006957501 (base BBL 1006950036), object 51959. Adjoining BIN 1012354 DOITT 146991 BBL 1006950035 and BIN 1012356 DOITT 604191 BBL 1006950037",
+      "use": "Plan, frontage, placement, 52 ft height, vintage and comparison with adjoining survey outlines and anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006957501, BIN 1012355, DOITT 742045",
+      "use": "Lot identity, class RM, four floors, two residential units and recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 742045, BIN 1012355, BBL 1006957501, tile 3/-2_2 command 0",
+      "use": "Registered roof levels and raised strip plan relative to main roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.themermaidnyc.com/location/the-mermaid-inn-chelsea/",
+      "terms": "reference-only",
+      "use": "The Mermaid Inn Chelsea location listing checked in 2026 confirms current restaurant at 227 10th Ave."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.invictusnyc.com/images/8/a/f/b/0/8afb074f2eb5aae5da97a63f5e4ad827fb1e1f4a-227-10th-ave-new-york-ny-primary-photo-1-largehighdefinition.jpg",
+      "terms": "reference-only",
+      "use": "Invictus Property Advisors, 227 10th Avenue, undated Red Cat period. Four pale masonry bays across three upper floors, brown lintels and inset panels, projecting bracketed cornice, central straight ladder with three landings and blank upper north flank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2025/06/P1260543.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten New York, 10th Avenue Chelsea, published June 2025. Dark shopfront with transoms, steps at left, separate wood door marked 227 at right, gold accents on fluted uprights and black ironwork."
+    },
+    {
+      "kind": "reference",
+      "url": "https://gaviosrealty.com/wp-content/uploads/2019/05/05-27-19-227-Tenth-Avenue-Flyer.pdf#page=1",
+      "terms": "reference-only",
+      "use": "Gavios Realty Group 2019 flyer. Earlier Red Cat storefront, broad glazing and right-hand entry retained across tenant change."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394107–394109 columns 308734–308736. North up, short gray roof between longer dark north roof and pale south neighbor, white longitudinal rise on north edge, rectangular equipment toward avenue and small rear clusters. No tracing or image measurements."
+    }
+  ]
+}
