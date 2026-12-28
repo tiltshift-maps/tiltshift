@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/520-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Marais, 520 West 23rd Street. NYC footprint in pack metres rounds to 37.32 by 20.645 m, bearing -28.962 degrees CCW from east. Collinear vertices simplified within 2 mm. PLUTO building dimensions appear anomalous and were ignored. CityGML outline aligned about 0.56 m west and 0.73 m north to match the photogrammetric corners. Retained 4 m podium, 10.6 and 29.2 m rear steps, 2.78 m street setback at 29.2 m, 44 m deck and 44.33 m footprint roof at coping. Split the 50 m core into lower support and stair head with estimated tank peak 52.08 m. Estimated floor spacing, bays, balcony stacks, park and rear openings, trim, canopy, vents and deck furnishings. Command 79 anchor within 4 cm of center. Only the generated west wall of command 81 intrudes, by about 0.56-0.58 m. Trimmed within footprint along that edge with a 0.639 m strip, retaining its anchor and mass outside the site. No nearby custom mesh indicated by adjacency file.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012335, DOITT 943930, BBL 1006940042",
+      "use": "Photogrammetric perimeter, center, bearing, 145.45 ft roof and 2003 construction.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940042, BIN 1012335, DOITT 943930",
+      "use": "Lot address, 15 floors, 107 residences, class D4 and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 943930, BIN 1012335, BBL 1006940042 and adjacent DOITT 31453, BIN 1012336, BBL 1006940047",
+      "use": "CityGML tiers and bulkhead via tile 3/-3_1 command 79. Shared wall intrusion checked against command 81.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.520west23rd.com/",
+      "use": "Highline Residential, checked 2026. Current listings, Marais name, 514 through 522 even West 23 Street aliases and primary 520 address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/be/becf269036092c681f938ca844c3fdbf6f08b99b/the-marais-520-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Street oblique with tan two-story base, thin projecting light courses and taller west party neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/6/62/625c53f0d6cabe30dc59dc6136988d31370272e0/the-marais-520-west-23rd-street-02.jpg",
+      "use": "CityRealty, capture year unknown. Entrance photograph confirms 520, red canopy on narrow posts, paired planters and gridded shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/f6/f6438a7a330d9f40619ecc64d063da6fc16b8795/the-marais-520-west-23rd-street-04.jpg",
+      "use": "CityRealty, capture year unknown. Pale guardrail and paving on the roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ncm-media-library-daily.s3.amazonaws.com/The%20Marais/the_marais_0_f4b6c86619.jpg",
+      "use": "New Construction Manhattan, capture year unknown. Frontal view shows ten unequal window stacks, inset vents, brick piers and five floors behind the front terrace. Canopy color follows numbered CityRealty close-up."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/homedetails/520-W-23rd-St-Unit-12B-Manhattan-NY-10011/18ZILA_pid/",
+      "use": "Compass, unit 12B listing checked 2026. South-facing balcony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394108-394111 columns 308730-308733. Pale roof beside High Line east of dark adjoining roof, tank near center, light deck to street and east, rear projections and west vent field. Visual observations only."
+    }
+  ]
+}
