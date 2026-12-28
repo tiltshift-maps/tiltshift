@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/510-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "510 Hudson Street, the 1827 Federal rowhouse housing Employees Only, separate from 512 and the 502–508 corner apartment building. NYC footprint projected at -6.26 degrees, collinear points merged to millimetre precision. Main body 6.49 by 12.46 m and north-aligned rear wing 4.30 by 4.91 m. PLUTO three floors and two residences over retail, nominal front 22.17 ft and depth 40 ft. Footprint height 50.47 ft used for ridge, CityGML 16.2 m upper envelope assigned to stack and 8.9 m to rear deck. Both CityGML tiers shifted back about 0.24 m west and 0.90 m north to footprint, matching command 16 at local y 3.02 with about 4.48 m clear to command 12 south. Only command 15 anchor (-0.03,0.01) within 2 m square mask. No adjoining custom meshes or cuts. Estimates include brick color, three-bay spacing and sash sizes above the photographed shop, blank exposed gable, 11.65 m eaves, roof pitch, paired dormers, stack, rear shed, dark rooflight and rear openings. Rear forms especially uncertain in shadow. Fixed day configuration without seasonal vestibule or marks. Lighting illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011134, DOITT 177968, BBL 1006190005",
+      "use": "Photogrammetric perimeter, center, facade alignment, roof datum and replacement anchor. Check north contact with DOITT 429691 BIN 1011135 BBL 1006190006.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1011134, DOITT 177968, BBL 1006190005",
+      "use": "Lot label, three floors, S2 mixed use, construction year and frontage sanity check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1011134, DOITT 177968, BBL 1006190005",
+      "use": "CityGML tier break and heights via 3/-3_-2/15, registration comparison and south clearance to command 12 DOITT 670391 BIN 1011133 BBL 1006190001.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://employeesonlynyc.com/",
+      "use": "Employees Only NYC, checked 2026. Current business confirms 510 Hudson St between Christopher and West 10th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report2_LPC_greenwich_village.pdf",
+      "use": "NYC LPC Greenwich Village Historic District report, 1969, printed pp. 246–247. Hatfield row 510–518, remodeled first floor at 510, Flemish bond, divided double hung sash, dormers and wood cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.triple.guide/triple-cms/c_limit%2Cf_auto%2Ch_1024%2Cw_1024/d748b6f3-05b3-4dd2-9858-56c5ff06e98e.jpeg",
+      "use": "Triple Guide daytime photo, capture year unknown, viewed 2026. 510 on green scalloped awning, pale surround, dark double door with transom, paired three-column grids above vents, separate right doorway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.cloudinary.com/wxyz/image/upload/v1663241114/Entree_Employees_Only_15cdd798c1.jpg",
+      "use": "Cloudinary wxyz, Entree Employees Only, 2022 upload version, capture year unknown. Night photo shows warm red left window behind curtains, projecting vestibule, pale horizontal louvers and slim awning brace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308728–308730 rows 394164–394166. East side of Hudson immediately north of narrow gap to large dark corner roof. Dark pitched front with projections, irregular rear roof with dark rectangular inset, adjoining house north. Shadow limits interpretation."
+    }
+  ]
+}
