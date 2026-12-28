@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/83-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "83–85 Greene Street at Spring (126 Spring corner retail, 128–132 Spring aliases), one K2 building. City 1880 date with later rebuilding. PLUTO counts three stories, consistent with two visible street levels and a recessed third with a west return. Lot 51 by 96.92 ft, building fields reversed. Used the photogrammetric polygon in map metres, 15.265 m Greene by 29.29 m Spring, 30.335 m south edge with a 1.045 m west jog, rotated -32.768 degrees. Footprint height 50.84 ft (15.50 m) is a single summary. Prefer the 13.4 and 16.9 m CityGML tiers, with estimated recessed membranes, coping and shallow fan caps to 16.985 m. Moved roof plan about -0.61 m local X and +0.70 m Y to match footprint lines on both streets and party walls. Command 292 anchor (0.019,0.017) alone inside replacement. Planned 81 Greene meets at y=-7.565 along the easterly 25.34 m. Its generated north edge at -8.25 leaves a temporary gap. West 259 extends to x=-14.82 and -13.76 with jog at y=-0.836. Three inside cuts limit it to our stepped west edge. No adjacent custom surfaces reported. Original interpretation of dark brick, tiled piers, separate shop bays and red stair wall. Sash spacing, stair proportions, colors, setback windows, roof plant shapes and layout estimated. Occupancy deterministic by pane group. No graphics or photographic textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007288, DOITT 484340, BBL 1004860017",
+      "use": "Plan, roof height and age. South boundary checked against planned 81 Greene (BIN 1007289, DOITT 777866, BBL 1004860019).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860017, BIN 1007288, DOITT 484340",
+      "use": "Lot address, class, vintage, story count and lot dimension check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 484340, BIN 1007288, BBL 1004860017",
+      "use": "Roof steps and elevations, tile 3/-2_-4 command 292. Checked abutters 291 (DOITT 777866, BIN 1007289, BBL 1004860019) and 259 (DOITT 516130, BIN 1007286, BBL 1004860011) for seams and west cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/02/126-spring-street-photo-costar-group.jpg",
+      "use": "CoStar Group street photo, EXIF 2003, published by Commercial Observer in 2018. Two Greene and three main Spring upper window groups with transoms, narrow coping and higher red stair end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/1aemqu6a6t65/8QL4oagyILvi2uA9anzK0/c8e8a7a6ef4a40d2a9b4d1aaacc122ff/kendra-scott-soho-manhattan-nyc-exteriorimage",
+      "use": "NYC Tourism + Conventions, Kendra Scott corner exterior, capture year unknown. Vertical red tile piers, dark spandrels, pale display bases and stepped right-hand entry on Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wwd.com/wp-content/uploads/2025/04/Longines_Soho_0001.jpg",
+      "use": "Simon Lewis Studio via WWD, 2025 publication. Spring mid-bay dark plinth, black fascia, raised door at left and large transomed display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.longines.com/en-hk/store/id/longines-boutique-soho-new-york-new-york-1801801",
+      "use": "Longines directory confirms 128 Spring shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kendrascott.com/stores/directory/store?StoreID=265085",
+      "use": "Current Kendra Scott directory confirms 126 Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/83-greene-street-new_york",
+      "use": "Greene 83–85 and Spring 128–132 aliases only. Conflicting date disregarded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/soho-noho/appendc-feis.pdf#page=6",
+      "use": "NYC Planning corroborates Spring aliases for this tax lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/soho-noho/07-feis.pdf#page=66",
+      "use": "NYC Planning site KK, four floors removed and new street walls in 1936."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20, columns 308744–308746 rows 394200–394203. Southwest corner, dark perimeter along both streets, central service array with light ducts, taller abutters south and west. White square toward southeast beyond party line excluded. Qualitative only."
+    }
+  ]
+}
