@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/183-plymouth-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "185 Plymouth Street, formerly Arbuckle stable and Brillo warehouse. One through building on the 183 Plymouth tax lot, also 60–62 John. Projected NYC outline 13.508 × 57.791 m (780.63 m²), long axis 2.694 degrees east of north, collinear vertices simplified. Used polygon over inconsistent shape_area and nominal lot dimensions. Corrected tile 3/1_-8/119 about 0.16 m west and 0.91 m north in building axes to align with footprint. Both street fronts held. Level 3 west neighbors 114/145 and east 120 meet within tile rounding, also checked level 2 anchors 192/223 and 198 against 197. No adjoining custom or pending walls. Center mask only, no cuts. Four historic levels to 19.09 m with short top windows, two penthouse levels. Survey court at 5.6 m between local y -3.94 and 7.55. South roofs 23/25.7 m and north 23.7/26.2 m. Estimated fans to 27.04 m in both meshes. Angled glazing, recesses, terrace edges, details, colors, side windows and planting approximate. John base interpreted as a broad glazed former vehicle bay from historic description, current fit-out uncertain. No sign graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000013, DOITT 282439, BBL 3000207501, base BBL 3000200012, object 1053245",
+      "use": "Photogrammetric outline, orientation, center, warehouse roof height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 282439, BIN 3000013, BBL 3000207501, tile 3/1_-8 command 119",
+      "use": "CityGML roof faces for court, terraces and penthouse levels. Checked adjoining geometry and anchors.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000207501, BIN 3000013, DOITT 282439, Brooklyn block 20 lot 7501",
+      "use": "Tax address, six floors, year and nominal 45 by 190 ft dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf",
+      "use": "NYC LPC DUMBO designation report, 60 John Street, block 20 lot 12. Historic 183–185 Plymouth and 60–62 John fronts, four floors, five bays, high east windows and former vehicle entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/185-plymouth",
+      "use": "StreetEasy identifies 185 Plymouth with the 183 Plymouth tax address and loft conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alloyllc.com/work/185-plymouth-street",
+      "use": "Alloy Development confirms 2014 conversion, two penthouses, original stable, former Brillo use and open court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alloyllc.com/build/img/185-Plymouth-Street/_1000xAUTO_crop_center-center_81/185-Courtyard.jpg",
+      "use": "Alloy Development, 2014 project, photo year unknown. Courtyard glazing, steel edges and planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alloyllc.com/build/img/185-Plymouth-Street/_1425xAUTO_crop_center-center_81/185-Penthouse-Courtyard-Exterior.jpg",
+      "use": "Alloy Development, 2014 project, photo year unknown. Stacked glazed suites, terrace railing and three roof machines."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alloyllc.com/build/img/185-Plymouth-Street/_667xAUTO_crop_center-center_81/185-Plymouth-Exterior.jpg",
+      "use": "Alloy Development, 2014 project, photo year unknown. Plymouth street view with painted grey brick, five bays, offset silver penthouse frame and projecting right third-floor oriel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.sothebyshomes.com/photos/747c6f6e-9688-4ed5-b359-b15c281018b0_1800x1200.jpg",
+      "use": "Sotheby’s International Realty, 185 Plymouth 3S, photo year unknown. Oblique street view confirms 185 recessed glazed portal, left service door, right divided window, dark jamb bases and warm gray brick beside pale taller neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394276–394279 columns 308786–308790. Narrow through site between stepped pale west complex and dark low east roof. Open dark court, north split white angled roof with equipment at northwest, southern decking and lighter eastern strip. Visual comparison only."
+    }
+  ]
+}
