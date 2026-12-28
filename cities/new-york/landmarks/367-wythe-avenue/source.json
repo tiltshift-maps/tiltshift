@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/367-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Williamsburg, entrance at 373 Wythe Avenue. 367 Wythe Avenue is the PLUTO lot label. Same single 88-unit 2012 record between South 4th and South 5th beside the Williamsburg Bridge. Ten rows above the lobby agree with PLUTO, StreetEasy and Procida's 11 stories despite CityRealty's 13 and the tile's estimated 12. Procida reports completion February 2014. Used the actual NYC coordinate ring (~579 m² projected in pack, not the inconsistent shape_area attribute), centred at -73.96576064,40.71227456, angle -18.55°. Width 18.30 m, long side 34.02 m, Wythe face 28.87 m, north/south returns 2.66/2.48 m. PLUTO 60 by 111.9 ft agrees. Main roof 36.2 m vs 119 ft, plus estimated coping. Tile plane edges at local x -9.13/+9.18, y -17.77/+16.22 vs footprint -9.52/+8.78, -16.96/+17.06. Shifted survey roof layout approximately -0.40,+0.83 m locally to register with footprint, keeping 39.8 and 41.4 m heights at both levels. Estimated central screen interior, plant, vents and walkway pattern. Freestanding with no party walls or adjacent custom meshes. 4 m square replacement catches just command 65 at (-0.02,-0.03) east/north, next anchor over 29 m away. No cuts. Estimated window proportions, floor spacing, color, canopy and cornice dimensions, north and rear bay layouts and grade. No fence, grounds, graphics or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3063406, DOITT 1257470, BBL 3024420001",
+      "use": "Eight corners, centroid, orientation, construction year and 119 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257470, BIN 3063406, BBL 3024420001",
+      "use": "Registered roof faces and replacement anchor in 3/4_-6 command 65.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3024420001, BIN 3063406, DOITT 1257470",
+      "use": "Lot address, one building, 2012, 11 floors, 88 apartments and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/the-williamsburg",
+      "terms": "reference-only",
+      "use": "StreetEasy rental building listing checked 2026. The Williamsburg, 373 Wythe Avenue, 88 apartments, 2012 and 11 stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/the-williamsburg-373-wythe-avenue/50344",
+      "terms": "reference-only",
+      "use": "CityRealty building profile checked 2026. Location at South 5th by bridge and rental identity. Story count not adopted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f7/f73141e47bc131b6f44e185fc27042750355cea8/the-williamsburg-373-wythe-avenue.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty Wythe street photograph, capture year unknown, viewed 2026. Eight wide bays in reddish and charcoal masonry, metal window divisions with lower vents, two-storey pale portal and thin projecting canopy at 373."
+    },
+    {
+      "kind": "reference",
+      "url": "https://agenda.savannahga.gov/content/files/1700-drayton-properties-pinyan-procida-bid_1.pdf#page=32",
+      "terms": "reference-only",
+      "use": "Pinyan/Procida 2020 portfolio page 32 hosted by City of Savannah, photo year unknown. Corner street photograph shows staggered south face, three narrow windows on each plane, wide return sash and patterned upper frieze. Project profile confirms 11 stories, bridge site and February 2014 completion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, zoom 20 rows 394245–394247 columns 308845–308848. North up. Stepped ends beside bridge, open yards and parking on east. Light flat roof with two east-side rises, exposed plant and dark branching paths. Visual observations only."
+    }
+  ]
+}
