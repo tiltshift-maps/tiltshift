@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/236-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Addison, one surveyed building with two linked wings. PLUTO has 271 residences, 26 floors and 2009 construction as does the footprint for year. Later listings use 2011 completion and sometimes count 27. Used 26 levels on Livingston and estimated 15 on Schermerhorn. Projected the photogrammetric boundary into city metres at -26.65 degrees, simplifying collinear points within a centimetre. Fronts 34.14 and 31.54 m, depth 49.08 m, east jog 2.28 m. Tile 3/1_-11 anchor 53 within 0.03 m of origin, sole replacement in 4 m square. CityGML west edge about -15.77 vs -16.31 and north 23.32 vs 24.08 in block axes. Applied roughly -0.54,+0.75 m to roof features and fitted outer walls to city footprint. Main roofs 79.1 and 44.9 m, deck 6.5 m, south core 50.7 m, north plant 81.7, 81.9 and 85 m. Used detailed peaks over footprint summary 272.45 ft (83.04 m). Pending 228 Livingston meets west edge from y 8.21 to 24.08, generated 42 reaches x -15.76 starting near y 7.48 so cut only the narrow intrusion inside this site. Anchor -19.27,17.62 retained. Existing 211 Schermerhorn custom silhouette leaves a taper of about 0.04 to 0.30 m. Close with joint infill on our side, no custom cut. East command 49 clears the step by about half a metre, no east cut. Estimated bay spacing, floor divisions, punched side lights, storefront layout, canopy, surface colors, deck planting, vents and parapets. Same room positions and primary roof heights at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3397443, DOITT 1115315, BBL 3001657501 (base BBL 3001650017). Adjoining BIN 3000499, DOITT 494498",
+      "use": "Photogrammetric perimeter, placement, roof check, construction year and common line with 228 Livingston.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3397443, DOITT 1115315, BBL 3001657501. Tile 3/1_-11 command 53. Adjacent 42 (DOITT 494498) and 49 (DOITT 548837)",
+      "use": "Roof planes, setbacks, courtyard and mechanical profiles. Check adjacent walls and isolate intrusion by 228 Livingston.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001657501, Brooklyn block 165 lot 7501, BIN 3397443, DOITT 1115315",
+      "use": "Check lot identity, residential count, construction year and 26 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515223-01.pdf#page=76",
+      "use": "Bowery Valuation comparable 3, printed p75, 2022 sale, capture year unknown. Street view looking up Livingston shows narrow center stack, paired broad glazed stacks, brick piers, horizontal break and retail. Confirms 165/7501."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/3fad0cc0836d91d1617b0703a179da4e-full.webp",
+      "use": "StreetEasy via Zillow, capture year unknown. Street photograph at 225 shows dark double door flanked by sidelights, planters, silver sconces, dark plinth, paneled steel canopy and orange brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/ba/ba80798f878b82f81cc1a5a4ac98b554050e3bdc/the-addison-225-schermerhorn-street.jpg",
+      "use": "CityRealty elevated Schermerhorn photograph, year unknown. Two flat-topped wings, exposed plain brick ends, short vertical run of side windows, light slab edges at corners, lower wing bay rhythm."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC_Orthos_2024 north up level 20 rows 394334\u2013394337 columns 308789\u2013308792. Three raised groups across north roof, notched southern bulkhead with scattered vents, shadowed court, pale broad neighbor east and narrower roofs west. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dermotcompany.com/building/the-addison",
+      "use": "Dermot current property name, courtyard and 225 Schermerhorn entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nybits.com/apartments/225_schermerhorn_st_bk.html",
+      "use": "NYBits links 236 Livingston and 225 Schermerhorn to The Addison."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/the-addison-225-schermerhorn-street/review/48591",
+      "use": "CityRealty alternate 230 Livingston address, 2011 completion and brick cladding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/236-livingston-st-brooklyn-ny-11201/282510283392507861/",
+      "use": "Compass alternate story count and 271 units."
+    }
+  ]
+}
