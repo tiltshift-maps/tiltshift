@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/817-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "817–821 Washington Street (71–73 Gansevoort), one three-story market conversion. 2022 street appearance with 2024 roof context. Later shop changes possible. Footprint polygon in local metres gives 595.88 m², Washington 23.89 m, Gansevoort 25.85 m, north 24.16 m and east 23.83 m. Retain the corner taper and combine collinear east segments. Polygon agrees broadly with PLUTO 80.08 by 85.5 ft, so disregard inconsistent 1038.90625 shape_area. Roof 39.88 ft (12.16 m) taken as cornice, with CityGML 11.2 m deck, 7.5 m L-shaped service tier and 14.5 m bulkhead. Shift generated faces about 0.13 m west and 0.91 m north to fit the footprint, snapping perimeter to shared lines at both levels. Replace only anchor near (0.01,-0.01). Planned 823 Washington (command 24, anchor 0.45,14.55) abuts north, clip its generated intrusion at y 11.05–12.13 within lot only. Planned 69 Gansevoort (14, anchor 16.45,-0.01) meets east for 23.33 m, temporary generated gap about 0.13 m. No adjoining custom meshes. Estimated sash spacing, especially south, doors, colors, canopy depth, parapets, rooflight interpretation, ducts and condensers. Rear party walls simplified.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+      "use": "Photogrammetric plan, centroid, party lines with BIN 1012184 and 1012198 and 39.88 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+      "use": "Lot identity, three floors, commercial use, 1887 date and dimensional cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+      "use": "CityGML roof tiers and bulkhead via tile 3/-3_0 command 13, checked against neighbors 24 and 14.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=149",
+      "use": "NYC LPC designation report pp. 141–142. Block 644 lot 30 aliases, three former flats joined and reduced in 1940, new cornice and canopies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250325/817-Washington-Street.pdf#page=9",
+      "use": "NYC LPC 2025 presentation text identifies corner scope as 817 Washington / 73 Gansevoort within longer row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/817-washington-street-manhattan-1012183",
+      "use": "BuildNYC 2026 permit listings for existing retail alterations and signage on this BIN. Tenant finish not assumed current."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_10.jpg",
+      "use": "Romanoff Equities via James Campbell Taylor, 2022. Washington view northward, paired tall dark sashes, decorated brick heads, dark box cornice, suspended continuous metal shed and drop to next building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_hero-1024x640.jpg",
+      "use": "Romanoff Equities via James Campbell Taylor, 2022. Corner detail with fluted bronze-toned pier, glass transoms and pale green Gansevoort awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_9.jpg",
+      "use": "Romanoff Equities via James Campbell Taylor, 2022. Under canopy, projecting steel ribs, stepped column bases and glass doors with metal pulls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_11.jpg",
+      "use": "Romanoff Equities via James Campbell Taylor, 2022. South sidewalk view with separate fabric awning runs and higher masonry window sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394141/308724",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394140–394142 columns 308723–308725. Northeast corner, continuous west shed, weathered flat roof, isolated dark rectangle west of south-central bulkhead, equipment rows and curved reddish duct toward southeast. Distinct roofs north and east. Visual only."
+    }
+  ]
+}
