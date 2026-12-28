@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/162-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Flatiron Institute at 162 Fifth Avenue, historical Union Exchange Bank Building, northwest corner of West 21st. One building only, excluding 160 across the street and any proposed bridge. NYC footprint in axes rotated -28.86 degrees gives a 44.22 m long street wall, 19.21 m avenue wall, clipped corner and 7.3 by 7.78 m return. Registered to the matching CityGML outline (about +0.54, -0.74 m in those axes) with centimetre rounding on west and north walls to meet 153 and 164 Fifth without overlap. The raw footprint would overlap the batch 164 projection by 23 square metres. A 3 m square selects only anchor 154 at local (0.007,-0.012), no cuts. Footprints gives 150.85 ft (45.98 m), used at the cornice, CityGML deck 47.7 m and upper planes 50.3 and 51.7 m. Modern roof interpreted from photos, expanding the high east volume into a pavilion and simplifying mechanical screens on the west. Tank top estimated at 54.77 m. PLUTO reports 12 floors and 1930, using the eleven visible 1903 stories documented by LPC plus setback meeting level. Bay spacing, story intervals, rear openings, cresting, colors, terrace furniture, roof plant and lighting are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015534, DOITT 334365, base BBL 1008230037, MapPLUTO BBL 1008237506",
+      "use": "Photogrammetric L plan, orientation, anchor and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008237506",
+      "use": "Address, single building, floor and frontage checks",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 334365, BIN 1015534, BBL 1008237506, tile 3/0_0 building 154",
+      "use": "Survey roof planes, party wall registration and heights, checked against adjacent commands 153 and 158",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.simonsfoundation.org/about/visitor-information/",
+      "use": "Simons Foundation visitor information, checked 2026. Current institute at 162, north side of West 21st opposite 160."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=287",
+      "use": "NYC LPC Ladies’ Mile report, printed pages 285–287. Block 823 lot 37, historic bank name, Buchman & Fox, 1903, eleven floors, white brick, terra cotta, alternating keystones, rear steel sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20170718/162-Fifth-Avenue.pdf#page=2",
+      "use": "Perkins Eastman via NYC LPC, 2017 presentation, street photograph at left. Pale banded masonry, six Fifth openings, four upper arches between pedimented end bays, bracketed crest. Page 3 circa 1922 street photo shows ten long-side arches between four-window wings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20231219/160-162-Fifth-Avenue.pdf#page=4",
+      "use": "Perkins Eastman via NYC LPC, 2023 presentation, right street photo. Dark two-story storefront framing, narrow round-headed avenue portal at north end, deep cream cornice above low neighbor. Photo dates unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.perkinseastman.com/wp-content/uploads/2023/01/flatiron-institute-6-980x0-c-default.jpg",
+      "use": "Perkins Eastman, 2023 upload, capture year unknown. West 21st entrance photograph shows two black blade canopies, steel ties and paired glass doors between stone piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/Flatiron-Institute_64810.00.0_Ext-Roof-Terrace-Dusk-2130x1065.jpg",
+      "use": "Perkins Eastman, 2020 upload, capture year unknown. Roof terrace photo shows dark projecting fascia on glazed meeting room, deck and planted troughs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308772–308775 rows 394136–394139. North-up corner roof has light east pavilion, darker glazed patch, terrace on street side, paired fans west and round tank over narrow north return. Qualitative only."
+    }
+  ]
+}
