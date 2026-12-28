@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/105-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Guardian Life Insurance Company of America Annex, 105–117 East 17th and 108–116 East 18th, separate from 201 Park Avenue South. PLUTO reports 1960, four stories, footprint reports 1963 constructed. The projected footprint polygon gives about 2545 m², 47.25 m and 30.96 m main fronts and 55.2 m overall depth at -28.963 degrees. Used polygon vertices rather than the inconsistent shape_area attribute. In this street frame the CityGML outline sits about +0.55 m along X and -0.75 m along Y relative to the footprint. Kept the registered street elevations, loading dock stations, open court and notch depths along Y. Corrected only west contact lines and their returns at both detail levels using finished neighbor sections in local metres. W New York – Union Square (201 Park Avenue South) meets the dock wing from (-31.920,-23.4824) to (-31.925,-1.55). At 215 Park Avenue South x -14.140 meets the wall from y 5.255 to 15.78 and 20.51 to 28.79, including the 18.4 m roof step to y 27. The recessed wall at x -11.34 to -11.28 stays clear. These 0.53–0.57 m westward corrections widen blank returns while retaining door and glazing locations. Standalone tiles 94 and 95 still use the older alignment. East x 24.56–24.57 follows 75 and 131 within tile precision. Only command 92 anchor (-0.02,0.01) in 3 m square replacement. No cuts. Selected 16.2 m deck and 18.9/18.4 m west steps from registered roof faces over the single 48.74 ft (14.86 m) footprint height. Both levels peak at 18.9 m. Estimated sill positions, door divisions, overhangs, rail, blinds, finishes, plant, ductwork and louver detail. Silver curtain walls use 18 regular bays plus one loading bay south and 12 north. Lighting illustrative. Sign surfaces blank. Geographic data credited to City of New York, OTI and DCP.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1080798, DOITT 459035, BBL 1008737502 (base BBL 1008730010), object 1075237. West checks BIN 1080799 DOITT 797220 and BIN 1017860 DOITT 237036",
+      "use": "Photogrammetric footprint, placement, wall steps, roof height comparison, west abutments.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008737502, BIN 1080798, DOITT 459035",
+      "use": "Condo parcel, street address, four floors, landmark and age cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 459035, BIN 1080798, BBL 1008737502. Tile 3/0_-1 command 92. Adjacent DOITT 797220, 237036, 345845, 622183 (94, 95, 75, 131)",
+      "use": "Registered street lines, roof polygons and levels, adjacent wall and replacement anchor checks. West contacts superseded by current footprint and finished neighboring meshes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2247.pdf#page=9",
+      "use": "NYC LPC LP-2247, Carl Forster, published 2008, capture date unspecified. Upper photo looking east on 17th shows the roller dock, tall single recessed bay and silver return beside the hotel. Lower looking west shows a dark slot to the row house and a dark low plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2247.pdf#page=10",
+      "use": "NYC LPC LP-2247, Carl Forster, published 2008, capture date unspecified. Upper photo looking west on 18th shows a shorter uninterrupted grid and recessed ends. Lower looking east shows fin flanges standing proud of the spandrels above dark granite."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2247.pdf#page=11",
+      "use": "NYC LPC LP-2247, Carl Forster, published 2008, capture date unspecified. Entrance looking east shows paired glass doors under a thin flat canopy with a vertical blade. No lettering reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2247.pdf#page=6",
+      "use": "NYC LPC 2008 designation, aliases, four floors, 19 and 12 bays, glass and aluminum cladding, granite, loading gates and service doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2018/06/nyu-extends-125k-sf-lease-in-relateds-east-17th-street-building/",
+      "use": "Commercial Observer 2018, later NYU office lease at the former Guardian annex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/105-east-17th-street-manhattan",
+      "use": "2026 office condominium and landmark identity check against current city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394151–394155 columns 308780–308784. Broad warm grey roof across 17th extending through to 18th east of the inset court, mostly bare south, five pale fan arrays at the eastern edge toward 18th with inner plant and angled pipe runs. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nkarchitects.com/nyu-wagner-graduate-school-of-public-service",
+      "use": "NK Architects, undated project description checked 2026. Current NYU Wagner academic use of the former Guardian Annex at 105 East 17th."
+    }
+  ]
+}
