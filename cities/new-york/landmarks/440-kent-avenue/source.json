@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/440-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Schaefer Landing North, 440 Kent Avenue. Only the freestanding north condominium, distinct from 446 and the ferry. City records give 2003 and 135 homes. Used PLUTO's 24 levels consistent with the photos (three base, glazed belt, sixteen framed, glazed belt, three crown) despite a 26-story marketing description. Approx. 704 m² twelve-vertex plan, 35.1 m long walls running 8.79 degrees south of east, 17.84 m across, skew ends. Footprint roof 241 ft (73.46 m) near parapet, CityGML deck 72.6 m and housings 75.7, 75.8 and 82.3 m. Moved roof planes -0.26,+0.90 m in building axes to undo the offset from corresponding footprint corners. 3 m square mask catches only the central anchor (within 0.06 m at levels 1–3), nearest other checked anchor over 43 m away, no shared walls. Estimated floor spacing, color, bay widths and repeats on obscured faces, corner balcony and canopy projections, trim, vents, pergola and planters. Individual room lighting uses the same positions at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3387992, DOITT 995790, BBL 3021347503 (base BBL 3021340040)",
+      "use": "Location, twelve facade vertices and 241 ft roof cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 995790, BIN 3387992, BBL 3021347503, tile 3/-7 command 3",
+      "use": "Survey anchors, terrace and rooftop planes registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021347503, BIN 3387992, DOITT 995790",
+      "use": "Brooklyn block 2134 lot 7503, address, residential use, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/schaefer-landing-north",
+      "use": "StreetEasy current identity, active apartment listings at 440 and alternate 26-story description."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88719a1fa8636d78305cd126a34b72b0-full.webp",
+      "use": "StreetEasy / Zillow listing photograph, year unknown, viewed 2026. 18D driveway view shows 440 and 446 directions, four bays across the east end, paired inner windows and projecting balconies at the crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/3a6e07e9656a1523ae214633360692fc-full.webp",
+      "use": "StreetEasy / Zillow listing photograph, year unknown, viewed 2026. F18 lobby view confirms the 440 address, pale peach piers, green metal shading blades and glazed door pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/91b0b10dea39b45211263d5bf8d41b4a-full.webp",
+      "use": "StreetEasy / Zillow listing photograph, year unknown, viewed 2026. 22CC corner view shows a canopy turning the corner, glass belt and long framed elevation beside the court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/44/4468bdc2737aa1734772b40ccd3c5dac3943264b/schaefer-landing-north-440-kent-avenue-00.jpg",
+      "use": "CityRealty, undated, viewed 2026. River view of taller north and shorter south towers, dark glazed upper stories and offset tan rooftop shaft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394256–394259 columns 308835–308838. Between the shoreline path and driveway, separated from northern fan roof and southern complex. Light terrace, L-shaped west housing, slatted shade, tall core east of center and smaller east housing. Visual observations only."
+    }
+  ]
+}
