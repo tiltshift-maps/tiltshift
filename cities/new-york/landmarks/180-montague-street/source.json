@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/180-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "180 Montague Apartments, formerly Archstone Brooklyn Heights. NYC footprint at -73.99193363, 40.69389716 measures 29.84 by 25.27 m with slightly skew sides, -20.474 degrees. Kept collinear breaks implicit. PLUTO and BUILDING give 1999, PLUTO 33 floors, used over the generated 27-level estimate. Roof 332.12 ft (101.23 m), modeled deck at CityGML 101.4 m with a 6.2 m base and 8.52 m rear terrace. Corrected tile 13 roof envelope approximately 0.43 m west and 0.82 m north onto footprint on both levels. Simplified plant to 108.7 m lift house, 105.2 m deck and 108.9 m screen. Estimated tank, vents, fans, trim, eight front bay widths, floor spacing, side openings, shop and awning dimensions. Rear glazing inferred. Local 3 m square replacement catches only command 13 near (0.02,0.02). Command 14 ends at least 0.76 m west, 12 begins about 0.44 m east. Planned 186 Montague west edge closely follows east footprint from near front to local y -9.08, touching within rounding at front and diverging by about 0.09 m at back. Retain NYC line, no cuts or side details there. No adjacent custom mesh indicated. Original geometry, photos for visual interpretation only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002105, DOITT 951993, BBL 3002500030, object 928341. Adjacent BIN 3002106 DOITT 657787 and BIN 3002104 DOITT 1284626",
+      "use": "Photogrammetric perimeter, orientation, origin, roof height and construction year. Check adjoining lines and generated anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002105, DOITT 951993, BBL 3002500030. Tile 3/0_-10 command 13, adjacent command 12 DOITT 657787 BIN 3002106",
+      "use": "Six matched roof faces for rear setback, roof heights and rooftop enclosures. Check east clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002500030, Brooklyn block 250 lot 30 (BIN 3002105, DOITT 951993)",
+      "use": "Lot address, single building, year and storey count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eqrworld.com/new-york-city/brooklyn-heights/180-montague-apartments",
+      "use": "Equity Residential, current rental name, address and exterior gallery, consulted 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.equityapartments.com/images/c_fill,w_960,h_540/4065-57/180-montague-apartments-exterior",
+      "use": "Equity Residential exterior photograph, capture year unknown, viewed 2026. Street oblique shows red brick flank with two slender central stacks and broad outer windows starting higher up."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.equityapartments.com/images/c_fill,w_960,h_540/4065-58/180-montague-apartments-exterior",
+      "use": "Equity Residential exterior photograph, capture year unknown, viewed 2026. Street entrance has dark barrel canopy on left, glazed doors, green sloped market awning to right and pale belt above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.equityapartments.com/images/c_fill,w_960,h_540/4065-61/180-montague-apartments-exterior",
+      "use": "Equity Residential exterior photograph, capture year unknown, viewed 2026. Dusk front shows eight bays with broader outer pairs, isolated lit rooms, heavier pale bands low down."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.equityapartments.com/images/c_fill,w_960,h_540/4065-44/180-montague-apartments-exterior",
+      "use": "Equity Residential exterior photograph, capture year unknown, viewed 2026. Opposite angle shows thin floor lines, dark mullions, grilles and contrasting vertical strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skyscrapercenter.com/building/180-montague-street/11999",
+      "use": "Skyscraper Center, Archstone Brooklyn Heights alternate name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/180-montague-street-brooklyn-3002500030",
+      "use": "Pigeon building profile, 176 through 182 Montague address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.freshstartmarketplace.com/contact",
+      "use": "Fresh Start Marketplace identifies its storefront as 180 Montague too."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/brooklyn-heights/180-montague-street/46891",
+      "use": "CityRealty listing confirms 33 stories and rental use, reports completion in 2000 and location outside historic district."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308769–308772 rows 394315–394318. Pale rectangular tower along Montague, central dark conical cap with square screen and lighter raised room east, scattered vents, rear lower deck with equipment at east. Visual check only."
+    }
+  ]
+}
