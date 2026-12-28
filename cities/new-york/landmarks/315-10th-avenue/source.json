@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/315-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "315 Tenth Avenue, the five-story walk-up with Death Ave at street level between 313 and 317. NYC footprint in pack metres rotated to local axes at -29.23 degrees, frontage 7.68 m, depth 19.37 m including angled shoulders and a 5.31 m rear face. PLUTO nominal 25 by 64 ft agrees. Roof 57.51 ft (17.53 m), estimated parapet 17.81 m and central service structure with vents to 20.04 m in both versions. Tile 3/-2_2 command 114 uses the footprint directly. Local anchor (0.016,0.021) alone inside 2 m square replacement. Commands 113 and 115 anchor at (-5.17,-7.61) and (-0.025,7.52). No custom overlap or CityGML shift. Keep both planned shared walls through the shoulders at y about -3.84 and +3.84. Generated 313 touches about 1 cm inside at its edge and 317 differs by up to 3 cm, consistent with tile rounding. No wall shift or cut. Four upper bays inferred from partial street views, with estimated 3.15 m spacing between floors. Sash, ironwork, storefront divisions, blank blade sign, muted green cornice treatment, rear openings, service block, flues and raised roof strips are interpretations. No courtyard or neighboring construction included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012422, DOITT 122231, BBL 1007000030 (object 625890). Party line checks against BIN 1012421, DOITT 172704, BBL 1007000029 and BIN 1012423, DOITT 817740, BBL 1007000031",
+      "use": "Site, full perimeter, roof height and shared walls at 313 and 317 Tenth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007000030 (BIN 1012422, DOITT 122231)",
+      "use": "Address, 1905 date, five floors, C7 class, building count, width and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.deathave.com/contact-us",
+      "use": "Death Ave, checked 2026. Restaurant identifies its current address as 315 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/4081470-315-10-avenue-2",
+      "use": "StreetEasy rental listing, 2026. Residential address 315 Tenth Avenue, eight units and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.deathave.com/templates/yootheme/cache/3c/death-ave-outside-3caef840.webp",
+      "use": "Death Ave exterior photograph, undated, reviewed 2026. Looking up past a black projecting sign toward red brick, pale horizontal masonry, dark sash and a bracketed iron escape over black scalloped awning trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63091ba2232de768076cd0b6/4f1f49e1-3298-4484-b51b-c22805826fb3/Taqueriafront.jpg?format=1000w",
+      "use": "Taqueria on Tenth, undated night street photograph reviewed 2026. Beyond the corner shop the Death Ave sign and illuminated shopfront sit under iron stairs, in line with adjoining brick fronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2016/02/323-Tenth-Avenue.jpg",
+      "use": "Tectonic via New York YIMBY, February 2016, street photograph at left only. Middle building in sunlit row at far left between corner and tower-side walk-up. Repeated tall openings, light lintels and greenish roofline above black escapes. Partly obscured by street signs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20, rows 394096–394098, columns 308740–308742. Second white roof north of W 28th, shorter than corner roof, narrowing toward High Line. Dark rectangular central cluster, parallel pale strips just behind, scattered small projections and open light gaps at rear."
+    }
+  ]
+}
