@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/26-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original model of 26 East 22nd Street (26 East 22 Street), 1903 nine-story loft co-op, converted in 1981. City scale projection of the footprint gives 9.452 by 29.214 m at -29.438366 degrees (collinear intermediate points omitted, rounded to mm). PLUTO 30 by 98 ft is nominal. Roof 116.73 ft = 35.58 m versus tile plane 35.5. CityGML edges at x -4.16/+5.27 and y -15.34/+13.84 imply a local correction about -0.55,+0.74 m, applied to stepped 38 m headhouse, outer walls pinned to footprint. Both levels meet existing 24 at x -4.726 from y -13.36 to street, and planned 28 at +4.726 from -11.95 to street. Until 28 is replaced its generated wall starts around +5.27 leaving a temporary seam. No intrusion or cut needed. Two metre square anchor mask selects 43 near (0,0.03), far near (-0.05,0), excluding 42 and 44. Rear court clear. Estimates include story intervals, arch and sash dimensions, colors, cornice to 36.06 m, storefront and canopy (current tenant treatment uncertain), rear bays, skylight, plant and tank to 41.95 m. Photos used qualitatively only, no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016259, DOITT 374818, BBL 1008500059; adjoining BIN 1016258, DOITT 345056, BBL 1008500058",
+      "use": "Photogrammetric perimeter, placement, rotation, roof datum, replacement and common line with pending 28.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500059, BIN 1016259, DOITT 374818",
+      "use": "Address, single building, nine floors, class D0, 1903 construction, 1981 alteration and frontage sanity check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 374818, BIN 1016259, BBL 1008500059; adjoining DOITT 345056, BIN 1016258, BBL 1008500058",
+      "use": "CityGML roof breaks and elevations from New York 3/0_0 commands 43 and 44, registration and party-wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/26-east-22nd-street/533",
+      "terms": "reference-only",
+      "use": "CityRealty, updated 2025. Co-op identity, 1981 conversion, 2025 duplex sale."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/26-east-22-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy building listing, undated. Eight residences over a shop, rear loft windows and single street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.theroeblingteam.com/buildings/26-east-22nd-street",
+      "terms": "reference-only",
+      "use": "Roebling Team, undated. Cross-check address against BIN and BBL."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/fb/fbf61bb59ca6980fe4e20bb5d4914bf7cda555c5/26-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photograph, capture year unknown. Light portal around two stories, narrow left entrance and broad canopy, paired center glazing below four sash axes and four arches."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/d8/d844e3a47f0aa88195692812e30e9016ab63a10b/24-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty oblique street photograph of 24 with 26 at left, capture year unknown. Buff masonry on 26 between dark and red neighbors, distinct green projecting bracketed cornice, ornamented top piers, continuous street wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394139–394141 columns 308780–308782. Pale long roof between glass terrace roof at 24 and narrower brown 28, dark stepped structure on east forward side, mid-roof pyramidal light, round tank at rear west and smaller equipment opposite."
+    }
+  ]
+}
