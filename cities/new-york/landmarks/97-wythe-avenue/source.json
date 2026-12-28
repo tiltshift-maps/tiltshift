@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/97-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Hoxton, Williamsburg at 97 Wythe Avenue. NYC polygon projected in local map metres has 16 corners, about 1252 m² and spans 60.60 by 30.41 m along axes rotated -129.2 degrees. The single H1 hotel has nine floors per PLUTO (2015 year built versus 2019 footprint construction field, neither used as opening date). The 120 ft roof value sets the 36.58 m maximum including screen in both meshes. Survey shape retained at grade. Command 32 anchor within 0.01 m of centroid, 3 m square replacement only. Command 27 meets the rear wing at local y about 15.96 with centimetre rounding, no custom or planned adjoining wall, no cuts or shifts. Estimated 5.45 m brick base, recessed terrace, 49 by 15.6 m projecting block with seven 2.97 m guest tiers, dining pavilion and screened plant. Rear ten bays per tier inferred from room count and simplified, end walls omit artwork. Glazing, finishes, canopy, roof subdivision, fans and heights below the screen are illustrative. Sunken plaza represented at grade with raised bleachers. Photos used by eye only. Area computed from projected vertices, not the inconsistent shape_area attribute. Fan stacks sit directly on units at overview and on 9 cm lids up close. The four small housings share the eastern lid at 32.05 m. The continuous duct elbow rests on four estimated 40 cm supports.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3418123, DOITT 1280926, BBL 3023030001",
+      "use": "Footprint, orientation, centroid, roof height, construction year and replacement of survey command 32 in 3/5_-4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023030001, BIN 3418123, DOITT 1280926 (footprint join)",
+      "use": "Verify hotel use, address, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Aerial-1-1066x710.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). Wythe elevation with fifteen bays across seven rows, four tall openings on the left and recessed glazing beside the canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Aerial-3-1065x710.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). North 10th side with solid end, skylight, terrace railing and open roof screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Detail-2-1024x683.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). Street detail of variegated pale brick, dark canopy edge and light box."
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Detail-474x710.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). Asymmetric opening sash, thin ledges and corrugated dark metal return."
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Plaza-1-1063x710.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). Street view across the courtyard, stepped seats on right, deep overhang and splayed black support."
+    },
+    {
+      "kind": "reference",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/The-Hoxton-Williamsburg_57370.00.0_Ext-Plaza-2-476x710.jpg",
+      "terms": "reference-only",
+      "use": "Perkins Eastman, 2020 upload (capture year unknown). Plaza view shows upper glazed rail, lower dining windows and open corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308865–308869 rows 394212–394215. Long segmented strip parallel to Wythe, exposed plant behind, lower roofs stepping out southeast and southern plaza steps. Adjacent construction separate."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.perkinseastman.com/projects/hoxton-williamsburg-2/",
+      "terms": "reference-only",
+      "use": "Architect identifies former Rosenwach site, dark corrugated metal and brick, outdoor seating and rooftop dining."
+    },
+    {
+      "kind": "reference",
+      "url": "https://fnaengineering.com/project-details/hoxton-hotel/",
+      "terms": "reference-only",
+      "use": "Hotel identity, nine stories and 175 keys."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thehoxton.com/williamsburg/laser-wolf-restaurant/",
+      "terms": "reference-only",
+      "use": "Operator confirms current name, rooftop use and 97 Wythe Ave entrance address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thehoxton.com/williamsburg/kfar-restaurant/",
+      "terms": "reference-only",
+      "use": "K’Far also lists 97 Wythe."
+    },
+    {
+      "kind": "reference",
+      "url": "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B66322C11-C994-4E17-A77F-7FEBEFF18578%7D#page=122",
+      "terms": "reference-only",
+      "use": "Landauer historical parcel aliases 93–97 Wythe, 83–91 North 9th and 86–94 North 10th. Not assumed to be current doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thehoxton.com/Williamsburg/",
+      "use": "Hotel operator confirms continued operation at 97 Wythe Ave, 175 rooms and rooftop Laser Wolf."
+    }
+  ]
+}
