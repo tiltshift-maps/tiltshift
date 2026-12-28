@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/826-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Strand Building, 826–828 Broadway / 57–63 East 12th Street, Manhattan. One 1902 commercial loft, 11 floors. NYC footprint projected in the pack frame gives 1020.84 m², Broadway edge 14.22 m and Twelfth 47.60 m, including the plan’s clipped southeast corner and northeast return in the overall outline. Use photogrammetric perimeter to meet the north party wall (tile command 62), since the 45.4 m CityGML roof perimeter is displaced about 0.9 m south. Footprint roof 149.18 ft = 45.47 m. Keep both CityGML raised outlines at 48.5 and 47.9 m. Centered 3 m square replacement catches only command 39 and corresponding coarser anchors. Estimated floor subdivisions, grouped sash and relief, canopy depth, roof rails, skylights, pipes, plant and water tank (52.47 m peak at both scales). Simplified ornaments, screened side shopfronts and blind secondary walls. No lettering or graphics. Tile 3 commands 62 and 43 meet the north and northeast walls with centimetre-scale quantization differences. Both remain intact without cuts. Coarse replacements are commands 111 and 2418 at levels 2 and 1. The area and lengths use projected vertices, as the footprint area attribute and PLUTO nominal widths disagree with the polygon. The southeast roof run is interpreted as low service piping.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009208, DOITT 766697, BBL 1005640034",
+      "use": "Photogrammetric perimeter, center, mask, 149.18 ft roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005640034, BIN 1009208, DOITT 766697",
+      "use": "Single lot building, 826 Broadway address, 11 floors, O6 and 1902.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 766697, BIN 1009208, BBL 1005640034",
+      "use": "CityGML roof tiers from surveyed tile 3/0_-2 command 39, two raised outlines and elevations.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2615.pdf#page=18",
+      "use": "NYC Landmarks Preservation Commission, Sarah Moses, June 2019, LP-2615 p. 18. Broadway corner view. Two stacks of triplets, buff masonry, five-story shaft, pilasters and deep brown bracketed cornice. Report pp. 4–8 identifies lot, aliases and facade materials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2615.pdf#page=19",
+      "use": "NYC Landmarks Preservation Commission, Sarah Moses, June 2019, LP-2615 p. 19. Top street view. Left-hand framed office doorway and transom, shop entrance near corner, stone courses and red canopy stopping short of lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2615.pdf#page=20",
+      "use": "NYC Landmarks Preservation Commission, Sarah Moses, June 2019, LP-2615 p. 20. Lower photograph looking up Twelfth. Sill bands, centered spandrel ornaments, double-height fluted piers and distinct attic."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2615.pdf#page=21",
+      "use": "NYC Landmarks Preservation Commission, Sarah Moses, June 2019, LP-2615 p. 21. Long storefront view from east. Wraparound red awning, covered shopfront, narrow paired service lights and plain return. Report p. 8 confirms seven triplets plus one pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eventbrite.com/e/sold-out-emily-st-john-mandel-sebastian-junger-exit-party-tickets-1991122855059",
+      "use": "Strand Bookstore on Eventbrite, October 2026 event listing identifies sixth-floor venue as the Strand Building at 826 Broadway on 12th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, Office of Technology and Innovation, NYC Orthos 2024, level 20 rows 394164–394167 columns 308773–308776. North-up view shows pale wedge widening east, rear projection, two oblique raised rectangles, long dark edge fixtures, round tank south of center toward east and separate roofs and tanks to north. Visual observations only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.artbook.com/blog-event-jordan-roth-strand.html",
+      "use": "ARTBOOK December 2026 book launch listing confirms continued use of the Strand Building at Broadway and 12th Street."
+    }
+  ]
+}
