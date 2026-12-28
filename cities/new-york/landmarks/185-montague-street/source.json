@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/185-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "National Title Guaranty Company Building, 185 Montague Street (185–187), individual landmark LP-2587. NYC footprint polygon projected into city metres gives 355.73 square metres, 15.12 by 24.38 m at -19.724 degrees, with a 1.97 by 6.57 m west court. Rounded to centimetres in the main frame. Use polygon over nominal PLUTO 50 by 90 ft building. Roof field 196.216 ft (59.81 m). Shift tile 3/0_-10 #17 CityGML about -0.42,+0.83 m in street/depth axes to register corners and court at both levels. Simplified horizontal sections at 22.9,40.9,45.4,49.8,52.8,55.6,59 and 60.6 m including bulkheads. Small replacement square around local anchor (0.02,-0.02) excludes #21 (-15.54,1.70) and #24 (13.20,18.05). No planned or existing custom contacts. Narrow internal shell cuts for generated wall intrusions only (west under 1 cm along two contacts and east taper up to 14 cm at rear). East front has a slight survey separation widening to 33 cm, retain street line. New tall east neighbor occludes historic east wall, omitted hidden openings. PLUTO 1930, 15 floors vs LPC 16 stories. Interpret tall storefront with mezzanine, eleven full upper window rows and narrower crown with two glazed tiers and upper enclosure. Estimates include sash, floor spacing, abstract screen and relief, service flue, roof equipment and obscured side and rear openings. No signage or artwork reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002009, DOITT 60340, BBL 3002440013 (object 1034361). Adjacency check only at 3/0_-10 commands 21 (BIN 3335932, DOITT 102514) and 24 (BIN 3424482, DOITT 1283434).",
+      "use": "Position, angle, light court, plan and height check, survey anchor and adjoining wall limits.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002009, DOITT 60340, BBL 3002440013, 3/0_-10 command 17",
+      "use": "Eight matched roof faces for setbacks and roof elevations, registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3002009, DOITT 60340, BBL 3002440013, Brooklyn block 244 lot 13",
+      "use": "Lot label, building count, office class, frontage, date and floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf#page=14",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-2587, Sarah Moses 2017 street view, seven upper window bays and vertical buff brick piers over limestone."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf#page=15",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-2587, Sarah Moses 2017 top photo, pierced panels, broad left storefront with red canopy and right dark portal with light inset border marked 185."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf#page=16",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-2587, Sarah Moses 2017 upper detail, checker spandrels and three-bay crown with four raised fins."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf#page=17",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-2587, Marianne S. Percival 2016, west light court and north terraces, chimney and formerly exposed east elevation."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2587.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC 2017 designation, historic name, block and lot match, story count, materials and alterations."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/185_Montague_Street",
+      "terms": "reference-only",
+      "use": "Text only, address range 185–187 and historic alias."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.solil.com/wp-content/themes/solil/pdf/commercial-1711.pdf",
+      "terms": "reference-only",
+      "use": "Solil Management office listing confirms continued commercial use of 185 Montague Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto level 20 rows 394314–394316 columns 308770–308772. Narrow pale street roof edge, shadowed roof behind and extensive equipment on higher adjoining roof to east and north. Shadow and apparent roof displacement obscure small fixtures, so use survey levels for the tower and terraces."
+    }
+  ]
+}
