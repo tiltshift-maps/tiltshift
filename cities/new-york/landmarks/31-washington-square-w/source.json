@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/31-washington-square-w",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "31 Washington Square West, Washington Square Professional Building. One O8 building, 1845 per city records with 1968 alteration. The 5zhs ring (ignoring inconsistent shape_area) spans 8.41 by 33.76 m at 57.16 degrees. The 26 by 110 ft PLUTO values are nominal. In park-facing axes the generated survey is offset -0.70 m across and -0.59 m inward. Retain its surveyed width and lateral registration to meet 385 and 390 at -4.90 and 3.51, and stop at the back wall of 389 at 16.29. Restore the front to -16.88 and move the two internal steps with it, shortening only the rear run. No custom or planned party walls listed. Only the center anchor of 388 is masked. CityGML levels 19.1, 23.7 and 5 m interpreted as front parapet, maximum over core and rear extension. Use 71.16 ft (21.69 m) as main roof, with recessed sixth floor. Trim profiles, shades, bronze lobby divisions and door location, rear openings, terrace, core and vent layouts are estimates, especially in deep shadow.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008893, DOITT 428076, BBL 1005520061",
+      "use": "Photogrammetric ring, position, orientation and 71.16 ft roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520061, BIN 1008893, DOITT 428076",
+      "use": "Block 552 lot 61, address, six floors, class O8 and alteration year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 428076, BIN 1008893, BBL 1005520061, tile 3/-2_-2 command 388 and adjoining 385, 389, 390",
+      "use": "CityGML front step, high middle, low rear roof and generated wall offsets",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00552/0061.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photo, block 552 lot 61. Three vertical stacks of paired windows with pale projecting heads, shorter top row, low straight parapet. Base in shadow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/4abdba2ae56b3b82c5ed990f59570613-full.webp",
+      "use": "Zillow listing photograph of 32 Washington Square West, date unknown. To its right the much lower reddish brick infill has four upper tiers above a broad pale-framed base with russet panels. Two tall neighbors flank it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308748–308750 rows 394169–394172. Narrow shadowed strip between the U-shaped roof with tank and the tall corner block. Light front patch, scattered equipment on middle roof, darker rear adjoining cross building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.davidbrismandmd.com/",
+      "use": "Brisman Dental, current office address 31 Washington Square West, Suite 1R."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://traded.co/deals/new-york/office/lease/31-washington-square-west/",
+      "use": "Traded, 2021 medical lease, Washington Square Professional Building and variant 31 Washington Square Park West."
+    }
+  ]
+}
