@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/117-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "117 Christopher Street, one C7 building on Manhattan block 619 lot 44. Both city records give 1899, PLUTO lists 22 residential units and six floors. The footprint takes priority over nominal PLUTO 25 by 77 ft building dimensions. Projected in the city grid, it spans 8.107 by 24.958 m at 12.114 degrees, narrowing to 6.157 m across the opposed courts. Collinear vertices merged and coordinates rounded to mm. Roof 66.89 ft (20.39 m), estimated high point 22.07 m. Tile 3/-3_-2 command 366 has its anchor within 2 cm of center, with the same outline and no CityGML shift. The 1 m replacement also includes the coarser anchors. Neighbors 14 and 367 are about 7.7 m away. Both levels meet planned 119 on the west and 115 on the east at the NYC end walls, retaining both courts. West agrees within quantization. At 115 the generated west wall is about 0.04 to 0.10 m inside and its front about 0.9 m streetward. Narrow 0.136 m cuts wholly within the two east ends clip only the intrusion, preserving the neighbor front. No adjoining custom geometry present. Floor splits, colors, arch profiles, ironwork, shop details, court and rear fenestration, roof curb, housing and vents are estimates. No tenant branding or claim to current shop fit-out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011149, DOITT 462424, BBL 1006190044. Adjoining BIN 1011150 DOITT 253873 and BIN 1011176 DOITT 259979",
+      "use": "Photogrammetric outline, orientation, placement, roof height and shared edges at 119 and 115.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006190044, BIN 1011149, DOITT 462424",
+      "use": "Lot address, six floors, class and recorded age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent 115 Christopher Street, DOITT 259979, BIN 1011176, BBL 1006197501",
+      "use": "Check generated east party wall intrusion against the footprint of 117 for local clipping only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/sminor/48986480031",
+      "use": "lumierefl, Flickr, taken 2010, posted 2019. Street close-up of 117 shows dark green pilasters, paneled central door with radial fanlight, inset shop doors, flanking display windows and low ladder at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/117-christopher-street/4542",
+      "use": "CityRealty exterior, capture year unknown, viewed 2026. Four bays above shops, central green slanting escape, arched penultimate row, compact upper windows and plain pinkish parapet. Address and 22 units agree, use city records for year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://byflorr.com/places/kawaii-coffee-west-village",
+      "use": "FlorR, reviewed 2026. Current storefront listing also uses 117 Christopher St, no separate building name inferred."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/117-christopher-street-new_york?unit_type=rentals",
+      "use": "StreetEasy, reviewed 2026. Continuing rental identity under the same street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394164–394166 columns 308730–308732. Pale narrow roof between the green-backed roof at 119 and darker terrace at taller 115. Matching pinched middle, white square with dark center, lower gray patch beside it and small dark points toward street. Visual check only."
+    }
+  ]
+}
