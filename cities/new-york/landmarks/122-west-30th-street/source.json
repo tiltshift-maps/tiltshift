@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/122-west-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "124 West 30th Street, Bernstein’s four-story commercial loft on the 122–126 parcel (PLUTO 122, 1920). Local axes rotated -28.96 degrees from city metres. Photogrammetric frontage 35.74 m and overall depth about 43 m including narrow rear leg. PLUTO listing dimensions are nominal. BUILDING roof 72.48 ft (22.09 m), detailed CityGML steps 5.2, 15.4, 16.1, 18.7, 20.7, 23.9 and 24 m take precedence. Shifted tile roof joins about -0.55,+0.73 m in street axes to register with BUILDING. Perimeter rounded to cm with collinear vertices simplified. At both levels the west wall follows the finished Cass Gilbert (130 West 30th) sections at x = -18.145 m from y = 17.18 to -9.23 m, within 1 cm of BUILDING. Restored 0.295 m of blank wall and west pier without moving the sash or shops. Beyond the contact the 18.7 m roof continues to y = -13.29 and returns inward to the narrow rear leg. The leg retains its 0.45–0.49 m inset over the last 9.7 m to meet generated 234. East side follows BUILDING toward 120. Isolated previews still show generated 235 about 0.56 m inside the west edge and 251 offset east. Custom neighbors supersede those surfaces in the combined map. No shell cuts. Only anchor 248 falls inside the 4 m square mask. Estimated sash count, retail divisions, historical awning palette, sills, blind-side and rear openings, parapets, roof curbs, fans and rooflight details. Roof peak 24.94 m at both scales. No signage or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015149, DOITT 196437, BBL 1008050075",
+      "use": "Photogrammetric perimeter, orientation, center, party wall limits and nominal 72.48 ft roof",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015149, DOITT 196437, BBL 1008050075",
+      "use": "Lot identity, office class O5, year and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015149, DOITT 196437, BBL 1008050075",
+      "use": "Survey roof heights, stepped plan and adjoining edge checks in New York tile 3/0_1 command 248 against commands 234, 235 and 251",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/12097/122-126-W-30-St-New-York-NY-10001/",
+      "terms": "reference-only",
+      "use": "PropertyShark parcel listing viewed 2026, primary address 122 and alternate range 122–126 West 30th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://caselaw.findlaw.com/court/ny-civil-court/115619633.html",
+      "terms": "reference-only",
+      "use": "NY Civil Court 2023, ties 122–126 to managed address 124, retail ground floor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bernsteinre.com/properties/124-west-30th-street",
+      "terms": "reference-only",
+      "use": "Bernstein Real Estate active listing checked 2026, four-story Chelsea loft marketed as 124."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/769eaa_91e636d4a01a41459f9ed09d1c86533c~mv2.webp",
+      "terms": "reference-only",
+      "use": "Bernstein Real Estate, photo year unknown, viewed 2026. Looking along storefronts toward high neighbor, light stone bands, dark inset entrance, colored curved canopies and projecting window coolers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/769eaa_477eff22be5e48749c62fe5a04e89cea~mv2.webp",
+      "terms": "reference-only",
+      "use": "Bernstein Real Estate, photo year unknown, viewed 2026. Opposite oblique shows slim pale end piers and projecting sills, additional top ribbon crossbars and shuttered end bay under flat canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394109–394112 columns 308772–308775. Pale broken street roof with two dark ribs and square east feature, dark interior roof with raised rectangular outlines and west return, deep shadows behind. Equipment interpretation uncertain."
+    }
+  ]
+}
