@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/208-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Darling Building, a loft co-op with retail through to 1130 Broadway. NYC BUILDING vertices projected in the pack frame give centroid -73.98876214, 40.74328492, area 330.72 m², frontages 8.804 m (Fifth) and 9.299 m (oblique Broadway), 39.33 m maximum axial extent. Local +X is -28.2544 degrees from east. Redundant straight-run points omitted, retaining both shallow Fifth returns. Used the polygon itself over inconsistent shape_area metadata and nominal PLUTO dimensions. 1894, one building per PLUTO. Seven exterior levels per LPC and photos despite eight on tax roll. No evidence for a full extra floor. Registration to tile 3/0_0: CityGML corners are about +0.54 m X and -0.76 m Y relative to BUILDING. Followed command 202 at Broadway and along 206 (201, Y -5.187 to -5.16, stepping to -5.579). Matched 210 Cross Chambers custom wall along 203 at Y 3.56–3.57 with ~3 cm clearance, north return at X 16.95. Kept Fifth on BUILDING X 18.881 with full 8.804 m width translated down-block, shortening south return to 1.53 m. Registered area 324.05 m². 3 m square replace selects only 202 (0.017,0.006), excluding 201 (0.91,-8.52) and 203 (-2.20,8.89). No cuts. CityGML deck 29.3 m and 4.04 by 3.04 m bulkhead to 32.6 m. BUILDING 98.29 ft informs cornice at 29.96 m. Estimated floor spacing, doors, ironwork, brackets, palette, roof plant, glazed monitors and tank to 36.11 m at both levels. No lettering or artwork. The 210 all-height projection still crosses the plan by 1.54 m² at six short projections separate from its main wall. Preserved these overhangs. Individual preview uses generated neighbors. Occupancy sampled at pane centers in both meshes. Cornice courses meet at 28.99 m with embedded backs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015622, DOITT 569441, BBL 1008270042 (context only: BIN 1015621, DOITT 345305, BBL 1008270041 and BIN 1015623, DOITT 526239, BBL 1008270043)",
+      "use": "Photogrammetric perimeter, centroid, Fifth facade, height, age and comparison with registered party walls",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015622, DOITT 569441, BBL 1008270042 (context only: BIN 1015621, DOITT 345305, BBL 1008270041 and BIN 1015623, DOITT 526239, BBL 1008270043)",
+      "use": "Tile 3/0_0 command 202 roof planes, bulkhead, Broadway and party lines shared with 201 and 203, anchor checks",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015622, DOITT 569441, BBL 1008270042",
+      "use": "Lot address, class, age and reported floor count for comparison",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf#page=74",
+      "terms": "reference-only",
+      "use": "NYC Landmarks Preservation Commission, Madison Square North designation, 2001. Block 827 lot 42, 1130 Broadway, Berg & Clark for Darling, seven levels, altered two-story base, framed bays and metal cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/208-fifth-avenue/1838",
+      "terms": "reference-only",
+      "use": "CityRealty current co-op listing and Darling Building name."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.heydayskincare.com/pages/nomad",
+      "terms": "reference-only",
+      "use": "Heyday confirms active retail address at 1130 Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hatchingcatnyc.com/2017/04/01/town-topics-office-cats/",
+      "terms": "reference-only",
+      "use": "P. Gavan, 2017. Historical 1128–30 Broadway variant, Town Topics offices and source of Fifth photograph."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hatchingcatnyc.com/wp-content/uploads/2017/04/208FifthAvenue2017-1024x768.jpg",
+      "terms": "reference-only",
+      "use": "P. Gavan, The Hatching Cat, 2017. Fifth Avenue between lower gray neighbor and tall projecting bays of 210. Dark green spandrels, banded sides, small attic triplet and tank above cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8f/8f6f2f018513429552888ee78f3e6da173c18bbd/208-fifth-avenue-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photo 00, year unspecified, viewed 2026. Opposite frontage identified by tall bay neighbor to left and red brick to right. Three large sash per row, deep bracket shadow, pale two-floor surround and dark canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308778–308781 rows 394126–394128. Pale through roof between darker narrow roof to south and large plant/deck to north. Round tank near Fifth, rectangular glazed-looking areas toward Broadway and near tank, dark raised masses along opposite sides near middle. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/history/turning-back-the-hands-of-time/",
+      "use": "Flatiron NoMad Partnership history confirms twin elevations, seven stories, former Lincoln Trust occupancy and 1130 Broadway."
+    }
+  ]
+}
