@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/229-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Taglialatella Galleries at 229 Tenth Avenue, a two-storey 1938 commercial building. Photogrammetric plan in city metres 30.452 by 7.638 rotated -28.905508 degrees, roof 27.37 ft (8.34 m). PLUTO lists 100 by 24.67 ft. Avenue and rear at X ±15.226. Registered adjoining CityGML fronts sit roughly 0.55 m farther east along local X and walls about 0.75 m south. South edge Y -3.812 matches custom 227 (+3.80 in its frame) within a centimetre of projected survey -3.819 to X -0.758, then continues to rear Y -3.819. Removed the former 11.41 m² overlap at both scales and refitted storefront, escape, cornice and roof. Isolated previews still show the shifted generated 227 with a temporary gap. North follows existing generated wall Y 3.056–3.092 instead of 3.819, returning to surveyed rear corner. Only target anchor (-0.012,-0.029) in 2 m square replacement. No cuts. Recess, floor division, frames, escape, ladder, plain yard wall, coping, seams and rear service equipment are estimates. Maximum 9.06 m at both scales. One display and one upper pane lit out of nine. No lettering or art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012356, DOITT 604191, BBL 1006950037",
+      "use": "Photogrammetric outline, angle, roof height and replacement. Checked south BIN 1012355, DOITT 742045, BBL 1006957501, north BIN 1083568, DOITT 996629, BBL 1006957504 and rear BIN 1090215, DOITT 1279527, BBL 1006950028.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006950037, BIN 1012356, DOITT 604191",
+      "use": "Lot address, 1938 date, two floors, K2 classification, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996629, BIN 1083568, BBL 1006957504 and DOITT 742045, BIN 1012355, BBL 1006957501",
+      "use": "Tile 3/-2_2 command 29 north wall fit and command 0 south offset check only. Command 1 has no CityGML roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://static-assets.artlogic.net/w_500,h_500,c_limit/exhibit-e/5522e07707a72c467b82d9d3/23aef7ccbd7d2f4f5260fc95b8de6a4e.jpeg",
+      "terms": "reference-only",
+      "use": "Taglialatella Galleries, June 2016 move announcement, street photo of separate left door, recessed right glazing, five upper lights and offset iron platform with ladder beneath projecting brick courses."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static-assets.artlogic.net/w_500,h_500,c_limit/exhibit-e/5522e07707a72c467b82d9d3/bc76ac48dee5cbfc3089baae4cdb72e8.jpeg",
+      "terms": "reference-only",
+      "use": "Taglialatella Galleries, 2016 grand opening montage, middle-left photograph looking up at the completed gallery. Red brick upper wall, iron rail stack and dark jambs framing a broad display window."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.taglialatellagalleries.com/gallery",
+      "terms": "reference-only",
+      "use": "Taglialatella Galleries, current listing checked in 2026. Two-storey NYC flagship at 229 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308733–308736 rows 394107–394109. Long narrow flat roof between taller buildings with mostly clear central span, pale rear service cluster beside High Line and open yard behind shorter southern neighbor. Shadow obscures detail. Visual checks only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://taglialatellagalleries.com/news-archive/announcement-taglialatella-galleries-nyc-is-moving",
+      "use": "Gallery announcement, June 2016. Confirms 231 was the previous location and 229 the new full building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.taglialatellagalleries.com/news-archive/grand-opening-229-tenth-avenue",
+      "use": "Taglialatella Galleries, 2016. Opening montage context and two-storey occupancy."
+    }
+  ]
+}
