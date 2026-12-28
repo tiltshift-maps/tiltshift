@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/525-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "525 Broadway at the southwest corner of Spring, an eight-story brick office and bank building in the SoHo-Cast Iron Historic District. One parcel also indexed as 525–527 Broadway and 92–94 Spring Street. The 1920 municipal year and 1924 listing year disagree, so no construction date is assumed. NYC BUILDING projected with the pack scales gives 15.152 by 30.322 m at 56.504739 degrees CCW, retaining the slight shear and combining collinear vertices. PLUTO nominal building dimensions 50 by 98 ft. Local X follows Broadway. Survey 402 anchor near (0.02,0.02) alone falls in the central 3 m square. Shifted CityGML outlines approximately +0.70 m X and +0.61 m Y to the footprint, regularizing interior edges. Both levels meet planned 523 Broadway at X about -7.58 and planned 96 Spring at Y 15.161. No existing custom contact. Generated 523 ends near -8.28 so a temporary gap remains until its correction. Clip only within the rear strip Y 14.4–15.16 where generated 96 starts near 14.54, keeping both neighboring anchors. Used matched CityGML heights for consistency with adjoining roofs (96 Spring main 38.4 m), 39.9 m main vs BUILDING 115.75 ft or 35.28 m, 14 m low return, 42.6, 45 and 43.2 m upper volumes. Heights uncertain. Estimated vessel top 47.13 m, roof fixtures, lights, court windows, floor divisions, arch proportions, bronze grids, cornices and stone details. Original forms without signage. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007248, DOITT 502063, BBL 1004840009, objectid 1024804. Shared lines with BIN 1007249 DOITT 469382 BBL 1004840011 and BIN 1007247 DOITT 748608 BBL 1004840003",
+      "use": "Photogrammetric perimeter, placement, party lines and roof-height comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004840009, BIN 1007248, DOITT 502063",
+      "use": "Lot 9, block 484. Address, office use, one building, eight floors and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 502063, BIN 1007248, BBL 1004840009. Tile 3/-2_-4 command 402 with adjacent 401 (DOITT 469382 BIN 1007249 BBL 1004840011) and 195 (DOITT 748608 BIN 1007247 BBL 1004840003)",
+      "use": "Five roof planes, common walls, anchor and clipping checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.manhattes.com/PDFs/525_Broadway-18.pdf#page=1",
+      "use": "The Manhattes Group, 2008 brochure, capture date unknown. Left corner photograph shows three pairs across Broadway, five plus a narrow end bay on Spring, patterned stone belt, brick shaft and arched attic with pale piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2020/09/Chase-1024x768.jpg",
+      "use": "SoHo Broadway Initiative, 2020 retail roundup. Corner entrance photograph shows dark double doors, fluted jambs with projecting capitals, broad stone plinth and red brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/soho-broadway-retail-roundup/",
+      "use": "2020 bank renovation and southwest corner identification."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/342605568/525-broadway/",
+      "use": "Broadway and Spring address ranges for the same building, eight floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marketplace.vts.com/listing/525-broadway-new-york-ny-2/6d7996a2-47e3-4620-8ce0-329dbff84d9e",
+      "use": "Office leasing evidence at 525 Broadway and alternate year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200211/525-Broadway.pdf#page=18",
+      "use": "Kutnicki Bernstein Architects, 2020 LPC documentation of separate south lobby and bank entrance on Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpmorganwealthmanagement.chase.com/advisor/ny/new-york/525-broadway-8747",
+      "use": "Chase address listing confirms continued bank identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394203–394206 columns 308748–308750. White corner roof, two dark rectangular glazed forms, line of machinery near Spring, raised forms along the southern edge, round feature by the shaded rear recess and pale rear bulkhead beside 96 Spring. Vessel type and details uncertain."
+    }
+  ]
+}
