@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/500-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Park House Chelsea at 500 West 22nd Street / 197 Tenth Avenue. PLUTO reports 2020 and ten homes plus one other unit. NYC marks construction in 2022, consistent with completion reporting. Projecting footprint vertices in city metres gives about 23.64 x 15.27 m on the street sides, rotated -29 degrees. Retained the slight skew and both facade lines. The raw south endpoints at local y -7.624 and -7.586 meet the extended tile 101 line at -7.628 and -7.673 after adjustments of 4 and 87 mm. West wall follows footprint beside 110 with centimetre rounding clearance then its rear notch. No CityGML planes in these three records, no adjacent custom mesh. Only command 109 at local (-0.002,-0.007) inside 3 m square mask, adjacent anchors at (-1.075,-11.607) and (-15.469,0.566). No cuts. Use 100 ft (30.48 m) as parapet datum and estimate access housing to 32.64 m at both scales. Estimated 3.59 m residential spacing, NW terrace about 9.4 by 6.9 m, roof deck, screens, plant, skylight, vegetation, openings, lobby recess and canopy dimensions. West bays above lower neighbor inferred, south treated as blind party wall. Original details and colors. Photos for visual observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1078398, DOITT 1296653, BBL 1006937505 (base 1006930037). Adjacent BIN 1012313, DOITT 777543, BBL 1006930036 and BIN 1078399, DOITT 715085, BBL 1006937504",
+      "use": "Target outline, center, orientation, roof datum and anchor. South and west wall checks using full-detail tile -3_1 commands 101, 109 and 110.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006937505, BIN 1078398, DOITT 1296653",
+      "use": "Lot address, class RM, age, eight floors and unit counts.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2025/01/20220216-Selldorf-Parkhouse-Nicholas-Venezia-05-WEB.jpg",
+      "use": "Selldorf Architects / Nicholas Venezia, 2022. Corner view at dusk shows tall narrow openings, two brick tones, wrapping metal canopy and corner retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2025/01/20220216-Selldorf-Parkhouse-Nicholas-Venezia-02-B-WEB.jpg",
+      "use": "Selldorf Architects / Nicholas Venezia, 2022. Tenth Avenue elevation shows six bays, seven upper rows, thin projecting heads, glazed transition courses and service vent at south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2025/01/20220216-Selldorf-Parkhouse-Nicholas-Venezia-07-WEB.jpg",
+      "use": "Selldorf Architects / Nicholas Venezia, 2022. West 22nd entrance has pale walls, central dark round post, stairs and sloped approach behind the street line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2024/11/Park-House-Chelsea-e1737048542274.jpg",
+      "use": "Selldorf Architects, posted 2024, capture year unknown. Ten bays on 22nd reduce to six along top floor with a west terrace and planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/projects/park-house-chelsea",
+      "use": "Architect confirms duplex roof decks, terrace on seventh floor, glazed brick and retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2022/07/park-house-reaches-full-completion-at-500-west-22nd-street-in-west-chelsea-manhattan.html",
+      "use": "July 2022 completion, alias 197 Tenth Avenue and canopy planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2022/01/park-house-completes-construction-at-500-west-22nd-street-in-chelsea-manhattan.html",
+      "use": "Lobby street, accessibility ramp and dark mechanical grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/homedetails/500-W-22nd-St-Unit-PHA-Manhattan-NY-10011/20I73X_pid/",
+      "use": "Park House Chelsea identity and penthouse terraces overlooking High Line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308731–308733 rows 394111–394114. Corner east of High Line. Open east perimeter, shadowed northwest terrace area, pale caps on dark central and western volumes, blue-green feature and southern equipment row beside lower white roof."
+    }
+  ]
+}
