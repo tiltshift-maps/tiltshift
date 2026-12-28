@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/26-court-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Court and Remsen Building, Borough Hall Skyscraper Historic District. NYC footprint in pack metres at -20.21175 degrees gives a 41.966 m Remsen front, 27.541 m Court return and 21.07 by 8.38 m rear recess. North survey y 15.495 adjusted to Montague–Court. Checked both installed meshes in local axes along x -1.803 to 19.093. Main y 15.455, belt y 14.910 at 61.15–61.71 m, crown 15.245 at 62.08–62.80, lower band 15.155 at 12.98–13.31. Recesses allow 5 mm clearance. Followed segmental glazing at y 15.380 from 0.35 to 12.78, near piers 15.205, mullions 15.330 and rail 15.290 at 7.72–7.88. Followed vertical strips at 15.315 above 13.50 including the end at Court, shortening two cornice ends to meet it. Far follows the simpler installed arches and end strip without intermediate strips, rail, mullions or piers. Single reveals connect depth changes. No north cut. Above contact the original y 15.456 setback profile remains. Batch neighbor 175 Remsen meets the west footprint from x -22.861 to -22.870. Tile 3/0_-10 command 4 reaches x -22.43 to -22.46, so a narrow cut ending at -22.39 trims just that intrusion inside our wall. Command 3 anchor (-.02,.01) alone in 3 m square. Registered CityGML street edges around x 19.52 and y -12.86 corrected by about -0.43,+0.82 locally, keeping the street lines and simplifying shallow returns. Terrace breaks at roughly 65,69,73,76,79.5,83,89,93 and 100 m snapped to storeys. PLUTO 29 floors versus LPC 30, interpreted as double-height retail including mezzanine plus three base rows and 26 upper rows. Footprint roof 362 ft (110.34 m), CityGML high face 111.2 m used as equipment maximum. Hip slopes, patina, vents, window spacing especially Remsen and rear, shop infill and cornice ornament estimated. Temporary construction sheds omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002094, DOITT 162584, BBL 3002500001 (object 1079491), adjoining BIN 3002095 DOITT 7166",
+      "use": "Site center, street lines, party wall, reentrant plan and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 162584, BIN 3002094, BBL 3002500001, tile 3/0_-10 command 3 and adjacent DOITT 7166 command 4",
+      "use": "Registered roof faces, setback levels, replacement anchor and adjoining survey intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002500001, BIN 3002094, DOITT 162584",
+      "use": "Lot address, district, office use, year and floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=32",
+      "use": "NYC LPC, 2011 designation report pp. 26–27, photo date unspecified. Block 250 lot 1, 22–30 Court Street and 177 Remsen Street, name, four-story stone base, center entrance, secondary service bay, brick rear and pitched roof. Street photo shows dark shop openings below three broad arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/26-court-st-brooklyn-ny-11242/cs22875674",
+      "use": "CityFeet listing viewed 2026, continuing office and retail identity at 26 Court on Remsen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672938169059-4P5EZ9FW2EEW8AV6GH97/P1010199+2.jpg",
+      "use": "Kamen Tall Architects, 26 Court Street project, capture year unknown, reviewed 2026. Full Court elevation from street, paired flank windows and five central shafts with dark spandrels, staggered shoulders and patinated hip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/78ad5199-caf9-4bab-9e67-17cdc6623682/IMG_0042.jpg",
+      "use": "Kamen Tall Architects, 26 Court Street project, capture year unknown, reviewed 2026. Lower street view, light masonry joints and segmental fanlights, darker wall above framed transition row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/b9bb1a6c-2c3e-4658-9209-551f6cc521d0/IMG_0001.JPG",
+      "use": "Kamen Tall Architects, 26 Court Street project, capture year unknown, reviewed 2026. Crown close-up, triple arches and green eave."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/8503ac0b-3eeb-4da1-8292-c97c8484a444/IMG_0044.jpg",
+      "use": "Kamen Tall Architects, 26 Court Street project, capture year unknown, reviewed 2026. Stepped ledges with pendants and flanking paired arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308772–308775 rows 394317–394320. Corner south of Montague–Court, lower western neighbor, long hipped cap with dark or brown roof surfaces, light strip and smaller rectangular fixture in summit well. Color uncertain during facade work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kamentallarchitects.com/projects/26-court-st",
+      "use": "Kamen Tall Architects project page, reviewed 2026. Identifies the restoration photos, masonry and terra cotta tower and 30-story description."
+    }
+  ]
+}
