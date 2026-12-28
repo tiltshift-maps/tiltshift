@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/17-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1912 office and retail corner, 12 floors. NYC footprint in map metres is 43.19 by 15.33 at -28.66 degrees. Its 147.64 ft roof is about 45.0 m. Used the 45.4 m CityGML deck, 42 m NW pocket and 48.6, 49.3 and 49.5 m upper roofs, simplifying collinear vertices. Tile 3/0_-1 command 164 is shifted about +0.55 x and -0.74 y in building axes. Preserve footprint street faces x 21.59 and y -7.66 and trim to generated west steps of 168 at x -21.05 (range -21.08 to -21.03) and north 171 at y 6.92 from x 2.64. No adjacent custom geometry. Central 8 by 5 m mask selects only 164 at (0.01,0). No cuts. Three triplets across the park, nine groups estimated along 15th. Estimated floor spacing, ornament, openings toward court and rear, storefront arrangement, blank fascia color, west central roof room, equipment, skylights and tank dimensions. Tank top limited to survey maximum at both scales. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016074, DOITT 70773, BBL 1008430020",
+      "use": "Placement, street lines, roof height and footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016074, DOITT 70773, BBL 1008430020",
+      "use": "Tile 3/0_-1 command 164 roof polygons and heights, party boundaries checked against 168 and 171",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016074, DOITT 70773, BBL 1008430020",
+      "use": "Office use, lot address, 1912 date and twelve floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.squarefoot.com/building/ny/new-york/17-union-square-west/6f63e81e-0593-458d-94d1-e83422d64d44",
+      "use": "SquareFoot address listing links 17 and 19 Union Square West to 25 East 15th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://content.cushmanwakefield.com/api/public/content/0c916c5affba4d6c93bb0f4bef086d16?v=15b6419f#page=2",
+      "use": "Cushman & Wakefield Q3 2026 retail report records a new lease at 19 Union Square West, supporting continued use. Current fit-out unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:17-27_Union_Square_West.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Left building has three triplets of dark sash windows, inset panels, round heads at the summit and green projecting cornice beside Carlyle."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/6542bf70d390dd24026caa6d/t/65a046604dda754779ea3a12/1705002592935/%7B38d93ffb-1a11-40d7-ad59-2570e7e74f40%7D_19_Union_Square_West_2024.pdf#page=1",
+      "use": "JLL 2024 retail flyer cover photograph, capture date unknown. Northwest corner at 19, pale coursed piers, large display glass, central park-side doors, deep blue fascia and black second-floor transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Sundown,_East_15th_Street_(50098026731).jpg",
+      "use": "Wikimedia Commons, July 2020. Right side shows the long return with repeated grouped sash, dark shop divisions, a closed panel between displays and ornament at pier heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308770–308773 rows 394153–394156. Long corner roof south of green rimmed neighbor, west tank, pale west blocks, light central cap with paired skylights and equipment near park edge."
+    }
+  ]
+}
