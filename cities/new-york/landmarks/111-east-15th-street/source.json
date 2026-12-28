@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/111-east-15th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Former Century Association clubhouse, later Century Center for the Performing Arts, now TBN NYC. The seven survey vertices reduce to a 15.373 by 31.038 m rectangle rotated -28.451 degrees in the city grid. Used the polygon over the PLUTO 60 ft building depth given the connected rear hall and 103.25 ft lot. Four levels include the low base and mansard. Footprint height 43.65 ft (13.30 m) agrees with the middle roof. Registered the CityGML partitions about 0.53 m west and 0.75 m back in facade axes to fit the footprint, retaining 7.7, 13.4 and 17 m tiers and interpreting the narrow 14.7 m front strip as part of the slope. Both versions peak at 17 m. Command 55 anchor within 2 cm of center, 3 m square mask only. West survey neighbor 54 projects roughly half a metre into the shared wall, so trim and bays stay clear of the occupied edge. East building 57 abuts. No neighbor masked. Estimated story divisions, arches, stone trim, mansard pitch, canopy, rear openings, mechanical units, ducts and colors. Blank signs and pole only. Night rooms repeat across scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017790, DOITT 207294, BBL 1008710010",
+      "use": "Photogrammetric plan, center, bearing and 43.65 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017790, DOITT 207294, BBL 1008710010",
+      "use": "Block 871 lot 10, address, 1869, four levels, one J9 building and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017790, DOITT 207294, BBL 1008710010",
+      "use": "CityGML tiers and notch from tile 3/0_-1 command 55, with adjacent roof edge checks against commands 54 and 57.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tbn.org/studios/nyc",
+      "use": "Trinity Broadcasting Network, undated, checked 2026. Current NYC studio and theater at 111 E 15th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:Century_Association_(15th_Street_building)",
+      "use": "Wikimedia Commons, checked 2026. Former clubhouse at 109–111 East 15th, originally 42, distinct from later 43rd Street clubhouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Century_Association_111_East_15th_Street.jpg",
+      "use": "Wikimedia Commons historical description, 2011. Former Century Center use and 1869 clubhouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Century_Association_111_East_15th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Three keyed dormers, dentils, segmental sashes and broader central opening above entrance. Older red canopy superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/E_15_St_Jul_2025_11.jpg",
+      "use": "Wikimedia Commons, July 2025. TBN frontage with dark curved canopy, low gray rusticated base, grilled openings, brick and pale stone between taller west and brick east buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308778–308780 rows 394157–394159. Light front roof with bent runs, inset middle, narrow east return and rear equipment between dark western roof and long eastern neighbor. Qualitative only."
+    }
+  ]
+}
