@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/485-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Oppenheim Collins store, modeled before redevelopment. PLUTO reports one 1921 O5 building, five floors. Four visible stories follow the photographs and DOB existing-story count. No fifth full street floor inferred. The full demolition filing still shows objections on review, despite mechanical means approval. Tenants and precise current storefront finishes are uncertain. The footprint ring, not the inconsistent scalar area, gives about 2646 m², 33.58 m straight Fulton, 37.96 m Lawrence and 29.07 m Bridge with a rounded return. Axes rotated -2.769 degrees. Footprint roof field 91.30 ft (27.83 m) is intermediate. Tile 3/1_-11 #69 supplies main deck 23.9 m and raised volumes at 26.9, 27.9, 28.2, 28.3, 28.4, 30.3 and 30.9 m. Roof outlines simplified in local axes after shifting CityGML 0.13 m west and 0.91 m north from matched Fulton tip and Bridge corners. Only #69 anchor (0,-0.02) in 4 m square. No cuts. Pending 487 Fulton joins x=8.074 from y=-35.01 to -15.97 at both levels. Generated #68 currently stands about 0.17 m outside this line and #65 about 0.90 m south of the return. Kept these registration gaps outside the footprint. #70 follows the stepped NW boundary. Checked compiled 388 Bridge podium at both scales in local axes. Retained north wall at y=19.945 (survey 19.947 rounded to 5 mm) against y=19.950–19.986. Both levels clear the combined projections with five panel pockets, including narrow mullion, transom and four pier recesses at z=0.335–6.09 m, and tapered belt pockets only at 6.27–6.625, 10.83–11.175 and 14.465–15.21 m (minimum y=19.640, 19.865 and 19.730). No change to street line. Shopfront scheme recalls leasing photo, not confirmed current occupancy. Estimated bay modules, parapet, muted shop colors, mechanical arrays, vents and cornice relief. Bridge elevation extrapolated from main elevations. No signage reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000404, DOITT 744445, BBL 3001520006, object 38728. Shared line with BIN 3000403 DOITT 403467. Context BIN 3000405 DOITT 712754 and BIN 3000400 DOITT 836049.",
+      "use": "Photogrammetric footprint, orientation, replacement anchor and height check, survey party walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 744445, BIN 3000404, BBL 3001520006, tile 3/1_-11 command 69. Context DOITT 403467 and 836049 (68 and 65).",
+      "use": "Main deck and raised roof faces, registration and adjacent wall checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001520006, BIN 3000404, DOITT 744445",
+      "use": "Lot address, commercial use, age and reported floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=3000404",
+      "use": "NYC DOB NOW job filings checked 2026-12-28 for identity and status only. 151 Lawrence, 400 and 402 Bridge and 485 Fulton share this BIN. B01426676-I1 lists four existing stories and objections, S3 approves mechanical means.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.jll.com/en-us/newsroom/jll-arranges-sale-of-downtown-brooklyn-development-site",
+      "use": "JLL September 2026 sale announcement distinguishes the two-property redevelopment site including 147 Lawrence from this corner building.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/63b45ea821271a14867edece_485%20Fulton%20Street%20Block%20v12.pdf#page=1",
+      "use": "KSR 2023 leasing brochure, straight-on Fulton storefront photograph, PDF object 633, capture year unknown. Eight tall metal bays above three storefronts with different widths, pale surround in middle, dark eastern portal and tan western base.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://hushstreet.com/wp-content/uploads/2026/10/oppenheim-collins-485-fulton-1024x683.jpg",
+      "use": "Tdorante10, December 2022 via Hush Street, corner photo. Curved gray return, tall three-part windows with decorated iron spandrels, dentils below projecting balustrade, paired attic openings and raised crest. Former Oppenheim Collins Building.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://hushstreet.com/485-fulton-street/",
+      "use": "Hush Street 2026 caption identifying former building and December 2022 street photo.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308786–308790 rows 394325–394329. Pale fan-shaped roof at rounded southwest corner, banks of machinery near Lawrence and north center, long NW bulkhead, two rectangular raised roofs toward Bridge and a narrow adjoining Fulton roof at southeast notch. Qualitative only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?bin=3000404",
+      "use": "NYC DOB NOW approved permits checked 2026-12-28. None of the 13 entries for BIN 3000404 is for full demolition. This supports continued existence with the October report but cannot rule out recent work or reporting lag.",
+      "terms": "reference-only"
+    }
+  ]
+}
