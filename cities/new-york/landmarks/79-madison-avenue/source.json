@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/79-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1925 O6 corner office building. Local origin midway between opposite BUILDING corners, x along 28th at -28.589 degrees. Footprint 45.57 by 29.70 m with 7.64 by 6.44 m rear notch. Retained compiled CityGML street lines and rear notch (original extent 45.61 by 29.71 m, shifted about +0.55 x and -0.74 y in street axes). At 89 Madison the finished Emmet Building sections supersede the shifted generated neighbor in isolated previews. Both detail levels extend the north edge by 0.73–0.76 m to BUILDING y=14.85, from the Madison wall end x=-22.23 to the court at x=1.08. Emmet trim farther west remains clear. The west end recedes to -21.59 and -18.96 at the two setbacks. Above 61.1 m only the adjoining roof house portion x=-10.85 to -8 meets the shorter Emmet run, estimated from the 62.17 m section. No neighbor cut. The six CityGML roof elevations are 47.7, 50.3, 61.1, 65.9, 66.1 and 71.5 m, the latter close to BUILDING 232.35 ft (70.82 m). Mask 5 m square at local command 8 anchor (-0.71,-0.43), next eastern and northern anchors (26.83,-1.08) and (-8.63,30.56) excluded. Used 16 physical levels per PLUTO including the three-level base, nine shaft rows, short step and three recessed rows. Marketing counts to 17 but omits 13. Estimated floor intervals, five by eight bay spacing, trim, tones, retail divisions, side windows and mechanical plant. Simplified relief and roof services. No photographic measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016900, DOITT 127725, BBL 1008580022",
+      "use": "Photogrammetric outline, orientation, location, construction year and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580022, BIN 1016900, DOITT 127725",
+      "use": "Block 858 lot 22 address, office class, year and story count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 127725, BIN 1016900, BBL 1008580022, new-york/3/1_1/8",
+      "use": "Six CityGML planes in the compiled survey for perimeter, terraces, roof houses and heights. Compared surrounding survey anchors and party edges for placement and masking.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://79madisonave.com/",
+      "use": "Property leasing site identifies the northeast corner of Madison and 28th, Deco entrance and advertised 17 stories. Floor list jumps from 12 to 14."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/79-madison-avenue-manhattan",
+      "use": "LeaseMark lot identity check for 79–87 Madison and 23–27 East 28th, distinct from 89 Madison."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/10/williams-equities-michael-t-cohen-robert-getreu-andrew-roos-office-new-york/",
+      "use": "Commercial Observer October 2026 interview confirms the 2025 conversion offering did not find a buyer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/03/Will-Silverman-79-Madison-Avenue-credit-PropertyShark.jpg",
+      "use": "PropertyShark via Commercial Observer, published March 2025, capture unknown. Street corner at right in composite. Buff brick piers, pale upper belt, grouped sashes, long return with service openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-images.wework.com/images/83B7FAE2-37FE-11E6-8BC6-0A488AF3E541/83b7fae2-37fe-11e6-8bc6-0a488af3e541_0.jpg",
+      "use": "WeWork, year unknown, reviewed 2026. Sidewalk photo shows entry at north end of Madison, dark framed doors and lamps, shallow arched heads, reddish spandrels and pale relief above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://79madisonave.com/wp-content/uploads/2022/04/001-_MG_4432.jpg",
+      "use": "79 Madison Ave leasing site, April 2022 upload, capture unknown. Dusk view down Madison shows five bays, triples divided by narrow raised ribs, pale band below stepped floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308788–308791 rows 394122–394125. Light corner roof with two dark banks of equipment, paired rear roof houses, narrower eastern enclosure and L-shaped street terraces. Adjacent green roof features belong to the building north."
+    }
+  ]
+}
