@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/228-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Victoria Building, now 230 Fifth Avenue (New York MarketCenter). The office building (1915 per city records, 1914 per GFP) occupies 228–232 Fifth Avenue, 2–4 West 27th Street and 1148–1156 Broadway. PLUTO lists one 20-floor building. The two street photographs and owner view guide the modeled street rows (three base, twelve shaft and four decorated top rows with the remaining level represented by roof structures). LPC describes five upper floors plus a penthouse, so floor accounting is uncertain. Center and small replacement mask at the survey anchor. Used the union of CityGML faces in 3/0_1 command 125 rounded to centimetres, simplifying straight edges, rotated -29.049 degrees. Fifth frontage 19.39 m, 27th 74.53 m, Broadway 29.38 m plus 3.75 m chamfer. The photogrammetric outline agrees in shape but is offset about 0.56 m toward Broadway and 0.74 m toward 27th in local axes from the pack, so the pack edges control at party walls. Closest neighboring anchor 23.07 m east along the local axis and 10.48 m south, outside the 4 m square mask. Footprints roof 282.04 ft (85.97 m) falls between CityGML terrace 81 m and highest service roof 88.4 m. Both levels retain that maximum. Roof blocks simplified to survey extents. Story spacing, ornament, colors, south windows, Broadway portal position, four tank sizes, terrace furnishings and seasonal domes estimated. No imagery incorporated. No pending adjoining lots listed. Retained the reviewed pack wall lines against 1140 Broadway and 226 and 224 Fifth. The generated roof faces have centimetre-scale seams at the shared edges. No neighbor cuts. Both views keep eight transparent domes, six red parasols and two seating rows. Overview uses eight-sided shells with one hoop, six-sided canopies on slim posts and single green planter blocks. Seasonal layout and counts are illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015654, DOITT 558022, BBL 1008280041",
+      "use": "Photogrammetric footprint, placement, 282.04 ft roof cross-check and identity",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015654, DOITT 558022, BBL 1008280041",
+      "use": "Block 828 lot 41, office class, 20 floors and 1915 completion",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015654, DOITT 558022, BBL 1008280041",
+      "use": "Tile 3/0_1 command 125 roof planes, deck heights and aligned party walls. Checked adjacent commands 124 and 126–128 for clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf#page=81",
+      "use": "NYC Landmarks Preservation Commission, Madison Square North designation report pp. 76–77. Block, lot, aliases, frontage bay counts, brick shaft, limestone base, terra cotta crown and lot-line windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf#page=206",
+      "use": "NYC LPC, Carl Forster 2001, left photograph. Three pairs on Fifth turn onto long repeated bays along West 27th above broad show windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf#page=206&view=FitV",
+      "use": "NYC LPC, Carl Forster 2001, right photograph. Broadway end has a narrow clipped corner, five paired groups and deep upper cornice with hanging ornaments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/7cce.../7cce6325946406ab4fc2bc49d12f4a1ac0e24db063d1f20a3f6fd0af5df6bae1-large.jpg",
+      "use": "GFP Real Estate, year unknown, Fifth Avenue exterior. Light cream brick, darker sash, arch above left entrance, two dark shop canopies, recessed upper pier panels and raised parapet blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/index.php/properties/230-fifth-avenue",
+      "use": "GFP Real Estate property listing confirms current 230 Fifth Avenue identity and MarketCenter use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://230-fifth.com/",
+      "use": "Venue confirms active rooftop and 1150 Broadway address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI Orthos 2024, level 20 columns 308778–308783 rows 394121–394126. Four tan tank tops in a square south of the terrace, row of pale domes facing 27th, red umbrellas at the wider Broadway end, mechanical strip toward Fifth and stepped southern boundary beside lower roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://230-fifth.com/location/",
+      "use": "230 Fifth Rooftop confirms the 1150 Broadway entrance and transparent seasonal enclosures."
+    }
+  ]
+}
