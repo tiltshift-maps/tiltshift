@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/80-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "80–82 Greene Street, one 1873 mixed-use loft building in SoHo. Both numbers appear over separate doors. The register gives 50 by 94 ft nominal building dimensions and six floors. Model uses the photogrammetric corners in city metres (15.258 by 28.986, collinear points simplified to mm precision, local x along Greene at -122.7367 degrees). Five visible levels and set-back sixth reconcile the photos and PLUTO. The footprint roof field of 90.34 ft (27.54 m) is a cross-check. Use the more specific tile roof elevations 25.4 front terrace, 28.7 stepped penthouse, 24.7 back and 7.3 shop extension. CityGML front corners are about +0.70 x and +0.60 y from the footprint. Subtract this shift throughout and snap perimeter to the footprint. Only command 286 has an anchor inside the 3 m replacement square (0.011,0.007). No adjacent custom surfaces. Planned 78 Greene meets x=7.629 to y=12.638 (285 within tile rounding). Planned 122 Spring meets x=-7.629 to y=2.325. Clip only its temporary generated intrusion (290 reaches x=-6.91 and y=2.914) inside this lot. Commands 289 and 288 meet the remaining left wall within tile precision to y=11.14. Keep rear gap and change in roof height. Estimated floor divisions, castings, glazing, escape, rear openings, terrace furniture and planting, small roof lights and plant are original simplifications. Rear roof is partly obscured by vegetation. No photo measurements or image material used.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007261, DOITT 36978, BBL 1004850012 (object 1054771). Adjoining DOITT 731206, 17788, 477886, 594274.",
+      "use": "NYC OTI plan corners, party lines and roof height check. Compare neighboring edges in tile 3/-2_-4 commands 285, 290, 289 and 288.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850012, BIN 1007261, DOITT 36978",
+      "use": "NYC DCP block 485 lot 12, address, six floors, D0 class, nominal dimensions and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 36978, BIN 1007261, BBL 1004850012. Adjoining DOITT 17788.",
+      "use": "NYC OTI CityGML roof tiers and anchor from 3/-2_-4 command 286, intrusion check against command 290.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/3ab3973776323da6310323359db840e5-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, capture year unknown, reviewed 2026. Frontal photograph shows number 82 on the left and 80 on the right, retail doors between, four rows of six upper openings, short lowest escape landing and progressively shorter windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/c9e6fa6e586e62003e2321527d0518bf-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, capture year unknown, reviewed 2026. Oblique street photograph shows the adjoining striped 78, round shop columns, pale projecting stair flights, rusticated ends, rounded hoods and grouped cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/80-greene-street-new_york",
+      "use": "StreetEasy building page associates both photos and the 80–82 address with this co-op."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ysl.com/en-us/stores/new-york-soho-greene-street-33020",
+      "use": "Saint Laurent store directory confirms current Greene Street shop address at 80."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/8975255-80-greene-street-ph5",
+      "use": "StreetEasy PH5 listing confirms penthouse garden terrace facing west and alias 82 Greene."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vogue.com/article/new-saint-laurent-greene-street-store-in-new-york",
+      "use": "Vogue 2013 identifies sloped skylights at the back of the shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394202–394204 columns 308745–308747. Inward from Greene immediately beside the bright Spring corner roof, planted street terrace with a round feature interpreted as seating, tan crosswise penthouse with dark roof lights and projecting stem, greener cluttered rear and much lower rear edge. Visual reference only."
+    }
+  ]
+}
