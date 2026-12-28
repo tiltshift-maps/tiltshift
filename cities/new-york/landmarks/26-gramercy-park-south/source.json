@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/26-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Irving / Irving House, formerly Hotel Irving. One D4 cooperative from 26 Gramercy Park South through to 133 East 19th Street. PLUTO and BUILDING list 1901, apparently reflecting filing rather than completion. Nine visible stories and recessed penthouse reconcile the park view with ten PLUTO levels. NYC footprint projects to 444.06 m², 54.71 m deep, 8.87 m park and 9.70 m south widths, street axis -28.565 degrees. Rounded to millimetres with collinear points merged. Retain both waists and angled east bay. At the park the 44–46 m survey wall and adjacent custom No. 24 occupy about 0.56 m of the west edge over 8.04 m. End at x=-4.00 instead of -4.585 there, clear of both. At survey 80 pull west party segments from -4.675 to -4.65 for centimetre quantization. No buildingCut. Two metre square mask around command 79 anchor (-0.03,0) excludes all adjacent anchors. BUILDING 102.23 ft (31.16 m) informs typical facade height. Register the offset roof planes to the footprint by matching corners (about -0.55,+0.76 m). Use 33.4 m including terrace rail and 33.6 m at street ends, 36.3 m including fittings on both inner masses and 7.5 m connector. Estimated deck depths, skylight and plant forms, colors, window spacing, stoop, canopy and side openings. East 19th Street door location and facade treatment conjectural. No lettering or sculptural copies.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017931, DOITT 54652, BBL 1008750055",
+      "use": "Position, plan, wall alignment, reference roof height, replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750055, BIN 1017931, DOITT 54652",
+      "use": "Lot identity, class, building count, age and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 54652, BIN 1017931, BBL 1008750055",
+      "use": "Roof divisions and elevations from matched CityGML faces in tile 3/1_-1 command 79.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/the-irving/",
+      "use": "Gramercy Park Block Association, Timothy Cohen. Current co-op identity, alternate names, both entrances, filing history and nine stories plus penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://evansnye.com/wp-content/uploads/2023/05/26-Gramercy-Park-South-front-facade.jpg",
+      "use": "Evans & Nye, May 2023 upload. Matt Vacca, full park front. Three broad base openings below four narrower stacks, arch row below two banded floors, rooftop railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://evansnye.com/wp-content/uploads/2023/05/26-Gramercy-Park-South-Front.jpg",
+      "use": "Evans & Nye, May 2023 upload. Oblique entrance view, camera metadata dated 2014. Brass poles under dark barrel canopy, raised door with dark steps, stone cheeks, lanterns and iron fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/the-irving/irving-exterior-enhanced.webp",
+      "use": "Gramercy Park Block Association archive, undated. Enhanced exterior. Red brick, pale quoins, splayed heads and relatively flat parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/the-irving/irving-entrance-enhanced.webp",
+      "use": "Gramercy Park Block Association archive, undated. Enhanced closeup. Glazed double door, brass kickplates, paired rails and rusticated base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/the-irving/hotel-irving-mcny-mny216341-cleaned.webp",
+      "use": "Gramercy Park Block Association archive, Museum of the City of New York MNY216341, 1930s. Plain east end flank and recessed paired windows behind synagogue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI Orthos 2024, level 20 rows 394149–394152 columns 308787–308790. North up. Narrow brown terrace east of dark No. 24, pale inner roofs with transverse glazing and circular feature north, long pale cover south, dark central break and grey street-end roof. Visual observations only."
+    }
+  ]
+}
