@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/106-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "106 Spring Street at Mercer (93 Mercer Street), SoHo loft cooperative and shop. PLUTO 1895 vs footprint 1896. Six floors. City-frame footprint 22.06 m along Spring by 22.79 m along Mercer, rear notch 2.56 by 1.63 m, angle -32.739 degrees. Collinear points simplified to millimetres. Roof record 87.61 ft (26.70 m) used at cornice. CityGML deck 26 m, rear step 26.3, square housing 29.4 and diagonal housing 30.2 m. Shifted roof faces -0.59,+0.70 m in model axes to match footprint. Command 284 anchor (0.004,0.007), small replacement only. West 287 wall x -11.11 meets footprint, 197 at y -12.19 leaves temporary 0.71 m gap until planned 91 Mercer meets y -11.482. No cuts or custom conflicts. Floor splits, relief, sash sizes, shop doors, colors and escape simplified by eye. Circular rear feature interpreted as a tank, central round feature as glazed vent. These and small roof fixtures estimated, including heights.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007266, DOITT 615291, BBL 1004850021. Boundary checks with BIN 1007267 DOITT 614004 BBL 1004850022 and BIN 1007265 DOITT 669253 BBL 1004850018",
+      "use": "Photogrammetric perimeter, position, orientation, height and party wall checks",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850021, BIN 1007266, DOITT 615291",
+      "use": "One building, D0, six stories, lot label, age and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 615291, BIN 1007266, BBL 1004850021. Adjacency check DOITT 614004 BIN 1007267 BBL 1004850022",
+      "use": "Roof planes and bulkhead elevations via tile 3/-2_-4 command 284, boundary check against 197",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/14dcp053m_eas.pdf#page=36",
+      "use": "NYC Planning 2014, corner address pairing of 106 Spring and 93 Mercer only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vuoriclothing.com/apps/store-locator",
+      "use": "Vuori SoHo current retail listing at 106 Spring, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pacelineequity.com/portfolio/106-spring-street/",
+      "use": "Paceline Equity Partners, retail cooperative at Spring and Mercer and tenant history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pacelineequity.com/wp-content/uploads/2023/06/High-Street-Exterior.jpg",
+      "use": "Paceline Equity Partners, 2023 upload, capture unknown. Corner photograph shows cream rustication, striped piers, three triplets of tall lights, arched heads below attic and dark projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/03/106-spring-street.jpg?crop=1&h=489&quality=80&w=763",
+      "use": "Commercial Observer, March 2021 publication, capture unknown. Upper corner view shows vertical ornamental drops, triplet divisions and iron platforms with diagonal stairs centered on Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i.insider.com/652420ba6561dd877e74aba8?auto=webp&format=jpeg&width=800",
+      "use": "Business Insider, October 2023 store visit. Close street view shows green-black shop framing, raised bases, narrow transoms and incised pale masonry below fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308746–308748 rows 394202–394204. North up. Pale corner roof with diagonal raised strip toward rear notch, adjacent brown circular top, dark round central detail and several rectangular fixtures. Narrow darker roof to west and separate pale roof south."
+    }
+  ]
+}
