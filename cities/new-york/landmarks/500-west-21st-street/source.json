@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/500-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "500 West 21st Street, KPF condominium. NYC footprint centered at -74.00563499, 40.74625048, rounded to 29.82 by 55.58 m at -28.89 degrees. PLUTO gives 184 ft frontage and 70 ft building depth, used as a 21.336 m residential bar on the full retail base. PLUTO 2013 and footprint construction year 2016 differ. Eight levels, 80 ft roof (24.38 m). No CityGML planes in lookup. Estimated retail height 4.3 m, southern step after two avenue bays at 12.73 m, west courtyard over that datum, penthouse from 21.16 m and plant to 27.4 m at both scales. Curves, bays, mullions, lobby position, planting, equipment, finishes and individual light choices are interpretive. Tile 3/-3_1 command 114 anchor within 0.03 m of center, sole anchor in 5 m square mask. Command 96 abuts the plain western base up to 4.3 m within tile rounding, its anchor over 22 m away. High Line custom silhouette clears the parcel by about 1.65 m. No pending shared walls, cuts or survey offsets applied. The estimated terrace trellis uses two 4.20 m rails from 15.10 to 15.28 m under eleven slats at 0.40 m centers. Distant planting starts at the planter surface. The west survey wall ranges from local x -14.907 to -14.916 m against the modeled -14.91 m edge, within the tile grid of 0.0625 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1090199, DOITT 1279123, BBL 1006927502 (base BBL 1006920030)",
+      "use": "Survey perimeter, position, orientation, roof datum, construction year and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006927502, BIN 1090199, DOITT 1279123",
+      "use": "Condominium lot label, class, year, eight levels, frontage and building depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012298, DOITT 525052, BBL 1006920028",
+      "use": "Check only, adjacent low west wall at tile command 96. Excluded from replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sherwoodequities.com/wp-content/uploads/2019/01/270A3536_final-3-1200x0-c-default.jpg",
+      "use": "Sherwood Equities, 2019 upload path, capture unknown. 21st Street and Tenth corner, pale piers divide triple-height steel grids above glazed stores, curved penthouse corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sherwoodequities.com/wp-content/uploads/2019/01/270A3822_final-3-1200x0-c-default.jpg",
+      "use": "Sherwood Equities, 2019 upload path, capture unknown. 20th Street corner, two lower avenue bays with planted roof and glass guard, upper floors set back."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sherwoodequities.com/wp-content/uploads/2019/01/IMG_1917-1200x0-c-default.jpg",
+      "use": "Sherwood Equities, 2019 upload path, capture unknown. High Line side garden over podium, tall pale rooftop enclosure and divided windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/9a/9a7ad659b94b1c7bb12e4bfbd59e40ff5bcc424e/500-west-21st-street-01.jpg",
+      "use": "CityRealty entrance photo, date unknown. Broad dark canopy over glazed doors with paired sconces and garage to the right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/500-west-21st-street/54931",
+      "use": "CityRealty, reviewed 2026. KPF, eight stories, current residential listings and alternate 177 through 183 Tenth Avenue addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/143846500/500-W-21-St-New-York-NY-10011/",
+      "use": "PropertyShark, reviewed 2026. Address ranges 169–183 Tenth Avenue, 500–504 West 21st and 501 West 20th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 north-up orthophoto, level 20 rows 394114–394117 columns 308729–308732. Long west garden by viaduct, west-facing roof notch, dark fan array near center, rounded avenue ends and lower southern terrace."
+    }
+  ]
+}
