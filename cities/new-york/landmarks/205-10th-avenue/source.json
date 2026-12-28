@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/205-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "205 Tenth Avenue (205 10th Avenue), the northern five-storey 1905 walk-up of the avenue pair in Highline 22. Only lot 32. Projected footprint 23.047 by 7.840 m at -28.422 degrees, corners squared to millimetre precision. The 57 ft record gives 17.37 m to the main membrane. Tile 3/-3_1 command 104 gives 18.3 m high and 4.9 m low, with the high section about 18.51 m deep (PLUTO nominal 60 ft). Use the upper height for the small estimated roof head. Local avenue-facing X and uptown Y of the registered roof perimeter are offset about +0.55 and -0.75 m from the footprint. Rebased roof planes to footprint edges, retaining the depth break at X -6.99. Commands 102,103,105 have footprint-only faces meeting the footprint at X -11.52 and Y -3.92/+3.92 within tile rounding. Neither pending 505 West 22nd nor 203 has a supplied custom surface. 500 West 23rd stops beyond 207. Central 3 m square replacement captures only anchor (-0.001,-0.034), nearest other anchor about 6 m away. No cuts. Floor elevations, sash sizes, cornice profile, colours, window units, rear openings, low roof light, head and vent layout are estimates. Assume plain party masonry above 207. Storefronts simplified without lettering or artwork, left tenant fit-out uncertain. No photographic dimensions or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012332, DOITT 162824, BBL 1006940032. Party checks BIN 1012331 DOITT 648302 BBL 1006940031, BIN 1012330 DOITT 318222 BBL 1006940030, BIN 1012333 DOITT 650092 BBL 1006940033",
+      "use": "Position, perimeter and roof datum. Shared lines and replacement anchor checks in tile 3/-3_1 commands 102 through 105.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940032, BIN 1012332, DOITT 162824",
+      "use": "Address, class C7, five floors, year and nominal building depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 162824, BIN 1012332, BBL 1006940032",
+      "use": "Registered roof steps, heights and wall alignment from 3/-3_1 command 104.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/complex/highline-22",
+      "use": "StreetEasy Highline 22 address grouping, separate 203 and 205 Tenth and 505 West 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/205-10th-avenue-1012332",
+      "use": "BuildNYC, 2026 residential and cafe work records support continued use under BIN 1012332."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/296420_aee7a87c62cd49d28082de642f23036b~mv2.jpg",
+      "use": "Donovan LLP Highline portfolio article, published 2018, capture unknown. Street corner photograph shows four narrower bays on the right half of paired brick fronts, four upper sash rows, distinct dark bracketed cornice and subdivided retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://somephreshperspective.wordpress.com/wp-content/uploads/2014/09/tia-pol-front.jpg",
+      "use": "Some Phresh Perspective, 2014 post. Street view of Tía Pol folding entrance with three transom lights, red frame in older scheme."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2026/11/207TenthAve_SlideImage.jpg",
+      "use": "RIPCO Real Estate, 2026 upload, exposure date unknown. Photo of adjoining 207 includes right side of 205 with dark folding doors, pale fascia, incised lintels, rust brick, window AC and black sashes. 207 is separate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto L20 rows 394110–394112 columns 308732–308734. North-up dark flat roof immediately north of the corner building, small central projection and lighter fittings, shadowed lower strip at rear before separate cross-street roof, narrow lower neighbor to north."
+    }
+  ]
+}
