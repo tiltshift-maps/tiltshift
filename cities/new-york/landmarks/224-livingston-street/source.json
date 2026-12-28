@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/224-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Brooklyn, south side of Livingston. Four-story mixed-use shop house, recorded year 1920. The city polygon projects to 6.434 by 18.784 m at -26.714 degrees. Kept the surveyed corners instead of the nominal PLUTO 22 by 65 ft building dimensions. Roof 52.6654 ft (16.05 m), stepped front coping estimated to 16.85 m at both scales. Center mask selects only 3/1_-11/58, within 4 cm of origin. Planned 222 and 226 meet x=-3.217 and +3.217 respectively. Command 59 agrees within tile rounding. Command 44 upper wall lies about 0.52 m beyond the shared line toward 226 and ends about 0.75 m short of the street line. Leave temporary gap for pending 226 correction. Neither nearby custom mesh intersects. No cuts. Modeled only the broad rectangular window half of the pair. Store door positions, colors, sash divisions, AC sizes, parapet rises, rear windows, low roof hatch and vents are estimates. Scaffolding and graphics omitted. No photo measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000497, DOITT 475771, BBL 3001650014. Shared boundaries with BIN 3000496 DOITT 734622 and BIN 3000498 DOITT 197674.",
+      "use": "Position, footprint, wall alignment, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001650014, BIN 3000497, DOITT 475771 (joined by BBL)",
+      "use": "Brooklyn block 165 lot 14, address, four floors, one building and 1920 recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 197674, BIN 3000498, BBL 3001650015 (226 Livingston), adjoining BIN 3000497, DOITT 475771, BBL 3001650014",
+      "use": "Neighbor comparison only. Checked tile 3/1_-11 command 44 for separation from the common footprint edge.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-3.jpg",
+      "use": "Suzanne Spellen / Brownstoner, 2015 publication, oblique. Red shop fascia between dental storefront and 222, dark ribbed cap and projecting coolers on the left of each red brick upper story."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-5.jpg",
+      "use": "Suzanne Spellen / Brownstoner, 2015 publication, frontal. 224 has wide five-light windows with transoms, heavy lowest lintel, central key above third story and stepped pale crown. The peaked windows belong to 222."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/edible-arrangements/",
+      "use": "Downtown Brooklyn Partnership directory confirms street number 224 for the shop in the photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ediblearrangements.com/pages/stores/224-livingston-street-brooklyn-ny-11201",
+      "use": "Store directory cross-check of current address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/224-livingston-street-3000497",
+      "use": "BuildNYC, 2025–26 sidewalk shed and construction records corroborate continued site use under this BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394334–394336 columns 308789–308791. Second narrow roof east of Hoyt and Horn, between lighter cluttered 222 and striped 226. Dark flat field with faint rear rectangular outlines, no clear large headhouse. Shadow obscures individual fixtures."
+    }
+  ]
+}
