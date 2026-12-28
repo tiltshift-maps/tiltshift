@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/36-gramercy-park-east",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1910 residential condominium, 12 floors. Footprint vertices rounded in metres on axes rotated -28.98 degrees, centred at the footprint centroid. Park frontage 25.40 m (PLUTO 83.5 ft), maximum depth 18.69 m, court 6.53 by 7.43 m. Kept the front and light wells on BUILDING lines except the shared south run. CityGML relative to BUILDING is about +0.55 X and -0.73 Y locally. Extended south edge to y -13.23 and its return to x -1.03 to meet No. 34 at command 87, leaving the rear recess open. No adjacent custom mesh listed. Only command 95 anchor near (0.01,-0.01) inside 2 m square replacement. Roof 150.74 ft (45.95 m), modeled with CityGML terrace 45.4 m and raised deck 47.6 m, upper outline approximately re-registered to footprint and slightly inset at rear. Estimated tank cluster to 51.68 m, skylights, coping, floor spacing, oriel depths, materials and secondary fenestration. Abstract geometric trim and empty pedestals, no sculpture or lettering. Photos used for qualitative checks only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017954, DOITT 107205, BBL 1008767503 (base BBL 1008760021) and adjoining BIN 1017953, DOITT 564066, BBL 1008760018",
+      "use": "Location, outline, constructed status, height and south boundary comparison",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008767503, BIN 1017954, DOITT 107205",
+      "use": "Address, residential class, lot frontage, floors and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 107205, BIN 1017954, BBL 1008767503 and DOITT 564066, BIN 1017953, BBL 1008760018",
+      "use": "Tile 3/1_-1 commands 95 and 87, roof tiers, registration, anchor and common wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/36-gramercy-park-east/",
+      "use": "Gramercy Park Block Association, 2026. Single park entrance at No. 36, former Gramercy Park Club House, glazed white terra cotta, distinct from The Gramercy at No. 34."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/news/knights-36-gramercy-park-east/",
+      "use": "Gramercy Park Block Association, September 2026. Continued existence and entrance identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/36-gramercy-park-east-new_york",
+      "use": "StreetEasy, accessed 2026. Current condominium name and address only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/36-gramercy-park-east/mcny-early-exterior-mny234725-cleaned-640.webp",
+      "use": "Museum of the City of New York MNY234725, circa 1910. Paired oriels above three base stories, arches beneath two crown stories, sparse north windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/36-gramercy-park-east/36-entrance-court-20261006.webp",
+      "use": "GPBA, 2026. Faceted lights and spandrel reliefs continue up the back of the court, with pale belt courses wrapping the corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/36-gramercy-park-east/36-view-from-park-20261006.webp",
+      "use": "GPBA, 2026. Pale piers separate dark sash groups with arched heads and a thin upper cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/36-gramercy-park-east/entrance-2010.jpg",
+      "use": "Beyond My Ken via GPBA, 2010. Red steps, dark double doors under pointed surround, paired pedestals and stone plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308790–308792 rows 394148–394150. Dark U-shaped raised roof toward park, pale perimeter, round equipment and glazed rectangles toward rear. South wing abuts different roof at No. 34."
+    }
+  ]
+}
