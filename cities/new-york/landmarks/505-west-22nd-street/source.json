@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/505-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "505 West 22nd Street, the west building of Highline 22, alone. NYC BUILDING projected with the pack scale gives 7.945 m frontage by 14.925 m deep at -28.422292 degrees, about 118.6 square metres. Used the actual polygon over PLUTO nominal 26 by 46 ft building dimensions. Five stories, C1, 1900, alteration recorded 1988. Survey roof 64.99 ft (19.81 m) used for deck. Estimated stepped parapet, rails, hatch/skylight and flue reach 21.85 m at both levels. Floor intervals, openings, vents, stair construction, finishes and especially rear sash arrangement are interpretations. Plain painted brick substitutes for the mural, with no artwork or graphics. Center mask covers tile 3/-3_1 command 102 at east -0.015 north 0.023 m only. High Line custom projection clears by about 1.32 m. East edge split at local y -0.378 for planned 203 and 205 Tenth Avenue. Command 103 encroaches 0.005 to 0.012 m from tile rounding, so a narrow cut inside that edge clips only this sliver. Command 104 low roof starts about 0.54 m east and shifts roughly 0.75 m streetward relative to its planned footprint. Left that temporary gap for 205 to resolve on its own side. No offset to the 505 street face or common boundary.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012330, DOITT 318222, BBL 1006940030",
+      "use": "Projected outline, alignment, roof and replacement anchor. Compare shared edges against DOITT 648302 (BIN 1012331, BBL 1006940031) and DOITT 162824 (BIN 1012332, BBL 1006940032).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940030, BIN 1012330, DOITT 318222",
+      "use": "Lot label, residential class, age, frontage and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 162824, BIN 1012332, BBL 1006940032",
+      "use": "Check generated adjoining low wing for clearance only. No CityGML geometry applied to 505.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/505-west-22nd-street/2532",
+      "use": "CityRealty 2026 listing confirms five-story Highline22 rental identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/505-west-22-street-new_york",
+      "use": "StreetEasy building record distinguishes 505, ten units in the Highline 22 complex, from neighboring 503."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/9b/9b71315c6ab356c99dc2232bd6cf3131e3e09886/505-west-22nd-street.jpg",
+      "use": "CityRealty street photo, capture year unknown, listing reviewed 2026. Four upper sash axes, vents below outer bays, black central escape and pale squared surround at 505 between barred pairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00694_0030.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940 tax photo 694-30. Oblique street view confirms end building beside rail bridge, four upper openings and distinct adjacent entrance. Historical top cornice and stoop omitted in favor of modern evidence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/8d7b95_3ae666d28fb041b0a80dd20b8ece2218~mv2.jpg/v1/fill/w_750,h_500,al_c,q_90/Nina%20Chanel_High%20Line-11.jpg",
+      "use": "Overall Murals, High Line photo 11, year unknown, reviewed 2026. Blind wall to park, three parapet steps, open guard and narrow vent. Artwork excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, 2024 orthophoto, level 20 rows 394110–394112 columns 308731–308733. Dark narrow roof immediately east of the elevated walk with small central raised rectangle and light inset. Crosswise roofs to avenue side, open space behind. Visual comparison only."
+    }
+  ]
+}
