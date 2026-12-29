@@ -7,7 +7,7 @@ import type {Batch} from './gl/scene';
 import {ease,mix,toLocal} from './camera';
 import {darkLabels,labelInk,labelDepthLimit} from './labels/type';
 import {plotID} from './plots';
-import {driveway,replaced,share,type Drive} from './access';
+import {driveway,replaced,sharedCoverage,type Drive} from './access';
 import {coverCredit,coverIndex,hasCover} from './cover';
 import {coverageAt,hidesTile,local,rootURL,solidAt,survey,type Region} from './catalog';
 import type {TiltshiftLayer} from './layer';
@@ -605,12 +605,12 @@ type HostRoof={id:number;rings:LngLat[][]};
 export function replacedRoofs(sites:readonly Region[],houses:HostRoof[]){
   if(!sites.length)return [];
   const point=(p:LngLat)=>local(sites[0],p);
-  const footprints=sites.flatMap(r=>(r.replace??[]).map(ring=>ring.map(point)));
+  const footprints=sites.filter(r=>r.replace?.length).map(r=>r.replace!.map(ring=>ring.map(point)));
   if(!footprints.length)return [];
   const hits=new Set<number>(),keep=new Set<number>();
   for(const {id,rings} of houses){
     if(keep.has(id))continue;
-    if(rings.length&&rings.every(ring=>share(ring.map(point),footprints)>=replaced))hits.add(id);
+    if(rings.length&&rings.every(ring=>sharedCoverage(ring.map(point),footprints)>=replaced))hits.add(id);
     else keep.add(id);
   }
   return [...hits].filter(id=>!keep.has(id));

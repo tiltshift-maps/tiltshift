@@ -80,3 +80,13 @@ test('a split tile ID cannot leave a duplicate shell or window strip behind',()=
   assert.deepEqual(match(city,[],false,()=>assert.fail()),[]);
   assert.deepEqual(match(city,[roof],true,()=>[sliver]),[]);
 });
+
+test('one site cannot make another site eligible outside its 200 m vertex margin',()=>{
+  const local={...city,scale:[100,100]};
+  const huge={...local,replace:[box(-4,4,-4,4)]};
+  const small={...local,replace:[box(0,.01,0,.1)]};
+  const roof={id:7,rings:[box(0,.1,0,.1)]};
+  assert.deepEqual(replacedRoofs([huge,small],[roof]),[]);
+  assert.deepEqual(replacedRoofs([small,huge],[roof]),[]);
+  assert.deepEqual(replacedRoofs([{...local,replace:[...huge.replace,...small.replace]}],[roof]),[7]);
+});

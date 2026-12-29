@@ -276,9 +276,10 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
       if(number>=2**23)throw Error('Too many building polygons');
       return 2**51+(x*span+y)*2**23+number;
     };
-    const owner=(shape:Ring[],multiple:boolean)=>{
+    const owner=(shape:Ring[],needsID:boolean)=>{
       const ring=shape[0];
       const {w,s,e,n}=bounds(ring);
+      const partial:Region[]=[];
       for(const {limits:r,lot,id,footprints} of areas){
         // Avoid a projection and point-in-polygon tests for unrelated blocks.
         if(r.w*at>e+1||r.s*at>n+1||r.e*at<w-1||r.n*at<s-1)continue;
@@ -296,8 +297,18 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
           }
         }
         if(fraction>=replaced)return {id,shape};
+        if(needsID&&fraction>0)partial.push(lot);
       }
-      if(!multiple||!sites.some(([u,v])=>u*at>=w-gap&&u*at<=e+gap&&v*at>=s-gap&&v*at<=n+gap))return;
+      if(!needsID)return;
+      // A shared podium belongs to no single lot. Separate it from other
+      // roofs so the active sites can hide or restore it as they load.
+      if(partial.length>1){
+        const point=(p:LngLat)=>local(partial[0],p);
+        const outline=ring.map(([u,v])=>point(geographic((x*at+u)/size,(y*at+v)/size)));
+        const masks=partial.flatMap(r=>r.replace!.map(mask=>mask.map(point)));
+        if(share(outline,masks)>=replaced)return {id:independent(),shape};
+      }
+      if(!sites.some(([u,v])=>u*at>=w-gap&&u*at<=e+gap&&v*at>=s-gap&&v*at<=n+gap))return;
       return {id:independent(),shape};
     };
     return join(fields.flatMap(f=>{
@@ -308,8 +319,9 @@ export function split(tile:ArrayBuffer,x:number,y:number,lots:Region[]):ArrayBuf
       if(!geometry||parts.find(p=>p.id===3)?.value!==3)return [f.raw];
       const rest:Ring[][]=[],own=new Map<number,Ring[][]>();
       const shapes=polygons(geometry.body);
+      const needsID=shapes.length>1||!parts.some(p=>p.id===1);
       for(const shape of shapes){
-        const part=owner(shape,shapes.length>1);
+        const part=owner(shape,needsID);
         if(!part)rest.push(shape);
         else {
           if(part.rest){

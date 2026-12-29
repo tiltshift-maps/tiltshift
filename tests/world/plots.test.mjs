@@ -33,7 +33,8 @@ const geometry=rings=>{
 const layer=(name,features)=>(_,pbf)=>{
   pbf.writeVarintField(15,2);pbf.writeStringField(1,name);
   for(const {id,rings} of features)pbf.writeMessage(2,(_,p)=>{
-    p.writeVarintField(1,id);p.writePackedVarint(2,[0,0]);p.writeVarintField(3,3);p.writePackedVarint(4,geometry(rings));
+    if(id!==undefined)p.writeVarintField(1,id);
+    p.writePackedVarint(2,[0,0]);p.writeVarintField(3,3);p.writePackedVarint(4,geometry(rings));
   });
   pbf.writeStringField(3,'render_height');
   pbf.writeMessage(4,(_,p)=>p.writeVarintField(4,12));
@@ -78,4 +79,40 @@ test('everything else in the tile keeps its bytes',()=>{
 test('a damaged tile is reported',()=>{
   const raw=tile(layer('building',[{id:40,rings:[house,far]}]));
   assert.throws(()=>split(raw.slice(0,-3),x,y,[home('home',0)]),/tile/);
+});
+
+test('a shared podium has its own coverage test without taking its neighbor or losing a hole',async()=>{
+  const {replacedRoofs}=await source('src/world.ts');
+  const lots=[home('west',-24),home('middle',0),home('east',24)];
+  const podium=box(-48,-5,48,6),hole=box(9,-2,14,3).reverse();
+  const raw=tile(layer('building',[{id:40,rings:[podium,hole,far]}]));
+  assert.deepEqual(split(raw,x,y,lots.slice(0,2)),raw);
+  assert.deepEqual(split(raw,x,y,[lots[0],lots[0],lots[1]]),raw);
+  const result=split(raw,x,y,lots);
+  const [neighbor,host]=read(result);
+  assert.deepEqual(neighbor.rings,[far]);
+  assert.equal(neighbor.id,40);
+  assert.deepEqual(host.rings,[podium,hole]);
+  assert.ok(Number.isSafeInteger(host.id)&&host.id!==40);
+  assert.deepEqual(split(raw,x,y,[...lots].reverse()),result);
+  const owner={...home('owner',0),replace:lots.flatMap(lot=>lot.replace)};
+  assert.equal(read(split(raw,x,y,[...lots,owner]))[1].id,plotID(owner));
+  const layerData=new VectorTile(new PbfReader(new Uint8Array(result))).layers.building;
+  const roofs=[0,1].map(i=>{
+    const f=layerData.feature(i).toGeoJSON(x,y,14);
+    return {id:f.id,rings:[f.geometry.coordinates[0]]};
+  });
+  assert.deepEqual(replacedRoofs(lots,roofs),[host.id]);
+  assert.deepEqual(replacedRoofs(lots.slice(1),roofs),[]);
+  assert.deepEqual(replacedRoofs(lots,[...roofs,{...roofs[0],id:host.id}]),[]);
+});
+
+test('give an anonymous shared host an ID but retain existing IDs across clipped tiles',()=>{
+  const lots=[home('west',-12),home('east',12)];
+  const rings=[box(-30,-5,30,6)];
+  const raw=tile(layer('building',[{id:40,rings}]));
+  assert.deepEqual(split(raw,x,y,lots),raw);
+  const [host]=read(split(tile(layer('building',[{rings}])),x,y,lots));
+  assert.ok(Number.isSafeInteger(host.id));
+  assert.deepEqual(host.rings,rings);
 });

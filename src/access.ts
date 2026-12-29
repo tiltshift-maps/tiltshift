@@ -73,17 +73,23 @@ export function driveway(r:Region,{path,width,color}:Access,streets:LngLat[][]):
 
 /** The part of a building outline that lies under any of the footprints. */
 export function share(outline:Point[],footprints:Point[][]):number {
+  return sharedCoverage(outline,[footprints]);
+}
+
+/** Each site must qualify on its own before we sample the union. */
+export function sharedCoverage(outline:Point[],sites:Point[][][]):number {
   const xs=outline.map(p=>p[0]),ys=outline.map(p=>p[1]);
   const w=Math.min(...xs),s=Math.min(...ys),dx=(Math.max(...xs)-w)/samples,dy=(Math.max(...ys)-s)/samples;
   const e=w+dx*samples,n=s+dy*samples;
-  // Keep the original replacement eligibility test before pruning the sample search.
-  if(!footprints.some(f=>f.some(([x,y])=>x>w-200&&x<e+200&&y>s-200&&y<n+200)))return 0;
-  // Most buildings are nowhere near the lot. Only a footprint whose bounds
-  // meet the outline's can cover any of it.
-  const near=footprints.filter(f=>{
-    const u=f.map(p=>p[0]),v=f.map(p=>p[1]);
-    return Math.min(...u)<=e&&Math.max(...u)>=w&&Math.min(...v)<=n&&Math.max(...v)>=s;
-  });
+  const near:Point[][]=[];
+  for(const footprints of sites){
+    if(!footprints.some(f=>f.some(([x,y])=>x>w-200&&x<e+200&&y>s-200&&y<n+200)))continue;
+    // Only a footprint whose bounds meet the outline's can cover any of it.
+    for(const f of footprints){
+      const u=f.map(p=>p[0]),v=f.map(p=>p[1]);
+      if(Math.min(...u)<=e&&Math.max(...u)>=w&&Math.min(...v)<=n&&Math.max(...v)>=s)near.push(f);
+    }
+  }
   if(!near.length)return 0;
   let all=0,under=0;
   for(let j=0;j<samples;j++)for(let i=0;i<samples;i++){
