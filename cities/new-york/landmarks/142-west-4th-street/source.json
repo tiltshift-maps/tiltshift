@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/142-west-4th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1901 PLUTO C7 tenement, 142 West 4 Street, with 142-A residential entrance and 142 and 144 shops. Six stories over low shops. NYC footprint in pack metres spans 9.86 by 29.61 m, street axis 146.925 degrees CCW from east. Nominal PLUTO building 33 by 97 ft. Roof 71.64 ft (21.84 m) above ground. Both levels preserve side notches and diagonal returns. Planned 140 meets x=-4.956 for the front 3.88 and rear 4.12 m, with a shared open court between. No target shift. The 2 m square mask selects only 366 near local (0.01,-0.02), clear of 368 at (-10.15,0.01) and 364 at (8.04,3.12). West CityGML wall of 364 reaches local x=4.30 to 4.32 against our 4.90 at the ends. Two interior convex clips trim only that 0.58–0.61 m incursion, preserving the west neighbor and open middle. Floor spacing, masonry colors, arch profiles, escape flights, shop depths and stoop estimated. Basement fronts represented at grade, no proposed gate assumed. Upper arcade informed by historic photo, rear and court windows inferred. Roof features interpreted as low gridded banks, paired dark covers and a central offset bulkhead, all estimated including 23.96 m peak. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008754, DOITT 51986, BBL 1005430045 (5zhs-2jue object 1050547), adjoining BIN 1008755 DOITT 289215 BBL 1005430047",
+      "use": "Photogrammetric outline, local origin, roof datum and both shared ends at 140 West 4th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005430045, BIN 1008754, DOITT 51986",
+      "use": "Block 543 lot 45 address, six floors, C7 use, 1901 record and nominal lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 300702, BIN 1008753, BBL 1005430044 (3/-2_-2/364)",
+      "use": "Check adjoining generated west roof intrusion against our footprint, to bound two cuts only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260113/140-142-West-4th-Street.pdf#page=15",
+      "use": "NYC LPC public hearing materials, 13 January 2026, photograph capture year unknown. Existing front shows paired broad lower windows, five narrower bays above, pale brick bands on red, twin black escapes and separate projecting shop fascias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260113/140-142-West-4th-Street.pdf#page=16",
+      "use": "NYC LPC public hearing materials, 13 January 2026, photograph capture year unknown. Separate entrance closeups show 142-A fanlight, glazed double leaves, carved arch and brackets, seven red steps and iron handrails. Right awning reads 144."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260113/140-142-West-4th-Street.pdf#page=14",
+      "use": "NYC LPC public hearing materials, 13 January 2026, photograph capture year unknown. Historic tax photograph marked 543-45, date unspecified. Upper bays with long piers, round heads below rectangular attic row and projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308744–308747 rows 394172–394174. Western of two matching narrow roofs south of West 4th near basketball courts. Light deck, dark banks near both ends and front middle, two dark transverse features, central raised form and long separation from 140 between connected ends."
+    }
+  ]
+}

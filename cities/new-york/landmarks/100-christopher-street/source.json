@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/100-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Charlotte, 100–104 Christopher Street. One 1912 C7 lot. PLUTO lists five floors and 70 ft frontage. Five apartment rows above retail are clear in street photos and confirmed by Meridian, so six levels here. Projected NYC footprint about 334 m² with 20.735 m street edge 11.44 degrees north of east. Both courts and the small west jog retained. Footprint roof 67.1 ft (20.45 m) is lower than CityGML. Used the latter for silhouette, 22.2 m coping and 24.9 m stair head at both details, estimating membrane 0.47 m below coping. Front corners in tile 365 displaced about +0.13 east and -0.92 north in metres. Shifted roof back by that vector's inverse and fitted stair to court. Both levels follow NYC including 4.76 m common front flank with pending 106 and adjoining rear wing line. No custom meshes. Generated 364 sits about 0.24 m clear pending replacement, 507 within rounding of east wall. No cuts or wall shifts. Only anchor near (0.026,0.027) inside 2 m square replacement. Bay dimensions, shop joinery and colors, ironwork, rear openings and brick, roof hatches and vents are estimates. Retail treatment interprets 2023 photographs, fitouts may have changed. No imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1010039, DOITT 81030, BBL 1005880054",
+      "use": "Position, outline, height and anchor check. Compared party lines with BIN 1010038 DOITT 686857 BBL 1005880051 and BIN 1010040 DOITT 211877 BBL 1005880057.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880054, BIN 1010039, DOITT 81030",
+      "use": "Address, age, class, frontage and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 81030, BIN 1010039, BBL 1005880054",
+      "use": "Roof profile and bulkhead via 3/-3_-2/365. Checked registration against adjoining 364 (DOITT 686857, BIN 1010038, BBL 1005880051).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meridiancapital.com/wp-content/uploads/2023/08/100-Christopher-Street-OM.pdf#page=7",
+      "use": "Meridian Investment Sales, 2023 publication, frontal photograph. Cream brick, nine openings per row including three doubles, splayed lintels, diamonds and deep bracket cornice. Text confirms floors two through six residential."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meridiancapital.com/wp-content/uploads/2023/08/100-Christopher-Street-OM.pdf#page=5",
+      "use": "Meridian Investment Sales, 2023 publication, oblique photograph. Green grated platforms and diagonal open stairs, drop ladder at outer end, dark framed transoms and projecting shop fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meridiancapital.com/wp-content/uploads/2023/08/100-Christopher-Street-OM.pdf#page=1",
+      "use": "Meridian Investment Sales, 2023 cover photograph. Five rows above storefront, paired escapes and different adjacent masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394165–394167 columns 308732–308734. Pale broad frontage between white court roof and dark narrow roof. Opposing cut-ins around darker central raised rectangle, scattered small roof fixtures and muted rear surface facing yard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/the-charlotte-100-christopher-street/38561",
+      "use": "CityRealty 2026 listing text. The Charlotte, rental at 100 with aliases 102 and 104, six stories. Used city records for year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.taleabeer.com/pages/visit-us",
+      "use": "TALEA West Village taproom at 102, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lindustriebk.com/uploads/b/84a70dc0-d65a-11ee-81cc-23529ebda521/f8b04fd0-9b09-11ef-a6ac-89f35dded3ff.pdf#page=1",
+      "use": "L’industrie catering flyer, checked 2026. West Village pizzeria at 104."
+    }
+  ]
+}

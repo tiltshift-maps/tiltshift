@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/240-bleecker-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1928 M1 building record spans Our Lady of Pompeii Church, rectory and former parish school/convent wing now used by Great Oaks. Local axes rotated 22.346 degrees, 30.94 by 54.85 m overall, 1.37 m rectory projection, 2 m school inset and skew 3 by 16.4 m open court. NYC footprint governs perimeter rounded to centimetres. Matched CityGML southwest step, Bleecker and Leroy walls corrected about +0.24,+0.89 m locally, interior seams simplified. One 2 m replacement square on command 103 at (0,-0.02). No planned or custom neighbors. West command 104 rises 14.8 m, intrudes 2–4 cm, cut only inside our west edge for the shared length. Command 102 stays clear. CityGML levels 8.7/12.1 m connectors, 18.5 aisles, 22.2 nave and rectory, 24.5 bulkhead, 22.3/26.2/28.8 school with 31.9 penthouse. Prefer localized 44.1 m tower plane to single 132.12 ft (40.27 m) footprint height, treating cross as included. Floor spacing, openings, mouldings, loggia divisions, dome, vents and roof lights estimated. Statuary and inscriptions omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009904, DOITT 506094, BBL 1005860020",
+      "use": "NYC OTI constructed building, outer walls, court, registration, roof height comparison and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005860020, BIN 1009904, DOITT 506094",
+      "use": "NYC DCP lot identity, building count, class, construction year and school storeys",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 506094, BIN 1009904, BBL 1005860020",
+      "use": "NYC OTI roof divisions and heights via new-york/3/-2_-2/103, replacement anchor and boundary check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2366.pdf#page=114",
+      "use": "NYC LPC, Christopher D. Brazee, 2010 report (individual shutter dates unspecified), p106 left Church photograph. Pale stone, three Carmine portals, coupled giant columns, triangular pediment, stepped crest and open domed lantern. Text pp106–109 confirms block 586 lot 20, 17–25 Carmine, 234–246 Bleecker, 2–10 Leroy, arcade and bay counts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2366.pdf#page=114",
+      "use": "NYC LPC, Christopher D. Brazee, 2010 report p106 middle Rectory photo. Buff masonry, five paired sashes stacked on projecting bay, narrow side door and low opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2366.pdf#page=114",
+      "use": "NYC LPC, Christopher D. Brazee, 2010 report p106 right School and convent photo. Grouped dark classroom windows, staggered central bay, strong horizontal course and stepped upper floors on Leroy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2366.pdf#page=1",
+      "use": "NYC LPC cover, Christopher D. Brazee 2010, Father Demo Square view. Tower at street intersection with two arched tiers under a colonnaded lantern and cross."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://olpnyc.org/welcome",
+      "use": "Parish current identity, active worship and 25 Carmine address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.schools.nyc.gov/schools/M202",
+      "use": "NYC Public Schools M202, Great Oaks Kathleen Sherry Charter School at 240 Bleecker."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394174–394177 columns 308737–308740. Dome at Carmine/Bleecker, dark long nave with narrower aisle roofs, light court west, lighter stepped school roof across Leroy end with scattered rectangular rooftop elements."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009905, DOITT 216021, BBL 1005860030",
+      "use": "West shared wall check only via survey command 104, preserve neighboring footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

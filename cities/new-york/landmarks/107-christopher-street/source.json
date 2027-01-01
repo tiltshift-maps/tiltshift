@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/107-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One six-storey C7 walk-up, 107–109 Christopher Street. NYC records give 1904 (some listings say 1905). Plan projected at 12.113682° from east, 13.815 m street face, 23.664 m depth, 5.326 m waist. Collinear points merged and rounded to millimetres. CityGML planes 21.5 and 24.0 m retained in preference to the single 62.58 ft (19.07 m) footprint field given the tall parapet and distinct upper roof. Local GML main edges fall about 0.08 m west and 0.92 m toward the street relative to BUILDING. Both levels use BUILDING outright and shift the roughly 2.32 by 4.72 m high roof back into the east half of the neck. West front wing meets planned 111 at x=-7.051, rear steps in 0.72 m. Tile 369 wall x about -7.03 to -7.06 and 377 east wall about +6.78 versus +6.764, within tile rounding. No material intrusion or custom mesh, no cuts. Central 3 by 4 m replacement includes only command 370 near (0.03,0.02), well clear of adjacent anchors at x=-11.07 and +10.49. Estimates include floor breaks, seven-bay spacing, arch profiles, stores, fire escape, court and yard windows, roof glazing, vents and finishes. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011146, DOITT 148382, BBL 1006190039. Party checks BIN 1011147 DOITT 570830 BBL 1006190041 and BIN 1076912 DOITT 217245 BBL 1006190038",
+      "use": "Position, footprint and courts, street orientation, height cross-check, party lines and neighboring survey anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006190039 (BIN 1011146, DOITT 148382)",
+      "use": "Lot identity, 1904 record year, C7 use, six floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 148382, BIN 1011146, BBL 1006190039, tile 3/-3_-2 command 370",
+      "use": "Main and raised roof planes and registration check against plan.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/f86f9d32d3474140d258681556f6aada-se_extra_large_1500_800.webp",
+      "use": "StreetEasy via Zillow, capture year unknown. Full elevation shows seven bays, five residential tiers, pale bands on red brick, paired outer arches, relief panels, plain high parapet and iron flights over the tea shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://girlintheyellowtaxinyc.com/wp-content/uploads/2019/06/mcnulty.jpg",
+      "use": "Girl in the Yellow Taxi NYC, 2019 publication. Oblique view of green shop, pale projecting blade, goosenecks, spring blocks, sashes and adjacent darker piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcnultys.com/cdn/shop/files/storefront_885_509_886x509.png?v=1613542310",
+      "use": "McNulty’s Tea & Coffee, undated. Front view confirms 109 over inset twin doors, deep green panels and two wide display windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcnultys.com/pages/contact-us",
+      "use": "McNulty’s current shop address 109 Christopher Street, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.miaamournailandspa.com/",
+      "use": "Mia Amour confirms 107 Christopher Street on the same frontage, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/642620/107-Christopher-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026 tax report text links the alternate 107–109 address to block 619 lot 39."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/107-christopher-street-new_york",
+      "use": "StreetEasy building identity and context of full facade photo, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394164–394166 columns 308731–308733. White H roof between dark narrow roofs, shaded courts, ribbed central strip west of a dark rectangle and small features near inner corners. Visual comparison only."
+    }
+  ]
+}

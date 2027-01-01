@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/500-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "500 Hudson Street / 130 Christopher Street, Manhattan. NYC C7, four floors, nine apartments over retail, year recorded as 1827 (some listings differ). In pack metres the photogrammetric wedge has 5.69 m Hudson and 16.43 m Christopher fronts, 18.95 m party edge and 11.43 m east return. 44.02 ft roof (13.42 m), deck 13.41, edge 13.60 and estimated flues to 14.10 m. Tile 3/-3_-2 command 9 has 3.8 m southeast wing and 13.6 m main roof. Corner differences put generated geometry about 0.12 m east and 0.92 m south of footprint. Refit exterior to survey and shift inner break west and north correspondingly at both details. 3 m square mask catches anchor (-0.012,0.022) alone. Pending 498 Hudson (command 7, anchor -0.57,-7.54) shares south footprint line from (-10.065,-2.967) to (8.731,-5.351), with lower roofs toward east. Its generated wall temporarily falls about 0.9 m short. No custom neighbor or intrusion to cut. Photo-based estimates include sash spacing, ironwork, painted surrounds, door positions, cornice and shop colors. Rear openings, roof fittings and equipment functions are conjectural. No tenant signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009876, DOITT 723546, BBL 1005850049",
+      "use": "Photogrammetric footprint, position, party line with BIN 1009875 DOITT 583460 BBL 1005850048, roof height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1009876, DOITT 723546, BBL 1005850049",
+      "use": "Address, class, floors, units and recorded year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1009876, DOITT 723546, BBL 1005850049",
+      "use": "CityGML roof faces and levels, generated anchor and shared edge check against DOITT 583460 (BIN 1009875 BBL 1005850048)",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kanorei.com/500hudsonstreet",
+      "use": "Kano Real Estate Investments, undated. Address and residential use at Hudson and Christopher."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/110dfb_a6c91f2e2d44474b862f4b29082dfdc5~mv2.webp",
+      "use": "Kano property gallery, capture year unknown. Corner view shows four uneven Christopher bays, arched top opening, pale hood moldings, separated shop windows and arched doorway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2024/08/NY_NewYorkCounty_GreenwichVillageHistoricDistrictAddititionalDocumentation_nomination.pdf#page=142",
+      "use": "NYC LGBT Historic Sites Project, Greenwich Village nomination, 2024 publication, photograph date unknown. Former Christopher Street Book Shop. Hudson view shows two windows per upper story, three iron platforms, cream bracketed cornice and dark shop with pale base beside green-trimmed neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/500-hudson-street-new_york/3",
+      "use": "StreetEasy 2026 rental confirms 130 Christopher Street alias and continuing apartment use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York NYC OTI 2024 orthophoto level 20 columns 308728–308730 rows 394165–394167. White wedge southeast of crossing above dark 498 roof, inset southeast low area with tan box, small scattered outlines and dark vents near south margin. Qualitative only."
+    }
+  ]
+}

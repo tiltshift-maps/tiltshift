@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/134-west-4th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "134 West 4th Street (134 West 4 Street), Manhattan block 543 lot 50. One 1839 row house, four stories above basement, studio altered in 1919. NYC footprint projected into city metres gives a 6.728 by 20.641 m rectangle (about 139 m², using vertices over inconsistent area attribute), squared to within 2 mm. Front faces NE. PLUTO 22 by 48 ft is a main-house cross-check only. Tile 3/-2_-2 command 376 has three planes at 18.3, 7.9 and 3.8 m. The CityGML shell sits about 0.61 m toward 132 and 0.71 m toward garden relative to footprint. Realigned both levels to NYC lines including intermediate vertices 13.974 and 16.99 m back. Used footprint 53.94 ft (16.44 m) for principal deck, reserving 18.3 for estimated roof hardware. Center mask selects only 376. Planned 136 (370) meets the right wall for the first 7.26 m before stepping away, with only tile rounding at seam. Generated 132 (378) currently leaves about 0.61 m clearance along the left due to survey offset. No expansion or clipping. No adjacent custom geometry supplied. Entrance inferred restored from LPC plans and renovation photograph. Stair, rail, openings, colors, rear treatment, roof light, curb, equipment and pipe geometry estimated. No photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008757, DOITT 619773, BBL 1005430050. Adjoining BIN 1008756, DOITT 126127, BBL 1005430048 and BIN 1008758, DOITT 316331, BBL 1005430051",
+      "use": "Photogrammetric perimeter, registration, roof height and party wall checks",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005430050, BIN 1008757, DOITT 619773",
+      "use": "Lot identity, building count, four floors, C0, age and frontage cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 619773, BIN 1008757, BBL 1005430050. Adjacent DOITT 316331, BIN 1008758, BBL 1005430051",
+      "use": "Roof steps and registration against generated commands 376 and 378, level 3 tile -2_-2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2546.pdf#page=240",
+      "use": "NYC LPC South Village Historic District, 2013. Block and lot identification, four casements, 1919 Hood alteration, basement entry history and proposed stoop restoration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/134-west-4-street-new_york",
+      "use": "StreetEasy listing checked 2026 for active residential address and three units. Age follows LPC and NYC records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2017/08/15093939/studio-134-W-4-659x1024.jpg",
+      "use": "Village Preservation, 2005 metadata, published 2017. Oblique street photo shows red brick, left basement entry before restoration, iron fencing, stone caps, four white divided studio banks and right leader."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2017/11/09134544/134-West-4th-Street.jpg",
+      "use": "6sqft, 2017 publication, capture year unknown. Frontal renovation view shows new tall opening in left parlor bay, white six-over-six sash, brown stepped hoods and deep cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2017/11/09131404/132-and-134-West-4th-Street-e1510251263213.jpg",
+      "use": "6sqft, published 2017, older view. Red house on right of weathered 132 and left of taller buff neighbor, low entrance before works."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394173–394175 columns 308745–308747. Narrow dark roof between broad white roof with side notch at 136 and separate studio roof at 132. Transverse feature near street, contrasting service strip and small boxes farther back, stepped garden end partly shaded. Interpretations approximate."
+    }
+  ]
+}

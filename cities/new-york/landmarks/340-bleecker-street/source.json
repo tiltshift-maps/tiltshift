@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/340-bleecker-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Six-story 218 West 10th Street, also 340–348 Bleecker, a single mixed-use building. NYC PLUTO gives 1928 and 35 residences. Some listings say 1930. NYC footprint rotated 12.111807 degrees with collinear points consolidated to millimetres, 24.56 m on Bleecker and 15.07 m on Tenth, 15.90 m across south, west court with diagonal return. Roof 64.5 ft (19.66 m). CityGML tile 3/-2_-2/509 shows 22 and 24.4 m surfaces. Use relative 2.4 m rise on the footprint roof, not absolute survey tier elevations. Correct core roughly +0.06 m across and +0.91 m along Bleecker in local axes by comparing both street edges and court returns. Cap at 22.18 m. Anchor (+0.02,-0.02) alone inside 3 m square. West neighbor 3/-3_-2/375 matches west party line within tile rounding, south 508 stops near local y -16 leaving open separation. No adjoining customs or cuts. Floor spacing, stepped parapets, brick ornament, sash divisions, stairs, colors, storefront treatments, unseen rear bays, vents and equipment are estimates. Shop finishes are illustrative given tenant changes. No lettering, branded elements or sculptural relief reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011144, DOITT 492317, BBL 1006190026",
+      "use": "Plan, location, orientation and nominal roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1011144, DOITT 492317, BBL 1006190026",
+      "use": "Lot identity, story count, age and mixed occupancy.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1011144, DOITT 492317, BBL 1006190026",
+      "use": "Roof tiers and registration comparison in level 3 tile -2_-2 command 509.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2021/04/14223016/346-Bleecker-Street-Public-Meeting.pdf#page=6",
+      "use": "Village Preservation / inFORM Studio, 2015 submission, panel A, historic designation photograph PMW-83-181, capture year unspecified. Bleecker single and paired openings, metal escape, raised end bays and shop divisions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2021/04/14223016/346-Bleecker-Street-Public-Meeting.pdf#page=9",
+      "use": "Village Preservation / inFORM Studio 2015, panel A, historic tax photograph, capture year unspecified. West 10th corner has stepped brick crowns and small arcaded frieze above the upper stringcourse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2021/04/14223016/346-Bleecker-Street-Public-Meeting.pdf#page=9",
+      "use": "Village Preservation / inFORM Studio, 2015 existing photograph B. Buff brick, dark multi-light upper sashes, dark base, two short windows and second escape on Tenth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2a/2a409bf51d04858484402029f7113466da7df06e/218-west-10th-street.jpg",
+      "use": "CityRealty, undated street photograph. 218 transom over dark divided double doors, brass kick plates, paired lamps and pale panel under the escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/8934/218-W-10-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026 property report text only. Confirms residential alias and 340–348 Bleecker range for block 619 lot 26."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hoodline.com/2026/12/catch-hospitality-lands-cafe-charmant-a-70-seat-french-brasserie-on-bleecker-street/",
+      "use": "Hoodline December 2026, restaurant change to Cafe Charmant confirms continuing use at 340."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophotography, level 20 rows 394162–394164 columns 308732–308734. Southwest intersection corner, pale flat roof, west recess, dark central machinery near court with small scattered fittings, contiguous western roof and separation to tall southern neighbor. Visual comparison only."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/112-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Three-storey 1921 former garage, now mixed use. NYC polygon projected in the pack frame gives 197.71 m², 7.495 m street face, 7.322 m rear, 27.804 and 26.201 m sides. Rear heading 23.789° CCW from east. Intermediate collinear vertices simplified within 1 mm. CityGML corners sit about 0.12 m east and 0.90 m south of the footprint. Restored the footprint perimeter at both details and translated internal steps about +0.25 across and +0.88 along local Y, rounding from tile precision. 114 shares west wall from local y 3.73 to street then opens to court, 106 has roughly 0.74 m east gap. No existing custom contact or full-detail generated intrusion, only a 1 m square replacement at command 363 anchor (0.003,0.030), also enclosing lower-detail centers. Main deck 14.06 m from 46.13 ft roof field, high front parapet to CityGML 15.5 m, east shoulder 9.9 m, rear shop 6.4 m. Estimated floor divisions, sash grids, ironwork, rear openings, roof seams, vents, skylight and colors. Historical photo informs upper storeys, current retail image confirms base. No lettering or graphics. Tested frame 320 and 42° pitch to clear the opposite roof in portrait. Trees obscure part of shop. Near 3100 triangles / 3145 compressed bytes, far 1406 / 2377. Both peak at 15.5 m. Upper left bay lit at night at both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1010037, DOITT 826626, BBL 1005880050, objectid 1028032",
+      "use": "Plan, site, common wall with 114 and gap toward 106, year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880050, BIN 1010037, DOITT 826626",
+      "use": "Lot address, mixed occupancy, floors and construction date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 826626, BIN 1010037, BBL 1005880050, new-york/3/-3_-2/363",
+      "use": "Roof heights and setback geometry, comparison with flanking commands 361 and 364 for registration and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/Pictures/Interior_Photo/24421_int_photo150120278.jpg",
+      "use": "Buchbinder & Warren via OLR, undated street photograph. Three tall divided lights with shallow iron balconies, three shorter upper windows with guards, red patterned brick attic and pale coping. Ignore listing overlay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.buchbinderwarren.com/ListingDetails/965396/112-Christopher-Street-Greenwich-Village-New-York-NY-10014",
+      "use": "Buchbinder & Warren, undated listing identifies exterior photograph and large skylight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/05/15062832/1.jpg",
+      "use": "Village Preservation, 2019 WorldPride Welcome Center street close-up. Twin display lights, dark central bar and light stone base between red brick jambs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ik.imagekit.io/salve/locations/New%20York/west_village.jpg",
+      "use": "The Flowery West Village via Salve, capture year unknown, reviewed 2026. Number 112 on black post between paired entrances, separate left door, subdivided transoms, projecting dark flag and masonry above doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thefloweryny.com/blog/west-village-weed-guide-christopher-street-dispensary",
+      "use": "The Flowery NY, May 2026, current West Village retail address 112 Christopher Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1005880050",
+      "use": "2026 building history, former garage by Boehler, active mixed use on this lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/06/DRAFT-05-May-2025-Full-Board-Minutes-Final.pdf#page=13",
+      "use": "Manhattan CB2 May 2025, one shop on south side between Bedford and Bleecker."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308731–308733 rows 394165–394167. Narrow light roof immediately east of red courtyard roof, angled street edge, sparse protrusions, small intermediate landing and darker lower rear with ribbed feature toward trees. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/106-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "106 Waverly Place, four-unit condominium. PLUTO records 1890, five floors, 1999 alteration and nominal 22 by 78 ft building. Used the projected NYC polygon instead (6.96 by 24.27 m overall, 157.39 m² from coordinates, ignoring inconsistent shape_area), Waverly face at 147.152 degrees from east, 60 ft (18.29 m) roof. Collinear subdivisions omitted. Tile 3/-2_-2 command 397 anchor near local (0,0.04) alone replaced. Keep alley on left and both party runs with planned 108 on right at x about 3.52, respecting all three wells. No neighboring custom mesh indicated. Command 400 anchor around (6.76,-0.06), generated wall x about 2.93, street edge about 0.7 m behind the common frontage. Two convex shell cuts inside our footprint remove its roughly 0.6 m intrusion at the forward and rear runs only, leaving the recess and all adjoining mass outside intact. Original stylization. Storey divisions, ornament, steps, colors, rear and alley fenestration, roof fittings and their elevations estimated. Rooflights and access housing interpreted from shadowed aerial, highest cap 20.09 m in both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008891, DOITT 641501, BBL 1005527502 (base BBL 1005520055) and adjoining BIN 1008890, DOITT 148230, BBL 1005520054",
+      "use": "Position, footprint and orientation, common wall with 108, 60 ft roof and representative anchor check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005527502",
+      "use": "Lot label, class R1, floor and unit counts, dates and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 148230, BIN 1008890, BBL 1005520054",
+      "use": "Check generated 108 Waverly roof overlap only for cuts inside 106",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2020/04/23164307/106-Waverly-3FL-Facade.jpg",
+      "use": "Blumstein Team for Corcoran via 6sqft, 2020 street photograph. Number 106 on left door, fanlight, twin arched windows, red brick three-bay upper stories, relief panels, flower boxes and bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/75/758fa64172fae4530a1e9cacf86b2f71f13115c8/106-waverly-place-00.jpg",
+      "use": "CityRealty exterior photo 00, capture year unknown, listing updated 2026. Confirms five tiers, pale upper arcade inserts, narrow service passage at left and contact with lower rough stone facade on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/106-waverly-place/21642",
+      "use": "CityRealty profile updated April 2026. Current condominium identity and four residences, five floors, conversion in 1999."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308748–308750 rows 394168–394170. Narrow dark roof west of passage beside large corner building, smaller light fixtures toward street, indented middle, broad gridded patch at rear. Qualitative only."
+    }
+  ]
+}

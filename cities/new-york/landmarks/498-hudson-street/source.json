@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/498-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "498 Hudson Street, West Village. One four-storey S2 building with two residences and a shop. PLUTO gives 1827 and nominal 22 × 64 ft. The projected NYC footprint gives 134.10 m², 6.696 m frontage and 19.799 m depth extending to 20.326 m on the north, aligned −7.2274° from east in depth. Coordinates rounded below a millimetre. CityGML main roof 13.5 m (footprint height 44.02 ft or 13.42 m), 4.4 m south and 7 m north rear roofs. In local axes generated front x −9.78 vs −10.015, party edges y −4.27 and 2.41 vs −3.370 and 3.326. Both levels follow the footprint, correcting the roof break from x about 3.81 to 3.57 and the rear split to the footprint jog. Planned 496 south and 500 north meet those lines. No adjacent custom geometry in supplied evidence. Generated 496 temporarily falls short, leaving a gap. Only anchor 7 near (−0.024,−0.017) is replaced. A narrow interior cut trims generated 500's intrusion along the north edge, retaining anchors 4 and 9 at y −6.41 and 7.56. Sash divisions, escape flights, cornice mouldings, awning and entry proportions, unseen garden openings, roof vents, flues, skylights and deck finish are estimates. Original unlettered geometry. Two of nine upper street bays lit at both levels. Maximum 14.70 m including estimated pots. Near 3619 triangles, 3492 compressed bytes. Far 2140 triangles, 2529 compressed bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009875, DOITT 583460, BBL 1005850048; shared edges with BIN 1009874, DOITT 724090, BBL 1005850047 and BIN 1009876, DOITT 723546, BBL 1005850049",
+      "use": "Centroid, frontage, party lines, rear step and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005850048, BIN 1009875, DOITT 583460",
+      "use": "Address, mixed use, floor and building count, year and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 583460, BIN 1009875, BBL 1005850048; tile 3/-3_-2 commands 7, adjoining 4 (DOITT 724090, BIN 1009874, BBL 1005850047) and 9 (DOITT 723546, BIN 1009876, BBL 1005850049)",
+      "use": "Roof elevations and division of rear wings, generated anchors and intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://paintboxshop.wordpress.com/",
+      "use": "PaintBox Shop NYC, undated. West Village framing shop address 498 Hudson Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/110dfb_a6c91f2e2d44474b862f4b29082dfdc5~mv2.webp",
+      "use": "Kanorei, 500 Hudson Street property photograph, undated. Second building southward including the corner, between yellow trim and white facade. Three bays of red brick with green hood mouldings and bracketed cornice, brown metal escape with wider first landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s8.localdatacdn.com/ny/new-york/5678473/original/DhWKh8DNND.jpg",
+      "use": "Loc8NearMe PaintBox West Village gallery, capture year unknown. Street photograph shows 498 on arched-glass teal residential door and on sloping black awning, broad display left of shop door, hanging blade sign and 496 next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308728–308730 rows 394166–394168. Dark rectangular main roof immediately south of the white tapered Christopher corner roof, pale small rooftop squares and edge stacks, narrower divided rear roofs toward the courtyard, lighter roof to south. Qualitative only."
+    }
+  ]
+}

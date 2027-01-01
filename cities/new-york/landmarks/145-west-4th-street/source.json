@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/145-west-4th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "145 West 4th Street, the narrower left house in the 143–145 pair. NYC photogrammetric ring in pack metres rotated -32.805 degrees, 5.33 m street width, 25.40 m overall depth, 3.87 m rear width, versus PLUTO nominal 17 by 80 ft. Roof 59.29 ft (18.07 m). Five floors and 11 units. City records say 1890, listing says 1900, date uncertain. Command 372 in tile 3/-2_-2 has anchor (-0.034,0.016) in facade axes, enclosed alone in 1.2 m square. Both levels meet pending 143 on two party segments separated by the side court and 147 on the stepped west line. Command 374 matches within tile rounding. Command 371 at 147 shifts about 0.61 m right and 0.66 m streetward at front. Clip only the strip within 145 from the street line to the west step, retaining 147's projecting front and low rear. No custom neighbors in local projection. Floor spacing, openings, stonework, ironwork, stoop, rear and court fenestration estimated. Rear escape interpreted at yard end, exact mounting unclear. Light roof with estimated parapets, vents, flues and central stair bulkhead to 20.21 m at both levels. Photos for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1008882, DOITT 726562, BBL 1005520034 (objectid 1056195). Adjoining BIN 1008883, DOITT 503818, BBL 1005520035 and BIN 1008881, DOITT 809206, BBL 1005520033",
+      "use": "Position, 14-corner plan, height, age and common wall checks at 147 and 143.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520034, BIN 1008882, DOITT 726562",
+      "use": "Address, five floors, C1 residential use, age and nominal frontage/depth checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503818, BIN 1008883, BBL 1005520035 (147 West 4th Street), tile 3/-2_-2 command 371",
+      "use": "Check generated intrusion at the west party wall and limit clipping to the 145 side.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240604/44-West-8th-Street.pdf#page=10",
+      "use": "Inworkshop Architecture / Higgins Quasebarth & Partners via NYC LPC, 2024 presentation, capture undated. Center street photo shows 145 on left, arched door above short stoop, one arched window, warm brick, two upper bays, radiating arch trim and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bobknakal.com/wp-content/uploads/2024/06/2012-4Q-Building-Sales-Journal.pdf#page=4",
+      "use": "Massey Knakal Building Sales Journal, Q4 2012, photo date unknown. 143–145 street view confirms separate cornice break, four stacked escape balconies with parallel diagonal stairs, horizontal bands and matching architecture continuing at 143."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2023/09/Questionnaire-The-Strangers-Club-NY-LLC-147-West-4th-St_Redacted-1.pdf#page=18",
+      "use": "The Strangers Club NY LLC via Manhattan CB2, 2023 submission, capture undated. Courtyard view labeled back of 145 shows muted masonry, dark sash and iron escapes near low adjoining construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/145-west-4-street-new_york",
+      "use": "StreetEasy 2026 building listing confirms continued individual rental identity at 145 West 4th Street, 11 units and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394171–394173 columns 308745–308747. Narrow pale roof between dark 147 and wider pale 143, aligned fronts at 143 and 145, deep notched east edge, shadowed central rooftop cluster and slim rear wing across from the yard."
+    }
+  ]
+}

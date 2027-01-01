@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/488-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "P.S. 3 Charrette School (John Melser Charrette School), 490 Hudson, lot label 488. PLUTO lists 1916, also the date of the auditorium addition. Five floors including mansard. NYC perimeter rounded to cm with collinear points combined, 34.26 m Hudson, 47.12 + 19.42 m Grove, 41.61 m Bedford. Footprint 85.15 ft (25.95 m) governs roof, consistent with tile 3/-3_-2 command 0 high plane 26.1 m. Registered the internal split of the 6 m deck approximately 0.12 m west and 0.92 m north by matching exterior corners, interpolating junctions on survey street lines. Both levels retain the common 20.58 m northern boundary with planned 494 Hudson, from (-26.74,19.97) to (-6.32,17.38). Cut restricted to school side for displaced generated command 1 (4.5 and 13.7 m parts), no custom mesh present. Command 2 already abuts Bedford return. Only school anchor within 4 m square replacement at all three levels. Estimated 21.15 m cornice, slate pitch, hood widths, bay spacing, ornament, rear windows, playground details, central roof access and flue (maximum 26.97 m both levels). Rear elevation and shaded deck least certain. Original simplified geometry, visual references only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009872, DOITT 460880, BBL 1005850041. Party lines checked against BIN 1009873 DOITT 247673 BBL 1005850046 and BIN 1009882 DOITT 106332 BBL 1005850055",
+      "use": "Position, perimeter, street lines, roof height and wall contacts",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005850041, BIN 1009872, DOITT 460880",
+      "use": "Lot label, school class, listed year and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 460880, BIN 1009872, BBL 1005850041. Junction with DOITT 247673, BIN 1009873, BBL 1005850046",
+      "use": "Upper and lower planes and shared edge registration, generated wall intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.schools.nyc.gov/schools/M003",
+      "use": "NYC Public Schools, current name and 490 Hudson address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7868/488-492-Hudson-St-New-York-NY-10014/",
+      "use": "Address aliases only, 488-492 Hudson, 1 Grove and 101-105 Bedford."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nelliganwhite.com/projects/ps-3-manhattan/",
+      "use": "Nelligan White Architects, school name, earlier main school, 1916 auditorium and play deck, mansard and hood types."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nelliganwhite.com/files/PS3Manhattan_010-960x640.jpg",
+      "use": "Nelligan White Architects, 2018 file date, Hudson and Grove corner, single-pair-single lights above central arched door, projecting triplet on Grove with gable, pale frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nelliganwhite.com/files/PS3Manhattan_09-1-960x640.jpg",
+      "use": "Nelligan White Architects, 2018 file date, street detail of blue-green slate, deep dark bracketed cornice and contrasting stone keys."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nelliganwhite.com/files/PS3M_Playground_01-2-1080x720.jpg",
+      "use": "Nelligan White Architects, Undated roof playground, dark mat and three blue shelters behind parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6a26facc96ca02d8775c820b/6a2aef431763e9cab48f3d32_50cf0947fb5c562b018619e2af4150db_p-s-3-charrette-school-new-york-ny-3-schoolphoto.webp",
+      "use": "P.S. 3 school history page, undated Hudson corner photo. Low portico with three arches, tall rusticated base over darker plinth, double hung windows, dormer sequence along Grove."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2024/11/P1240912-507x380.jpg",
+      "use": "Forgotten New York, Bedford Street 2024. Angled Grove face beside Bedford has two triple banks and two rounded dormer hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394166–394170 columns 308728–308731. Pale bent flat roof inside green slopes, central projection, small stack near rear, shaded low northern deck meeting Hudson row and Bedford houses. Qualitative only."
+    }
+  ]
+}

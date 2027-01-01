@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/121-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Lucille Lortel Theatre, 121 Christopher Street. One J1 theatre, three recorded floors, 1868 lot date distinct from cinema opening in 1926. PLUTO reports 50 by 89 ft. City projection of BUILDING polygon gives 15.62 m frontage at 12.114 degrees CCW, 27.73 m deep with a 0.905 m west inset after 8.13 m. Collinear vertices consolidated to millimetre precision. BUILDING roof 34.19 ft (10.42 m) is intermediate between CityGML street block 11.2 m and hall 9.6 m. Matched those planes to the footprint step at both scales, correcting the packed outline about +0.07 m along frontage and +0.93 m inward. East wall x=7.496 meets pending 119 at front and rear with its central court retained. West generated street block ends near -8.20 versus -8.125, west rear near -7.20 versus -7.22 and rear parcels start around y=14.04. Centimetre differences within tile rounding. No custom neighbors in adjacent evidence. Only a 2 m square replacement around command 13 anchor, also within 0.1 m of coarser anchors. No building cuts. Estimated sash and vent sizes, finish, 3.24 m projecting canopy, brass doors, blank poster cases, parapets, paired low roof banks and transverse plant with uncertain function and layout. Rear and party elevations inferred plain masonry. No sign lettering or sidewalk art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1011151, DOITT 601001, BBL 1006190046. Boundary checks at BIN 1011150 DOITT 253873 BBL 1006190045, BIN 1011133 DOITT 670391 and BIN 1089464 DOITT 1192637 BBL 1006190001, BIN 1078170 DOITT 219242 BBL 1006190013 and BIN 1088422 DOITT 261759 BBL 1006190007",
+      "use": "Photogrammetric polygon, local orientation, roof height check, placement, shared walls and replacement anchor isolation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1011151, DOITT 601001, BBL 1006190046",
+      "use": "Lot identity, building count, age record, use class, floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1011151, DOITT 601001, BBL 1006190046. West comparison BIN 1011133 DOITT 670391 BBL 1006190001",
+      "use": "CityGML roof levels and break, checked against footprint and adjoining mass in tile 3/-3_-2 commands 13 and 12.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://lortel.org/",
+      "use": "Lucille Lortel Theatre, 2026 programming and current name and street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2024/08/NY_NewYorkCounty_GreenwichVillageHistoricDistrictAddititionalDocumentation_nomination.pdf#page=73",
+      "use": "Greenwich Village Historic District additional documentation, NYC LGBT Historic Sites Project, 2024. New Hudson, Hudson Playhouse and Theatre de Lys precede the current name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/villages/west/lucillelorteltheatre/01121christopherst.jpg",
+      "use": "Bridge and Tunnel Club, 2008. Full pale coursed wall with two stacked left pairs, tall lower right pair, four small intermediate windows, two grilles and narrow top coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/villages/west/lucillelorteltheatre/05121christopherst.jpg",
+      "use": "Bridge and Tunnel Club, 2008. Left recessed exit, divided luminous soffit, cases either side of brass entry, small AC at right of central row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/villages/west/lucillelorteltheatre/1110-12-10.jpg",
+      "use": "Bridge and Tunnel Club, 2010. Oblique view shows contrasting dark header, luminous marquee end and transom glazing at dusk."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.explore.com/img/gallery/friends-filming-locations-you-can-visit-in-real-life/lucille-lortel-theatre-new-york-city-1699308578.jpg",
+      "use": "Explore, 2023 publication, capture date uncertain. Gold fascia below black band, pale metal corners, four glazed doors and dark secondary double door on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.timeout.com/images/105780322/750/422/image.jpg",
+      "use": "Time Out, capture year unknown. 121 above bronze door bank, ticket case left and brown plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394164–394166 columns 308729–308731 north up. Pale wide roof behind projecting marquee opposite side street between dark corner block and narrower pale and green roof at 119. Clear transverse step, pale paired forms, crosswise darker service run and irregular rear equipment. Visual observations only."
+    }
+  ]
+}
