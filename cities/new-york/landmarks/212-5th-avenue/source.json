@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/212-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "212 Fifth Avenue, 1913 commercial building converted to residences. NYC footprint in city metres rotated -28.26 degrees, collinear points simplified to five corners. Fifth 17.46 m, West 26th 44.72 m, chamfer 3.09 m, Broadway 16.16 m and south 41.40 m. The 4 m square mask encloses only command 204 at local (0.006,-0.016). The generated 210 Fifth wall stops about 0.74 m short and its batch silhouette has zero intersection. Preserve that gap and leave the lower south wall blank. No cuts. Shift older CityGML outline about -0.53,+0.75 m in building axes to register it to the current footprint, square off small roof irregularities and inset south roof edge 2 cm. Deck at 80.5 m, steps at 83.9, 84.1, 84.4, 86.2 and 90.5 m plus estimated cap to 90.74 m (297.69 ft) in both meshes. Interpret PLUTO 24 as 21 facade rows and three setback levels, an estimate given different historical counts. Bay spacing, long elevation grouping, south openings, entrance, stylized terra cotta, terrace surfaces, planters and plant are approximate. Occupancy is illustrative. Photographs for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015624, DOITT 748423, BBL 1008277501",
+      "use": "Photogrammetric perimeter, position, orientation, 1913 construction and 297.69 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008277501",
+      "use": "Lot address, 24 floors, RM class and 2015 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 748423, BIN 1015624, tile 3/0_0 command 204",
+      "use": "Six roof surfaces, tier elevations and representative point for replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:212_Fifth_Avenue",
+      "use": "Address cross-check: 212–216 Fifth Avenue, 2–8 West 26th Street and 1134 Broadway. Crown Penthouse refers to the top residence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lxcollection.com/property/212-fifth-avenue/",
+      "use": "Current residential identity, restoration and reported 24 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vertical-access.com/projects/212-fifth-avenue-2/",
+      "use": "Three street fronts, steel south windows, brick and terra cotta, older 20-story description and penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/history/212-fifth-avenue/",
+      "use": "Historical illustration only: Fifth entrance toward south end and broader middle window group."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/212_Fifth_Avenue_%2852473169861%29.jpg",
+      "use": "Wikimedia Commons, 2022 night view: luminous individual rooms, two successive double-story base sections above retail, single windows on the bevel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/26th_Street_%2851360614074%29.jpg",
+      "use": "Wikimedia Commons, 2021 view down West 26th: long regular recessed groups and vertical piers, temporary shed omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Madison_Square_North_April_2026_030.jpg",
+      "use": "Wikimedia Commons, April 2026 Broadway view: 2-3-2 sash grouping, dark lintels, projecting decorated sills and ribbed uprights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Madison_Square_North_April_2026_047.jpg",
+      "use": "Wikimedia Commons, April 2026 clipped corner: arched heads at the top, stacked belts and pale parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Madison_Square_North_December_2025_034.jpg",
+      "use": "Wikimedia Commons, December 2025: upper south masonry and paired windows visible over the shorter neighboring building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Madison_Square_North_April_2026_031.jpg",
+      "use": "Wikimedia Commons, April 2026: pale lower piers, darker brick shaft and tall vertical trim starting above the lower bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 rows 394125–394127 columns 308778–308781. Bevel at Broadway plaza, pale rectangular terrace features along 26th, dark mechanical cluster toward south and separate tank on lower roof to south."
+    }
+  ]
+}

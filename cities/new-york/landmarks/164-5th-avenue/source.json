@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/164-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "164 Fifth Avenue (164 5 Avenue), Alo Yoga, between West 21st and 22nd. PLUTO gives four floors, K2 and 1910, with a nominal 27 by 112 ft building. Used the actual polygon instead, 8.48 by 30.40 m at 61.15 degrees, translated 0.75 m downtown and 0.54 m toward Fifth to register to CityGML. Local side lines -4.99 and +3.49 meet the generated south wall near -4.99 and clear the custom 166 wall near +3.53. No cuts. Only anchor 158 within the 3 by 4 m mask. Used CityGML front 16.7 m and rear 20.2 m with 4.04 m setback in preference to the single footprint height of 64.15 ft (19.55 m). Interpreted four street tiers plus recessed roof volume. Mezzanine and cellar not separately depicted. Floor divisions, window and metalwork proportions, stone relief, colors, rear openings, occupancy and shaded roof details including possible skylight, plant and service box to 22.06 m are estimates. Blank plaques, no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015535, DOITT 833876, BBL 1008230041",
+      "use": "Photogrammetric footprint, bearing, center and roof-height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015535, DOITT 833876, BBL 1008230041",
+      "use": "Matched CityGML planes in level 3 tile 0_0 command 158 for setbacks, elevations and wall alignment with adjacent commands 154 and 160",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015535, DOITT 833876, BBL 1008230041",
+      "use": "Lot address, class, floor count, reported year and frontage comparison",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jpdpreservation.com/slideshows/files/83-2024-06-21%2016.33.12.jpg",
+      "use": "JPD Preservation Consulting, 2024 filename. Street view up the stone portal shows three small upper windows, broad lintel, side piers and neighboring 166 to the right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jpdpreservation.com/project_detail/164-Fifth-Avenue",
+      "use": "JPD Preservation, undated. Four-story Alo Yoga conversion with rooftop addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kpff.com/wp-content/uploads/2022/05/AloYoga_SBP18-hero.jpg",
+      "use": "KPFF, Shadi Boulos Photography, 2022 upload, capture date unknown. Frontal street photograph shows 164 over left door, right door, projecting central display, crossed grille and broad center pane between divided side lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kpff.com/project/alo-yoga-5th-ave-kpff/",
+      "use": "KPFF, undated. Confirmed renovation address and stair landing behind facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkbranding.com/wp-content/uploads/2014/10/164-Fifth-Avenue-451x800.jpg",
+      "use": "Landmark Branding, 2014 publication. Earlier street view shows paired roundels and decorative frieze, setback brick upper volume with horizontal glazing. Storefront superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thorequities.com/news/thor-announces-sale-of-164-fifth-avenue-in-prime-flatiron-district-for-40m/",
+      "use": "Thor Equities, 2020. Location, tenancy and distinction between four floors and six retail levels including mezzanine and lower level."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 columns 308773–308775 rows 394136–394138. Shaded narrow roof immediately south of the gabled neighbor and against tall bright southern roof. Dark square with pale rim forward and oblong lighter feature farther back. Functions uncertain."
+    }
+  ]
+}

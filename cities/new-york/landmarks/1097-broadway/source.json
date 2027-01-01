@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/1097-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "200 Fifth Avenue (Fifth Avenue Building, former International Toy Center south), the 1909 office and retail building only. Excludes the separate sidewalk clock and 1107 Broadway. NYC footprint centroid, -28.9207 degree local rotation, 4783.91 m², 72.78 m along 23rd, 60.52 m deep and 88.38 m at maximum width. Outline rounded to centimetres with collinear vertices combined. Tight 4 m square around command 192 at local (-0.01,0.02), well away from west party wall anchors 189–191. PLUTO counts 15 floors. Used 14 street stories per LPC and photos plus rooftop volumes. Footprint height 215.46 ft (65.67 m), modeled maximum 66.1 m at both scales from the highest CityGML face. Registered the roof plan to the footprint (about -0.55,+0.72 m locally), simplifying the 56.8/57.2 m decks, stepped courtyard down to 7.3 m and 61–62 m rooftop wings. Current roof appearance takes precedence over older service volume outlines. Estimated floor spacing, moldings, storefront divisions, side entries, hidden west and court windows, terrace, skylight, fans and mechanical details. No crossing over 24th visible in the 2024 aerial. Original shapes and illustrative room lighting, no signs or imported imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015583, DOITT 245862, BBL 1008250031",
+      "use": "Photogrammetric footprint, centroid, alignment, replacement and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015583, DOITT 245862, BBL 1008250031",
+      "use": "Office lot, 1909, floor count and Broadway address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015583, DOITT 245862, BBL 1008250031",
+      "use": "Tile 3/0_0 building 192, CityGML roof levels, courtyard, penthouse and service volumes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/1097-broadway-manhattan",
+      "terms": "reference-only",
+      "use": "2026 address cross-check only: 1097–1099 Broadway, 190–200 Fifth Avenue, 1–21 West 23rd and 2–4 West 24th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bxp.com/properties/200-fifth-avenue",
+      "terms": "reference-only",
+      "use": "BXP current property profile checked 2026: display name, intersection and Eataly retail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=315",
+      "terms": "reference-only",
+      "use": "NYC LPC Ladies’ Mile designation report, 1989, printed pp. 313–316. Historic identity, 9/11/13 bays with narrow west end on 24th, transitional third and eleventh stories, arcaded fourteenth, historic bridge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.thorntontomasetti.com/project/200-fifth-avenue",
+      "terms": "reference-only",
+      "use": "Restoration engineers: limestone and granite, courtyard widening and new west floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bxp.com/wp-content/uploads/2023/02/200-fifth-Ave-0710-Pano-Edit-web-785x950.jpg",
+      "terms": "reference-only",
+      "use": "BXP dusk photo, 2023 upload path, capture year unknown. Bright shops below paired windows, dark sash and individual lit arches along the long 23rd Street return."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.thorntontomasetti.com/sites/default/files/200_fifth_ave_14.jpg",
+      "terms": "reference-only",
+      "use": "Alexander Severin via Thornton Tomasetti, capture year unspecified, viewed 2026. Daytime corner view. Six straight bays then angled return, rusticated vertical edges, light warm stone, dark shop hoods."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.thorntontomasetti.com/sites/default/files/200_fifth_ave_12.jpg",
+      "terms": "reference-only",
+      "use": "Alexander Severin via Thornton Tomasetti, capture year unspecified, viewed 2026. Frontal entrance photograph. Two large columns framing arched glazing, bronze-toned door transom and second-floor colonnettes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.thorntontomasetti.com/sites/default/files/200_fifth_ave_15.jpg",
+      "terms": "reference-only",
+      "use": "Alexander Severin via Thornton Tomasetti, capture year unspecified, viewed 2026. Upper facade close-up. Triple sash, projecting spandrel trim, keystones, deep bracketed cornice and balustrade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394129–394133 columns 308774–308779. Pale 24th Street roof with inset equipment and west terrace, dark open court, six large fans along Fifth, gridded glazing on brown 23rd Street roof. Narrow lower neighbors west, clear street north. Qualitative only."
+    }
+  ]
+}

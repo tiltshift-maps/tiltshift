@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/226-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "226 Fifth Avenue, former 1853 dwelling. NYC footprint spans 7.38 m along Fifth at 61.01 degrees CCW and 36.60 m deep including the narrow rear leg. Used the matching packed survey perimeter (7.36 by 36.59 m, 61.04 degrees) for exact contact with 224 and 230. The packed street corners sit about 0.1 m east and 0.9 m south of the live record. A 2 m square mask selects only anchor (365.94,562.13), well clear of 127 at (362,555.69) and 125 at (350.88,582.5). Main depth 27.15 m, footprint roof 71.31 ft (21.74 m), tile roof 21.8 m and L-shaped extension 5.2 m. Five levels visible on Fifth, six reported by PLUTO and broker. Sixth level inferred behind an estimated 18.65 m cornice with 3.94 m setback, unresolved by the single main survey plane. Sash, entrance widths, iron ornament, rear windows, roof fixtures, low skylight and colors estimated. Maximum 23.42 m including assumed service enclosure in both versions. Photos used only for visual interpretation.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015653, DOITT 435142, BBL 1008280040",
+      "use": "Photogrammetric perimeter, building identity, year and roof height. Register outline to the shared party-wall vertices in tile 3/0_1 command 128.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1015653, DOITT 435142, BBL 1008280040",
+      "use": "Lot address, O5 class, age and six reported floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015653, DOITT 435142, BBL 1008280040",
+      "use": "Main and low rear roof split and heights from matched tile 3/0_1 command 128, checking party walls against commands 125 and 127.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/7cce.../7cce6325946406ab4fc2bc49d12f4a1ac0e24db063d1f20a3f6fd0af5df6bae1-xlarge.jpg",
+      "use": "GFP Real Estate, 230 Fifth Avenue street photograph, capture year unknown. At left, 226 has pale mottled stucco, three tiers of paired shallow arches with shorter top sash, a dark projecting crown and a large right end bracket."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.bizj.us/view/img/12784899/230-fifth-rooftop%2A900xx6000-3375-0-313.jpg",
+      "use": "GFP Real Estate via New York Business Journal, published 2024, capture year unknown. Separate street-level photograph looking straight at the 230 entrance. At left the door marked 226 is on the right of the shop, with a pale fascia, slender iron framing, wide transom and swag trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=80",
+      "use": "NYC LPC Madison Square North Historic District report, printed pp. 75–76. Single 226 Fifth Avenue frontage on lot 40, former dwelling with five-story composition, stucco over brownstone, iron base and wood cornice. 228–232 is the separate Victoria Building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.cityfeet.com/d2/F9qKk4ffAsQz85yjTJvwp96bvGzuQIELvA0d_E77IWU/document.pdf",
+      "use": "Cushman & Wakefield offering overview, executive summary and tenant schedule. Confirms continued commercial use as 226 Fifth Avenue with retail and five upper floors. No plans or dimensions used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI orthophoto 2024, level 20 rows 394123–394125 columns 308780–308782. Narrow roof directly south of the tall corner building with rooftop domes. Light front roof with small dark fixtures, deep shadow toward the rear. No dome or tank assigned to 226."
+    }
+  ]
+}

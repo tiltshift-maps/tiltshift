@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/20-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Daniel LeRoy House, now the commercial building at 20 West 23rd Street. City year 1854 vs historical account circa 1853. Footprint vertices give about 8.67 by 28.79 m, -29 degrees. Relative to footprint center the tiled CityGML outline runs x -3.8 to 4.9 and y -15.15 to 13.66. Kept the footprint front and rear at +/-14.39, shifting only the party lines about +0.55 m along the street to meet Nos. 22 and 18, following quantized bends to within a few cm. No adjacent custom surface in supplied evidence. Central 3 by 5 m mask selects anchor (-0.03,0.01) only, neighbors at -8.59 and 7.42. CityGML main deck 18.7 m, rear 12.3 m from y about -9.38, east headhouse 4.1 by 2.58 m to 21.4 m both levels. Footprint roof 62.93 ft (19.18 m) interpreted as cornice height. Estimated floor spacing, trim sections, glazing, current operable storefront divisions, rear windows, parapets, finishes and minor roof equipment in shadow. Original geometry, no signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015571, DOITT 539632, BBL 1008240050, object 590287",
+      "use": "Footprint center, orientation, street and rear lines, roof check and mask. Compared adjoining BIN 1015570 at No. 18.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008240050, BIN 1015571, DOITT 539632",
+      "use": "Lot 50, address, class O5, five floors, age and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 539632, BIN 1015571, BBL 1008240050, tile 3/0_0 command 163. Adjoining DOITT 374758 (BIN 1015570, BBL 1008240049) and 520079 (BIN 1015572, BBL 1008240051), commands 165 and 161.",
+      "use": "Roof levels, headhouse, rear setback and registered party lines checked on both sides.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2018/05/the-1853-daniel-leroy-house-20-west.html",
+      "use": "Daytonian in Manhattan, 2018 article and lead street photo, capture date unspecified. Daniel Leroy House history, former Chanson premises, six lower divisions, tall to short sash progression, center tablets and dark paired consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_March_2023_020.jpg",
+      "use": "Kidfly182, March 2023 street view. Pale three-bay upper facade, black sashes and projecting roof edge between green spandrel neighbor and ornate arched row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://califadeleon.com/contact",
+      "use": "El Califa de León, checked 2026. Current restaurant at 20 W 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.opentable.com/blog/el-califa-de-leon-nyc/",
+      "use": "OpenTable, 2026 opening account. Folding doors at the street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://loftinflatiron.com/",
+      "use": "Loft in Flatiron, checked 2026. Upper commercial occupancy at the same address, suite 4."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308773–308775 rows 394132–394134. Narrow roof between wider striped roof to west and slim neighbor east. Pale raised pieces and dark recesses toward front, rear largely obscured by shadow. Qualitative only."
+    }
+  ]
+}

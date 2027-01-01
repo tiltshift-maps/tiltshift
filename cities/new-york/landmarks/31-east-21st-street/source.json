@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/31-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "31 East 21st Street (31 E 21st St), single five-storey rental with NaNa Thai Street at grade. NYC photogrammetry in pack metres gives 7.814 x 21.151 at -29.438 degrees, merging collinear vertices to millimetres. PLUTO nominal 24.5 x 70 ft and 1851 date refer to the property, not necessarily today's facing. Used 56.52 ft (17.23 m) roof, thin membrane, CityGML 17.9 m edge and 21.4 m west bulkhead. Shifted GML approximately -0.56 m across and +0.74 m back in street axes, fitting both levels to footprint, retaining 3.36 x 2.38 m raised part. Mask only around tile 3/0_0 anchor 37 (-0.025,0.020). West edge x=-3.907 coincides with planned 29, command 34 ranges -3.888 to -3.919 at that edge (tile rounding). East command 57 starts at x=4.45 to 4.48, leaving a survey registration seam of about 0.56 m beyond the footprint. No extension or cuts into neighboring lots. No nearby custom mesh in local evidence. Estimates include rear openings, sash sizes and spacing, parapet profile, colors, shop fittings, vent and hatch details. OTI shadow obscures much of the roof. No copied signage or outdoor dining furniture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016249, DOITT 825991, BBL 1008500024",
+      "use": "Photogrammetric ring, center, facade bearing and roof height. Check common edge with BIN 1016248 DOITT 781216 BBL 1008500023.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500024, BIN 1016249, DOITT 825991",
+      "use": "Block 850 lot 24, address, five floors, residential and commercial mix, age and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 825991, BIN 1016249, BBL 1008500024",
+      "use": "Two roof planes in 3/0_0 command 37. Check eastern generated edge at command 57 DOITT 487694 BIN 1080768 BBL 1008500025.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkresourcesnyc.com/31-east-21st-street/",
+      "use": "Landmark Resources management page, undated. Confirms current building name by address, apartment use and elevator."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkresourcesnyc.com/wp-content/uploads/2017/01/31E21st_Large.jpg",
+      "use": "Landmark Resources, 2009 EXIF. Four courses of paired dark double sashes over a shop, broad central pier of cream brick, outboard grilles. Old awning omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nanathaistreetnyc.com/img/about/front1.jpg",
+      "use": "NaNa Thai Street, 2019 EXIF. Number 31 above left black divided door, white paneling, central restaurant doors and right picture window with slim dark boards and small lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.menu-res.com/nanathaistreet/46621-albums-1.jpg",
+      "use": "Menu-res NaNa Thai Street gallery, year unknown. White storefront directly beside 29 and taller carved stone neighbor, through-wall AC boxes beneath paired windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394140–394142 columns 308779–308781. Center projects to tile 308780/394141. Narrow shaded roof east of longer dark roof at 29, in line with row frontage, overshadowed by tall east neighbor. No evident large terrace or tower. Qualitative only."
+    }
+  ]
+}

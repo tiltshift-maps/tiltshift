@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/27-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "27 East 21st Street, the 1903 ten-story office loft with Giorgio’s of Gramercy at street level. NYC OTI footprint projected in the New York pack gives 7.85 by 27.00 m with a 2.48 by 7.98 m west recess, street axis -29.45 degrees. PLUTO nominal 25 by 96 ft differs, so the polygon controls. Roof field 117.1 ft (35.69 m). Command 32 CityGML has 34 m front edge, 36 m forward deck, raised 38.7 m patch and 32.7 m rear. It runs about +0.55 m across and -0.75 m along relative to the footprint. Returned roof breaks to footprint registration. Kept front at local y -13.429, back +13.575 and court interior. West wall alone follows No. 25's registered contact x -3.65 to -3.63 and -3.67 to -3.61, narrowing shell to about 7.3 m and court to 1.93 m. No. 29 has footprint-only geometry at x 3.65, so kept east line there. No adjoining custom mesh supplied. Only command 32 anchor (-0.03,-0.01) in 2 m central mask, neighbors at -10.60 and +7.40 m. Original interpretation of brick and stone piers, paired sashes, arch heads and attic. Estimated vertical spacing, concealed shop doors and hoods, simplified capitals, side and rear openings, parapets, mechanical boxes and glazed ridge shape inside surveyed roof heights. Temporary dining structure omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016247, DOITT 502262, BBL 1008500022",
+      "use": "Photogrammetric shell, street line, west court, 117.1 ft roof check and eastern contact with BIN 1016248 DOITT 781216 BBL 1008500023.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016247, DOITT 502262, BBL 1008500022",
+      "use": "Office class, single building, 1903 date, address, ten floors and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016247, DOITT 502262, BBL 1008500022",
+      "use": "Tile 3/0_0 command 32 roof divisions, heights and registration against west party wall of command 31 BIN 1016267 DOITT 606465 BBL 1008507501.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/11/316798/27-e-21st-street-brochure-2-jXy-gZ3.pdf#page=1",
+      "use": "Tri State Commercial, 2025 brochure, photo date unknown. Upward street photograph shows five paired-sash tiers between continuous brown brick piers, two rows of six arched heads and three raised caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/11/316798/27-e-21st-street-brochure-2-jXy-gZ3.pdf#page=3",
+      "use": "Tri State Commercial, 2025 brochure, capture year unknown. Upper left sidewalk view shows pale rusticated base, central arch, dentil ledge and dark restaurant awnings behind temporary enclosure, with shorter neighbor to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.opentable.com/giorgios-of-gramercy",
+      "use": "OpenTable restaurant address and continuing storefront identity at No. 27, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/27-east-21-street-new_york",
+      "use": "StreetEasy commercial building identity and story count check, 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394139–394142 columns 308779–308781. Narrow roof between white tank-bearing roof and dark lower roof. Long dark ridge near street on east half, equipment at transition, plain gray rear and west indentation. Visual checks only."
+    }
+  ]
+}

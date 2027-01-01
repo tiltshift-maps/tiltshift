@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/1121-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Townsend Building, 1123 Broadway. The 1897 office building occupies the 1121 Broadway tax lot. NYC footprint centroid, 867.1 m² projected, axes rotated -28.863429 degrees, redundant collinear points removed. West 25th wall 37.75 m, chamfer 4.51 m, Broadway 24.92 m. Rear court about 9 by 13 m. The survey roof of 170.73 ft (52.04 m) sets the cornice, with small estimated copper finials. CityGML deck 51.9 m, low dogleg 53.7 m and core 60 m in both levels. Translated the rounded roof steps about +0.55 and +0.75 m in street axes to register the older survey to the current footprint at the court. Estimated floor divisions, color, sash and stone relief, storefronts, west service bay, rear openings, parapets, dark roof strips and equipment. No tanks assigned from the neighboring roof. Replacement centered on command 198, anchor within 0.03 m and within 0.12 m at coarser scales. West generated command 197 intrudes about 0.55 m (14.6 square metres across two planes), clipped only inside the west edge with a 0.83 by 27.2 m strip allowing grid rounding. No cut to the separate St. James custom building or low northern neighbor.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015618, DOITT 532718, BBL 1008270028",
+      "use": "Photogrammetric outline, centroid, wall axes, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008270028, BIN 1015618, DOITT 532718",
+      "use": "Lot 28 on block 827, class O6, single 12-story office building, 1897, lot address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 532718, BIN 1015618, BBL 1008270028",
+      "use": "CityGML planes from New York tile 3/0_0 command 198 for main roof, low dogleg and taller core. Checked adjacent generated walls for clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/1121-broadway-manhattan",
+      "terms": "reference-only",
+      "use": "2026 address directory summary for 1121–1127 Broadway and 5–9 West 25th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://kewmanagement.com/properties/1123-broadway/",
+      "terms": "reference-only",
+      "use": "Kew Management current property listing, Townsend at 1123 Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=34",
+      "terms": "reference-only",
+      "use": "NYC LPC Madison Square North district report (2001), Townsend entry. Eidlitz, 9 West 25th alias, limestone, five plus chamfer and eight bays, brick north face, copper cornice and service portal."
+    },
+    {
+      "kind": "reference",
+      "url": "https://kewmanagement.com/wp-content/uploads/2016/10/1123-Broadway-New-York-NY-Exterior-1.jpg",
+      "terms": "reference-only",
+      "use": "Kew Management corner photograph, 2016 upload path, capture unknown. Tall paired windows with projecting hoods, cut corner with single windows, horizontal joints through third story, two-story crown with deep green brackets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://kewmanagement.com/wp-content/uploads/2016/10/1123-Broadway-New-York-NY-Exterior-Entrance-1.jpg",
+      "terms": "reference-only",
+      "use": "Kew Management entrance photograph, 2016 upload path, capture unknown. Glass doors within a deep pale portal, relief strips on jambs, bracketed cap and flanking shop transoms."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394125–394128 columns 308776–308779. North-up view confirms clipped street corner and open rear notch, pale deck with dark strips near 25th, dark core beside court, equipment along west side and distinct neighboring tank roof. Qualitative only."
+    }
+  ]
+}

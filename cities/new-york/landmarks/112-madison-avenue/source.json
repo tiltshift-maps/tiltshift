@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/112-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1912 O6 office and showroom on the southwest corner of East 30th and Madison, one building with 12 floors. NYC footprint projected in pack metres and simplified only along straight edges to 28.896 by 22.956 m at -28.98 degrees, within 5 mm of vertices. PLUTO 95 by 74 ft is approximate. CityGML deck 45.2 m compares to BUILDING 149.53 ft (45.58 m). Local tile limits x -13.92 to 15.02 and y -12.24 to 10.77 indicate a +0.55,-0.74 m shift. Both levels register back to the footprint and shift the 38.5 m southwest step and 48.2/49.3/49 m rooftop blocks accordingly, squaring minor roof irregularities. Only command 163 anchor (0.013,0.039) within 3 m square replacement. No planned lots. West Sky House custom edge x about -14.45 to -14.47 meets this wall within centimetres, superseding offset command 45. South 110 Madison command 188 at y -11.46 meets -11.48 within tile precision over eastern 20.5 m, no clipping. No other building supplied. Street levels, trim, dark entry and service doors, hidden side windows, parapet, central ribbed cover, condensers and tank (estimated peak 51.88 m at both scales) interpreted. Photography for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016941, DOITT 421710, BBL 1008590072 (5zhs-2jue). Adjacency checks BIN 1090342 DOITT 357611 BBL 1008597503 and BIN 1087726 DOITT 1107684 BBL 1008597501",
+      "use": "NYC plan, placement, orientation, roof height check and neighboring tile anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590072, BIN 1016941, DOITT 421710 (64uk-42ks)",
+      "use": "NYC lot address, use, year, building count, storeys and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 421710, BIN 1016941, BBL 1008590072 (3/1_1 command 163), adjacency check DOITT 1107684 BIN 1087726 BBL 1008597501 command 45",
+      "use": "CityGML roof planes and steps, offset and mask check in New York tile.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kioskdesign.ca/poliform-new-york",
+      "use": "Kiosk / Poliform Toronto, December 2026. Current expanded Poliform showroom at 112 Madison Avenue and East 30th Street. Photo capture dates not stated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kioskdesign.ca/poliform-ny/corner.jpg",
+      "use": "Kiosk, published 2026. Madison has three wide groups of four sashes, light brick piers and dark three-level wrap with light plinths and avenue entrance at south end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kioskdesign.ca/poliform-ny/avenue.jpg",
+      "use": "Kiosk, published 2026. East 30th has five triple bays, recessed dark end opening, rounded upper showroom corners, circular reliefs and paneled spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a0e0fdf2278e7be052eaabf/1657140616523-HZ9WBTA458OWO13A7HT2/20201107_145241.jpg?format=750w",
+      "use": "Madsen Consulting Engineering, 110 Madison series, 2020 by filename. Three groups transition to three arches each under a projecting green cornice. Narrow 110 abuts south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a0e0fdf2278e7be052eaabf/1657140604923-X177H8DAA80CA3RMS2CM/20201107_145222.jpg?format=1000w",
+      "use": "Madsen Consulting Engineering, 110 Madison series, 2020 by filename. 112 construction address, segmental shoulders on tenth, wreaths and paired upper stories. Former lighter base superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-112-116-madison-avenue/",
+      "use": "Optimal Spaces listing consulted 2026. Office address range 112–116 Madison Avenue between 29th and 30th, alias only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308789–308791 rows 394118–394121. Single tank between western roof blocks, central brown strip, eastern white equipment cluster, long southern enclosure and lower southwest roof. Distinct from paired tanks across street."
+    }
+  ]
+}

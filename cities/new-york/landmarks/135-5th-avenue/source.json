@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/135-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "135 Fifth Avenue (former Century Bank), also 1 East 20th Street. One ten-story 1899 commercial building. Projecting the four BUILDING corners around -73.99055079,40.73965533 in the city grid gives 30.4588 × 8.4086 m at -29.46974°, 256.12 m². Used corners over rounded PLUTO dimensions and lot depth. Roof 125.72 ft (38.32 m), tile parapet 38.8 m. Relative to that center, CityGML command 93 spans roughly y -4.95 to 3.47 and shares the latter edge with 95. The batch projection of custom 137 Fifth puts its southern wall at y 3.50. Shifted the entire footprint by local (0,-0.7043) m, city (-0.34649,-0.61317) m to (172.74275,83.26536), giving y -4.9086 to 3.50. Kept BUILDING x alignment with custom 137 rather than the approximately 0.53 m eastward CityGML end offset. The unshifted plan would intersect the batch silhouette by 21.45 m². Its common edge runs at y 3.502–3.504 m in the survey frame, so both levels meet it to rounding accuracy while the street edge remains within 0.05 m of command 93. The individual preview still uses generated 95. Trimmed Fifth bands and inset northern pier to stop at the seam. No building cut. Only the 2 m square around the original survey center replaces command 93 (anchor -0.02,-0.02), excluding 95 at (0,8.46). East service gap retained. Registered stepped 41.3 m housing and 40.3 m east block to the roof. Estimated floor spacing, masonry colors, brackets, storefront divisions, escape, equipment and tank interpretation of the eastern round feature, peak 42.97 m at both levels. Frieze panels evenly spaced in 6 and 21 divisions on Fifth and East 20th. Nine estimated escape landings have four main posts and two wall returns each at both scales. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016195, DOITT 398337, BBL 1008490001",
+      "use": "Four photogrammetric corners, survey center, orientation, roof height and construction status",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016195, DOITT 398337, BBL 1008490001",
+      "use": "Lot address, year, office class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016195, DOITT 398337, BBL 1008490001 (3/0_0/93), adjoining BIN 1016196, DOITT 325322, BBL 1008490002 (3/0_0/95)",
+      "use": "CityGML street and party wall registration, roof planes and housing heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=263",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 261–262. Century Bank on 849/1, brick and limestone, eight side bays with four pairs, eastern escape and service door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pier.nyc/es/b/1008490001",
+      "use": "Pier lot listing, undated. Alternate address 1 East 20th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.avocadogreenmattress.com/pages/new-york-city-store",
+      "use": "Avocado Green Mattress, current store listing checked 2026, confirms active Flatiron store at 135 Fifth and 20th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/d739bb775aeffab54b284ee0aacc565b438f4276.jpg",
+      "use": "Donna Dotan via Compass, 135 5th Ave Manhattan, 2015 EXIF. Full corner photo shows pale peach shaft, pediment above central fourth-floor window, dark paired upper frames and two contrasting cornices. Older retail fit-out."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.shopify.com/s/files/1/0444/9488/0918/t/2/assets/9cadb2bb78d7--Avocado-New-York-City-NYC-Organic-Mattress-Store-1.jpg?v=1648136601",
+      "use": "Avocado Green Mattress store photograph, 2022 asset, capture date unknown. Broad dark two-level metal corner bays, incised limestone piers and four pale projecting awnings before service entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308773–308776 rows 394140–394142. Narrow roof along East 20th below adjoining larger tank roof, clear west end, red central cover and smaller round feature among eastern machinery. Qualitative only."
+    }
+  ]
+}

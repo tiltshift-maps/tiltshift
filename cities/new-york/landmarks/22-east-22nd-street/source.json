@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/22-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Original model of No. 22 alone. City footprint in pack metres is 8.004 by 20.034, rotated 29.438 degrees clockwise. Collinear party-wall vertices consolidated. Roof 58.31 ft (17.773 m), estimated vent peak 18.643 m at both levels. Footprint agrees with command 41 and takes precedence over PLUTO's nominal 80 ft depth. Two metre square mask around the footprint center covers the survey anchor only. Five levels per PLUTO and visible street openings. Estimated floor lines, four sash bays, brick shades, cooling units, canopy, entrance and small fenced planting area. Rear windows are illustrative. Roof is shaded in aerials so low hatch, vents and parapet are estimates. No neighboring tanks included. Photos used by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016261, DOITT 368018, BBL 1008500061",
+      "use": "Photogrammetric perimeter, placement, rotation, roof elevation above ground and survey replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500061, Manhattan block 850 lot 61",
+      "use": "Address, C5 residential use, building count and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/800x/webp/d/d8/d844e3a47f0aa88195692812e30e9016ab63a10b/24-east-22nd-street.jpg",
+      "use": "CityRealty, undated photograph of 24. On the right, the numbered dark rounded canopy at 22, reddish brick, plain parapet, four closely spaced upper windows and staggered AC units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/6a0244b3ebc1d998750c049f9c65079b46aba0f8.jpg",
+      "use": "Compass, 2020 photograph of 20 East 22nd. Left edge shows the west portion of 22 with dark double-hung sash, narrow projecting brick courses and iron fence with planting below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/22-east-22-street-new_york",
+      "use": "StreetEasy, checked 2026. Completed five-story rental at this address with 19 units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/22-east-22nd-street/23767",
+      "use": "CityRealty, April 2026 listing text calls it The Museum Building. Use the facade address as the label. Four-story text conflicts with city count, so use PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20, columns 308780–308782 rows 394139–394141. Narrow gray roof in shadow between a light roof to the west and a taller tank-bearing loft east. Rear stops short of neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer",
+      "use": "NYC OTI 2022 orthophoto, level 20, columns 308780–308781 rows 394139–394140. Similar shaded flat roof and open rear gap. No obvious major tower on this roof."
+    }
+  ]
+}

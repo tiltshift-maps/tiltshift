@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/206-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "206 Fifth Avenue / 1126 Broadway. One 1857 O5 through building, five above-grade levels, block 827 lot 41 between W 25th and W 26th. Current photogrammetric vertices projected in pack metres and rotated into axes at -28.25 degrees, 7.93 m Fifth face plus a 0.96 by 0.40 m return, 8.85 m oblique Broadway face, 32.07 and 34.10 m party runs. PLUTO nominal 28 by 108 ft. Roof 68.52 ft (20.88 m), CityGML 21.2 m interpreted as parapet, L-shaped house 23.4 m at both levels. Decoded tile 3/0_0 has command 201 anchor (-0.02,0.001) in building axes, levels 1/2 near (0.035,0.031), inside 1.2 m square. Adjacent anchors at cross offsets -8.59 and +8.53 m remain. At corresponding south Fifth, south Broadway and north Broadway corners the registered CityGML shifts (+0.536,-0.774), (+0.537,-0.769), (+0.533,-0.770) m relative to the footprint in local axes. Kept the footprint origin and six-corner outline registered to the block. Followed 200's two intermediate southern wall vertices (up to 0.05 m jog), 208 custom north line from (-17.699,3.343) to (16.410,3.365), then (16.418,2.944) to the Fifth return at x 17.342 with 6 mm clearance for rounding. Registered fronts 7.94 and 8.84 m, Fifth notch 0.93 by 0.42 m. No building cuts. Lower resolution generated footprints use the older alignment and can meet inside the south wall at distance. Retained surveyed house directly and shifted estimated roof fittings with the plan. Floor divisions, relief, colors, parapet depths, shop fittings, service vents, chimney and low roof lights are estimates. Tenancies and awnings may have changed. No signs or artwork reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015621, DOITT 345305, BBL 1008270041",
+      "use": "Photogrammetric outline and orientation, constructed status, roof height and placement origin.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008270041, BIN 1015621, DOITT 345305",
+      "use": "Lot address, class, year, floor count and nominal dimensions. BIN and DOITT joined via footprint.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 345305, BIN 1015621, BBL 1008270041",
+      "use": "CityGML roof and bulkhead, registered frontage and party boundaries from 3/0_0 command 201, checked against 200 (731338) and 202 (569441).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf#page=72",
+      "use": "NYC LPC Madison Square North designation report pp. 67–68. Lot 41 alias, 1892 brick Broadway front, 1919 limestone and terracotta Fifth front, ironwork and south chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nmrk.com/properties/206-fifth-avenue-new-york-lease",
+      "use": "Newmark 2026 retail offering verifies continued dual frontage under both addresses. Used LPC and owner for cross streets given listing discrepancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/206-fifth-avenue",
+      "use": "GFP Real Estate property page, five stories, address, block location and alterations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/90e7.../90e74a7248a31d4d350e88e337b924a5e263b1078cc977211675fb355569c249-large.jpg",
+      "use": "GFP Real Estate street photograph, year unknown. Light surround around dark two-story shop, separate left entry, broad center glazing, low awning and lower neighbor to south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/1cdf.../1cdfc791d61d09f79e059239f676e58f39c7f6ec15ffa17a0f7326a3cbc80175-large.jpg",
+      "use": "GFP Real Estate closer street photograph, year unknown. Paired center sash, panel diamonds, festoons, close brackets and low gable with short flat apex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/1126_Broadway.jpg/500px-1126_Broadway.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011 street photo. Visual facts only. Broadway red piers, paired center windows, blind arcade, pale base capitals and dark balcony rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos level 20 columns 308778–308781 rows 394126–394128. Narrow weathered reddish roof south of white tank roof, darker housings along southern edge, small fan-like units toward Broadway and open strip on north. Roof clutter simplified, pale roof and tank belong to neighbor."
+    }
+  ]
+}

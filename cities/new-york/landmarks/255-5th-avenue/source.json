@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/255-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "255 Fifth Avenue (historic 255–257), a 1919 store and loft by Eisendrath & Horowitz. The city polygon projects to 38.33 by 14.48 m at -29.443 degrees, longer than PLUTO's nominal 90 ft building depth. Retained that envelope in the registered CityGML frame, about +0.55 m back and -0.74 m across in local axes. The pier faces return to the footprint street line at X -19.17. North party edge Y 6.50–6.53 meets pending 259's survey, south -7.96 to -7.99 meets 253, rear X about 19.74 meets BIN 1016898. Rounded packed corners to cm and simplified collinear points. No adjacent custom mesh. Only command 146 at local (0.01,0.03) inside 3 m square replacement. Main deck 21 m with cornice near footprint height 21.32 m, access block 25.3 m, rear step 27.3 m and high rear plane 31 m. Retained the latter as surveyed even though shadow makes its function uncertain. Tank, staging, vent and roof fitting dimensions and locations are interpretive. Floor divisions, glazing, awnings, finishes, simplified relief and lighting estimated. Storefront follows 2022 appearance without branding. No imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016897, DOITT 480117, BBL 1008580003",
+      "use": "Footprint centroid, dimensions, bearing, mask and 69.95 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580003, BIN 1016897, DOITT 480117",
+      "use": "Address, 1919, six floors and one commercial building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 480117, BIN 1016897, BBL 1008580003. Abutters DOITT 310700, 246299 and 334863",
+      "use": "Registered roof breaks and party walls in tile 3/0_1 commands 146, 149, 157 and 150.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=100",
+      "use": "NYC LPC Madison Square North designation report p. 95, block 858 lot 3. Historic address range, architect, date, paired bays, terra cotta and bracketed friezes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kewmanagement.com/properties/225-fifth/",
+      "use": "Kew Management current 255 Fifth Avenue property page, title and building identity despite URL spelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kewmanagement.com/wp-content/uploads/2021/06/KEWproperties-homepage-255fifth-sq-dk.jpg",
+      "use": "Kew Management, uploaded 2021, capture date unknown. Street photograph shows paired banks of four dark sashes with divided outer lights, pale reeded piers and double rows of relief tiles. Older red awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/6272a30cbb3917ca31c77395_255%205th%20Ave%20v7.pdf#page=1",
+      "use": "KSR and Kew Management, 2022 brochure cover, capture date unknown. Street photograph shows 255 over left door, recessed dark displays, paired glazed doors right of center, small right awning and ten-part show windows above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailbymona.com/wp-content/uploads/2024/05/255-Fifth-Avenue-MONA-Retail-Flyer.pdf#page=2",
+      "use": "MONA 2024 retail listing confirms former restaurant use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC_Orthos_2024 north up, level 20 rows 394120–394122 columns 308784–308787. Pale flat roof behind Fifth between taller 259 and narrow 253, equipment near avenue on north, round tank by transverse raised block toward south, shadowed rear."
+    }
+  ]
+}

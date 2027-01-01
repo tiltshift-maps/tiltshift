@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/19-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "19 East 21st Street (19 E 21st St), one building with J&M Hardware and an east apartment entrance. LPC confirms 1847 and a 1966 sixth floor. The NYC footprint projected about its center is 8.82 by 22.72 m at 29.45 degrees clockwise, differing from PLUTO's nominal 28 by 90 ft. Kept the footprint depth, frontage and street line. In this frame the tile CityGML envelope is x -3.85 to 4.99, y -12.10 to 10.60, about +0.56 across and -0.74 in depth relative to the footprint. Matched x to command 22's west party boundary and command 28's east contact from y -10.42 to -1.24, continuing to the rear alongside the open court. Kept the front at y -11.36 and rear at +11.36, shifting the roof houses about +0.75 along depth and trimming their outside edges for coping. No neighboring custom surface in the adjacency check. Two metre square replacement around command 26 anchor (-0.01,-0.04), no cuts. Used 67.2 ft (20.48 m) footprint roof, with CityGML relative rises of 3.70 and 2.50 m above its 21.9 m plane, giving a 24.18 m peak at both levels. Estimated floor spacing, trim, window divisions, AC boxes, fire escape stairs, parapet, rooftop fittings, colours, courtyard and rear openings and occupancy. Shop photos show only part of the base. Upper treatment combines the LPC description and the visible east bay, with current sash details uncertain. No photo measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016245, DOITT 369345, BBL 1008500018",
+      "use": "Photogrammetric outline, centroid, street and rear lines, roof height and original year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016245, DOITT 369345, BBL 1008500018",
+      "use": "Address, six storeys, mixed residential use, lot and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016245, DOITT 369345, BBL 1008500018",
+      "use": "Registered roof and party lines in tile 3/0_0 command 26. Adjacency checks at 22 (DOITT 429358, BIN 1016242, BBL 1008500012), 28 (DOITT 105267, BIN 1016246, BBL 1008500019) and 29 (DOITT 160355, BIN 1016264, BBL 1008500064).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile Historic District report (1989), printed pp. 747–749, block 850 lot 18. Address, alteration history, four bays, stone capitals, central fire escapes, parapet rail, adjacent addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jmhardwarelocksmith.com/",
+      "use": "J&M Hardware and Locksmiths contact page, checked 2026. Confirms current shop address 19 E 21st St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/flatiron-nomad-partnership-20th-anniversary/",
+      "use": "Flatiron NoMad Partnership 2026 anniversary directory pairs J&M Hardware with 19 East 21st Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/wp-content/uploads/2022/05/j-and-m-hardware-exterior-thumbnail.mainGrid.jpg",
+      "use": "Flatiron NoMad Partnership, 2022 upload, capture date unknown. Number 19 on dark left shop door, broad display to right, projecting shallow hood and pale pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/wp-content/uploads/2022/05/j-and-m-hardware-discover-header.detail.jpg",
+      "use": "Flatiron NoMad Partnership, 2022 anniversary portrait, exact capture date unknown. Dark display mullion, light lower frame and recessed shop door beside display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/21_East_21st_St.jpg/500px-21_East_21st_St.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 17 August 2010. Left edge shows No. 19 adjoining the red oriel facade of 21. Buff brick, dark sash and projecting AC units, black escape returns, pale capital and ornamental stone door surround with small lamp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, Office of Technology and Innovation, 2024 north-up ortho level 20 columns 308778–308780 rows 394139–394141. Light rectangular roof at center east of tall dark roof with tanks, two staggered light caps on east side, shadow at rear and narrow court toward 21. Qualitative only."
+    }
+  ]
+}

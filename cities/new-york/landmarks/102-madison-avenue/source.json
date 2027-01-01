@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/102-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Single 1917 O6 office building at the NW corner of Madison and E 29th. Footprint reduced to collinear corners, 28.89 by 29.94 m at -28.96 degrees. CityGML tile 3/1_1 #7 edges in this frame run from -13.9 to 14.99 and -15.72 to 14.22. Corrected by -0.55 and +0.74 m to the footprint, snapping roof joins to the common edges. Main deck 46.3 m, NW court 16.9, back houses 49.5 and 50.7, central platform 50.4 and west lift block 55.4 m (181.67 ft footprint height rounds to 55.4). Both levels peak at 55.4 m to decimetre precision. Sky House has a podium edge near -14.45 and upper ribs reaching -14.30. Relieved the west wall to -14.29 from y -5.2 northwards above 12.39 m to clear them in both meshes. North survey neighbor #188 begins near y 14.99. No cut, centered 4 m square selects only our anchor (within 0.12 m at levels 1–3). No pending adjoining lots. Five triplets each frontage above a two-story pale base. Estimated sash, floor and pier dimensions, simplified ornamental bands, shop and canopy placement, hidden court openings, tank sizes, roof lights, vents and ducts. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016928, DOITT 432591, BBL 1008590015",
+      "use": "Photogrammetric plan, alignment, year and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016928, DOITT 432591, BBL 1008590015",
+      "use": "Lot address, single structure, 1917, O6 and 12 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016928, DOITT 432591, BBL 1008590015",
+      "use": "Registered roof tiers, rear court and neighbor clearance in NYC tile 3/1_1 command 7",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/102-madison-avenue-manhattan",
+      "use": "LeaseMark, 2026 lot listing. Address aliases 98–108 Madison Avenue and 15 East 29th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aruthandsons.com/portfolio-c30165.html",
+      "use": "A. Ruth & Sons portfolio, undated. Current building name, 12 stories and 29th Street corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aruthandsons.com/files/images/11853/misc/ms0101.jpg",
+      "use": "A. Ruth & Sons, undated street photograph. Square corner, two light base stories, brown brick and dark grouped sash on both streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/03/buildingphoto-64.jpg?w=680",
+      "use": "CoStar Group via Commercial Observer, published 2018, capture unknown. Five triple groups per street, projecting piers, belt below last two stories, raised end panels and pale ornament."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/11/102.jpeg",
+      "use": "Newmark via Commercial Observer, published 2021, capture unknown. Madison entrance numbered 102, projecting charcoal canopy, glass doors, dark shop frames, gray plinth and pale molding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI orthophoto 2024, level 20 rows 394119–394122 columns 308788–308791. North-up corner roof with two adjacent round tanks, long western rooftop block against tower, recessed back corner, dark segmented roof glazing toward 29th and open strip along Madison."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/241-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "241 Fifth, 239–241 Fifth Avenue in NoMad. One 2012 condominium per PLUTO, 20 floors, base lot 1008570004. Footprint center -73.98724888, 40.74422159, depth axis -29.41 degrees. The city polygon is about 27.42 by 15.78 m, between PLUTO's 70 ft building and 100 ft lot depths. Used the full registered CityGML outline including the low rear wing, shifted about +0.57 m in depth and -0.74 m along Fifth from the footprint center. Street line x=-13.13 shared with adjoining fronts, south y=-8.64 to -8.61 against 141 and north about 7.14 against pending 243 (143), retaining survey rounding and south setback kink. No adjacent custom surface. Only 142 anchor (0.02,-0.01) in 4 m square mask, adjoining anchors about 13 and 21 m away. No cuts. CityGML 11.1 m rear deck, 47.1 m terrace with 3 m front setback, main roof 66.6, service roofs 69.9 and 73.4 m (both detail levels), versus footprint roof 238 ft or 72.54 m. Estimated floor splits, recessed fifteenth floor under five projecting glass stories, mullions, panel pattern, rear openings, retail and lobby arrangement, guards, planting, roof fan, screen, rectangular roof feature and minor equipment. Roof feature function uncertain. Colors and night occupancy illustrative. No lettering or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016884, DOITT 535296, BBL 1008577502",
+      "use": "NYC plan, center, rotation, roof check and base lot",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008577502, BIN 1016884, DOITT 535296",
+      "use": "Lot identity, frontage, depth check, age and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 535296 (BIN 1016884, BBL 1008577502), adjoining DOITT 445238 and 558964",
+      "use": "Registered roof polygons and elevations in tile 3/0_1 command 142, party interfaces checked against 141 and 143",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/128195075/241-5-Ave-New-York-NY-10016/",
+      "use": "Address range 239–241 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/241-fifth-manhattan-ny/281939008089544853/",
+      "use": "Current 241 Fifth condominium name, address and active apartment listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/241-fifth-241-fifth-avenue/review/34041",
+      "use": "Carter Horsley, CityRealty: rainscreen, silver trim, revolving entrance and marquee, irregular south glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architizer.com/projects/241-fifth-avenue-nyc/",
+      "use": "ODA project description: retail and fifteenth floor terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/blogger/-ovCTZ6ZKXKk/UO4nLRItkpI/AAAAAAAANTM/ZyzDerJuG6w/s640/20130108_144657.jpg",
+      "use": "New York YIMBY, 2013-01-08, avenue view from south. Scattered pale blanks and narrow windows across exposed side, deep shadow below five light upper rows. Construction incomplete."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/blogger/-v9PcDDlr9Iw/UO4nNh8y3vI/AAAAAAAANTU/kIaqogt7dMM/s640/20130108_144718.jpg",
+      "use": "New York YIMBY, 2013-01-08, nearer upward view. Four groups of tall unequal divided lights with warm gray piers. Bright corner glazing over terrace. Scaffold obscures shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/d/de/def80bfd6ac8b9825d6be3ced18976e4b120c31e/241-fifth-avenue-01.jpg",
+      "use": "CityRealty terrace photo, year unknown. Pale paving, glass rail, planting troughs and overhanging silver soffit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394122–394124 columns 308783–308785. Pale avenue terrace, equipment along taller north neighbor, round fan and rectangular feature south of screen. Narrow roof distinct from larger northern roof with polygonal tank."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/137-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "137 Fifth Avenue (137 5th Avenue), 1902 limestone store and office loft on the east side of Fifth between 135 and 139 just north of East 20th. PLUTO lists one O6 building, twelve floors, nominal 29 by 100 ft. NYC footprint projects to 8.5414 by 30.4588 m at -29.46974 degrees. Keep its center as origin and its depth limits. The map CityGML row is displaced about +0.57 m in depth and -0.73 m across the block. Register both party walls transversely to that survey to retain frontage and avoid overlap. North edge moves from y=4.271 to 3.552 at Fifth and 3.493 at rear, just inside custom 139 per local adjacency evidence. South shifts from -4.271 to -4.974 along the surveyed 135 wall (-4.98 to -5.03). Resulting width 8.526 to 8.467 m. Tiny clearances allow for mesh rounding. No building cuts. Two metre square mask selects only command 95. NYC roof height 151.01 ft gives 46.03 m. CityGML has a 47.2 m deck with south edge volumes at 49.3, 49.8 and 50 m. Use their relative relief and approximate plan with a parapet inset and align depth to footprint. Two apparent tanks with estimated caps reach 50 m in both levels. Tank function, smaller equipment, parapet, rear windows, floor divisions, sash and shop details, relief and colors estimated. NYC Open Data credit to OTI and City Planning. Photos used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016196, DOITT 325322, BBL 1008490002",
+      "use": "Photogrammetric plan, center, orientation, depth, frontage and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490002, BIN 1016196, DOITT 325322",
+      "use": "Address, use, floor count, age and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 325322, BIN 1016196, BBL 1008490002, tile 3/0_0 command 95. Adjoining 93 (DOITT 398337, BIN 1016195, BBL 1008490001) and 96 (DOITT 289528, BIN 1016197, BBL 1008490003)",
+      "use": "CityGML roof levels, bulkheads and neighboring wall registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkbranding.com/wp-content/uploads/2014/08/137-Fifth-Avenue.jpg",
+      "use": "Landmark Branding, 2014, frontal photograph from across Fifth. Three paired sash groups, projecting sills, ornate third floor, lighter top three stories with decorated spandrels and a deep dark bracket cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkbranding.com/137-fifth-avenue/",
+      "use": "Landmark Branding (2014) identifies the Maynicke building between 135 and 139 Fifth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/Condos%20-%203%2C300%20SF%20-%20137%20Fifth%20Avenue%20%28Entire%2011th%20Floor%29.pdf?hsLang=en#page=2",
+      "use": "Noah Real Estate, 2022 flyer page 2, street photograph, capture date unknown. Dark shop hood, central display and flanking openings, two slender columns above and blank exposed south flank rising past the corner building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sltnyc.com/studio/flatiron/",
+      "use": "SLT Flatiron current studio listing confirms the second floor at 137 Fifth Avenue, New York 10010."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394139-394142 columns 308773-308776. Second roof north of East 20th, long pale strip with shadowed middle, stepped service structures and adjacent round forms toward the south side, square rear volume. Red roof structure belongs to the corner neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=266",
+      "use": "NYC Landmarks Preservation Commission Ladies’ Mile report, entry for 137 Fifth Avenue. East side, twelve stories, Maynicke limestone loft and surviving second-story storefront."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/99-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1916 corner loft, now offices. NYC footprint projected in pack metres at -28.97 degrees gives 30.152 m on East 29th and 22.951 m on Madison, less a 6.178 by 6.820 m rear notch, about 650 m². Collinear points consolidated to millimetre rounding. Used coordinates over inconsistent shape_area attribute. PLUTO and current leasing agree on 17 floors despite the historical 16-story description. Footprint roof 213.81 ft (65.17 m), tile CityGML deck 66 m and volumes 68.4, 68.7, 69 and 70.2 m. Used tile heights and simplified tiers shifted about -0.56 x, +0.74 y in block axes to match footprint. Both levels meet planned 105 Madison at y=11.998 and 30 East 30th at x=15.853 from y=-10.70 to 1.79. No existing custom neighbor. Center mask catches only command 10 and its lower resolution equivalents. North interior strip clips only shifted command 13 intrusion (about 16.7 m²), leaving adjoining roof and lot intact. Command 37 currently stands about 0.55 m east of shared line, left untouched. Estimated floor spacing, entrance and service details, rear openings, colors, moldings, skylight, vents and tank (top held at survey maximum). Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016929, DOITT 807463, BBL 1008590024",
+      "use": "Projected footprint, street and party lines, roof height check and placement. Compared adjoining footprints at 105 Madison and 30 East 30th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016929, DOITT 807463, BBL 1008590024",
+      "use": "99 Madison Avenue, O6, one building, 17 floors and 1916 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016929, DOITT 807463, BBL 1008590024",
+      "use": "Tile 3/1_1 command 10, roof tiers and registration check against adjacent commands 13 and 37.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016939, DOITT 551300, BBL 1008590064 and BIN 1080777, DOITT 630862, BBL 1008590026",
+      "use": "Adjoining wall verification only, 105 Madison and 30 East 30th, tile 3/1_1 commands 13 and 37. Check offset and limit clipping to the north intrusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016939, DOITT 551300, BBL 1008590064 and BIN 1080777, DOITT 630862, BBL 1008590026",
+      "use": "Adjoining wall verification only, 105 Madison and 30 East 30th, tile 3/1_1 commands 13 and 37. Check offset and limit clipping to the north intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.99madisonavenue.com/index.shtml",
+      "use": "Building leasing site, checked 2026. Current office name, 17 stories and northeast corner of Madison at 29th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rerecord.library.columbia.edu/pdf_files/ldpd_7031148_058_36.pdf#page=4",
+      "use": "Record and Guide, August 26, 1916 via Columbia. Completion report for 99–103 Madison Avenue and 25 East 29th Street, described then as sixteen stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/05/99-madison-avenue-1.jpg",
+      "use": "PropertyShark via Commercial Observer, 2017 publication, capture unknown. East 29th frontage has five paired bays, narrow right stack, large shop transoms, fluted two-floor order and masonry belts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.retail-officespace.com/wp-content/uploads/2024/11/99-mad-ave.5.jpg",
+      "use": "Retail Office Space, November 2024 upload, capture unknown. Madison side has four pairs in pale buff brick, double sash, stone fourth story and colonnaded crown immediately beside taller neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.retail-officespace.com/wp-content/uploads/2024/11/99-mad-ave.1.jpg",
+      "use": "Retail Office Space, November 2024 upload, capture unknown. 99 Madison entrance with brushed metal surround and glazed doors, retail extending south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394120–394123 columns 308790–308792. Pale roof at northeast street corner with rear notch, round eastern tank, long dark skylight, north edge bulkheads and taller continuous Madison neighbor."
+    }
+  ]
+}

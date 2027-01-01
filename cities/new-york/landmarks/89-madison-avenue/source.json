@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/89-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Emmet Building, 95 Madison Avenue (89–95 Madison and 26 East 29th), 1912. Existing exterior before conversion work, excluding proposed additions. NYC footprint in pack metres rotated −28.5906 degrees, 30.28 by 29.86 m with a 6.42 by 10.69 m southeast cutout. The 4 m square mask encloses only the survey anchor at local (−0.01, −0.01), nearest other anchor about 20 m east. Used footprint edges over the older CityGML shell offset about 0.55 m east and 0.7 m south, aligning its 57.7, 61.1, 65.2 and 65.4 m tiers to that outline. Used 216.17 ft (65.89 m) roof height as overall envelope including estimated tank cap. PLUTO 16 floors plus attic treatment following LPC. Estimated floor spacing, sash proportions, entrance details, rear openings, mansard pitch, equipment and green ridge forms. Ornament abstracted to moldings, piers and stepped profiles.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016920, DOITT 655105, BBL 1008580058",
+      "use": "Photogrammetric outline, centroid, orientation and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580058, BIN 1016920, DOITT 655105",
+      "use": "Lot label, single building, 1912 and 16 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 655105, BIN 1016920, BBL 1008580058, level 3 tile 1_1 command 9",
+      "use": "Joined roof tiers and party wall alignment in the published map",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2603.pdf#page=16",
+      "use": "NYC Landmarks Preservation Commission, 2018 Madison street photograph. Brass-framed southern portal and wide dark display windows divided by pale pilasters. Report pp. 2–7 confirms aliases, materials and floor organization."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2603.pdf#page=17",
+      "use": "NYC LPC, 2018 East 29th street photograph at top. Dark secondary doors at the east end, three sets of iron spandrels and lighter corner piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2603.pdf#page=18",
+      "use": "NYC LPC, 2018 paired upward views. Both fronts have three central four-light groups, two-light outer bays, three large upper arches and five dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Emmet_Building_89-95_Madison_Avenue.jpg",
+      "use": "Wikimedia Commons, 2011 street photograph. Fluted corner, small arches over vertical shafts, inset end panels and dark one-over-one sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkyimby.com/2026/05/renderings-revealed-for-emmet-buildings-residential-conversion-at-95-madison-avenue-in-nomad-manhattan.html",
+      "use": "New York YIMBY, May 2026. Continued identity and conversion plans at 95 Madison. No proposed geometry used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, NYC Orthos 2024, level 20 rows 394121–394124 columns 308789–308792. Southeast corner of intersection. Dark street perimeter, paired pale green roof ridges toward back, round tank east of dark flat enclosure, reddish deck and lower eastern neighbor. Qualitative only."
+    }
+  ]
+}

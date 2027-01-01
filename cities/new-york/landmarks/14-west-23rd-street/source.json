@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/14-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "14 West 23rd Street, Ladies' Mile Historic District, former Edith Wharton home. One 1857 O5 building, five street levels and a sixth on the roof. NYC BUILDING polygon in pack metres is 8.496 by 28.363 at -29 degrees, center -73.99037791, 40.74158235. Street y +14.182 and rear -14.182. 73.28 ft roof (22.34 m). Tile 3/0_0 command 168 anchor (-0.005,0.001) alone inside 3 by 5 m mask. CityGML front y 13.44 to 13.47, west x about -3.69, east x 4.77 to 4.82 versus footprint +/-4.248. Restore 0.73 m depth registration for the 22.34/25.5/20.9 m roof breaks (local y 7.54 and -6.46). The two custom neighbors supersede the shifted survey walls. At every tier x -4.265 meets No. 16 near -4.27 and x +4.240 meets No. 12 near +4.24 to +4.25, allowing for centimetre rounding of the projected outlines. Relative to BUILDING this extends west 17 mm and draws east in 8 mm. Final body 8.505 by 28.364 m, loft 14 m deep behind a 6.642 m terrace. No east extension or clipping. The individual preview retains the displaced survey No. 12 until batch integration. PLUTO nominal 27 by 99 ft building dimensions were superseded by the photogrammetric ring. Neighbor anchors -7.14 and +9.41 across frontage. Estimated floor spacing, stone relief, storefront depths, sash, colors, rear openings, terrace furnishings and planting, roof light divisions, mechanical forms and positions including 26.64 m maximum. Rear roof partly obscured. No signage or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015568, DOITT 507408, BBL 1008240047. Adjacent BIN 1015567, DOITT 758585, BBL 1008240046 and BIN 1015569, DOITT 438928, BBL 1008240048",
+      "use": "Photogrammetric outline, anchor, alignment, roof datum and neighbor anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008240047 (BIN 1015568, DOITT 507408)",
+      "use": "Address, single O5 building, six floors, year 1857 and lot checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 507408, BIN 1015568, BBL 1008240047 and adjoining DOITT 758585, BIN 1015567, BBL 1008240046",
+      "use": "Three roof zones, height steps and comparison of registered party line with No. 12.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/2%2C000%20SF%20-%2014%20West%2023rd%20Street%20%28Entire%202nd%20Floor%29.pdf?hsLang=en",
+      "use": "Noah Real Estate, January 2025 flyer, page 1 street photograph, capture year unknown. Number 14 at right of shop, central doors, broad pale fascia, five tall panes with divided lights and peaked middle rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_March_2023_020.jpg",
+      "use": "Kidfly182 via Wikimedia Commons, March 2023 street photograph. Cream five-bay building immediately left of plain three-bay No. 16, three upper rows with dark sash, broad pale spandrels and dentil cornice, foliage above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14westloft.com/about",
+      "use": "14 West venue, undated, checked 2026. Current penthouse and outdoor terrace, retail below, Edith Wharton and former Jazzmania Society associations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394132–394134 columns 308774–308776. Dark roof between narrower hooded roof west and broad light roof east, tan street terrace, transverse dark glazing and light equipment west of center. Qualitative only."
+    }
+  ]
+}
