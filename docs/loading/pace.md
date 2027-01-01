@@ -15,6 +15,21 @@ These blocks can't be evicted while they are wanted, so the edge waits once the 
 
 Landmarks usually rank ahead of the blocks beneath them, and Manhattan shows more of them than the link has transfers. During a pan on a quick link they hold at most a third of the transfers while ground is waiting. A landmark may appear a little later so that the edge of the screen doesn't stay coarse.
 
+## Returning to a street
+
+A hit in the compressed cache still requires decoding and a GPU upload. When the geometry arrives over several frames, the detail fade also runs again. Keeping the uploaded mesh lets a return visit draw the finished street immediately.
+
+In automatic quality, a window at least 960 CSS pixels wide with hover and a fine pointer can keep additional landmark meshes. The browser's [device memory hint](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory) describes approximate system RAM. It cannot tell us how much GPU memory is free.
+
+| Map | Ordinary budget | Extra room at 8 GB | Extra room at 16 GB or more |
+| --- | ---: | ---: | ---: |
+| Desktop | 112 MiB | 48 MiB | 112 MiB |
+| Compact map in a desktop window | 44 MiB | 48 MiB | 48 MiB |
+
+Only resident landmark bytes count toward this allowance. Nothing is allocated in advance. A lower or missing memory hint, a coarse pointer, a narrower window or an explicit quality setting keeps the ordinary budget. The pan predictor still stops requesting the full edge at the ordinary threshold.
+
+These are eviction thresholds per stream. Visible, requested and pinned meshes and the overview can exceed them. When a model is evicted, its contribution to the allowance goes away in the same pass. Run `node --test tests/loading/residency.test.mjs` to check the limits and the behavior on resize.
+
 ## Many buildings at rest
 
 A small model can spend more time waiting for a round trip than sending data. After the first ground mesh, the loader can overlap more of those requests while the camera is still. A separate limit starts at 24. Models usually have only a few kB, and a limit that has to grow first is no use on a distant host, where every answer looks slow.
