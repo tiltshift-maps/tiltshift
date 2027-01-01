@@ -53,6 +53,7 @@ const quickReach=2; // how much farther to look along a pan on a quick link
 const manyModels=48;
 const knownLink=6; // downloads that tell how quick the link is
 const restMs=240; // milliseconds at rest before fetching beyond the screen
+const MiB=1024*1024;
 
 /** Tiles that were requested before there was a stream to ask for them. */
 export interface Head extends Map<string,{data:Promise<ArrayBuffer|undefined>;controller:AbortController}> {
@@ -118,6 +119,15 @@ export class Stream {
   private overlays=new Map<string,string>();
   private maskBounds:{mask:Mask;bounds:number[]}[];
   private pinned=new Set<string>();
+  // Only a desktop with a RAM hint can opt into extra landmark retention.
+  // The map itself may be compact when a sidebar shares the window.
+  private readonly desktop=globalThis.matchMedia?.('(min-width: 960px) and (hover:hover) and (pointer:fine)');
+  private readonly memory=(globalThis.navigator as Navigator&{deviceMemory?:number})?.deviceMemory??0;
+  private reserve=0;
+  private landmarkBytes=0;
+  // Leave the pan predictor on the ordinary budget. Only uploaded models
+  // can make the eviction threshold grow.
+  private get retentionBudget(){return this.budget+Math.min(this.reserve,this.landmarkBytes);}
   private budget=112*1024*1024;
   // The stream of a preview and the one that follows share their downloads.
   private lent=false;
@@ -686,7 +696,9 @@ export class Stream {
     const lead=this.predictor.lead(c,moving,now,this.pace.roomy?quickReach:1);
     const small=compactView(this.renderer.quality,c.width,c.height);
     const budget=small?mobile:limits;
-    this.budget=(small?44:this.renderer.quality==='high'?310:112)*1024*1024;
+    this.budget=(small?44:this.renderer.quality==='high'?310:112)*MiB;
+    const retain=this.renderer.quality==='auto'&&this.desktop?.matches&&this.memory>=8;
+    this.reserve=retain?(this.memory>=16&&!small?112:48)*MiB:0;
     const fast=moving&&this.predictor.speed>.52;
     const overview=this.resident.has('overview');
     // Hold work back during a gesture only if the link can't carry it.
@@ -852,6 +864,7 @@ export class Stream {
       if(onPavement&&key.startsWith('paint/'))onPavement(batch,mesh);
       batch.landmark=landmark;
       if(landmark){
+        this.landmarkBytes+=batch.bytes;
         const model=this.city.landmarks.find(m=>m.id===landmark);
         batch.motion=model?.motion;
         if(model?.consist&&batch.motion)this.consists.set(batch,trailingCars(batch,model.consist));
@@ -898,12 +911,15 @@ export class Stream {
       const cars=this.consists.get(batch);
       if(cars)active.push(...cars);
     }
-    const target=this.budget;
+    const target=this.retentionBudget;
     if (this.gpuBytes>target) {
       const entries=[...this.resident.entries()].sort((a,b)=>a[1].frame-b[1].frame);
       for(const [key,{frame,batch}] of entries) {
-        if (this.gpuBytes<=target*.85) break;
+        // Evicting a model can shrink the allowance. Trim once, then check
+        // that the remaining meshes also fit the smaller budget.
+        if (this.gpuBytes<=target*.85&&this.gpuBytes<=this.retentionBudget) break;
         if(key==='overview'||frame===this.version||this.wanted.has(key)||this.pinned.has(key))continue;
+        if(batch.landmark)this.landmarkBytes-=batch.bytes;
         this.gpuBytes-=batch.bytes+(this.tints.get(batch)??0);
         this.resident.delete(key);
         batch.destroy();
