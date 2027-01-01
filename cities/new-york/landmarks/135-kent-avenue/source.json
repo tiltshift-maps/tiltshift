@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/135-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1910 mixed-use loft building, 135 Kent Avenue at North 6th, Brooklyn. Two floors per PLUTO. NYC footprint in pack metres is 37.67 along Sixth by 30.30 along Kent (about 1141 square metres), rotated -39.539 degrees. Collinear vertices reduced to a rectangle within 4 mm. 30.44 ft roof taken as 9.28 m membrane, CityGML 9.8 m plane as parapet and 12.8 and 12.3 m as opposing bulkheads. Adjusted surveyed roof positions by -0.66 local x and +0.63 y to register with footprint. Estimated chimney to 13.66 m. Both levels keep these heights. Tile 3/5_-5 anchor 0 at (0,-0.04) alone inside 3 m mask. Planned 58 N 6th shares x=18.834, its command 1 anchor is at x=22.47 and its current offset wall leaves a temporary 0.66–0.71 m gap. Planned 149 Kent meets the western part of y=-15.15 up to x=-0.41 with footprint disagreement from 6 cm clear to 3 cm inside. Command 564 anchor (42.10,-33.85), wall y=-15.234 to -15.136. Cut only a narrow inside strip at its tip to exclude up to 1.4 cm intrusion. No custom neighbors. Rear court side largely unverified and plain. March 2026 inspection appearance. Estimated opening dimensions and spacing, dark brick relief, steel frames and papered retail glazing. No temporary tape, lettering or artwork. Equipment grouping, conduit runs, enclosure location, roof finishes and skylights are illustrative. The 2026 photos supersede the earlier shopfronts, white paint and window ACs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062155, DOITT 542359, BBL 3023330005. Boundary checks BIN 3062156 DOITT 746584 BBL 3023330010 and BIN 3424736 DOITT 1272499 base BBL 3023330001",
+      "use": "Photogrammetric footprint, origin, roof height and planned adjoining edges.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3062155, DOITT 542359, BBL 3023330005. Neighbor BIN 3062156 DOITT 746584 BBL 3023330010",
+      "use": "CityGML tiers and registration, anchors and adjoining surfaces in tile 3/5_-5 commands 0 and 1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3062155, DOITT 542359, BBL 3023330005",
+      "use": "Two floors, K4, 1910, 2008 alteration and primary address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2024/02/williamsburg-135-kent-avenue-feb2024-sdevries-brooklyn-1.jpg?resize=1024,662",
+      "terms": "reference-only",
+      "use": "Brownstoner, Susan De Vries, February 2024. Corner view shows buff brick, tall chimney beside raised stair, irregular sash groups, red storefront and pale fascia along Sixth, white corner with 135 on pier."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2024/02/williamsburg-135-kent-avenue-feb2024-sdevries-brooklyn-3.jpg?resize=1024,662",
+      "terms": "reference-only",
+      "use": "Brownstoner, Susan De Vries, February 2024. Reverse Kent view shows white painted brick, alternating narrow and wider blanked openings, louvered end door, soldier lintels, sill AC and parapet panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/135kentavenue/0101-26-13.jpg",
+      "terms": "reference-only",
+      "use": "Bridge and Tunnel Club, January 2013. Earlier Kent view confirms corner entrance and lower window rhythm before fencing and repainting."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation, 2024. North-up level 20 columns 308855–308858 rows 394217–394220. Pale rectangular roof, dark corner patches, small skylights and clustered equipment, narrow neighbor inland and taller partial return on Kent. Visual observations only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224177/Report.BCP.C224177.2026-05-04.SSDS%20Annual%20Inspection%20Report%20.pdf",
+      "terms": "reference-only",
+      "use": "NYSDEC, 2026 inspection report for C224177. Block 2333 lot 5, two-story mixed use building still standing at 2025 inspection, loft occupancy, ground floor cleared internally and equipment relocated to roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/184882/135-Kent-Ave-Brooklyn-NY-11249/",
+      "terms": "reference-only",
+      "use": "PropertyShark, accessed 2026. Primary address and aliases including 135–141 Kent and 46, 48, 50 and 54 N 6th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224177/Report.BCP.C224177.2026-05-04.SSDS%20Annual%20Inspection%20Report%20.pdf#page=1486",
+      "use": "Rock Enviro via NYSDEC, Appendix E, March 2026. Photos 1 and 2 show charcoal repaint, corner steel entrance, recessed pairs of shop doors and papered glazing on Sixth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224177/Report.BCP.C224177.2026-05-04.SSDS%20Annual%20Inspection%20Report%20.pdf#page=1487",
+      "use": "Rock Enviro via NYSDEC, Appendix E, March 2026. Photos 3 and 4 show stair entrance under staggered windows, three-pane shop window, paired Kent openings under vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224177/Report.BCP.C224177.2026-05-04.SSDS%20Annual%20Inspection%20Report%20.pdf#page=1488",
+      "use": "Rock Enviro via NYSDEC, Appendix E, March 2026. Photo 5 shows repainted Kent elevation, dark raised sills and narrow service entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224177/Report.BCP.C224177.2026-05-04.SSDS%20Annual%20Inspection%20Report%20.pdf#page=1499",
+      "use": "Rock Enviro via NYSDEC, Appendix E, March 2026. Photo 27 shows pale acoustic enclosure, small turbine, ducts, dark roof lights and weathered bulkhead."
+    }
+  ]
+}

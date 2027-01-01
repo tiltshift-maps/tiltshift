@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/2-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "LEVEL BK (LEVEL), 2 North 6th Place, the 2017 rental tower of The Edge. PLUTO labels the lot 2 North 6 Street. NYC polygon projected at 84470 and 111045 m per degree about its centroid, rotated into local axes at -39 degrees. Its six vertices give 3475 sq m and a 58.4 m south edge. Used actual coordinates instead of the inconsistent shape_area field. No shared wall or CityGML adjustment. Decoded 3/4_-4 anchor 2471.0625, -2002.25 within 0.02 m of origin, others over 59 m away. A 4 m square replacement selects only command 2. No cuts. 407 ft (124.05 m) taken as roof above grade. Same 131.25 m estimated maximum including mechanical headhouse in both levels. Model counts 6 + 2 base floors, ninth-floor pool and 31 tower floors including that level, last three inset. Estimated 19 and 25 m terraces, 52 m main slab length and 21 m typical depth with projecting east bay. Only ground outline and nominal roof are surveyed. Courtyard extent and depth, service volumes, tank sizes, planting, entrances along the Place side, glass modules, balcony returns and less visible rear bays are interpretive. Overview uses recessed vertical strips of the same four glass tints behind individual occupied panes and slab edges. Each of 186 overview balconies has one upward floor face spanning the estimated 1.78 m from wall to rail. Small blue vent patches appear only in close detail. Both levels retain mullions, terrace rails and pale deck furniture. Street and aerial photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3413765, DOITT 1282134, BBL 3023240030, OBJECTID 68108",
+      "use": "NYC six-vertex plan, centroid, orientation, 407 ft roof and mask for tile 3/4_-4 command 2.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023240030, block 2324 lot 30 (BIN 3413765, DOITT 1282134 via footprint)",
+      "use": "Lot label, one building, class D8, 40 floors, 554 residential units and 2017 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/2-north-6th-place-brooklyn",
+      "use": "Linecity rental listing checked in 2026 confirms continuing LEVEL use and Place address between North 6th and North 7th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/level-2-north-6th-place/review/75486",
+      "use": "CityRealty, Carter Horsley, date unknown. Place address, Edge association, 554 apartments, stone terraces, pool, corner balconies and three upper setback floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/project/level/",
+      "use": "Douglaston Development project page, undated. Level BK identity, 40 stories, 554 units and park frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/wp-content/uploads/2017/05/Level-BK-3-copy.jpg",
+      "use": "Douglaston Development, 2017 capture per EXIF. Oblique park street level. Pale podium piers and stepped bands, projecting glass bay, dark vertical joint and offset pale roof machinery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/wp-content/uploads/2017/05/level-bk-5-1.jpg",
+      "use": "Douglaston Development, 2022 file metadata, capture year unknown. Field level frontal photograph. Blue balcony stacks move at the upper setback. Narrow silver slab edges, small intermittent dark vent panels, blanked podium sign location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/wp-content/uploads/2017/05/Level-BK-11.jpg",
+      "use": "Douglaston Development, 2022 file metadata, capture year unknown. Waterfront panorama. Tallest left tower isolated from shorter towers, two balcony stacks on narrow river end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/wp-content/uploads/2017/05/Level-BK-7.jpg",
+      "use": "Douglaston Development, 2018 capture per EXIF. Courtyard glass walls and planted beds around shallow reflecting water. Artwork omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.douglastondevelopment.com/wp-content/uploads/2017/05/Level-BK-6.jpg",
+      "use": "Douglaston Development, 2018 capture per EXIF. Pool room has a strip of rectangular roof lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394211–394215 columns 308852–308856. North-up view shows notched park corner, central court, east skylight strip and southern high roof with planting to river side and two round tanks inland. Streets separate adjacent blocks."
+    }
+  ]
+}

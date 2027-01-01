@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/288-berry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "288 Berry Street, Brooklyn. Henry McCaddin Memorial Hall, now Ss. Peter and Paul–Epiphany Church and Emmaus Center. PLUTO lists three floors, M9, 1920 and a 2017 alteration. Treat tax dates as administrative. Footprint in metres rotated -26.123 degrees: 44.66 by 16.83 main hall with tapered rear corner and 8.03 by 8.11 rear return. Roof field 74.139 ft (22.60 m), tile 3/4_-6/150 CityGML planes 22.1 and 14.8 m. Kept footprint lines to centimetre rounding, correcting tile offset (+0.51 along hall, -0.76 across). One 4 m square mask around anchor (-0.012,0.025) east/north only. No adjoining custom walls, planned lots or generated contact. Separate newer three-story gallery missing from 2018 polygon is approximated inside its open south recess using fractions of the surveyed return and main span, 4.05–6.16 m deep and 18.1–20 m high. Low hip to 22.6 m, finials to 25.64 m, stair, equipment, trim, colors and window sizes estimated. North and rear fenestration inferred. No artwork or lettering reproduced. Original construction at both scales. The Williamsburg Opera House occupies the upper hall. The two estimated housings at local (15, 6) and (16, -4) start at 22.20 m in both meshes, embedded across modeled pitches of 22.258–22.353 and 22.272–22.331 m respectively. Tops remain at 22.91 and 22.86 m with paired near-view fans 0.13 m higher. Six other units sit on level roofs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3063067, DOITT 158645, BBL 3024160151",
+      "use": "Survey position, plan vertices, rotation and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3063067, DOITT 158645, BBL 3024160151",
+      "use": "Roof levels and alignment check in tile 4_-6 command 150",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3063067, DOITT 158645, BBL 3024160151",
+      "use": "Brooklyn tax lot address, class, story count and alteration year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.peterandpaul-brooklyn.org/",
+      "use": "Parish, checked 2026: active church at 288 Berry, separate office at 71 South 3rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/148238974/321-Wythe-Ave-Brooklyn-NY-11249/",
+      "use": "PropertyShark, 2026 lot aliases 288–294 Berry and 323–327 Wythe, not additional modeled buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tpdarchitecture.com/ss-peter-and-paul-church-cultural",
+      "use": "TPD Architecture identifies church and Emmaus Center conversion and three-story south addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noveltytheater.net/sites/default/files/2017-04/mccaddin.jpg",
+      "use": "Novelty Theater, 2005 file date: earlier scaffolded McCaddin facade with paired center arches and pinnacles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/55106830e4b0e0dc5c9a32dc/1638469266233-1ABNVUMNNUUZO5TKNQAT/image-asset.jpeg?format=750w",
+      "use": "TPD Architecture, 2021 upload, capture year unknown. Oblique daylight: setback pale gallery, buff hall, flank openings and raised projecting entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/55106830e4b0e0dc5c9a32dc/1638469683302-AF5TKIPXOPH9XL7JWUZI/image-asset.jpeg?format=750w",
+      "use": "TPD Architecture, 2021 upload, capture year unknown. Dusk south elevation: four tall arches west of broad glazed bay over paired entrance, projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/55106830e4b0e0dc5c9a32dc/1638469340823-9JCWTIO8SZC4YOM03B6H/image-asset.jpeg?format=750w",
+      "use": "TPD Architecture, 2021 upload, capture year unknown. Berry elevation: three tiers, outer triples, rectangular middle lights, central double arches, wood doors, four finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308850–308853 rows 394239–394242. Long light roof with two tones and hipped Berry end, rear equipment, stepped narrower south addition, open north yard and south parking. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkmag.com/2021/12/14/a-125-year-old-opera-house-gets-a-grand-reopening-in-williamsburg/",
+      "use": "Brooklyn Magazine, 2021. Williamsburg Opera House above the church, shared 288 Berry address and reopening."
+    }
+  ]
+}

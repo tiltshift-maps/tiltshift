@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/70-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1920 industrial building now shared by Patagonia and Birkenstock, both advertising 70 N 6th St. PLUTO gives two floors and nominal 75 by 100 ft. The photogrammetric vertices give 22.70 by 28.52 m in the city projection, frontage running 140.455 degrees CCW from east toward 66. Used these vertices and 30.77 ft (9.38 m) roof over grade, retaining two actual stories despite three generated levels. No target CityGML. The 3 m square replacement includes only command 4 at local east/north -0.03,+0.013 m. Planned 66 shares the northwest wall at local x 11.35 m. Its generated wall runs near x 10.67 and starts 0.60 m back. An in-footprint convex cut removes only that incursion. The tall southeast neighbor meets the front corner and diverges by about 0.13 m toward the back in the tile. Kept the survey line on both sides at both levels. No adjoining custom mesh in supplied projection. Estimated openings, brick courses, sign disc without artwork, metalwork, roof curb locations and equipment including 11.13 m vent top. Rear treated as plain masonry where unseen. No texture or image measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062159, DOITT 122296, BBL 3023330015, object 315101. Adjoining BIN 3062158 DOITT 657069 and BIN 3062160 DOITT 1289180 (tile 3/5_-5 commands 3 and 6)",
+      "use": "Photogrammetric corners and roof height, orientation, replacement anchor for command 4 and check of shared lines against neighboring footprints.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "Brooklyn BBL 3023330015, block 2333 lot 15, joined to BIN 3062159 DOITT 122296",
+      "use": "70 North 6 Street lot label, single commercial building, two floors, 1920 and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjoining DOITT 657069 BIN 3062158, command 3 of 3/5_-5 against BIN 3062159 DOITT 122296 BBL 3023330015",
+      "use": "Registration check and limit of generated neighbor intrusion only. No CityGML roof used for the subject.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/08/IMG_0713.jpg",
+      "use": "Alvarez & Marsal Property Solutions via Commercial Observer, published 2021. Full street view shows three short and six taller sash windows, stepped parapet with corbels, outer service doors and three unequal shop openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.birkenstock.com/on/demandware.static/-/Library-Sites-birkenstock-amer/default/dw46671280/store-locator/2024-11-new-store-locator-Brooklyn.jpg",
+      "use": "Birkenstock USA Brooklyn store locator, 2024 asset path, capture date unknown. Red brick, stone sills and shallow arched headers above a black framed storefront with centered double doors, transom and circular blade sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.patagonia.com/stores/ny/brooklyn/70-n-6-street/store_brooklyn.html",
+      "use": "Patagonia Brooklyn store listing checked 2026, confirms active address and brick industrial conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.birkenstock.com/us/storedetails/?storeID=319004",
+      "use": "Birkenstock Brooklyn store listing checked 2026 confirms same street number."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2021/08/patagonia-opening-first-brooklyn-outpost-in-williamsburg/",
+      "use": "Commercial Observer 2021, former Black Bear Bar and Cubana Social, Patagonia leasing the upper floor and part of the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/07/acadia-buys-williamsburg-retail-north-sixth-street/",
+      "use": "Commercial Observer 2025 confirms both tenants in the same two-story property."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308857–308860 rows 394219–394221. Pale tan rectangular roof immediately southeast of bright white Music Hall roof, paired raised rectangles toward front and rear, scattered small vents, shadow along southeast edge. Qualitative only."
+    }
+  ]
+}

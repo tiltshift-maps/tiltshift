@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/149-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "149 Wythe Avenue, Williamsburg, Brooklyn. NYC Open Data 5zhs-2jue polygon in pack metres gives 18.04 by 11.35 m, Wythe edge -129.166 degrees toward SW. Used actual vertices over PLUTO nominal 58.17 by 40.83 ft and polygon center over lot center. Four floors including commercial base and three apartments per upper floor. Records give 1901 but appearance reflects later work. 50 ft (15.24 m) treated as roof deck. Estimated 1.1 m parapet, stair rooms and skylights to 18.60 m. Tile 3/5_-5 building 522 anchor about 0.03 m east and 0.02 north within 3 m square mask. Commands 551 and 550 meet NE and SW party lines respectively within tile rounding at 8.7 and 9.4 m high. No custom or planned neighbors, offset correction or cuts. Estimated storefront divisions and entrance positions, parapet courses, floor spacing, grille depths, glazed rear elevation, rooftop screens, furniture and mechanical details. No signs or yard included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3324854, DOITT 550471, BBL 3023260005",
+      "use": "NYC Open Data building polygon, center, party lines, replacement anchor and 50 ft main roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023260005, Brooklyn block 2326 lot 5 (BIN 3324854, DOITT 550471)",
+      "use": "Lot address, four stories, nine apartments and one commercial unit, frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/2d64229d944c639c6d6a93530bdfe6cb-cc_ft_960.jpg",
+      "use": "Zillow 149 Wythe Ave, photo date unknown, construction fencing still present. Street view up the warm brick wall shows three pairs of broad and narrow dark openings per upper floor, lower left vents, guards on right and three pale roof enclosures."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5bee27ac697a984f5b2758f5/1659030078635-YLK2AVW8MNEUDMPUT90B/Screen+Shot+2022-07-28+at+1.40.08+PM.png?format=500w",
+      "use": "Le Doggie Cool, July 2022 upload, capture date unknown. Sidewalk close-up of storefront confirms 149 Wythe mailbox, dark solid kick plate, clear tall glass and narrow black frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ledoggiecool.com/",
+      "use": "Le Doggie Cool website checked 2026, tenant address confirms 149 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/5ff6954bc71280b514bfae100b24c6e8-se_large_800_400.webp",
+      "use": "Grand & Co via StreetEasy 149 Wythe unit 302, photo year unknown. Shared tiled roof deck, pale stair walls, dark caps and screen partitions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/a82ea9e21ba8311ffb3364351359bcdf-se_large_800_400.webp",
+      "use": "Grand & Co via StreetEasy unit 402, photo year unknown. Faceted skylight over private stair with dark framed windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 rows 394218-394220 columns 308861-308863. Midblock southeast side of Wythe south of N 7th. Three pale roof boxes with dark centers along street, another toward SW rear, gray central terrace and bright equipment near SW, lower roofs on either side and open yard behind. Visual checks only."
+    }
+  ]
+}

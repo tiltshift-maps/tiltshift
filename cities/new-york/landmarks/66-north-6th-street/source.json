@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/66-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Original model of 66 N 6th Street in its final Music Hall season, previously Northsix. The December 2026 closure concerns venue operations. No future redevelopment depicted. Projected NYC footprint centered at -73.961785, 40.71916056 is 15.351 by 29.208 m (about 448 m²), squared to within 0.005 m at 140.47 degrees, retaining collinear edges as straight runs. Used coordinates over inconsistent shape_area and nominal PLUTO depth. Three recorded floors read as a tall entrance with intermediate side windows and one upper glass-block tier. CityGML deck 10.1 m, end parapets to footprint roof height 10.57 m, 3.38 by 3.02 m raised face to 13.2 m at both levels. Shifted tile roof about +0.67 m toward Kent and 0.62 m toward North Sixth to match the NYC footprint. Shared walls at local x +7.6755 toward 60 and -7.6755 toward 70. Batch custom outlines follow these lines within 2 cm (rounded all-height intersections 0.036 and 0.019 m²). Kept surveyed edges. Individual preview shows survey neighbors. Tile 2 and 4 edges differ by only grid rounding (up to 3 cm), with 60 extending beyond the rear and 70 stopping short. No cut needed. Only command 3 anchor near (0,0) in 3 m square, adjacent anchors at +15.54 and -18.99 m. Rear and party walls treated as blind. Estimated facade spacing, materials, shutter position, open marquee, parapets, pale roof curbs, ducts and mechanical fixtures. Four estimated 12 by 14 cm steel arms run from inside the wall into the upper marquee band at both levels. Night lighting illustrative. No imagery, lettering or art reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062158, DOITT 657069, BBL 3023330013 (object 365256), adjoining BIN 3062157 DOITT 754032 and BIN 3062159 DOITT 122296",
+      "use": "Photogrammetric plan, orientation, party lines, 34.67 ft roof and 1920 construction. Compared tile 3/5_-5 commands 2, 3 and 4 for replacement and wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 657069, BIN 3062158, BBL 3023330013, tile 3/5_-5 command 3",
+      "use": "Matched roof surfaces and raised enclosure, adjusted to footprint registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023330013, Brooklyn block 2333 lot 13, BIN 3062158, DOITT 657069",
+      "use": "66 North 6 Street, one J2 building, three floors, 1920 and 2006 alteration. Nominal 50 by 100 ft check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Music_Hall_of_Williamsburg_Exterior_%2726.jpg/960px-Music_Hall_of_Williamsburg_Exterior_%2726.jpg",
+      "use": "Kiki6679 via Wikimedia Commons, 2026. Front entrance photo shows black doors, partially lowered silver shutter, block sidelights, paired transom and metal bow with lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenpointers.com/wp-content/uploads/2023/06/musichallofwilliamsburg.jpg",
+      "use": "Greenpointers, 2023 upload, capture year unknown. Oblique street photo shows hollow marquee, buff brick, glass-block grid, barred side light and red bell. A slender metal support connects the transom area to the lower rim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Williamsburg_66_n6_2013-07-14_jeh.jpg",
+      "use": "Jim.henderson via Wikimedia Commons, 2013. Whole frontage with three large upper block windows, narrower pair on right, stepped dark base and flanking shutters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://qromag.com/music_hall_in_williamsburg",
+      "use": "QRO Magazine identifies 66 North 6th between Kent and Wythe, former Northsix and multilevel venue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nme.com/news/music/watch-tv-on-the-radio-farewell-music-hall-williamsburg-final-gig-new-york-3978099",
+      "use": "NME, December 2026. Final concerts December 5 and 6 establish recent use and closure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto level 20 columns 308857–308859 rows 394218–394221. White roof between a longer pale ribbed roof on the Kent side and shorter tan roof toward Wythe. Light rectangular patches in pairs, contrasting hardware near edges and street, irregular shadows. Fixture types uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hellgatenyc.com/music-hall-williamsburg-closed-northsix/",
+      "use": "Hell Gate, December 11, 2026. Firsthand final weekend account and Northsix history."
+    }
+  ]
+}

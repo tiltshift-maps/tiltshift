@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/34-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Edge Community Apartments, 34 North 6th only (251 residential units). NYC footprint centroid and outline in block axes rotated -39.36 degrees, rounded to millimetres. 62.20 m on North 5th, 61.29 m on Kent, 59.46 m on North 6th, west jog 2.74 m. Footprint year 2007, PLUTO built 2013 and altered 2007, no single completion year assumed. The 83 ft field is nominal. Matched survey gives 17.6 and 17.8 m lower ends, 20.7 m market wing and 26.3 m eight-storey rear, 7 m central court and 1.2 m west well. Roof breaks corrected roughly -0.66 x and +0.65 y from registered CityGML to meet footprint, straightening small survey skews. Roof boxes simplified to rectangles with survey tops 23.9, 24.1, 26.1, 29.4 and 29.6 m. Same envelope both levels. A 4 m square selects only anchor 88 at local (0.01,0.03). No custom or listed planned party wall. Command 89 stays at (-56,0), cutting only generated intrusion inside our stepped west line (adjacent x about -30.77 and -28.10, step y 14.21). Estimated bay widths, brick pattern, AC panels, shop divisions, loading bays, lobby and awnings, partially seen North 6th frontage and courtyard elevations, vents, coping, colours and occupancy. No storefront text.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3391328, DOITT 1107425, BBL 3023327501",
+      "use": "NYC plan, footprint centroid, party line, 83 ft roof field and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3391328, DOITT 1107425, BBL 3023327501",
+      "use": "Tile 3/4_-5 command 88 roof planes and anchor, comparison with adjoining command 89 (BIN 3397446, DOITT 1169842) for intrusion cuts.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3391328, DOITT 1107425, BBL 3023327501",
+      "use": "Brooklyn lot address, eight floors, class, units and year comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2025/04/Edge-Community-Apartments-WL-Application-2025.pdf",
+      "use": "Clinton Management 2025 application identifies both 27 and 34 North 6th as Edge Community Apartments. Only 34 included."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/34-north-6th-street-brooklyn-3023327501",
+      "use": "Property record associates Edge Community Apts LLC and aliases 25 North 5th, 144–162 Kent and 32–40 North 6th with this lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gazithorizons.com/wp-content/uploads/2024/04/gazit-horizons-the-edge-retail-property.jpg",
+      "use": "Gazit Horizons, 2024 upload, capture year unknown. North 5th market corner, red brick wrapping onto side, paired loading openings, alternating brick colours, five window tiers above shops and rooftop uprights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2017/05/Edge-Community-Apts-3.jpg",
+      "use": "Clinton Management, 2017 upload, capture year unknown. Near side of North 6th at Kent, four residential tiers above restaurant, cream corner, narrow and tripartite windows with lower grilles, checked masonry panels and dark awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2017/05/Edge-Community-Apts-1-Cover.jpg",
+      "use": "Clinton Management, 2017 upload, capture year unknown. Looking along Kent past pharmacy across street, lower restaurant corner on far side and stepped roof behind, striped piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI NYC Orthos 2024, level 20 columns 308853–308857 rows 394215–394219. Pale enclosed court and darker western well between wings, paired light equipment on Kent roof, two large rear cores, lower corner terraces and connection to tower base. Visual comparison only."
+    }
+  ]
+}

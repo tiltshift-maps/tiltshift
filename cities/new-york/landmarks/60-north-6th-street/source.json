@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/60-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1920 two-storey K4 building converted to retail. Both retailers use 60, including floor 2, between visible numbers 66 and 58. The property index also associates 62 with the sale. PLUTO gives nominal 50 by 100 ft. Projected polygon spans 15.69 by 30.303 m at 140.45624 degrees, retaining side skew to millimetre rounding and omitting collinear intermediate points. Use 27 ft (8.23 m) as estimated ridge datum, 7.34 m eaves, with estimated shallow pitch, front masonry relief, arch proportions, ramp, flue and roof fixtures. Rooflight versus hatch identification uncertain. Unseen rear treated as plain masonry. Both levels keep a 9.37 m equipment envelope. Ramp deck rises from 0.42 to 0.65 m in local coordinates to clear the rendered sidewalk. Portrait frame 420 keeps the facade in view. Tile 3/5_-5 command 2 anchor at local (0.025,-0.008) alone replaced. No existing custom contact. Maintain common footprint walls with planned 58 (full depth) and 66 (to local y 14.06). Generated 58 anchor x 11.48, near face x 7.14 to 7.19 instead of 7.84, front 0.61 m behind. Clip only the intruding strip on our side. Generated 66 anchor x -15.52, near face -8.51 instead of -7.84, front about 0.64 m behind. Leave temporary gap for that replacement. No shifts to our street line.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062157, DOITT 754032, BBL 3023330011, object 50396. Adjoining BIN 3062156 DOITT 746584 and BIN 3062158 DOITT 657069",
+      "use": "Position, plan, roof datum, shared lines and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023330011, BK 2333 lot 11 (BIN 3062157, DOITT 754032)",
+      "use": "Address, construction year, floor count, use and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent DOITT 746584 BIN 3062156 and DOITT 657069 BIN 3062158 beside BBL 3023330011 (BIN 3062157 DOITT 754032), tile 5_-5 commands 1 and 3",
+      "use": "Check adjoining wall offsets and bound the cut within the subject footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/636296b78783fe0dfc2f089a/d8a4ce2d-4e34-411c-84a9-a290cece42ee/DSC_1846+V2.png",
+      "use": "Capricorn Retail Advisors, October 2026 listing, capture year unknown. Front photograph shows seven tall dark windows, five segmental arches including one filled, glazed overhead door, separate right entry and slender chimney. Numbers on adjacent doors confirm site."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/DSC_5889-scaled.jpg",
+      "use": "L3 Capital, capture year unknown, viewed 2026. Leafy street photograph confirms Brooklinen below Brilliant Earth, low steel ramp turning at left entrance, light plaque and two projecting roof units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/property-portfolio/60-n-6th-st/",
+      "use": "L3 Capital retail conversion and separate upper-floor access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brooklinen.com/pages/our-stores",
+      "use": "Williamsburg store address at 60 North 6th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brilliantearth.com/en-gb/stores/brooklyn-ny-11249/",
+      "use": "Brooklyn showroom address at 60 North 6th floor 2."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/62-north-6-street/",
+      "use": "62 North 6 Street index entry references sale at 60. No separate 62 number apparent on facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394218–394220 columns 308857–308859. Pale long ridged roof between narrower stepped roof and white equipment-heavy music hall. Dark fittings near front southeast edge, two separated square lights and smaller rear fitting. Visual observations only."
+    }
+  ]
+}

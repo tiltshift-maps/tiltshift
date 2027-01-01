@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/285-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "285 Kent tax lot, former Vice Media offices marketed as 289 Kent. One 3,489 m² NYC polygon combining the old stable and garage with the tall portal beside the separate eastern office. PLUTO reports 1920 and two floors, historic accounts date the original fabric earlier. Local grid rotated -18.74°, Kent run 76.93 m, South 2nd 51.62 m, east notch 13.55 by 31.60 m. Retain the angled South 1st line. Use the three mapped CityGML heights 5.2, 10.6 and 14.4 m instead of flattening to 9.68 m. In building axes the generated roof sits about 0.44 m east and 0.82 m south of the footprint. Shift breaks back west and north and constrain perimeter to surveyed corners rounded to centimetre precision or finer. South bar depth 12.45 m, portal width 9.39 m. Tile 4,-6 anchors checked, only command 5 near origin masked. Commands 4 and 13 meet east walls and notch to tile precision. No cuts. Exclude adjoining lot 41 and proposed redevelopment. Parapets reach 14.66 m at both levels. Bay counts, service doors, secondary walls, window sizes, brick hues, unlettered panel fields, roof planting, deck, skylights, duct runs and equipment positions and sizes estimated. Night occupancy illustrative even though planning report describes vacancy. Area calculated from polygon vertices with the city scale, not the stored shape_area attribute. The 49 South 2nd entrance is represented without lettering. The 0.33 m portal coping is centered at local x 19.07 m on the 14.4 m roof. Skylight curbs, paths, plantings, deck and north units start at the 5.29 m growing surface. The cabinet rests on the 5.52 m deck. Roof accessories and planting depths are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062886, DOITT 489335, BBL 3024030001",
+      "use": "Footprint, center and 31.75 ft roof check. Neighbor checks only for DOITT 148556 BIN 3062892 and DOITT 494691 BIN 3062887.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3062886, DOITT 489335, BBL 3024030001",
+      "use": "Roof heights and south wing breaks from matched faces in tile 3/4_-6 command 5.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3062886, DOITT 489335, BBL 3024030001",
+      "use": "Check tax address, two floors, year and office class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2022/05/289-kent-avenue.jpg",
+      "use": "Commercial Observer, published 2022, capture year unknown. South 2nd street view shows a long run of narrow high windows above blind brick, a taller gateway with three upper windows and pale painted base on the adjacent building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.bizj.us/view/img/12141849/289-kentimage4%2A900xx1489-838-0-264.jpg",
+      "use": "Lee & Associates NYC via New York Business Journal, 2022 publication, capture year unknown. Closer South 2nd view shows 49 at the dark industrial glazed doors, tightly divided transoms, pale riveted header, brick corbels and conduit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.bizj.us/view/img/12141850/289-kentimage8%2A1200xx3056-1719-0-239.png",
+      "use": "Lee & Associates NYC via New York Business Journal, published 2022. Oblique photo shows glazing facing the planted roof and the taller office next door. Ignore marketing outline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308843–308847 rows 394233–394238. Planted roof on Kent with angular paths, rotated deck toward north and elongated lights toward south. Mechanical rows along east, pale cross wing and distinct raised portal roof on South 2nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/260087.pdf",
+      "use": "NYC Planning Commission 2026, background. Two vacant former commercial buildings on lots 1 and 41 at the proposed 289 Kent redevelopment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/domino_sugar/08_feis.pdf",
+      "use": "NYC Planning Domino FEIS chapter 8, 2010. Former American Sugar stable and garage at 269–285 and 287–289 Kent, block 2403 lot 1."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/2026/Combined-Public-Hearing-Board-Meeting-Minutes-06-09-26-Part-3.pdf#page=22",
+      "use": "Brooklyn CB1 June 2026 existing conditions sheet, indexed description only. Low red brick on Kent and South 1st with advertising and rolling door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://absre.com/vice-media-renews-78k-sf-williamsburg-space/",
+      "use": "ABS Partners 2022, former Vice headquarters name and paired 289 Kent and 49 South 2nd addresses."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/58-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "LOOVE Labs (The Loove, BOOPS retail), 58 N 6th St, Williamsburg. One three-storey 1940 building per PLUTO, altered 2005. The photogrammetric corners project to 7.27 by 30.30 m at 140.456 degrees, preferred over nominal PLUTO 25 by 96 ft. Footprint roof 50.51 ft (15.40 m). Command 1 roof planes from the street back are 6.1, 10.7, 15.5 and 5.1 m. Corrected their local x and y displacement by about +0.67 and -0.63 m to fit both long walls and the street line. Roof breaks 3.47, 8.16 and 21.23 m from front. Planned walls meet 60 N 6th on the left and 135 Kent on the right at both levels. Tile anchors at x -11.45 and 22.47 m clear the central 2 m replacement. Command 2 meets left within tile rounding. Clip only the generated 135 Kent intrusion from x about 2.96 to the right boundary near 3.63, starting at its own front. No custom neighbor present. Estimated finishes, recessed openings, shade, rails, upper and rear fenestration, roof seams and equipment including a lower rear enclosure inferred from the aerial. Maximum including fans 16.23 m. Individual room lighting with one occupied shop bay. No lettering or artwork reproduced. At both levels the middle front and rear loft bays are lit. Tested frame 320 and bearing 178 degrees to see past the opposite building in portrait. The existing tree screens the small door and the opposite block screens the facade in the distant view. Near 3253 triangles / 2901 compressed bytes, far 938 / 1802.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3062156, DOITT 746584, BBL 3023330010. Adjoining BIN 3062155 DOITT 542359 and BIN 3062157 DOITT 754032",
+      "use": "OTI footprint, orientation, common walls, roof height and survey anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 746584, BIN 3062156, BBL 3023330010. Adjacent DOITT 542359 BIN 3062155",
+      "use": "OTI roof steps and registration of the encroaching generated wall in new-york/3/5_-5 commands 1 and 0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023330010, BIN 3062156, DOITT 746584",
+      "use": "DCP lot address, building count, floors, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theloove.com/pages/about",
+      "use": "LOOVE Labs, checked 2026. Original recording and retail location at 58 North 6th, distinct from the North 12th Annex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theloove.com/pages/contact",
+      "use": "LOOVE Labs, checked 2026. Confirms address and BOOPS retail alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theloove.com/cdn/shop/files/labs.webp?v=1762533061&width=1200",
+      "use": "LOOVE Labs night photo, 2025 web asset, capture year unknown. Dark four-light storefront with tall transom, doors on right and brick flanks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/636296b78783fe0dfc2f089a/1721164512948-SV3IKR62QBGVEZRYT9EE/DSC_1846%2BV2.png",
+      "use": "Capricorn Retail Advisors, 2024 web asset, capture year unknown. Right of 60, number 58 at red slit-window door, brick soldier course, mesh parapet, bright blue return and red steelwork above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/DSC_2779-scaled.jpg",
+      "use": "L3 Capital, undated, viewed 2026. Oblique view past Brooklinen shows a dark brick pier between the small entry and tall shop, with red canopy edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/636296b78783fe0dfc2f089a/4c4b411f-ac2f-4df4-8a17-cce288520b3d/60+N+6th+-+Capricorn+Retail+Advisors+-+Oct+21st+20265.jpg",
+      "use": "Capricorn Retail Advisors October 2026 brochure, capture year unknown. Oblique street photograph confirms brick recess and projecting red fascia beside 60."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos, level 20 rows 394218–394220 columns 308856–308859. Narrow grey seamed roof between broader white roofs, stepped street terraces, central equipment and smaller tan block set into darker rear area. Visual observations only."
+    }
+  ]
+}

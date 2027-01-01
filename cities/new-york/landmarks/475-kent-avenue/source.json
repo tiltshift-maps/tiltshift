@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/475-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "475 Kent Williamsburg Lofts, former La Rosa Pasta building on Kent at South 11th, between South 11th and Division. PLUTO lists one 1911 building of 11 stories. NYC footprint simplified at collinear vertices in city metres, 64.1 m along Kent including the garage, 37.5 m along South 11th. Tile 4_-7 command 32 has a 44.4 m northern mass and 6.5 m service wing. Used the lidar step with its short east transition joined to the footprint elbow. Tight 3 m mask at its anchor only. Command 51 retains the shared southern edge within tile quantization (about 2 cm), no cut or registration shift. Roof field at NYC 142.86 ft (43.54 m), western headhouse to 44.4 m. Estimated setback floor above 39.6 m, parapets, frames and plant up to 46.4 m from qualitative roof layout. The 0.54 m terrace parapet stops at the attic corners, leaving the flush south and east walls exposed. Seven street bays each way, abstracted factory sash, projected capitals, two-story dark base. Historic street photos predate renovation. Palette, portal, garage openings, rear bays, roof equipment, story subdivisions and occupancy are interpretive. Retail proposals are not confirmation of installed details.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3059801, DOITT 685039, BBL 3021590001",
+      "use": "Placement, outline, height and shared edge checked against adjoining BIN 3424192, DOITT 1282676",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021590001, BIN 3059801, DOITT 685039",
+      "use": "Lot identity, 1911 date and 11 stories",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "District 1_-2, tile 4_-7 command 32, BIN 3059801, DOITT 685039, BBL 3021590001",
+      "use": "Survey step heights and division of wings. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkmultifamily.com/wp-content/uploads/2017/06/Q1-2017-Multifamily-Brooklyn-Sales-Report.pdf#page=4",
+      "use": "New York Multifamily / Marcus & Millichap 2017 report, page 4 upper left street photo, capture date unknown. Corner view shows the two runs of projecting concrete piers, upper belt and overhanging cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/06/475-kent-avenue-williamsburg-62014.jpg",
+      "use": "Brownstoner 2014 street photo at left, capture date unknown. Seven bays, framed central doorway beneath deep lintel, distinct two-level base and fine industrial window divisions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.475kent.org/about",
+      "use": "475Kent history identifies La Rosa and cast concrete construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/114172",
+      "use": "2026 listing confirms ongoing residential identity, name and Kent address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/475-kent-ave-brooklyn",
+      "use": "Kent frontage between South 11th and Division."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/rpztNF1t_lXaFRYGyxixq81h-H0xhHN6LAXEaUUh_uA/document.pdf#page=5",
+      "use": "475 Kent leasing brochure, pages 4–5. Proposed dark garage, light upper finish, black frames and retail glazing, conceptual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308838–308842 rows 394263–394267. North and west terrace, broad pale inset roof, west enclosure, eastern mechanical cluster and central open rack. Dark lower wing abuts separate white roof to south. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.475kentlofts.com/",
+      "use": "Current loft leasing site confirms 475 Kent Williamsburg Lofts and the shorter 475 Kent Lofts name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/loftboard/downloads/pdf/agendas/agenda-20220428.pdf#page=1",
+      "use": "NYC Loft Board lists 475 Kent Owner under the wider 473–493 Kent Avenue address range. The model covers only the assigned building."
+    }
+  ]
+}

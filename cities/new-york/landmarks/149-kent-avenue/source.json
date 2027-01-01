@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/149-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Fifth & Wythe, 55 North 5th Street, retail at 200 Wythe Avenue. PLUTO 149 Kent Avenue lists 2014, 164 residences and seven floors. Footprint records 2016 construction. Twelve survey vertices in metres rounded in a frame rotated -39.27452 degrees, 121.84 m North Fifth frontage by 30.31 m, end returns about 18.4 m wide, central 13.69 by 9.21 m rear recess. Tile 3/5_-5/564 matches within quantization, replacement centred on its local (0.02,-0.01) anchor. Both levels match the batch 135 Kent south face from (-60.8216,18.9723) to (-42.2878,18.8868) in local metres. At x -60.875 and -42.399 the rear edge moves from y 18.917 and 18.912 to 18.97254 and 18.88731 respectively. Street faces keep their surveyed alignment. The inset seventh floor stays behind that wall. No Kent cut. In isolation generated command 0 extends to y 18.26–18.37 below 12.3 m, inside the wing. The 135 Kent replacement removes it in the combined map. At Wythe command 7 reaches y 17.73–17.86 versus 18.92. The sole inside strip trims that generated intrusion. Command 6 starts at 18.92 and stays. No courtyard floor beyond surveyed outline. Used 70 ft (21.34 m) as main roof, estimated 18.34 m brick shoulder, penthouse steps, equipment and access heads to 23.75 m. Bay counts away from photographed corner, service opening, rear fenestration, roof shade and terrace furnishings, planting, colors and floor spacing are illustrative. Original geometry. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3424736, DOITT 1272499, BBL 3023337501 (base BBL 3023330001), object 55748, tile 3/5_-5/564. Abutters BIN 3062155 DOITT 542359 BBL 3023330005, BIN 3062160 DOITT 1289180 BBL 3023337502, BIN 3062161 DOITT 517509 BBL 3023330019",
+      "use": "Position, notched outline, orientation, roof height and rear wing boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023337501, Brooklyn block 2333 lot 7501, joined to BIN 3424736 DOITT 1272499",
+      "use": "Lot address, single seven-storey building, 400 by 100 ft overall check, residential and commercial use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Tile 3/5_-5/0 BIN 3062155 DOITT 542359 BBL 3023330005 and /7 BIN 3062161 DOITT 517509 BBL 3023330019 adjoining BIN 3424736 DOITT 1272499 BBL 3023337501",
+      "use": "Check the generated Kent and Wythe party walls and limit the remaining intrusion cut to Wythe.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gace.net/content/1-projects/14-kent-avenue/149-kent-avenue-jl-sony.jpg",
+      "use": "GACE, 2018-06-19 (EXIF). Wythe corner photograph. Nine avenue stacks with a wider brick pier, five apartment rows between shops and charcoal setback, pale sills, louvered heads and short red marquees."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3-us-west-2.amazonaws.com/transparentcity/uploads/images/000/030/511/original/55_North_5th_Street_Entrance.jpg",
+      "use": "TransparentCity, capture year unknown. Street photograph of the 55 entrance. Bronze rectangular canopy over a double-height glass opening between brick sections. Uneven window sizes in the dark metal center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fifthandwythe.com/",
+      "use": "Fifth & Wythe. Current building name, North Fifth entrance, metal and brick, upper deck and second-floor court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/rental-building-offers/williamsburg/teaser-site-launched-williamsburg039s-fifth-amp-wythe/5428",
+      "use": "CityRealty. Connects 149 Kent and 55 North 5th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.muji.us/pages/store-information?form_type=customer",
+      "use": "MUJI USA. Wythe corner shop address 200 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024. North-up orthophoto level 19 rows 197109–197111 columns 154427–154430. Pale returning roofs at both avenues, warm terrace bands along North Fifth toward each corner, two light service clusters separated at center, deep shaded court between wings, neighboring roofs meet short ends."
+    }
+  ]
+}
