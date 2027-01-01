@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/216-plymouth-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1892 six-story former factory, historically associated with Truslow and Armstrong Cork. LPC gives an older shared lot label but lists 216 separately from 218–224 (36–40 Bridge). Current PLUTO and footprint agree on lot 25. Photogrammetric vertices projected into city metres, straight runs consolidated to millimetre precision at -2.693 degrees. 7.292 m front by 31.21 m overall, 1.993 by 8.226 m southeast notch. PLUTO nominal depth is shorter, so the full footprint controls. 67.73 ft roof taken as 20.64 m throughout, estimated coping 21.04 and vent peak 21.95. Tile 3/1_-8 anchor 132 within 2 cm of origin, isolated by 2 m square. No adjoining custom surface. Retain planned 218 common east edge at x 3.851 for front 15.34 m at both levels. Command 136 lies about 0.15–0.18 m farther east and 0.93 m back, leaving a temporary seam until replacement. Inward cuts at west edge for command 123 (roughly 0.14–0.18 m intrusion), and east behind 218 for command 135 (up to 0.026 m quantization), no adjacent anchor removed. Opening and fire escape dimensions, colors, loading steps, rear windows, blind party walls, skylight placement and stack interpretation estimated. Historical details may have changed. No image measurements or copied artwork. Near 5853 triangles and 3128 compressed bytes, far 2344 triangles and 2084 compressed bytes. Far view simplifies railings and omits stair treads, bars and fine trim. Two of twenty upper front windows lit at both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000038, DOITT 183668, BBL 3000310025. Adjacent BIN 3000040 DOITT 93122, BIN 3000039 DOITT 523848, BIN 3335864 DOITT 611019",
+      "use": "Site, stepped outline, orientation, height, date and comparison of neighboring footprint edges and tile anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "Brooklyn BBL 3000310025, block 31 lot 25 (BIN 3000038, DOITT 183668)",
+      "use": "Lot address, six floors, class and vintage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 611019 BIN 3335864 and DOITT 93122 BIN 3000040 adjoining BBL 3000310025",
+      "use": "Check registered neighbor surfaces in tile 3/1_-8 commands 123 and 136 for overlaps and party wall alignment.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_00031_0025.jpg",
+      "use": "NYC Municipal Archives, Department of Taxes via 1940s.nyc, circa 1940. Snow scene with truck, narrow tall end section at right beyond broad loft facade, projecting escape and drop to low western neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_00031_0025a.jpg",
+      "use": "NYC Municipal Archives, Department of Taxes via 1940s.nyc, circa 1940. Clearer second view with hydrant, distinct straight lintels, paired central openings, arched upper stories, left steps and raised loading dock at right end of row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=221",
+      "use": "NYC LPC DUMBO report 2007, Michael D. Caratzas figure 21, capture year unspecified. Left edge shows 216 beside low 202–206, barred right window, gated loading opening, red-brown brick and green escape. Report p.116 (PDF 121) confirms history, address, four upper bays, two corbel courses and arch levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 cols 308789–308791 rows 394278–394281. Narrow pale roof west of broad white corner loft, south extension with east step and shadowed tip, five dark rectangular lights with central gap and small northwest projection."
+    }
+  ]
+}

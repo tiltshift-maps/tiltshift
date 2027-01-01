@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/177-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "177 Water Street, Brooklyn. Former John W. Masury & Son factory (George L. Morse, 1880), now mixed use with Lassen & Hennigs. Only block 30 lot 24. Footprint projected in pack metres with collinear points consolidated, 7.649 by 29.770 m, -2.5594 degrees. PLUTO 24.5 by 100 feet is nominal. Deck 47.92 ft (14.61 m), estimated parapet 14.93 and highest vent 15.84 m at both levels. Tile 3/0_-8 command 43 anchor within 3 cm of center. No planned or custom adjoining meshes. Local west line -3.824, generated front west wall -3.80 to -3.81 and rear -3.64 to -3.67, narrow in-lot cut for rear intrusion. East front +3.83, east rear +3.97 to +4.00. Retain survey line and narrow registration gaps without moving frontage. Estimated story divisions, brick colors, opening and corbel profiles, HVAC, vent and skylight locations and sizes, east opening and rear stair details. West openings hidden by taller development omitted. Uses observed full-depth 2024 condition, no confirmation of proposed rear terrace. No lettering. Near 6,133 triangles / 3,242 compressed bytes, far 2,285 / 2,239. Water Street view targets the facade at 11.8 m, zoom 21.32, pitch 35, bearing -18 and frame 320 to limit obstruction by the opposite building. Two of twelve upper Water Street bays lit, plus left entrance, stable across detail levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000035, DOITT 691019, BBL 3000300024, objectid 1056491",
+      "use": "Photogrammetric perimeter, center, orientation, roof height, construction year and replacement anchor. Tile 3/0_-8 command 43. Checked adjacent footprint commands 45 and 50 (BIN 3000034 DOITT 605829 and BIN 3411555 DOITT 1283362).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000300024, BIN 3000035, DOITT 691019",
+      "use": "Brooklyn block 30 lot 24 address, single structure, four floors, three homes, S3 class, year and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent DOITT 836615 BIN 3000028, DOITT 220789 BIN 3000031 and DOITT 231803 BIN 3329409 bordering BIN 3000035 DOITT 691019 BBL 3000300024",
+      "use": "Check adjoining generated surfaces only, tile 3/0_-8 commands 38, 46 and 47. West rear intrusion limit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=152",
+      "use": "NYC LPC DUMBO Historic District report (2007), entry 177 Water Street, pp. 146\u2013147. Lot, factory identity, four bays, segmental headers, shutter hardware, corbelled cornice and sparse side openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lassenandhennigs.com/store-locations",
+      "use": "Lassen & Hennigs Water Street store, current address and active hours checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/478f4c_57f6789a81534f5595f5a319e55a9e90~mv2.jpg",
+      "use": "Lassen & Hennigs, June 2022 storefront photo. Dark gridded central shopfront between narrow doors, pale signboard, red brick, shallow arches, dark sash, stone sills and right AC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/wp-content/uploads/2013/09/DLAutumn2005.pdf#page=7",
+      "use": "Historic Districts Council, District Lines Autumn 2005, Annemieke Beemster Leverenz, lower street photograph. Three upper rows of four openings, projecting cornice teeth and largely blank flank. Older shop condition superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240618/177-Water-Street.pdf#page=8",
+      "use": "NYC LPC presentation, June 2024, left existing-condition street photograph from Plymouth. Rear at end of narrow gap, dark fire escape and shuttered bays up to top story. Right illustration is a proposal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394279\u2013394282 columns 308783\u2013308786. Narrow pale roof between taller dark west roof and low east shops, two aligned dark skylights, transverse line and equipment toward front, rear facing Plymouth gap. Visual observations only."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/195-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "195 Montague Street, through-block office condominium. NYC footprint projected into the city plane is 38.27 by 55.26 m at -19.73 degrees, retaining slight side skew and averaging street lines within 1 cm. PLUTO nominal 125 by 200 ft includes more depth than the building. Tile 3/0_-10 anchor 16 near local (0,0.03) alone falls inside the 5 m square. Corrected CityGML roughly 0.42 m west and 0.81 m north to the footprint. Podiums 17.6/17.8 m, setbacks 8.99/8.49 m, roof 59.6 m falling to 55.9 on north strip, west plant 62.3 to 64.2 m (footprint single height 63.09 m). West generated 24 at x -18.73 to -19.13 intrudes up to 0.40 m, cut a taper within our wall only. East generated 15 starts x 19.54 to 19.58, leaving about 0.42 m registration clearance. No custom or planned shared mesh identified. Interpret PLUTO 14 as lobby, three podium rows, nine upper rows and mechanical register. Estimated pane and fin spacing, shop and service doors, plain metal sides, small parapets and plant including four fan pairs. No signage or temporary scaffolding.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002008, DOITT 693941, BBL 3002447501",
+      "use": "Center, four wall lines, 207 ft roof check, mask and west intrusion check against DOITT 1283434 BIN 3424482.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002008, DOITT 693941, BBL 3002447501",
+      "use": "Tile 3/0_-10 command 16 elevations, terrace depths, penthouse breaks and registration against east command 15 DOITT 603015 BIN 3002007.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3002008, DOITT 693941, BBL 3002447501",
+      "use": "1960 office condo, address, one structure, 14 floors and nominal lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/08/Treeline_195_001_retouched-609x1000.webp",
+      "use": "Treeline, posted 2023, capture date unknown. Street view looking along dark stone base, paired bank storefront and three wider-window rows below inset silver tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/08/Treeline_195_008_retouched-768x575.webp",
+      "use": "Treeline, posted 2023, capture date unknown. Elevated view shows fifteen vertical bays, divided windows and one closed position among crown grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/08/Treeline_195_009_retouched-768x591.webp",
+      "use": "Treeline, posted 2023, capture date unknown. Pierrepont face has similar fins above a lower terrace with mechanical equipment and dark end panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2015/11/buildingphoto26.jpg",
+      "use": "Commercial Observer, 2015 street photograph. Light spandrels and tripartite glazing, broad black cheeks, floodlights on the podium edge and deep setback above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/195-montague-street-brooklyn",
+      "use": "LeaseMark 2026 address ranges 193–201 Montague and 152–160 Pierrepont for this office lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/property/195-montague-street/",
+      "use": "Treeline property listing checked 2026 for current public name and identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/195-montague-street-3002008",
+      "use": "BuildNYC 2026 Montague Pavillion Condominium alias and current filings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308771–308774 rows 394313–394317. Dark central roof, elongated stepped west enclosure, four paired cooling units across north edge, east raised squares and smaller southern fixtures. Lower strips on both streets between western residential complex and eastern corner block."
+    }
+  ]
+}

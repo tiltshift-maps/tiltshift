@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/145-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "145 Montague Street, Brooklyn Heights. PLUTO S9, 1860, four floors and three residences. Interpreted as three upper residential tiers over parlor retail and a street-level lower shop. No separate street number found for the second-floor business. NYC footprint in pack metres is 7.58 by 27.63, bearing -19.6 degrees from east, simplified straight sides within 1 cm. Roof 57.08 ft (17.4 m). Used CityGML's 18 m main depth over PLUTO's nominal 56 ft and retained the remaining 9.62 m at 3.2 m. Command 394 anchor within 3 cm of origin, neighbors 395 and 418 over 7 m away. No adjacent custom or pending wall in supplied evidence. Generated planes shifted about +0.42 m across and -0.81 m along local lot compared with footprint. Returned both planes to footprint, cut only western generated intrusion inside parcel. Narrow neutral seam closure to east generated party face at x about 4.22 from just behind front to y 2.89 only. Both neighbors retained. Bays above first visible paired sills, upper trim and cornice, door and floor heights, rear fenestration, colors, roof hardware, parapets and occupancy estimated. Blank slate awning follows second-floor reference. Photos for visual observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3001985, DOITT 833859, BBL 3002430015, object 1049489",
+      "use": "Placement, wall lines, bearing, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3001985, DOITT 833859, BBL 3002430015, tile 3/-1_-10 command 394. Adjoining DOITT 39223 and 486115 (395 and 418)",
+      "use": "Two roof planes, rear break, survey offsets and generated party wall junctions.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002430015, BIN 3001985, DOITT 833859",
+      "use": "Brooklyn lot 15, block 243. Address, mixed use, district, year and floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses/tango",
+      "use": "Montague Street BID identifies the shop at 145."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses",
+      "use": "BID directory identifies second-floor use at 145, separate 143 and 147 storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/3002430015",
+      "use": "Cross-check Anglo-Italianate row house, district and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/6605ac624bf4dc41802c33aa_iT9x6uQ8ydXRu32Nexkg.jpeg",
+      "use": "Montague Street BID, Tango, year unknown. Large single shop display in black molded frame, paneled foot, red canopy in this view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/Tango.jpg",
+      "use": "Brooklyn Heights Blog, Mary Kim article June 2020. Open entrance left of dark fluted divider and display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/661ed7615d75c4978bb45404_Four-Seasons.jpg",
+      "use": "Montague Street BID, Four Seasons, year unknown. 145 visible on second-floor glazing, broad center with narrow sides and transoms, charcoal fascia, gray awning, brown scored masonry and two upper window sills with consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.justluxe.com/2017/08/25184439/15024649766472.jpg",
+      "use": "JustLuxe, 2017 interior facing street confirms asymmetry of shop door and display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394312–394314 columns 308765–308767. Pale narrow main roof between similar adjoining fronts, darker rear continuation in shadow, small west roof box and east service cluster. Low roof rectangular features interpreted as vent and skylight, uncertain."
+    }
+  ]
+}

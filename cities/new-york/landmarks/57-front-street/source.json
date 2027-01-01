@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/57-front-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "River Front, 57 Front Street, Brooklyn. PLUTO lists one seven-storey building, 1899 with 2003 alteration. The mapped perimeter in city metres is 33.97 by 20.90 with a 4.38 by 1.10 NW notch, turned 2.56 degrees clockwise. Used that outline over PLUTO's longer lot depth. Command 5 anchor (-0.02,0.02) alone is replaced. Compared to the footprint, tile CityGML is about 0.18 m east and 0.92 m south. Registered roof divisions and five approximate houses back to the footprint, retaining 14.1 east and 23.8 main planes (77 ft footprint height gives 23.47 m), 26.3\u201328.1 m houses. Rear line at 10.515 matches batch 66 Water to centimetre rounding. Only the projected intrusion of generated command 7 is cut inside this site, no custom cut. East command 0 starts about 0.17 m beyond footprint, left intact. West open. No other planned contacts listed. Estimated floor spacing, finishes, railings, canopy, shop divisions, low wing openings, hidden elevations, roof fittings, deck and rail heights. Individual shop numbers unconfirmed. Photos used only by eye.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3329418, DOITT 254443, BBL 3000367503",
+      "use": "Placement, notched perimeter, mask limits and 77 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3329418, DOITT 254443, BBL 3000367503",
+      "use": "Survey tile 3/0_-8 command 5 roof heights and layout, adjoining commands 0, 1, 6 and 7 checked for clearance and rear intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3329418, DOITT 254443, BBL 3000367503",
+      "use": "Brooklyn address, seven floors, building count and dates",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/dumbo/river-front-57-front-street/43172",
+      "terms": "reference-only",
+      "use": "CityRealty, River Front. Current condominium name and address, 2026 activity and seven floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/02/02da87eedfd93495bf7406a6fe7fc99b6f41e7a5/river-front-57-front-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, street exterior, capture year unknown. Southwest view shows pale five-bay facade with alternating widths, iron Juliet guards, toothed corner blocks, narrow stepped cornice and exposed red brick west wall with light lintels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/396049615e29ad7460e5f60135562b81-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy, unit 205 listing, capture year unknown. 57 visible above dark square-grid double doors under a broad thin canopy. Rough block base, twin planted containers and glass shop to right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation, 2024. North up level 20 rows 394281\u2013394284 columns 308771\u2013308774. Main roof west of rounded corner neighbor, shadowed low strip east, two west projections and central service cluster with open terrace patches, rear contact and west court."
+    }
+  ]
+}

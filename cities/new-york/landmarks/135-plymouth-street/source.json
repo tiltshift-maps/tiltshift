@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/135-plymouth-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One connected full-block former E. W. Bliss factory, now lofts, retail and the library. NYC footprint simplified only at collinear points, 62.74 by 60.70 m rotated -2.514 degrees. CityGML tile edges shifted about 0.16 m west and 0.91 m north in building axes and snapped to the footprint, internal seams rounded together. No party walls. 4 m square mask catches only anchor 33 at roughly (0.03,-0.03), next anchor over 50 m away. Roof decks 26.9, 23.4 and 16.6 m around 6.2 to 19.5 m infill with 32.6 m southwest service tower. Raised center parapet near the 92 ft footprint height. PLUTO seven stories and 1900 correspond to the principal wing. Facade spacing within historic bay counts, infill, sash, colors, fire escapes, court windows, parapets, vents and equipment estimated. Interior roof volumes simplified to survey steps. Painted lettering omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3329396, DOITT 384592, BBL 3000180001",
+      "use": "Outer footprint, orientation, center and 92 ft height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3329396, DOITT 384592, BBL 3000180001, tile 3/0_-8/33",
+      "use": "Registered CityGML roof divisions and levels, tile anchor check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3329396, DOITT 384592, BBL 3000180001",
+      "use": "Brooklyn lot address, single building, seven floors and year check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.margulieshoelzli.com/wp-content/uploads/2019/11/135-plymouth-3578-letterbox-1601x900.jpg",
+      "use": "Margulies Hoelzli Architecture, 2019 upload, capture undated. Southwest street photo shows twin glazed round portals, paired shutters, arched fifth row, tall stair bay and tan continuous lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2018/09/135-Plymouth-St.-SB-PS-2.jpg",
+      "use": "Brownstoner, 2014 article, 2018 image upload, capture undated. Wider street view confirms height break on Adams, red ground floor and raised corner parapet blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2025/04/image-17.png",
+      "use": "DUMBO Improvement District, 2025 upload, capture undated. Northwest street photo shows red library base wrapping corner with tall dark divided windows, brick piers and pale lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/buildings/",
+      "use": "DUMBO Improvement District, entry 17 identifies the former Bliss block and current mixed use at 135 Plymouth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bklynlibrary.org/locations/adams-street",
+      "use": "Brooklyn Public Library confirms ground floor branch at 9 Adams Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/135-plymouth-street/108595",
+      "use": "CityRealty April 2026 rental building profile confirms ongoing residential identity at 135 Plymouth Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf",
+      "use": "NYC LPC DUMBO designation report, 2007. Historic sections 1–15 Adams, 127–135 and 137–143 Plymouth, 20–38 Pearl and John returns on block 18 lot 1. Story and bay counts, bricked windows and corbel treatment. Text facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394275–394279 columns 308780–308784. Pale perimeter roofs, deep central relief with long narrow west shed and offset central roof, service clusters on inward edges, streets on four sides."
+    }
+  ]
+}

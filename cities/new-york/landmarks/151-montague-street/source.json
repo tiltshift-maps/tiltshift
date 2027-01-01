@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/151-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Brooklyn Heights Historic District, one K2 building with two shops and studios above. PLUTO lists 151, 37.5 ft frontage, two floors and nominal 80 ft depth. The projected footprint instead gives 11.46 × 28.87 m (331 m²), centered at -73.99323462, 40.69474636, frontage 19.615 degrees south of east. Collinear edges simplified to centimetres. Footprint roof 31.52 ft (9.61 m), CityGML high and low surfaces 10 and 4.7 m. Adopt 9.61 m deck, 10 m cornice and 4.7 m rear extension. Tile 393 front and back show about +0.43 m across and -0.82 m along the lot in local coordinates. Registered the 21.13 m high section to the surveyed frontage, leaving 7.73 m behind. Replace only anchor (-0.03,0.02). Two in-lot cuts clear generated 417 west edge intrusion (x to -5.28) and 413 rear intrusion (y from 13.60). East x=5.73 meets planned 155 from y=-12.87 to 14.33 at both details. Generated 392 currently starts at x=6.12 or beyond. No adjacent custom mesh. Facade relief, glazing divisions, awning colors, lighting, roof fixtures, seams and rear windows estimated. Tenant fit-outs may have changed. Photos for observation only. Internal tile 3/-1_-10 point (1.43,-15.99) has a generated 11.8 m tree whose crown intersects the facade and cornice. A 0.5 m clear square filters only that map anchor. Curb tree and light remain. Portrait frame 395 chosen for the narrow street. Near 3075 triangles / 3801 compressed bytes, far 1569 / 2711. Both levels share the same occupied shop and studio glazing.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3001984, DOITT 129446, BBL 3002430011. West BIN 3338992 DOITT 158294 BBL 3002430013, rear BIN 3326032 DOITT 399162 BBL 3002430039, east BIN 3001983 DOITT 363612 BBL 3002430010",
+      "use": "Photogrammetric plan, location, roof height and shared edges verified against all three adjoining polygons.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3001984, DOITT 129446, BBL 3002430011. West BIN 3338992 DOITT 158294 BBL 3002430013, rear BIN 3326032 DOITT 399162 BBL 3002430039, east BIN 3001983 DOITT 363612 BBL 3002430010. Tile 3/-1_-10 commands 393, 417, 413, 392 respectively.",
+      "use": "Roof steps and elevations, survey offsets, anchors and extent of west and rear intrusions.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3001984, DOITT 129446, BBL 3002430011",
+      "use": "Lot address and district, building count, commercial class, floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thejacksongrp.com/images/property/aerial/1044.jpg",
+      "use": "The Jackson Group, 151 Montague Street property 1044, undated earlier salon tenancy. Street photograph showing six awnings, diamond relief panels, pale bracketed cornice, two store doors flanking the portico and dark right canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/ChampionsMartialArts.jpg",
+      "use": "Mary Kim, Brooklyn Heights Blog, June 15 2022. Close street view confirms arched double door on raised step, tapering columns, triangular pediment, divided upstairs lights and green fabric awnings after studio opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses",
+      "use": "Montague Street BID directory accessed 2026. Cohen’s Fashion Optical and the two upstairs martial arts studios use 151."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/153-montague-street/",
+      "use": "PincusCo 2026 property record links 153 to same BBL and 151 sale and financing. Number range denotes aliases, not separate structures."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308765–308768 rows 394312–394314. Broad pale flat roof with faint angular service runs, small fixtures toward back and darker recessed rear portion between narrower buildings west of church. Rear details obscured by shadow."
+    }
+  ]
+}

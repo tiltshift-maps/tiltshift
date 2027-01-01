@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/30-main-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Sweeney Building, former W. H. Sweeney Manufacturing factory, 30 Main Street, Brooklyn. NYC footprint projected at its center, collinear points collapsed to 39.60 x 34.94 m rotated -2.56 degrees, consistent with PLUTO. Eleven floors over raised basement per LPC and PLUTO, plus roof cabanas. Tile 0_-8 anchor 6 at local (-0.03,0.03) alone replaced. Registered CityGML by shifting about -0.14,+0.92 m in building axes to the footprint. Keep planned 66 Water party line x=-19.80 from y=-10.87 to 17.47 at both levels. Command 7 wall at -19.66 to -19.64 from y=-11.8 to 16.54, cut only inside our west strip. No adjoining custom mesh. Howard Alley remains open. Deck 46.2 m, simplified L roof 49.4 m (162 ft check), east bulkhead 50.8 m, west plant 49.2 m and central survey envelope 53.1 m interpreted as stepped plant with paired fans. Tank cap estimated at 55.95 m at both levels. Floor spacing, concrete tones, entrance and service detailing, west openings, equipment breakdown, terrace screens and furniture are estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3335867, DOITT 966280, BBL 3000367501 (base BBL 3000360116). Shared edge with BIN 3335868, DOITT 510381",
+      "use": "Position, four facade lines, west wall limit and 162 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 966280, BIN 3335867, BBL 3000367501. Adjacent DOITT 510381, BIN 3335868. Tile 0_-8 commands 6 and 7",
+      "use": "Deck and rooftop tiers, replacement anchor and generated west wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000367501, BIN 3335867, DOITT 966280",
+      "use": "Brooklyn block 36 lot 7501, address, building count, 1908, 11 floors and nominal 115 by 130 ft.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf",
+      "use": "NYC LPC DUMBO Historic District report (2007), pp. 84–85 and Figure 25 photograph by Christopher D. Brazee, capture date unspecified. 24–36 Main, 74–86 Water and Howard Alley, 1908, bay counts, center canopy and raised basement. Street view shows rustication, segmental second-floor heads and projecting cornice blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ettingerengineering.com/brochures/download/Sections/Brochure_RESIDENTIAL2.pdf#page=14",
+      "use": "Ettinger Engineering Associates, Sweeney I, street photo, capture year unknown. Cool gray concrete, tripartite dark frames with high transoms, triple round arches between broader end windows and a rectangular attic row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/26/26694523650eb1057403600551421ba303a086d6/sweeney-building-30-main-street-00.jpg",
+      "use": "CityRealty street photo, year unspecified. Corner wrap of horizontal courses, narrower corner lights and dark trim beneath the cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/sweeney-building-30-main-street/42099",
+      "use": "CityRealty 2026 transaction and listing evidence for current condominium identity. Follow LPC and PLUTO for eleven facade stories despite listing count of twelve."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308772–308774 rows 394280–394283. Pale L over north and west terraces, open south deck, tank north of two fans, light eastern mechanical roof. Lower west roof meets party wall, alley to south."
+    }
+  ]
+}

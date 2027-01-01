@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/218-plymouth-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1882 five-story mill, later Foster Pump Works, now mixed-use condominium. Display uses the photographed 220 Plymouth entrance within 218–224 Plymouth / 36–40 Bridge (PLUTO 218, former lot 27). NYC outline in city metres, collinear points consolidated, 25.21 by 15.33 m turned -2.69 degrees. PLUTO 83 by 50 ft is a lot check. Used footprint 65 ft (~19.8 m) for the deck and CityGML 20.2 m for coping and 22.5 m for the 5.06 by 2.69 m bulkhead roof. Recentered detailed survey roof and bulkhead about 0.16 m west and 0.94 m north in building axes to match outline at both scales. The 3 m square replacement contains only command 136 at full detail (anchor -0.006, -0.002 m). Finished 216 Plymouth sections place the common wall at x=-12.605 m across the full 15.33 m west run, superseding generated command 132. Both meshes keep the 0.22 m parapet and 0.26 m coping inside that line at z=19.9567 and 20.1567 m respectively. The south wall at y=-7.665 m meets separate 7.2 m command 135 within tile rounding. No cuts or neighboring masks. Estimated level spacing, window proportions and colors, simplified escapes, flat grade at basement, inferred Bridge shutter, rear openings and two small dark roof features interpreted as skylights. West party wall plain. No lettering or door art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000040, DOITT 93122, BBL 3000317501",
+      "use": "Position, outline, 65 ft roof and party lines. Checked adjacent BIN 3000038 DOITT 183668 and BIN 3000039 DOITT 523848 against tile.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000040, DOITT 93122, BBL 3000317501",
+      "use": "Roof heights and bulkhead from tile 3/1_-8 command 136.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000040, DOITT 93122, BBL 3000317501",
+      "use": "Block 31 lot 7501, lot dimensions, address, construction date and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=37",
+      "use": "NYC LPC DUMBO designation report (2007), printed pp. 32–33. Corner ranges, lot history, former use, six and ten bays, stone base, arches, belt courses, tie rods and alterations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.orosteam.com/rental-bridge-st-plymouth-street-2",
+      "use": "OROS Team rental listing for 220 Plymouth Street #5 corroborates residential address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dumbodefense.com/contact-us",
+      "use": "Dumbo Defense lists 36 Bridge Street as current business address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/strictlybusiness/strictlybusiness31.jpg",
+      "use": "On the Set of New York location photo, capture year unknown. Corner view shows a light painted upper return, iron escapes along Plymouth, red brick and low basement openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/strictlybusiness/strictlybusiness32.jpg",
+      "use": "On the Set of New York location photo, capture year unknown. Raised 220 door beside wide filled loading arch, barred round heads and rough stone plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/strictlybusiness/strictlybusiness33.jpg",
+      "use": "On the Set of New York location photo, capture year unknown. Opposite oblique confirms steps parallel to wall and dark sash with projecting sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/strictlybusiness/strictlybusiness34.jpg",
+      "use": "On the Set of New York location photo, capture year unknown. Westward sequence includes a shutter below the second escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up aerial, level 20 rows 394278–394280 columns 308790–308792. Pale flat corner roof with raised element near center and dark features west and just south of bulkhead. Narrow adjoining roof to west continues farther south, distinct low strip to south."
+    }
+  ]
+}

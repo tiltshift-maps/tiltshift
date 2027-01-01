@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/175-remsen-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "175 Remsen Street (171–175), Borough Hall Skyscraper Historic District. 1962 office building, 12 stories per PLUTO and LPC including retail, despite 13 in generated tile metadata. NYC footprint projected in pack metres at -20.2 degrees, retaining six corners to millimetre rounding after omitting collinear points. Front 32.76 m, depth 27.80 m, northwest notch 6.01 by 6.06 m. Roof 133.2824 ft (40.62 m), compared with 40.7 m CityGML. Tile 3/0_-10 command 4 centered at local (-0.01,0.02), alone in 4 m square replacement. GML corners about +0.43 m along frontage and -0.81 m in depth relative to footprint. Both levels hold the NYC front and east shared edge with planned 26 Court from front to depth 19.16 m. Command 3 starts around x 16.24 vs 15.82 shared line, temporary ~0.42 m gap, no cut. West #23 ends near -16.96 against -16.94, rear #9 beyond y 16.97. No adjacent custom intersection. Shifted west plant back with shell, simplified GML steps at 44.2, 49.2 and screen rim 52.1 m. Both levels retain peak. Roof appliance shapes, vents, round central feature (estimated 46.43 m top, purpose uncertain), parapet, colors, floor spacing, ten paired modules, rear divisions and sparse west openings are interpretations. Treeline photo era retail awning, no branding or temporary scaffolding. Former grocer closed 2024. Right service bay approximated, no historic through drive assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002095, DOITT 7166, BBL 3002500007",
+      "use": "Plan, location, roof height and year. Party line check against DOITT 162584 BIN 3002094, west DOITT 959645 BIN 3378534 and rear DOITT 1297292 BIN 3002107",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3002095, DOITT 7166, BBL 3002500007",
+      "use": "CityGML roof elevations and west plant outlines, registration check with DOITT 162584 BIN 3002094 at 26 Court",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3002095, DOITT 7166, BBL 3002500007",
+      "use": "Lot identity, office class, year, district and storeys",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=51",
+      "use": "NYC LPC Borough Hall Skyscraper designation report, 2011, printed p.45. Alias, district, date, story count, aluminum and white brick, west ventilation, north ribbons and historic right bay association with separate 200 Montague."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/property/175-remsen-street/",
+      "use": "Treeline current office listing and entrance address, reviewed 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/08/Treeline_175_002_availability-612x1000.webp",
+      "use": "Treeline Companies, uploaded 2023, capture year unknown. West oblique shows narrow side openings, white masonry, paired glass lights between alternating strong and slender uprights and shop awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/09/Treeline_175_004_scaled-756x1000.webp",
+      "use": "Treeline Companies, uploaded 2023, capture year unknown. East view shows continuous pale metal cap, warm split spandrels, low silver fascia and taller adjoining dark masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://treelinecompanies.com/wp-content/uploads/2023/08/Treeline_175_005_retouched-768x512.webp",
+      "use": "Treeline Companies, uploaded 2023, capture year unknown. Entrance detail confirms 175, metal leaves left of glazed pair, dark inset in projecting hood and downlights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/archives/100265",
+      "use": "Brooklyn Heights Blog, 2024, storefront closure context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394317–394319 columns 308771–308773. Pale flat roof behind Remsen, northwest notch, stepped west plant with tan round top and paired fans, separate dark round form near middle toward rear and east abutment. Qualitative only."
+    }
+  ]
+}

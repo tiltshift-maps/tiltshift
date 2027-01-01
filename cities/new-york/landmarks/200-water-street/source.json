@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/200-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Former Brillo factory, now 15 condos. NYC footprint 32.20 by 30.50 m at -2.70 degrees retained through the garden deck. PLUTO 105.25 by 69.83 ft indicates 32.08 by 21.29 m after alteration. The 2015 demolition account and 2024 roof confirm the old full-depth CityGML mass (19 m main, heads to 22.7) is obsolete. Keep the Water frontage and use PLUTO depth, leaving 9.21 m open behind. Treat 59.6 ft (18.17 m) as original four-floor datum. Two estimated 3.6 m penthouse levels with estimated 4.25 and 5.35 m setbacks, roof access to 28.58 m. Sills, sash subdivisions, garden, rear bays, equipment, deck seating, vent louvers and finishes approximate. Tile anchor 118 at (+0.01,-0.006) alone within 3 m square. Registered survey front about 0.91 m south and sides about 0.17 m east in building axes. Use shared footprint edges x +/-16.10 at both details for pending 192 and 220 Water, no custom meshes adjacent. Clip only the western survey intrusion (about 0.16 m in a 0.24 m strip inside parcel). Leave eastern survey gap about 0.20 m for planned correction.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000094, DOITT 475800, BBL 3000417502 (base BBL 3000410013). Adjoining BIN 3398050 DOITT 37984 and BIN 3000095 DOITT 314181",
+      "use": "Photogrammetric outline, angle, center, factory roof datum, both party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000417502, BIN 3000094, DOITT 475800",
+      "use": "Building depth and frontage cross-check, Water Street address, alteration and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000094, DOITT 475800, BBL 3000417502. Tile 3/1_-8 commands 118, 142 (37984), 124 (314181)",
+      "use": "Historical roof comparison, replacement anchor and registered adjoining walls for intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/200-water-street/65612",
+      "use": "CityRealty building record checked 2026. 200 Water condominium, aliases 196 and 204 Water and 185 Front. Water entrance only modeled."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2015/04/construction-update-181-front-street-and-200-water-street-dumbo.html",
+      "use": "New York YIMBY 2015 reports rear demolition and two added glass levels above four factory floors, separate from 181 Front."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2015/04/200-Water-Street-1-dumbo-32015.jpeg",
+      "use": "New York YIMBY 2015 street photo during conversion. Scaffolded brick front flush between taller east and lower west masonry buildings, Water address on hoarding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/f389161ed3088f9a2930659bf8d7756c0d868a60.jpg",
+      "use": "Compass 200 Water St Brooklyn gallery, completed street photograph, year unknown, viewed 2026. Four broad white factory sash bays and narrow west bay, split second row, stepped east basement glass, redder base and dark off-center lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/8ee8faad2e60e27c513b723da2f26ed2-se_large_800_400.webp",
+      "use": "StreetEasy 200 Water gallery photo 4, year unknown, viewed 2026. Paved terrace facing Kirkman with box planters, horizontal rails and large glass doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/ba5da27d25033082e5168a4796cd1ee4-se_large_800_400.webp",
+      "use": "StreetEasy 200 Water gallery, undated marketing illustration viewed 2026. Garden entrance canopy, cool masonry and fenced patios, illustrative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/05/200-water-street-3-050415.jpg",
+      "use": "Brownstoner 2015 proposal rendering. Glazed stepped crown and roof stair concept only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos level 20 columns 308787\u2013308790 rows 394281\u2013394283. South side of Water between small white roof and large notched east warehouse. Recessed roof, terraces at ends, circular feature west of central short head, longer transverse head and rear equipment row, open rear yard. Visual only."
+    }
+  ]
+}

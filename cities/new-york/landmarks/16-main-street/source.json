@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/16-main-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Stable Building at Main and Water, now Henrybuilt. NYC projected footprint 26.259 by 15.532 m, 2.7075 degrees south of east, straightened sub-2 mm collinear deviations. Roof field 38.091 ft (11.61 m) interpreted as gable maximum including coping. PLUTO and footprint year 1905, press history says 1906. Eaves about 8.6 m, pitches, ten apparent roof lights, trim relief, glazing divisions, partially obscured Water Street bay count and blank alley elevation estimated. No clear evidence for large plant on this roof. Tile 3/0_-8 command 2 anchor (+0.013,+0.025) alone inside 3 m square. West wall on NYC line with pending 85 Water at both levels, command 3 anchor (-17.05,+0.775) untouched. Tile rounding along shared wall about 1 cm. No CityGML shift on target. Command 4 north leaves about 1.9 m alley except a roughly 5 cm by 91 cm intrusion at NW, limited shell cut inside that corner. No custom neighbors intersect. Original unlettered detail and illustrative occupancy. Both meshes peak at 11.61 m with identical two lit openings (one of five Water Street bays, north display on Main). Local validation near 1697 triangles / 2828 compressed bytes, far 1109 / 2071. Frame 320 keeps the corner visible in portrait. Taller blocks obstruct the wide and rear views.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000020, DOITT 615778, BBL 3000260033 (object 505758). Shared edge with BIN 3000021, DOITT 315763.",
+      "use": "Survey plan, orientation, roof elevation above grade and replacement anchor check against tile 3/0_-8 commands 2 and 3.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000260033, Brooklyn block 26 lot 33 (BIN 3000020, DOITT 615778 via footprint)",
+      "use": "Verify 16 Main Street, commercial class, two floors and construction year field.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 521929, BIN 3000019 (neighbor north of BBL 3000260033, BIN 3000020, DOITT 615778)",
+      "use": "Check north clearance and northwest corner of generated neighbor in 3/0_-8 command 4 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.henrybuilt.com/visit-a-showroom/new-york",
+      "use": "Henrybuilt showroom listing checked 2026 confirms occupancy of the Stable Building and 16 Main Street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/two-trees-management-leases-showroom-to-luxury-design-company-henrybuilt",
+      "use": "New York Real Estate Journal, 2024. Stable Building name, two levels, historical date and showroom lease."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/5e6044c3a05fa527498edbd5/t/64f4cf83fc9b9d2a472734f4/1693765508250/Twenty%2B-%2BPress%2BRelease.pdf",
+      "use": "Minus Space 2023 gallery history confirms former Suite A corner retail address at 16 Main."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/stories/new/2024/10-29-2024/DB/Stable%20Building.jpg",
+      "use": "New York Real Estate Journal, photographed October 2023 (EXIF), published 2024. Main elevation has a louver above four casements, stepped pale gable relief, paired tall grid windows and flat dark canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/stories/new/2024/10-29-2024/DB/Stable%20Building%20Max%20Touhey.jpg",
+      "use": "Max Touhey via New York Real Estate Journal, October 2023 (EXIF), published 2024. Oblique corner view shows blind upper recesses, tall storefronts and rectangular cornice teeth down Water, higher brick neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, 2024 orthophoto level 20 rows 394279–394281 columns 308772–308774. Pale long roof with three staggered rows of dark openings, narrow gap to larger northern roof, direct west abutment with dark narrow roof. Visual observations only."
+    }
+  ]
+}

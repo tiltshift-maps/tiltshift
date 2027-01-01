@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/192-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "192 Water Street (192W), nine-unit warehouse conversion. City records give 1898, CityRealty reports 1887. Footprint in pack metres 17.458 x 27.338 at -2.69 degrees, collinear subdivisions removed and corners rounded within 3 mm. Prefer CityGML terrace levels 18.4/18.3, penthouse 22.5 and bulkhead 25.3 m over single 53 ft roof value. Correct surveyed tile offset approximately 0.16 m east and 0.93 m south back to footprint, including 4.6 m front setback and rear terrace. Both levels meet planned 200 Water at x=8.729 (existing tile begins around 8.90). West lower roofs 7.4/7.5 m reach x=-8.56, trim intrusion within west edge only. No adjacent custom mesh. Central mask catches only 142 at local -0.01,0. Estimated story spacing, arches, entrance depth, finishes, rear windows, terrace furnishings, roof equipment and parapets. Side walls treated as blind. Original geometry, no signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3398050, DOITT 37984, BBL 3000417501 (base 3000410011). East boundary with BIN 3000094, DOITT 475800",
+      "use": "Survey outline, center and front orientation, adjacent footprint line and nominal roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3398050, DOITT 37984, BBL 3000417501. Tile 3/1_-8 commands 142, adjoining 111 (BIN 3255593 DOITT 122059), 112 (BIN 3000092 DOITT 487335), 118 (BIN 3000094 DOITT 475800)",
+      "use": "Roof planes, setbacks, bulkhead and replacement anchor. Check generated party walls and clip west intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000417501, BIN 3398050, DOITT 37984",
+      "use": "Brooklyn lot address, year comparison, unit and floor counts.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alloyllc.com/work/192-water-street",
+      "use": "Alloy Development, 2012 sellout. Confirms address, eight warehouse lofts and one penthouse addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/192-water-street/52444",
+      "use": "CityRealty, 2026 review. Former tea warehouse, historic date comparison and loft identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/ac/ac09fac1bd6097b74695ddc1f66199db76bea6a7/192-water-street.jpg",
+      "use": "CityRealty frontal photograph, capture year unknown, reviewed 2026. Seven bays in three upper brick rows, pale sills, paneled frieze, rooftop railing and dark setback with broad glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/1d88b3654d96260413680475b1c65d04-full.webp",
+      "use": "StreetEasy via Zillow, 1W listing sold 2025, capture year unknown. Oblique street photograph shows 192W entrance return at right of charcoal panel, tall outer transoms, shallow toothed headers and divided sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308786\u2013308789 rows 394281\u2013394283. Between west gap and wider 200 Water roof, pale central roof with long raised housing slightly west of center, equipment bank east, narrow front terrace and split planted and decked rear. Visual observations only."
+    }
+  ]
+}
