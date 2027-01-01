@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/785-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "785 Washington Street, the single residence between 783 (95 Jane) and 787 in the Greenwich Village Historic District. Both municipal records give 1873, PLUTO gives three stories and a 2003 alteration. NYC footprint corners relative to the listed center are SW (-8.25,-3.66), SE (8.07,-3.74), NE (8.10,3.69), NW (-7.91,3.77) m, about 7.44 by 16.16 m. CityGML west endpoints are about 0.11 m east and 0.90 m south of these, east ends about 0.13 m east and 0.92 m south. With no planned or custom neighbors, use the surveyed tile outline shared with 219 south, 221 north and 223 east for both levels, extending the NYC west line to the surveyed joins and simplifying collinear points. This avoids a gap south and cutting open the higher building north. Only the 220 anchor at (0,-0.007) is replaced. The 11.53 m footprint roof plus coping meets the 12 m front survey plane, dropping after about 6.5 m to 8.8 m at rear. Flue tips estimated 12.58 m. Window and door proportions, canopy projection (3.6 m), rear glazing, venting, roof ribs, plant and possible skylight are interpretations. Two of ten upper front sections lit at both scales. Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012132, DOITT 317543, BBL 1006420039",
+      "use": "Photogrammetric outline, origin, Washington alignment and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 317543, BIN 1012132, BBL 1006420039, tile 3/-3_-1 command 220 bounded by 219, 221 and 223",
+      "use": "Survey step, heights, party wall registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006420039, BIN 1012132, DOITT 317543",
+      "use": "Address, residential class, age, alteration and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg",
+      "use": "Village Preservation 2019, upper photo of 783–795 Washington. Between a fire escape tenement and the Jane corner, dark red brick with two five-section steel sash banks, glazed base, south entry and three suspension rods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg#historic",
+      "use": "NYC Landmarks Preservation Commission ca. 1965 via Village Preservation, lower photo on same sheet. Lower two-story industrial frontage with glass blocks, projecting apron and tie rods. Establishes continuity of canopy form, superseded sash and roofline excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/ia_image/787-and-785-washington-street-l-to-r-1940s-tax-photo/",
+      "use": "NYC 1940s tax photograph via Village Preservation. Lot 39 is the shorter storefront right of the tall fire escape building. Historical bays have changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9604/785-Washington-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 listing cross-check for continued single-family identity at 785 Washington St. Municipal construction year preferred."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC Orthos level 20 rows 394145–394147 columns 308723–308725. Second roof north of Jane has street canopy, pale ribbed west portion, darker east terrace with clustered equipment and dark southern panels, adjoining a taller notched block north."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/823-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "823 Washington Street only, the southern house of Joseph M. Dunn's 1880 market row. No other frontage included. NYC footprint projected with the pack scale yields a skew 4.98 m west front, 5.01 m rear and 23.80–24.15 m sides, about 120 square metres. Used these vertices over nominal PLUTO 18.75 by 60 ft building fields and the inconsistent area attribute. Two floors with 8.1 m deck and a 5.43 m deep 4.1 m rear extension per registered CityGML. Cornice reaches 27.76 ft (8.46 m) in both versions. Corrected generated corners about 0.11 m west and 0.90 m north including the step. Replace only command 24 at local (0.008,0.010). Northern command 26 anchored (-2.74,8.01) overlaps from y 1.51–1.70, cut within parcel to surveyed north line. Leave temporary south gap to command 13 (y -3.49 to -3.30) for planned 817 at common y -2.57 to -2.41. No shared edge with 69 Gansevoort. No adjacent custom surface. Rooflights, vent caps, rear equipment and back windows are interpretive, especially in shadow. Estimated iron profiles, sash treatment, colors, 2.66 m projecting canopy, rods and blank hanging blade. Same occupied entrance bay and north upper bay at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012184, DOITT 833990, BBL 1006440033 (object 1050565). South boundary shared with BIN 1012183, DOITT 554597, BBL 1006440030.",
+      "use": "Position, four wall lines, roof height, construction year and party wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440033, BIN 1012184, DOITT 833990",
+      "use": "Address, year, K2 class, building and floor counts.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012184, DOITT 833990, BBL 1006440033. Tile 3/-3_0 commands 24, 26 (BIN 1080261 DOITT 35450 BBL 1006440041), 13 (BIN 1012183 DOITT 554597 BBL 1006440030), 14 (BIN 1012198 DOITT 712520 BBL 1006440064).",
+      "use": "Main and rear roof heights and break, offset check, adjoining surfaces and mask limits.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/823-Washington_hero-without-reflection-768x480.jpg",
+      "use": "Romanoff Equities, undated storefront photograph, former Caudalie fit-out. Three tall transoms, offset leaf in central entrance, dark kick plates and fluted posts with raised collars."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/821-Washington-Street-Retail-1-768x512.jpg",
+      "use": "Romanoff Equities, undated street photograph looking north past Greyson to The Tox at 823. Continuous ribbed canopy with crossbeams and suspended rectangular blade above the next iron storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/823-Washington_1.jpg",
+      "use": "Romanoff Equities 2022 interior looking out confirms entrance framing and glazing of earlier Caudalie shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thetoxtechnique.com/stores/the-tox-nyc-meatpacking/",
+      "use": "The Tox NYC Meatpacking, current tenant confirms 823 Washington St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/properties/retail-spaces/",
+      "use": "Romanoff Equities distinguishes retail fronts 821, 823 and 825 opposite the High Line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=178",
+      "use": "NYC LPC via Village Preservation, PDF pages 151, 154, 178–179. NYC Municipal Archives c.1939 tax photographs show lot 33 against taller southern neighbor, three narrow upper openings with projecting heads and sills, brick market row and cornice. Later district view shows canopy and simplified trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vparchive.gvshp.org/_gvshp/resources/doc/SNR_GM.pdf#page=57",
+      "use": "Gansevoort Market National Register nomination via Village Preservation, Dunn row identity, brick markets with metal cornices and deep marquees."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308723–308725 rows 394139–394141. Narrow east-west roof just north of broad darker corner building, shadow across pale roofing, two rectangular apparent rooflights, rear service cluster and continuous street canopy. Qualitative only."
+    }
+  ]
+}

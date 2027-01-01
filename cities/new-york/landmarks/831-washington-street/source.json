@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/831-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Zadig & Voltaire Meatpacking, a single two-storey shop at 831 Washington Street, between separate 829 and the 833 corner. NYC photogrammetric polygon centroid, five vertices in pack metres, 106.59 square metres, 7.60 m west face and 14.07–14.20 m flanks. PLUTO nominal 25 by 44.92 feet, K2, 1880 recorded. Roof 25.76 ft (7.85 m) above grade. Tile 3/-3_0 command 31 anchor (-0.014,0.025) alone inside replacement. Command 29 meets the south wall within tile rounding along its shared length. Command 35 anchor (2.736,11.838) stays outside. Its shifted CityGML south edge starts about 0.11 m east and 0.89 m south of the NW junction. Clip the intruding strip inside 831 up to the planned 833 NYC line, preserving the taller north bulkhead beyond it. No footprint translation or custom neighbors. Estimated 4.23 m canopy deck with 3.08 m projection, blank 1.48 m blade suspended from the center joist by two 0.17 m rods in both versions, braces, openings, trim, colours, .19 m parapet, seams and two small rear vents reaching 8.495 m. Rear treatment conjectural. One lit display and one occupied upper bay of three each persist at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012186, DOITT 243333, BBL 1006440037. Adjacent BIN 1012187 DOITT 156033 BBL 1006440038 and BIN 1012185 DOITT 462881 BBL 1006440036",
+      "use": "Local coordinates, footprint and roof height. Check both party lines and tile anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440037, BIN 1012186, DOITT 243333",
+      "use": "Lot address, two floors, retail class, recorded age and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 156033, BIN 1012187, BBL 1006440038 (833 Washington Street)",
+      "use": "Compare the generated north neighbor roof edge in tile 3/-3_0 command 35 to the shared line and limit clipping to the intrusion inside 831.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storelocator.zadig-et-voltaire.com/us/united-states/new-york/zadigvoltaire-meatpacking-100",
+      "use": "Zadig & Voltaire Meatpacking boutique directory checked December 2026 for current shop address and operation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/category/properties/retail/",
+      "use": "Romanoff Equities listings checked December 2026 distinguish 831 from 829 and corner 833 on the Washington Street row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/831-Washington_7.jpg",
+      "use": "Romanoff Equities photograph, 20 April 2022. Three black sash windows with projecting sills, scored salmon finish and hanging ties above a dark steel canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/831-Washington_retail_hero.jpg",
+      "use": "Romanoff Equities photograph, 20 April 2022. Wider storefront view shows paired glazed doors on both sides of the display, transoms, low pulls, exposed canopy joists and hanging bulbs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308723–308725 rows 394139–394140. First light roof south of dark triangular corner roof, continuous pale street canopy, transverse divisions near west edge and minor rear fittings. Large dark raised box belongs north of shared wall. Visual only."
+    }
+  ]
+}

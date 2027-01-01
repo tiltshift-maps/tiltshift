@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2027-01-01",
  "models": [
   {
    "audited": "2026-12-24",
@@ -64702,6 +64702,101 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/52-gansevoort-street",
+   "audited": "2027-01-01",
+   "name": "52–58 Gansevoort Street",
+   "description": "One 1905 K2 building on block 643 lot 49, PLUTO 52 Gansevoort, including the 58 storefront. NYC footprint spans 27.51 x 25.81 m at 0.316 degrees in the city projection. Modeled as 27.49 x 25.81 m at 0.317 degrees north of east, centered at -74.00703871, 40.73918796. Collinear points simplified to four corners. Use the footprint rather than rounded PLUTO 92 x 88 ft. Tile -3_0 command 12 anchor (+0.022,+0.022) and coarser anchors inside 2 m square, no others inside. No planned or custom adjoining surfaces. West generated wall agrees within 3 cm at full detail, east wall about 0.15 m east and 0.9 m south of street corner. Keep both NYC lines, no survey shifts or cuts. Coarse quantization and simplified neighbors retained. The generated west neighbor is lower than the taller building visible in the street photos. Stepped lidar proxy 7.2 m front, 4.2 m back split near y=0. Model those levels with estimated terrace break at y=-3.1 for broader plant zone and recessed glass doors. Footprints 27 ft (8.23 m) used for wing parapets, raised center 8.64 plus coping. Rail tops 8.83 m both levels. Estimated 20.54 x 3.85 m projecting canopy, openings, finishes, weathering colors, roof ducts, small roof lights, terrace furnishings and planting. Hidden rear base treated as plain masonry. Camera frame 420 and bearing 236 degrees for the long north storefront in portrait. No lettering or photo textures.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1080258, DOITT 545165, BBL 1006430049",
+     "use": "Position, footprint, orientation, replacement and 27 ft roof datum.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006430049, BIN 1080258, DOITT 545165",
+     "use": "Lot address, K2 class, two stories and 1905 year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "usgs-lidar",
+     "record": "District -1_0, tile -3_0 command 12, BIN 1080258, DOITT 545165, BBL 1006430049",
+     "use": "Data available from U.S. Geological Survey, National Geospatial Program. Generated stepped roof estimates for front and terrace.",
+     "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+     "terms": "US-Public-Domain",
+     "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York, NYC OTI 2024 orthophoto L20 rows 394141–394144 columns 308725–308727. North frontage with partial shed, open light roof strip then crowded plant and parallel ducts, pale rear terrace and perimeter planting, adjoining roofs either side."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260310/52-54-Gansevoort-Street.pdf#page=3",
+     "terms": "reference-only",
+     "use": "Ana Maria Torres Architect and JPD Preservation Consulting via NYC LPC, March 2026 submission, capture date unknown. Taxi foreground photo of 52–58. Redder end wings with three flat heads each, raised faded center with five segmental heads and double sash under straight lintel, transoms, sconces and shed fascia."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260310/52-54-Gansevoort-Street.pdf#page=2",
+     "terms": "reference-only",
+     "use": "Ana Maria Torres Architect and JPD Preservation Consulting via NYC LPC, March 2026 submission, capture date unknown. Left streetscape looking southeast shows canopy ending before uncovered west shop, separate narrow entry, dark frames, rail above wing and taller building to west."
+    },
+    {
+     "kind": "reference",
+     "url": "https://pastisnyc.com/",
+     "terms": "reference-only",
+     "use": "Pastis NYC restaurant lists 52 Gansevoort Street."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.audemarspiguet.com/us/en/stores/ap-house-nyc",
+     "terms": "reference-only",
+     "use": "AP House New York at 52, with outdoor terrace."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.bottegaveneta.com/en-us/storelocator/newyork-meatpacking",
+     "terms": "reference-only",
+     "use": "Bottega Veneta Meatpacking store at 58 Gansevoort Street."
+    },
+    {
+     "kind": "reference",
+     "url": "https://interiordesign.net/projects/ap-house-bonetti-kozerski-architecture-new-york/",
+     "terms": "reference-only",
+     "use": "Interior Design description of second floor and rear glazed terrace doors."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.audemarspiguet.com/us/en/legal/liste-filiales",
+     "terms": "reference-only",
+     "use": "Audemars Piguet lists APMG (Meatpacking) LLC at the full 52–58 Gansevoort Street range."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/52-gansevoort-street/model.py",
+   "recipeSha256": "d2d586ae759059bead0ea970e9082c45a0615197d50513b6e58cf567eb4f1ea3",
+   "files": {
+    "landmarks/52-gansevoort-street.bkm": "30332beea38877ffc51b42084f9eaa898234eb87d86262d92a778cf4d67f80a3",
+    "landmarks/52-gansevoort-street-small.bkm": "0328dabd4c26a2005b9ba8b8658d8b1205f51657c40b831037906b3d2014dc24"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/52-walker",
    "name": "52 Walker Street",
@@ -66204,6 +66299,89 @@
    "files": {
     "landmarks/560-lexington.bkm": "7fd8adbbac119340eb15d6eadcc5496cacebc830208ad5e3e370482d88781390",
     "landmarks/560-lexington-small.bkm": "4203123c692a548247d29796eccf2a8099ea3b4d4b4bb8857955e5510ad924f8"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/57-gansevoort-street",
+   "audited": "2027-01-01",
+   "name": "RH Guesthouse New York",
+   "description": "RH Guesthouse New York at 55 Gansevoort, also 57–61, PLUTO 57. H2 five stories. RH and PLUTO give 1887 versus footprint 1910. The full city footprint in pack metres gives 334.16 m², 31.86 m straight frontage at 0.38 degrees and 15.32 m west depth. Used the 62.36 ft (19.01 m) roof and CityGML 18.5 m main plane as cornice limits. Command 17 roof displaced roughly +0.11 east, -0.92 north relative to footprint, so both levels follow the footprint throughout. Its old 22.9 m east bulkhead is absent on the 2024 pool deck. Estimated rear plant up to 22.39 m instead. Only anchor (-0.02,-0.02) masked. Commands 16 and 33 meet west and tip boundaries within survey rounding without intrusion, no custom or planned adjoining meshes listed. No cuts. Full-height blind lot walls assumed where unverified. Original estimates for bay spacing, sash, trim, dining enclosure, canopy, plant, pools and furnishings. No imagery incorporated.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+     "use": "Full photogrammetric plan, coordinates, roof height and shared edges",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+     "use": "Lot address, H2 class, floor count and age comparison",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1012196, DOITT 325717, BBL 1006440060",
+     "use": "Registered roof levels, offset check and neighboring survey context in 3/-3_0 command 17",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/07/RH-one-pager_david-002.jpg?quality=80&w=685",
+     "use": "Meridian Investment Sales via Commercial Observer, July 2023 publication, capture date unknown. Daylight oblique shows weathered reddish brick, four upper sash rows, rounded single-window end, black bracketed cornice and long suspended canopy."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.ctfassets.net/wlzmdirin2hy/6yUOkCBfRyNdTyvTrPbEaS/38cf14b06e4e58ef5bc0a412d1d47ba5/RH_Guesthouse_New_York_HOS3_Straight_on_facade_CU_front_doors_0056_MHHOSPITALITY-scaled.jpg",
+     "use": "LUXE Interiors + Design, published 2024, capture year unknown. Straight-on evening photograph shows center opening in framed glass enclosure, hanging lanterns, iron posts, vertically divided sashes and rectangular stone heads."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://uncrate.com/assets_c/2022/09/rh-guesthouse-1-thumb-960xauto-151111.jpg",
+     "use": "Uncrate, September 2022 image directory, capture year unknown. Oblique view shows projecting cornice bands, regular brackets, rooftop clipped trees and glazed canopy rods."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://ir.rh.com/news-events/detail/10/rh-announces-the-opening-of-rh-guesthouse-new-york",
+     "use": "RH 2022 release confirms 55 Gansevoort, triangular loft conversion, roof garden and pool, dining and private residence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/9661/57-61-Gansevoort-St-New-York-NY-10014/",
+     "use": "Hotel address alias 57–61 for 55 Gansevoort."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308725–308728 rows 394140–394142. North up. Long pool on south edge, small blue basin at east tip, light terrace and repeated furniture, grouped mechanical equipment behind on northwest wedge, lower adjoining roofs and dark street canopy."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/57-gansevoort-street/model.py",
+   "recipeSha256": "91799faf0d50292457dfa91accefc199de8066eb49f0fa768f95bbdff647c2b8",
+   "files": {
+    "landmarks/57-gansevoort-street.bkm": "5a5c043b0f09cdc25bd599bb3eda52f0d0c3b9033dc1e8ace8cda8b51f461e4b",
+    "landmarks/57-gansevoort-street-small.bkm": "571916b22af5653159c4f04cc2b2109b530dd01824e39e74d7e30144c40fc137"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -67745,6 +67923,83 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/67-gansevoort-street",
+   "audited": "2027-01-01",
+   "name": "Maison du KREWE – 67 Gansevoort Street",
+   "description": "Maison du KREWE NYC flagship, signed 67 Gansevoort between 69 and the lower restaurant frontage toward 63. PLUTO lists one 1887 O5 building, three floors and nominal 25 by 80 ft dimensions. Projected NYC photogrammetric ring governs: 178.21 m², 7.640 by 23.327 m rotated 0.377 degrees CCW, collinear points simplified. Tile 3/-3_0 command 15 anchor (-0.032,0.010) alone inside 1 m square. Its CityGML street corners sit roughly 0.14 m east and 0.92 m south of the footprint. Restored the entire plan to the footprint at both scales, retaining 18.2 m upper depth and 5.12 m rear return at 4.1 m. Interpreted tile 10.2 m upper plane and 37.26 ft footprint height as a low roof behind higher trim, estimating deck 10.48 and cornice crest 11.36 m. Planned 69 shares the west footprint edge. Its generated two heights extend 0.11–0.15 m inside, east shell agrees within 2 cm, northern angled shell tip intrudes about 0.14 m. Interior-only cut preserves external portions and anchors (-7.78,-0.05), (10.22,-0.36), (2.53,27.32). No adjacent custom mesh identified. Bay sizes, sash and hood depths, suspended open frame, side openings, unseen rear windows, roof curbs, mechanical housings and ducts are interpretive. No graphics or lettering reproduced.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012197, DOITT 211210, BBL 1006440063. Adjoining BIN 1012198 DOITT 712520 BBL 1006440064, BIN 1080263 DOITT 731445 and BIN 1080265 DOITT 452190 BBL 1006440043",
+     "use": "Site, outline, roof height and check against adjoining survey walls.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006440063, BIN 1012197, DOITT 211210",
+     "use": "Address, age, floor count, lot dimensions and class.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 211210, BIN 1012197, BBL 1006440063. Adjacent DOITT 712520 BIN 1012198 BBL 1006440064 and DOITT 452190 BIN 1080265 BBL 1006440043",
+     "use": "Roof break and lower rear height, registration and intrusion checks against decoded 3/-3_0 commands 14–16 and 25.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.krewe.com/pages/maison-du-krewe-nyc",
+     "use": "KREWE, current listing checked 2026. Maison du KREWE NYC flagship at 67 Gansevoort St."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=1",
+     "use": "Manhattan Community Board 2, May 2025 painted sign submission, cover photograph. Black left entry marked 67, cream display framing with center doors, suspended canopy and dark paneled bracket cornice beside 69."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=3",
+     "use": "Manhattan Community Board 2, 2025 submission, upper existing-condition photograph looking east. Weathered pale west wall with rearward opening, brick front, four hoods per upper row and projecting canopy."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/05/25_0514-67-Gansevoort-St.-Painted-Sign-Masterplan.pdf#page=3&view=FitH",
+     "use": "Manhattan Community Board 2, 2025 submission, lower existing-condition photograph looking west. Two high windows in exposed buff east flank, raised stacks, pale lintels and lower adjoining restaurant toward 63."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI, NYC Orthos 2024, level 20 rows 394140–394142 columns 308724–308726. Gray roof east of patched split roof at 69, paired square curbs toward front, central equipment and northeast cluster, shaded low north end, open street canopy. Visual comparison only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/67-gansevoort-street/model.py",
+   "recipeSha256": "0b34d8202a71680ab620516849af2c6addbd59be88a3a805c4100487ac5374c6",
+   "files": {
+    "landmarks/67-gansevoort-street.bkm": "458c542d405463733d311769ad7e28dd68adf71cb542985c1c22264581c74ebc",
+    "landmarks/67-gansevoort-street-small.bkm": "7a85eefba62abf8a475d4a49ea5e5b83af08d46684c4f82df6e12a203e213628"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/675-third-avenue",
    "name": "675 Third Avenue",
@@ -68017,6 +68272,83 @@
    "files": {
     "landmarks/685-third-avenue.bkm": "a17d3d9490756938741a9f50353b01cc1ec5cdfbdd57a760f899eea4a89b1896",
     "landmarks/685-third-avenue-small.bkm": "776d6d5ad90b18339c78cda25394ca3a01c69eef7441bd9f9d9e285152c2f414"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/69-gansevoort-street",
+   "audited": "2027-01-01",
+   "name": "69 Gansevoort Street (Former Florent)",
+   "description": "Former Florent / R&L Restaurant at 69 Gansevoort, existing 2026 condition. No proposed extension or mockup. NYC footprint corners give 7.895 by 23.33 m at 0.377 degrees CCW, preferred over nominal PLUTO 25.24 by 75 ft. Two floors at rear. CityGML planes 3.7 and 6.6 m, break 11.08 m from street. 25.65 ft (7.82 m) footprint height used as approximate equipment height, maximum 7.86 m both levels. Parapets (street top 4.93 m), sash spacing, entrance recess, colors, roof fittings and condenser sizes estimated. One lit display pane of four primary storefront panes and one of four openings on each upper face at both levels. Tile 3/-3_0 command 14 anchor about (-0.01,0) alone in 2 m replacement. Shell corners about 0.13 m east and 0.94 m south of footprint. Register both planes to footprint and meet planned 817 Washington west and 67 Gansevoort east there. Cut only 0.18 m inside west boundary to trim generated 817 and rear corner of 823 Washington, keeping anchors (-16.45,0), (-16.01,14.56). Generated 67 anchor (7.74,0.06) retained, temporary east seam until adjoining model. No existing custom neighbor.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012198, DOITT 712520, BBL 1006440064. Shared boundaries with BIN 1012183, DOITT 554597, BBL 1006440030 and BIN 1012197, DOITT 211210, BBL 1006440063",
+     "use": "Photogrammetric corners, center, orientation, party lines and roof height check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006440064, BIN 1012198, DOITT 712520",
+     "use": "Address, K2 class, two floors, 1949 and 2015 alteration, frontage and depth cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 712520, BIN 1012198, BBL 1006440064. Edge comparisons with DOITT 554597, BIN 1012183, BBL 1006440030, DOITT 211210, BIN 1012197, BBL 1006440063 and DOITT 833990, BIN 1012184, BBL 1006440033",
+     "use": "CityGML roof heights and step, anchor and registration check against adjoining survey shells on tile 3/-3_0 commands 14, 13, 15 and 24.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=4",
+     "use": "David Bucovy Architect via NYC LPC, July 2026 presentation, existing south facade photograph. Number 69, green fascia below exposed brick, silver surround, split display, paired entry and recessed right opening. No lettering reproduced."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=7",
+     "use": "David Bucovy Architect via NYC LPC, July 2026, photo 3 across Gansevoort shows low shop between canopy and tall red neighbor. Photos 1 and 2 show four rear sashes above three condenser units and a door among the setback openings. Photo capture dates unspecified."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260721/69-Gansevoort-Street.pdf#page=36",
+     "use": "David Bucovy Architect via NYC LPC, July 2026 street photographs from front and east. Masonry cap, panel joints, entrance transom. Temporary orange test structure omitted."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation 2024, level 20 columns 308724–308726 rows 394140–394142. North up. Narrow pale upper roof with equipment toward east, darker lower roof to south between larger west block and gray east roof. Visual check only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.villagereader.com/shopping/old-florent-space-to-become-record-store-cafe-and-music-venue/",
+     "use": "Village Reader, December 9 2026. Confirms continued building and planned reuse, R&L Restaurant, Florent and Gansevoort 69 aliases."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/69-gansevoort-street/model.py",
+   "recipeSha256": "fce8ccf6012174947efe8c666fa278e1a0352fd6fd6eb33be3656c0d6bdc74a1",
+   "files": {
+    "landmarks/69-gansevoort-street.bkm": "3461c9029aa1a3b46c55ae276b09857e31320103d1544bf8bda3a186913d2fdd",
+    "landmarks/69-gansevoort-street-small.bkm": "46a7eeef7787a838b7b0ee186a1bdd039b1e24215365db8009ec05d8778038bb"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -69940,6 +70272,83 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/785-washington-street",
+   "audited": "2027-01-01",
+   "name": "785 Washington Street",
+   "description": "785 Washington Street, the single residence between 783 (95 Jane) and 787 in the Greenwich Village Historic District. Both municipal records give 1873, PLUTO gives three stories and a 2003 alteration. NYC footprint corners relative to the listed center are SW (-8.25,-3.66), SE (8.07,-3.74), NE (8.10,3.69), NW (-7.91,3.77) m, about 7.44 by 16.16 m. CityGML west endpoints are about 0.11 m east and 0.90 m south of these, east ends about 0.13 m east and 0.92 m south. With no planned or custom neighbors, use the surveyed tile outline shared with 219 south, 221 north and 223 east for both levels, extending the NYC west line to the surveyed joins and simplifying collinear points. This avoids a gap south and cutting open the higher building north. Only the 220 anchor at (0,-0.007) is replaced. The 11.53 m footprint roof plus coping meets the 12 m front survey plane, dropping after about 6.5 m to 8.8 m at rear. Flue tips estimated 12.58 m. Window and door proportions, canopy projection (3.6 m), rear glazing, venting, roof ribs, plant and possible skylight are interpretations. Two of ten upper front sections lit at both scales. Photos used only for visual facts.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012132, DOITT 317543, BBL 1006420039",
+     "use": "Photogrammetric outline, origin, Washington alignment and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 317543, BIN 1012132, BBL 1006420039, tile 3/-3_-1 command 220 bounded by 219, 221 and 223",
+     "use": "Survey step, heights, party wall registration and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006420039, BIN 1012132, DOITT 317543",
+     "use": "Address, residential class, age, alteration and floor count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg",
+     "use": "Village Preservation 2019, upper photo of 783–795 Washington. Between a fire escape tenement and the Jane corner, dark red brick with two five-section steel sash banks, glazed base, south entry and three suspension rods."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg#historic",
+     "use": "NYC Landmarks Preservation Commission ca. 1965 via Village Preservation, lower photo on same sheet. Lower two-story industrial frontage with glass blocks, projecting apron and tie rods. Establishes continuity of canopy form, superseded sash and roofline excluded."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://villagepreservation.org/ia_image/787-and-785-washington-street-l-to-r-1940s-tax-photo/",
+     "use": "NYC 1940s tax photograph via Village Preservation. Lot 39 is the shorter storefront right of the tall fire escape building. Historical bays have changed."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/9604/785-Washington-St-New-York-NY-10014/",
+     "use": "PropertyShark 2026–27 listing cross-check for continued single-family identity at 785 Washington St. Municipal construction year preferred."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 NYC Orthos level 20 rows 394145–394147 columns 308723–308725. Second roof north of Jane has street canopy, pale ribbed west portion, darker east terrace with clustered equipment and dark southern panels, adjoining a taller notched block north."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/785-washington-street/model.py",
+   "recipeSha256": "b719f9d2784742af2584e2c36e0316d660eee8a19b66c23e40159d4390347ca4",
+   "files": {
+    "landmarks/785-washington-street.bkm": "931d1e9f627f34f5b849bbd2bda4a884a96b765de45415ca377baa4dec900199",
+    "landmarks/785-washington-street-small.bkm": "83db6b52e606d1b1c2c9902fd718ef66ff64da9441c6dc04e7dabc708637eeae"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/787-seventh",
    "name": "787 Seventh Avenue",
@@ -69998,6 +70407,89 @@
    "files": {
     "landmarks/787-seventh.bkm": "b981297390b6e5af8785f0fe4117e377ad813015e420201fe4c0ec747e5632c2",
     "landmarks/787-seventh-small.bkm": "4f4a890a2272fbea52daa4ea23c3bdca4f3a6c79aecec7d290a5f1b330efe525"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/799-washington-street",
+   "audited": "2027-01-01",
+   "name": "Goldcrest Post — 799 Washington Street",
+   "description": "Goldcrest Post, 799–801 Washington Street (85–87 Horatio), one 1910 six-story warehouse converted to offices. PLUTO frontage/depth 42.5/90.75 ft. Projected footprint with collinear subdivisions omitted measures 12.88 m on Washington and 28.38 m on Horatio, tapering to 27.78 m north. 72.46 ft roof gives 22.09 m, modeled deck 22.10 with parapet to 22.4 and CityGML enclosures to 24.6 and 26 m at both scales. Shifted generated roof outlines about 0.12 m west and 0.91 m north to register with the actual wall corners. East enclosure simplified inside wall. One metre square mask at local (0,0) captures only 222 (0,0.02). No adjacent custom or planned walls. East 225 begins about 0.1–0.15 m outside the survey wall, retained that seam. North 7 starts at y 6.454, clipped only its centimetric intrusion up to the footprint line. Party elevations treated as plain brick where uncertain. Floor divisions, sash, crown, dock, ramp, canopy and access details estimated. Garden, paving, mechanical group, finishes and rooftop openings illustrative. Original geometry, no photo-derived dimensions.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012156, DOITT 122634, BBL 1006430036, object 993378",
+     "use": "Photogrammetric ring, position, year and roof datum check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006430036 (BIN 1012156, DOITT 122634)",
+     "use": "Address, office class, age, floor count and frontage/depth check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 122634, BIN 1012156, BBL 1006430036, new-york/3/-3_-1/222",
+     "use": "Roof tiers and outlines, registration and mask check against tile neighbors -3_-1/225 and -3_0/7.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2019/10/799washington.jpg",
+     "use": "PropertyShark via Commercial Observer, published 2019, capture date unknown. Horatio has single end lights flanking four triplets, rounded and segmental heads on five, ten attic openings, bracket cornice, railed platform and green enclosure."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/uploads/2019/01/P1390801-507x380.jpg",
+     "use": "Forgotten New York, Horatio Street, published 2019, capture date unknown. Washington has two broad window groups, a pale projecting entrance canopy on the corner side, steps and a lower infill panel to left. Shorter brick row abuts north."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.goldcrestpostny.com/contact",
+     "use": "Goldcrest Post current West Village location at 799 Washington Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=123",
+     "use": "NYC LPC Gansevoort Market designation report pp. 115–116. Block 643 lot 36, Washington and Horatio aliases, warehouse conversion, Flemish bond, metal cornice and dock alterations."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://villagepreservation.org/2018/07/30/walking-the-meatpacking-district-with-gvshps-historic-image-archive/",
+     "use": "Village Preservation, 2018, stop 7. Granite bands, projecting brick courses and patterned attic heads."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos L20 columns 308723–308725 rows 394143–394145. North-up corner northeast of intersection. Western green terrace, central transverse raised roof with southern return, clustered fans to east and elongated enclosure near adjoining roof. Separate lower roofs to north and east."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/799-washington-street/model.py",
+   "recipeSha256": "863ce9c5b1a76d00cf1060bd2b7f9687ee521dae73ffdd8d86c83f960465d8d4",
+   "files": {
+    "landmarks/799-washington-street.bkm": "2843b1501008addc28e0bcea2a0fafd0c12f978a33db52aa0d54bbc064a2ee31",
+    "landmarks/799-washington-street-small.bkm": "25d64f0966507215889083ae8070a64d778689ebb0fa20e641e95d40676d185b"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -70894,6 +71386,196 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/817-washington-street",
+   "audited": "2027-01-01",
+   "name": "817–821 Washington Street",
+   "description": "817–821 Washington Street (71–73 Gansevoort), one three-story market conversion. 2022 street appearance with 2024 roof context. Later shop changes possible. Footprint polygon in local metres gives 595.88 m², Washington 23.89 m, Gansevoort 25.85 m, north 24.16 m and east 23.83 m. Retain the corner taper and combine collinear east segments. Polygon agrees broadly with PLUTO 80.08 by 85.5 ft, so disregard inconsistent 1038.90625 shape_area. Roof 39.88 ft (12.16 m) taken as cornice, with CityGML 11.2 m deck, 7.5 m L-shaped service tier and 14.5 m bulkhead. Shift generated faces about 0.13 m west and 0.91 m north to fit the footprint, snapping perimeter to shared lines at both levels. Replace only anchor near (0.01,-0.01). Planned 823 Washington (command 24, anchor 0.45,14.55) abuts north, clip its generated intrusion at y 11.05–12.13 within lot only. Planned 69 Gansevoort (14, anchor 16.45,-0.01) meets east for 23.33 m, temporary generated gap about 0.13 m. No adjoining custom meshes. Estimated sash spacing, especially south, doors, colors, canopy depth, parapets, rooflight interpretation, ducts and condensers. Rear party walls simplified.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+     "use": "Photogrammetric plan, centroid, party lines with BIN 1012184 and 1012198 and 39.88 ft roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+     "use": "Lot identity, three floors, commercial use, 1887 date and dimensional cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1012183, DOITT 554597, BBL 1006440030",
+     "use": "CityGML roof tiers and bulkhead via tile 3/-3_0 command 13, checked against neighbors 24 and 14.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=149",
+     "use": "NYC LPC designation report pp. 141–142. Block 644 lot 30 aliases, three former flats joined and reduced in 1940, new cornice and canopies."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250325/817-Washington-Street.pdf#page=9",
+     "use": "NYC LPC 2025 presentation text identifies corner scope as 817 Washington / 73 Gansevoort within longer row."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://buildnyc.ai/building/817-washington-street-manhattan-1012183",
+     "use": "BuildNYC 2026 permit listings for existing retail alterations and signage on this BIN. Tenant finish not assumed current."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_10.jpg",
+     "use": "Romanoff Equities via James Campbell Taylor, 2022. Washington view northward, paired tall dark sashes, decorated brick heads, dark box cornice, suspended continuous metal shed and drop to next building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_hero-1024x640.jpg",
+     "use": "Romanoff Equities via James Campbell Taylor, 2022. Corner detail with fluted bronze-toned pier, glass transoms and pale green Gansevoort awning."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_9.jpg",
+     "use": "Romanoff Equities via James Campbell Taylor, 2022. Under canopy, projecting steel ribs, stepped column bases and glass doors with metal pulls."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://jamescampbelltaylor.com/romanoffequities/wp-content/uploads/2022/05/817-Washington_11.jpg",
+     "use": "Romanoff Equities via James Campbell Taylor, 2022. South sidewalk view with separate fabric awning runs and higher masonry window sills."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394141/308724",
+     "use": "City of New York OTI 2024 orthophoto, level 20 rows 394140–394142 columns 308723–308725. Northeast corner, continuous west shed, weathered flat roof, isolated dark rectangle west of south-central bulkhead, equipment rows and curved reddish duct toward southeast. Distinct roofs north and east. Visual only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/817-washington-street/model.py",
+   "recipeSha256": "f3f17f719e317ca33f59b9014de882cde80c1170fae7e3dc998e8d49d61a74c1",
+   "files": {
+    "landmarks/817-washington-street.bkm": "6a26d1b91da7da4825bcc6422d462d0ed8ec08cd9709b6dbc80930e871413fd0",
+    "landmarks/817-washington-street-small.bkm": "0e5efb5b2934d24691fc9b2d4c7c5b362f10c48acaea285b0bfb22375141839c"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/823-washington-street",
+   "audited": "2027-01-01",
+   "name": "823 Washington Street",
+   "description": "823 Washington Street only, the southern house of Joseph M. Dunn's 1880 market row. No other frontage included. NYC footprint projected with the pack scale yields a skew 4.98 m west front, 5.01 m rear and 23.80–24.15 m sides, about 120 square metres. Used these vertices over nominal PLUTO 18.75 by 60 ft building fields and the inconsistent area attribute. Two floors with 8.1 m deck and a 5.43 m deep 4.1 m rear extension per registered CityGML. Cornice reaches 27.76 ft (8.46 m) in both versions. Corrected generated corners about 0.11 m west and 0.90 m north including the step. Replace only command 24 at local (0.008,0.010). Northern command 26 anchored (-2.74,8.01) overlaps from y 1.51–1.70, cut within parcel to surveyed north line. Leave temporary south gap to command 13 (y -3.49 to -3.30) for planned 817 at common y -2.57 to -2.41. No shared edge with 69 Gansevoort. No adjacent custom surface. Rooflights, vent caps, rear equipment and back windows are interpretive, especially in shadow. Estimated iron profiles, sash treatment, colors, 2.66 m projecting canopy, rods and blank hanging blade. Same occupied entrance bay and north upper bay at both scales.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012184, DOITT 833990, BBL 1006440033 (object 1050565). South boundary shared with BIN 1012183, DOITT 554597, BBL 1006440030.",
+     "use": "Position, four wall lines, roof height, construction year and party wall.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006440033, BIN 1012184, DOITT 833990",
+     "use": "Address, year, K2 class, building and floor counts.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1012184, DOITT 833990, BBL 1006440033. Tile 3/-3_0 commands 24, 26 (BIN 1080261 DOITT 35450 BBL 1006440041), 13 (BIN 1012183 DOITT 554597 BBL 1006440030), 14 (BIN 1012198 DOITT 712520 BBL 1006440064).",
+     "use": "Main and rear roof heights and break, offset check, adjoining surfaces and mask limits.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/823-Washington_hero-without-reflection-768x480.jpg",
+     "use": "Romanoff Equities, undated storefront photograph, former Caudalie fit-out. Three tall transoms, offset leaf in central entrance, dark kick plates and fluted posts with raised collars."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/821-Washington-Street-Retail-1-768x512.jpg",
+     "use": "Romanoff Equities, undated street photograph looking north past Greyson to The Tox at 823. Continuous ribbed canopy with crossbeams and suspended rectangular blade above the next iron storefront."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/823-Washington_1.jpg",
+     "use": "Romanoff Equities 2022 interior looking out confirms entrance framing and glazing of earlier Caudalie shop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.thetoxtechnique.com/stores/the-tox-nyc-meatpacking/",
+     "use": "The Tox NYC Meatpacking, current tenant confirms 823 Washington St."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/properties/retail-spaces/",
+     "use": "Romanoff Equities distinguishes retail fronts 821, 823 and 825 opposite the High Line."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=178",
+     "use": "NYC LPC via Village Preservation, PDF pages 151, 154, 178–179. NYC Municipal Archives c.1939 tax photographs show lot 33 against taller southern neighbor, three narrow upper openings with projecting heads and sills, brick market row and cornice. Later district view shows canopy and simplified trim."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://vparchive.gvshp.org/_gvshp/resources/doc/SNR_GM.pdf#page=57",
+     "use": "Gansevoort Market National Register nomination via Village Preservation, Dunn row identity, brick markets with metal cornices and deep marquees."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308723–308725 rows 394139–394141. Narrow east-west roof just north of broad darker corner building, shadow across pale roofing, two rectangular apparent rooflights, rear service cluster and continuous street canopy. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/823-washington-street/model.py",
+   "recipeSha256": "1a5e3b9bcb721f47bee564c62998a60f369ba1de845cb08b6b944a9a7c4459ba",
+   "files": {
+    "landmarks/823-washington-street.bkm": "2be9a0a46ba99b5d8a5519f251001c14d0afb58946256bc21314b9960d9f4ce8",
+    "landmarks/823-washington-street-small.bkm": "0e118b2bb6f3c27fe854ee7fa4565a46679502f44e23d253253ff892d26efa20"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/825-third-avenue",
    "name": "825 Third Avenue",
@@ -71017,6 +71699,178 @@
    "files": {
     "landmarks/83-leonard.bkm": "c66a0869f0c28b7c327fe49e37fd86743375a92b5f0b1f3ed6638781821e146f",
     "landmarks/83-leonard-small.bkm": "512ec45818c6639c5e6f78248b273aecbc1c6729c3ea137b304f9756d1b65f0f"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/831-washington-street",
+   "audited": "2027-01-01",
+   "name": "831 Washington Street",
+   "description": "Zadig & Voltaire Meatpacking, a single two-storey shop at 831 Washington Street, between separate 829 and the 833 corner. NYC photogrammetric polygon centroid, five vertices in pack metres, 106.59 square metres, 7.60 m west face and 14.07–14.20 m flanks. PLUTO nominal 25 by 44.92 feet, K2, 1880 recorded. Roof 25.76 ft (7.85 m) above grade. Tile 3/-3_0 command 31 anchor (-0.014,0.025) alone inside replacement. Command 29 meets the south wall within tile rounding along its shared length. Command 35 anchor (2.736,11.838) stays outside. Its shifted CityGML south edge starts about 0.11 m east and 0.89 m south of the NW junction. Clip the intruding strip inside 831 up to the planned 833 NYC line, preserving the taller north bulkhead beyond it. No footprint translation or custom neighbors. Estimated 4.23 m canopy deck with 3.08 m projection, blank 1.48 m blade suspended from the center joist by two 0.17 m rods in both versions, braces, openings, trim, colours, .19 m parapet, seams and two small rear vents reaching 8.495 m. Rear treatment conjectural. One lit display and one occupied upper bay of three each persist at both scales.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012186, DOITT 243333, BBL 1006440037. Adjacent BIN 1012187 DOITT 156033 BBL 1006440038 and BIN 1012185 DOITT 462881 BBL 1006440036",
+     "use": "Local coordinates, footprint and roof height. Check both party lines and tile anchors.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1006440037, BIN 1012186, DOITT 243333",
+     "use": "Lot address, two floors, retail class, recorded age and nominal frontage and depth.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 156033, BIN 1012187, BBL 1006440038 (833 Washington Street)",
+     "use": "Compare the generated north neighbor roof edge in tile 3/-3_0 command 35 to the shared line and limit clipping to the intrusion inside 831.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://storelocator.zadig-et-voltaire.com/us/united-states/new-york/zadigvoltaire-meatpacking-100",
+     "use": "Zadig & Voltaire Meatpacking boutique directory checked December 2026 for current shop address and operation."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/category/properties/retail/",
+     "use": "Romanoff Equities listings checked December 2026 distinguish 831 from 829 and corner 833 on the Washington Street row."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/831-Washington_7.jpg",
+     "use": "Romanoff Equities photograph, 20 April 2022. Three black sash windows with projecting sills, scored salmon finish and hanging ties above a dark steel canopy."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/831-Washington_retail_hero.jpg",
+     "use": "Romanoff Equities photograph, 20 April 2022. Wider storefront view shows paired glazed doors on both sides of the display, transoms, low pulls, exposed canopy joists and hanging bulbs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308723–308725 rows 394139–394140. First light roof south of dark triangular corner roof, continuous pale street canopy, transverse divisions near west edge and minor rear fittings. Large dark raised box belongs north of shared wall. Visual only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/831-washington-street/model.py",
+   "recipeSha256": "e14e2b41f4163a3532614535d343ca6d9d5163cd3695c23ec9400adb49121609",
+   "files": {
+    "landmarks/831-washington-street.bkm": "848ed813c465e709e4295719727579231ea2b8f9100e4a8efb2caa22d36342ef",
+    "landmarks/831-washington-street-small.bkm": "3d773ced5f224ad11dd93c2801a25d9f1e09c06ae10fb7794c5df771e5988ce1"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/833-washington-street",
+   "audited": "2027-01-01",
+   "name": "833 Washington Street",
+   "description": "833 Washington Street (38–40 Little West 12th), 1880 two-story market building now used for shops and offices. NYC footprint projected in pack metres, 313.75 m² calculated from vertices because the shape_area field disagrees with the polygon and PLUTO frontage, Washington 20.75 m, Little West 12th 24.80 m, east return 10.17 m, south 18.11 m. CityGML deck 7.7 m, footprint height 26.76 ft (8.16 m) interpreted as coping, south roof room about 5.17 by 3.31 m to 11.50 m at both levels. Estimated 0.15 m zinc rim forms the upper wall under a single roof face. Corrected CityGML by roughly 0.12 m west and 0.90 m north from corner differences, using footprint directly for walls and locating roof room along south edge. Tile -3,0 anchor 35 at (-0.03,-0.01) alone inside 2 m square. South shared 14.07 m with planned 831, command 31, current quantization difference at most 0.023 m normal to shared segment. East command 32 abuts within tile precision. No custom neighbor or building cut. Both party walls plain. Original interpretation of painted stucco and sash, shop subdivisions, entries, canopy dimensions and structure (estimated projections 3.68 and 2.09 m), vent and equipment sizes, colors and occupancy. Bay counts toward street ends inferred. Shop branding and transient displays omitted. Photos used only for visual facts.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+     "use": "Photogrammetric outline, roof height and placement. Shared edges checked against DOITT 243333 BIN 1012186 BBL 1006440037 and DOITT 203273 BIN 1012188 BBL 1006440040.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+     "use": "Tile 3/-3_0 command 35 roof planes and stair bulkhead, registered to current footprint.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+     "use": "Lot identity, age, K2 classification and two stories.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_8.jpg",
+     "use": "Romanoff Equities, April 2022. Red-brown corner with glass wrap, broad transomed windows, suspended short canopy on rods and continuous Washington canopy on posts."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_7.jpg",
+     "use": "Romanoff Equities, April 2022. Washington entrance with paired dark doors, narrow display bays, projecting sills, steel joists and hanging bulbs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_retail_hero-1024x640.jpg",
+     "use": "Romanoff Equities, 2022 upload. Two separate canopy edges at the acute corner and repeated piers along Washington."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_2.jpg",
+     "use": "Romanoff Equities, 2022 upload. Interior view confirms brick piers behind divided storefront glass."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://romanoffequities.com/833-washington-street/",
+     "use": "Romanoff Equities current corner property listing and second-floor address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://kabjuun.com/pages/visit-kab-juun",
+     "use": "Gallery confirms active retail address 38 Little West 12th Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=152",
+     "use": "NYC LPC Gansevoort Market Historic District report, block 644 lots 37–38, Washington and 38–40 Little West 12th alias, painted stucco over brick, former market use and canopy history."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308723–308725 rows 394138–394140. Dark tapered flat roof, raised south enclosure beside white adjoining roof, pale HVAC near east corner and small units on east and south. Long light canopy west, shorter dark canopy north."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/833-washington-street/model.py",
+   "recipeSha256": "f2bf651142b75e8a52a0fb16b6b6c083b7f0deec33db176b4bfb7f3bc700c610",
+   "files": {
+    "landmarks/833-washington-street.bkm": "13cba55d5e589552367f675735fa98f9fc70082f331325dabd5a6aad5f5ba1cc",
+    "landmarks/833-washington-street-small.bkm": "7604c34a3798ffcc9c4665ef8da49d89a307c3e02c53557e173cc1d4c64acd9a"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -92944,8 +93798,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/pier-34-holland-tunnel-vent",
    "audited": "2026-12-27",
+   "id": "new-york/pier-34-holland-tunnel-vent",
    "name": "Pier 34",
    "description": "Pier 34 in Hudson River Park: the Holland Tunnel's four-story New York river ventilation building, its timber-edged platform and the two narrow decks to the Manhattan bulkhead. Measured: the deck outline, tower base (14.7 by 32.6 m) and orientation come from the city hydrography survey. The building record gives a 129 ft (39.3 m) roof height, used for the top of the brown stack screens. The National Register gives 107 ft (32.6 m) above the deck, used for the lower central roof, since photos show the corner stacks rising well above it. That reading is an interpretation. The surveyed deck is about 2.4 m above datum but is drawn at 1.5 m to meet the map's flat shore, and the tower heights are counted from it. Estimated by eye from photos and the overhead view: brick heights, ledges, louver and window sizes, ribs, stack plans, flared foot, roof slope and equipment, rails, fences, lamps, benches, pile caps, trailer, cabinets and floodlights. The east face is assumed to match the west, based on a distant 1992 photo. Night lighting is estimated, and the old pile stubs are illustrative in position. The bare flagpole follows the May 2026 photo. The notice panel is blank and no lettering is modeled. The masks remove the generated tower and deck. A road-only mask follows the submerged Holland Tunnel across the Hudson to hide the surface road strokes and I-78 labels. Its margins are estimated from the compiled centerlines and roadbed outlines.",
    "checked": "2026-12-27",
@@ -169886,8 +170740,8 @@
   }
  },
  "live": {
-  "date": "2026-12-27",
-  "cited": 854,
+  "date": "2027-01-01",
+  "cited": 867,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -170703,6 +171557,56 @@
     "bin": "1011845",
     "construction_year": "1896",
     "height_roof": "78.75"
+   },
+   "1012132": {
+    "bin": "1012132",
+    "construction_year": "1873",
+    "height_roof": "37.836898"
+   },
+   "1012156": {
+    "bin": "1012156",
+    "construction_year": "1910",
+    "height_roof": "72.46"
+   },
+   "1012183": {
+    "bin": "1012183",
+    "construction_year": "1887",
+    "height_roof": "39.88"
+   },
+   "1012184": {
+    "bin": "1012184",
+    "construction_year": "1880",
+    "height_roof": "27.76"
+   },
+   "1012185": {
+    "bin": "1012185",
+    "construction_year": "1880",
+    "height_roof": "25.76"
+   },
+   "1012186": {
+    "bin": "1012186",
+    "construction_year": "1880",
+    "height_roof": "25.76"
+   },
+   "1012187": {
+    "bin": "1012187",
+    "construction_year": "1880",
+    "height_roof": "26.76"
+   },
+   "1012196": {
+    "bin": "1012196",
+    "construction_year": "1910",
+    "height_roof": "62.36"
+   },
+   "1012197": {
+    "bin": "1012197",
+    "construction_year": "1887",
+    "height_roof": "37.26"
+   },
+   "1012198": {
+    "bin": "1012198",
+    "construction_year": "1949",
+    "height_roof": "25.65"
    },
    "1012203": {
     "bin": "1012203",
@@ -172082,6 +172986,21 @@
     "bin": "1079223",
     "construction_year": "1968",
     "height_roof": "108.82378426"
+   },
+   "1080258": {
+    "bin": "1080258",
+    "construction_year": "1905",
+    "height_roof": "27"
+   },
+   "1080263": {
+    "bin": "1080263",
+    "construction_year": "1908",
+    "height_roof": "21.62"
+   },
+   "1080265": {
+    "bin": "1080265",
+    "construction_year": "1908",
+    "height_roof": "40.28"
    },
    "1080352": {
     "bin": "1080352",

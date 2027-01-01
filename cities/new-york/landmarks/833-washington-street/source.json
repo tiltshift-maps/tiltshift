@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/833-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "833 Washington Street (38–40 Little West 12th), 1880 two-story market building now used for shops and offices. NYC footprint projected in pack metres, 313.75 m² calculated from vertices because the shape_area field disagrees with the polygon and PLUTO frontage, Washington 20.75 m, Little West 12th 24.80 m, east return 10.17 m, south 18.11 m. CityGML deck 7.7 m, footprint height 26.76 ft (8.16 m) interpreted as coping, south roof room about 5.17 by 3.31 m to 11.50 m at both levels. Estimated 0.15 m zinc rim forms the upper wall under a single roof face. Corrected CityGML by roughly 0.12 m west and 0.90 m north from corner differences, using footprint directly for walls and locating roof room along south edge. Tile -3,0 anchor 35 at (-0.03,-0.01) alone inside 2 m square. South shared 14.07 m with planned 831, command 31, current quantization difference at most 0.023 m normal to shared segment. East command 32 abuts within tile precision. No custom neighbor or building cut. Both party walls plain. Original interpretation of painted stucco and sash, shop subdivisions, entries, canopy dimensions and structure (estimated projections 3.68 and 2.09 m), vent and equipment sizes, colors and occupancy. Bay counts toward street ends inferred. Shop branding and transient displays omitted. Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+      "use": "Photogrammetric outline, roof height and placement. Shared edges checked against DOITT 243333 BIN 1012186 BBL 1006440037 and DOITT 203273 BIN 1012188 BBL 1006440040.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+      "use": "Tile 3/-3_0 command 35 roof planes and stair bulkhead, registered to current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012187, DOITT 156033, BBL 1006440038",
+      "use": "Lot identity, age, K2 classification and two stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_8.jpg",
+      "use": "Romanoff Equities, April 2022. Red-brown corner with glass wrap, broad transomed windows, suspended short canopy on rods and continuous Washington canopy on posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_7.jpg",
+      "use": "Romanoff Equities, April 2022. Washington entrance with paired dark doors, narrow display bays, projecting sills, steel joists and hanging bulbs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_retail_hero-1024x640.jpg",
+      "use": "Romanoff Equities, 2022 upload. Two separate canopy edges at the acute corner and repeated piers along Washington."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/wp-content/uploads/2022/05/833-Washington_2.jpg",
+      "use": "Romanoff Equities, 2022 upload. Interior view confirms brick piers behind divided storefront glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://romanoffequities.com/833-washington-street/",
+      "use": "Romanoff Equities current corner property listing and second-floor address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kabjuun.com/pages/visit-kab-juun",
+      "use": "Gallery confirms active retail address 38 Little West 12th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=152",
+      "use": "NYC LPC Gansevoort Market Historic District report, block 644 lots 37–38, Washington and 38–40 Little West 12th alias, painted stucco over brick, former market use and canopy history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308723–308725 rows 394138–394140. Dark tapered flat roof, raised south enclosure beside white adjoining roof, pale HVAC near east corner and small units on east and south. Long light canopy west, shorter dark canopy north."
+    }
+  ]
+}

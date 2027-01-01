@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/799-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Goldcrest Post, 799–801 Washington Street (85–87 Horatio), one 1910 six-story warehouse converted to offices. PLUTO frontage/depth 42.5/90.75 ft. Projected footprint with collinear subdivisions omitted measures 12.88 m on Washington and 28.38 m on Horatio, tapering to 27.78 m north. 72.46 ft roof gives 22.09 m, modeled deck 22.10 with parapet to 22.4 and CityGML enclosures to 24.6 and 26 m at both scales. Shifted generated roof outlines about 0.12 m west and 0.91 m north to register with the actual wall corners. East enclosure simplified inside wall. One metre square mask at local (0,0) captures only 222 (0,0.02). No adjacent custom or planned walls. East 225 begins about 0.1–0.15 m outside the survey wall, retained that seam. North 7 starts at y 6.454, clipped only its centimetric intrusion up to the footprint line. Party elevations treated as plain brick where uncertain. Floor divisions, sash, crown, dock, ramp, canopy and access details estimated. Garden, paving, mechanical group, finishes and rooftop openings illustrative. Original geometry, no photo-derived dimensions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012156, DOITT 122634, BBL 1006430036, object 993378",
+      "use": "Photogrammetric ring, position, year and roof datum check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006430036 (BIN 1012156, DOITT 122634)",
+      "use": "Address, office class, age, floor count and frontage/depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 122634, BIN 1012156, BBL 1006430036, new-york/3/-3_-1/222",
+      "use": "Roof tiers and outlines, registration and mask check against tile neighbors -3_-1/225 and -3_0/7.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2019/10/799washington.jpg",
+      "use": "PropertyShark via Commercial Observer, published 2019, capture date unknown. Horatio has single end lights flanking four triplets, rounded and segmental heads on five, ten attic openings, bracket cornice, railed platform and green enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2019/01/P1390801-507x380.jpg",
+      "use": "Forgotten New York, Horatio Street, published 2019, capture date unknown. Washington has two broad window groups, a pale projecting entrance canopy on the corner side, steps and a lower infill panel to left. Shorter brick row abuts north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.goldcrestpostny.com/contact",
+      "use": "Goldcrest Post current West Village location at 799 Washington Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=123",
+      "use": "NYC LPC Gansevoort Market designation report pp. 115–116. Block 643 lot 36, Washington and Horatio aliases, warehouse conversion, Flemish bond, metal cornice and dock alterations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2018/07/30/walking-the-meatpacking-district-with-gvshps-historic-image-archive/",
+      "use": "Village Preservation, 2018, stop 7. Granite bands, projecting brick courses and patterned attic heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos L20 columns 308723–308725 rows 394143–394145. North-up corner northeast of intersection. Western green terrace, central transverse raised roof with southern return, clustered fans to east and elongated enclosure near adjoining roof. Separate lower roofs to north and east."
+    }
+  ]
+}
