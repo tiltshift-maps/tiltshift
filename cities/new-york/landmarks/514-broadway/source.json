@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/514-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "SoHo Plaza co-op, 514 Broadway / 66 Crosby Street. Only lot 13, the northern four of the eight historic Broadway bays and twelve at 60–66 Crosby. Excludes today's 512 Broadway. LPC completion 1882 consistent with PLUTO start 1881, preferred over footprint year 1900. NYC plan in local axes rotated -31.92 degrees, collinear points simplified to centimetre precision. Broadway 10.57 m, Crosby 30.89 m, depth about 61.1 m (PLUTO nominal 37.5 by 200 ft). CityGML tile 3/-1_-4 command 156 anchor near local (0.01,-0.02) alone replaced. Shifted survey planes about -0.59,+0.72 m in building axes to match the NYC perimeter. Main deck 30.2 m plus estimated cornice near footprint 100.66 ft (30.68 m), court ledge 6 m, bulkheads 34.5 and 33.8 m. Planned 518 Broadway meets the narrow wing and 524 meets Crosby at footprint lines. Interior cuts remove only temporary survey incursions at those edges. Unshifted generated 512 to south stops roughly 0.73 m short, retained without extending across lot line. Tank forms, supports and heights, plant, parapets, exposed court windows, shop divisions, escape runs, colors and ornament estimated. Photographs for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007235, DOITT 146311, BBL 1004830013",
+      "use": "Photogrammetric plan, placement, shared boundaries and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007235, DOITT 146311, BBL 1004830013",
+      "use": "Roof planes, low court strip and two bulkheads from command 156 in 3/-1_-4. Checked neighboring survey commands 398 and 389 in -2_-4 and 246 in -1_-4 for clipping and clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007235, DOITT 146311, BBL 1004830013",
+      "use": "Lot address, class, six floors, year and nominal frontage and depth",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:512-514_Broadway.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photograph. Left half shows fire escape, small left entry, pale relief spandrels, red piers and arched attic with hanging keys. Address extent checked separately."
+    },
+    {
+      "kind": "reference",
+      "url": "https://d1e1jt2fj4r8r.cloudfront.net/e49897ff-8cc7-4afb-8711-225f05d8b1b9/R0jz2w_T8/15.pdf#page=3",
+      "terms": "reference-only",
+      "use": "The Edit no. 15, March 2021, p.3 lower exterior photo, capture date unknown. Entrance marked 66 between gray posts, tall black sash windows with pale lintels and escapes either side of central bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC 1973 district report, block 483. Lamb & Wheeler paired 512–516 Broadway front, historical 516 linked to 60–66 Crosby, six stories and twelve Crosby bays. Separate lot 11 at 56–58 Crosby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/66-crosby-st-new_york",
+      "terms": "reference-only",
+      "use": "Current co-op identity and Broadway alias."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.theroeblingteam.com/buildings/514-broadway",
+      "terms": "reference-only",
+      "use": "Soho Plaza name and retail use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2023/02/cotton-on-manhattan-soho/",
+      "terms": "reference-only",
+      "use": "Former AllSaints storefront on right belongs to 512 Broadway / 56 Crosby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto L20 columns 308749–308753 rows 394205–394209. Narrow Broadway roof opening into broader dark Crosby roof around angled light court, round tanks near inner Broadway bulkhead and north Crosby edge, clustered light mechanical units."
+    }
+  ]
+}

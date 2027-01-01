@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/462-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "City of New York open data. Five-story 1866 loft, one building on lot 38, separate from 464 despite the cooperative owner name. PLUTO 25 by 94 ft building on 25 by 100.5 ft lot. Photogrammetric ring projected to city metres and simplified at collinear vertices to 7.508 by 28.926 m, rotated -32.723618 degrees about footprint midpoint. Roof 77.21 ft (23.53 m) at cornice, CityGML 23 m main roof and 5.4 m rear extension 2.90 m deep. Command 178 anchor (+0.01,+0.04) alone in 2 m square replacement. GML about +0.60 across and -0.70 along in local axes. Both levels follow footprint instead, including shared west edge with planned 464. Clip only inside west edge to remove command 180 intrusion (wall x -3.16 to -3.13, anchor -7.55). No custom neighbors. East command 177 anchor +7.60, wall +4.35 leaves temporary survey seam of about 0.60 m beyond actual east line. No extension onto that lot. Estimated sash and arch proportions, colors, shop divisions, rear windows, roof light and vent details and front bulkhead (25.35 m maximum both levels). Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007278, DOITT 53327, BBL 1004850038. Adjoining checks BIN 1007279 DOITT 173229 BBL 1004850039 and BIN 1007277 DOITT 781661 BBL 1004850037",
+      "use": "Placement, party lines, outline, height and construction year. Adjacent anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850038, BIN 1007278, DOITT 53327",
+      "use": "Building count, address, floors, age, class and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 53327, BIN 1007278, BBL 1004850038. Adjacent DOITT 173229 BIN 1007279 BBL 1004850039 and DOITT 781661 BIN 1007277 BBL 1004850037",
+      "use": "Registered roof planes in 3/-2_-4 commands 178, 180 and 177 for rear step, height, party-wall alignment and intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/be/be8b644365d5dbe0c460481d160b94be835ab87d/462-broome-street.jpg",
+      "use": "CityRealty, undated exterior. Middle three-bay front has alternating rectangular and round heads, banded piers, pale shop base and dark projecting crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linkedin.com/posts/stacylilien_our-loveshackfancy-soho-flagship-opens-tomorrow-activity-7384978809055240193-qr0P",
+      "use": "Stacy Lilien, October 2025 opening photo. 462 over glazed timber doors, shallow steps, fluted pale columns with capitals, divided display left and small brackets under ledge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.loveshackfancy.com/pages/soho-store-page",
+      "use": "LoveShackFancy SoHo store listing confirms current shop address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1004850038&taxyr=2027",
+      "use": "NYC Finance 2026–27 assessment confirms separate property address despite 462-464 owner name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308743–308745 rows 394205–394207. Pale long roof with two dark gridded lights, squared front-right raised form and scattered small equipment, between cluttered west roof and narrower stepped white east roof. Qualitative only."
+    }
+  ]
+}

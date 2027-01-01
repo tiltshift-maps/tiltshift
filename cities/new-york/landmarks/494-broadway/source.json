@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/494-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "494 Broadway, SoHo. Single four-story loft and store between 496 (Apiary Lofts) and the 490–492 Broadway corner building. The 494 transom and retail opening corroborate PLUTO. No separate facade address established. NYC footprint in city metres is 7.51 by 28.926, front facing NW, depth bearing 123.09 degrees. Use polygon over nominal PLUTO 24 by 100 ft. Roof 46.99 ft = 14.32 m, ground 26 ft excluded. Tile 3/-2_-4 command 384 anchor (-0.007,-0.019) east/north from center is alone inside 3 by 4 m mask. 383 and 385 anchors (-7.44,-11.39) and (4.43,5.86) retained. Both levels meet 490 batch wall at local x 3.745 to y 10.59 (about 1 cm inward) and allow for projecting trim at x 3.687 over first 12 cm. Opposite wall follows planned 496 survey edge, x -3.759 to -3.752. Its current generated 22.6 and 5.8 m surfaces reach x about -3.04, starting 0.61 m behind the frontage. Clip only the encroaching survey strip inside 494. Floor splits, warm stone color, ironwork profiles, stair geometry, rear punched windows and roof fittings estimated. Narrow pale roof mostly shadowed with mechanical cluster toward court. Four illustrative fan boxes, vents and low coping, 15.49 m peak at both levels. No tank or large penthouse assigned. Original geometry, no signage or photo material.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007228, DOITT 479811, BBL 1004830003",
+      "use": "Survey perimeter, orientation, center, replacement and roof datum. Checked common walls with BIN 1007227 DOITT 107875 and BIN 1007229 DOITT 173554.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830003, BIN 1007228, DOITT 479811",
+      "use": "494 Broadway, block 483 lot 3, four stories, O5 and 1866 recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007229, DOITT 173554, BBL 1004830004",
+      "use": "Check only the intrusion of the generated 496 Broadway roof planes in tile 3/-2_-4 command 385 to bound a temporary survey cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/welcome-to-soho-broadway-steve-madden/",
+      "use": "SoHo Broadway Initiative, 2023. Confirms Steve Madden relocation to 494 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2023/04/Steve-Madden-Broadway-e1681318032463.jpg",
+      "use": "SoHo Broadway Initiative, 2023 storefront photo. 494 transom at left, central double doors, display glass at right, pale fluted shafts, leafy capitals and dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5d644c5f9b0edd0001915149/1659225115531-Q5JTHIMF8ZWQI3CVLHT1/490Broadway4.jpg",
+      "use": "Ed Wonsek Artworks, 490 Broadway gallery, uploaded 2022, capture year unknown. 494 transom at left of corner store. Three upper tiers of shallow arched sash with keys, sill brackets, light escape across left pair and deep green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/47ecb76fb0f28bbc8f78d0a128f55f57-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, Apiary Lofts at 496 Broadway, year unknown. Right edge shows shorter 494 with white rising stairs, projecting decks and ladder, segmental heads and dark cornice distinct from black escape next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC Orthos, north up, level 20 rows 394208–394210 columns 308748–308750. Narrow straight roof between dark corner roof with tank and darker terrace roof to northeast. Pale membrane in partial shadow, small units at rear, no clear upper setback. Qualitative only."
+    }
+  ]
+}

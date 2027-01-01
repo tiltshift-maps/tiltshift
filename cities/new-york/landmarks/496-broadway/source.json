@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/496-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Apiary Lofts, 496 Broadway, SoHo. NYC Open Data footprint projected in city metres gives 7.14 x 29.975 m (214 m²), centered at -73.99933706,40.72196878. Local X runs 56.8984 degrees north of east. Collinear vertices consolidated within 2 mm. PLUTO's nominal 22 x 92 ft building figures are shorter than the mapped outline including the low back. Five floors, one shop and four lofts. Use 71.9 ft (21.92 m) main roof, 22.6 m CityGML crown and 5.8 m rear roof with 5.23 m depth. Tile 3/-2_-4 command 385 high plane spans local X -4.29 to 2.89 and front Y 14.4. Correct both planes about +0.71 X and +0.60 Y to the footprint shared with planned 494 and 498. The 2 m square replacement catches only 385 at (0,0.009), excluding 384 (-7.345,0.518) and 386 (10.47,-0.029). 494 meets X -3.57 up to its shorter rear. Clip only generated 498 intrusion at X 2.85 to 3.57 inside this footprint. No adjoining custom surface present. Estimated floor spacing, ironwork, storefront details, colors, rear sash, access bulkhead to 24.41 m, planting and mechanical units. Both levels keep the same silhouette heights. No lettering or image-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007229, DOITT 173554, BBL 1004830004 (5zhs-2jue). Wall checks against BIN 1007228 DOITT 479811 BBL 1004830003 and BIN 1007230 DOITT 826802 BBL 1004830005",
+      "use": "Photogrammetric outline, center, bearing, height and shared party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830004 (64uk-42ks), BIN 1007229, DOITT 173554",
+      "use": "Address, five floors, 1866 date, historic district, residential and retail mix.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173554, BIN 1007229, BBL 1004830004 (tnru-abg2), tile 3/-2_-4 command 385. Shared edge check DOITT 826802 BIN 1007230 BBL 1004830005 command 386",
+      "use": "Roof planes, rear extension and registration correction, neighboring generated wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/apiary-lofts",
+      "use": "StreetEasy building record, checked 2026. Current identity, mixed use and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/47ecb76fb0f28bbc8f78d0a128f55f57-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, capture year unknown. Pale warm stone, four tiers of three segmental arches shortening upwards, projecting dark cornice with paired deep end brackets and dark escape on right two bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://irs1.4sqi.net/img/general/width960/978262_t9dBT_uVDE_U2TrNOFqCrgzSDvQs6DWXj_XnkaQ4p4s.jpg",
+      "use": "Foursquare street photograph, year unknown. Dark framed tripartite shop between wider pale 498 and lower white-escape 494 with visible number, doors flanking display, inclined black flights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thorequities.com/wp-content/uploads/2021/09/494-6_bway_bldg1edit_cmcgrew496-bway_bldg1editblue_gmcgrew_WEB.jpg",
+      "use": "Thor Equities, 2021 upload path, capture unknown. Only the left margin shows 496, dark pier and rail against neighboring white storefront. Center facade is 494 despite portfolio label."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pksb.com/496-broadway",
+      "use": "PKSB Architects, undated. Apiary Lofts conversion name and penthouse roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/555cce_d2278e12b2204633bade0c205f9b05da~mv2.jpg",
+      "use": "PKSB, Claudia Fromm roof image, 2014 EXIF. Deck boards, pale planters, long glazed opening in access structure and dark railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC_Orthos_2024, level 20 rows 394208–394210 columns 308748–308750. Narrow dark roof between wide white roof to NE and lower narrow 494 to SW. Dark front rectangle, elongated side structure, greenery opposite and equipment toward lower back. Allocation of individual units estimated."
+    }
+  ]
+}

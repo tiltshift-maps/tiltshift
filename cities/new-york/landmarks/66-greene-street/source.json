@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "new-york/66-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "66 Greene Street, Manhattan, also styled 66 GREENE by the storefront operator. One five-story S4 building, recorded year 1873. No separate street number found for the loft entrance. NYC photogrammetric footprint in pack metres is 6.515 by 26.58 m at -122.736 degrees, about 173 square metres. Used polygon vertices rounded to millimetres over nominal PLUTO 22.58 by 92 ft and inconsistent shape_area attribute. Roof 75.69 ft (23.07 m). Both levels retain the footprint walls at 68 and 62 Greene. Tile 3/-2_-4 anchor 192 at local origin within centimetres, mask just 3 by 4 m. North command 194 meets wall within tile rounding, south 189 stands about 0.7 m away and its front is recessed about 0.6 m. The gap is temporary in the individual preview. Batch custom edges at 68 and 62 agree with local x = -3.258 and +3.257 m within 4 mm in the rounded projections. No cuts or wall shifts. Estimated storey breaks, cream iron profiles, divided sashes, escape flights, storefront steps, rear windows and colors. Roof membrane, central dark rooflight, rear low service enclosure and vents interpreted schematically, functions uncertain. Estimated high rail 24.82 m in both levels. Roof return has paired side rails on end posts at both scales, with middle posts only up close. No artwork or signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007257, DOITT 765141, BBL 1004850005, object 1053895. Adjoining footprints 62 and 68 Greene Street.",
+      "use": "Survey location, plan, party walls, roof height and replacement anchor check against tile 3/-2_-4 command 192.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850005, BIN 1007257, DOITT 765141",
+      "use": "Check lot address, class, floor count, building count, age and dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88f53b07fe1111f958374c288440eb41-cc_ft_1536.jpg",
+      "use": "Zillow listing 338590953, capture year unknown. Looking up at the numbered entrance, three sash bays, cream cast iron, rounded shoulders, projecting brackets, pale escape over the right two bays and folded lower ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Greene_Street_in_Soho,_Manhattan,_New_York,_US.jpg",
+      "use": "Clyde Charles Brown via Wikimedia Commons, September 2008. Looking up Greene, narrow pale front between dark iron and broad colonnade, escape landings projecting clear of the floor bands, ladder returning over roof. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.byalexander.com/editorial/66-greene-turns-one",
+      "use": "By Alexander anniversary account confirms 66 GREENE venue operating at 66 Greene Street in SoHo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2022/11/Questionnaire-66-Greene-Soho-LLC-66-Greene-St-Redacted.pdf#page=14",
+      "use": "Manhattan CB2 submission 2022, page 14. Confirms separate retail and right residential entries at this address. No dimensions used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394204–394206 columns 308744–308746. Narrow mottled light strip with dark rectangular feature near middle and darker rear between smooth pale roof north and wider brown roof with tank and multiple skylights south. Tank belongs to neighbor."
+    }
+  ]
+}

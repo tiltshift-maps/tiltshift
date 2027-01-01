@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/85-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "85–87 Mercer, one five-story SoHo loft building. PLUTO calls it 85, built 1872, BUILDING reports 1873. Photogrammetric corners simplified along straight walls give 15.25 × 29.414 m, frontage 57.255° CCW from east. Prefer polygon over nominal PLUTO depth. BUILDING 87.3 ft (26.61 m) is between surveyed 24.6 m deck and 28 m stepped enclosure. Retain 8 m rear strip, 2.49 m deep. Tile 193 spans local x −8.34 to 6.92, y −15.34 to 14.11. Register to footprint by about +0.71 x and +0.61 y, including roof, with cm rounding. Anchor (0.03,0) alone in 2 m replacement. Planned 83 shares x −7.625 from front to y about 11.7. Its generated 190 ends at −8.32 to −8.35 leaving a temporary seam until modeled. Lower 424 starts at 7.62–7.65, rear 419 beyond 19.7. No custom overlap or cuts. Estimated storey spacing, colors, iron profiles, shop divisions, stair geometry, rear windows, parapets, planted-looking dark roof panel, skylight and mechanical boxes (peak 28.79 m both levels including fan hubs, folded into far boxes). Photos for observation only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007268, DOITT 450182, BBL 1004850025. Adjacency checks BIN 1007269 DOITT 191063, BIN 1088210 DOITT 1037491, BIN 1079933 DOITT 341538",
+      "use": "City of New York photogrammetric corners, center, orientation, roof height check and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850025, BIN 1007268, DOITT 450182",
+      "use": "City of New York lot address, building count, five floors, district and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 450182, BIN 1007268, BBL 1004850025. Context DOITT 191063 and 341538",
+      "use": "City of New York roof planes, setbacks and registration via tile 3/-2_-4 command 193. Checked adjacent survey surfaces and anchors 190, 419 and footprint-only 424.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/6562",
+      "use": "StreetEasy building listing, accessed 2026. Confirms 85–87 alias and co-op identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/150348.pdf",
+      "use": "NYC Planning C 150348 ZSM confirms five stories and retail at block 485 lot 25."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/16185096277a16cd09219ffb423c05ad72b00415.jpg",
+      "use": "Compass 85 Mercer building photograph, capture year unknown, viewed 2026. Eight tall sash openings across each of four upper floors, cream iron shafts, centered pale parallel stairs, strong bracketed crown, narrow matching-height neighbor left and low shop right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/53b855c8e4b0c577d61ad4f7/1719511167567-CYQJ10D0E051VHDZG9G1/CK-%2Bcopie1699.jpg",
+      "use": "Keith Burns Architect PLLC, Amélie Maison d’art New York, 2024 upload, capture year unknown. Number 87 beside double doors, glazed transoms, fluted column feet, spreading capitals, dark steps, grille below display and little balusters over brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308745–308747 rows 394203–394206. West side of Mercer between narrow loft and lower pale roof with two dark lights. Inset irregular white rim around dark green area toward street, lighter rear section with rectangular light and small equipment, open margins."
+    }
+  ]
+}

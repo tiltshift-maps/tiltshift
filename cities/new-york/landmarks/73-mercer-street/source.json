@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/73-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1876 six-storey condominium, known as 73 and 77 Mercer. NYC outline at -74.00046378, 40.72278179, frontage 15.27 m at 57.362 degrees CCW from east, depth 26.34 m (PLUTO nominal 50 by 88 feet). Both LODs retain skew and shared footprint lines with pending 71 and 79. Tile 3/-2_-4 anchor 184 at local (-0.038,0.006) alone in 2 m square, also checked levels 1 and 2. CityGML face displaced about -0.68 along street and -0.62 in depth, corrected to current footprint with roof structures translated accordingly. Use 89 ft (27.13 m) roof over 30.8 m generated plane, preserve 4.7 and 4 m surveyed rises, maximum 31.83 m. Generated 71 wall at x -8.33 to -8.28 leaves temporary ~0.68 m seam until replacement. 79 within tile rounding (~4 cm), no material intrusion or custom neighbors, no cuts. Court remains open. Floor breaks, casting profiles, shop fittings, colors, court fenestration, parapets, inferred deck, ridge lantern and equipment are estimates. Photos qualitative only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007271, DOITT 45582, BBL 1004857501 (base BBL 1004850030). Adjoining BIN 1007272 DOITT 753676 and BIN 1007270 DOITT 201100",
+      "use": "Constructed outline, common party lines, placement, 89 ft roof and age",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004857501, BIN 1007271, DOITT 45582",
+      "use": "Lot address, six levels, condominium use, 1876 date and frontage cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 45582, BIN 1007271, BBL 1004857501. Neighbor DOITT 753676",
+      "use": "CityGML roof masses and relative rises, registration and adjoining wall check via tile 3/-2_-4 commands 184 and 183",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/73-mercer-street-new_york",
+      "use": "StreetEasy, checked 2026. Active 77 listings under 73, two entrances, 73–77 range and six storeys."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/77-mercer-street/4101",
+      "use": "CityRealty, checked 2026. Condominium aliases and split entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/4/48/48fd9721ee1692c350e7163a5accc40098553226/77-mercer-street-00.jpg",
+      "use": "CityRealty exterior, capture year unknown. Pale continuous six-bay elevation between fire escapes, diminishing upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/52d7fbb4e4b0796add7c4af2/1424877605518-SOVC9MDBPNE758YH360V/fsi-77mer02.jpg",
+      "use": "FSI Architecture, 2015 asset timestamp, capture year unknown. Upper view, rounded corners, horizontal moldings and large brackets flanked by smaller modillions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/52d7fbb4e4b0796add7c4af2/1424877607496-J5R5YAAREP6JCUWKKTXE/fsi-77mer06.jpg",
+      "use": "FSI Architecture, 2015 asset timestamp, capture year unknown. Street view, brown framed transoms and steps to doors in bays one, four and six."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/52d7fbb4e4b0796add7c4af2/1424877606615-YFWPDC1OR36K0ZSUR2S1/fsi-77mer04.jpg",
+      "use": "FSI Architecture, 2015 asset timestamp, capture year unknown. Detail of two triplets, narrow sash bars, relief on the central pier and ringed column bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 rows 394204–394207 columns 308744–308747. Wider white roof between narrow lofts, buff front strip and parallel ribbed skylight-like structure, central raised rectangles, darker rear structure to north and scattered equipment."
+    }
+  ]
+}

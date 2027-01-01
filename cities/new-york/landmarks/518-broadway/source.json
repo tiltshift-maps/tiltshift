@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/518-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "518 Broadway, one 1855 five-story store and loft on lot 14, between separate 514 and 520 Broadway buildings. PLUTO K4, nominal 25 by 100 ft. Used the actual NYC polygon instead, 8.29 m wide by 29.31–29.48 m, with skew street line and effectively collinear points consolidated. Roof 74.56 ft (22.73 m), CityGML 22.8 m. Modeled deck 22.35 m, parapet 22.73 and estimated small vents to 22.88 at both scales. Survey anchor within 1 cm of center, 2 m square replacement. CityGML shifted roughly 0.70 m toward 514 and 0.60 m rearward, corrected to footprint lines on both sides and Broadway. No custom neighbors in supplied projection. Planned 514 meets right wall through the main block (temporary gap to generated wall), planned 520 meets left wall. In-lot cut confined to 0.77 m left strip for 520's temporary 0.68–0.73 m intrusion. Retained CityGML rear break about 4 m from back. Its 3.8 m low roof conflicts with photographed outdoor space off third floor, so estimated a two-story 9.98 m terrace instead. Rear openings, screen, vent locations, floor splits, stair geometry, finishes and simplified moldings estimated. Estimated escape guard reaches 23.66 m at both levels. Five of twenty front bays lit, unchanged across detail levels. Near 7312 triangles and 6299 compressed bytes, far 2416 triangles and 2812 bytes. Frame 320 keeps the Broadway frontage visible in portrait. No lettering or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257488, BIN 1007236, BBL 1004830014, adjoining DOITT 146311 BIN 1007235 BBL 1004830013 and DOITT 91248 BIN 1007237 BBL 1004830015",
+      "use": "Photogrammetric outline, common walls, position and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004830014, BIN 1007236, DOITT 257488",
+      "use": "Lot label, age, class, nominal dimensions and five floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 257488 BIN 1007236 BBL 1004830014 (3/-2_-4/398), DOITT 146311 BIN 1007235 BBL 1004830013 (3/-1_-4/156), DOITT 91248 BIN 1007237 BBL 1004830015 (3/-2_-4/399)",
+      "use": "Roof tiers, registration, anchor and adjoining generated wall intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vardanestate.com/files/vardanes/2024-10/SETUP%20FOR%20518%20BROADWAY.pdf#page=3",
+      "use": "Vardan Hakobian Estate, 2024 brochure, photo date unknown. Street photograph p3 shows 518 beside 514, left lobby, broad dark second story, weathered light stone, outer singles and paired center, shallow central pediment, bare parapet and right-rising iron stairs. Pages 1–2 and 6 identify third-floor outdoor space with privacy fence. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2023/12/edikted-1024x1024.jpg",
+      "use": "Edikted via SoHo Broadway Initiative, December 2023 image published January 2024. Street closeup shows raised recessed central entry, tall glass returns between projecting display windows, dark paneled bases and shallow threshold."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/soho-broadway-retail-roundup-jan-2024/",
+      "use": "SoHo Broadway Initiative, 2024. Identifies storefront photo as Edikted at 518 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://edikted.com/pages/stores",
+      "use": "Edikted store directory checked 2026. SoHo store still listed at 518 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/soho-noho/appendi-feis.pdf#page=489",
+      "use": "NYC Planning, 2021 SoHo-NoHo study appendix text. 483-14, 518 Broadway, Delancy Kane, four bays in stone, altered first two stories and removed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024, level 20 columns 308749–51 rows 394205–08 north up. Narrow shaded roof south of long glazed strip and north of stepped roof and tank. Light patch at back by deep court. Equipment obscured, no clear tank on subject. Visual check only."
+    }
+  ]
+}

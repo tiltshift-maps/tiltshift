@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/77-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "77 Greene Street between Broome and Spring, one five-storey shop and loft building. City records give 1878 (City Record dates the design/building to 1877). PLUTO nominal 25 by 100 ft dimensions differ from the photogrammetric plan. Use the latter, 7.335 by 25.334 m rotated 57.253 degrees CCW, redundant collinear vertices omitted. Roof 76.52 ft (23.32 m), membrane estimated at 22.98, small fittings and escape to about 23.33 in both versions. Floor divisions, ironwork profiles, door recesses, projecting cornice and escape depths estimated. Rear fenestration conjectural. Three of twelve front loft bays and one display lit, three rear lights, consistent across scales. Tile 3/-2_-4 command 255 anchor within 3 cm of centre, isolated by 2 m square. Both planned walls on NYC edges, no custom neighbor present. Generated 75 (252) stops about 0.72 m short with raised middle preserved. Generated 79 (257) intrudes about 0.70 m, both projected fronts about 0.6 m streetward. Cut only the narrow strip inside 77 along 79 through its rear extent, preserve front line and neighbor roof steps. Temporary gap at 75 pending its corrected model.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007291, DOITT 470494, BBL 1004860021 (object 773265). Shared edges with BIN 1007292 DOITT 675077 BBL 1004860022 and BIN 1007290 DOITT 293225 BBL 1004860020",
+      "use": "Survey plan and alignment, height, shared party walls and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860021, BIN 1007291, DOITT 470494",
+      "use": "Block 486 lot 21 address, five floors, age and mixed use. Nominal dimensions for comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "Adjacent to BIN 1007291 DOITT 470494 BBL 1004860021: BIN 1007290 DOITT 293225 BBL 1004860020 and BIN 1007292 DOITT 675077 BBL 1004860022, tile 3/-2_-4 commands 257 and 252",
+      "use": "Check offset roof polygons at adjoining walls and constrain trim of 79 inside 77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/0d/0d5c7c20762d97542c981a5c25d4d13c72f0a8a6/77-greene-street.jpg",
+      "use": "CityRealty, undated exterior photograph of 77 Greene. Four tiers of three rounded openings, black belts, central landing stack and deeply bracketed top between cream and shorter red facades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.datocms-assets.com/39109/1638807979-aminystore01.jpg?w=850",
+      "use": "L’Officiel USA, AMI New York opening, 2021. Number 77 over left double doors, middle shop doors and right display, dark joinery, pale fluted bases, X rails and ringed dark shafts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lofficielusa.com/fashion/ami-opens-first-american-flagship-new-york-city",
+      "use": "L’Officiel USA 2021, storefront photograph context and AMI flagship address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.corner.inc/place/po13WcspMB5j",
+      "use": "Corner July 2026 listing still identifies AMI Paris at 77 Greene Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2021/cityrecord-09-28-21.pdf#page=13",
+      "use": "NYC City Record 2021, Fernbach store and loft building and date discrepancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308743–308745 rows 394201–394204. Narrow pale roof between a rooftop terrace on the southwest and a lower shadowed roof northeast. Open middle and small edge features. Equipment count, function, size and exact placement estimated. Visual checks only."
+    }
+  ]
+}

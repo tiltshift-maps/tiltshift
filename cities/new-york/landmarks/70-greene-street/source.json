@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/70-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "70 Greene Street, single 1860 store and loft building, base BBL 1004850007, condo BBL 1004857503. Four street levels and a recessed fifth reconcile the photos with PLUTO. NYC polygon projects to 7.877 by 27.168 m, about 214 m², rotated -122.724 degrees. Retain its edge breaks over nominal PLUTO 25 by 97 ft. 50.62 ft roof gives 15.43 m. Tile 3/-2_-4 #196 anchor (-0.014,0.003) alone replaced. CityGML extents shifted about +0.72 across toward 68 and +0.58 toward rear relative to footprint. Register tiers back on footprint with front lip 15.9, rear 16.2 and L-shaped upper roof 20.7 m including coping at both scales. Match planned 68 on right to y=12.996 (generated #194 clears by about 1 cm). Left follows 72 custom wall from about x=-3.947 to -3.935 within rounding, preserving its forward projection. Clip only generated #419 intrusion to x=-3.207 with narrow in-parcel cut. No custom clipping. Estimate floor splits, projecting trim, ironwork, transoms and door details, rear windows, terrace railing, roof lantern and plant from survey envelope and visual cues. Store fit-out simplified, no branding. No distinct alternate street number found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007259, DOITT 755114, BBL 1004857503",
+      "use": "Survey outline, orientation, center, height and wall joins",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1007259, DOITT 755114, BBL 1004857503",
+      "use": "One mixed-use condo lot, five floors, address and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007259, DOITT 755114, BBL 1004857503",
+      "use": "Registered roof tiers and recesses from tile -2_-4 command 196",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 341538, BIN 1079933, BBL 1004850008",
+      "use": "Tile -2_-4 command 419, generated wall intrusion at 72 Greene only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 607410, BIN 1007258, BBL 1004850006",
+      "use": "68 Greene shared edge and generated wall clearance in command 194",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=70-greene-street",
+      "use": "Joseph Pell Lombardi Architect, conversion history, masonry and cast iron, penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2026/09/70_Greene_St2.jpg",
+      "use": "Joseph Pell Lombardi Architect, upload path 2026, capture year unknown, earlier tenant. Three rows of three dark sashes with pale peaked hoods, central crossed iron balconies, projecting cornice on end brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://valeriomorabito.com/uploads/transforms/8ef7f448469ec68e83e15895504b434d/1067/20201210_he_NY-Townhouses_0635-rev3a_7119d0a83f49e10c8249e9824302359e.jpg",
+      "use": "Valerio Morabito project photo, 2020 by filename. Narrow red brick facade between taller pale and charcoal neighbors. Dark side entrances flanking wider display with pale posts and heavy horizontal band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blta557157c12bc44e4/69bd2fe088fb370c58abd29e/EN_Stone_Island_opens_New_York_Flagship_Press_Release.pdf",
+      "use": "Stone Island 2025 opening confirms continuing ground floor retail at 70 Greene Street in SoHo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308744–308746 rows 394203–394205. Narrow shadowed strip between larger light roofs, shallow street terrace, blue green rectangular feature near front interpreted as skylight, pale units and stepped back service area toward rear. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/101-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Judd Foundation, the Donald Judd House and Museum. Five-story cast-iron loft at Spring and Mercer. NYC records give 1871, the Foundation dates the design and construction to 1870. Footprint centroid rounded to -73.9993799, 40.72352083. Projected polygon 188.11 m², Spring 7.80 m, Mercer 22.64 + 0.83 m with slight bend, rear 8.17 m, east 23.64 m. Used full ring over nominal PLUTO 25 by 75 ft. Roof height 76.11 ft (23.20 m), treated as cornice. Estimated floor breaks, relief, stair flights, roof finish and plant including 24.47 m high point for the loft at both scales. No target CityGML. Only command 408 at local east/north (-0.014,0.026) inside 2 m square. Kept NYC shared vertices with planned 99 Spring along 19.54 m and with rear parcel. Inward shell cuts at both detail levels for 406 rounding (0-27 mm) and 405 CityGML intrusion (about 0.69-0.73 m, lateral shift about 0.60 m). Vertical closure faces only on cut planes above the parapet to avoid holes under retained higher roofs (25.1 m east and 27.3 / 29.7 m rear in tile, hence both mesh bounds reach 29.7 m). Local grade differences at these seams are approximate. No custom neighbor in supplied projections. Public photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007585, DOITT 844220, BBL 1004980027 (objectid 1052932). Shared edges checked against BIN 1007584, DOITT 225100, BBL 1004980026 and BIN 1007581, DOITT 621950, BBL 1004980020",
+      "use": "NYC OTI photogrammetric ring, orientation, location, roof height and shared boundaries. Tile 3/-2_-4 anchors 408, 406 and 405.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980027, Manhattan block 498 lot 27 (BIN 1007585, DOITT 844220)",
+      "use": "NYC DCP lot address, floor count, age, P7 class and nominal size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1007581, DOITT 621950, BBL 1004980020, tile 3/-2_-4 command 405 adjoining BIN 1007585, DOITT 844220, BBL 1004980027",
+      "use": "Check rear survey intrusion and limit clipping to the 101 Spring side of the shared footprint line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://juddfoundation.org/spaces/101-spring-street/",
+      "use": "Judd Foundation history, Whyte design, residence and studio, 2013 cast iron restoration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://juddfoundation.org/visit/new-york/",
+      "use": "Current guided visits and visitor entry on Mercer under the 101 Spring address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/78001883_photos#page=9",
+      "use": "National Park Service historic district photo captions associate 100-106 Mercer with 101 Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/101-spring-street-new_york",
+      "use": "Alternate listing range 104-108 Mercer used only to check aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://espazium.s3.eu-central-1.amazonaws.com/files/migration/images/5bf3f84aadedf.jpg",
+      "use": "Espazium / JW Pictures, 2013 file date. Frontal Mercer photo shows ten bays, two pairs of gated panels, glazed door near rear, changing arch shoulders and paired upper brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archleague.org/wp-content/uploads/2013/06/Exterior.jpg",
+      "use": "Architectural League of New York, 2013 publication, capture date uncertain. Oblique street photo shows three Spring bays, double doors, small triangular pediments and diagonal escape flights on Mercer by the corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, z20 columns 308748–308750 rows 394202–394204. Narrow corner roof northeast of intersection, tan field near Spring and Mercer, pale rear, dark lengthwise service strip with fan-like circles and blue-green rectangle by 99 Spring. Adjoins white roof on east and transverse roof behind. Equipment identities and sizes estimated."
+    }
+  ]
+}

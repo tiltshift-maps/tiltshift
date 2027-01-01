@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/69-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "69 Mercer Street, five-story 1876 commercial loft. The city ring projects to 7.704 by 28.051 m at 57.276652 degrees, retaining intermediate vertices to millimetre precision. Used this over PLUTO nominal 26 by 85 ft and inconsistent footprint area attribute. Ground relative roof height 90.61 ft (27.62 m) bounds plant at both scales. Command 182 anchor within 4 cm of origin, isolated by 2 m square. Tile roof planes 23.3/27.1/23.3 m shift about +0.72 across and +0.60 m inward in local coordinates to register with surveyed footprint. Retain approximately 4.84 m front and 3.12 m rear setbacks. Pending 71 Mercer shares positive X wall. Its generated command 183 starts near x=3.13 instead of 3.85, including a raised portion. Clip only inside 69 along that edge. Opposite command 174 meets the first 7.69 m at x about -3.86 within tile rounding, then yard space. No cut there. Story spacing, applied ironwork, escape, colors, rear and rooftop openings and plant shapes estimated. Shop fittings may have changed since photography. No tenant graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 651449, BIN 1007273, BBL 1004850033",
+      "use": "Photogrammetric ring, placement, orientation and height. Shared wall checks against DOITT 753676 BIN 1007272 BBL 1004850032 and DOITT 486584 BIN 1007274 BBL 1004850034.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850033, BIN 1007273, DOITT 651449",
+      "use": "Address, five floors, class, age and dimensional cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 651449, BIN 1007273, BBL 1004850033",
+      "use": "Roof planes and replacement anchor in 3/-2_-4/182. Checked adjoining DOITT 753676 BIN 1007272 BBL 1004850032 in command 183 for shell clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohorealestate.com/images/building-properties/69-mercer-street/69-mercer-street-3.jpg",
+      "use": "SoHo Real Estate, 2015 (EXIF), Center transom identifies 69, two sets of glazed double doors and right display above dark apron, round columns on block bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohorealestate.com/images/building-properties/69-mercer-street/69-mercer-street-6.jpg",
+      "use": "SoHo Real Estate, 2015 (EXIF), Deep crowning shelf with paired edge consoles, repeated ribbed brackets and round bosses, ladder to raised right landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohorealestate.com/images/building-properties/69-mercer-street/69-mercer-street-building-property-photo.jpg?101",
+      "use": "SoHo Real Estate, undated. Blue-gray three-bay upper facade and four-pane sash, right two bays carry fire escape between contrasting masonry neighbors. Separate 71 entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cushmanwakefield.com/en/united-states/news/2026/03/arranges-first-usa-lease-for-wewearaustralian-in-soho",
+      "use": "Cushman & Wakefield 2026 lease confirms WeWearAustralian retail at this address between Broome and Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 rows 394205–394207 columns 308744–308746. Dark roof extending northwest from Mercer directly south of the long white roof and behind the end of the perpendicular corner building. Plain dark front area, transverse striped light and pale equipment clusters farther back. Functions inferred."
+    }
+  ]
+}

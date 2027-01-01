@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/78-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "78 Greene Street, SoHo. One six-storey loft and shop between 80 and 72–76. No separate facade number established. NYC photogrammetric outline projected into city metres, 7.628 by 27.129 m (about 207 square metres), front faces NW, local X rotated -122.7242 degrees. Used the polygon over PLUTO's nominal 25 by 100 ft, and 75.97 ft (23.16 m) for the flat roof. PLUTO gives 1901, listing dates disagree. No historical date or proposed work assumed. Tile 3/-2_-4 command 285 has a 23.2 m shell and anchor within 4 cm of center. One 1 m square replacement. No custom neighbors in local evidence. Both detail levels keep shared footprint lines for pending 80 and 72–76. Their generated CityGML shells sit about 0.7 m toward 72 and 0.6 m toward the rear at the front corners. Clip only inside the 80 side of 78 from its displaced front to the rear line. Leave temporary gap by 72 to close with its own model. Four sash bays with wider center pair, red and pale coursing, cast trim, five black landings, split display and flanking entries interpreted by eye. Storey spacing, cornice, escape dimensions, rear fenestration and equipment estimated. White front housing reaches 25.61 m in both versions. Roof fixture types uncertain. No photo measurements or tenant graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007260, DOITT 731206, BBL 1004850011. Adjoining BIN 1079933, DOITT 341538, BBL 1004850008 and BIN 1007261, DOITT 36978, BBL 1004850012",
+      "use": "Site, outline, roof height and shared wall lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850011 (BIN 1007260, DOITT 731206)",
+      "use": "Address, building count, storeys, class and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 36978, BIN 1007261, BBL 1004850012 and DOITT 341538, BIN 1079933, BBL 1004850008",
+      "use": "Adjacent survey shell offset and clipping check only, tile 3/-2_-4 commands 286 and 419.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D1200/QwRY54Li1HMwD7oNfq1HIdZbA0etGtyiY9vCY0Whnx",
+      "use": "Mindtrip, Veronica Beard Soho storefront photo, undated. Number 78 at right double door, elevated two-pane display with cream trim and high transoms, separate left entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://3.bp.blogspot.com/-2mU9oMZYGS8/VqYlyaHxwSI/AAAAAAAAgaA/q3V06n7t5YY/s1600/76%2Bgreene%2Bst.JPG",
+      "use": "Daytonian in Manhattan, published 2016, capture date unknown. At left of 72–76, striped side piers, broad middle sashes, narrower outer windows, black flights rising right, grates and brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/c9e6fa6e586e62003e2321527d0518bf-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, 80 Greene exterior, undated. Right edge shows 78 left door and pale horizontal courses against red brick, light sash and decorated belt above shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/fingers/fingers77.jpg",
+      "use": "On the Set of New York, Fingers location comparison, undated street photograph. Narrow dark escape stack between white 80 and ornate 72–76, projecting top trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/78-greene-street-new_york",
+      "use": "StreetEasy, six stories with upper striped brick, cornice, escape and glazed shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/78-greene-street/",
+      "use": "PincusCo, same address in December 2025 transaction and April 2026 alteration filing. Filing alone does not establish completed changes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394202–394204 columns 308745–308747. Narrow bright roof between the terrace and steel-framed roof, raised pale street-end mass, darker square near middle and sparse rear. Visual reference only."
+    }
+  ]
+}

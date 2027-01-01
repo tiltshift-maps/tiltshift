@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/72-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "King of Greene Street, one continuous surveyed building at 72–76, including the paired central storefront entrances and end doors. NYC BUILDING 1873 constructed record, five floors per PLUTO. Projected ring about 22.65 by 26.16 m (593 m²), -122.73 degrees, used instead of nominal 75 by 100 ft PLUTO dimensions or inconsistent shape_area. Roof field 75.07 ft (22.88 m), modeled to the tile roof face 23.7 m with 27.4 m street corner shaft and 28.3 m long upper volume, same maxima at both levels. Local CityGML limits x -10.65 to 12.05, y -12.49 to 13.69, corrected about -0.71 x and -0.61 y for roof placements. Retain true front y -13.08 and both footprint walls for planned 78 and 70 Greene. Generated 78 aligns within tile rounding, generated 70 starts near x 12.02 leaving a temporary gap about 0.70 m to our x 11.32. No material intrusion or cut. Four metre square replaces anchor (-0.017,-0.016) only. Floor divisions, ironwork, colors, escape geometry, roof finishes, skylights and machinery estimated. Rear fenestration illustrative. No signs or copied imagery. Final validation 15,982 near triangles (16,110 compressed bytes), 2,796 far (3,524 bytes). Street view at 99 degrees shows the steps and full cornice together. Six occupied front bays out of fifty, same room choices in both meshes. North-up comparison preserves the roof axis and adjoining buildings. Vented treatment of the central raised structure is interpretive.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1079933, DOITT 341538, BBL 1004850008 (object 1053136). Shared walls with BIN 1007260 DOITT 731206 and BIN 1007259 DOITT 755114.",
+      "use": "Photogrammetric outline, placement, party lines, age and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850008, BIN 1079933, DOITT 341538",
+      "use": "Lot address, floor count, age and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 341538, BIN 1079933, BBL 1004850008, tile 3/-2_-4 command 419. Adjacent DOITT 755114 command 196.",
+      "use": "Registered roof levels and upper volumes, party wall and replacement check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/property-portfolio/72-76-greene-st/",
+      "use": "L3 Capital, 2025 reacquisition, King of Greene Street name, address range, restored cast iron and change of retail tenancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/1.-72-76-greene-full-facade.jpg",
+      "use": "L3 Capital full street elevation, capture year unknown. Cream ten-bay front, projecting central column pairs and pediment, four levels of matching escapes with longer first landings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/3.-005_NYC_72_76_GREENE_A-crop-scaled.jpg",
+      "use": "L3 Capital storefront photograph, year unknown. Right door marked 72, separate end entries, dark steps, transoms, paired central doors below split pediment and finial, rounded window shoulders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/project-gallery/72-76-greene-st/",
+      "use": "Architect Magazine 2021, David Grider Architect project identifying 72 as 72–76 and ground floor improvements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/soho-gem-greene-street-sold/200",
+      "use": "CityRealty 2005, joined warehouse history and ten bays with paired center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394203–394205 columns 308744–308747. Broad grey roof between narrow lots east of Greene, dark longitudinal center feature, separate square lights either side and mechanical clusters toward rear. Corner bulkhead on 70 side. Visual only."
+    }
+  ]
+}

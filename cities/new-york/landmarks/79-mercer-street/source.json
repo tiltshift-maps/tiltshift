@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/79-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "79 Mercer Street, SoHo. Six-storey store and loft building. The six NYC footprint points in pack metres give a 7.71 m front at 57.276 degrees CCW from east and 26.35 m depth. Used the polygon over nominal PLUTO building depth of 98 ft. Main roof 80.53 ft (24.55 m), consistent with tile 3/-2_-4 command 188 at 24.6 m. Its local anchor (0.01,-0.02) alone falls inside the central 2 m square mask. Both levels meet planned 73 Mercer at x about -3.86 along the full depth. Its current generated command 184 stops at x -4.52 to -4.58, with street edge y -13.8 versus -13.17 here. Left that temporary seam for the pending replacement, without extending or cutting either building. Open lot toward 81. No CityGML offset applied to 79. Estimated floor breaks, trim, escape and individual bay sizes. Side and rear sash distribution and AC units inferred, with the party wall blind. Low roof plant, curb light and parapet positions and heights approximate, maximum 25.79 m. Photographs used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007270, DOITT 201100, BBL 1004850029",
+      "use": "Placement, six footprint vertices, orientation, 80.53 ft roof and replacement anchor. Shared line checked against BIN 1007271, DOITT 45582, BBL 1004857501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850029, BIN 1007270, DOITT 201100",
+      "use": "79 Mercer Street, one O5 building, six floors, 1893, lot and building size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 45582, BIN 1007271, BBL 1004857501",
+      "use": "Neighbor comparison only. Checked generated 73 Mercer roof edge against the intended common wall. No CityGML plan used for 79.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/09_11_07.pdf#page=3",
+      "use": "NYC LPC 2007 item 14 confirms 79 Mercer on block 485 lot 29, Cleverdon & Putzel store and loft of 1892–93."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/07/flo-networks-takes-2400-office-soho/",
+      "use": "Commercial Observer, July 2025. Six floors, office leasing over street retail at 79 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/07/Michael-Yadgard-Jack-Sash-Basora-79-Mercer-Street-credit-Propertyshark.jpg",
+      "use": "PropertyShark street photograph published 2025 by Commercial Observer, capture year unknown. Four tall second-floor lights below three bays per upper floor, buff brick with pale bands, arched heads at crown, dense brackets, right-biased pale iron escape rising to roof, open space to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.cushmanwakefield.com/-/pmedia/287239/0/79-mercer-street-brochure.pdf#page=1",
+      "use": "Cushman & Wakefield, December 2026 brochure, cover street photograph, capture year unknown. Single 79 Mercer retail front, two sets of glazed paired doors with paneled feet, transoms and broad center display, inset pilasters and light fascia under grating."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.taharirealty.com/listings/79-mercer",
+      "use": "Tahari Realty listing for sixth floor, three exposures and roof access support openings on the free side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/5832/81-Mercer-St-New-York-NY-10012/",
+      "use": "PropertyShark 2026–27 classification confirms separate parking lot at 81 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308745–308747 rows 394204–394206. Narrow pale roof running NW from Mercer, beside shadowed gap to NE and wider attached roof to SW. Dark rectangular interruption near middle toward gap, small raised forms toward street and along common edge. Equipment functions uncertain."
+    }
+  ]
+}

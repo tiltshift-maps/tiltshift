@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/67-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "67 Greene Street is the right half of the matching 65–67 pair, separately surveyed and addressed. No work on 65 or 69. PLUTO gives 1873 and five stories, nominal 25 by 105 feet. Projected NYC footprint controls over those rounded fields and the inconsistent area attribute. Straight runs simplified to corner points and roof break, 7.854 by 31.612 m at 57.254 degrees. Tile 3/-2_-4 command 200 anchor local (0.012,0.025) alone inside central 2 m square, adjacent 198 and 247 at x -7.77 and +9.63. CityGML shifted about -0.70 across and -0.61 along in local axes, corrected to both planned common walls x about ±3.93 from y -15.806 to 9.528. 65 already meets within rounding. Cut inside 67 only along 69 from x 3.18 to shared edge where generated 69 extends to x 3.21, ending y 8.95. Main depth 25.334 m, then low 6.278 m tail at CityGML 7.1 m. Prefer footprint roof 22.83 m over generalized upper face 24.5 m given alignment with 65's cornice. Use latter as estimated escape rail peak in both versions. Storefront, iron profiles, sash spacing, colors, stair geometry, rear openings and small rear plant are interpretations. Roof detail in shadow uncertain. No lettering or photographic material reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007295, DOITT 361699, BBL 1004860026. Shared boundaries with BIN 1007296 DOITT 721122 BBL 1004860027 and BIN 1007294 DOITT 275603 BBL 1004860025",
+      "use": "Photogrammetric outline, placement, frontage, shared walls, 74.89 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860026, BIN 1007295, DOITT 361699",
+      "use": "Address, class S4, year, lot dimensions and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 361699, BIN 1007295, BBL 1004860026. Adjacent DOITT 275603 BIN 1007294 BBL 1004860025",
+      "use": "CityGML roof break and relative heights, registration and intrusion check on tile 3/-2_-4 commands 200 and 247.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/12/aflalo-buys-67-67-greene-street/",
+      "use": "Commercial Observer, December 2025. Two properties marketed together as 65–67 Greene, separate store at 67."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/12/Yael-Aflalo-65-67-Greene-Street-credit-Meridian-Capital.jpg",
+      "use": "Meridian Capital via Commercial Observer, published 2025, capture date unknown. Street photograph at right shows paired cream elevations, 65 at left, three upper openings per floor on 67, mirrored pale escapes, bracketed cornice and rusticated right edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.norrona.com/us/en/store/norrona-flagship-store-new-york",
+      "use": "Norrøna store directory checked 2026. Confirms current SoHo storefront address 67 Greene Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.cloudinary.com/norrona/image/upload/w_900/Auto/Flagship_Store_New%20York_front_updated.jpg",
+      "use": "Norrøna exterior photo, undated, viewed 2026. Number 67 above right paired doors, display left, open central entry, round columns with neck rings and projecting black blade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394202–394205 columns 308742–308745. Narrow light roof west of Greene aligned with shorter southern neighbor, small clutter towards back, dark rear court area. Larger front box on wider roof to north belongs to 69. Qualitative only."
+    }
+  ]
+}

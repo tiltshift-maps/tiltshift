@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/99-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "99 Spring Street (99 Spring St), six-story D0 loft co-op with shop. One building on lot 26. Used the actual NYC polygon (8.048 by 19.536 m at -33.321 degrees, nearly collinear vertices retained), rather than nominal PLUTO 25 by 75 ft or the inconsistent area attribute. Roof 82.49 ft = 25.14 m. Tile 406 anchor about (-0.02,0.01) m east/north within 1 m square replacement. No CityGML offset. West wall x about -4.022 meets planned 101 Spring along full depth, with 101 continuing past both ends. Generated 408 is up to 4 cm farther west. East wall x about 4.024 meets generated 403, which rounds inward to x 4.00 at street. Interior cut from x 3.90 to the east line trims only that rounding sliver. Open gap behind. No custom neighbor in supplied evidence. East survey neighbor is lower than in the recent storefront photo and is preserved. Estimated floor divisions, ironwork, rear windows, roof equipment type, heights and distribution including front enclosure reaching 27.59 m at both levels. Simplified sculpted ornament, unlettered doors and sign.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007584, DOITT 225100, BBL 1004980026 (tile 3/-2_-4 command 406). Boundary checks against BIN 1007585 DOITT 844220 BBL 1004980027 and BIN 1007583 DOITT 822522 BBL 1004980023.",
+      "use": "Photogrammetric footprint, center, orientation, roof height, replacement anchor and party wall comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980026, BIN 1007584, DOITT 225100",
+      "use": "Lot identity, co-op class, 1871 date and six floors. Nominal building dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/99-spring-street-new_york",
+      "use": "StreetEasy, checked 2026. Co-op with five units between Mercer and Broadway, West Spring Studio Corp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/36377f80f0181da901320b8bd7e7514c-full.webp",
+      "use": "StreetEasy via Zillow, building listing, date unknown. Upward view confirms red brick rising above pale iron neighbor on left, deep projecting crown and five escape decks over store."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/bc2f46f45d96dc362b6317d73c727b42-full.webp",
+      "use": "StreetEasy via Zillow, 99 Spring PH6 listing, capture year unknown. Frontal photo shows three bays with segmental hoods and sill corbels, six prominent cornice brackets, stairs falling right across left pair, inclined bottom ladder, display left and central double doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retrofete.com/pages/store-details",
+      "use": "Retrofête store listing checked 2026 confirms retail address 99 Spring St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retrofete.com/cdn/shop/files/RetrofeteStore-June24_copy_2_975x.jpg?v=1722350565",
+      "use": "Retrofête, June 2024 per filename. Dark pilasters and projecting blade sign framing raised left display at junction with gray neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3-media0.fl.yelpcdn.com/bphoto/Si3sLk1OBQG7x0umQrVgSA/o.jpg",
+      "use": "Yelp Retrofête New York, undated. Dark closed right bay flanked by posts with round ornament."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, zoom 20 rows 394202–394204 columns 308748–308750. Narrow light roof second from Mercer, between darker corner strip and broad roof with banks of fans. Raised light cap toward street on right, dark transverse panels near middle and scattered rear equipment. Qualitative only."
+    }
+  ]
+}

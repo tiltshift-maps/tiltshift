@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/65-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One five-storey 1873 S9 loft at 65 Greene Street, the southern three bays of the paired 65–67 elevation. No part of 67 included. NYC photogrammetric vertices in city metres give 7.741 m frontage rotated 57.2535 degrees CCW and 25.334 m depth, about 196 m². Used polygon over inconsistent nominal PLUTO 25 by 102 ft building dimensions. Roof 74.3 ft = 22.647 m above grade. Estimated cornice 22.92 m and roof access cap 24.677 m at both scales. Storey divisions, iron profiles, stair pitches, shop fittings, rear windows, parapets and interpretation of shaded roof shapes as access, curb and plant are illustrative. No tenant graphics. Tile 3/-2_-4 anchor 198 at local (0.03,0.02) alone replaced by 2 m square. Pending 57 (including frontage toward 63) and 67 meet the unshifted party lines x≈−3.87 and +3.87 at both levels. Generated CityGML fronts about 0.61 m forward. 191 wall x≈−4.57 leaves temporary daylight on south, 200 wall x≈3.15–3.19 intrudes from north. Only cut inside 65 from x=3.11 to just inside shared line. Forward projection outside footprint retained. Level 2 walls already close to survey. No neighboring anchor masked. Final near 12,238 triangles / 9,553 compressed bytes, far 2,093 / 2,409. Frame 320 with 39 degree pitch clears opposite rooftops on phone. The generated forward lip of 67 still partly conceals the right jamb until that planned replacement. One of twelve street loft windows lights at night.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007296, DOITT 721122, BBL 1004860027, adjacent BIN 1007295 DOITT 361699 BBL 1004860026 and BIN 1007297 DOITT 523515 BBL 1004867503",
+      "use": "Plan, shared edges, orientation, roof elevation above grade and replacement anchor for tile 3/-2_-4 command 198",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860027, BIN 1007296, DOITT 721122",
+      "use": "Block 486 lot 27, address, age, building class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 361699 BIN 1007295 BBL 1004860026 and DOITT 523515 BIN 1007297 BBL 1004867503",
+      "use": "Check adjacent generated walls 200 and 191 in 3/-2_-4 for registration errors and isolate the 67 Greene intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cf.reverecre.com/cdn-cgi/image/w%3D7680%2Ch%3D4320%2Cfit%3Dscale-down/https%3A/storage.googleapis.com/revere-user-uploads/project/f1dd0902-9a24-4d54-a028-45b428ce702b/750526b8-fcf9-4056-89cc-7b00cc4c7e4d",
+      "use": "Revere CRE 65–67 Greene offering, undated photograph. Separate numbers, 65 at left with rusticated south pier, pale turned columns, flat windows with rounded surround corners, four loft rows, center door, closed left bay and right display over grille."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2021/04/14224937/Cast_Iron_District_01_0037-800x544.jpg",
+      "use": "Edward LaGrassa, Village Preservation, 1969. Looking north, near left edge shows the banded outer pier, projecting console and open escape stair at 65 before the adjoining iron fronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/1c/1c00a32d0584ddde4b99025b6d48087bf7461cc1/65-greene-street-00.jpg",
+      "use": "CityRealty gallery for 65 Greene, undated oblique photo. Pale paired frontage beside contrasting red masonry, dark stepped platform and projecting white landings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.suitecaroline.com/pages/contact",
+      "use": "Suite Caroline, current second-floor address at 65 Greene Street, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394203–394205 columns 308742–308745. Narrow gray roof between large equipment-filled roof to southwest and longer bright roof northeast. Deep shadows on southern edge, raised light rectangle toward street, dark square with light rim and small equipment near front, simpler rear. Visual observations only."
+    }
+  ]
+}

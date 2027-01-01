@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/122-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Henry Fernbach's six-story 1883 loft, 122–124 Spring / 84–86 Greene, southeast corner. NYC photogrammetric ring in city metres rotated -32.73847 degrees, 19.27 m Spring by 15.04 m Greene, with southeast notch. Main deck 84.47 ft (25.75 m), 26.7 m perimeter and 29 m east stair bulkhead from CityGML. Registered tile roof displaced locally +0.59,-0.72 m relative to footprint, corrected by using footprint for both meshes and shifting bulkhead back with it. Shared south boundary at local y -7.67 for planned 80 Greene. Command 286 currently ends at -8.36 to -8.39, leaving a temporary gap in full detail. East two-story command 289 follows notch within tile rounding. No custom neighbor or cut. 2 m square mask selects command 290 only, centered within centimetres at full resolution. Storefront openings, upper proportions, colors, metalwork, fire escapes and small equipment estimated visually. East openings conjectural, party wall blank. No signage or photo geometry. Near 8,806 triangles / 5,232 compressed bytes, far 3,092 / 3,036. Both peak at 29 m. North-up comparison retains pale roof, east service row and rear notch. Night orbit and detail change retain isolated lit bays behind both fire escapes. Neighbor buildings partly obscure the lower floors from reverse angles.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1007262, DOITT 17788, BBL 1004850014. Adjoining BIN 1007261 DOITT 36978 BBL 1004850012 and BIN 1007263 DOITT 477886 BBL 1004850016",
+      "use": "Photogrammetric perimeter, orientation, height and shared wall checks against city tile 3/-2_-4 commands 286, 289 and 290.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004850014, BIN 1007262, DOITT 17788",
+      "use": "Lot identity, 1883 date, residential use, single building and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 17788, BIN 1007262, BBL 1004850014. Adjoining DOITT 36978 BIN 1007261 BBL 1004850012",
+      "use": "Registered roof faces in tile 3/-2_-4 commands 290 and 286, headhouse and party wall offset.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=147",
+      "use": "NYC LPC, 1973, report p.144. Lot, aliases, Fernbach attribution, seven and six bays, stone lintels, segmental sixth floor, soldier courses and iron brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sg.diesel.com/en/store-detail/diesel-store-soho",
+      "use": "Diesel store directory checked 2026, current SoHo shop at 122 Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/122-spring-street/3381",
+      "use": "CityRealty, checked 2026. Existing residential co-op, corner and address range. Listing image not used for geometry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mountainsoftravelphotos.com/USA%20-%20New%20York%20City/27%20SoHo/slides/18%20Shops%20At%20The%20Corner%20Of%20Greene%20St%20And%20Spring%20St%20In%20SoHo%20New%20York%20City.jpg",
+      "use": "Mountains of Travel Photos, 15 May 2015 per image metadata. Corner photo shows dark sash, buff bands, red brick, silver stairs on both faces, elevated Spring display windows and flanking doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://livedoor.blogimg.jp/nyc2015/imgs/4/9/498fea31-s.jpg",
+      "use": "NYC2015 Livedoor travel blog, October 2014, P1011189. Spring side grilles, high sills, iron modillions and drop ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://livedoor.blogimg.jp/nyc2015/imgs/d/b/dbb2b4fc-s.jpg",
+      "use": "NYC2015 Livedoor travel blog, October 2014, P1011191. Greene striped piers, stepped door, slender light pilasters and overhead landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3-media0.fl.yelpcdn.com/bphoto/PHWccTSfq7Um_4Fd3KBPUA/o.jpg",
+      "use": "Yelp Diesel storefront photo, year unknown, viewed 2026. Greene frontage with red transoms, dark base and light central iron posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto L20 rows 394201–394203 columns 308745–308747. White corner roof with parallel runs near Greene, raised enclosure and dark equipment on east, small rear vents and different adjoining roof to south. Visual observations only."
+    }
+  ]
+}

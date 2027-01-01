@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/84-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One NYC surveyed through-block co-op, including both street fronts. PLUTO dates it to 1885 (CityRealty gives 1884). NYC footprint in local metres rotated -33.508 degrees, retaining the clipped corners of the south court and north return, rounded to centimetres. Mercer 42.67 m, Broadway 30.44 m, depth 60.7 m. Nominal 99 ft (30.18 m), using tile roof 30.5 m with 24.7 m well and 33.4/33.8 m rises. CityGML east edge 32.79 vs 32.17 and south edge -18.94 vs -18.22 in building axes, so move roof features roughly -0.60,+0.71 m and snap perimeter to NYC. Anchor near (0,0) alone replaced. Pending 511 Broadway meets both south legs at -18.22 (generated gap about 0.7 m), 521 Broadway at 12.22 and 96 Spring at 24.45. Clip only northern survey intrusions inside these lines. No adjacent custom surfaces supplied. Street heights by floor, attic and gables, ironwork, central Mercer bay count, court windows, roof furniture and skylight distribution estimated. Use light roof with darker inset, raised west strip and simplified terraces. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1083498, DOITT 211907, BBL 1004840001. Adjoining 511 Broadway BIN 1007251 DOITT 482756, 521 Broadway BIN 1007250 DOITT 270867 and 96 Spring BIN 1007247 DOITT 748608",
+      "use": "NYC plan, rotation, nominal height, southern court, common wall lines and placement",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004840001, BIN 1083498, DOITT 211907",
+      "use": "NYC lot label, single building, six floors, age and residential use",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 211907, BIN 1083498, BBL 1004840001. Tile -2 -4 command 422, adjacent commands 173 (DOITT 482756), 195 (DOITT 748608), 400 (DOITT 270867)",
+      "use": "NYC CityGML roof steps, heights, registration checks and generated party wall intrusions",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/soho/84-mercer-street/44113",
+      "terms": "reference-only",
+      "use": "CityRealty co-op profile, checked 2026. Links 84 and 94 Mercer with 513, 515 and 519 Broadway and describes Queen Anne loft complex."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m/9/98356bb1-1ceb-4a17-a199-82d121807965/640x480.jpg",
+      "terms": "reference-only",
+      "use": "Compass street photograph, year unknown. Broadway has four, five and four openings between piers, two iron stairs, a slate-colored attic and three pediments."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/dedaa53048fc47b7041dac6e26a0a224-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow listing photo, year unknown. 84 Mercer end has a dark shutter stack, narrow sash, dark columned storefront and brick cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/9b6b7043c286cbfd6ba1d6bb9672a5ca-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow listing photo, year unknown. 94 Mercer end repeats shutter stack, has light stone bands and broad projecting escape beside glazed shops."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/87/8782fa01e404d9982cbaa87974ed13337e77c50f/84-mercer-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photo, year unknown. Green iron capitals, banded ground piers, red upper pilasters and dark projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI orthophoto 2024, level 20 columns 308746–308750 rows 394203–394207. Pale cross-block roof, dark northern recess, rectangular lights, clustered boxes and open chamfered court opposite the tank-bearing neighbor. Visual comparison only."
+    }
+  ]
+}
