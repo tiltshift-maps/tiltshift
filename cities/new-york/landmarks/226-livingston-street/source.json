@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/226-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "226 Livingston Street, Brooklyn. One four-storey 1920 mixed-use building with three residential units and the dental office. The city-scale BUILDING quadrilateral is 6.705 by 18.784 m, frontage angle -26.748 degrees, used over nominal PLUTO 20 by 63 ft. Footprint height 46.375 ft gives 14.14 m membrane, CityGML 14.5 m retained at cornice and vents. Local +X runs to 228 and +Y faces Livingston. Decoded command 44 corners are about +0.53 X and -0.78 Y from BUILDING. Re-registered its 5.2 m low return and L-shaped upper rear breaks (Y -3.16 and -6.14 m) to those boundaries at both levels. Shared sides follow planned 224 and 228 NYC lines. Temporary 228 survey wall sits about half a metre beyond its line, so a sliver of daylight is possible until its pending replacement. Command 58 at 224 drifts about 2 cm inside near the back, with a 5 cm interior cut limited to that side. Only anchor 44 at approximately (-0.006,-0.007) east/north is replaced, not 42 or 58 over 6 m away. Existing 211 Schermerhorn projection clears by about 0.88 m. Street photos establish material and detailing. The cropped side of the facade is completed by inferred symmetry, including three upper bays and six lower lights. Floor intervals, brown tones, relief, AC sizes, rear openings, vent and hatch arrangement are estimates. No lettering, branding or public fixtures reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+      "use": "Photogrammetric corners, street and common walls, roof check and anchor. Adjoining BIN 3000497 DOITT 475771 and BIN 3000499 DOITT 494498 for boundary checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+      "use": "CityGML rear steps and heights, tile 3/1_-11 command 44. Compared neighbor BIN 3000499 DOITT 494498 command 42 for alignment.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+      "use": "Brooklyn block 165 lot 15, address, era, mixed use and floor count, dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.boerumhilldental.com/images/tour/tour1.jpg",
+      "use": "Boerum Hill Dental Studio, 2020 file modification year, capture unknown. Number 226 on right glass door beside two wide panes, narrow opaque apartment door on left and dark raised panel. 224 visible at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/stories/new/2020/07-21-2020/NYC/ConwayCap-228_Livingston_St.jpg",
+      "use": "New York Real Estate Journal, Conway Capital, July 2020 publication. Right portion of photo shows 226 adjoining 228. Brown scored face, dark bracketed cornice, fluted surrounds with bosses and dentils, protruding ACs, grouped second-floor glazing and guards above matching dental storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.boerumhilldental.com/contact.html",
+      "use": "Practice confirms first floor 226 Livingston Street, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/121030/226-Livingston-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark 2026-27 listing text, alternate name 226 Street of the Bravest and building identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://816newyork.com/b/brooklyn/226-livingston-street",
+      "use": "816 New York 2026 record cross-check of continued mixed use and identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394334–394336 columns 308789–308791. Target in tile 394335/308790 between plain gray roof toward 224 and shaded roof toward 228. Narrow attached row, alternating light and shadow on flat roof, rear break toward taller Schermerhorn mass. Deep shadows obscure small equipment."
+    }
+  ]
+}

@@ -47335,6 +47335,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/110-livingston-street",
+   "audited": "2027-01-01",
+   "name": "110 Livingston Street",
+   "description": "1926 former Brooklyn Elks clubhouse and Board of Education headquarters, now condominiums with a theater. PLUTO gives one building, 2005 alteration and 17 floors. I interpret the elevations as five base levels, seven regular brick rows and an attic plus four setback tiers. Counts are approximate given tall rooms and conflicting conventions. NYC polygon in local metres with redundant straight vertices omitted, about 2564 square metres, 52.9 m along Livingston, 59.6 m on Boerum and 50.4 m on Schermerhorn. Command 275 anchored within 2 cm of origin, replaced with a 3 m square. CityGML corners differ from footprint by about +0.14 east and -0.90 north, so internal steps shifted west and north to fit the footprint. Northwest cut inside our wall removes the roughly 0.4 m overlap of generated 278 only. 147 grazes the other tip by less than 2 cm within tile precision. No adjoining custom or planned walls. Survey planes at 8.3 and 12.5 m over hall, 29.4 and 36.4 south steps, 50.5 cornice, 57.3 rear, 64.9 setback and 68.1–72.6 roof structures. Footprint roof attribute 231.93 ft (70.69 m) is a cross-check. Minor roof jogs and intermediate service levels consolidated. Colors, bays, arch depths, oriels, rear openings, terrace dividers, planters and plant estimated. Maximum 73.87 m including estimated fan relief merged into housings at distance. The street wings wrap two lower hall prisms, with the C–D edge inside the combined footprint. The center service enclosure follows the survey quadrilateral. The compact row runs southwest on the 68.1 m roof, and three larger housings sit inside the 72.6 m equipment court. Equipment layouts and sizes are illustrative. South terrace return rounded outward 2 cm to support the loft.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+     "use": "NYC plan corners, origin, roof height check and constructed status",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+     "use": "Roof planes and heights from full detail 0_-11 command 275, registration and neighbor wall comparison with 278 and 147",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3002642, DOITT 741416, BBL 3002697501",
+     "use": "Condominium lot, address, year, alteration and 17-floor count",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/110-livingston-street/46792",
+     "terms": "reference-only",
+     "use": "CityRealty, 2026 transactions confirm current condominium identity, former Elks and education uses, alternate addresses 22–38 Boerum Place and 81–95 Schermerhorn Street."
+    },
+    {
+     "kind": "reference",
+     "url": "https://issueprojectroom.org/issues-theater-22-boerum-place",
+     "terms": "reference-only",
+     "use": "ISSUE Project Room confirms theater at 22 Boerum Place in this building and limestone and terra cotta detailing."
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7e/7eac59f4cc5415140dc224f9cb7401af8f477b94/110-livingston-street-00.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty street photo 00, year unknown. Corner view shows round heads over rectangular openings on both streets, tall paired windows, a regular brick shaft and projecting glazed bays above the cornice."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/WSTM_Zefferus_0055.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, WSTM Zefferus 0055, 2008. Livingston entrance with giant central arch, garage opening at end, two round columns, balusters, brown brick, short attic lights and bracketed eaves."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394327–394330 columns 308774–308778. Open west notch, shaded hall, light L-shaped roof on east and south, darker equipment court toward northeast and smaller west roofs. Visual review only."
+    },
+    {
+     "kind": "reference",
+     "url": "https://twotreesny.com/apartments/110-livingston",
+     "terms": "reference-only",
+     "use": "Two Trees confirms the current residential property at 110 Livingston Street and courtyard."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/110-livingston-street/model.py",
+   "recipeSha256": "8b4045c656468c36715e4a8d6d2141f004bc657898bcf49f2e1e52c97c3ee473",
+   "files": {
+    "landmarks/110-livingston-street.bkm": "b58d6a0077134ed0e1d7e629fce0bd5714be7be73b9ff4e6699e3369c3db3339",
+    "landmarks/110-livingston-street-small.bkm": "ebf812e8d5e505318e02cc4da4cafa8c14e115f4e0c1016034236bf1d6bcaa26"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-27",
    "id": "new-york/110-wall-street",
    "name": "110 Wall Street",
@@ -47580,6 +47663,89 @@
    "files": {
     "landmarks/111-john-street.bkm": "68715d3e5ac860f5bd6990b94c3c9c4bf284caf2b80f089e24e77709518d372a",
     "landmarks/111-john-street-small.bkm": "ee8b841a9f295ba43810550114bc96940f7611e17a5e00a1fe9472b5dc69e454"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/111-livingston-street",
+   "audited": "2027-01-01",
+   "name": "111 Livingston Street",
+   "description": "1969 office tower at 111 Livingston Street, also 14 Boerum Place. The projected photogrammetric ring gives 2048.49 square metres, 49.15 m along Livingston at -19.8 degrees and 35.71 m on the tower's east face with a 0.85 m jog to the low wing. Used polygon area rather than the inconsistent shape_area field. Registered CityGML to those corners (about 0.11 m west and 0.93 m north), retaining the west notch, rear 5.2 m wing, 82.9 m roof and 11.3 m square plant footprint. Highest face 91.9 m vs BUILDING 300.91 ft (91.72 m). Target anchors within 0.06 m of center across levels 1–3. No custom or pending shared wall. North generated command 274 (BIN 3002559, DOITT 725937) has an 11.2 m return projecting about 0.8 m inside the footprint. Cut just that strip up to the back line and keep its anchor about 42 m away. West separated. Modeled lobby plus 21 upper tiers including dark mid-height ventilation. Rear glazing, exact louver level, palette, pier relief, entry recesses, canopy and simplified door arrangements, parapet, fans, tank and equipment sizes and locations within roof levels are visual estimates.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3002555, DOITT 95805, BBL 3002660001",
+     "use": "Photogrammetric plan, placement, orientation, replacement and rear limit, year and roof height check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 95805, BIN 3002555, BBL 3002660001, tile 3/0_-11 command 271",
+     "use": "Roof levels and setbacks, mechanical bulkhead and registration. Check adjoining low roof at command 274 for intrusion.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3002660001, BIN 3002555, DOITT 95805",
+     "use": "Brooklyn block 266 lot 1, street name, single O4 office building, 22 floors, year built.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=85",
+     "use": "Bowery Valuation, 7 February 2023, Building Facade, upper left. Livingston piers, black ventilation tier and blank brown west panels divided by narrow vertical masonry strips."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=86",
+     "use": "Bowery Valuation, 7 February 2023, middle right exterior entrance view. Recessed Livingston glazing under a pale beam with projecting metal canopy. Bottom left view shows five four-light bays on Boerum Place."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=10",
+     "use": "Bowery Valuation 2023 corner photograph, dark spandrels and continuous slim mullions across both elevations. Report pp. 17 and summary confirm Livingston main lobby, Boerum auxiliary entry, block 266 lot 1 and 22 stories."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://wwe2.osc.state.ny.us/transparency/contracts/contracttransactions.cfm?Contract=WCB01-L009921-3560000",
+     "use": "New York State Comptroller lease transactions identify 14 Boerum Place as 111 Livingston Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brooklaw.edu/media/m51ocaft/annual-security-and-fire-safety-report-2026.pdf#page=5",
+     "use": "Brooklyn Law School 2026 report confirms continued operations on floor 21 at this address, separate from the main school."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, level 20 columns 308775–308778 rows 394324–394327. North-up view shows a pale roof with rear west recess, paired rows of fans west of a central plant house and a tan round tank on its southeast side. Distinct white roof north across the low connection."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/111-livingston-street/model.py",
+   "recipeSha256": "6d05af11423680bf2c5d7ca2be5ae23765e03e61cee8fab2d0871c6cf7281f60",
+   "files": {
+    "landmarks/111-livingston-street.bkm": "3373aefc392e48c4b3a30e43200fb99a90d6a8037854a6ef85c54275ee233555",
+    "landmarks/111-livingston-street-small.bkm": "d6b8dc09596237bd37b7dbf9819783bb3483fd64cc6e1e3a8a9eb5c746765a1e"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -49467,6 +49633,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/129-livingston-street",
+   "audited": "2027-01-01",
+   "name": "129 Livingston Street",
+   "description": "129 Livingston Street, Downtown Brooklyn. One 1920 O5 building with a shop and two upper floors. No separate facade number confirmed. The 21 by 92 ft PLUTO building fields are nominal. Use the photogrammetric corners in the city plane, 7.286 by 29.414 m at -26.65 degrees, omitting collinear vertices. NYC roof 43.346 ft (13.21 m) taken as parapet, with 12 m main deck and 3.9 m rear extension from CityGML. Shift the latter survey about 0.53 m left and 0.76 m back in facade coordinates to register both sides and street edge. Retain its 4.70 m rear depth. Both levels meet pending 131 on east and north NYC lines. Its generated east wall is temporarily about 0.53 m away. Cut only the rear intrusion within 129 (north edge of cut y=14.705). West custom 415 Red Hook Lane projection stops at x about -3.83 to -4.15 or farther away, leaving a narrow separation widening at back, so no shared surface or cut there. Central 2 m square picks just command 251 and corresponding coarser anchors. Estimated floor spacing, parapet detailing, sash widths, dark unlettered shopfront with separate door, rear openings and colors. Roof mostly shadowed, small pale rear mass interpreted as a service housing, vent shapes and locations conjectural. No image measurements or reproduced decorations.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000429, DOITT 311015, BBL 3001540036 (objectid 1000603), adjoining BIN 3000420 DOITT 353820 BBL 3001540001",
+     "use": "Photogrammetric outline, center, facade angle, roof height, shared boundary with 131 Livingston and replacement limits",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 311015, BIN 3000429, BBL 3001540036 (3/0_-11/251), adjoining DOITT 353820 BIN 3000420 BBL 3001540001 (248)",
+     "use": "Roof levels and yard break, survey anchors and registration of adjacent rear wall",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001540036, BIN 3000429, DOITT 311015",
+     "use": "Brooklyn block 154 lot 36, address, three stories, 1920, commercial classification and 2010 alteration",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1503510704393-UKMLXK1JB823KF79Z0PE/2017_07_13-415+Red+Hook+Lane-28.jpg?format=2500w",
+     "use": "Field Condition, July 2017, photo 28. Oblique street close-up shows the narrow brick building below the tall blank wall of 131, recessed dark sashes, stone belt, projecting sill with dentils and centered light tablet. Decoration omitted."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1503510176358-AN4I9SVA1PK1ZXEW48G8/2017_07_13-415+Red+Hook+Lane-23.jpg?format=2500w",
+     "use": "Field Condition, July 2017, photo 23. Across the road, flat low parapet steps down between the new glazed tower and pedimented neighbor. Trees obscure shop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2015/08/117-119-Livingston-St.-SSpellen-1.jpg",
+     "use": "Suzanne Spellen / Brownstoner, published 2015. Before adjacent construction, exposed pale blank side, two wide rows of dark window groups, narrower outer lights and substantial central span above the shop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/uploads/2018/04/P1290577.jpg",
+     "use": "Forgotten New York, published 2018. Right portion of 129 at left of frame shows dark sash crossbars, brick pier and dentil course against 131."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.downtownbrooklyn.com/listing/bed-stuy-fish-fry/",
+     "use": "Downtown Brooklyn Partnership lists Bed-Stuy Fish Fry at 129 Livingston after relocation from Willoughby. Address retained as building name."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308779–308781 rows 394326–394329. Narrow dark flat roof running northeast between the terrace to west and the notched larger roof to east, small light elements toward rear where 131 wraps behind. Visual check only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/129-livingston-street/model.py",
+   "recipeSha256": "531aeade095b92f5b910ff4683b754e2bb38e40dc2775f409294707642338544",
+   "files": {
+    "landmarks/129-livingston-street.bkm": "1401e600792dbd5a3c9d93691abd22a663949a365d949109cdbe8408f832c6a2",
+    "landmarks/129-livingston-street-small.bkm": "e1a9f3361d0f07975c19771e9cb2c7cf22d045846b39d5e9fc1685a599274541"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/1290-avenue-of-the-americas",
    "name": "1290 Avenue of the Americas",
@@ -49759,6 +50008,101 @@
    "files": {
     "landmarks/1301-avenue-of-the-americas.bkm": "df725856f8dfe816c1ddc12f049d3b09c4c03699c3ea9634e5aa75b280481b4a",
     "landmarks/1301-avenue-of-the-americas-small.bkm": "5ee172d0a174223b40d02dcc55b4530117f0fdae575c8f62ae7efa6379271e41"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/131-livingston-street",
+   "audited": "2027-01-01",
+   "name": "Board of Education Building · 131 Livingston Street",
+   "description": "Former Board of Education headquarters, now NYC public school offices including District 15. One connected survey building including the Red Hook Lane return. PLUTO records 1920 and six floors, historical accounts date the original design to 1900. Plan in pack metres rotated -26.66 degrees, 19.35 m frontage, 49.44 m deep east edge and 49.86 m overall width including diagonal wing. PLUTO lot dimensions are not wall measurements. Main deck at footprint height 78.93 ft (24.06 m), coping at CityGML 24.9 m, lower NE roof 21.2 m, raised roofs 27.3, 30.7, 27.4 and 27.7 m in both meshes. Matched roof corners moved approximately -0.53 m along Livingston and +0.76 m inward to register to the footprint. Tight mask around local 0.03,-0.02 only selects 248. Both walls at pending 129 follow NYC lines x about -0.99 and y about -0.76. Clip only the generated 251 sliver inside our west edge, its rear stops short. 415 Red Hook Lane projection stays separate. Adjust east party edge by up to 4 cm to meet the built 141 Livingston wall x 18.328 to 18.387 in both meshes. Its projections beginning at 26.89 m clear the deck, so inset the east roof house from these. No neighbor replaced. Floor heights, tripartite sashes, air conditioners, entrance, brick and stone colors, pediments, sloping attic and rail estimated from photos. Service faces, garage opening, obscured windows, vents and small equipment illustrative. No lettering or emblems. The east wall adjustment leaves 19.32 m at the street. Estimated door trim extends 0.03 m into masonry and pull backs reach 0.28 m from the wall behind the 0.316 m glazing plane.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000420, DOITT 353820, BBL 3001540001, object 1002150. Adjacency checks BIN 3000429 DOITT 311015, BIN 3000428 DOITT 10285, BIN 3425971 DOITT 1284470",
+     "use": "Position, outline, wall alignment, roof height check, year and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000420, DOITT 353820, BBL 3001540001. 3/0_-11/248. Neighbor checks 251 DOITT 311015 and 246 DOITT 10285",
+     "use": "Six matched CityGML roof faces, registration and adjoining generated surfaces.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001540001, Brooklyn block 154 lot 1 (BIN 3000420, DOITT 353820)",
+     "use": "Office class, single building, address, year and six floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2010/10/131-Liv-1-2.jpg",
+     "terms": "reference-only",
+     "use": "Brownstoner, 2010 publication, capture year unknown. Frontal view shows three round arches, raised spandrel panels, rusticated base and entrance on right."
+    },
+    {
+     "kind": "reference",
+     "url": "https://forgotten-ny.com/wp-content/uploads/2018/04/P1290577.jpg",
+     "terms": "reference-only",
+     "use": "Forgotten New York, 2018 publication. Oblique Livingston view shows three pedimented dormers, dark sloped attic, iron rail, corbels, AC boxes and blank upper flank."
+    },
+    {
+     "kind": "reference",
+     "url": "https://forgotten-ny.com/2018/04/downtown-prospect-heights-part-1/",
+     "terms": "reference-only",
+     "use": "Former headquarters identity, move to 110 Livingston and historical date."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.schools.nyc.gov/schools/K131",
+     "terms": "reference-only",
+     "use": "NYC Public Schools 2026 district contact at 131 Livingston, distinct from school address."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.propertyshark.com/mason/Property/120948/131-Livingston-St-Brooklyn-NY-11201/",
+     "terms": "reference-only",
+     "use": "Board of Ed Central Offices aliases 131–135 Livingston and 409 Red Hook Lane."
+    },
+    {
+     "kind": "reference",
+     "url": "https://newyorkyimby.com/2016/04/city-to-launch-request-for-proposals-at-downtown-brooklyn-mixed-use-development-site-131-livingston-street.html",
+     "terms": "reference-only",
+     "use": "2016 proposal, same L-shaped site and Red Hook Lane alias."
+    },
+    {
+     "kind": "reference",
+     "url": "https://a002-ceqraccess.nyc.gov/Handlers/ProjectFile.ashx?file=MjAwM1wwM0RNRTAxNktcZWlzXGRyYWZ0X2Vpc1wwM0RNRTAxNktfRFNFSVMucGRm0&signature=468aa82b99778b37bf54c654da71b173b9acd571#page=399",
+     "terms": "reference-only",
+     "use": "NYC environmental review block 154 lot 1, historical garage use and older 417–423 Red Hook Lane range."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York OTI 2024 orthophoto level 20 columns 308779–308782 rows 394325–394329. Pale connected L roof, angled lane end, dark square cap and larger offset penthouse on rear wing, shadowed east edge between taller buildings. Visual only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/131-livingston-street/model.py",
+   "recipeSha256": "5c39bb6f01b0bd08ffa22f3f930440b729d04f4ade7cbaba56b27693354eb68a",
+   "files": {
+    "landmarks/131-livingston-street.bkm": "3b06d4db038ec1a3198a810722f58434956e62927c8db88b02930a5199b4029a",
+    "landmarks/131-livingston-street-small.bkm": "832f855d03ba8a74f005e52dbb79c8236764a7c893e14a5fe34f78d5c5a7970e"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -53668,6 +54012,110 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/203-jay-street",
+   "audited": "2027-01-01",
+   "name": "The Amberly",
+   "description": "The Amberly, one connected commercial and residential building at 203 Jay Street / 120 Nassau Street. NYC footprint marked constructed 2017, PLUTO year 2015. Local survey L rotated -2.727 degrees, 44.34 m along plaza and 45.72 m along Jay, northeast recess about 27.42 by 29.99 m. Retain survey taper and divide at extra south vertex for a roughly 32.16 by 15.5 m tower. Raw ring used over inconsistent area metadata. Roof 368 ft = 112.17 m above grade at both levels. Tile 3/0_-9/88 single 112.2 m extrusion, anchor (503.5625,-4525.1875) within 3 cm of origin, removed with centered 4 m square only. No CityGML input, touching neighbor or shared wall correction. PLUTO 34 floors, Field Condition 33 and architect 37 with lounge on 33. Interpret as entry plus 33 facade rows including double-height lounge and screened plant, not a floor schedule. Estimated 5 m base, 3.2 m tower module, 29.5 m office with lower north end, two 2.45 m south steps, 3 m north recess. Approximate fins, bay shifts, side and rear glazing, door locations, colors, railings, plant and tank shapes. Original geometry, no signage or plaza artwork.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3426023, DOITT 1284728, BBL 3001077501 (base BBL 3001070001), object 762386",
+     "use": "Constructed footprint, tower division, placement, orientation, roof height and survey replacement 3/0_-9/88.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001077501, Brooklyn block 107 lot 7501, joined to BIN 3426023, DOITT 1284728",
+     "use": "One mixed-use building, lot address, 270 residences, floor and date cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://theamberlybk.com/",
+     "use": "The Amberly leasing site, current name and residential address 120 Nassau Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/the-amberly",
+     "use": "StreetEasy building listing links 203 Jay and 120 Nassau and confirms rental use."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.fieldcondition.com/blog/2017/9/8/tour-203-jay-street-woods-bagot",
+     "use": "Field Condition 2017, mixed-use tower and eight-level commercial wing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.woodsbagot.com/projects/the-amberly/",
+     "use": "Woods Bagot, tower floor conventions, upper common lounge and plaza entry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1504790362969-JT466QLFOUKBT1U082JC/2017_08_25-203+Jay+Street-69.jpg",
+     "use": "Field Condition, August 2017. Long view from south shows two steps and glazed corners."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1504790429215-IBQUW6KKIKP786BP444T/2017_08_25-203+Jay+Street-65.jpg",
+     "use": "Field Condition, August 2017. Crown close view shows clay panels, dark transoms and alternating offsets."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1504790331780-7MMAFUE3BEWV6J2AGU7S/2017_08_25-203+Jay+Street-02.jpg",
+     "use": "Field Condition, August 2017. Oblique from southwest shows narrower glazed office end and slot windows on tower flank."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.adsttc.com/media/images/5d8c/54bb/284d/d1d3/0f00/056d/medium_jpg/Amberly_Sundberg2.jpg",
+     "use": "David Sundberg via ArchDaily, published 2019. North elevation has a dark recessed lounge beneath an oversized screen and glazed office return."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.adsttc.com/media/images/5d8c/544d/284d/d1d3/0f00/0569/medium_jpg/Amberly_Sundberg_(2).jpg",
+     "use": "David Sundberg via ArchDaily, published 2019. Jay fins stand proud of dark curtain wall with offsets between rows."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://wpassets.s3.ap-southeast-2.amazonaws.com/wp-content/uploads/2016/12/24134001/2019DS23-012-640x412.jpg",
+     "use": "Woods Bagot, 2019DS23-012, 2019 series. Jay frontage has a lower north end, dark canopy, open column rhythm and seven upper window bands."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20, columns 308784–308787 rows 394299–394302. North-up qualitative check only. E-W tower, parallel south terrace strips, two round tan caps opposite fans, pale elongated plant on Jay wing, open plaza to south. Roof displacement in tall-building imagery precludes direct registration."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/203-jay-street/model.py",
+   "recipeSha256": "b2a4f174e4adaa4bdbeebffe83207bbe1fb2ed375a483988d8c091486eea4f5c",
+   "files": {
+    "landmarks/203-jay-street.bkm": "3a6e59c4707a8153a57f0be7f7bfb370feaebfb7a2e4f79245e7aeb71cd3560f",
+    "landmarks/203-jay-street-small.bkm": "c2ac5e308f879dcf033eab2ef215de675370735b566c8347adcf9c423ba2988f"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/21-west-end",
    "name": "21 West End",
@@ -54959,6 +55407,169 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/222-livingston-street",
+   "audited": "2027-01-01",
+   "name": "222 Livingston Street",
+   "description": "222 Livingston Street, Brooklyn. Former Chandler Piano Company premises, now refaced with a shop, office and two residential floors. PLUTO and BUILDING list 1920, though Brownstoner suggests earlier origins. Unit counts differ between tax information and marketing. The surveyed plan in city metres is 6.57 by 18.78, rotated -26.76 degrees, in preference to PLUTO's nominal 22 by 65 feet. Use 53.129 feet (16.19 m) as the main facade height. Tile 3/1_-11 command 59 is a single flat 16.2 m mass, no CityGML shift. Its anchor is within 3 cm of center, inside a 2 by 3 m replacement. Command 58 at local x 6.50 shares both east endpoints to tile precision (within 3 cm), so retain the NYC line at both levels for planned 224 without a cut. Match the built Hoyt & Horn mesh on the west, widening by about 0.02 m at front and 0.28 m at rear and jogging the southwest corner forward 0.17 m to clear its low return. Keep the narrow rear separation from 211 Schermerhorn. The OTI view shows the narrow pale deck between a wider terrace and a plain dark roof. Floor heights, reveal depths, finishes, back windows, planting, access enclosure (17.90 m peak), service boxes and placement within the roof are estimates. The shadowed rear is particularly uncertain. One shop panel, one third-floor bay and one rear top-floor bay lit at both scales. Photos used by eye only, no tracing or image assets.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000496, DOITT 734622, BBL 3001657503 (base BBL 3001650013), object 1075201, tile 3/1_-11/59. Shared boundary with BIN 3000497, DOITT 475771, command 58.",
+     "use": "Photogrammetric footprint, orientation, anchor, height and shared wall with 224 Livingston.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001657503, BK block 165 lot 7503 (BIN 3000496, DOITT 734622 via footprint)",
+     "use": "Confirm 222 Livingston Street, four floors, mixed use and nominal dimensions.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394333–394335 columns 308789–308791. Light terrace, dark clusters along the sides, more clutter toward the rear. Checks adjoining roof sequence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/15296d92c6bfa380fc1592fe4a856b57-full.webp",
+     "use": "StreetEasy / Zillow, Compass unit 4 listing rented 2024, capture date unknown. Street photo shows 222 at the right timber door, salon with left entry, four office lights, narrow side ribbon and three broad upper lights with guard rails."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/76456a1f5a88cd14e271385cbcad01a7-full.webp",
+     "use": "StreetEasy / Zillow, Matthews units 1–4 listing 2025, capture date unknown. Elevated street-facing photo confirms dark horizontal panels, green terrace, light roof enclosure and position between red brick and tall grey masonry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-3.jpg",
+     "use": "Brownstoner 2015 street photo. Historic Chandler Piano side wall, four levels, older brick front next to the same red-brick neighbor before redevelopment to the west."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/neighborhood/downtown-brooklyn/downtown-brooklyn-222-livingston-st-chandler-piano-company-history/",
+     "use": "Chandler Piano history and earlier rowhouse attribution."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://traded.co/deals/new-york/mixed-use/sale/222-livingston-street/",
+     "use": "2026 sale corroborates continued mixed use at 222 and rooftop deck."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.apartmentbuildings.com/properties/222-livingston-street/",
+     "use": "Retail below office and two residential floors."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/222-livingston-street/model.py",
+   "recipeSha256": "c10322a2928b1afd6d547e78e0e48f74183145d42189fe188ed49b8455b5c73d",
+   "files": {
+    "landmarks/222-livingston-street.bkm": "96fe3b941db92269c89139f4c2e6392615bd51bd0332a48282b887961a3596fc",
+    "landmarks/222-livingston-street-small.bkm": "e6eb090e46b6919d6c57bb3b43f11d3c8a03c81f197f5fbe2846e80990b04ed4"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/224-livingston-street",
+   "audited": "2027-01-01",
+   "name": "224 Livingston Street",
+   "description": "Brooklyn, south side of Livingston. Four-story mixed-use shop house, recorded year 1920. The city polygon projects to 6.434 by 18.784 m at -26.714 degrees. Kept the surveyed corners instead of the nominal PLUTO 22 by 65 ft building dimensions. Roof 52.6654 ft (16.05 m), stepped front coping estimated to 16.85 m at both scales. Center mask selects only 3/1_-11/58, within 4 cm of origin. Planned 222 and 226 meet x=-3.217 and +3.217 respectively. Command 59 agrees within tile rounding. Command 44 upper wall lies about 0.52 m beyond the shared line toward 226 and ends about 0.75 m short of the street line. Leave temporary gap for pending 226 correction. Neither nearby custom mesh intersects. No cuts. Modeled only the broad rectangular window half of the pair. Store door positions, colors, sash divisions, AC sizes, parapet rises, rear windows, low roof hatch and vents are estimates. Scaffolding and graphics omitted. No photo measurements or textures.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000497, DOITT 475771, BBL 3001650014. Shared boundaries with BIN 3000496 DOITT 734622 and BIN 3000498 DOITT 197674.",
+     "use": "Position, footprint, wall alignment, roof height and replacement anchor check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001650014, BIN 3000497, DOITT 475771 (joined by BBL)",
+     "use": "Brooklyn block 165 lot 14, address, four floors, one building and 1920 recorded year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 197674, BIN 3000498, BBL 3001650015 (226 Livingston), adjoining BIN 3000497, DOITT 475771, BBL 3001650014",
+     "use": "Neighbor comparison only. Checked tile 3/1_-11 command 44 for separation from the common footprint edge.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-3.jpg",
+     "use": "Suzanne Spellen / Brownstoner, 2015 publication, oblique. Red shop fascia between dental storefront and 222, dark ribbed cap and projecting coolers on the left of each red brick upper story."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2015/10/downtown-brooklyn-222-livingston-st-chandler-piano-company-history-5.jpg",
+     "use": "Suzanne Spellen / Brownstoner, 2015 publication, frontal. 224 has wide five-light windows with transoms, heavy lowest lintel, central key above third story and stepped pale crown. The peaked windows belong to 222."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.downtownbrooklyn.com/listing/edible-arrangements/",
+     "use": "Downtown Brooklyn Partnership directory confirms street number 224 for the shop in the photographs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.ediblearrangements.com/pages/stores/224-livingston-street-brooklyn-ny-11201",
+     "use": "Store directory cross-check of current address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://buildnyc.ai/building/224-livingston-street-3000497",
+     "use": "BuildNYC, 2025–26 sidewalk shed and construction records corroborate continued site use under this BIN."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394334–394336 columns 308789–308791. Second narrow roof east of Hoyt and Horn, between lighter cluttered 222 and striped 226. Dark flat field with faint rear rectangular outlines, no clear large headhouse. Shadow obscures individual fixtures."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/224-livingston-street/model.py",
+   "recipeSha256": "c20150dc1234ee97257ee4e8935898543ad0b35a5c6c07eda6d66d61e323283d",
+   "files": {
+    "landmarks/224-livingston-street.bkm": "d68d9ea43101b0f973d85c150336c57cb342893810cd52d444a96b70b31ab824",
+    "landmarks/224-livingston-street-small.bkm": "8df68a8fbe77632284572782c583ec69f7c33d8e76f67e0b0f33dd51ed19b199"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/225-east-43rd-street",
    "name": "225 East 43rd Street",
@@ -55139,6 +55750,184 @@
    "files": {
     "landmarks/225-west-broadway.bkm": "e8374e5586f8f6c1b0eb43b9a04bae9dafd0d6d8b796f81f01ff46dabde26ccc",
     "landmarks/225-west-broadway-small.bkm": "42e2aa8d1493e2475406d2b2c6be98c0a003f1bb202a2b474fa96a9e65d61cfc"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/226-livingston-street",
+   "audited": "2027-01-01",
+   "name": "226 Livingston Street",
+   "description": "226 Livingston Street, Brooklyn. One four-storey 1920 mixed-use building with three residential units and the dental office. The city-scale BUILDING quadrilateral is 6.705 by 18.784 m, frontage angle -26.748 degrees, used over nominal PLUTO 20 by 63 ft. Footprint height 46.375 ft gives 14.14 m membrane, CityGML 14.5 m retained at cornice and vents. Local +X runs to 228 and +Y faces Livingston. Decoded command 44 corners are about +0.53 X and -0.78 Y from BUILDING. Re-registered its 5.2 m low return and L-shaped upper rear breaks (Y -3.16 and -6.14 m) to those boundaries at both levels. Shared sides follow planned 224 and 228 NYC lines. Temporary 228 survey wall sits about half a metre beyond its line, so a sliver of daylight is possible until its pending replacement. Command 58 at 224 drifts about 2 cm inside near the back, with a 5 cm interior cut limited to that side. Only anchor 44 at approximately (-0.006,-0.007) east/north is replaced, not 42 or 58 over 6 m away. Existing 211 Schermerhorn projection clears by about 0.88 m. Street photos establish material and detailing. The cropped side of the facade is completed by inferred symmetry, including three upper bays and six lower lights. Floor intervals, brown tones, relief, AC sizes, rear openings, vent and hatch arrangement are estimates. No lettering, branding or public fixtures reproduced.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+     "use": "Photogrammetric corners, street and common walls, roof check and anchor. Adjoining BIN 3000497 DOITT 475771 and BIN 3000499 DOITT 494498 for boundary checks.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+     "use": "CityGML rear steps and heights, tile 3/1_-11 command 44. Compared neighbor BIN 3000499 DOITT 494498 command 42 for alignment.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000498, DOITT 197674, BBL 3001650015",
+     "use": "Brooklyn block 165 lot 15, address, era, mixed use and floor count, dimension cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.boerumhilldental.com/images/tour/tour1.jpg",
+     "use": "Boerum Hill Dental Studio, 2020 file modification year, capture unknown. Number 226 on right glass door beside two wide panes, narrow opaque apartment door on left and dark raised panel. 224 visible at right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://nyrej.com/img/stories/new/2020/07-21-2020/NYC/ConwayCap-228_Livingston_St.jpg",
+     "use": "New York Real Estate Journal, Conway Capital, July 2020 publication. Right portion of photo shows 226 adjoining 228. Brown scored face, dark bracketed cornice, fluted surrounds with bosses and dentils, protruding ACs, grouped second-floor glazing and guards above matching dental storefront."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.boerumhilldental.com/contact.html",
+     "use": "Practice confirms first floor 226 Livingston Street, checked 2026."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/121030/226-Livingston-St-Brooklyn-NY-11201/",
+     "use": "PropertyShark 2026-27 listing text, alternate name 226 Street of the Bravest and building identity only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://816newyork.com/b/brooklyn/226-livingston-street",
+     "use": "816 New York 2026 record cross-check of continued mixed use and identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394334–394336 columns 308789–308791. Target in tile 394335/308790 between plain gray roof toward 224 and shaded roof toward 228. Narrow attached row, alternating light and shadow on flat roof, rear break toward taller Schermerhorn mass. Deep shadows obscure small equipment."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/226-livingston-street/model.py",
+   "recipeSha256": "3cda1328c188cfe75b156c00c5613c152b84ba18be3481188e9bfeaff6dfbb4a",
+   "files": {
+    "landmarks/226-livingston-street.bkm": "a992a3506eb7f55d220b1bd3872d705b9f51334353dfe855191be76a7ba8ed51",
+    "landmarks/226-livingston-street-small.bkm": "6943baad584fd159241e39e89e57b8c0986f20d5bebec33eedbb0146e7f79e44"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/228-livingston-street",
+   "audited": "2027-01-01",
+   "name": "228 Livingston Street",
+   "description": "228 Livingston Street, Brooklyn. PLUTO lists a single 1920 four-story K4 building, two residential units, nominal 19.5 by 65 feet. Used NYC photogrammetric corners in pack coordinates instead, 5.891 by 18.784 m, local north rotated 26.714 degrees clockwise toward Livingston. The shape_area field is inconsistent with the ring and was discarded. The 46.48 ft (14.17 m) single footprint height omits the CityGML split. Used the tile heights of 16.2 m at the crown and 10.8 m at rear, keeping the front tier about 12.57 m deep. Roof outlines in street axes run about 0.53 m right toward 236 and 0.78 m back compared to the footprint. Registered both tiers to the footprint and kept the split distance from the facade. Tile 3/1_-11/42 anchor within 0.02 m of origin, replacement 1.6 by 2 m. Planned 226 shares x=-2.9453, its generated command 44 (anchor x=-6.30) reaches x=-2.40 at the rear jog and -2.44 at front. Cut only that incursion inside 228. Opposite side x=2.9455 meets batch 236 within centimetres where it adjoins, front of 236 recessed about 2.65 m. Its generated command 53 leaves a temporary half metre gap. No overlap with 211 Schermerhorn behind. No cuts on either. Upper masonry and bracket rhythm based on earlier sale photo, storefront updated from deli photos with blank panels. Floor spacing, trim, colors, rear openings, roof seams, low covers and vent are estimates. Roof striping could be shadows. No claim of current signage or verified equipment.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000499, DOITT 494498, BBL 3001650016, object 996815. Shared edge with BIN 3000498 DOITT 197674.",
+     "use": "Photogrammetric plan, placement, common wall, roof height check, construction year and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000499, DOITT 494498, BBL 3001650016. Tile 3/1_-11 commands 42, 44 (BIN 3000498 DOITT 197674) and 53 (BIN 3397443 DOITT 1115315).",
+     "use": "Stepped roof elevations and break, generated party wall intrusion and adjacent roof clearances.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001650016, Brooklyn block 165 lot 16, BIN 3000499, DOITT 494498",
+     "use": "Lot address, four floors, use, vintage and nominal frontage and depth check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/60799b71fc2c1f6c7e052842/8d097916-cfcd-4562-a6ce-9a720a69e3c0/228-Livingston-St-Brooklyn-NY-Building.jpg",
+     "use": "Baseline Real Estate Advisors completed sales, undated earlier optical shop photo. Red front between tall brick building and tan 226, three tall sash openings on each upper floor, projecting heads and supported sills, green modillion cornice, broad second floor display."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.downtownbrooklyn.com/wp-content/uploads/2023/03/nature-deli-1024x512.jpg",
+     "use": "Downtown Brooklyn Partnership, 2023 upload, capture unknown. Separate numbered 228 stair door at left, dark ribbed surround, grey projecting fascia, overhead lamps and upper commercial glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.happycow.net/venues/1024/26/08/hcmp260814_1470820.jpeg",
+     "use": "HappyCow Brooklyn Nature Deli entrance, 2021 listing era, exact capture unknown. Oblique view confirms 228, sign box depth, black framed shop doors and intercom, tan dental office next door to viewer right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.downtownbrooklyn.com/listing/nature-deli/",
+     "use": "Local directory identifies Nature Deli at 228 Livingston Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/121031/228-Livingston-St-Brooklyn-NY-11201/",
+     "use": "Street of the Bravest alias and lot identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://buildnyc.ai/building/228-livingston-street-3000499",
+     "use": "Continued building activity including 2026 permit information and first-floor deli work at this BIN."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://terracrg.com/listing/mixed-use-property-in-the-heart-of-downtown-brooklyn",
+     "use": "2020 sale listing confirms brick, commercial lower two floors, two apartments above."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394334–394336 columns 308789–308791. North up, narrow banded roof immediately east of smooth grey 226 with a dark rear portion, projecting beyond recessed large neighbor to east. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/228-livingston-street/model.py",
+   "recipeSha256": "ae0cc92a5b6b276db8f762623283d5080a835804e149cbf908e6873f91e1bf2e",
+   "files": {
+    "landmarks/228-livingston-street.bkm": "dd713f302937cca1c2f54665e279e8aa52878a21b1c4f07a15078d496ee82738",
+    "landmarks/228-livingston-street-small.bkm": "b8f87a4e7cd209534a24a424251313ff902db5a4670ae872174bb5d03c7ce524"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -55601,6 +56390,101 @@
    "files": {
     "landmarks/235-east-44th-street.bkm": "c1b53a9261e58b35a080fd512bd2dc7b35e0a4880da8638de20c4f746d1987b3",
     "landmarks/235-east-44th-street-small.bkm": "5485679f428d13b85f06d097f8fd9a7e6e30adaf3b7b879d35ecff9eec797ba0"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/236-livingston-street",
+   "audited": "2027-01-01",
+   "name": "The Addison",
+   "description": "The Addison, one surveyed building with two linked wings. PLUTO has 271 residences, 26 floors and 2009 construction as does the footprint for year. Later listings use 2011 completion and sometimes count 27. Used 26 levels on Livingston and estimated 15 on Schermerhorn. Projected the photogrammetric boundary into city metres at -26.65 degrees, simplifying collinear points within a centimetre. Fronts 34.14 and 31.54 m, depth 49.08 m, east jog 2.28 m. Tile 3/1_-11 anchor 53 within 0.03 m of origin, sole replacement in 4 m square. CityGML west edge about -15.77 vs -16.31 and north 23.32 vs 24.08 in block axes. Applied roughly -0.54,+0.75 m to roof features and fitted outer walls to city footprint. Main roofs 79.1 and 44.9 m, deck 6.5 m, south core 50.7 m, north plant 81.7, 81.9 and 85 m. Used detailed peaks over footprint summary 272.45 ft (83.04 m). Pending 228 Livingston meets west edge from y 8.21 to 24.08, generated 42 reaches x -15.76 starting near y 7.48 so cut only the narrow intrusion inside this site. Anchor -19.27,17.62 retained. Existing 211 Schermerhorn custom silhouette leaves a taper of about 0.04 to 0.30 m. Close with joint infill on our side, no custom cut. East command 49 clears the step by about half a metre, no east cut. Estimated bay spacing, floor divisions, punched side lights, storefront layout, canopy, surface colors, deck planting, vents and parapets. Same room positions and primary roof heights at both scales.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3397443, DOITT 1115315, BBL 3001657501 (base BBL 3001650017). Adjoining BIN 3000499, DOITT 494498",
+     "use": "Photogrammetric perimeter, placement, roof check, construction year and common line with 228 Livingston.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3397443, DOITT 1115315, BBL 3001657501. Tile 3/1_-11 command 53. Adjacent 42 (DOITT 494498) and 49 (DOITT 548837)",
+     "use": "Roof planes, setbacks, courtyard and mechanical profiles. Check adjacent walls and isolate intrusion by 228 Livingston.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001657501, Brooklyn block 165 lot 7501, BIN 3397443, DOITT 1115315",
+     "use": "Check lot identity, residential count, construction year and 26 floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515223-01.pdf#page=76",
+     "use": "Bowery Valuation comparable 3, printed p75, 2022 sale, capture year unknown. Street view looking up Livingston shows narrow center stack, paired broad glazed stacks, brick piers, horizontal break and retail. Confirms 165/7501."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/3fad0cc0836d91d1617b0703a179da4e-full.webp",
+     "use": "StreetEasy via Zillow, capture year unknown. Street photograph at 225 shows dark double door flanked by sidelights, planters, silver sconces, dark plinth, paneled steel canopy and orange brick."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/ba/ba80798f878b82f81cc1a5a4ac98b554050e3bdc/the-addison-225-schermerhorn-street.jpg",
+     "use": "CityRealty elevated Schermerhorn photograph, year unknown. Two flat-topped wings, exposed plain brick ends, short vertical run of side windows, light slab edges at corners, lower wing bay rhythm."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 NYC_Orthos_2024 north up level 20 rows 394334–394337 columns 308789–308792. Three raised groups across north roof, notched southern bulkhead with scattered vents, shadowed court, pale broad neighbor east and narrower roofs west. Visual only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.dermotcompany.com/building/the-addison",
+     "use": "Dermot current property name, courtyard and 225 Schermerhorn entrance."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nybits.com/apartments/225_schermerhorn_st_bk.html",
+     "use": "NYBits links 236 Livingston and 225 Schermerhorn to The Addison."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/the-addison-225-schermerhorn-street/review/48591",
+     "use": "CityRealty alternate 230 Livingston address, 2011 completion and brick cladding."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.compass.com/building/236-livingston-st-brooklyn-ny-11201/282510283392507861/",
+     "use": "Compass alternate story count and 271 units."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/236-livingston-street/model.py",
+   "recipeSha256": "091c454a2e2d255f69e26e46a6171f3f8043bea082aa47b5802ee35a84849465",
+   "files": {
+    "landmarks/236-livingston-street.bkm": "6de2475018f2c9ce6e9715e60260afc2984cd49a94d2f367a1286cad2efe4527",
+    "landmarks/236-livingston-street-small.bkm": "9ac8a472d47ddaddbf8cb4c1a40adde50607c2e9257526883a8f9ff494513a03"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -58487,6 +59371,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/309-gold-street",
+   "audited": "2027-01-01",
+   "name": "BKLYN AIR",
+   "description": "BKLYN AIR, 309 Gold Street, Brooklyn. PLUTO counts 36 stories and 256 residences. The oriented NYC footprint spans about 53 by 31 m with a rounded southwest retail corner and a projecting northwest wing. Retained full plan to centimetre rounding with collinear points merged. Survey anchor within 2 cm of origin, only command 55 inside the 4 m square mask. No adjoining custom or pending party wall or cut. Matched the generated CityGML podium corners to BUILDING by shifting upper plans 0.12 m west and 0.90 m north and regularizing common edges by centimetres. Podium 9 m, south and north shoulders 109.6 and 110.4 m, 30 by 8.2 m central spine. Interpret 114.9 m inner roof and 118.3 and 121.2 m screen levels as an open well and sloped rim, versus 120.7 m nominal roof. Estimated 33 repeated tiers over the two-level storefront, four upper glass tiers above punched windows and a top amenity pavilion. Floor assignments, side and rear bays, vents, entrance, parking openings, pool, landscaping, tanks and mechanical housings are simplified visual estimates. No photographic geometry or textures.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+     "use": "NYC BUILDING object 69728, plan, centroid, bearing, constructed status and 396 ft roof check",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+     "use": "Six roof planes and anchor in new-york/3/1_-10/55, registered to BUILDING using outer podium corners",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3420828, DOITT 1263693, BBL 3001340001",
+     "use": "Lot identity, 309 Gold Street, one building, D6, 2013 and 36 stories",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/bklyn-air-309-gold-street/56871",
+     "use": "CityRealty listing checked 2026. Current name, 309 Gold, aliases 311 and 313 Gold, Oro 313, 175 Johnson and 78 and 80 Prince, tower and roof amenities."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://spothero.com/facility/3026/309-gold-st-parking?id=3026",
+     "use": "SpotHero garage directions checked 2026. Johnson and Prince access described as 172 Johnson and 89 Prince, distinct from listed lot aliases."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.compass.com/m3/fd10b5f7a7f058e9c0e1c9ad92def79791020e71.jpg",
+     "use": "Compass, undated street photograph. Gold lobby has a thin projecting canopy next to curved two-story retail glass. Cream south elevation with curved dark window stacks and a narrow western return."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static.wixstatic.com/media/853e8b_a62d2b2025a3411d803bc6054b42d5ec~mv2.jpg/v1/fill/w_650%2Ch_1156%2Cal_c%2Cq_85/oro-brooklyn-ny-primary-photo.jpg",
+     "use": "RGCE 313 Gold Street, undated street photograph. Rounded storefront beneath pale fascia, projecting dark horizontal ledges and small grilles below tripartite windows."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.skyscrapercenter.com/building/bklyn-air_nathaniel-lindsey1.jpg",
+     "use": "Nathaniel Lindsey via CTBUH, undated street photograph. Four punched columns on south face between two curved bays, glass upper band and crown rising to west."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8a/8a3b3262d6249ea4bfadef9f7167bd97fd7ac98c/bklyn-air-309-gold-street-00.jpg",
+     "use": "CityRealty, undated elevated photograph. North projection with two punched bays, rounded glazing and exposed glass wings."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394311–394314 columns 308795–308799. Pair of circular tank tops west of central equipment block, dark service well east, long pool on south shelf and patterned terrace to east. Separate Oro tower across Gold."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/309-gold-street/model.py",
+   "recipeSha256": "19beb8686cab6af4719ab8cb7640afdad7a3ebe5f327beddb01039781a0349f1",
+   "files": {
+    "landmarks/309-gold-street.bkm": "d52c464347bd2326d66c806d9fbccb5f58ff36f485902336641b2729a9b4bd3a",
+    "landmarks/309-gold-street-small.bkm": "0b33885595dc9a7d4b4123c103cd7f10880e390b059f05d5298dac090becd255"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/31-leonard-street",
    "name": "31 Leonard Street",
@@ -59373,6 +60346,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/339-adams-street",
+   "audited": "2027-01-01",
+   "name": "New York Marriott at the Brooklyn Bridge – South Tower",
+   "description": "Southern hotel addition only. South Tower is descriptive. The original hotel at 333 Adams and 350 Jay are in Renaissance Plaza (DOITT 127517). 339 is the retail address. NYC dates the building to 2005 and the developer reports the expansion opened in 2006. Footprint in city metres about 812 m², 31.07 m across with west/east returns 25.94/26.33 m, rotated -2.39843 degrees. Collinear points consolidated. The 278.79 ft roof field gives 84.98 m. Used CityGML terraces 30.9, 62.7, about 72.2 (72.2–72.8 corners simplified), 82.1, 85.2 and open screen rim 91.1 m at both scales. Registered roofs approximately 0.17 m west and 0.91 m north from tile geometry in street axes, straightening minor skews to fit the footprint and simplifying east ledges. The batch mesh of 345 Adams matches the oblique south edge within rounding (0.012 m² projected intersection). Both scales retain the footprint line. Its generated north wall lies about 0.9 m short, so no cut. Only target anchor (-0.024,-0.005) replaced. Second-floor bridge spans 12.16 m from y=13.066 through the projecting glass to the plaza wall at y≈25.22 in both meshes. Plant housing and tank seated at 85.20 m, fan rims at 89.35 m, blades at 89.58 m and lid at 89.50 m. Bridge width, arch, vertical clearance and lateral placement estimated. 24 levels interpreted as double-height storefront with mezzanine and 22 room rows. Bay widths, floor spacing, cladding, canopy, roof fans and tank, concealed east and south fenestration and night occupancy are estimates. No lettering. Photos used qualitatively only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3391417, DOITT 1000511, BBL 3001400160, objectid 296188",
+     "use": "Photogrammetric plan, Adams bearing, center, shared south boundary, construction date and roof height check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1000511, BIN 3391417, BBL 3001400160, tile 3/0_-10 command 76",
+     "use": "CityGML roof elevations and setbacks, registered against footprint. Compared generated boundary with adjoining DOITT 1000530, BIN 3392969 at 3/0_-11 command 291.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001400160, BIN 3391417, DOITT 1000511",
+     "use": "Brooklyn block 140 lot 160, address, H2 hotel use, 24 floors, 2005.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://muss.com/property/new-york-marriott-at-the-brooklyn-bridge/",
+     "terms": "reference-only",
+     "use": "Muss Development, hotel at 333 Adams, 2006 second tower and second-floor bridge."
+    },
+    {
+     "kind": "reference",
+     "url": "https://muss.com/property/brooklyn-renaissance-plaza/",
+     "terms": "reference-only",
+     "use": "Muss Development confirms the 24-story expansion and second-floor connection opened in 2006."
+    },
+    {
+     "kind": "reference",
+     "url": "https://muss.com/property/339-adams-street/",
+     "terms": "reference-only",
+     "use": "Muss Development current retail listing and facade address."
+    },
+    {
+     "kind": "reference",
+     "url": "https://muss.com/wp-content/uploads/2017/01/339-adams-slider-1080x324.jpg",
+     "terms": "reference-only",
+     "use": "Muss Development, January 2017 upload path, exposure date unknown. Street photographs show tan piers, green door framing, louvers and a thin copper-colored canopy. Full elevation shows projecting central lower bays and crown fins."
+    },
+    {
+     "kind": "reference",
+     "url": "https://images.squarespace-cdn.com/content/v1/58890829b3db2bd1e52cb6bd/1778087835648-TSMEAODZ61HP81NIFLRP/mc-nycbk-hotel-exterior--86396-61510_Classic-Hor%2B%281%29.webp",
+     "terms": "reference-only",
+     "use": "CitiesAlive 2026 conference exterior photograph, capture year unknown. Adams street-level view shows paired narrow windows on both sides of twin continuous dark mullioned bays, broad paired lower openings, layered cornices and glazed link."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.hotels-new-york.org/data/Photos/OriginalPhoto/17081/1708194/1708194454/photo-new-york-marriott-at-the-brooklyn-bridge-new-york-87.JPEG",
+     "terms": "reference-only",
+     "use": "Hotels New York nighttime exterior, year unknown. Separate bright rooms, open passage below bridge, stepped shoulders and tall central crown."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 rows 394318–394320 columns 308779–308782. Tower south of plaza passage and directly north of green hipped roof. Four lower corner platforms, central open enclosure with two fans west of round tan tank, recessed east side."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/339-adams-street/model.py",
+   "recipeSha256": "74c8822d833ec13b3c8fd74832f02e17dd85787654be29b2e0b6768ed65f6cdc",
+   "files": {
+    "landmarks/339-adams-street.bkm": "36bf50da3d9e34c60fe1c1aa09e03629c0fd472be0f7bf824eef3f17ed191f04",
+    "landmarks/339-adams-street-small.bkm": "a9d96bf1e7b005563e3d3cdb00e1b8aca63abf3d9ff8fbfbbc9253a52451f6ae"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/339-broadway",
    "name": "339 Broadway",
@@ -59544,6 +60606,101 @@
    "files": {
     "landmarks/34-walker-street.bkm": "f5b9a7bff5b0d87817d4137c1a7786319333133b8efa3fc22894f37282991544",
     "landmarks/34-walker-street-small.bkm": "2b3682ef1374d783c3dd1401949c221a8b53914d8a366a7eac4f8a01c70fb299"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/345-adams-street",
+   "audited": "2027-01-01",
+   "name": "Brooklyn Edison Building",
+   "description": "Brooklyn Edison Building, 345 Adams Street. The LPC identifies 372–392 Pearl and 11–17 Willoughby and the former lot 123. Used its 1922–26 two-phase history and 13 visible stories over PLUTO's 1960 and 14 floors. City footprint rotated -2.39 degrees, 79.85 m along Pearl, 28.80 m across Willoughby, widening to 31.07 m with the Adams jog. Collinear vertices consolidated. Compared in building axes, tile 291's south edge lies at -41.64 vs -40.74 m and its west faces about 0.16 m east of the footprint. Registered the survey steps and court approximately -0.16,+0.91 m and kept the street lines and slanted north boundary at the footprint. Planned 339 Adams shares this line. Its generated tile 76 starts near 38.19–38.59 instead of 39.11–39.50 m. Clip only the strip within our north edge. Replacement centered on anchor (-0.02,0.02), distinct from 339 at (1.79,52.33). Survey terraces at 9, 12.1, 28.4, 37.4 and 41.5–41.7 m, last pair simplified to 41.7. Used 59.3 m for ridge and 63.2 m bulkhead maximum vs 204 ft (62.18 m) footprint roof. Estimated hip slopes, eaves, chimney, interior court details, shop divisions, floor spacing, sash and ornament proportions. Abstracted relief, retail infill and mechanical units. Estimated 46 dentils on the exposed middle street walls from 35.93 to 36.43 m, projecting 0.34 m under the cornice. Court returns left plain. No signs or copied art.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3392969, DOITT 1000530, BBL 3001407503",
+     "use": "Outline, orientation, survey height and common boundary with 339 Adams (BIN 3391417, DOITT 1000511)",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3392969, DOITT 1000530, BBL 3001407503",
+     "use": "Roof levels, court, setbacks and bulkhead from tile 3/0_-11 command 291. Checked adjoining survey 3/0_-10 command 76 (BIN 3391417, DOITT 1000511) for intrusion.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3392969, DOITT 1000530, BBL 3001407503",
+     "use": "Lot identity, building count and floor cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=7",
+     "use": "NYC LPC designation report 2024, pp. 2–9 and 19. Identity, aliases, site, history, 16 plus eight Pearl bays and seventh entrance."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=20",
+     "use": "NYC LPC, Bilge Kose, February 2024. Willoughby and Pearl corner. Pale punched masonry above darker stone arches, dark sashes and strong projecting courses."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=21",
+     "use": "NYC LPC, Sarah Eccles, June 2024. South crown has three great arches and narrow flat-headed end lights."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=22",
+     "use": "NYC LPC, Sarah Eccles, June 2024. Pearl double-height arches with gridded heads and paired piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=23",
+     "use": "NYC LPC, Sarah Eccles, June 2024. Southwest blind wall between two narrow window stacks, open porch above, square shop bays north of court."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2680.pdf#page=24",
+     "use": "NYC LPC, Bilge Kose, February 2024. Adams side has irregular stepped window groups and a high central stack."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://muss.com/property/345-adams-street/",
+     "use": "Muss Development current listing checked 2026. Confirms continued retail use at Adams and Willoughby, renovated storefronts and two lower floors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto, level 20 rows 394319–394323 columns 308779–308783. Long green hip with west light court, smaller hipped bulkhead and chimney to its south, narrow equipment ledge and abutting separate flat roof at north. Visual observations only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/345-adams-street/model.py",
+   "recipeSha256": "54a0013ed5d95b940bf9ab05cbcec2012675964efa397648ad531ba802def797",
+   "files": {
+    "landmarks/345-adams-street.bkm": "831059aa42fb6663e0f9f366556a2ad1b6cef274872b6f0ec7270b280960ce26",
+    "landmarks/345-adams-street-small.bkm": "03afaa4de1cd8eb2ad43a3e0d56cfdee23b5b35d5a02153e5a2b011f690324e4"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -59915,6 +61072,309 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/365-jay-street",
+   "audited": "2027-01-01",
+   "name": "Old Brooklyn Fire Headquarters",
+   "description": "Old Brooklyn Fire Headquarters (Jay Street Firehouse), 365–367 Jay Street, now residential. Single 1892 landmark, PLUTO six floors including upper accommodation. The six-vertex NYC footprint is about 30.44 m deep by 13.92 m at Jay with a 2.45 m south recess. Local axes rotated -1.898 degrees. Measured tile 0_-11/290 anchor within 0.03 m of origin, isolated 3 m replacement mask. CityGML sits about 0.15 m east and 0.91 m south of footprint. Restored west, east and stepped south lines, including the 10.1 m return, meeting command 219 at y about -7.54. North boundary follows the built 351 Jay podium wall at y 5.45 instead of footprint 6.38 through both detail levels. Its small projecting 18.8 m coping stays in place. No adjoining masks or cuts. Interpreted 23.6 and 28.3 m roofs as rear deck and stepped service wing, 32 and 39.3 m as tile hip peaks (NYC footprint roof 127.296 ft or 38.8 m). Front split adjusted within survey roof zones to suit tower and party line. Estimated eaves, slopes, floor spacing, brick and sandstone palette, simplified round shafts, arch rings, checkerwork, balcony, finials, vents, plant and less visible rear openings. Occupancy illustrative. Southern generated neighbor appears taller at the street than the photographed storefront and is retained unchanged. Tested frame 320 with a 71 degree bearing and 34 degree pitch to clear the opposite block in the portrait opening. One side orbit is obstructed by neighboring high-rise geometry. Near 4303 triangles and 5163 compressed bytes, far 2123 triangles and 3660 compressed bytes.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000324, DOITT 237724, BBL 3001470002",
+     "use": "Photogrammetric outline and placement, roof height check, party lines and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000324, DOITT 237724, BBL 3001470002",
+     "use": "CityGML roof partitions and elevations via full-detail tile 0_-11 command 290, checked against adjacent command 219.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000324, DOITT 237724, BBL 3001470002",
+     "use": "Lot address, 1892 date, six floors, residential use and landmark status.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://thenyhc.org/projects/jay-street-fire-house-affordable-housing/",
+     "terms": "reference-only",
+     "use": "New York Housing Conference renovation account, 1892 headquarters and conversion to affordable housing."
+    },
+    {
+     "kind": "reference",
+     "url": "https://theclio.com/entry/143891",
+     "terms": "reference-only",
+     "use": "Clio, Old Brooklyn Fire Headquarters apartments, paired address 365–367 Jay Street."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.nyc.gov/assets/finance/downloads/pdf/scrie/tac_reports_landlords/2026_tac_reports/scrie_tac_report_calendar_2026_brooklyn.pdf",
+     "terms": "reference-only",
+     "use": "NYC Finance 2026 Brooklyn property listing confirms continuing residential address at 365 Jay."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Downtown_Brooklyn_May_2023_01.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 01. Southwest street view, buff masonry and darker south return, distinct pitched roofs, 367 by arch and 369 next door."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Downtown_Brooklyn_May_2023_02.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 02. Tower loggia, recessed rounded arch, pierced parapet of balcony and small conical corner caps."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Downtown_Brooklyn_May_2023_04.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 04. Narrow paired lights at left, taller grouped shafts framing broad right windows and irregular side lights."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Downtown_Brooklyn_May_2023_08.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 08. Three broad paired rows above rusticated base and smaller upper gallery under cornice."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Downtown_Brooklyn_May_2023_10.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 10. Clustered columns, checker course and raised lintel keys."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Downtown_Brooklyn_May_2023_11.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 11. 365 plaque, recessed wooden doors within banded arch on pale footings."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Downtown_Brooklyn_May_2023_15.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 15. Transoms, paired dark sash, stone voussoirs and thin window guards."
+    },
+    {
+     "kind": "reference",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Downtown_Brooklyn_May_2023_17.jpg",
+     "terms": "reference-only",
+     "use": "Wikimedia Commons, Downtown Brooklyn May 2023 17. Five gallery divisions, overhanging stone cornice, eyebrow and red tiled roof."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York OTI 2024 orthophoto, level 20 rows 394320–394322 columns 308784–308786. Two red hipped roofs on west front, pale flat deck behind, irregular plant near hips, low south step and close north podium. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/365-jay-street/model.py",
+   "recipeSha256": "be06ea5a9a8bb76fe2e77c4d635417980fb30d45aa7ded075497ef5b2a56ab3c",
+   "files": {
+    "landmarks/365-jay-street.bkm": "4381cb3cddeeae05c50ca100924553a0c88367d17472bbcc59b0f47efba99bb9",
+    "landmarks/365-jay-street-small.bkm": "0d2148fdcac314560036daf729f3509518e60960637b58e844d7512cf07d44c6"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/368-jay-street",
+   "audited": "2027-01-01",
+   "name": "NYU 370 Jay Street",
+   "description": "NYU 370 Jay Street, formerly the Transportation or Transit Building. PLUTO lists one W6 building at 368 Jay with 13 floors. Its 1970 year conflicts with contemporary histories of the earlier transit building. Used the polygon rather than the inconsistent area attribute. Projected area 3683 m², 108.22 m along Jay, south width 25.37 m expanding to 56.60 m north, angle -2.18 degrees. Aligned tile CityGML to footprint by about -0.16 m local X and +0.91 m Y, squaring centimetre noise. Survey planes 47.6 m main, 23.4 m north wing, 59.9 m cross wing (footprint height 194.26 ft or 59.21 m), rear steps 5.7/7.3/13.8/23.8 m. Used the modern roof plant arrangement with approximate heights guided by 51.9 and 27.1–31.3 m survey tiers. Highest equipment estimated at 62.55 m on the cross wing. The 4 m square mask catches command 66 at local (0,0.02) only. Command 67 at (-21.45,-13.37) has a low edge near -5.77, clipped inside our -5.95 wall only. No pending adjoining lots. 25 Willoughby meets -5.95 at the front and its rear extension stands back 0.18 m. No mask over it. Estimated 34 long bays, seven end bays, 12 window rows over the arcade, five over the north lobby, rear openings and blind service walls, entrance and subway recess dimensions, equipment, finishes and shade depths. Simplified mullions and fins. Each detailed shelf spans its window width and seats 0.04 m into the wall at 1.55 m above sill, projecting an estimated 0.32 m on the first three window rows and 0.59 m above. Occupancy illustrative, no signs or artwork.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+     "use": "Photogrammetric outline, centroid, bearing, roof height and survey replacement.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+     "use": "Roof levels and terraces from tile 3/0_-10 command 66. Checked adjoining DOITT 367447 BIN 3000261 command 67 for intrusion.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000262, DOITT 241372, BBL 3001400111",
+     "use": "Brooklyn block 140 lot 111 label, class, building count, frontage, depth and floor count cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.mitchellgiurgola.com/portfolio/projects/370-jay-street-nyu/",
+     "use": "Renovation architect confirms former MTA headquarters, NYU reuse, new roof mechanical plant and facade upgrades."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://itp.nyu.edu/itp/event-itp-ima-winter-show-2026/",
+     "use": "NYU December 2026 event identifies occupied floors and current 370 Jay address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://en.wikipedia.org/wiki/370_Jay_Street",
+     "use": "Name variants, Jay and Willoughby corner and Pearl Street side."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/architecture/building-of-the-day-370-jay-street/",
+     "use": "Earlier construction history, 1950–51."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.mitchellgiurgola.com/wp-content/uploads/2018/11/2022AV25-008b-1200x990.jpg",
+     "use": "Albert Vecerka/Esto via Mitchell Giurgola, November 2022. Northeast dusk photo shows seven openings across the end, horizontal transoms, lower plaza wing with five rows above glazed base and pale colonnade."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Jay_St_Willoughby_St_td_%282018-07-07%29_07_-_370_Jay_Street.jpg",
+     "use": "Wikimedia Commons, July 2018, Jay and Willoughby view. Pale stone, individual silver horizontal shades on dark openings, thin projecting roof lip and recessed subway corner."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jay_St_Bklyn_td_10_-_370_Jay_Street.jpg",
+     "use": "Tdorante10 via Wikimedia Commons, March 2018, southern arcade. Square piers at double window cadence, two-tone fascia, glazed subway lift and deep soffit."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto, level 19 columns 154390–154393 rows 197159–197161. Long white eastern bar with repeated white housings and dark parallel ducts, transverse pale return with a smaller housing, darker northwest plant and lower service edges beside Willoughby. Visual comparison only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/368-jay-street/model.py",
+   "recipeSha256": "ad96fc16468eb4662145924fe2280f2b5a2c54166d3831227dcf3b8136c276e7",
+   "files": {
+    "landmarks/368-jay-street.bkm": "55cdc434b937caf7c228d72f234dc9086b30fa27f53ff4f6807f1f30a47164ae",
+    "landmarks/368-jay-street-small.bkm": "56e723e97422b4f215a3b5e886679fccd85c5b4553bae6bad2762805f81f2055"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/372-fulton-street",
+   "audited": "2027-01-01",
+   "name": "Gage & Tollner",
+   "description": "Gage & Tollner, 372–374 Fulton Street. Single 1875 four-story landmark per PLUTO. Photogrammetric outline simplified at collinear points to 10.64 × 40.22 m, rotated -26.79 degrees. PLUTO 26.3 ft frontage and 55 ft depth do not describe the survey envelope. Use the matching footprint and CityGML width, not lot dimensions. Roof field 56.87 ft (17.33 m), tile decks 17.4, 10.7 and 7.7 m. Translated tile corners about 0.15 m west and 0.93 m north to register both levels with the footprint, keeping the upper rear jog. East wall follows planned 376 shared line. Current generated 252 sits roughly 0.55 m beyond that line, so a temporary gap remains until replacement. West adjoining demolition site has no touching custom or survey mesh. Only anchor 253 near local (0,0) masked, next anchor (7.52,-3.8) outside. Entrance, mouldings, colors, floor spacing, rear openings, roof units and possible skylights estimated. Temporary shoring, signage and interiors omitted. Original geometry, no imagery reproduced.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+     "use": "Photogrammetric footprint, shared line with 376 Fulton (BIN 3000427, DOITT 474583), position and roof height",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+     "use": "Roof steps and mask anchor check in 3/0_-11 command 253, compared with 252 (DOITT 474583, BIN 3000427)",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000426, DOITT 670035, BBL 3001540017",
+     "use": "Check landmark, floors, year, address and frontage discrepancy",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://order-site-images-dev.imgix.net/04bbdf8b-0f7b-44dc-84e9-bb372ac0e41c/GT_EDIT_05.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=70&rect=0%2C0%2C6240%2C4160&w=1320",
+     "use": "Order Design, restored storefront photo, 2021 reopening era (capture year unconfirmed). White paired 374 doors left, white column beside glazed bay and dark wood 372 entrance with brass rails."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://eatthisny.com/wp-content/uploads/2022/07/IMG_4746.jpg",
+     "use": "Eat This NY, July 2022 publication. Close view of 372, pale half curtain, suspended bowl light and horizontal slats over door."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://order-site-images-dev.imgix.net/04bbdf8b-0f7b-44dc-84e9-bb372ac0e41c/EXTERIOR_BHS.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=70&rect=0%2C0%2C3000%2C2127&w=2200",
+     "use": "Brooklyn Historical Society via Order, archival photograph, year unknown. Three sash bays above a bracketed continuous frieze projecting over paired round columns, off-center entrance and two shop windows."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/0836.pdf",
+     "use": "NYC LPC LP-0836 (1974), block and lot, 372–374 Fulton, four floors, brownstone trim, corbel sills, modillions and neo-Grec painted storefront."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.gageandtollner.com/",
+     "use": "Operator site checked December 2026. Gage & Tollner at 372 Fulton, Sunken Harbor Club upstairs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://newyorkyimby.com/2026/12/excavation-underway-for-443-unit-skyscraper-at-356-fulton-street-in-downtown-brooklyn.html",
+     "use": "NY YIMBY, December 2026, confirms survival and temporary bracing during neighboring excavation."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308781–308784 rows 394325–394328. Pale front deck beside darker narrow 376, fixtures along west edge, shadowed stepped back with small rectangular roof features and bright rear plant. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/372-fulton-street/model.py",
+   "recipeSha256": "d68f300f5121bdef1601b88c64982690279b378269797ee34228707829de79bb",
+   "files": {
+    "landmarks/372-fulton-street.bkm": "9870a506734d813ef98df1db804e8d940476c7b521ccd492eea9095bf44e05b0",
+    "landmarks/372-fulton-street-small.bkm": "9bcf9580be36a6b938db5c9c8bd74e05585e02ac3b0d2c71566c284ce2920da7"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/375-pearl-street",
    "name": "375 Pearl Street",
@@ -59979,6 +61439,95 @@
    "files": {
     "landmarks/375-pearl-street.bkm": "dc1d6c9422e9f88d2632b6d66d6d284ec0a650cf799135c5593b4be3095710c1",
     "landmarks/375-pearl-street-small.bkm": "f81454dabbb61e2a4799c4838dc5b178ee38b7b2fae3689303da281add7ba59d"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/376-fulton-street",
+   "audited": "2027-01-01",
+   "name": "376 Fulton Street",
+   "description": "376 Fulton Street, Brooklyn. Five-story cast-iron commercial loft between 372–374 and the Smith Street corner. Brownstoner dates it to 1873 despite the 1920 tax and footprint dates. Model represents the shuttered frontage before temporary construction protection. The extent of any recent partial demolition or bracing is unknown. NYC polygon projects to 6.264 by 40.218 m (252 m²), long axis N26.774°E. Used this instead of PLUTO's nominal 25.5 by 110 ft or the inconsistent shape_area field. Roof 74.852 ft (22.82 m), CityGML 22.7 m main and 7.9 m rear with 7.91 m tail. In local coordinates registered main front y19.36 vs 20.11 and sides x−2.58/+3.65 vs ±3.132. Restored the footprint at both levels, shifting the step from −12.98 to −12.20. Replace only anchor (−0.03,0). Planned 372 meets x−3.132, trim only its generated intrusion to x−2.58 within this lot. East generated corner begins at x3.64 or farther, leaving about half a metre of survey registration gap outside the lot. No change to that structure. No adjacent custom mesh reported. Castings, floor divisions, dormers, rear openings, roof colors and small plant and hatch placements are estimates. No copied window graphics, text or temporary sheds.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+     "use": "Photogrammetric outline, center, roof height and shared boundary with BIN 3000426, DOITT 670035.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+     "use": "Registered roof levels and rear step in 3/0_-11/252. Checked adjacent commands 253 (BIN 3000426, DOITT 670035) and 239 (BIN 3329436, DOITT 798624) for wall offsets and masks.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+     "use": "Brooklyn block 154 lot 18, street address, retail class, five stories and single building.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.brownstoner.com/architecture/building-of-the-day-376-fulton-street/",
+     "terms": "reference-only",
+     "use": "Brownstoner, 2014. Cast iron, Second Empire, former Balch-Price and Crazy Eddie's location, historical date and photo date."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2014/07/376-Fulton-St.-SB-PS.jpg",
+     "terms": "reference-only",
+     "use": "Brownstoner, 2006 photo. Three tiers of segmental arches with wider center openings, small central balustrade, three triangular dormer caps and pale shutter surround."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2023/10/downtown-brooklyn-gage-and-tollner-block-fulton-street-may2020-sdevries-8.jpg",
+     "terms": "reference-only",
+     "use": "Susan De Vries for Brownstoner, May 2020. Address 376 on fascia beside Gage & Tollner, single broad metal shutter, blue-covered openings with red transom frames, pale columns and deep repeated brackets below mansard."
+    },
+    {
+     "kind": "reference",
+     "url": "https://newyorkyimby.com/2026/03/construction-equipment-on-site-at-356-fulton-street-in-downtown-brooklyn.html",
+     "terms": "reference-only",
+     "use": "New York YIMBY, March 2026. Identifies 372 and 376 as holdouts in the redevelopment."
+    },
+    {
+     "kind": "reference",
+     "url": "https://buildnyc.ai/building/376-fulton-street-brooklyn-3000427",
+     "terms": "reference-only",
+     "use": "BuildNYC, 2026. August inspection of standing masonry and parapet at this BIN."
+    },
+    {
+     "kind": "reference",
+     "url": "https://sinra.ai/projects/permits/general-construction-376-fulton-street-brooklyn-573173021",
+     "terms": "reference-only",
+     "use": "Sinra, 2026. Temporary bracing and partial demolition permit, no inference of completed work."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394325–394328 columns 308781–308784. Narrow dark roof between broader restaurant roof and bright corner roof. Crosswise break behind street edge, light square feature toward back and shadowed rear extension. Equipment identity unclear."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/376-fulton-street/model.py",
+   "recipeSha256": "80190b8dfbb9d79cfb8476429563126d14774f9a7bbf735a806b6317642c9c1e",
+   "files": {
+    "landmarks/376-fulton-street.bkm": "b0caf0ec07809b241d2593434bad4c1dfeeff81fb73ba1ea7e10dc1f0607c506",
+    "landmarks/376-fulton-street-small.bkm": "7f7ee7e8376e9b91eea0c86be5b09d403170102764fea92dfb7945f654ab512f"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -63466,6 +65015,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/485-fulton-street",
+   "audited": "2027-01-01",
+   "name": "Oppenheim Collins Building",
+   "description": "Former Oppenheim Collins store, modeled before redevelopment. PLUTO reports one 1921 O5 building, five floors. Four visible stories follow the photographs and DOB existing-story count. No fifth full street floor inferred. The full demolition filing still shows objections on review, despite mechanical means approval. Tenants and precise current storefront finishes are uncertain. The footprint ring, not the inconsistent scalar area, gives about 2646 m², 33.58 m straight Fulton, 37.96 m Lawrence and 29.07 m Bridge with a rounded return. Axes rotated -2.769 degrees. Footprint roof field 91.30 ft (27.83 m) is intermediate. Tile 3/1_-11 #69 supplies main deck 23.9 m and raised volumes at 26.9, 27.9, 28.2, 28.3, 28.4, 30.3 and 30.9 m. Roof outlines simplified in local axes after shifting CityGML 0.13 m west and 0.91 m north from matched Fulton tip and Bridge corners. Only #69 anchor (0,-0.02) in 4 m square. No cuts. Pending 487 Fulton joins x=8.074 from y=-35.01 to -15.97 at both levels. Generated #68 currently stands about 0.17 m outside this line and #65 about 0.90 m south of the return. Kept these registration gaps outside the footprint. #70 follows the stepped NW boundary. Checked compiled 388 Bridge podium at both scales in local axes. Retained north wall at y=19.945 (survey 19.947 rounded to 5 mm) against y=19.950–19.986. Both levels clear the combined projections with five panel pockets, including narrow mullion, transom and four pier recesses at z=0.335–6.09 m, and tapered belt pockets only at 6.27–6.625, 10.83–11.175 and 14.465–15.21 m (minimum y=19.640, 19.865 and 19.730). No change to street line. Shopfront scheme recalls leasing photo, not confirmed current occupancy. Estimated bay modules, parapet, muted shop colors, mechanical arrays, vents and cornice relief. Bridge elevation extrapolated from main elevations. No signage reproduced.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000404, DOITT 744445, BBL 3001520006, object 38728. Shared line with BIN 3000403 DOITT 403467. Context BIN 3000405 DOITT 712754 and BIN 3000400 DOITT 836049.",
+     "use": "Photogrammetric footprint, orientation, replacement anchor and height check, survey party walls.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 744445, BIN 3000404, BBL 3001520006, tile 3/1_-11 command 69. Context DOITT 403467 and 836049 (68 and 65).",
+     "use": "Main deck and raised roof faces, registration and adjacent wall checks.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3001520006, BIN 3000404, DOITT 744445",
+     "use": "Lot address, commercial use, age and reported floor count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=3000404",
+     "use": "NYC DOB NOW job filings checked 2026-12-28 for identity and status only. 151 Lawrence, 400 and 402 Bridge and 485 Fulton share this BIN. B01426676-I1 lists four existing stories and objections, S3 approves mechanical means.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.jll.com/en-us/newsroom/jll-arranges-sale-of-downtown-brooklyn-development-site",
+     "use": "JLL September 2026 sale announcement distinguishes the two-property redevelopment site including 147 Lawrence from this corner building.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://assets-global.website-files.com/5984c80171c466000135086d/63b45ea821271a14867edece_485%20Fulton%20Street%20Block%20v12.pdf#page=1",
+     "use": "KSR 2023 leasing brochure, straight-on Fulton storefront photograph, PDF object 633, capture year unknown. Eight tall metal bays above three storefronts with different widths, pale surround in middle, dark eastern portal and tan western base.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://hushstreet.com/wp-content/uploads/2026/10/oppenheim-collins-485-fulton-1024x683.jpg",
+     "use": "Tdorante10, December 2022 via Hush Street, corner photo. Curved gray return, tall three-part windows with decorated iron spandrels, dentils below projecting balustrade, paired attic openings and raised crest. Former Oppenheim Collins Building.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://hushstreet.com/485-fulton-street/",
+     "use": "Hush Street 2026 caption identifying former building and December 2022 street photo.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308786–308790 rows 394325–394329. Pale fan-shaped roof at rounded southwest corner, banks of machinery near Lawrence and north center, long NW bulkhead, two rectangular raised roofs toward Bridge and a narrow adjoining Fulton roof at southeast notch. Qualitative only.",
+     "terms": "reference-only"
+    },
+    {
+     "kind": "reference",
+     "url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?bin=3000404",
+     "use": "NYC DOB NOW approved permits checked 2026-12-28. None of the 13 entries for BIN 3000404 is for full demolition. This supports continued existence with the October report but cannot rule out recent work or reporting lag.",
+     "terms": "reference-only"
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/485-fulton-street/model.py",
+   "recipeSha256": "66d3ab8d38a8c70fdff1ac238e071fd056a462c91e9d1a26df00f22bb49558da",
+   "files": {
+    "landmarks/485-fulton-street.bkm": "f40a598e5105339bef4443a8a1b6daa99a2100bfb5f6eb5f74ad95a2c526549d",
+    "landmarks/485-fulton-street-small.bkm": "ae9d5d4d5f03cca5d0b16b15a44e303eabe75ca8eb9b113941e686e89c76945d"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/485-lexington",
    "name": "485 Lexington Avenue",
@@ -63539,6 +65177,89 @@
    "files": {
     "landmarks/485-lexington.bkm": "9c3c63bca8afb754572c143ec24cef284c4514074ca13481f05e8ddad1235a03",
     "landmarks/485-lexington-small.bkm": "772e8854645852f18ff4fecb38c1c237947919bde312b826a0e67da6c16ce580"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/487-fulton-street",
+   "audited": "2027-01-01",
+   "name": "487 Fulton Street",
+   "description": "487 Fulton Street, Downtown Brooklyn. PLUTO 1920, K4, four stories, one building. Optimum Fulton occupies the signed 487 entrance between 485 and 489. Projecting all four NYC coordinates yields 119.52 m², consistent with the lot and building dimensions in PLUTO. The shape_area field 208.25 does not match this ground area and was not used. Street width 6.54 m running 29.97 degrees south of east, west/east depths 19.04/22.03 m and back 5.82 m. Footprints roof 46.34 ft (14.12 m deck), CityGML main plane 14.4 m taken at coping and NW 2.88 by 3.13 m rise to 18.3 m at both levels. Interpret rise as stair head. Shift survey roof registration about 0.14 m west and 0.91 m north to the footprint, keeping the actual Fulton line and exact common west wall with pending 485. No adjacent custom surface. Replace only command 68 at (-0.023,-0.011) m. Convex footprint cut trims only intruding generated shell from 69 on west (~0.18 m across) and 65 at rear (~0.91 m), preserving anchors (-9.77,26.74) and (16.60,1.36). East 67 anchor (6.04,-1.82) and stepped 11.8/6.9 m roofs stay outside with a narrow registration seam. Estimated silver panel continuation above photographed portion based on concealed frontage in successive shop views. Full upper treatment, masonry finish, coping, stair details, equipment types, positions and heights approximate. One illuminated right display of three shop bays in both meshes, remaining glass dark. No signage, artwork or photo geometry.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000403, DOITT 403467, BBL 3001520005, object 285862. Adjoining BIN 3000404 DOITT 744445",
+     "use": "Position, complete polygon, roof height check and common line with planned 485 Fulton.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "Brooklyn BBL 3001520005 (BIN 3000403, DOITT 403467)",
+     "use": "Lot name, four stories, class and construction year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 403467, BIN 3000403, BBL 3001520005. Tile 3/1_-11 command 68. Surrounding DOITT 744445, 836049, 611884 (69, 65, 67)",
+     "use": "Survey roof tiers, bulkhead plan and heights. Compare generated walls and anchors for clipping and replacement.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.optimum.com/locations/store/optimum-brooklyn-ny-8499/",
+     "use": "Optimum Fulton, current listing reviewed 2026. Active Brooklyn shop at 487 Fulton St, store 8499."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://d1erhn8sljv386.cloudfront.net/EmZMqwxzUsVpifCBKupkUGknMWY=/fit-in/1200x0/https://s3.amazonaws.com/lmbucket0/media/business/Fulton_8499_Store_Front.ae9124b9dfe5dc32a2c736ee381cb918d64973c0.jpg",
+     "use": "Optimum store 8499, photo year unspecified. 487 above central paired doors, elevated display sills, metal gate hood with dark right end and cool silver panels."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://a.mktgcdn.com/p/10kImeyNfs826MRUZHR2H6a_xqw1614V2XKoIeKCumg/1868x4000.jpg",
+     "use": "Optimum business listing photo, Yext CDN, February 2023 per EXIF. Separate sidewalk view with display board and customer. Center seam and horizontal joints in solid fascia, narrow dark perimeter frame and central transom."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.solil.com/wp-content/uploads/2023/05/489-Fulton-Street.pdf",
+     "use": "Solil, 489 Fulton leasing photograph published 2023, page 1. Adjacent ochre shop marked 489, pale panelled shop immediately left with leasing banner and gate, no exposed second floor glass there."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/downtown/fultonstreetmall/11487-491fultonst.jpg",
+     "use": "Bridge and Tunnel Club, 22 March 2007. Historical 487–491 order, former Hot Spot Cellular frontage to left of Cool Cat with large opaque covering above ground shop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC Office of Technology and Innovation, NYC Orthos 2024, level 20 columns 308787–308789 rows 394326–394329. North up, narrow light roof immediately east of broad corner roof, oblique south front, pale elongated object toward front and smaller forms at back beside dark roof to east. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/487-fulton-street/model.py",
+   "recipeSha256": "dcdbfb03f5aba312933122cb9d77518bd58f89351121675743032dcbb4377736",
+   "files": {
+    "landmarks/487-fulton-street.bkm": "de21fcf414d9dccdefa458f0015c1bb470a40a24c76d88b7f1529e9972fde295",
+    "landmarks/487-fulton-street-small.bkm": "dc5a02f56ff878d7b4d67dde39b46c4236d559432c8ba4c2a69ce63be704abba"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -64702,8 +66423,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/52-gansevoort-street",
    "audited": "2027-01-01",
+   "id": "new-york/52-gansevoort-street",
    "name": "52–58 Gansevoort Street",
    "description": "One 1905 K2 building on block 643 lot 49, PLUTO 52 Gansevoort, including the 58 storefront. NYC footprint spans 27.51 x 25.81 m at 0.316 degrees in the city projection. Modeled as 27.49 x 25.81 m at 0.317 degrees north of east, centered at -74.00703871, 40.73918796. Collinear points simplified to four corners. Use the footprint rather than rounded PLUTO 92 x 88 ft. Tile -3_0 command 12 anchor (+0.022,+0.022) and coarser anchors inside 2 m square, no others inside. No planned or custom adjoining surfaces. West generated wall agrees within 3 cm at full detail, east wall about 0.15 m east and 0.9 m south of street corner. Keep both NYC lines, no survey shifts or cuts. Coarse quantization and simplified neighbors retained. The generated west neighbor is lower than the taller building visible in the street photos. Stepped lidar proxy 7.2 m front, 4.2 m back split near y=0. Model those levels with estimated terrace break at y=-3.1 for broader plant zone and recessed glass doors. Footprints 27 ft (8.23 m) used for wing parapets, raised center 8.64 plus coping. Rail tops 8.83 m both levels. Estimated 20.54 x 3.85 m projecting canopy, openings, finishes, weathering colors, roof ducts, small roof lights, terrace furnishings and planting. Hidden rear base treated as plain masonry. Camera frame 420 and bearing 236 degrees for the long north storefront in portrait. No lettering or photo textures.",
    "checked": "2026-12-28",
@@ -66306,8 +68027,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/57-gansevoort-street",
    "audited": "2027-01-01",
+   "id": "new-york/57-gansevoort-street",
    "name": "RH Guesthouse New York",
    "description": "RH Guesthouse New York at 55 Gansevoort, also 57–61, PLUTO 57. H2 five stories. RH and PLUTO give 1887 versus footprint 1910. The full city footprint in pack metres gives 334.16 m², 31.86 m straight frontage at 0.38 degrees and 15.32 m west depth. Used the 62.36 ft (19.01 m) roof and CityGML 18.5 m main plane as cornice limits. Command 17 roof displaced roughly +0.11 east, -0.92 north relative to footprint, so both levels follow the footprint throughout. Its old 22.9 m east bulkhead is absent on the 2024 pool deck. Estimated rear plant up to 22.39 m instead. Only anchor (-0.02,-0.02) masked. Commands 16 and 33 meet west and tip boundaries within survey rounding without intrusion, no custom or planned adjoining meshes listed. No cuts. Full-height blind lot walls assumed where unverified. Original estimates for bay spacing, sash, trim, dining enclosure, canopy, plant, pools and furnishings. No imagery incorporated.",
    "checked": "2026-12-28",
@@ -67923,8 +69644,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/67-gansevoort-street",
    "audited": "2027-01-01",
+   "id": "new-york/67-gansevoort-street",
    "name": "Maison du KREWE – 67 Gansevoort Street",
    "description": "Maison du KREWE NYC flagship, signed 67 Gansevoort between 69 and the lower restaurant frontage toward 63. PLUTO lists one 1887 O5 building, three floors and nominal 25 by 80 ft dimensions. Projected NYC photogrammetric ring governs: 178.21 m², 7.640 by 23.327 m rotated 0.377 degrees CCW, collinear points simplified. Tile 3/-3_0 command 15 anchor (-0.032,0.010) alone inside 1 m square. Its CityGML street corners sit roughly 0.14 m east and 0.92 m south of the footprint. Restored the entire plan to the footprint at both scales, retaining 18.2 m upper depth and 5.12 m rear return at 4.1 m. Interpreted tile 10.2 m upper plane and 37.26 ft footprint height as a low roof behind higher trim, estimating deck 10.48 and cornice crest 11.36 m. Planned 69 shares the west footprint edge. Its generated two heights extend 0.11–0.15 m inside, east shell agrees within 2 cm, northern angled shell tip intrudes about 0.14 m. Interior-only cut preserves external portions and anchors (-7.78,-0.05), (10.22,-0.36), (2.53,27.32). No adjacent custom mesh identified. Bay sizes, sash and hood depths, suspended open frame, side openings, unseen rear windows, roof curbs, mechanical housings and ducts are interpretive. No graphics or lettering reproduced.",
    "checked": "2026-12-28",
@@ -68279,8 +70000,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/69-gansevoort-street",
    "audited": "2027-01-01",
+   "id": "new-york/69-gansevoort-street",
    "name": "69 Gansevoort Street (Former Florent)",
    "description": "Former Florent / R&L Restaurant at 69 Gansevoort, existing 2026 condition. No proposed extension or mockup. NYC footprint corners give 7.895 by 23.33 m at 0.377 degrees CCW, preferred over nominal PLUTO 25.24 by 75 ft. Two floors at rear. CityGML planes 3.7 and 6.6 m, break 11.08 m from street. 25.65 ft (7.82 m) footprint height used as approximate equipment height, maximum 7.86 m both levels. Parapets (street top 4.93 m), sash spacing, entrance recess, colors, roof fittings and condenser sizes estimated. One lit display pane of four primary storefront panes and one of four openings on each upper face at both levels. Tile 3/-3_0 command 14 anchor about (-0.01,0) alone in 2 m replacement. Shell corners about 0.13 m east and 0.94 m south of footprint. Register both planes to footprint and meet planned 817 Washington west and 67 Gansevoort east there. Cut only 0.18 m inside west boundary to trim generated 817 and rear corner of 823 Washington, keeping anchors (-16.45,0), (-16.01,14.56). Generated 67 anchor (7.74,0.06) retained, temporary east seam until adjoining model. No existing custom neighbor.",
    "checked": "2026-12-28",
@@ -70272,8 +71993,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/785-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/785-washington-street",
    "name": "785 Washington Street",
    "description": "785 Washington Street, the single residence between 783 (95 Jane) and 787 in the Greenwich Village Historic District. Both municipal records give 1873, PLUTO gives three stories and a 2003 alteration. NYC footprint corners relative to the listed center are SW (-8.25,-3.66), SE (8.07,-3.74), NE (8.10,3.69), NW (-7.91,3.77) m, about 7.44 by 16.16 m. CityGML west endpoints are about 0.11 m east and 0.90 m south of these, east ends about 0.13 m east and 0.92 m south. With no planned or custom neighbors, use the surveyed tile outline shared with 219 south, 221 north and 223 east for both levels, extending the NYC west line to the surveyed joins and simplifying collinear points. This avoids a gap south and cutting open the higher building north. Only the 220 anchor at (0,-0.007) is replaced. The 11.53 m footprint roof plus coping meets the 12 m front survey plane, dropping after about 6.5 m to 8.8 m at rear. Flue tips estimated 12.58 m. Window and door proportions, canopy projection (3.6 m), rear glazing, venting, roof ribs, plant and possible skylight are interpretations. Two of ten upper front sections lit at both scales. Photos used only for visual facts.",
    "checked": "2026-12-28",
@@ -70414,8 +72135,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/799-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/799-washington-street",
    "name": "Goldcrest Post — 799 Washington Street",
    "description": "Goldcrest Post, 799–801 Washington Street (85–87 Horatio), one 1910 six-story warehouse converted to offices. PLUTO frontage/depth 42.5/90.75 ft. Projected footprint with collinear subdivisions omitted measures 12.88 m on Washington and 28.38 m on Horatio, tapering to 27.78 m north. 72.46 ft roof gives 22.09 m, modeled deck 22.10 with parapet to 22.4 and CityGML enclosures to 24.6 and 26 m at both scales. Shifted generated roof outlines about 0.12 m west and 0.91 m north to register with the actual wall corners. East enclosure simplified inside wall. One metre square mask at local (0,0) captures only 222 (0,0.02). No adjacent custom or planned walls. East 225 begins about 0.1–0.15 m outside the survey wall, retained that seam. North 7 starts at y 6.454, clipped only its centimetric intrusion up to the footprint line. Party elevations treated as plain brick where uncertain. Floor divisions, sash, crown, dock, ramp, canopy and access details estimated. Garden, paving, mechanical group, finishes and rooftop openings illustrative. Original geometry, no photo-derived dimensions.",
    "checked": "2026-12-28",
@@ -71315,6 +73036,77 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/81-willoughby-street",
+   "audited": "2027-01-01",
+   "name": "81 Willoughby Street",
+   "description": "Former New York and New Jersey Telephone and Telegraph Building, 81 Willoughby Street (119–127 Lawrence Street). One eight-story 1898 building. NYC footprint about 32.20 by 30.55 m, street axis -1.603 degrees. Vertices in city metres, straight runs consolidated, curve simplified at distance. NYC roof 37.22 m corroborates CityGML 37.5 m. Tile roof envelope sits about 0.16 m east and 0.92 m south of the footprint. Aligned internal breaks back to that plan, rounding small jogs, retaining the 14.1, 31, 33.7, 37 and 37.5 m levels. North edge y=15.203 matches The Brooklyner custom south face to rounding. East remains on surveyed x=16.025, about 0.12 m shy of generated neighbor. No cut. 3 m square mask centered on target anchor within 0.11 m across levels 1–3. Story divisions, stone relief, sash, plain service strip flush with facade, canopy profiles, rear openings, dark roof panels and mechanical boxes are estimates. Highest equipment 38.42 m. Figurative carving abstracted as blocks or omitted. No imagery embedded.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 3000350, DOITT 201112, BBL 3001480046",
+     "use": "Photogrammetric plan, center, rounded corner, orientation and 122.102 ft roof check",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 3000350, DOITT 201112, BBL 3001480046",
+     "use": "Brooklyn block 148 lot 46, eight floors, 1898, O6 and lot address",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 3000350, DOITT 201112, BBL 3001480046",
+     "use": "CityGML faces in new-york/3/1_-11/128 for wing, court and roof elevations and replacement anchor",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/81_Willoughby_Street_%2855268324526%29.jpg",
+     "use": "Ajay Suresh, Wikimedia Commons via Flickr, April 2026. Current corner storefront at 81, red fabric hoods with blue tops, green bracketed copper crown, light warm masonry and dark paired sash. Visual facts only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2156.pdf#page=7",
+     "use": "NYC Landmarks Preservation Commission LP-2156 (2004), Carl Forster corner photograph, capture date unspecified. Round bay has narrow side lights, paired tall columns, an oculus and blind attic. Report pp. 1, 4–5 confirms aliases, block and lot, entrance locations and material changes."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2156.pdf#page=8",
+     "use": "NYC LPC, Carl Forster, 2004 report, exposure year unknown. Willoughby facade view shows three fan arches, triangular pediments, paired column shafts and narrow eastern service bay."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York NYC OTI 2024 orthophoto, level 20 rows 394321–394323 columns 308787–308789. Pale western roof with rows of dark rectangles and rounded southwest corner, equipment to southeast, shaded stepped northeast court adjoining tower to north. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/81-willoughby-street/model.py",
+   "recipeSha256": "a67f78247ca8e116e878ec1334fa4a75ce1798047b962a67eef3bc7eb4d01eb2",
+   "files": {
+    "landmarks/81-willoughby-street.bkm": "d602bf0e38ab3cec151efc93a7236e2e753bb032c00a195c9ca7d515abc48ad6",
+    "landmarks/81-willoughby-street-small.bkm": "004001e909483e9dc5e5571a2c32e52a47a405220c17eb0eee0c7f7cc19e064b"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/810-seventh",
    "name": "810 Seventh Avenue",
@@ -71386,8 +73178,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/817-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/817-washington-street",
    "name": "817–821 Washington Street",
    "description": "817–821 Washington Street (71–73 Gansevoort), one three-story market conversion. 2022 street appearance with 2024 roof context. Later shop changes possible. Footprint polygon in local metres gives 595.88 m², Washington 23.89 m, Gansevoort 25.85 m, north 24.16 m and east 23.83 m. Retain the corner taper and combine collinear east segments. Polygon agrees broadly with PLUTO 80.08 by 85.5 ft, so disregard inconsistent 1038.90625 shape_area. Roof 39.88 ft (12.16 m) taken as cornice, with CityGML 11.2 m deck, 7.5 m L-shaped service tier and 14.5 m bulkhead. Shift generated faces about 0.13 m west and 0.91 m north to fit the footprint, snapping perimeter to shared lines at both levels. Replace only anchor near (0.01,-0.01). Planned 823 Washington (command 24, anchor 0.45,14.55) abuts north, clip its generated intrusion at y 11.05–12.13 within lot only. Planned 69 Gansevoort (14, anchor 16.45,-0.01) meets east for 23.33 m, temporary generated gap about 0.13 m. No adjoining custom meshes. Estimated sash spacing, especially south, doors, colors, canopy depth, parapets, rooflight interpretation, ducts and condensers. Rear party walls simplified.",
    "checked": "2026-12-28",
@@ -71481,8 +73273,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/823-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/823-washington-street",
    "name": "823 Washington Street",
    "description": "823 Washington Street only, the southern house of Joseph M. Dunn's 1880 market row. No other frontage included. NYC footprint projected with the pack scale yields a skew 4.98 m west front, 5.01 m rear and 23.80–24.15 m sides, about 120 square metres. Used these vertices over nominal PLUTO 18.75 by 60 ft building fields and the inconsistent area attribute. Two floors with 8.1 m deck and a 5.43 m deep 4.1 m rear extension per registered CityGML. Cornice reaches 27.76 ft (8.46 m) in both versions. Corrected generated corners about 0.11 m west and 0.90 m north including the step. Replace only command 24 at local (0.008,0.010). Northern command 26 anchored (-2.74,8.01) overlaps from y 1.51–1.70, cut within parcel to surveyed north line. Leave temporary south gap to command 13 (y -3.49 to -3.30) for planned 817 at common y -2.57 to -2.41. No shared edge with 69 Gansevoort. No adjacent custom surface. Rooflights, vent caps, rear equipment and back windows are interpretive, especially in shadow. Estimated iron profiles, sash treatment, colors, 2.66 m projecting canopy, rods and blank hanging blade. Same occupied entrance bay and north upper bay at both scales.",
    "checked": "2026-12-28",
@@ -71706,8 +73498,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/831-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/831-washington-street",
    "name": "831 Washington Street",
    "description": "Zadig & Voltaire Meatpacking, a single two-storey shop at 831 Washington Street, between separate 829 and the 833 corner. NYC photogrammetric polygon centroid, five vertices in pack metres, 106.59 square metres, 7.60 m west face and 14.07–14.20 m flanks. PLUTO nominal 25 by 44.92 feet, K2, 1880 recorded. Roof 25.76 ft (7.85 m) above grade. Tile 3/-3_0 command 31 anchor (-0.014,0.025) alone inside replacement. Command 29 meets the south wall within tile rounding along its shared length. Command 35 anchor (2.736,11.838) stays outside. Its shifted CityGML south edge starts about 0.11 m east and 0.89 m south of the NW junction. Clip the intruding strip inside 831 up to the planned 833 NYC line, preserving the taller north bulkhead beyond it. No footprint translation or custom neighbors. Estimated 4.23 m canopy deck with 3.08 m projection, blank 1.48 m blade suspended from the center joist by two 0.17 m rods in both versions, braces, openings, trim, colours, .19 m parapet, seams and two small rear vents reaching 8.495 m. Rear treatment conjectural. One lit display and one occupied upper bay of three each persist at both scales.",
    "checked": "2026-12-28",
@@ -71783,8 +73575,8 @@
    "otherInputs": []
   },
   {
-   "id": "new-york/833-washington-street",
    "audited": "2027-01-01",
+   "id": "new-york/833-washington-street",
    "name": "833 Washington Street",
    "description": "833 Washington Street (38–40 Little West 12th), 1880 two-story market building now used for shops and offices. NYC footprint projected in pack metres, 313.75 m² calculated from vertices because the shape_area field disagrees with the polygon and PLUTO frontage, Washington 20.75 m, Little West 12th 24.80 m, east return 10.17 m, south 18.11 m. CityGML deck 7.7 m, footprint height 26.76 ft (8.16 m) interpreted as coping, south roof room about 5.17 by 3.31 m to 11.50 m at both levels. Estimated 0.15 m zinc rim forms the upper wall under a single roof face. Corrected CityGML by roughly 0.12 m west and 0.90 m north from corner differences, using footprint directly for walls and locating roof room along south edge. Tile -3,0 anchor 35 at (-0.03,-0.01) alone inside 2 m square. South shared 14.07 m with planned 831, command 31, current quantization difference at most 0.023 m normal to shared segment. East command 32 abuts within tile precision. No custom neighbor or building cut. Both party walls plain. Original interpretation of painted stucco and sash, shop subdivisions, entries, canopy dimensions and structure (estimated projections 3.68 and 2.09 m), vent and equipment sizes, colors and occupancy. Bay counts toward street ends inferred. Shop branding and transient displays omitted. Photos used only for visual facts.",
    "checked": "2026-12-28",
@@ -170741,7 +172533,7 @@
  },
  "live": {
   "date": "2027-01-01",
-  "cited": 867,
+  "cited": 889,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -174373,6 +176165,11 @@
     "construction_year": "1997",
     "height_roof": "438.6566295"
    },
+   "3000262": {
+    "bin": "3000262",
+    "construction_year": "1970",
+    "height_roof": "194.25611375"
+   },
    "3000264": {
     "bin": "3000264",
     "construction_year": "1920",
@@ -174393,10 +176190,20 @@
     "construction_year": "1920",
     "height_roof": "35.04215093"
    },
+   "3000324": {
+    "bin": "3000324",
+    "construction_year": "1892",
+    "height_roof": "127.29600672"
+   },
    "3000338": {
     "bin": "3000338",
     "construction_year": "1929",
     "height_roof": "79.87201687"
+   },
+   "3000350": {
+    "bin": "3000350",
+    "construction_year": "1898",
+    "height_roof": "122.10194585"
    },
    "3000370": {
     "bin": "3000370",
@@ -174428,6 +176235,26 @@
     "construction_year": "1920",
     "height_roof": "42.13372843"
    },
+   "3000400": {
+    "bin": "3000400",
+    "construction_year": "1937",
+    "height_roof": "87.78090119"
+   },
+   "3000403": {
+    "bin": "3000403",
+    "construction_year": "1920",
+    "height_roof": "46.33921666"
+   },
+   "3000404": {
+    "bin": "3000404",
+    "construction_year": "1921",
+    "height_roof": "91.29785059"
+   },
+   "3000405": {
+    "bin": "3000405",
+    "construction_year": "1988",
+    "height_roof": "54.18402984"
+   },
    "3000408": {
     "bin": "3000408",
     "construction_year": "1947",
@@ -174443,10 +176270,30 @@
     "construction_year": "1935",
     "height_roof": "26.55573726"
    },
+   "3000420": {
+    "bin": "3000420",
+    "construction_year": "1920",
+    "height_roof": "78.92661542"
+   },
+   "3000426": {
+    "bin": "3000426",
+    "construction_year": "1875",
+    "height_roof": "56.87285455"
+   },
+   "3000427": {
+    "bin": "3000427",
+    "construction_year": "1920",
+    "height_roof": "74.85246743"
+   },
    "3000428": {
     "bin": "3000428",
     "construction_year": "1959",
     "height_roof": "204.18146866"
+   },
+   "3000429": {
+    "bin": "3000429",
+    "construction_year": "1920",
+    "height_roof": "43.34639556"
    },
    "3000435": {
     "bin": "3000435",
@@ -174473,6 +176320,26 @@
     "construction_year": "1940",
     "height_roof": "59.28535912"
    },
+   "3000496": {
+    "bin": "3000496",
+    "construction_year": "1920",
+    "height_roof": "53.12923516"
+   },
+   "3000497": {
+    "bin": "3000497",
+    "construction_year": "1920",
+    "height_roof": "52.66542967"
+   },
+   "3000498": {
+    "bin": "3000498",
+    "construction_year": "1920",
+    "height_roof": "46.37514718"
+   },
+   "3000499": {
+    "bin": "3000499",
+    "construction_year": "1920",
+    "height_roof": "46.4828094"
+   },
    "3002108": {
     "bin": "3002108",
     "construction_year": "1927",
@@ -174482,6 +176349,16 @@
     "bin": "3002543",
     "construction_year": "1928",
     "height_roof": "388.16010113"
+   },
+   "3002555": {
+    "bin": "3002555",
+    "construction_year": "1969",
+    "height_roof": "300.91059163"
+   },
+   "3002642": {
+    "bin": "3002642",
+    "construction_year": "1926",
+    "height_roof": "231.93092258"
    },
    "3020111": {
     "bin": "3020111",
@@ -174659,6 +176536,11 @@
     "construction_year": "2007",
     "height_roof": "87"
    },
+   "3391417": {
+    "bin": "3391417",
+    "construction_year": "2005",
+    "height_roof": "278.79009344"
+   },
    "3391540": {
     "bin": "3391540",
     "construction_year": "1894",
@@ -174668,6 +176550,11 @@
     "bin": "3392968",
     "construction_year": "2005",
     "height_roof": "420.07083389"
+   },
+   "3392969": {
+    "bin": "3392969",
+    "construction_year": "1960",
+    "height_roof": "204"
    },
    "3393888": {
     "bin": "3393888",
@@ -174697,6 +176584,11 @@
     "bin": "3397012",
     "construction_year": "2009",
     "height_roof": "524"
+   },
+   "3397443": {
+    "bin": "3397443",
+    "construction_year": "2009",
+    "height_roof": "272.44573076"
    },
    "3397446": {
     "bin": "3397446",
@@ -174827,6 +176719,11 @@
     "construction_year": "2015",
     "height_roof": "156"
    },
+   "3420828": {
+    "bin": "3420828",
+    "construction_year": "2013",
+    "height_roof": "396"
+   },
    "3421378": {
     "bin": "3421378",
     "construction_year": "2020",
@@ -174916,6 +176813,11 @@
     "bin": "3425971",
     "construction_year": "2018",
     "height_roof": "210"
+   },
+   "3426023": {
+    "bin": "3426023",
+    "construction_year": "2017",
+    "height_roof": "368"
    },
    "3426095": {
     "bin": "3426095",

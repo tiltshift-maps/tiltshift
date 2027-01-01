@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/376-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "376 Fulton Street, Brooklyn. Five-story cast-iron commercial loft between 372–374 and the Smith Street corner. Brownstoner dates it to 1873 despite the 1920 tax and footprint dates. Model represents the shuttered frontage before temporary construction protection. The extent of any recent partial demolition or bracing is unknown. NYC polygon projects to 6.264 by 40.218 m (252 m²), long axis N26.774°E. Used this instead of PLUTO's nominal 25.5 by 110 ft or the inconsistent shape_area field. Roof 74.852 ft (22.82 m), CityGML 22.7 m main and 7.9 m rear with 7.91 m tail. In local coordinates registered main front y19.36 vs 20.11 and sides x−2.58/+3.65 vs ±3.132. Restored the footprint at both levels, shifting the step from −12.98 to −12.20. Replace only anchor (−0.03,0). Planned 372 meets x−3.132, trim only its generated intrusion to x−2.58 within this lot. East generated corner begins at x3.64 or farther, leaving about half a metre of survey registration gap outside the lot. No change to that structure. No adjacent custom mesh reported. Castings, floor divisions, dormers, rear openings, roof colors and small plant and hatch placements are estimates. No copied window graphics, text or temporary sheds.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+      "use": "Photogrammetric outline, center, roof height and shared boundary with BIN 3000426, DOITT 670035.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+      "use": "Registered roof levels and rear step in 3/0_-11/252. Checked adjacent commands 253 (BIN 3000426, DOITT 670035) and 239 (BIN 3329436, DOITT 798624) for wall offsets and masks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 3000427, DOITT 474583, BBL 3001540018",
+      "use": "Brooklyn block 154 lot 18, street address, retail class, five stories and single building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/architecture/building-of-the-day-376-fulton-street/",
+      "terms": "reference-only",
+      "use": "Brownstoner, 2014. Cast iron, Second Empire, former Balch-Price and Crazy Eddie's location, historical date and photo date."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/07/376-Fulton-St.-SB-PS.jpg",
+      "terms": "reference-only",
+      "use": "Brownstoner, 2006 photo. Three tiers of segmental arches with wider center openings, small central balustrade, three triangular dormer caps and pale shutter surround."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2023/10/downtown-brooklyn-gage-and-tollner-block-fulton-street-may2020-sdevries-8.jpg",
+      "terms": "reference-only",
+      "use": "Susan De Vries for Brownstoner, May 2020. Address 376 on fascia beside Gage & Tollner, single broad metal shutter, blue-covered openings with red transom frames, pale columns and deep repeated brackets below mansard."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2026/03/construction-equipment-on-site-at-356-fulton-street-in-downtown-brooklyn.html",
+      "terms": "reference-only",
+      "use": "New York YIMBY, March 2026. Identifies 372 and 376 as holdouts in the redevelopment."
+    },
+    {
+      "kind": "reference",
+      "url": "https://buildnyc.ai/building/376-fulton-street-brooklyn-3000427",
+      "terms": "reference-only",
+      "use": "BuildNYC, 2026. August inspection of standing masonry and parapet at this BIN."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sinra.ai/projects/permits/general-construction-376-fulton-street-brooklyn-573173021",
+      "terms": "reference-only",
+      "use": "Sinra, 2026. Temporary bracing and partial demolition permit, no inference of completed work."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394325–394328 columns 308781–308784. Narrow dark roof between broader restaurant roof and bright corner roof. Crosswise break behind street edge, light square feature toward back and shadowed rear extension. Equipment identity unclear."
+    }
+  ]
+}

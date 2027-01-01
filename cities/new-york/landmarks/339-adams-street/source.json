@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/339-adams-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Southern hotel addition only. South Tower is descriptive. The original hotel at 333 Adams and 350 Jay are in Renaissance Plaza (DOITT 127517). 339 is the retail address. NYC dates the building to 2005 and the developer reports the expansion opened in 2006. Footprint in city metres about 812 m², 31.07 m across with west/east returns 25.94/26.33 m, rotated -2.39843 degrees. Collinear points consolidated. The 278.79 ft roof field gives 84.98 m. Used CityGML terraces 30.9, 62.7, about 72.2 (72.2–72.8 corners simplified), 82.1, 85.2 and open screen rim 91.1 m at both scales. Registered roofs approximately 0.17 m west and 0.91 m north from tile geometry in street axes, straightening minor skews to fit the footprint and simplifying east ledges. The batch mesh of 345 Adams matches the oblique south edge within rounding (0.012 m² projected intersection). Both scales retain the footprint line. Its generated north wall lies about 0.9 m short, so no cut. Only target anchor (-0.024,-0.005) replaced. Second-floor bridge spans 12.16 m from y=13.066 through the projecting glass to the plaza wall at y≈25.22 in both meshes. Plant housing and tank seated at 85.20 m, fan rims at 89.35 m, blades at 89.58 m and lid at 89.50 m. Bridge width, arch, vertical clearance and lateral placement estimated. 24 levels interpreted as double-height storefront with mezzanine and 22 room rows. Bay widths, floor spacing, cladding, canopy, roof fans and tank, concealed east and south fenestration and night occupancy are estimates. No lettering. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3391417, DOITT 1000511, BBL 3001400160, objectid 296188",
+      "use": "Photogrammetric plan, Adams bearing, center, shared south boundary, construction date and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1000511, BIN 3391417, BBL 3001400160, tile 3/0_-10 command 76",
+      "use": "CityGML roof elevations and setbacks, registered against footprint. Compared generated boundary with adjoining DOITT 1000530, BIN 3392969 at 3/0_-11 command 291.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001400160, BIN 3391417, DOITT 1000511",
+      "use": "Brooklyn block 140 lot 160, address, H2 hotel use, 24 floors, 2005.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://muss.com/property/new-york-marriott-at-the-brooklyn-bridge/",
+      "terms": "reference-only",
+      "use": "Muss Development, hotel at 333 Adams, 2006 second tower and second-floor bridge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://muss.com/property/brooklyn-renaissance-plaza/",
+      "terms": "reference-only",
+      "use": "Muss Development confirms the 24-story expansion and second-floor connection opened in 2006."
+    },
+    {
+      "kind": "reference",
+      "url": "https://muss.com/property/339-adams-street/",
+      "terms": "reference-only",
+      "use": "Muss Development current retail listing and facade address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://muss.com/wp-content/uploads/2017/01/339-adams-slider-1080x324.jpg",
+      "terms": "reference-only",
+      "use": "Muss Development, January 2017 upload path, exposure date unknown. Street photographs show tan piers, green door framing, louvers and a thin copper-colored canopy. Full elevation shows projecting central lower bays and crown fins."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/58890829b3db2bd1e52cb6bd/1778087835648-TSMEAODZ61HP81NIFLRP/mc-nycbk-hotel-exterior--86396-61510_Classic-Hor%2B%281%29.webp",
+      "terms": "reference-only",
+      "use": "CitiesAlive 2026 conference exterior photograph, capture year unknown. Adams street-level view shows paired narrow windows on both sides of twin continuous dark mullioned bays, broad paired lower openings, layered cornices and glazed link."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hotels-new-york.org/data/Photos/OriginalPhoto/17081/1708194/1708194454/photo-new-york-marriott-at-the-brooklyn-bridge-new-york-87.JPEG",
+      "terms": "reference-only",
+      "use": "Hotels New York nighttime exterior, year unknown. Separate bright rooms, open passage below bridge, stepped shoulders and tall central crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 rows 394318–394320 columns 308779–308782. Tower south of plaza passage and directly north of green hipped roof. Four lower corner platforms, central open enclosure with two fans west of round tan tank, recessed east side."
+    }
+  ]
+}

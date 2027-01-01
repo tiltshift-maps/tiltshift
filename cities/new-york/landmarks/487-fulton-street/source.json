@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/487-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "487 Fulton Street, Downtown Brooklyn. PLUTO 1920, K4, four stories, one building. Optimum Fulton occupies the signed 487 entrance between 485 and 489. Projecting all four NYC coordinates yields 119.52 m², consistent with the lot and building dimensions in PLUTO. The shape_area field 208.25 does not match this ground area and was not used. Street width 6.54 m running 29.97 degrees south of east, west/east depths 19.04/22.03 m and back 5.82 m. Footprints roof 46.34 ft (14.12 m deck), CityGML main plane 14.4 m taken at coping and NW 2.88 by 3.13 m rise to 18.3 m at both levels. Interpret rise as stair head. Shift survey roof registration about 0.14 m west and 0.91 m north to the footprint, keeping the actual Fulton line and exact common west wall with pending 485. No adjacent custom surface. Replace only command 68 at (-0.023,-0.011) m. Convex footprint cut trims only intruding generated shell from 69 on west (~0.18 m across) and 65 at rear (~0.91 m), preserving anchors (-9.77,26.74) and (16.60,1.36). East 67 anchor (6.04,-1.82) and stepped 11.8/6.9 m roofs stay outside with a narrow registration seam. Estimated silver panel continuation above photographed portion based on concealed frontage in successive shop views. Full upper treatment, masonry finish, coping, stair details, equipment types, positions and heights approximate. One illuminated right display of three shop bays in both meshes, remaining glass dark. No signage, artwork or photo geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000403, DOITT 403467, BBL 3001520005, object 285862. Adjoining BIN 3000404 DOITT 744445",
+      "use": "Position, complete polygon, roof height check and common line with planned 485 Fulton.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "Brooklyn BBL 3001520005 (BIN 3000403, DOITT 403467)",
+      "use": "Lot name, four stories, class and construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 403467, BIN 3000403, BBL 3001520005. Tile 3/1_-11 command 68. Surrounding DOITT 744445, 836049, 611884 (69, 65, 67)",
+      "use": "Survey roof tiers, bulkhead plan and heights. Compare generated walls and anchors for clipping and replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimum.com/locations/store/optimum-brooklyn-ny-8499/",
+      "use": "Optimum Fulton, current listing reviewed 2026. Active Brooklyn shop at 487 Fulton St, store 8499."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d1erhn8sljv386.cloudfront.net/EmZMqwxzUsVpifCBKupkUGknMWY=/fit-in/1200x0/https://s3.amazonaws.com/lmbucket0/media/business/Fulton_8499_Store_Front.ae9124b9dfe5dc32a2c736ee381cb918d64973c0.jpg",
+      "use": "Optimum store 8499, photo year unspecified. 487 above central paired doors, elevated display sills, metal gate hood with dark right end and cool silver panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mktgcdn.com/p/10kImeyNfs826MRUZHR2H6a_xqw1614V2XKoIeKCumg/1868x4000.jpg",
+      "use": "Optimum business listing photo, Yext CDN, February 2023 per EXIF. Separate sidewalk view with display board and customer. Center seam and horizontal joints in solid fascia, narrow dark perimeter frame and central transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.solil.com/wp-content/uploads/2023/05/489-Fulton-Street.pdf",
+      "use": "Solil, 489 Fulton leasing photograph published 2023, page 1. Adjacent ochre shop marked 489, pale panelled shop immediately left with leasing banner and gate, no exposed second floor glass there."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/downtown/fultonstreetmall/11487-491fultonst.jpg",
+      "use": "Bridge and Tunnel Club, 22 March 2007. Historical 487–491 order, former Hot Spot Cellular frontage to left of Cool Cat with large opaque covering above ground shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, NYC Orthos 2024, level 20 columns 308787–308789 rows 394326–394329. North up, narrow light roof immediately east of broad corner roof, oblique south front, pale elongated object toward front and smaller forms at back beside dark roof to east. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/111-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1969 office tower at 111 Livingston Street, also 14 Boerum Place. The projected photogrammetric ring gives 2048.49 square metres, 49.15 m along Livingston at -19.8 degrees and 35.71 m on the tower's east face with a 0.85 m jog to the low wing. Used polygon area rather than the inconsistent shape_area field. Registered CityGML to those corners (about 0.11 m west and 0.93 m north), retaining the west notch, rear 5.2 m wing, 82.9 m roof and 11.3 m square plant footprint. Highest face 91.9 m vs BUILDING 300.91 ft (91.72 m). Target anchors within 0.06 m of center across levels 1–3. No custom or pending shared wall. North generated command 274 (BIN 3002559, DOITT 725937) has an 11.2 m return projecting about 0.8 m inside the footprint. Cut just that strip up to the back line and keep its anchor about 42 m away. West separated. Modeled lobby plus 21 upper tiers including dark mid-height ventilation. Rear glazing, exact louver level, palette, pier relief, entry recesses, canopy and simplified door arrangements, parapet, fans, tank and equipment sizes and locations within roof levels are visual estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3002555, DOITT 95805, BBL 3002660001",
+      "use": "Photogrammetric plan, placement, orientation, replacement and rear limit, year and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 95805, BIN 3002555, BBL 3002660001, tile 3/0_-11 command 271",
+      "use": "Roof levels and setbacks, mechanical bulkhead and registration. Check adjoining low roof at command 274 for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002660001, BIN 3002555, DOITT 95805",
+      "use": "Brooklyn block 266 lot 1, street name, single O4 office building, 22 floors, year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=85",
+      "use": "Bowery Valuation, 7 February 2023, Building Facade, upper left. Livingston piers, black ventilation tier and blank brown west panels divided by narrow vertical masonry strips."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=86",
+      "use": "Bowery Valuation, 7 February 2023, middle right exterior entrance view. Recessed Livingston glazing under a pale beam with projecting metal canopy. Bottom left view shows five four-light bays on Boerum Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mayafiles.tase.co.il/rpdf/1515001-1516000/P1515442-01.pdf#page=10",
+      "use": "Bowery Valuation 2023 corner photograph, dark spandrels and continuous slim mullions across both elevations. Report pp. 17 and summary confirm Livingston main lobby, Boerum auxiliary entry, block 266 lot 1 and 22 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wwe2.osc.state.ny.us/transparency/contracts/contracttransactions.cfm?Contract=WCB01-L009921-3560000",
+      "use": "New York State Comptroller lease transactions identify 14 Boerum Place as 111 Livingston Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brooklaw.edu/media/m51ocaft/annual-security-and-fire-safety-report-2026.pdf#page=5",
+      "use": "Brooklyn Law School 2026 report confirms continued operations on floor 21 at this address, separate from the main school."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, level 20 columns 308775–308778 rows 394324–394327. North-up view shows a pale roof with rear west recess, paired rows of fans west of a central plant house and a tan round tank on its southeast side. Distinct white roof north across the low connection."
+    }
+  ]
+}

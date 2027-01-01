@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/228-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "228 Livingston Street, Brooklyn. PLUTO lists a single 1920 four-story K4 building, two residential units, nominal 19.5 by 65 feet. Used NYC photogrammetric corners in pack coordinates instead, 5.891 by 18.784 m, local north rotated 26.714 degrees clockwise toward Livingston. The shape_area field is inconsistent with the ring and was discarded. The 46.48 ft (14.17 m) single footprint height omits the CityGML split. Used the tile heights of 16.2 m at the crown and 10.8 m at rear, keeping the front tier about 12.57 m deep. Roof outlines in street axes run about 0.53 m right toward 236 and 0.78 m back compared to the footprint. Registered both tiers to the footprint and kept the split distance from the facade. Tile 3/1_-11/42 anchor within 0.02 m of origin, replacement 1.6 by 2 m. Planned 226 shares x=-2.9453, its generated command 44 (anchor x=-6.30) reaches x=-2.40 at the rear jog and -2.44 at front. Cut only that incursion inside 228. Opposite side x=2.9455 meets batch 236 within centimetres where it adjoins, front of 236 recessed about 2.65 m. Its generated command 53 leaves a temporary half metre gap. No overlap with 211 Schermerhorn behind. No cuts on either. Upper masonry and bracket rhythm based on earlier sale photo, storefront updated from deli photos with blank panels. Floor spacing, trim, colors, rear openings, roof seams, low covers and vent are estimates. Roof striping could be shadows. No claim of current signage or verified equipment.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 3000499, DOITT 494498, BBL 3001650016, object 996815. Shared edge with BIN 3000498 DOITT 197674.",
+      "use": "Photogrammetric plan, placement, common wall, roof height check, construction year and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 3000499, DOITT 494498, BBL 3001650016. Tile 3/1_-11 commands 42, 44 (BIN 3000498 DOITT 197674) and 53 (BIN 3397443 DOITT 1115315).",
+      "use": "Stepped roof elevations and break, generated party wall intrusion and adjacent roof clearances.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001650016, Brooklyn block 165 lot 16, BIN 3000499, DOITT 494498",
+      "use": "Lot address, four floors, use, vintage and nominal frontage and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/60799b71fc2c1f6c7e052842/8d097916-cfcd-4562-a6ce-9a720a69e3c0/228-Livingston-St-Brooklyn-NY-Building.jpg",
+      "use": "Baseline Real Estate Advisors completed sales, undated earlier optical shop photo. Red front between tall brick building and tan 226, three tall sash openings on each upper floor, projecting heads and supported sills, green modillion cornice, broad second floor display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/wp-content/uploads/2023/03/nature-deli-1024x512.jpg",
+      "use": "Downtown Brooklyn Partnership, 2023 upload, capture unknown. Separate numbered 228 stair door at left, dark ribbed surround, grey projecting fascia, overhead lamps and upper commercial glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.happycow.net/venues/1024/26/08/hcmp260814_1470820.jpeg",
+      "use": "HappyCow Brooklyn Nature Deli entrance, 2021 listing era, exact capture unknown. Oblique view confirms 228, sign box depth, black framed shop doors and intercom, tan dental office next door to viewer right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/nature-deli/",
+      "use": "Local directory identifies Nature Deli at 228 Livingston Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/121031/228-Livingston-St-Brooklyn-NY-11201/",
+      "use": "Street of the Bravest alias and lot identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/228-livingston-street-3000499",
+      "use": "Continued building activity including 2026 permit information and first-floor deli work at this BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://terracrg.com/listing/mixed-use-property-in-the-heart-of-downtown-brooklyn",
+      "use": "2020 sale listing confirms brick, commercial lower two floors, two apartments above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394334\u2013394336 columns 308789\u2013308791. North up, narrow banded roof immediately east of smooth grey 226 with a dark rear portion, projecting beyond recessed large neighbor to east. Qualitative only."
+    }
+  ]
+}
