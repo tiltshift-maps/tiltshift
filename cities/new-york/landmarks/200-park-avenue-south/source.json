@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/200-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Everett Building, 45 East 17th Street / 200–218 Park Avenue South. One 1908 office building. NYC footprint projected in pack metres at -29.019144 degrees, collinear points consolidated to millimetre precision. Frontages 39.83 m on 17th and 43.98 m on Park, NW court 17.53 by 21.02 m. PLUTO 16 street floors plus a recessed 17th per LPC. Footprint roof attribute 247.93 ft (75.57 m) is a single value so use the registered tile's more specific CityGML levels 69.4, 72.7, 76.4 and 79.5 m instead. Correct roof plans approximately -0.54 m in local X and +0.75 m in Y to the surveyed walls. Only anchor 97 inside central 3 m square. West planned 33 East 17th shares X=-22.885 from Y=-18.236 to 4.026, command 104 reaches -22.35. North command 108 reaches Y=24.27 against 25.046. Narrow shell cuts on our side only, no neighbor anchor removed. Same walls and tank peak estimated at 84.82 m in both versions. Floor spacing, colors, sash and rear court pattern, simplified polychrome trim, storefront details and awnings (variable over time), tank staging, long roof ridges and service covers are illustrative. Photos used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016131, DOITT 797934, BBL 1008460033, object 1051038. West check BIN 1016130, DOITT 605216, BBL 1008460030",
+      "use": "Photogrammetric outline, bearing, roof attribute and shared boundary with 33 East 17th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460033, BIN 1016131, DOITT 797934",
+      "use": "Check 1908 date, commercial class, address, nominal frontage and 16 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 797934, BIN 1016131, BBL 1008460033. Adjacency checks DOITT 605216, BIN 1016130, BBL 1008460030 and DOITT 414915, BIN 1016132, BBL 1008460041",
+      "use": "Roof steps and elevations from tile 3/0_-1 command 97. Check shell intrusions and anchors at commands 104 and 108.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1540.pdf",
+      "use": "NYC Landmarks Preservation Commission LP-1540 (1988), lot and street aliases, bay counts, rustication, colored attic panels and buff rear elevations with 17th floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://absre.com/portfolio/200-park-ave-south/",
+      "use": "ABS Partners property listing confirms landmark at the Park and 17th corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/200-park-avenue-south-34210099226",
+      "use": "Noah & Co July 2026 office listing confirms continued use and Everett name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Everett_Building_(Manhattan)",
+      "use": "Cross-check recessed floor and Century Building adjacency."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Everett_Building_200_Park_Avenue_South.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2010. Pale triple sash grid, deeper second floor, dark projecting shops and green disks on salmon attic uprights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Union_Square_td_33_-_Everett_Building.jpg",
+      "use": "Wikimedia Commons, Union Square td 33, 2017. Six square-facing groups, fourth-bay portal between striped and red awnings, narrow crest details."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://absre.com/wp-content/uploads/2020/05/properties_0000s_0011_200-park-ave.jpg",
+      "use": "ABS Partners, 2020 upload, capture date unknown. Corner photograph shows narrower Park sash rhythm and double attic trim returning along both sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308777–308780 rows 394150–394153. Pale L-shaped roof above darker western neighbor, central round tank near white lift house, parallel ridges to grid north and long cover along avenue."
+    }
+  ]
+}

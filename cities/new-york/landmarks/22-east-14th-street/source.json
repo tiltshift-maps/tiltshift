@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/22-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "1881 Baumann Brothers Furniture and Carpets Store, now including Parsons East. One through-block structure at 22–26 East 14th and 19–25 East 13th. Current NYC outline in pack metres (collinear vertices consolidated), 22.30 m north, 24.63 m south, 63.14 m deep, -28.88751 degrees, west jog. Used polygon coordinates over inconsistent shape_area field. Five stories and 80 ft (24.38 m) roof with parapets to about 25 m per tile. Registered older CityGML plan about 0.56 m west and 0.75 m north to the current outline, simplifying four raised faces at 26.9 and 28.8 m. Only command 114 inside 3 m square mask, local anchor (-0.027,0.020). Narrow shell trim inside west party line for shifted adjoining survey roof, no neighbor anchor removed. Floor spacings, sash, castings, unlettered storefronts, stairs, side openings, roof monitors, mechanical equipment and tank with estimated 32.57 m peak are interpretations. Retail fit-outs may have changed. Same room choices and peak at both scales. Photographs for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009394, DOITT 798121, BBL 1005717502",
+      "use": "Current perimeter including west jog, placement, orientation, 80 ft roof, age and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1009394, DOITT 798121, BBL 1005717502",
+      "use": "One five-story RC landmark, lot address and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1009394, DOITT 798121, BBL 1005717502",
+      "use": "Five CityGML roof faces from tile 3/-1_-1 command 114, roof levels, penthouse plans and party wall comparison with adjoining survey commands",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2013/12/15110919/bauman-bros.jpg",
+      "use": "Village Preservation, 2013 upload, capture year uncertain. Four pairs of broad windows above retail, strong middle pier, tan iron columns, shallow curved top heads and bracketed crown on 14th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/12/04151334/023b-22-26-East-14th-Street-006.jpg",
+      "use": "Village Preservation, October 2023. 13th Street red brick, pale lintels, divided lower sash, gray transomed base and offset black fire escape with parallel stair flights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/records/pdf/govpub/4546bauman_bros_desig_report_final.pdf",
+      "use": "NYC LPC 2008 designation report pp. 9–10. Name and address ranges, eight iron bays, thirteen rear openings over nine base bays, service and school doors, side finishes and east water tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://services.newschool.edu/TDClient/32/Portal/KB/PrintArticle?ID=190",
+      "use": "The New School 2026 lab directory identifies Parsons East, Building E, 25 East 13th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://event.newschool.edu/fall2026fineartsopenstudios",
+      "use": "The New School, December 2026 open studios on fourth and fifth floors confirm continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308766–308770 rows 394156–394160. Pale through-block roof between two streets, wider west shoulder at south, paired long glazed ridges, scattered shorter dark panels, light central equipment and dark reddish roof feature by southeast corner. Shorter neighboring roofs to east flank an open area."
+    }
+  ]
+}

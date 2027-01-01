@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/836-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "836 Broadway Building (836–838 Broadway, also marketed as 838, and 72–74 East 13th Street). The footprint BIN and PLUTO lot agree with LPC block 564 lot 39. One 1876 six-story commercial building. Projected centroid -73.99058496, 40.73358028 and 892.8 m² stepped plan from footprint vertices with redundant collinear points omitted, rounded to cm. Broadway edge 16.58 m, oblique 13th edge 17.11 m, depth along party wall axis 44.52 m. Prefer polygon over nominal PLUTO 50 by 143 ft and inconsistent shape_area. Footprint roof 99.75 ft (30.40 m), matched CityGML main and raised planes 31.7 and 33.5 m. Use latter for silhouette with deck at 31.4, cap at 31.7 and roughly 5.6 by 10.9 m raised roof aligned to footprint spur, correcting CityGML south offset. Estimated tank peak 38.01 m, equipment rows, frames, access housing, colors, opening sizes, 26.25 m cornice and mansard pitch. Side fenestration and renovated entrances interpreted, especially 13th Street. No text or imagery reproduced. Only command 48 anchor (-0.02,0) in 2 m square mask. No adjacent custom projections. Full footprint carried into party joints. Northern survey 52 projects about 0.9 m into the long seam and 0.3 m at the short return. Set back end details to meet it and leave the taller wall intact, as a vertical cut would open its exposed upper floors. Eastern 43 and southern 250 meet within survey rounding. No neighbor removed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009209, DOITT 131454, BBL 1005640039",
+      "use": "Photogrammetric footprint, centroid, street edges, constructed status, roof datum and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005640039",
+      "use": "Lot 39, block 564, Broadway address, single O5 building, six floors, 1876 and size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 131454, BIN 1009209, BBL 1005640039",
+      "use": "Matched roof planes in tile 3/0_-2 command 48, including southeast raised section. Checked against neighboring shells 43, 52 and 250 for party-wall fit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2618.pdf",
+      "terms": "reference-only",
+      "use": "NYC Landmarks Preservation Commission LP-2618, June 2019. Designation name, aliases, parcel, cast iron and story hierarchy. Page 16 street photograph shows pale four-pair 72–74 facade, blind eastern stack and dark sheeted attic with paired openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/12/06155717/081-840-836-and-834-Broadway_895.jpg",
+      "terms": "reference-only",
+      "use": "Village Preservation, published 2023. Center building between 840 and 834 has warm red piers, diminishing pairs, dark bracketed eaves and paired segmental dormer flanked by triangular single dormers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/07/838-Broadway-Benjamin-Bass-Mitch-Konsker-credit-JLL.jpg?quality=80&w=1200&h=630&crop=1",
+      "terms": "reference-only",
+      "use": "ZG Capital via Commercial Observer, July 2025. Building portion of street view shows restored dark glazed shop bays, shallow arches and retained red iron."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2025/07/hilton-hotels-resorts-lease-838-broadway/",
+      "terms": "reference-only",
+      "use": "Commercial Observer 2025 confirms renovated premises trading as 838 Broadway, new lobby and changes to 13th Street storefronts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nmrk.com/insights/press-releases/newmark-arranges-66-5-million-refinancing-for-zg-capital-partners-836-838-broadway",
+      "terms": "reference-only",
+      "use": "Newmark 2026 refinancing confirms continued mixed office and retail use under 836–838 Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto level 20 rows 394163–394166 columns 308773–308776. Pale roof around wedge-shaped corner neighbor, central dark equipment bank, east open area and round tank on projecting southern tail. Qualitative only."
+    }
+  ]
+}

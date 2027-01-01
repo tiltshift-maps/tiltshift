@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/872-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Hawes Building at 872 Broadway, southeast corner of East 18th Street, Manhattan. The historical rear address 28 East 18th Street is part of this building. Four floors including retail, one S9 building, 1847 with a later 1901 facade and PLUTO alteration year 2011. Current tenancy unconfirmed. NYC photogrammetric ring projected about -73.98992468, 40.73759506 gives 165.04 square metres, Broadway 11.074 m, East 18th 26.773 m including the nearly collinear corner vertex. Used polygon rather than inconsistent shape_area attribute or nominal PLUTO frontage. Roof 50.06 ft = 15.26 m. Both levels retain 24.469 m party wall and 2.214 m return with planned 870 Broadway, including its lower midsection contact. Generated 3/0_-1 #34 heel is about 0.15 m east and 0.95 m south of the shared vertex, leaving a temporary seam. No displacement or cut. The 2 m square replacement catches #35 near (0.026,-0.025) and corresponding coarser anchors, clear of #34 at (4.776,-8.338). Ground corner recess, 4.39 m shop order, sash spacing and irregular side openings, fire escape, moldings and colors estimated. Roof coping at 15.57 m, southwest bulkhead to 17.36 m, lights, vents and plant are qualitative approximations at both scales. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 132560, BIN 1016133, BBL 1008460052 and adjoining DOITT 658056, BIN 1016134, BBL 1008460054",
+      "use": "Site, footprint, roof height and shared boundary with 870 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460052, BIN 1016133, DOITT 132560",
+      "use": "872 Broadway, one building, four stories, 1847, S9 and lot identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 658056, BIN 1016134, BBL 1008460054",
+      "use": "Check only against the adjoining 870 Broadway generated roof surfaces in tile 3/0_-1 command 34.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=47",
+      "use": "NYC LPC Ladies’ Mile designation report, pp. 46–48. Block 846 lot 52, name, history of joined rear address, stone return, shells, side windows and fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/872_Broadway_Hawes_Building.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011-02-08. Broadway photograph shows paired three-story reveals, shells with radial flutes, brown spandrels, central wide lights and transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/68a5d6760615c739c82ead9e/t/68bb4e89a7b05a11fb42f422/1757105801158/872%2BBroadway%2BMarketing%2Bflyer.pdf#page=1",
+      "use": "Telstar Equities 2025 flyer for Q1 2026, exposure dates unknown. Full corner street photograph shows a single stone-framed return, red brick side with staggered sashes, dark escape and continuous dark bracketed cornice. Close corner view shows a solitary white post and diagonal recessed entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/68a5d6760615c739c82ead9e/t/68bb4e89a7b05a11fb42f422/1757105801158/872%2BBroadway%2BMarketing%2Bflyer.pdf#page=2",
+      "use": "Telstar Equities 2025, camera dates unknown. Lower street photos show pale framing replacing earlier dark trim, rolled awnings, tall glazed displays and black plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/cre/commercial-property/us/ny/new-york/872-broadway/",
+      "use": "PropertyShark listing checked 2026, continuing retail listing under 872 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 columns 308775–308777 rows 394148–394150. Pale wedge tapering east, dark raised feature near Broadway party edge, isolated dark rectangles and angled service cluster toward middle, narrow run of equipment toward tip. Adjacent roof steps down behind frontage. Visual reference only."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/868-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "868 Broadway, an altered 1847–48 rowhouse in Ladies’ Mile, block 846 historic lot 55, now a commercial condominium. Retail name Dr. Martens Union Square. NYC footprint in the city metre grid is about 229 m², 7.82 m on Broadway with 27.91 and 30.71 m party walls running 9.29 degrees south of east. PLUTO nominal 25 by 88 ft and four floors. Preserve footprint over nominal dimensions. Tile 3/0_-1 command 115 has anchor (+0.025,-0.025) m and roof faces 17.6, 12.5 and 9.4 m. Street corners displaced about +0.13 east and -0.92 north, so return all steps to footprint coordinates, matching pending 866 south and 870 north. Trim only the interior north strip where 34 intrudes about 0.9 m. Command 114 falls short pending 866. At the back match the shared diagonal of custom 860 within centimetre rounding (projected overlap 0.059 m² before rounding). No neighboring anchor inside replacement. Interpret 55 ft BUILDING roof as 16.76 m cornice and highest face as 17.6 m clerestory. Deck, shade, roof light, equipment, rear openings, cornice sections, shop projection, sash widths, colors and intermediate levels estimated. Visual references only, no copied graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016135, DOITT 463376, BBL 1008467503 (base BBL 1008460055), shared edges with BIN 1016136 DOITT 186810 BBL 1008460056 and BIN 1016134 DOITT 658056 BBL 1008460054",
+      "use": "Survey corners, shared walls, roof height, year, placement and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008467503, BIN 1016135, DOITT 463376",
+      "use": "Address, four stories, condominium class and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 463376, BIN 1016135, BBL 1008467503, adjoining DOITT 186810 and 658056",
+      "use": "Three roof faces, registration and adjoining survey intrusion checks in tile 3/0_-1 commands 115, 114 and 34",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=45",
+      "use": "NYC LPC Ladies’ Mile report, printed p.41. Historical lot and address, three square-headed bays, molded lintels and simple iron cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.acadiarealty.com/images/brochures/868Broadway.pdf#page=1",
+      "use": "Acadia Realty leasing profile, address and Dr. Martens retail identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/xx/xxc8t90efa7cgq7j.jpg",
+      "use": "F Charles Photography for Walter Sedovic Architects via Archinect, capture year unstated. Street close-up of separate side doors, rounded projecting glass display, gridded transoms and paneled wood base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.com/firms/project/25235720/868-broadway/128579138",
+      "use": "Walter Sedovic Architects, restoration and attribution of storefront photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://serhant.com/properties/868-broadway-unit-4",
+      "use": "SERHANT 868 Broadway gallery, listing context and photo attribution. Capture dates unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/qyuaqah4sigjudz4wmvo",
+      "use": "SERHANT, year unknown. Street view from plaza. Red brick, black shop joinery, tall dark divided sash decreasing in height, projecting warm brown heads and sills between two contrasting shopfronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/msogemfjv1ydvwlz69bp",
+      "use": "SERHANT, year unknown. Terrace from above with hipped pavilion, wood deck, plants and mechanical units beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/xx1sctjhdmuniwdi57ma",
+      "use": "SERHANT, year unknown. Rear divided lights, screens and a clerestory band above terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/neseteh2rkhokpcdlncb",
+      "use": "SERHANT, year unknown. Large segmented skylight over shop stock area."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394149/308776",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394148–394150 columns 308775–308777. Middle of narrow Broadway row, pale front roof with rectangular raised area, darker intermediate terrace and diagonal ribbed glazing before tall eastern neighbor. Shadow limits identification of small plant."
+    }
+  ]
+}

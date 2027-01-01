@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/80-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1854 Gramercy Park Historic District corner house. One building only. PLUTO B1, four stories, nominal 55 ft main depth. Projecting the actual footprint ring gives 189.03 m² at the stated rounded centroid, 23.61 by 8.18 m overall at -28.58 degrees with a 0.64 m recess after 17.25 m. Used vertices over inconsistent shape_area. Roof 51.34 ft (15.65 m). CityGML 65 has a 5.9 m rear strip and a generalized 18.4 m high plane. Use the latter as maximum on a recessed roof volume only, with the four-story cornice near the footprint height. Dark front roof, lighter terrace and service area interpreted from 2024 appearance. Roof enclosure extent, vents, deck, stacks, hidden windows, sash proportions, ironwork, low stoop and oriel projection estimated. Winter bare masonry treatment. No assumption that proposed work was finished. Local X toward Third Avenue. GML offset from footprint about +0.54 X, -0.73 Y. Preserve both street lines and recess. Match pending 82 Irving's registered south edge at Y 3.284 to 3.276 through X 3.017 then resume Y 4.01 along the air gap. Extend rear X 11.99 to 12.51–12.55 to meet command 64, following its kink. Rear low strip depth 1.90 from GML. No adjacent custom surfaces in local evidence. Only command 65 anchor (0.027,0.010) in 2 m square mask, adjacent 66 and 64 at (1.98,12.11) and (16.39,-0.11) retained.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017916, DOITT 550444, BBL 1008750026",
+      "use": "Photogrammetric plan, street lines, anchor, year and main roof height. Check common edge against BIN 1017915, DOITT 26988, BBL 1008750025.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750026 (BIN 1017916, DOITT 550444)",
+      "use": "Address, historic district, four floors, age and main depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 550444, BIN 1017916, BBL 1008750026. Tile 3/1_-1 commands 65, 66 (DOITT 26988, BIN 1017915, BBL 1008750025) and 64 (DOITT 1053083, BIN 1017917, BBL 1008750027)",
+      "use": "Roof levels, rear step and party lines checked against both adjoining survey buildings.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/80-irving-place/",
+      "use": "Gramercy Park Block Association, undated. Current identity, 1853–54 William Samuel Johnson house, later Wood and Ingraham residence. Irving Place entrance at East 19th. Associated 127 East 19th carriage house is separate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20231128/80-Irving-Place.pdf#page=2",
+      "use": "NYC LPC hearing materials 2023, LPC-23-11282. Address and rooftop proposal context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX2FZpdnKF8UZ8F98g8T3fqMC1P-1bwcBIPK4PqLunZfITmMyPpp5TQJXX3o3CsVnePhSYnWXYjY-XV12nsDvMg0xoCVDD1NMXoGIJSsFtsElw00FI41a8awFaUo0GZT1utjN3Yyc1izMU/s1600/80+irving+place+corner.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, March 2014. Red brick side with unevenly spaced sash windows, projecting oriel, round opening and low rear garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnIC-Mc3f42HHRdGHwSKJScKKe4iDemcjAO1jQFqjXirx4BvbJu67q_E3skOc_gpzmgLcp6AUQpytLoOkI5NxRUQGaNNwQTSCxCAgcGga6WRCitXRv14G-BlnoR6-4r_v3qJa9Qv9jLQcB/s1600/80+irving+place+detail.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, March 2014. Separate bowed iron balconies with planters, central mullions and projecting bracketed hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsFhAiqDFAVbD6JAL9z4P6bttBSBi7s8btqpqpalNbOfQaDHwjuZQSPec5f5dxqPejUObRw3OjtHBH7jTwRSVb9K7qi2QE-t01vc6Tp0Yj2hyr5JbgpUfWko940aMcrB8GzGXkV_jzurug/s1600/80+irving+place+nyc.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, March 2014. Two capped stacks, deep cornice and side railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLt1srrQp1Sh36GqX-9TH0bfsEHjH6aElLfhOCHhmgjSoqLT87MoUTM2Qykw_JNm-D5rbJkS9xHxSNiTAgbcv-_sHV1wdcYR1yN7_7X0R3bxSx8RYf-jqosY9m0k6REH91aZsLJiPgyCuy/s1600/80+irving+place.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, March 2014. Short entrance steps and stone courses below parlor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimE0BpL8RfrjH-ouy6giZobkQO66xikQWHCQPYLg_8JsdEB47euCTVSn9aeRsXdLTPjoZMxKZ4dkioUcmuu9QpeeeSEybGbDYdPRV6xJKpKmbPp2S_RzouoBBHRau1nOmpEHjVxLoY3M8b/s1600/80+irving+pl.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, March 2014. Two paired bays across three upper tiers, entrance on left, round-headed opening on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 rows 394150–394152 columns 308786–308788. Narrow corner roof immediately south of broad pale 82 Irving roof. Dark west rectangle, pale central patch, darker rear with small light fittings, recessed edge toward the street and distinct lighter neighbor to east. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/20-union-square",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Daryl Roth Theatre (Union Square Savings Bank), 20 Union Square East / 101 E 15th, including connected DR2 at 103 within one BIN. NYC footprint gives 46.61 m length including 3.07 m portico, 16.42 m depth plus 7.95 by 14.64 m return, street axis -28.45 degrees and roof 18.68 m. CityGML gives the 18.8 m parapet, 7.9 m low return and 21.3 m L penthouse. Retained its street lines and east edge (about +0.55 m along 15th and -0.75 m across relative to NYC footprint). Matched both levels to finished 32 Union Square East cross sections instead of generated 81. Behind the portico the wall and coping meet local y=6.125 from x=-22.095 to 12.73 (34.825 m). The low return meets x=12.73 to survey y=20.765 (14.64 m), leaving the court beyond open. This closes the old 0.76 m gap and shifts the return wall west about 0.57 m. No cut for the temporary generated neighbor. Only command 53 at local (-0.02,-0.01) masked by 2 m square, adjacent 54 and 81 over 27 m away. PLUTO 1907 and five levels are building data, facade shows monumental hall and separate four-story annex. Estimated 16.95 m inner deck, dark skylight treatment, plant, seam at return, annex opening pattern, stone courses, door and grille proportions, simplified capitals, attic and relief. No lettering or artwork. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017788, DOITT 170387, BBL 1008710001",
+      "use": "Photogrammetric L plan, center, rotation, 61.3 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017788, DOITT 170387, BBL 1008710001",
+      "use": "One J7 landmark building, lot address, five recorded levels and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017788, DOITT 170387, BBL 1008710001",
+      "use": "Matched CityGML faces in new-york/3/0_-1/53 for mapped wall registration, parapet, return and raised roof geometry.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.darylroththeatre.com/spaces/daryl-roth-theatre/",
+      "use": "Operator confirms current name, bank identity and corner at 20 Union Square East."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Daryl_Roth_Theatre",
+      "use": "101 East 15th Street alias, 1905\u201307 granite bank, later four-story DR2 annex at 103, entrance history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tdf.org/theaters/854/dr2-theatre/",
+      "use": "DR2 address and five entrance steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Union_Square_Savings_Bank_full_jeh.JPG",
+      "use": "Wikimedia Commons, 2008 frontal view shows four fluted columns on stepped bases, translucent gridded entrance and central solid attic tablet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Union_Square_Savings_Bank_from_east.jpg/960px-Union_Square_Savings_Bank_from_east.jpg",
+      "use": "Wikimedia Commons, 2011 view along 15th shows five giant windows with rows of bronze rings, four relief panels, east transom and side door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Union_Square_Savings_Bank_building_at_night.jpg/960px-Union_Square_Savings_Bank_building_at_night.jpg",
+      "use": "Wikimedia Commons, 2019 corner at night shows bright entry glass, recessed doors, deep cornice returns and banded corner blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394156\u2013394159 columns 308776\u2013308779. Corner facing park, pale perimeter around long dark central rectangle, small greenish projections near portico and scattered light equipment toward east end. Return in deep shadow against taller neighbors."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/866-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "866 Broadway, an 1848 row dwelling converted to retail with a triplex above. One four-storey building and one Broadway frontage, including the separate 866 entrance. No other facade address found. The NYC polygon in pack metres gives 7.55 m on Broadway (PLUTO 25 ft), 28.46 m north and 25.75 m south returns, 8.02 m oblique back. Retain the small north vertex. The area attribute appears inconsistent so the geometry governs. Use CityGML 16.1 m front and 6.4 m rear roof tiers over the footprint 48.08 ft (14.65 m) general roof value. Translate the tiled front corners about 0.12 m west and 0.92 m north, register the roof break about 14.7 m back and intersect with actual shared lines at planned 864 south and 868 north in both meshes. Replace only 114 at local (0.02,-0.02). Clip the displaced 868 shell inside the north edge only. The temporary south gap to generated 864 closes with its planned footprint. Rear 860 stays outside. Estimate 15.76 m membrane and 16.1 m coping maximum, terrace enclosure, dark roof lights and low services, rear openings, floor divisions, trim, colors and unlettered shop joinery. Occupancy illustrative. Photos for visual checks only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016136, DOITT 186810, BBL 1008460056",
+      "use": "Photogrammetric plan, position, adjoining lines and height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460056, BIN 1016136, DOITT 186810",
+      "use": "Address, frontage, mixed use, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 186810, BIN 1016136, BBL 1008460056. Adjoining DOITT 463376 and 848554",
+      "use": "Tile 3/0_-1 command 114 roof heights, break and anchor. Check north and south offsets against 115 and 112.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gordonproperty.com/retail/",
+      "use": "Gordon Property Group, undated owner listing. 866 Broadway retail, triplex and outdoor terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gordonproperty.com/wp-content/smush-webp/2025/07/imgi_3_866-broadway.jpg.webp",
+      "use": "Gordon Property Group, 2025 upload, exposure undated. Street elevation between adjoining row houses. Red brick, three over three over three progressively shorter light sashes, brown lintels, pale dentilled cornice and dark edge pipes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://appetitomagazine.com/news/minuto-bauli-union-square-opening",
+      "use": "Appetito, May 2025. Minuto Bauli opening at 866 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://lede-admin.appetitomagazine.com/wp-content/uploads/sites/53/2025/05/Minuto-Bauli_Photo-Credit-Molly-Tavoletti_17.jpg?resize=780,520",
+      "use": "Molly Tavoletti via Appetito, 2025. Cream paneled storefront, two displays and central paired doors below three transoms, lilac fascia plaque, narrow recessed 866 door on right and 868 next door on left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.corner.inc/place/p4X31k5qDJse",
+      "use": "Corner, August 2026 listing confirms cafe address only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308775–308777 rows 394148–394151. Middle of narrow attached row south of triangular corner. Pale flat front with small dark and light details, shadowed rear terrace beside stepped northern roofs and oblique tall block. Rear fixtures indistinct."
+    }
+  ]
+}

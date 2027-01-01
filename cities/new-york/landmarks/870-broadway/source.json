@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/870-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One joined four-storey building on Manhattan block 846 lot 54. The LPC dates the Broadway house to 1847–48 and its show windows to 1915, so PLUTO's 1910 is treated as administrative. The two houses share the 1894 low link. The projected NYC perimeter encloses about 250 m² with 7.56 m Broadway and 7.88 m East 18th fronts. The nominal 47.75 ft roof is 14.55 m. Used decoded CityGML tiers of 15.1 m west, 6.2 m link and 15.0 m east. Corrected roughly +0.13 east and -0.92 north raw displacement by moving internal breaks west and north onto the footprint, dropping collinear vertices. At both scales follow the south line for planned 868 (115 currently displaced south, leaving a temporary seam), the north edge beside Hawes (35 within tile rounding), and trim the east tip about 5 cm to meet 860 at (17.22,0.17). Only the central anchor (-0.014,-0.025) is masked, excluding 35 (-4.76,8.29) and 115 (-2.76,-7.46). No cuts. Floor divisions, trim, colors, escape runs, court openings, parapets, west air plant and interpretation of the pale ribbed east roof feature as glazing are estimates. Maximum 16.455 m at both scales. Broadway lights 3 of 15 upper bays and 2 of 6 shop panels at both scales. Near 7361 triangles and 5423 compressed bytes, far 2379 triangles and 3713 compressed bytes. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016134, DOITT 658056, BBL 1008460054, object 433905",
+      "use": "Photogrammetric perimeter, placement, nominal roof height and comparison with adjoining survey walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460054, BIN 1016134, DOITT 658056",
+      "use": "Lot identity, one building, mixed uses, four floors and nominal frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 658056, BIN 1016134, BBL 1008460054, tile 3/0_-1 command 34",
+      "use": "Three roof elevations, internal divisions and registration check against current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=44",
+      "use": "NYC LPC Ladies’ Mile Historic District report (1989), pp. 43–45 and 545. Joined identity and construction history, diminishing window heights, two levels of transoms, Italianate lintels, fire escape and cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sweetgreen.com/locations/union-square",
+      "use": "Sweetgreen Union Square current Broadway address checked in 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linkedin.com/posts/sweetgreen_our-union-square-restaurant-has-moved-down-activity-7421977872485171200-Q2d3",
+      "use": "Sweetgreen opening photograph, 2026. Black framed shop with raised display base on left, transom lights and paired entry toward right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:862-872_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Second house from left has three broad dark window banks in red brick, lower than the pale Hawes corner to its north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:872_Broadway_Hawes_Building.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Right edge shows 870 with projecting sill and header profiles, AC unit and block brackets under dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sorate.co/pages/flatiron-teahouse",
+      "use": "Sorate Flatiron confirms 30 East 18th Street in 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sorate.co/cdn/shop/files/sorate-flatiron-outside.jpg",
+      "use": "Sorate exterior, asset published 2026, capture year unknown. Blue awning and red fluted surround, steps to adjacent dark and wood doors at left, broad right display with ladder above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto L20 columns 308775–308778 rows 394148–394150. South of triangular corner roof, pale Broadway roof with irregular service cluster, shadowed central depression and ribbed light feature toward East 18th adjoining taller long block."
+    }
+  ]
+}

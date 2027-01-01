@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/201-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "W New York – Union Square, former Germania / Guardian Life tower (1911), excluding the separate 105 East 17th annex. NYC photogrammetric ring about 35.23 x 24.92 m at -28.97 degrees around -73.98854612, 40.736583. Retain the asymmetric 8.27 x 8.05 m north court and both street lines, simplifying collinear vertices and rounding to cm. PLUTO gives nominal 115 x 80 ft and 20 floors, H1. Depict the visible 17 masonry levels plus four dormer tiers, without inferring usable stories. Footprint roof 301.24 ft (91.82 m), registered CityGML planes 76.1, 85.7, 88.4, 90.6 and 92.1 m. Interpret 76.1 as a lower dormer break with estimated mansard spring at 72, terrace at 85.7 and highest plant at 92.1 in both versions. Local CityGML SW (-16.99,-12.50) vs footprint (-17.56,-11.77), so realign upper roof details by about -0.56,+0.73 m and simplify west roof jog. Keep north edge by command 96 (y about 13.15). Meet planned 105 East 17th along the footprint from (17.667,-8.725) to (17.656,13.158) in both meshes. Return the low cornice only across the exposed 3.04 m. Generated 92 temporarily leaves about 0.56 m clear east of this wall and starts 0.78 m farther south. No intrusion. Each street balustrade keeps both end posts from 15.08 to 16.03 m in overview. No existing custom neighbor. Four metre square mask on 94 anchor (0.024,0), nearest other anchor (-3.61,17.14). No cuts. Sill heights, trim, rear openings, entrance canopy, terrace frames, equipment and colors estimated. Omit lettering and simplify relief. Near 11,715 triangles (6,354 gzip bytes), far 2,685 triangles (3,911 gzip bytes). All photos inspected qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1080799, DOITT 797220, BBL 1008730001",
+      "use": "Photogrammetric footprint, orientation, light court, street lines, height and placement. Checked east adjoining BIN 1080798 DOITT 459035 BBL 1008737502 and north BIN 1017840 DOITT 247904 BBL 1008730004 for contact and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1080799, DOITT 797220, BBL 1008730001",
+      "use": "Lot label, frontage check, hotel class, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1080799, DOITT 797220, BBL 1008730001",
+      "use": "Registered roof tiers and courtyard, tile 3/0_-1 command 94. Compared offset against 92 DOITT 459035 BIN 1080798 BBL 1008737502. Retained the NYC footprint line at the shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marriott.com/en-us/hotels/nycnu-w-new-york-union-square/overview/",
+      "use": "Marriott hotel identity, current operation at 201 Park Avenue South and rooftop venue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://augrented.com/nyc/1008730001-201-park-avenue-south",
+      "use": "Lot aliases including 101 East 17th and 201, 203 and 207 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.geographicguide.com/united-states/nyc/antique/union-square/germania-life/germania-life-building.htm",
+      "use": "Historical identification and 50 Union Square East alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/W_New_York_Union_Square",
+      "use": "Historical aliases, separate annex, north light court, east and west triples, entrance and dormer counts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200915/201_Park_Avenue_South.pdf#page=9",
+      "use": "NYC LPC presentation 2020 landmark history and site identity, text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/W_New_York_Union_Square_%2854574206464%29.jpg/960px-W_New_York_Union_Square_%2854574206464%29.jpg",
+      "use": "Wikimedia Commons, 2025 street view from south, five paired stacks with projecting inner sills, shield frieze, red tile and eight top arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/W_New_York_Union_Square.jpg/960px-W_New_York_Union_Square.jpg",
+      "use": "Wikimedia Commons, Beyond My Ken, 2011 corner view, three avenue arches, central tall arch and flanking small windows, long balustrade and central triples."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/W_New_York_Union_Square_mansard.jpg/960px-W_New_York_Union_Square_mansard.jpg",
+      "use": "Wikimedia Commons, 2011 mansard detail. Dark hip ribs and small upper pediments above pale grouped lower dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308779–308782 rows 394151–394154. North-up corner tower with dark recessed north court, perimeter framing toward park, dense roof plant toward east, separate broad low roof beyond. Appears under renovation."
+    }
+  ]
+}

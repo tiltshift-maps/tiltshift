@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/215-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "215 Park Avenue South, 20-story loft office at the southeast corner of E 18th. NYC PLUTO and footprints give 1910, SL Green gives 1914. Original geometry in local metres, rotated -28.973 degrees. Projected footprint simplified along straight segments to centimetre precision, 53.97 m along 18th, 24.4 m on Park, 26.25 m deep at east return, 4.94 m notch. Footprint roof 261.63 ft (79.74 m). Used command 95 CityGML levels 80.4 m deck, 60.6 rear step, 83.3 parapet, 83.2/83.6/84.2 houses, simplifying small jogs. Local roof coordinates corrected about -0.55 x, +0.74 y by matching east edge and south notch to surveyed plan. Same footprint both levels. Planned 105 East 17th meets x=26.92 from y=-14.04 to -2.73 and 1.95 to 10.24, with intervening recess. Generated 92 starts near x=27.47. South low 96 meets y=-12.2 and 94 stands farther back. No cut, 4 m square replacement around 95 anchor (0.01,0) only. Estimated story intervals, bay spacing and long elevation count, shop and entrance treatment, simplified relief, colors, secondary windows and equipment including tank heights to 89.65 m. Photo references qualitative only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017860, DOITT 237036, BBL 1008730067 (object 202428). Adjacency checks BIN 1080798 DOITT 459035 BBL 1008737502, BIN 1017840 DOITT 247904 BBL 1008730004 and BIN 1080799 DOITT 797220 BBL 1008730001",
+      "use": "Position, orientation, exterior and party lines, roof height cross-check and neighboring coverage",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008730067, BIN 1017860, DOITT 237036",
+      "use": "Block 873 lot 67 office use, lot address, age and story count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 237036, BIN 1017860, BBL 1008730067. Adjacent DOITT 459035 BIN 1080798 BBL 1008737502 and DOITT 797220 BIN 1080799 BBL 1008730001",
+      "use": "Roof planes and heights via NYC tile 3/0_-1 command 95, clearance checks 92 and 94",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://slgreen.com/properties/215-park-avenue-south/",
+      "use": "SL Green owner listing, current office name, location, building history and upper bay windows. Clarendon Hotel was the predecessor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cvs.com/minuteclinic/clinic-locator/ny/new-york/2427.html",
+      "use": "CVS retail address also 215 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elks.org/magazinescans/1925-09A.pdf#page=59",
+      "use": "Elks Magazine, 1925, historical 215 Fourth Avenue at 18th address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://slgreen.com/wp-content/uploads/2020/09/24KCJP_215PAS_Bldg_02_web-e1718896579765.jpg",
+      "use": "SL Green street photograph, capture year unknown. Two pale masonry fronts, red sloped awnings turning the corner, dark lobby canopy at south, large lower panes and green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://framerusercontent.com/images/GObnj1LwbcesGamGS8fV8NBr4Y.png?scale-down-to=1024&width=1566&height=2049",
+      "use": "CANY facade restoration street photograph, year unknown. Darker plain brick south return with narrow openings above adjoining low infill. Console brackets and deep cornice shadow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17082_500x650.jpg",
+      "use": "Skyscraper Center street photograph, year unknown. Avenue single end windows with three intervening pairs, ornamental transition floor then four tiers of three canted oriels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.commercialcafe.com/images/2905C59D-81C4-406F-A343-8A2BAA5B17F7/6537.jpg",
+      "use": "CommercialEdge street photograph, year unknown. Paired cross-street sash groups and wide storefronts, stone corner entry surround."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308779\u2013308783 rows 394150\u2013394153. Corner roof with pale high street rim, two round tanks, dark south and pale east equipment houses, scattered roof lights and notched south side adjoining lower roofs."
+    }
+  ]
+}

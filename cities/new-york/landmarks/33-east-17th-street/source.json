@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/33-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Century Building, 33 East 17th Street (Barnes & Noble Union Square), through to 38–46 East 18th Street. PLUTO 1881 K4, one building, seven levels including the two dormer tiers, six at rear. Projected footprint simplified only at collinear points to millimetre precision, -29.019 degrees, 21.61 m south front widening 33.43 m back to 36.46 m, depth 56.75 m, area 1572.63 m² by polygon. Used vertices over inconsistent shape_area. BUILDING roof 115.89 ft (35.32 m). Tile 3/0_-1 command 104 anchor (-0.01,0.03) alone in 4 m replacement square. CityGML edges in block axes x -14.27 to 7.33, y -32.8 to 23.92 corrected about -0.55,+0.75 m to current outline at both levels. Planned 200 Park Avenue South shares x 6.789 from y -32.056 to -9.793. Generated 97 begins at 7.35, 108 at 22.20 opposite rear x 21.642, leaving temporary registration gaps. West 105 ends at -14.83 versus -14.82. No intrusion, custom neighbor or cut. Kept the open inner elbow. GML deck 31.1 m, front zone and central housing 36 m, west stair steps 38.6 and 39.7 m maximum, NW boxes 34.3 and 36 m. Rectified slightly ragged planes. Estimated gambrel breaks and crest within front zone, dormers, chimneys, cornices, oriel curve, fenestration, colors, storefronts and trim. Tank, paired fans and service routes interpreted qualitatively in shadow. Plain party walls. Rear service bays and escape based on historic evidence, current alterations uncertain. Original geometry without signs, artwork or photo-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016130, DOITT 605216, BBL 1008460030, objectid 1028594. Shared boundary check BIN 1016131 DOITT 797934 BBL 1008460033. West BIN 1016129 DOITT 168149 BBL 1008460029. Northeast BIN 1016132 DOITT 414915 BBL 1008460041.",
+      "use": "Site, outline, roof datum, adjoining plans and generated replacement anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460030, BIN 1016130, DOITT 605216",
+      "use": "Lot address, building count, class, age, frontage and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 605216, BIN 1016130, BBL 1008460030, 3/0_-1 command 104. Neighbor commands 97 DOITT 797934 BIN 1016131 BBL 1008460033 and 108 DOITT 414915 BIN 1016132 BBL 1008460041.",
+      "use": "Registered CityGML planes in full detail tile for roof volumes, heights and adjoining surface checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/century-building/IMG_2246_resize.jpg",
+      "use": "Ken Grant / NewYorkitecture, 2013. Street elevation with arched left door, green storefront, paired side windows, central two-storey projecting bow and three dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/century-building/IMG_2320_resize.jpg",
+      "use": "Ken Grant / NewYorkitecture, 2013. Upper facade with gray broken slope, flanking stacks, red finials, pale upper dormers and three-two-three lower attic lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/century-building/IMG_2322_resize.jpg",
+      "use": "Ken Grant / NewYorkitecture, 2013. Curved oriel cheeks, dark spandrels, pale upright trim, keyed segmental arches and divided transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1539.pdf#page=28",
+      "use": "NYC LPC LP-1539, 1986, Gale Harris photograph p. 28 (capture date unknown). Confirmed lot 30 and both addresses from report. Five triple groups on East 18th with banded bases, short attic, escape over fourth group and west service openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.barnesandnoble.com/store/2675",
+      "use": "Barnes & Noble Union Square store listing checked 2026 for current use at 33 East 17th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308776–308779 rows 394149–394152. Dormers toward square, stepped west boxes behind them, circular tank-like cap on raised central structure, dark broader rear roof with paired round units and northwest projections. Taller light roof to east, narrow lower strip west."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/22-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "22 Gramercy Park South (22 Gramercy Park on East 20th Street), one condominium. NYC records give 1846 and five floors, interpreted as four park-facing stories over a raised basement plus a setback penthouse. City scale applied to footprint coordinates gives 8.09 by 24.22 m at -28.566 degrees, 61.46 ft (18.73 m) nominal roof. Use the actual four tile 3/1_-1 command 67 survey polygons for the shell, shifted about +0.54,-0.74 m in facade axes relative to the footprint center to meet the adjoining CityGML walls. Front 18.4 m, central 21 m including coping behind a roughly 5.9 m setback, L-shaped 14.1 m and lower 10.5 m rear roofs at both scales. Two-metre square mask around anchor (-0.03,0.01) excludes 68 and 86 over 7 m away. Estimates include sash and floor spacing, stonework, ironwork, stoop projection, rear openings, terrace, roof grid (function uncertain), plant layout and coping. Original geometry and colors, photographs consulted by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017934, DOITT 651136, BBL 1008757502",
+      "use": "Photogrammetric outline, placement, construction year and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017934, DOITT 651136, BBL 1008757502",
+      "use": "Condominium address, class, year and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017934, DOITT 651136, BBL 1008757502",
+      "use": "CityGML roof planes and shared boundaries from level 3 tile 1_-1 command 67, checked against adjoining commands 68 and 86",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/22-gramercy-park-south/",
+      "use": "Gramercy Park Block Association, Henry M. Field House history and alternate address, four principal floors and setback penthouse. Its historical narrative gives circa 1847 and lists lot 61. Used city identifiers for placement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/22-gramercy-park-south/facade.webp",
+      "use": "Tom Miller, Daytonian in Manhattan, June 2016 via Gramercy Park Block Association. Three bays of red brick with dark divided sashes, rightmost upper opening shorter, deep olive cornice interrupted by two openings and six consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/22-gramercy-park-south/entrance.webp",
+      "use": "Tom Miller, Daytonian in Manhattan, June 2016 via Gramercy Park Block Association. Number 22 transom above paneled doors at right, layered brownstone lintel, stepped black rails and narrow iron balcony with planters over a brown base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/22-gramercy-park-new_york/ph",
+      "use": "StreetEasy penthouse listing corroborates current residential identity and terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308787–308789 rows 394149–394151. Narrow roof between a bright roof and shaded neighbor, dark rectangular grid across middle, narrower strip toward park and clustered light mechanical forms before lower brown terrace. Qualitative only."
+    }
+  ]
+}

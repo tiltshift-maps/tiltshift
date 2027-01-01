@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/28-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Five-story cast-iron front on the south side between Fifth Avenue and University Place. 1881 per Victorian Society and Village Preservation despite 1930 in both city fields. NYC footprint projected into pack metres is 7.64 by 27.38 at -28.887 degrees, roof 70.076 ft (21.36 m). Used this over PLUTO nominal 25 by 103 ft. Only command 158 falls in the 2 m square mask (local anchor 0.026, 0.017). West lot shares all three boundary vertices but its generated roof projects roughly 0.55 m across the party line. Kept it intact along with the east neighbor (anchor 11.52, -0.64). Original faceted bays, panel relief, cornice and divided sashes. Floor spacing, projection, colors, plain dark shop fit-out, rear openings, parapets and service features estimated. Highest small rear housing reaches 23 m in both versions. No lettering or imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009395, DOITT 570671, BBL 1005710017",
+      "use": "Photogrammetric plan, orientation, center, replacement anchor and roof height, checked against tile 3/0_-1 command 158.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005710017",
+      "use": "Lot address, class, building count, floors and nominal frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 798121, BIN 1009394, BBL 1005717502",
+      "use": "West neighbor roof incursion check in 3/-1_-1 command 114 only. No neighboring geometry copied.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1009394, DOITT 798121, mapPLUTO BBL 1005717502",
+      "use": "Confirm shared party wall vertices on west.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/popup.php?id=34",
+      "use": "Victorian Society New York — Block 571 lot 17, number 28, neo-Grec iron front, 1881, Joseph J. Little and angled bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg34_a.jpg",
+      "use": "Victorian Society New York — 2010 street photo. Pale facade between plain and ornate neighbors, broad second story glazing and separate narrow entrance on viewer left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg34_b.jpg",
+      "use": "Victorian Society New York — 2007 detail photo. Canted side lights, flat central pair, two sash rails, pendant panels on stepped piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/09/24135832/28-East-14th-Street.jpg",
+      "use": "Village Preservation — Published 2024, capture year unknown. Two top windows with central medallion and three cornice panels. Earlier storefront colors omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2024/09/24/little-histories-add-to-big-picture-south-of-union-square/",
+      "use": "Village Preservation — 2024 historical identification and 1881 date, former Workers School."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lush.com/us/en_us/shops/lush-cosmetics-union-square-ny?id=US657",
+      "use": "Lush — Current Union Square shop confirms number 28 and continuing retail use in 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation — 2024 north-up NYC Orthos, level 20 rows 394157–394159 columns 308768–308770. Narrow gray roof between broader pale roofs, dark transverse breaks, lighter rear and clutter along east middle. Interpreted as upstands, patch, low equipment and vents. Exact type and heights uncertain."
+    }
+  ]
+}

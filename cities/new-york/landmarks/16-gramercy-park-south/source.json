@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/16-gramercy-park-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The Players (also The Players Club), 16 Gramercy Park South on the East 20th Street frontage. The 1845 house remodeled in 1888 has one street entrance level below four upper rows, interpreted in light of PLUTO's four floors. Projecting the footprint in the city frame gives 10.132 by 39.256 m at -29.29637 degrees, with redundant collinear points dropped. PLUTO's 52 ft building depth approximates only the main house. CityGML supplies connected rear tiers at 9.3 and 12.9 m, front roof at 18.7 and irregular raised roof at 22.1 m in both meshes, preferred over the single 55.89 ft (17.04 m) footprint figure. Translated the older tier boundaries about 0.56 m west and 0.76 m toward the park in building axes to fit the current footprint, preserving its party lines despite small differences with adjacent tile walls. The 3 m square mask contains command 242 at local (0.013,0.037), excluding 241 (10.145,-0.012) and 246 (-13.844,2.51). Estimated 2 m porch depth, floor heights, window sizes, sandstone colors, simplified ironwork, blank flag, rear fenestration, chimney and rooflight details. No surrounding clubs or other structures replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1017938, DOITT 696679, BBL 1008750069",
+      "use": "Photogrammetric outline, bearing, site, 55.89 ft roof check and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1017938, DOITT 696679, BBL 1008750069",
+      "use": "Block 875 lot 69, address, single clubhouse, age and floor count check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1017938, DOITT 696679, BBL 1008750069",
+      "use": "CityGML roof tiers and party wall context via tile 3/0_-1 command 242 and adjacent commands 241 and 246. Anchor check for replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/16-gramercy-park-south/",
+      "use": "Gramercy Park Block Association. Club identity, remodeling history and position between National Arts Club at 14–15 and No. 18."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.playerspreservation.org/about",
+      "use": "The Players Preservation Fund confirms continued clubhouse use and street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/players/players-entrance-lanterns-still.jpg",
+      "use": "Gramercy Park Block Association, capture year unknown. Street close-up shows number 16 on recessed double doors, lower service opening, grilles, paired projecting lanterns and warm pink stone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Players_Club.jpg",
+      "use": "Beyond My Ken, 2010, Wikimedia Commons. Oblique street view shows open porch returns, stepped entablatures, iron rails at two heights and angled flagstaff."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Players_(New_York_City)_(51708610067).jpg",
+      "use": "Ajay Suresh, 2021, Wikimedia Commons. Street elevation shows three round shafts between end piers, wide eastern tripartite windows, shouldered hoods, short attic sashes and bracketed cornice beside the National Arts Club."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 rows 394147–394150 columns 308784–308787. Pale flat street roof with raised light section behind, shadowed lower rear run and continuous party-wall row opposite park. Rear equipment indistinct. Qualitative review only."
+    }
+  ]
+}

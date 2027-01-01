@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/862-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "862 Broadway, Manhattan, one four-story mixed-use rowhouse in Ladies' Mile. PLUTO and BUILDING give 1847 and PLUTO notes alteration in 2004. Projected BUILDING vertices give 154.88 m², 7.95 m west frontage (26 ft lot), north and south edges 22.40 and 17.73 m and an 8.20 m oblique rear. Used polygon coordinates over tabular area. Adopted the two CityGML tiers 16.5 and 6.3 m including parapets over the single 48.13 ft (14.67 m) roof field. Registered the tile roof break about 0.12 m west and 0.91 m north back to the footprint. Both versions meet pending 864 along the north and 860 along the south. No existing custom contact. The generated 860 is displaced south leaving a temporary gap. The displaced street face of 864 outside this footprint partly hides the left trim until the adjoining replacement. Generated 864 projects about 19.29 m² inside the north edge, clipped only inside 862. The 1 m square replacement encloses command 110 at (-0.01,-0.03) alone, excluding 106 (16.12,-0.90) and 112 (1.93,7.53). Estimated story divisions, masonry relief, shop joinery, colors, rear openings, roof membranes and low mechanical fittings. Roof shadow limits certainty. No signage or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016127, DOITT 596595, BBL 1008460024. Adjoining BIN 1016128 DOITT 669196 BBL 1008460026 and BIN 1016126 DOITT 848554 BBL 1008460023",
+      "use": "Projected footprint, street and common walls, position and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460024 (BIN 1016127, DOITT 596595)",
+      "use": "Address, four stories, mixed use, age and lot frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 596595 BIN 1016127 BBL 1008460024, tile 3/0_-1 command 110. Adjoining DOITT 669196 BIN 1016128 BBL 1008460026 (106), DOITT 848554 BIN 1016126 BBL 1008460023 (112)",
+      "use": "Survey roof tiers and break line, registration difference and intersection with adjoining generated geometry.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/wp-content/uploads/862-Broadway-Union-Square-NY-Daytime-Front-View-2-L3-Capital-1.webp",
+      "use": "L3 Capital, Union Square portfolio, capture year unknown. Street close-up shows 862 above right door, twin central doors, paired fluted surrounds, projecting hoods, brick diamonds and stepped skyline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/62a74ca622e37e3ffae2075f/t/6446a7e2bf740f5d5db48d77/1682352099487/ARNYC%2B-%2B862%2BBroadway%2B-%2BListing%2BBrochure-2.pdf#page=1",
+      "use": "Atlantic Retail NYC 2023 listing cover, photo year unspecified. Three transomed black shop bays over pale fascia, two rows of three sash windows above. Black-fronted brick neighbor left and much taller pale building right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kohnarchitecture.nyc/wp-content/uploads/2016/11/Broadway-Gallery-1.jpg",
+      "use": "Kohn Architecture gallery posted 2016, historical photograph undated. Block 846 lot 24, older fire escape and check cashing frontage superseded in later photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/862-broadway/",
+      "use": "PincusCo property history, 2024 sale and September 2026 alteration entry support continued use of this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto z20 columns 308775–308777 rows 394149–394151. Narrow shadowed roof on east side of Broadway immediately north of pale corner roof, deeper rear enclosed by return of taller neighbor. Small fittings indistinct."
+    }
+  ]
+}

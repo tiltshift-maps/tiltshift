@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/860-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1884 O5 office and retail, six floors per PLUTO. The 40 by 100 ft PLUTO building fields do not describe the full through-block plan. Used the photogrammetric outline in local metres (collinear points consolidated), 10.81 m Broadway, 4.27 m bevel, 22.29 m E17, 57.26 m east wall, 15.09 m E18, 2.84 m court recess. Main parapet at CityGML 30 m with deck estimated 29.35 m, versus BUILDING 92.35 ft (28.15 m). Two roof houses to surveyed 32.8 and 34.6 m, same peak at both details. Corrected full-detail roof registration by about -0.12 E, +0.92 N m from corner comparisons. One 1 m square replacement around command 106 anchor (-0.02,0.03), also covers lower levels. Generated 105 abuts the east diagonal. Batch custom silhouettes for 862 on the Broadway return and 864/866/868/870 along the north wing follow the shared lines within rounding and minor trim projections. Court left open. Two narrow inside cuts for temporary generated intrusion (~0.9 m at 862 and ~0.55 m along wing), no neighbor anchors removed. Floor divisions, moldings, colors, court openings, fire escape, tank shapes and position, HVAC and roof lights estimated, rear treatment informed by historic description and may have changed. Five solid posts per landing and paired stringers span the estimated 4.2, 4.5, 4.4 and 4.1 m rises at both scales. Extra balusters and treads only up close. No signs, copied imagery or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1016128, DOITT 669196, BBL 1008460026",
+      "use": "Photogrammetric perimeter, placement, shared lines with 862 through 870 Broadway, roof check and age",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1016128, DOITT 669196, BBL 1008460026",
+      "use": "Tile 3/0_-1 command 106 main and two raised roof planes, offset and adjoining surfaces 105,110,112,114,115,34",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1016128, DOITT 669196, BBL 1008460026",
+      "use": "Lot identity, six floors, class and date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:860_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2012 street photograph. Parish then Butler Building, buff brick, paired sashes, chamfered single bay, balustrade and dark scalloped crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/6446ea35f719de478c377bb1/t/69e13cf1ce0f0a681c198203/1776368881399/2026%2B%2804-16%29%2BB%26B%2BQ1%2B2026_edited.pdf#page=1",
+      "use": "Union Square Partnership Q1 2026 report, April opening photo at 860 Broadway. Current glazed retail, pale rusticated piers, transom grilles and framed corner portal without earlier red awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_ladies_mile.pdf#page=37",
+      "use": "NYC LPC Ladies’ Mile designation report, boundary description and pp. 31–33. Parish, later Butler Building, 27–29 East 17th and 32–34 East 18th. Rear paired groups of three segmental openings, iron cornice and central fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, z20 rows 394148-394152 columns 308775-308778. Pale through-block roof with clipped corner and open recess on Broadway side, long dark skylights, round tank forms and dense equipment toward E18. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gordonproperty.com/retail/",
+      "use": "Gordon Property Group, 860 Broadway listing. Five office floors above retail. Owner gives completion as 1885, while PLUTO and LPC support 1884 construction."
+    }
+  ]
+}
