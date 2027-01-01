@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/513-west-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1910 O6 loft building, seven levels, lot label 513, office entry 515. PLUTO 100 by 92 ft nominal. Projected OTI footprint 30.23 by 28.16 m at -28.89 degrees, centered at -74.00626485,40.74637381. Roof 80.92 ft (24.66 m), using tile planes 24.8 and 28.4 m. Local street y -14.08. CityGML shifted approximately +0.56 x and -0.74 y, corrected headhouse and main block to the footprint. Rear only trimmed to y 13.35 west to 13.34 east to meet the straight custom 510 West 21st wall (adjacent.json, 22.115 square metres projected conflict, consistent with command 93). East x 15.11 meets planned 511 West 20th at both levels, isolated survey 94 starts about 0.55 m farther east. West generated 89 intrudes up to 0.57 m, cut limited to that strip inside our parcel. The renderer leaves the clipped wall open, so a zero-thickness closure on the west boundary follows the 37.8, 40.6 and 35.2 m survey steps above our roof in both meshes. Thus the mesh bounds reach 40.6 m while the estimated tank peak is 32.55 m. Only 92 anchor (-0.02,-0.03) replaced. Estimated sash dimensions, shallow arches, loading platform, steps, ironwork, masonry tones, coping steps, blind party walls, tar seams, mechanical plant and central tank including steelwork and peak. No signage. Photos used by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012296, DOITT 145665, BBL 1006920023",
+      "use": "Photogrammetric corners, centroid, orientation, height and anchor. Shared east line with BIN 1012297 DOITT 498414 BBL 1006920027.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006920023, BIN 1012296, DOITT 145665",
+      "use": "Lot address, office class, age, floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 145665, BIN 1012296, BBL 1006920023. Tile 3/-3_1 commands 92, west 89 (DOITT 684658, BIN 1012295, BBL 1006920019), rear 93 (DOITT 182937, BIN 1012299, BBL 1006920041), east 94 (DOITT 498414, BIN 1012297, BBL 1006920027)",
+      "use": "Roof heights and stepped headhouse polygon, offset and adjoining wall checks, west intrusion cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eaglepointproperties.com/home/513-west-20th-street-wnprc",
+      "use": "Eagle Point Properties identifies the full 513–519 West 20th Street frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.energy.gov/node/4326730/",
+      "use": "US DOE site history distinguishes this Baker and Williams warehouse from 521–527 and 529–535."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jackshainman.com/about",
+      "use": "Jack Shainman Gallery confirms Chelsea address 513."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/696403291354de665c65d270/1768162095368-H61OFV9KPDWZ00NB80J7/IMG_9616.jpg?format=1000w",
+      "use": "Eagle Point Properties street detail, capture year unknown, 2026 listing. Wood framed 513 glazing, adjacent 515 vestibule, riveted pale beam, raised brick walk with metal rails and end stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/69d5c684cad822773bd0ffa9/69fc6ea03e1b1604f39dc5eb_PrimaryPhoto%20-%202026-04-29T122816.135%20(1).jpg",
+      "use": "Current Real Estate Advisors 515 West 20th Street, 2026 listing, photo year unknown. Oblique street photo shows six upper tiers in two groups of five, broad blind center, stepped parapet and pale exposed east return above narrower fire escape neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/5%2C763%20SF%20-%20515%20West%2020th%20Street%20%28Partial%20Suite%207E%29.pdf?hsLang=en#page=1",
+      "use": "NOAH Real Estate 2024 flyer cover, capture year unknown. Closer street perspective shows west shutter and translucent blocks, projecting sills, segmental and flat brick heads and central masonry patch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308727–308730 rows 394114–394116. Dark membrane between light roofs west of High Line, street-center stair bulkhead, round tank on open framing, plant to its west and narrow pale strips by side edges."
+    }
+  ]
+}

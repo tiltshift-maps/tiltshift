@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/200-11th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "200 Eleventh Avenue, also 200 11th Avenue, West Chelsea at W 24th. BIN 1087613 constructed, PLUTO R4 one building, 2007 record year. PLUTO lists 15 residences versus 16 in architectural materials. Model interprets 19 stories as three main base levels (split lower glazing) and eight pairs of tower levels. Building footprint rotated -29.49749 degrees with origin 7 m east and 13 m north in grid axes from SW corner. Tower 26.68 m along avenue, 14.44 and 14.10 m end depths, projecting to 16.12 m between 6.37 and 19.84 m. Straight edges rounded to cm. CityGML offset about +0.56,-0.73 m removed to fit footprint. Faces at 63.9, 71.4, 78.2, 81.6, 63.5 and 76.5 m interpreted as terrace caps, bulkheads and front roof. Vents reach BUILDING 269.259 ft (82.07 m) both levels. Estimated plinth placement extending north and west using PLUTO 98.8 x 54 ft (30.11 x 16.46 m), height 16.16 m. Casements, curved bands, entry, garage, terrace openings, mechanical details and especially rear windows schematic. Mask centered on command 21 at local 0.62,0.27, nearest eastern command 31 at 21.43,2.20 outside by a wide margin. No adjoining construction replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087613, DOITT 1104532, BBL 1006957506",
+      "use": "Photogrammetric outline, placement, rotation, constructed status and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1087613, DOITT 1104532, BBL 1006957506",
+      "use": "Condominium lot, address, age, floors, frontage and depth for plinth estimate",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1087613, DOITT 1104532, BBL 1006957506",
+      "use": "Six roof elevations and relative breaks from the matched CityGML faces in tile 3/-3_2 command 21",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/200-eleventh-avenue/37721",
+      "use": "2026 condo listings confirm current identity and location. Secondary address 556 West 24 Street is disputed and excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-04-14-26.pdf#page=18",
+      "use": "City Record associates 556 West 24 Street with the neighboring 560 West 24th Street condominium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/10871",
+      "use": "Numeric avenue name and 19 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/projects/200-eleventh-avenue",
+      "use": "Architect confirms terracotta, blackened frames, stainless rainscreen, duplex living rooms and car elevator."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/06/01_200-Eleventh-Avenue.jpg",
+      "use": "David Sundberg / Esto via Selldorf Architects, 2015 file date, capture year unknown. Street corner looking up. Offset four-bay tower, glazed north return with upper loggias, projecting lobby canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/06/06_200-Eleventh-Avenue.jpg",
+      "use": "David Sundberg / Esto via Selldorf Architects, 2015 file date, capture year unknown. Straight-on street view. Five ochre base bays, two glazed lower bays to left, dark panels to right, stacked southern balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/06/07_200-Eleventh-Avenue.jpg",
+      "use": "David Sundberg / Esto via Selldorf Architects, 2015 file date, capture year unknown. Fluted pier folds, shallow arched heads, alternating steel waves and dark spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/06/03_200-Eleventh-Avenue.jpg",
+      "use": "David Sundberg / Esto via Selldorf Architects, 2015 file date, capture year unknown. River view shows pale blind south wall with fine joints, paired window tiers, high rear plant and open upper terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394103–394105 columns 308727–308729. Dark long avenue roof with light rim, linear glazing beside pale stepped eastern plant, parallel dark units toward south and recessed end terraces. Gap to separate east roof. Visual only."
+    }
+  ]
+}

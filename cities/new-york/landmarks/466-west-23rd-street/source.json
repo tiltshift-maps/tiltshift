@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/466-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Single 1857 C1 row house in the Chelsea Historic District Extension. Projected BUILDING corners give 6.936 by 17.198 m, 119.3 square metres, street edge rotated -29.063 degrees. Intermediate collinear points omitted. PLUTO's nominal 22 by 54 feet and the inconsistent shape_area field do not control the outline. 67.61 ft gives 20.61 m at the cornice. Four upper stories over a low entry level. Estimated floor spacing, painted brownstone tones, shallow segmental windows, AC grilles, brackets, barred double window and layered left portal. Rear fenestration inferred, party walls plain. Flat pale roof estimated at 20.12 m with darker central patch, low cover and illustrative edge stacks to 22.12 m. Street number 466 alone, no stoop. One metre mask catches 345 at (-0.01,0) and its coarse anchors, clear of 344 (-6.81,-1.42) and 346 (6.87,-0.04). Level 2 confirms shared edges. Clip only the portion of the shifted level 3 western shell inside 466's west edge, with raised coping against the higher middle section. No neighbor replaced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012719, DOITT 260046, BBL 1007200080",
+      "use": "Photogrammetric perimeter, placement, rotation, height and replacement of tile 3/-2_1 command 345.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200080, BIN 1012719, DOITT 260046",
+      "use": "Address, age, four floors, class and single-building lot check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 308792, BIN 1012768, BBL 1007207502 adjacent to BIN 1012719, DOITT 260046, BBL 1007200080",
+      "use": "Check displaced west party edge of CityGML faces in command 344 against the target boundary.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200714/468-west-23rd-street.pdf#page=15",
+      "use": "OSSO Architecture via NYC LPC, July 2020 presentation, A-013 left photo of 466. Layered square entry surround, dark door, barred paired ground window and shallow curved sash heads with two-over-two divisions. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200714/468-west-23rd-street.pdf#page=4",
+      "use": "OSSO Architecture via NYC LPC, July 2020 presentation, A-002 street photograph 1. 466 is the three-bay house immediately left of 468 with dark paired cornice brackets, decreasing window heights and no raised stoop. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20200714/468-west-23rd-street.pdf#page=15",
+      "use": "OSSO Architecture via NYC LPC, 2020 presentation, A-013 right street photo labeled 466. Scattered grille positions under middle and right bays, adjacent steps belong to 468."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/466-west-23-street-new_york",
+      "use": "Current rental identity at 466 West 23rd Street, ten units and four reported stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, L20 rows 394110\u2013394112 columns 308734\u2013308736. Pale narrow roof with dark crosswise area and small edge projections between a longer west roof with deck features and another pale roof east. Equipment type uncertain. Visual reference only."
+    }
+  ]
+}

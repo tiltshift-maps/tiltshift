@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/520-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "520 West 22nd Street, former Heavenly Body Works, now Comme des Garçons with residences above. NYC plan about 15.21 by 30.78 m on the pack grid, centered at -74.00574176, 40.74723612 with street axis -29.01 degrees. PLUTO nominal 50 by 98.75 ft, one S2 building, 1900, four floors behind a three-story street face. Footprint roof 53.88 ft (16.42 m). Use matched tile heights 5.7 court, 10.4 terrace, 11.8 eaves, 13.2 front step, 14.7 rear and 16.6 m maximum at both levels. CityGML bounds x -7.08 to 8.15, y -16.17 to 14.63 in street axes. Shift internal breaks roughly -0.55 and +0.76 m, square minor quantization differences and restore footprint street, rear and west lines. West shell 97 meets at -7.61 to -7.63, rear is open, 112 ends by the southwest corner. East closure extends from footprint x 7.60 to x 8.15 to meet batch custom 510 West 22nd per adjacent.json, maintaining street y 15.39. Temporary generated 115 wall at 7.58–7.59 supersedes this seam in solo views. No neighbor clipped. 2 m square replacement selects only 98 at roughly -0.01,-0.04. Estimated gable peak 13.96 m, tunnel, escape, trim, sash dimensions, courtyard and rear glazing, planting, equipment and colors. No graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012314, DOITT 838809, BBL 1006930044",
+      "use": "Photogrammetric perimeter, placement, orientation, 53.88 ft roof and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006930044",
+      "use": "Lot 44, address, four floors, class S2, 1900 and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 838809, BIN 1012314",
+      "use": "Six roof faces and court in tile 3/-3_1 command 98, relative to adjacent shells 97, 112 and 115",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.comme-des-garcons.com/stores/row.html",
+      "use": "Comme des Garçons store directory, 2026 check of current name and 520 W22nd address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://artsology.com/images/investigations/heavenly-body-works-graffiti-Nov-2008.jpg",
+      "use": "Artsology, November 2008. Narrow dark framed door on left with brick extending to arch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bigdesignloves.wordpress.com/wp-content/uploads/2012/07/comme-des-garcons-3.jpg",
+      "use": "Big Design Loves, July 2012. Silvery curved entrance, inset shutter and angled sign boards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://artsology.com/images/investigations/comme-des-garcon-street-art-11-16.jpg",
+      "use": "Artsology, November 2016. Six sash openings per row, right door, broad lower escape and diagonal stair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:NYC_-_520_W_22nd_Street.jpg",
+      "use": "Jmabel, June 2026, High Line photograph. Continued presence, gabled front, round inset and upper window heads, narrow upper landing and tall east neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.usmodernist.org/D/D-2004-01-02.pdf#page=97",
+      "use": "Dwell 2004 article on Charles Rose conversion, two upper residential levels arranged around a lawn with glazed walls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394110–394113 columns 308729–308731. Dark recessed court with lighter front and rear masses between broad skylighted roof to west and tall planted setback office roof to east. Deep shadow obscures equipment."
+    }
+  ]
+}

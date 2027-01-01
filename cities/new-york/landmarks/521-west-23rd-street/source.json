@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/521-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1914 mixed-use loft condominium at 521 West 23rd Street. Ten levels including the gallery base and its upper window tier. NYC footprint in city metres, 14.80 by 29.75 m (440.4 m²), bearing along street 118.92°, 137 ft (41.76 m) main deck versus CityGML 42.0. PLUTO frontages of 5 and 29 ft inconsistent with surveyed plan, excluded. Registered tile roof planes to footprint by shifting about 0.55 m west and 0.75 m rearward on building axes and snapping outer edges to footprint. Retained 2.81 m rear strip at 7.3 m, stepped east housing at 44.6 m. Central 3 m mask selects only command 13 at local (0.008, 0.036). No cuts. West party wall meets command 14 within tile rounding (up to 0.025 m), east survey building 15 remains about 0.55 m clear due to survey offset. Estimated gallery doors, sash divisions, relief, peaked cornice, rear bays and flank treatment. West wall treated as plain party brick. Estimated three ridge lights, west plant row and paired rear tank forms including inferred supports, caps and maximum height 47.14 m. No textures or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012349, DOITT 97522, BBL 1006957502",
+      "use": "Position, outer walls, orientation, replacement anchor, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006957502, BIN 1012349, DOITT 97522",
+      "use": "Address, single mixed-use building, floor count and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 97522, BIN 1012349, BBL 1006957502",
+      "use": "Matched roof planes in New York tile 3/-3_2 command 13 for rear setback and stepped bulkhead dimensions and heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/dd/ddc7627deba401184ef426a7b492f3cfff06a1bd/521-west-23rd-street.jpg",
+      "use": "CityRealty, capture year unknown, 521 West 23rd Street. Street photograph shows warm brick, paired outer windows, four single central bays, pale base, square reliefs and peaked cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/521-west-23rd-street/6805",
+      "use": "CityRealty listing updated 2025. Condo identity and ten stories. Use municipal year in preference to listing date of construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ny-engineers.com/mep-engineering-projects/residential/521-west-23rdst-apt9",
+      "use": "NY Engineers project, undated. Checks street address, brick loft identity, 1914 and ten stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-W23-Street-View.jpg",
+      "use": "Lindy Roy Projects, 2023 upload directory, capture year unknown. Street photograph beside High Line 519 shows dark entrance at right, broad gallery glass below separate upper panes and horizontal courses above fourth and eighth levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-W23rd-Street.jpg",
+      "use": "Lindy Roy Projects, 2023 upload directory, capture year unknown. Upward street photograph shows orange brick and light carved blocks, projecting sill and corner bracket beside metal facade of 519."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://roy-projects.com/wp-content/uploads/2023/04/Lindy-Roy-Projects-High-Line-519-High-north.jpg",
+      "use": "Lindy Roy Projects, 2023 upload directory, capture year unknown. Rear oblique view shows brown side brick with a narrow window line and paired sash windows next to a pipe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394106–394109 columns 308732–308734. Dark roof west of narrow 519, three light transverse skylights, west mechanical row, east enclosure and two rear circular forms, one brown. Qualitative only."
+    }
+  ]
+}

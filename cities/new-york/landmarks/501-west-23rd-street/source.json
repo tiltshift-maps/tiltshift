@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/501-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Jim Kempner Fine Art, 501 West 23rd Street, also home to Isabel Sullivan Gallery upstairs. PLUTO K4, 1995, 3.5 storeys, nominal 40 by 54 ft. The coordinate ring gives about 140 m² with 12.45 by 16.20 m extents, 6.19 m street wing, 5.09 m avenue return and diagonal garden edge. Used coordinates over inconsistent shape_area. Rounded aligned edges at -28.91 degrees, retaining the garden as open space behind a separate screen. NYC 43 ft (13.11 m) roof field compared with six CityGML levels at 6.2, 9, 9.3, 9.8, 10.9 and 13.5 m. Registered roof partitions by about -0.55 x and +0.74 y metres in block axes from west, north and street edges. Survey west x -4.804 meets 308, but completed 505–507 projects to x -4.245 to -4.251, close to raw CityGML x -4.23 to -4.26. Trimmed the shared run only to x -4.233 (about 0.57 m east) through y 2.49, returning around the rear projection at x -4.70 to the original line by y 2.69. Street lines unchanged. Kept north y 6.714 against 310 within tile quantization. Individual preview shows generated 308, leaving a temporary gap until both custom meshes are combined. Only 312 at local (0,-0.03) inside 2 m square mask. Stepped west stack and inset eastern light well interpreted from survey. Top patch reaches 13.59 m at both levels. Window subdivisions, steel plate gaps and finishes, projecting bay, interior court paving, parapets, roof glazing and small plant are estimates. Selected dark exhibition panes prevent stacked lighting, leaving 7 of 42 glazed bays occupied in both meshes. No art or signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1088202, DOITT 943972, BBL 1006950034; adjoining BIN 1012353 DOITT 380390 BBL 1006950031 and BIN 1012354 DOITT 146991 BBL 1006950035",
+      "use": "Site, outline, 43 ft height check and year. Full-detail tile -2_1 commands 312, 308 and 310 for anchor and shared edge checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006950034, BIN 1088202, DOITT 943972",
+      "use": "Address, class, age, storeys and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 943972, BIN 1088202, BBL 1006950034",
+      "use": "Six roof planes and registration against adjoining outlines from tile 3/-2_1 command 312.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.smithandthompsonarchitects.com/wp-content/uploads/2018/12/1-16.jpg",
+      "terms": "reference-only",
+      "use": "Smith and Thompson Architects, 2018 upload directory, capture date unknown. Street corner at dusk shows white upper fins, projecting dark bay and open corner beams."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.smithandthompsonarchitects.com/wp-content/uploads/2018/12/2-15.jpg",
+      "terms": "reference-only",
+      "use": "Smith and Thompson Architects, 2018 upload directory, capture date unknown. Tenth Avenue sidewalk view shows recessed glazed entry below a large opening and tall weathered screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.smithandthompsonarchitects.com/wp-content/uploads/2018/12/3-15.jpg",
+      "terms": "reference-only",
+      "use": "Smith and Thompson Architects, 2018 upload directory, capture date unknown. Court view shows two tiers of glazing and the overhanging bay."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.smithandthompsonarchitects.com/wp-content/uploads/2018/12/9-3.jpg",
+      "terms": "reference-only",
+      "use": "Smith and Thompson Architects, 2018 upload directory, capture date unknown. Street view confirms vertical slots and low concrete footing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.smithandthompsonarchitects.com/portfolio/501-west-23rd-street/",
+      "terms": "reference-only",
+      "use": "Architect project identification, gallery and office."
+    },
+    {
+      "kind": "reference",
+      "url": "https://is.gallery/stories/chelsea",
+      "terms": "reference-only",
+      "use": "Isabel Sullivan Gallery confirms second floor at Jim Kempner Fine Art, 501 West 23rd Street with entrance on Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "url": "https://framerusercontent.com/images/r7PPMlhEZaFmx4UCnOD7PkWPVk.jpg",
+      "terms": "reference-only",
+      "use": "Isabel Sullivan Gallery, undated, viewed 2026. Rust finish, narrow slot, dark beams and garden glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://framerusercontent.com/images/aACZKtJU8M71jbGxM71DCGADkcY.jpg",
+      "terms": "reference-only",
+      "use": "Isabel Sullivan Gallery, undated, viewed 2026. Upper room corner picture panes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308734–308735 rows 394108–394110. Dark stepped western roofs with pale front strip, pale rectangular east roof feature with equipment alongside, open southeast court and tight adjoining roofs west and north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9818/501-W-23-St-New-York-NY-10011/",
+      "use": "Address aliases only, 501–503 West 23rd Street and 223 Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://is.gallery/exhibition",
+      "use": "Isabel Sullivan Gallery, 2026 exhibition listings and current Chelsea address."
+    }
+  ]
+}

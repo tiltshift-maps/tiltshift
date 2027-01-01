@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/224-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "West tower of Henry Oser's 29th Street Towers, 222–226 West 29th, plus its low eastern bay. No work on 214 or its arched lobby. BIN polygon in city metres gives 403.70 m², 15.285 m frontage at -28.9793°, depth 31.762 m with two rear returns. PLUTO's 49.75 by 105 ft building dimensions broadly agree. At the footprint centroid the matched CityGML outline is about 0.56 m east and 0.73 m back in street axes. Used its exact tiled perimeter at grade to meet both party walls, regularizing upper edges to a few cm. A 3 m square around the survey anchor excludes neighbors at local (-14.01,-2.25) and (22.63,-0.03). Footprint roof 187.2 ft (57.06 m), CityGML main deck 53.3 m, west houses 56 and 57.9 m, both meshes peak at 57.9 m. Followed survey front folds at 32.8, 40 and 46.3 m and rear steps at 9.7, 29.2, 36.6 and 45.5 m. Interpreted the interpolated 32.8–50.2 m strip between towers as open above the four-story link per LPC and aerial, estimating 16.9 m link height. Floor spacing, windows, simplified pink and buff Gothic trim, shop and shutter divisions, chimney, sparse rear openings and mechanical rows estimated. No lettering or sculpture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1014268, DOITT 21270, BBL 1007780052",
+      "use": "Photogrammetric footprint, centroid, street angle, 1926 construction and roof height. Survey anchor for replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007780052, BIN 1014268, DOITT 21270",
+      "use": "Lot 52 address, 14 floors, class O6, age and dimensions checked against footprint.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 21270, BIN 1014268, BBL 1007780052, tile 3/-1_2/123. Party wall checks at DOITT 805577 (BIN 1014269, BBL 1007780055) and DOITT 807736 (BIN 1014267, BBL 1007780048)",
+      "use": "CityGML roof planes and shared perimeter in the published survey tile, checked against commands -1_2/120 and -1_1/262.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=26",
+      "use": "NYC Municipal Archives, circa 1940, reproduced by LPC. Lot 778-52 photographed from the west. Two tall triplet bays beside one low bay, raised corner, spaced pairs and narrow lights across the exposed west flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=20",
+      "use": "Sarah Eccles, NYC LPC, August 2025. Looking west along the complex, shorter western crown beyond the break, warm brick, pale pinnacles, dark storefront frames and continuous light shop cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=22",
+      "use": "Sarah Eccles, NYC LPC, August 2025. The ornate arched main entry reads 214, with separate dark metal storefronts continuing west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=6",
+      "use": "NYC LPC 2025 designation report LP-2689 pp. 4–7. Linked 14- and 16-story buildings, floor four connector, fire tower, terra cotta, red west and tan court brick, shutter and chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/proposed_landmarks/29th_Street_Towers_proposed.pdf",
+      "use": "NYC LPC 2025 brief. West tower aliases 224 and 222–226 West 29th, distinct from 214–220."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-224-west-29th-street/",
+      "use": "Optimal Spaces office listing reviewed 2026. Continued listing of 224 as a 14-story office building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI NYC Orthos 2024, level 20 rows 394107–394109 columns 308762–308765. Pale narrow roof west of the dark slot and broad eastern tower. Raised rectangular covers along west edge, staggered street ledges and rows of equipment visible within the complex. Tank farther west is separate."
+    }
+  ]
+}

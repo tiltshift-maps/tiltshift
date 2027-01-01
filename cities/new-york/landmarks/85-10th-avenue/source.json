@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/85-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "85 Tenth Avenue, former Nabisco office and industrial block between W 15th and W 16th, separate from Chelsea Market. PLUTO O6, 11 floors, city year 1914. City-scale projection of photogrammetric vertices, omitting collinear points within 0.01 m. South and north edges 55.88 and 79.53 m, Tenth 62.41 m, local rotation -28.9503 degrees. Footprint height 172.58 ft (52.60 m), adopted tile CityGML deck 52.8 m with six service masses simplified to survey extents and heights 56 to 59.2 m. Small anchor mask on command 61 only. No party walls or cuts. Leave separate survey bridge in place at the break in east glazing. Estimate pier relief, colors, storey spacing, 9 south and 10 east bays, more uncertain north and west rhythms, loading doors, parapet and machinery arrangement. Roof fans, ducts and weathered equipment banks are illustrative. Photos used only by eye.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012277, DOITT 478794, BBL 1006870029",
+      "use": "Photogrammetric outline, orientation, placement, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006870029, BIN 1012277, DOITT 478794",
+      "use": "Lot identity, office use, floor count and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 478794, BIN 1012277, BBL 1006870029",
+      "use": "CityGML roof faces and penthouse elevations in tile 3/-3_0 command 61.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1795004, DOITT 1268297",
+      "use": "Check existing separate bridge contact and anchor only (3/-3_0 command 71).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/48ac356a8cc891d7d99eb1052754851313375a32++600+0/n85t_23kcjp_85tenth_bldg_254_resized_1692165728.jpg",
+      "use": "Vornado Realty Trust, 2023 gallery 254 (year from filename, capture unconfirmed). Street corner at W 15th, rusticated base, brick ribs, tall pale infill, light belt and two crossing levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/7fb0a58b10e6f48f683ae733582ad2237eaffe8f++600+0/n85t_23kcjp_85tenth_bldg_275_resized_1692165728.jpg",
+      "use": "Vornado Realty Trust, 2023 gallery 275 (year from filename, capture unconfirmed). Sidewalk view confirms number 85, dark projecting lobby marquee, twin glass doors and masonry grooves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/a4648e180a951c009157aa7ff819eec826c93ce9++600+0/n85t_85_tenth_02_gallery_01.jpg",
+      "use": "Vornado Realty Trust, gallery 01, year unknown. High Line view of nine south bays, interrupted fourth stack, roof screens and dark roofline brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vno.com/office/property/85-tenth-avenue/3313612/landing",
+      "use": "Vornado property listing, current identity and eleven stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/04/shopify-expansion-85-10th-avenue/",
+      "use": "Commercial Observer 2025, former Nabisco identity and occupancy between 15th and 16th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2022/12/85-tenth-avenues-facade-restoration-wraps-up-in-chelsea-manhattan.html",
+      "use": "New York YIMBY 2022, four bounding streets and restored red brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308721–308726 rows 394124–394129. Wedge west edge with eight fans, opposed rust and silver machinery banks, dark open middle, offset southwest roof rooms and bridge to east."
+    }
+  ]
+}

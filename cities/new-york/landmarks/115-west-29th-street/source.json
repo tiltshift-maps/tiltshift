@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/115-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "115 West 29th Street, commercial loft co-op, also 115–123 West 29th Street. The projected BUILDING ring reduces to 27.659 by 19.469 m at -28.98183 degrees with corners rounded within 2 mm. Used its coordinates over the PLUTO 92 by 72 ft summary and ignored the inconsistent shape_area attribute. 150.089 ft gives 45.75 m roof. CityGML tile 3/0_1/249 gives 46.5 m interpreted as coping, four higher planes at 50.1, 50.2, 50 and 51.5 m. Registered their rectangular bounds approximately 0.55 m west and 0.75 m north to the newer footprint. Estimated tank sizes and supports, maximum 55.85 m at both levels, vents, duct and coping details. Five bays over a two-level base. Floor spacing, colors, ornament, AC units, sash divisions, shopfronts, presumed west service and east lobby entrances and side and rear openings are estimates. Blank walls omit advertising. Only anchor 249 within central 2 m square. West survey 247 reaches local x -13.26 at a 20.1 m roof. Clip only inside our footprint along the shared run to y 5.26, leaving its streetward projection. East 258 meets the edge at x about 13.85, no cut. No adjacent custom mesh in local evidence.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015145, DOITT 472605, BBL 1008050039",
+      "use": "Photogrammetric outline, placement, mask limits, construction date and 150.08878828 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008050039, BIN 1015145, DOITT 472605",
+      "use": "Lot label, one building, O6 class, 1913 and 12 floors. Frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 472605, BIN 1015145, BBL 1008050039 (3/0_1/249)",
+      "use": "CityGML roof planes and headhouse heights, registration and party wall check against tile commands 247 and 258.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/buildings/pdf/cbl_cy25.pdf#page=65",
+      "use": "NYC DOB 2025 covered buildings list cross-check of address with BIN and BBL."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/115-west-29th-street-manhattan",
+      "use": "Leasemark identifies the 115–123 range with this lot and main address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/115-west-29th-street-1015145",
+      "use": "BuildNYC filing history includes 2026 scaffold activity for the existing office building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/7dYspIaHcSTjDUKB-cFCXJhR2CvTOjJzn5pP3WMw2fQ/document.pdf",
+      "use": "Berik Management eleventh floor offering, undated. Commercial co-op identity, lobby, freight and passenger elevators."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00805_0039.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940, block 805 lot 39 street photograph looking east. Tall paired base stories divided by piers, projecting belt, narrow left window group and blank forward west return over a low neighbor. Historic base only, current doors uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rpgpublications.com/RPG_Office_Condominium_Report_FirstHalf_2019.pdf#page=6",
+      "use": "Rudder Property Group first half 2019 report, top right street photograph, capture year unknown. Pale five-bay frontage, darker exposed brick eastern side with sparse openings and deep roof cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ffbynuxifknaduajopqh.supabase.co/storage/v1/object/public/building-photos/rudderpg/33181195-8bc6-431e-beb1-4533824b29a3.jpg",
+      "use": "Rudder Property Group listing, larger version of same street photograph published in 2019. Dark tripartite sash, scattered air conditioners, capitals and small projecting blocks near crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, L20 columns 308772–308775 rows 394111–394113. Dark flat roof north of 29th, light rims, two unequal tanks on pale western platform, structures at front west and along east with small equipment between. Qualitative only."
+    }
+  ]
+}

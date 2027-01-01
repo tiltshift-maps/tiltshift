@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/500-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Ten23 Apartments, southwest corner of West 23rd and Tenth. NYC footprint in city metres at -28.5 degrees, about 29.8 by 40.85 m, retaining six vertices to centimetres. A 3 m square selects only command 311 at (-1021.125,959.875). South neighbor -3_1/105 abuts the lot and stays, as does the separate High Line. PLUTO gives one 2011 building, 13 floors and 111 residences. The footprint roof field is 167 ft (50.9 m). Nine CityGML roof regions on the same BIN have a small systematic displacement relative to the lot. Shifted about -0.56,+0.73 m in street axes and squared upper walls to fit. Used 6 m court, 18.5 and 24.9 m south steps, 28.1 m street shoulder, consolidated 41.5/41.6 m decks, 44.5 m plant and 49.6 m core. Estimated fan caps reach 50.9 m at both scales. Interpreted floor count as retail plus eight and four residential rows. Floor spacing, glazed corner widths, alternating sashes, simplified pier returns, entrances, less visible courtyard and south bays, terrace furniture, greenery, parapets and mechanical details are estimates. No imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087591, DOITT 1257108, BBL 1006940039",
+      "use": "Six footprint vertices, center, orientation, roof field and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1087591, DOITT 1257108, BBL 1006940039",
+      "use": "Nine matched roof faces from new-york/3/-2_1 command 311, registered to footprint for setbacks and elevation tiers",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1087591, DOITT 1257108, BBL 1006940039",
+      "use": "Lot address, residential use, year and floor count check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/ten23-500-west-23rd-street/48971",
+      "use": "CityRealty, reviewed 2026. Current Ten23 rentals at 500 West 23rd, park adjacency, setback and cast piers. Completion listed as 2012 versus city year 2011."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/740147393/ten23/",
+      "use": "SKYDB, reviewed 2026. Name and address aliases only, 500–508 West 23rd and 209–219 Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/23rd_St_10th_Av_td_(2018-11-23)_06_-_Ten23_(500_West_23rd_Street).jpg/960px-23rd_St_10th_Av_td_(2018-11-23)_06_-_Ten23_(500_West_23rd_Street).jpg",
+      "use": "Wikimedia Commons, 2018 night view along Tenth, scattered lit rooms within dark frames over bright retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/23rd_St_10th_Av_td_(2018-11-23)_11_-_CVS_Ten23_(500_West_23rd_Street).jpg/960px-23rd_St_10th_Av_td_(2018-11-23)_11_-_CVS_Ten23_(500_West_23rd_Street).jpg",
+      "use": "Wikimedia Commons, 2018 close corner, wraparound storefront with louver band, stone plinth and inset entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/23rd_St_10th_Av_td_(2018-11-27)_10_-_Ten23_(500_West_23rd_Street).jpg/960px-23rd_St_10th_Av_td_(2018-11-27)_10_-_Ten23_(500_West_23rd_Street).jpg",
+      "use": "Wikimedia Commons, 2018 avenue elevation, alternating operable halves with black grilles, pale bottom panels and projecting slab edges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/23rd_St_10th_Av_td_(2018-11-27)_17_-_Ten23_(500_West_23rd_Street).jpg/960px-23rd_St_10th_Av_td_(2018-11-27)_17_-_Ten23_(500_West_23rd_Street).jpg",
+      "use": "Wikimedia Commons, 2018 intersection view, narrow glazed corner returns, broad piers and two dark mechanical screens above glass guards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Chelsea_Manhattan_March_2025_057.jpg/500px-Chelsea_Manhattan_March_2025_057.jpg",
+      "use": "Wikimedia Commons, March 2025, lower wing transitions into projecting cast piers, dark vents beneath narrow casements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Chelsea_Manhattan_August_2022_038.jpg/500px-Chelsea_Manhattan_August_2022_038.jpg",
+      "use": "Wikimedia Commons, August 2022 looking up Tenth, successive south terraces with rooftop planting above brick neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394109–394112 columns 308732–308735. North up. Low court beside High Line, four light structures on west roof, L-shaped services around south planted terrace, more equipment toward southern party line. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/511-west-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "511 West 20th Street (511 W 20th St), 1920 five-story O5 mixed-use loft by the High Line. NYC footprint corners in city metres give 7.50 by 28.15 m at -28.89 degrees, versus nominal PLUTO 25 by 92 ft. Roof 54.52 ft (16.62 m), using the 16.7 and 8.3 m tile roof planes. Command 94 anchor (-0.001,0.033) alone replaced in 3/-3_1. Corrected CityGML roughly -0.54 m along frontage and +0.74 m inward, restoring street line y=-14.077 and carrying the dogleg back to y=4.36/6.51. West x=-3.751 meets planned 513. Clip only its generated intrusion (92 ends at x=-3.23 to -3.20) inside our footprint. Rear annex ends at y=13.334 instead of 14.077 to meet batch 510 West 21st Street wall (5.606 square metres of projected conflict, consistent with command 93). East edge by 96 retained without cutting High Line or adjoining structure. Both levels use same walls. Estimated floor spacing, trim, fire escape, individual panes, rear openings, roof lights and vents. Hipped stair enclosure estimated to 19.74 m. Store finishes interpreted from 2024, current tenant fit-out uncertain. No signs, lettering or artwork reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012297, DOITT 498414, BBL 1006920027",
+      "use": "Photogrammetric footprint, party lines, orientation and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006920027, BIN 1012297, DOITT 498414",
+      "use": "Lot identity, dimensions cross-check, O5 use, age and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 498414, BIN 1012297, BBL 1006920027",
+      "use": "CityGML roof step and elevations, survey anchor and registration against generated walls.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.sideways.nyc/4eDbTFf3AHw1ib2eWIDdpw/underline-coffee-2.jpg",
+      "terms": "reference-only",
+      "use": "Sideways NYC, Underline Coffee 2, capture year unknown. Street close-up shows slatted red ladder over projecting hood and dark glazed double door with fluted surround."
+    },
+    {
+      "kind": "reference",
+      "url": "https://stevenalan.com/cdn/shop/files/R0011438.jpg?crop=center&height=3333&v=1725028635&width=5000",
+      "terms": "reference-only",
+      "use": "Steven Alan, 2024 shop image (capture date unconfirmed). Street view shows separate dark 511 door between gray metal shutter and green-trim glass shop, shallow lowered escape flight."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.flickr.com/photos/193309503@N03/52493989703",
+      "terms": "reference-only",
+      "use": "Skye928 on Flickr, 2022 IMG_8971. Four openings across salmon brick, dark continuous lintels, bracketed cornice, red escape doors and short upper landing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.flickr.com/photos/193309503@N03/52493989788",
+      "terms": "reference-only",
+      "use": "Skye928 on Flickr, 2022 IMG_8966. Painted pale High Line wall, three small windows and hipped roof access enclosure."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5d15223f8a012d0001a02809/1568865570922-PDFHMFHGO51SRZEU7Y7P/Blog%2B-%2BNYC%2B-%2BChelsea%2BHiLine%2BUnderline%2BCoffee.jpg",
+      "terms": "reference-only",
+      "use": "A Boy A Girl + A Passport, High Line blog image hosted 2019, capture year unknown. Narrow facade abuts taller brick neighbor, repeated parallel red stairs, pale exposed flank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://traded.co/deals/new-york/retail/lease/511-west-20th-street/",
+      "terms": "reference-only",
+      "use": "Traded, 2026 retail lease report for 511 West 20th Street corroborates continuing retail identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/511-west-20-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy, reviewed 2026. Address variant 511 West 20 Street, completed commercial building with five stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI, 2024 orthophoto level 20 columns 308728–308730 rows 394114–394116. Narrow light roof east of dark broad tank roof, dark rectangular front feature and irregular rear cluster before lower pale roof by High Line. Visual interpretation only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "3/-3_1/92 DOITT 145665 BIN 1012296 BBL 1006920023 and 93 DOITT 182937 BIN 1012299 BBL 1006920041",
+      "use": "Compare generated wall extents to planned west wall and existing rear custom wall, limit west cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "3/-3_1/96 DOITT 525052 BIN 1012298 BBL 1006920028 and 92 DOITT 145665 BIN 1012296 BBL 1006920023",
+      "use": "Check east survey alignment and shared west line at planned 513.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

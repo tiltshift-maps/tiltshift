@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/454-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Single 454 West 23rd Street walk-up co-op (454 W 23 St, Fitzroy row, Chelsea Historic District Extension). No additional facade address found. PLUTO C6, ten units, five stories, one building, 1857 per both city records. Photogrammetric corners in pack metres give 6.585 by 17.198 m, about 113.25 m² at -29.064 degrees, street at local +Y. Intermediate collinear points omitted. Used coordinates over inconsistent shape_area and nominal PLUTO 22 by 59 ft. Ground relative, 72.18 ft rounds to 22 m including estimated skylight curb. Tile 3/-2_1 command 351 gives terrace surfaces 18.4 street and 17.9 garden with central roof 21.6. Shifted older planes roughly -0.56,+0.72 m locally to register their edges on the footprint, retaining southeast notch. Anchor (+0.005,+0.021) within 3 by 6 m mask, commands 350 and 352 outside at x -6.62 and +7.22. West wall meets batch 456 at x about -3.29, negligible rounding in projected outlines. Kept east survey separation to 352 (old roof begins around +3.86), no cuts or extensions. Street stone facing and trim project from survey wall. Estimated floor divisions, warm buff finish, trim profiles, guard curves, simplified entry recess, rear brick and openings, terrace rails, skylight and small roof unit. Garden landscaping and temporary work omitted. Both levels retain individual room lighting and 22 m peak.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012713, DOITT 60680, BBL 1007200074",
+      "use": "Photogrammetric perimeter, placement, rotation, mask and overall roof height, constructed status and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200074, BIN 1012713, DOITT 60680",
+      "use": "Block 720 lot 74 address, class, building count, floors, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 60680, BIN 1012713, BBL 1007200074",
+      "use": "CityGML roof tiers and notched penthouse plan via new-york/3/-2_1/351.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.realty.mx/images/KEY424855146/08d8b032-fe62-4a96-b3c7-4f806ca55ac9.jpeg",
+      "use": "OneKey MLS via J One / RealtyMX listing 1062551, 4F, May 2026 EXIF. Oblique street photograph shows worn buff finish, banded base, dark glazed entry at left, barred garden windows and bowed parlor guards beside pale 456."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2a/2ab64c0712441b071aed1238dbb5badd44f2a94c/454-west-23rd-street.jpg",
+      "use": "CityRealty, 454 West 23rd Street building 530, photograph undated, viewed 2026. Frontal view shows three columns of raised segmental hoods on four diminishing upper tiers, small sill consoles, window ACs and dark paired cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394111–394113 columns 308736–308737. South side of street between white roofs, dark terraces around pale raised middle with large dark rectangular feature and smaller patch to east. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1157897-454-west-23-street-5",
+      "use": "StreetEasy unit 5 listing confirms duplex, opposed terraces, skylight and rear Juliet balcony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jonefudosan.com/index.cfm?id=1062551&isMLS=1&page=details",
+      "use": "J One 4F listing confirms current address, co-op and Fitzroy townhouse association."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/454-west-23rd-street-1012713",
+      "use": "BuildNYC identifies 454 Chelsea Owners, BIN and continued records through 2026, including facade restoration filing. Final coating uncertain."
+    }
+  ]
+}

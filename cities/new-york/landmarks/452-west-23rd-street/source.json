@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/452-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "452 West 23rd Street, western half of the 1856 Schwerin pair, formerly occupied in part by the Chelsea School. One five-story, nine-unit co-op on lot 73. NYC footprint in city metres rotated -29.05 degrees gives 7.40 by 16.07 m plus a 2.94 by 4.58 m rear east return. Footprint roof 59.42 ft (18.11 m). Use the two registered CityGML levels 19.0 and 11.3 m for the silhouette, main membrane estimated 18.62 below the coping. Tile main block offset about +0.55 across and -0.74 m in local depth relative to footprint. Keep street y=9.087, rear y=-6.98 and wing to -11.565. West edge x=-3.923 meets supplied 454 custom wall to within 6 mm. Narrow internal cut x=-3.92 to -3.32, y=-6.97 to 8.39 trims only the generated 454 intrusion. One small replacement at local (0,0) captures 352 at (0,0.013), excludes 351 and 353 at x=-7.212 and 7.114. Pending 450 shares footprint x=3.47 but registered wall x=4.00 to 4.042. Extend that edge to the registered seam through the front pier, returning to original wing width behind it. Archival facade interpreted with estimated floor spacing, warm brown palette, sash divisions, projecting trim and guards. Contemporary changes to finishes uncertain. Rear openings, curbs, vents and parapet thickness illustrative. No imagery sampled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012712, DOITT 135709, BBL 1007200073",
+      "use": "Photogrammetric L plan, bearing, anchor and 59.42 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012712, DOITT 135709, BBL 1007200073",
+      "use": "Block 720 lot 73, street address, 1856 date, five floors and C6 residential use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012712, DOITT 135709, BBL 1007200073",
+      "use": "Registered CityGML planes via tile 3/-2_1 command 352. Shared edges checked against 351 (DOITT 60680, BIN 1012713) and 353 (DOITT 476273, BIN 1012711).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00720_0073.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940 tax photo, Manhattan block 720 lot 73. Three bays, left entrance beneath a monumental shorter window, two long windows with flared iron guards, rusticated base and paired cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00720/0073.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photo, Manhattan 720/73. Dark cornice and heavy flat hoods, muted brown facade with tall dark entrance surround retained between lighter neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=41",
+      "use": "NYC LPC Chelsea Historic District Extension report (1981), printed page 30. Former Chelsea School, conversion of doorway into window, brownstone, cornice details, 1856 pair with separate 450."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bhsusa.com/for-rent/manhattan/new-york-city/chelsea/452-west-23rd-street-g-new-york-city-ny-10011/RLS10979521-193463",
+      "use": "Brown Harris Stevens, listing updated 2026. 452 W. 23rd, five-story co-op with garden unit and nine homes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/452-west-23-street-new_york",
+      "use": "StreetEasy, checked 2026. Confirms address between Ninth and Tenth and five floors. Prefer PLUTO and LPC for date over listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394111–394113 columns 308736–308738. Pale flat roof between taller central neighbor structures, small dark and glazed-looking features, shadow at east edge and narrow rear projection. Equipment types uncertain."
+    }
+  ]
+}

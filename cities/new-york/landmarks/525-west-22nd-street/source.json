@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/525-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "The Spears Building, 511–525 West 22nd Street. Single RM lot, six stories including galleries, 30 residential units. NYC reports 1930 and alteration in 1997, CityRealty reports earlier 1893 origins and a 1996 conversion. Modeled present appearance. NYC footprint projected into pack metres gives 1541.7 m², 59.78 m front at -28.958 degrees, depth 29.98 m west, 22.99 m at the recessed back and 26.30 m east. PLUTO lot 197.5 × 98.75 ft. CityGML street y -13.83 vs -13.10 and east x 32.05 vs 31.50, so shift roof features about -0.55,+0.73 m locally and snap perimeter to footprint. Tile 76 anchor (-0.026,0.001) alone within 3 m square replacement. Narrow in-parcel shell cuts on west and back remove only generated 78 and 81 incursions up to 0.58 and 0.75 m. Rear meets batch 524 West 23rd at y 16.884 along low roof and 17 m return. Repeated 0.20 m projections in combined silhouette treated as trim, no custom clipping. High Line projection clears east by 0.47 m. No pending party lots. Main roof 25 m, low court 4.1 m and rear step 17 m, five simplified surveyed penthouse outlines 28.6–29.5 m consistent with 94 ft roof field. Estimated parapet, decks, mechanical units, canopy, gallery steps, bays, side and rear openings, colors, tanks and supports (33.71 m overall both levels). Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012329, DOITT 433910, BBL 1006947501",
+      "use": "Placement, perimeter, party lines and 94 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006947501 (BIN 1012329, DOITT 433910)",
+      "use": "525 West 22 Street lot label, class RM, six floors and lot dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 433910, BIN 1012329, BBL 1006947501, tile 3/-3_1 command 76",
+      "use": "CityGML roof outlines and heights, anchor and registration check against generated neighbors 78 and 81",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/99/99d2a9a90d9cd98b1bb058df0c7ead0d3c1a3d4d/the-spears-building-525-west-22nd-street-00.jpg",
+      "use": "CityRealty, photo date unknown. Street view from west shows narrow sashes, red brick, pale base and two exposed tanks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/52d7fbb4e4b0796add7c4af2/1424984872924-FB1KV9GFJ8ZQKITYTLS0/fsi-spears01.jpg?format=1500w",
+      "use": "FSI Architecture, 2015 CDN timestamp, capture date unknown. Oblique from High Line shows transition to paired dark sashes, stone headers, vents and shallow stepped cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/572b02cf553cfb403bd9b2d107b1c277-full.webp",
+      "use": "Sotheby’s International Realty via StreetEasy 2B, year unknown. Street photo confirms 525 lobby under dark rod-hung canopy, gallery transoms, raised doors and High Line relationship."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024. North-up level 20 rows 394108–394112 columns 308729–308733. West court, pale roofs and terraces, two round tanks toward street, east end tight to elevated park. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-spears-building-525-west-22nd-street/2917",
+      "use": "CityRealty. Condominium name, conversion account, six stories and High Line exposure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.apartments.com/spears-building-new-york-ny/5kh0xjq/",
+      "use": "Apartments.com. Spears Building address range 511–525."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.milesmcenery.com/exhibitions/the-distance-we-keep/installation-views?view=slider",
+      "use": "Miles McEnery Gallery. Gallery addresses 511, 515 and 525 West 22nd on this frontage."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/100-11th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "100 Eleventh Avenue (100 11th Avenue, Nouvel Chelsea), at West 19th. One RM building, 2007 in both city tables. The architect project heading, PLUTO and current gallery address support 100 despite 110 in the architect location field. Footprint centroid and eight vertices in pack metres, rotated -29 degrees, 872 m² by polygon, 43.2 m rear by 22.8 m east edge. Nominal 248 ft (75.59 m) roof. Command 16 anchor within 0.03 m of center, 4 m square mask excludes 6 and 14 across rear and east walls. Adopted CityGML 76.7 m roof, 80.2 m equipment screen and 81.8 m oblique core. Fit upper edges inside footprint, combining 65.3/65.6 m steps at 65.8 m and simplifying small roof recesses. Estimated 55 m rear terrace in place of implausible 1.3 m face based on visible occupied brick flank. Used PLUTO 21 levels rather than published 23-story count. Panel rhythm, recesses, gallery and lobby openings, projecting garden screen (about 4 m off south wall), planter shelves, railings, fan details and duct are interpretive. Photos only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1087746, DOITT 1107632, BBL 1006917501",
+      "use": "Eight survey vertices, centroid, orientation, mask and 248 ft nominal roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1087746, DOITT 1107632, BBL 1006917501",
+      "use": "Condo lot address, class, single building, 21 floors and recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1087746, DOITT 1107632, BBL 1006917501",
+      "use": "CityGML tiers and mechanical roof positions from level 3 tile -3_1 command 16, checked against surrounding anchors.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/en/projects/100-11th-avenue/",
+      "use": "Ateliers Jean Nouvel project name, corner facing Gehry, brick and glass contrast."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/2-60-840x559.jpg",
+      "use": "Ateliers Jean Nouvel gallery, 2017 upload path, capture year unknown. Pier 59 street view shows curved silver mosaic rising behind a squarer transparent base alongside IAC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/7-49-840x643.jpg",
+      "use": "Ateliers Jean Nouvel gallery, 2017 upload path, capture year unknown. Avenue looking south shows stepped dark rear and narrow windows at the glass edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/8-42-840x918.jpg",
+      "use": "Ateliers Jean Nouvel gallery, 2017 upload path, capture year unknown. High Line view shows varied punched openings and stacked deep loggias up high."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/3-59-420x280.jpg",
+      "use": "Ateliers Jean Nouvel gallery, 2017 upload path, capture year unknown. Detail shows displaced transoms and alternating pane reflectance around bend."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://michaelrosenfeld.com/contact",
+      "use": "Current gallery confirms 100 Eleventh Avenue at 19th, December 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://howardhannanyc.com/buildings/100-11th-ave",
+      "use": "Condominium name and continued residential use in 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/100_Eleventh_Avenue",
+      "use": "Vision Machine nickname, reported 23 stories and separate seven-level south screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308723–308726 rows 394114–394117. Rounded pale deck, oblique headhouse, paired fans toward east end, garden framework along street, separate dark neighboring roof east."
+    }
+  ]
+}

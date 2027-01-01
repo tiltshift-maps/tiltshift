@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/150-west-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Dezer Industrial Building, 150 West 28th Street. NYC 1927 O6, one building, 18 floors per PLUTO. Dezer advertises 19, so represent 18 facade levels plus roof rooms without assuming another full storey. Footprint corners yield 22.53 x 30.0 m at -28.99 degrees around the point given. PLUTO frontage 76.08 ft. CityGML command 214 is shifted roughly +0.55 along the block and -0.74 across it relative to the footprint. Retain rectangular plan in that registration, using x=11.83 against 217, y=-15.73 against 277 and street y=14.23 on 217's line. Extend west edge from -10.72 to footprint x=-11.25 to meet unshifted 219. No adjacent custom surfaces in local evidence. 4 m square replace only around anchor (-0.01,0.02). Front ledges at 40,46.7,54.8,61.7 and 63.9 m, separate rear steps above 9.7 m extension. Simplified survey vertices, roof house at 70.6 m agrees with 231.66 ft. Bay distribution, floor spacing, ornament, awnings, blind areas, side and rear fenestration, metal tanks and low rooftop fixtures are visual estimates. No imagery measured or reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015095, DOITT 693884, BBL 1008030067 (object 878460). Context BIN 1015094 DOITT 540182 BBL 1008030065, BIN 1086712 DOITT 1118890 BBL 1008030004 and BIN 1015062 DOITT 532805 BBL 1008030007",
+      "use": "Photogrammetric footprint, bearing, centre and height check. Adjacent survey walls and anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008030067, BIN 1015095, DOITT 693884",
+      "use": "Lot address, O6 office use, age, frontage and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 693884, BIN 1015095, BBL 1008030067. Adjoining DOITT 540182 and 532805 (tile 3/-1_1 commands 214, 217, 277)",
+      "use": "Registered party lines, roof tiers, street line, rooftop plan and elevations.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dezerproperties.com/150-west-28th-street/",
+      "use": "Dezer Properties, current address and advertised 19 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-150-west-28th-street/",
+      "use": "Text only, Dezer Industrial Building alias and reported 150-154 address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dezerproperties.com/wp-content/uploads/2015/08/150_West_28th.jpg",
+      "use": "Dezer Properties street photograph uploaded 2015, capture year unknown. Stepped buff brick, angled window bays, ribbed parapets and pinnacles, tank above side loft windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:150_West_28th_Street_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Entrance confirms 150 and Dezer Industrial Building, three arched openings under pale Gothic tracery with four projecting pointed finials and dark door on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308767–308769 rows 394112–394115. Faceted front, light rectangular central rooftop housing, three circular tops toward rear east and lower west roof utilities, narrow separation behind upper floors."
+    }
+  ]
+}

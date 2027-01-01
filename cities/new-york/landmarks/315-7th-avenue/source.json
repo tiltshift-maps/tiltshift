@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/315-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Kheel Tower, southeast corner of Seventh and West 28th. NYC footprint centered at -73.99323139, 40.74697202, 17.38 by 23.95 m in the map plane, rotated -29 degrees. PLUTO lot 57 by 78.21 ft. The registered mesh sits about +0.54 m along local x and -0.75 m along y relative to the footprint. Retain the footprint street lines x=-8.69 and y=11.98 and extend only the back edges to meet the L-shaped Fur Towers at x about 9.22 and y about -12.74, following its small changes of direction. No custom neighbors in adjacent evidence. Four metre square mask around 276 at local (0.02,0), clear of 275 at (11.17,-10.05). No cuts. CityGML steps at 62.2, 68.4 and 76 m, service roofs at 78.4 and 81 m. Retain projecting center bay on avenue line through first setback. Simplify small roof notches and service wings, interpret the 90.8 m composite high face as a central pitched crown (296 ft footprint height gives 90.22 m) with lower rear equipment and a flat east shoulder estimated at 82.1 m. Both levels peak at 90.8. PLUTO counts 21 floors. Represent four base levels, thirteen shaft rows, two pairs of setback floors and duplex levels 22-23 behind tall arched glazing following building history. Floor intervals, side bay divisions, pointed portal relief, ornament, roof pitch, finishes, storefronts and equipment estimated. Party surfaces plain. No lettering or photo material.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015096, DOITT 775902, BBL 1008037501",
+      "use": "Plan, frontage lines, orientation, center and 296 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008037501",
+      "use": "Address, 1926 date, lot size and 21-floor assessment",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 775902 (BIN 1015096), adjoining DOITT 387729 (BIN 1015061)",
+      "use": "Registered tier outlines and heights, shared wall alignment and mask check in 3/-1_1 commands 276 and 275",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/3b/3b68d931db38627ce304c80fd0c54f36768cccb5/kheel-tower-315-seventh-avenue-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior 00, capture year unknown. Corner view shows five broad avenue bays in a pale four-level base, brown brick ribs separating trios of tall sash windows and faceted setbacks above."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/e/ec/ecac19b7ce6449b62a6ed5482bd637d1a1db6732/kheel-tower-315-seventh-avenue-02.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photo 02, year unknown. Center entrance has nested pale pointed arches around a deep shadowed passage with metal framed doors. Large tripartite window above."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/e/e2/e2d6f8ccd904009009fd9df61a7fec8e434660ed/kheel-tower-315-seventh-avenue-04.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty terrace photo 04, year unknown. Upper brick arch with dark divided glazing beside an open terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.kheeltower.com/building",
+      "terms": "reference-only",
+      "use": "Building history and current condominium identity at 315 Seventh Avenue, 1926, terracotta parapets and duplexes at 22 and 23."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/plans/hudson-yards/hy_chap9_t_fgeis_final.pdf#page=26",
+      "terms": "reference-only",
+      "use": "NYC Planning Hudson Yards FGEIS, 311–315 Seventh Avenue, angular brick piers, steep central roof and Fur Towers wrapping south and east."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.315seventh.com/",
+      "terms": "reference-only",
+      "use": "Highline Residential building facts, address cross-check only for 311, 313 and 315 Seventh Avenue and 162 West 28th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/13211",
+      "terms": "reference-only",
+      "use": "Current residential listings confirm continued use at 315 Seventh Avenue."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI NYC Orthos 2024, level 20 columns 308765–308768 rows 394111–394114. North-up view shows a light hipped roof near the corner, shadowed terraces and pale mechanical boxes amid darker roofs continuing along both adjoining sides. Rear equipment ownership unclear, omit neighboring round tanks."
+    }
+  ]
+}

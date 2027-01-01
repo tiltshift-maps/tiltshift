@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/444-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "444 West 23rd Street, one of the Fitzroy Townhouses, Chelsea. NYC 1857 records, altered 1981, 5 homes. City projection of photogrammetric corners gives 7.718 by 16.676 m at -29.064 degrees (sub-2 mm deviations squared), used over PLUTO nominal 25 by 53 ft. Five street levels plus setback sixth consistent with PLUTO. Footprint roof 70.71 ft (21.55 m) is a single value, so use CityGML 19.8 front, 22.8 center and 19.5 rear, breaks corrected to local y 3.40 and -2.84. Estimated flue top 23.99 m both scales. In local axes tile 3/-2_1 roof corners shifted about +0.55 x, -0.74 y from footprint. Both scales use unshifted footprint against pending 446 west and 442 east. Center mask catches 412 (-0.019,-0.021) only. Anchors 340 and 411 at x -7.60 and 7.76 retained. West shell cut confined to our lot to trim 446's temporary 0.53–0.57 m intrusion. Generated 442 starts 0.53–0.57 m beyond our east wall, so temporary seam expected until its replacement. No adjoining custom mesh in local evidence. Bay sizes, arch profiles, stucco hues, garden fence, ironwork, rear glazing and two cantilevered terraces, roof finishes, skylight and service fixtures are interpretations. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012708, DOITT 687153, BBL 1007200069; adjoining 446 BIN 1012709 DOITT 334458 BBL 1007200070 and 442 BIN 1012707 DOITT 400912 BBL 1007200068 (wall comparison)",
+      "use": "Photogrammetric plan, position, party walls and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012708, DOITT 687153, BBL 1007200069",
+      "use": "One C6 co-op, lot label, age, floors and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012708, DOITT 687153, BBL 1007200069; adjoining 446 BIN 1012709 DOITT 334458 BBL 1007200070 and 442 BIN 1012707 DOITT 400912 BBL 1007200068 (wall comparison)",
+      "use": "CityGML roof steps and heights in full tile -2_1 command 412, registration and intrusion check against 340 and 411",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/9f/9fbbc6d20e3aaea489ef52097c8e6d30c7e1f756/444-west-23rd-street.jpg",
+      "use": "CityRealty, 444 West 23rd Street building photograph, capture year unknown, consulted 2026. Five visible levels, light warm wall, three bays, left entrance, exceptionally tall parlor sash, segmental hoods, dark bracket cornice and fenced garden with lantern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/9e574f91b3faa43f691c17430574f612-full.webp",
+      "use": "StreetEasy / Zillow, 442 West 23rd Street E, 2026 sale, capture year unknown. At right immediately west of numbered 442 the entrance bay of 444 shows a layered rectangular lintel, dark glazed door with brass hardware, wall lamp, black guard and divided parlor window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/442-west-23-street-new_york/e",
+      "use": "StreetEasy 2026 listing context for adjoining door photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/444-west-23rd-street/12384/C/heaIqaDPa",
+      "use": "CityRealty / Compass listing, 2026. Confirms current Fitzroy co-op identity, single street address, five residences and garden-facing terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/smart/400x267/webp/53/2f/444-West-23rd-Street-532fd8011d3b9110684afc3c3d20b925375ff47d.jpg",
+      "use": "Compass via CityRealty, Unit C, 2026 listing, photograph undated. Broad dark framed terrace doors with high transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/smart/400x267/webp/9a/f3/444-West-23rd-Street-9af3d771a3dcabc062624bb085af1616535bfec9.jpg",
+      "use": "Compass via CityRealty, Unit C, 2026 listing, photograph undated. Wood terrace, narrow railings, planted boxes and overhead projection."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394111–394113 columns 308737–308739. North-up south side of W 23rd, aligned party walls, light middle roof with dark rectangular feature, narrow ridges, darker garden end with small pale objects, recessed street garden. Equipment types uncertain."
+    }
+  ]
+}

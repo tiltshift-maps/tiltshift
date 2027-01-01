@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/313-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Five-storey 1901 C4 corner building. PLUTO lists one building and 24.67 ft of lot frontage. Use the photogrammetric vertices over nominal 25 by 100 ft building fields or inconsistent stored shape area. Projected ring centered at -74.00212313, 40.75106778, collinear points consolidated and corners squared within 2 mm to 28.886 by 7.488 m at -29.22249 degrees. Interpret 62.32 ft as 19.00 m to parapet. Estimated roof deck 18.56 m and maximum 20.51 m with raised glazed housing at both levels. Tile 3/-2_2 command 113 anchor within 4 cm of center, 3 m square replace only. Command 114 at east 8.26 north 4.09 stays. Planned 315 shares north edge from local x -1.28 to 14.443, generated wall about 1 cm clear in normal direction, no CityGML shift or cut. West end faces High Line across gap. Estimated window spacing, floor heights, cornice relief, stairs, rear and avenue bays, colors, stack and duct layout and equipment from qualitative evidence. Side shop treatment recalls 2018 photos, current individual fittings uncertain. No signs or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012421, DOITT 172704, BBL 1007000029, object 732236. Shared edge with BIN 1012422, DOITT 122231, BBL 1007000030",
+      "use": "Photogrammetric ring, position, roof height, anchor check and shared wall at 315.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007000029, BIN 1012421, DOITT 172704",
+      "use": "Lot address, building count, vintage, class, five floors and frontage comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/313-10-avenue-new_york/1",
+      "use": "StreetEasy 2026 rental at 501 West 28th Street linked to 313 10th Avenue confirms residential alias and continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://taqueriaontenth.com/about",
+      "use": "Taqueria on Tenth lists 313 10th Avenue for the restaurant, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63091ba2232de768076cd0b6/4f1f49e1-3298-4484-b51b-c22805826fb3/Taqueriafront.jpg?format=2500w",
+      "use": "Taqueria on Tenth via Squarespace, capture year unknown, viewed 2026. Night avenue view with brick piers, dark awning with light edge, raised door and rails between large panes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:28th_St_10th_Av_td_(2018-11-27)_10_-_501_West_28th_Street.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2018. West 28th corner section with four upper rows, central iron escape, keyed lintels, brick relief and bracketed green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:28th_St_10th_Av_td_(2018-11-27)_09_-_High_Line_Pizzeria.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2018. Same brick courses continue above stepped green-framed 501 entrance, red 503 fascia and pale 505 storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394096–394098 columns 308740–308742. Pale long corner roof, street-side stacks, dark paired shapes toward inner side, service clutter west by separate elevated park and shorter adjoining northern roof."
+    }
+  ]
+}

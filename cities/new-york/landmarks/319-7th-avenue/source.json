@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/319-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "333 Seventh Avenue, 1920 office block between West 28th and 29th. PLUTO lists 319 7 Avenue, one building, 21 floors and 198 by 101 ft building dimensions. Rotated the city perimeter -28.986 degrees in map space, retaining both corner offsets and rear jog, omitting collinear points. About 61.18 by 30.87 m overall, nominal roof 263.63 ft (80.35 m). Aligned the map roof planes to the footprint by shifting them approximately -0.55 m across and +0.74 m along Seventh in the avenue frame. Squared small deviations at upper levels. Avenue terrace 60.2 m, flanks 61.7–65.3, corners 72.9 and 73.7, recessed block 76.1, rear huts 78.7 and 79.3, penthouse 80.6, equipment 82 and tank peak 85.1 m. Four metre square replacement centered on command 279 at local (-0.015,-0.004). Adjacent commands 220 in tiles -1_1 and 0_1 have west walls around x=16.5 vs our east x=15.52. No intrusion or custom neighbor, no cuts. Estimated story allocation, nine avenue bays, return spacing, pale brick and stone detailing, storefronts and canopy, unseen rear openings, equipment shapes and tank profile. Temporary work sheds omitted. Original geometry, no image measurements or textures. The paired 6 m service runs are illustrative. Three shared 1.48 × 0.32 m sleepers span both pipes at 2.6 m intervals, rising from the 80.6 m roof to the 80.94 m undersides. The second run is tucked alongside the fan housing at x=3.0 m. Support details and routing are estimates, unresolved in the orthophoto.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015097, DOITT 692788, BBL 1008040001",
+      "use": "Photogrammetric outline, position, orientation, construction year and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008040001, BIN 1015097, DOITT 692788",
+      "use": "Lot address, office class, frontage, depth, floors and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 692788, BIN 1015097, BBL 1008040001",
+      "use": "CityGML roof tiers and heights from map command 3/-1_1/279, checked against adjacent survey walls.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/319-seventh-avenue-manhattan",
+      "use": "LeaseMark 2026 lot identity check, 319 and 333–339 Seventh Avenue, 155 West 28th and 164 West 29th, 333 Seventh LLC and ongoing office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.samcoproperties.net/333",
+      "use": "Samco Properties office listing checked 2026 for current building name and continued existence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/0dda15_85f7b6bb56fc4259977fcd27b9d7fe24~mv2.jpg",
+      "use": "Gross & Daley Photo via Samco Properties, capture year unknown. 29th Street corner view shows pale tan masonry, dark triplets between paired end bays, green shop awnings, central tall portal and stepped silhouette."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/12%2C000%20SF%20-%20333%20Seventh%20Avenue%20Sublease%20%28Partial%209th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co 2021 ninth floor flyer, page 1 exterior, capture year unknown. Opposite 28th Street corner shows horizontal rustication, tall brackets, round reliefs, fluted piers, sash divisions and projecting base courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394109–394113 columns 308766–308770. Full block frontage west of the lower separate roofs to the east, projecting avenue corners, inset dark rectangular roof, central round tank with service cluster toward rear and light equipment toward 29th."
+    }
+  ]
+}

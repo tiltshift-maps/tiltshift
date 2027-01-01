@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/130-west-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The Cass Gilbert, formerly the SJM Building, at 130 West 30th Street (LPC 128–132). Original model of one 1928 building including the CBST frontage. NYC Open Data footprint in pack metres is 24.79 by 26.41, rotated -28.98 degrees, with a 249 ft (75.90 m) general roof. Used polygon over nominal PLUTO 83 by 99 ft dimensions. Command 235 anchor within 0.01 m of center, 3 m square removal only. Nearest side anchors 236 and 248 are over 27 m away. Registered the slightly offset CityGML roof to footprint (about -0.56,+0.74 m locally), simplifying ledges and rectifying corners. Retained 40.4 m first terrace, 67.8/68.5 m upper decks, 72.5 and 75.2 m shoulders, 77.8 m recessed roof and 80.1 m high point. PLUTO 19 floors and 2003 alteration, LPC 18 before conversion, CityRealty counts 20. Interpreted as 17 street tiers with two recessed levels, following roof geometry over marketing count. Intermediate course heights, side returns, rear fenestration, sash, bronze doors, equipment, colors and abstract relief are estimates. No figurative art or text reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015150, DOITT 974227, BBL 1008057501 (base BBL 1008050081)",
+      "use": "Position, plan vertices, orientation, year and general roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008057501",
+      "use": "Address, single building, alteration, class, count of floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 974227, BIN 1015150, BBL 1008057501, new-york/3/0_1/235",
+      "use": "CityGML roof tiers, upper volumes and anchor via the full-detail pack.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2101.pdf#page=10",
+      "use": "NYC LPC LP-2101 (2001), Carl Forster, capture year unspecified. East oblique street photograph shows industrial sash, narrow corner windows and bands wrapping side. Report establishes aliases, original lot 81, architect, portals, bay count and historic setbacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2101.pdf#page=14",
+      "use": "NYC LPC, Carl Forster, 2001 report, capture year unknown. West view shows staggered corners, sparsely punched side and blank tower with pale cap. Page 12 shows slim dividing piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbst.org/wp-content/uploads/2023/08/CBST-booklet-7.5X10PPPPspreads-02.28.19.pdf#page=2",
+      "use": "Congregation Beit Simchat Torah, 2019 booklet, photo year unspecified. Straight-on contemporary facade shows buff masonry, dark metal windows and richly patterned tan panels between vertical ribs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbst.org/wp-content/uploads/2023/08/CBST-booklet-7.5X10PPPPspreads-02.28.19.pdf#page=3",
+      "use": "CBST 2019 booklet, capture year unknown. Entrance detail shows dark projecting canopy, transom and slender gold verticals over glass in eastern storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-cass-gilbert-130-west-30th-street/28722",
+      "use": "CityRealty, 2026 sales activity, current condominium name, 45 units and duplex penthouses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394109–394111 columns 308771–308774. Street to northeast, dark front terraces, equipment on flanking shoulders, pale central roof with offset rectangular housing, narrow rear ledges and gap before neighboring tank roofs. Visual comparison only."
+    }
+  ]
+}

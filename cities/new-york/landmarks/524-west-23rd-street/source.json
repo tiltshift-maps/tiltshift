@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/524-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "One 1931 E7 warehouse, PLUTO 10 floors, nominal 145 by 98.75 ft. Projected NYC footprint 43.98 by 29.98 m, rear step 19.58 by 2.63 m, 1267.2 m², angle -28.966 degrees. Collinear runs straightened to millimetre precision. CityGML tile 3/-3_1 #81 has a plan displaced about +0.55, -0.74 m in local axes relative to the current footprint. Registered roof rectangles and 7.58 m west wing to the footprint, preserving 13.0, 44.9, 48.7, 51.2 and 56.7 m survey levels. Estimated 0.8 m coping brings peak to footprint height 188.66 ft (57.5 m). Central 3 m replacement catches only #81. Tile 3/-3_2 #11 extends about 0.53 m across the west wall. Narrow inset cut confined to the shared run, with party flashing to 15.3 m. East #79 and rear #76/78 remain untouched across small survey gaps. No adjacent custom projections supplied. Estimated six principal bay groups, ten-storey spacing, upper brick relief, blind glazing, rear openings, garage depth, blank advertising panels, mechanical details and braces. Plain flanks, no lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012336, DOITT 31453, BBL 1006940047",
+      "use": "Photogrammetric perimeter, orientation, center, 188.66 ft roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012336, DOITT 31453, BBL 1006940047",
+      "use": "Lot identity, 1931 construction, E7 class, 10 floors and nominal building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012336, DOITT 31453, BBL 1006940047",
+      "use": "CityGML faces in 3/-3_1 command 81 for roof subdivisions and elevations. Adjacent survey shells checked for party wall fit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.manhattanministorage.com/storage-units/new-york-ny/524-w-23rd-st",
+      "use": "Manhattan Mini Storage, 2026 listing confirms operating Chelsea location, number and drive-in use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9801/524-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark address text only, alternate ranges 524–532 and 524–534 W 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/xkpgpau94uef/2mCQ0sj5J91udFin4kgRe5/185d2bcb68ab2036185cb39df80bbf85/Manhattan_Mini_Storage_on_W_23rd_St_NYC.jpg?w=1000",
+      "use": "Manhattan Mini Storage street photograph, capture year unpublished, viewed 2026. Looking east toward High Line, low west return, ochre brick, sparse shaft windows, grouped crown, large front and west billboard frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/xkpgpau94uef/584eBRrj8HLPUUhxFsJRsc/b9dbec0973d461c950d7cb9807a6eac0/Manhattan_Mini_Storage_Chelsea_storage_facility.jpg?w=1000",
+      "use": "Manhattan Mini Storage street photograph, capture year unpublished, viewed 2026. Looking west, 524 between two black loading portals with yellow guards, blade sign, light belt course and narrow vertical brick ribs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/23rd_St_10th_11th_Avs_Mid_td_%282018-11-23%29_01_-_Manhattan_Mini_Storage_%28524_West_23rd_Street%29.jpg/500px-23rd_St_10th_11th_Avs_Mid_td_%282018-11-23%29_01_-_Manhattan_Mini_Storage_%28524_West_23rd_Street%29.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2018. Night view shows projecting blade, individual door lights and framed service openings. Current operator photos used for colors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 rows 394107–394110 columns 308729–308732. Dark notched roof, stepped square core toward street, long eastern housing, western equipment strip, diagonal bracing and pale neighboring roofs. Visual comparison only."
+    }
+  ]
+}

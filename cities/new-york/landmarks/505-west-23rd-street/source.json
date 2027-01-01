@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/505-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Four-story S3 walk-up, 1946 per City records, three residences above Wildflower (former Half King premises). NYC footprint vertices give about 12.05 by 11.97 m on city axes rotated -28.93 degrees, 42.03 ft (12.81 m) roof. PLUTO reports 40 by 57 ft. Used the polygon over nominal depth and did not infer a rear extension from the aerial. Tile 3/-2_1 command 308 has no matched CityGML. Its west edge x -6.01 to -6.06 coincides with 309. Kept the street at y -5.97 and squared the rear to 5.98 within tile rounding. On the east only, joined x 6.04 to the registered wall of 312 at 6.60 to 6.58 (its front is also 0.74 m forward). No adjacent custom mesh in evidence. Interior 4 m square selects only 308 at local -0.02,-0.02. No cuts. Upper sash sizes, shop subdivisions, escape flights, colors, rear openings, roof seam, hatch and duct interpretation and heights are estimates. Highest duct grille 13.49 m at both levels. Seasonal flowers simplified, patio furnishings omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012353, DOITT 380390, BBL 1006950031. Adjacent BIN 1012352 DOITT 77788 BBL 1006950030, BIN 1088202 DOITT 943972 BBL 1006950034 and BIN 1012354 DOITT 146991 BBL 1006950035",
+      "use": "Survey polygon, placement, roof height, party walls and mask against tile -2_1 anchors 308,309,312,310.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006950031, BIN 1012353, DOITT 380390",
+      "use": "Lot label, S3 class, age, floor and unit counts, nominal dimensions for comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "East neighbor DOITT 943972, BIN 1088202, BBL 1006950034",
+      "use": "Registered west edge of survey command 312 for shared wall only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9817/505-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark address range 505–507 W 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wildflowernyc.com/",
+      "use": "Current operator Wildflower lists 505 West 23rd Street and shows the storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2022/11/halfking.jpg",
+      "use": "Forgotten New York, published 2022, Half King era. Six upper sashes per row, two sections of pale bracketed cornice, left iron stair over three platforms, broad east second-floor opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/d5/d59d19804ce28c29d33736a87939739fc39ef457/505-west-23rd-street.jpg",
+      "use": "CityRealty photo, capture year unknown, listing updated 2025. Old Half King front, rust red scored wall, white sills, four-part broad window, 505 on far right door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.spotapps.co/spots/15/3bbcfb06b54dceabb789577dd64b34/full",
+      "use": "Wildflower via SpotHopper 2026. Sage shopfront with greenery below red masonry and original black escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.spotapps.co/spots/ab/6c541096d048c18f174afd363cfbc2/full",
+      "use": "Wildflower via SpotHopper 2026. Recessed doorway with divided glazed leaf and flowers turned down beside opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.spotapps.co/spots/f0/77fd1a7feb44e9a4dcaa214a007906/full",
+      "use": "Wildflower via SpotHopper 2026. Enclosed dining yard with painted masonry, insufficient evidence to extend surveyed mass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394108–394109 columns 308733–308735. Pale paired roof between brown roof by High Line and stepped gallery roofs toward Tenth Avenue. Small dark squares and raised light edge fittings, trees behind. Visual only."
+    }
+  ]
+}

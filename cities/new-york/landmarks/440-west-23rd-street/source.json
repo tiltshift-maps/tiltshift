@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/440-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Single 1854 Fitzroy Townhouse Row co-op, also styled 440 W 23 St. The 440 entrance is distinct from 442 and 438. NYC photogrammetric corners in the pack grid give 7.843 x 16.676 m at -29.03 degrees, centered on the building rather than the tax point. Collinear vertices consolidated to millimetre precision. PLUTO nominal 25 x 59 ft does not define the outline. Five visible levels including garden entry plus a recessed sixth reconcile photos with PLUTO. Footprint roof field 72.33 ft (22.05 m) is a single value. Used command 410 CityGML planes at 20.1 m front, 23.1 m middle and 19.8 m garden with breaks near local y 3.35 and -2.86 after shifting the measured tile registration back about 0.56 m west and 0.74 m streetward. Same party lines at both levels for pending 442 west and 438 east. No adjoining custom surface present. Replace only anchor (0.004,-0.016) versus (-6.81,3.80) and (6.63,-3.70). Cut inside west edge only where generated 442 crosses it. Temporary east seam to offset 438 remains until its replacement. Estimated sash and cornice profiles, floor spacing, forecourt fence, lantern, rear openings, terrace rails, penthouse glazing, skylight and vents. Highest vent 23.78 m at both levels. Photos used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012706, DOITT 487821, BBL 1007200067 with adjoining BIN 1012707, DOITT 400912, BBL 1007200068 and BIN 1012705, DOITT 579669, BBL 1007200066",
+      "use": "Photogrammetric outline, center, alignment with planned party walls, 72.33 ft roof attribute and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012706, DOITT 487821, BBL 1007200067",
+      "use": "Lot address, class C6, one building, five units, 1854 date, 1986 alteration and six reported floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012706, DOITT 487821, BBL 1007200067 with adjoining BIN 1012707, DOITT 400912, BBL 1007200068 and BIN 1012705, DOITT 579669, BBL 1007200066",
+      "use": "Registered front, upper and rear roof planes and shared wall registration from tile -2,1 commands 409 through 411",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2017/06/22030141/Exterior.jpg",
+      "use": "6sqft, 2017 listing exterior. Read 440 on left-bay double door, separate 442 to right. Pale block joints, tall arched black sashes with individual iron guards, barred base and forecourt lamp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/71/714800b56408286ea5d9d6babfe1275c6c667e75/440-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown, viewed 2026. Wider street view shows three short top windows with projecting sills, plainer heads than 442 and paired dark brackets along the cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/440-west-23rd-street/8163",
+      "use": "CityRealty building profile checked 2026 for continued co-op identity and Fitzroy Place row affiliation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/09/15150225/440-West-23rd-Street-2.jpg",
+      "use": "Brown Harris Stevens via 6sqft, 2016. Garden duplex has broad stacked openings facing the rear steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/?p=90879",
+      "use": "6sqft 2017 unit C listing identifies a south-facing terrace and Fitzroy Townhouses address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394112–394114 columns 308737–308739. Center projection in tile 308738/394113. Narrow contiguous strip between gray and bright white neighbors, light tan front and central zones, darker garden terrace, small square roof feature and service objects near the break. Equipment identities uncertain."
+    }
+  ]
+}

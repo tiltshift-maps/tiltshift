@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/508-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1927 Wolff Bindery Annex, 508–516, eastern part of the West Chelsea Building complex. Excludes 518 and High Line. NYC footprint centered at -74.00374359, 40.74976971, 38.54 m along 26th at -29.18 degrees and 27.1 m deep with rear jog. PLUTO building 125 by 98 ft on a 125 by 98.75 ft lot. Followed the photogrammetric shape as registered in tile 3/-2_2/80, including the roughly 0.6 m east and 0.7 m rearward CityGML offset to meet shared edges. Mask 3 m square on the anchor within 0.02 m of origin. PLUTO nine floors describe the main street wall here, with three more recessed levels interpreted from LPC twelve stories and survey planes. Nominal footprint roof 179.948 ft (54.85 m). Modeled central and west steps at 37.4 and 41.6 m, main deck 48.5, west service wing 51.2, paired tank crowns 55 and west headhouse 57.1 m at both scales. Estimated story spacing, glazing, subdued masonry tones, simplified entrance recess, rail, shutters, parapets, tank forms, east roof boxes and equipment. Rear rhythm estimated at 6.14 m to fit the reduced corner. No adjacent gallery passage, signage or art. The 508–534 Wolff complex includes the separate older bindery at 518. Entry reads Wolf Building and The Raymond Naftali Center. West and rear party edges retained. At grade the east wall returns to footprint x=19.21–19.23 m. From 6.80 to 10.55 m only, taper to x=19.19 rear and 18.68 front for clearance against both existing High Line meshes (deck z=7.56–9.21, x down to 18.83, local beam and planting details near the wall z=6.99–10.41). Full CityGML x=19.75–19.80 resumes above. This estimated relief, narrow lower stair openings, blank east second floor and raised third-floor sills reconcile registration, without asserting a physical connection or masking the viaduct.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012385, DOITT 774460, BBL 1006970042",
+      "use": "Photogrammetric outline, centroid, orientation, construction and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1012385, DOITT 774460, BBL 1006970042",
+      "use": "Lot address, class O6, age, frontage and recorded floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1012385, DOITT 774460, BBL 1006970042",
+      "use": "CityGML planes from tile 3/-2_2 command 80 for common walls, step depths and roof heights. Checked neighboring commands 77, 78 and 81 for clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=119",
+      "use": "NYC LPC West Chelsea Historic District report (2008), Christopher D. Brazee, Fig. 16. Four wide industrial window stacks between paired narrow bays, warm pale piers, gridded steel sash and a strong ground cornice. Fig. 17 distinguishes the older neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=54",
+      "use": "NYC LPC, pp. 49–50. 508–516, Wolff Bindery Annex history, twelve stories, stepped towers, canted glazing, east window grouping and open stair bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c807040dcb702dfec651bd/7da6ad11-2368-4be9-b0a9-3805dd3c051f/Corner%2BStudio_Nov_DSCF0872.jpg?format=750w",
+      "use": "Corner Studio, date unknown, inspected 2026. Frontal photo confirms open left stack with inset doors, panel borders, pivot sash, pale entrance and adjacent shutter."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c807040dcb702dfec651bd/184d355a-9e58-443a-92a3-5efe5f35ffe7/Corner%2BStudio_Nov_DSCF0859.jpg?format=750w",
+      "use": "Corner Studio, date unknown, inspected 2026. Oblique view shows 508–516 above double doors, angled entry, ramp rail and separate passage beneath High Line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenenaftaligallery.com/about",
+      "use": "Greene Naftali lists ground and eighth floor galleries at 508, checked 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hyperallergic.com/controversial-sale-of-west-chelsea-artist-building-halted/",
+      "use": "Hyperallergic, December 2026. Continued use of the broader Wolff complex, distinct 526 frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308735–308737 rows 394100–394103. Light flat deck immediately west of elevated park, twin round tank tops by west service cluster, smaller light boxes near northeast, lower adjoining roof west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://i0.wp.com/www.harlemrivercrossways.com/blog/wp-content/uploads/2022/03/WSRR-123.jpeg?resize=960%2C1280&ssl=1",
+      "use": "Harlem River Crossways, March 2022, southeast corner. Broad steel window banks wrap the rear corner beside the separate round stack. Plain masonry below the east glazing."
+    }
+  ]
+}

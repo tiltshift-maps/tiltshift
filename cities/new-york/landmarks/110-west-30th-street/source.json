@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/110-west-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "1924 seven-story loft, facade number 110, also listed as 110–112. At -28.98 degrees the photogrammetric polygon measures 10.68 m across by 29.51–32.21 m deep (329.45 m² from coordinates, ignoring conflicting shape_area). PLUTO nominal building dimensions 37 by 106 ft. Registered CityGML front corners differ from NYC by about +0.55 m X, -0.75 m Y. Kept registered street line, east return, angled rear tip and roof break. Extended west ends of front and roof break to the finished 120 West 30th Street school wall at both levels. Modeled frontage now 11.22 m. Local west edge runs from (-5.260,14.693) through (-5.265,-14.149) to (-5.265,-15.290), returning to the original unshared rear outline. School sections reach Y -15.29 low and -13.275 above, leaving exposed returns at the rear. School projects farther at street. Its generated stand-in 251 intrudes in isolated views only. No cut. Only 252 at (0.003,0.007) inside 3 by 4 m mask. Open east toward Eventi. Main deck 25.3 m, rear strip 5.9 m, divided cornice to 84.83 ft (25.86 m) at both levels. Storey spacing, relief, glazing, colors and escape are visual estimates. Rear windows inferred, sides plain. Roof units, parapets and vents approximate in shadow. Excludes neighboring tank and temporary sidewalk enclosure.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015147, DOITT 845245, BBL 1008050067, object 467369",
+      "use": "Photogrammetric plan, center, bearing, depth and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008050067, BIN 1015147, DOITT 845245",
+      "use": "Address, year, class, floor count and frontage/depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 845245, BIN 1015147, BBL 1008050067 (3/0_1/252), west interface DOITT 42155 BIN 1015148 BBL 1008050071 (251)",
+      "use": "Registered roof polygons and elevations, street alignment, original west offset and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/12095/110-W-30-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026–27 property listing confirms primary 110, alternate 110–112 West 30th Street and single building on block 805 lot 67."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/components/photo/pic_view.html?imgname=1-00805-0067.oE2qqPpz&size=medium&type=uploaded",
+      "use": "PropertyShark uploaded street photograph, capture year unknown, reviewed 2026. View up at 110 shows number on right pier, cream scored base, paired four-light loft bays, rectangular spandrel panels and red dentiled cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/components/photo/pic_view.html?imgname=1-00805-0071.aakPfbX9&size=medium&type=uploaded",
+      "use": "PropertyShark uploaded street photograph, capture year unknown, reviewed 2026. Oblique across 120 shows target at left with projecting black iron stair flights, divided crown and street wall meeting the wider tan neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394110–394112 columns 308774–308776. Narrow pale roof immediately east of mixed-height tank roof and west of shadowed gap, divided street ledge, darker central fittings and small rear projections. Qualitative only."
+    }
+  ]
+}

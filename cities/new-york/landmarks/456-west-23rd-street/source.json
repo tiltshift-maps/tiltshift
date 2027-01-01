@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/456-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Christy House, 456 West 23rd Street, only the individual 1857 co-op between 454 and 458. NYC footprint projected in city metres about the diagonal midpoint gives 6.71 by 17.20 m at -29.063 degrees, about 115.4 square metres. Collinear survey samples simplified to four corners. PLUTO lists 22 by 54 ft, so the plan uses the actual polygon instead of tax dimensions or shape_area. Roof 59.17 ft (18.04 m) above grade. The 2 m square replacement captures command 350 at (-930.875,923.9375) while 349 and 351 are over 6 m away. No side openings or rooftop addition assumed. Floor spacing, stone tones, sash layout after window work, guards, entry court, rear brick and garden windows are interpretations. Low white roof with estimated curb lights, vents and party wall caps. Small roof projections estimated above the survey roof.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012714, DOITT 118710, BBL 1007200075, objectid 1027537",
+      "use": "Footprint, placement, party walls and roof elevation above grade. Tile 3/-2_1 command 350 and adjacent footprint anchors for mask check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200075, Manhattan block 720 lot 75 (BIN 1012714, DOITT 118710)",
+      "use": "Address, five floors, 1857 date, class C6 and one ten-unit building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2020/02/02-CLU-Letter-to-LPC-re-456-West-23rd-Street.pdf",
+      "use": "Manhattan CB4, 2019. Christy House name, street number, window renewal and distinction from 454 to the east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/456-west-23-street-new_york",
+      "use": "StreetEasy listing checked 2026. Continued residential identity at 456 as ten-unit Chelsea walk-up co-op."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a1/a177ddc0e5a9966033eb3a725a1209529230d58f/456-west-23rd-street.jpg",
+      "use": "CityRealty, undated street photograph checked 2026. Darker taupe center house, pale neighbors, black paired cornice brackets, three bowed iron guards above rusticated entry story, through-wall units below middle sills and left doorway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/wp-content/uploads/2019/09/456-West-23rd-historic.jpg",
+      "use": "Historic Districts Council, published 2019, historic tax photograph, capture year uncertain. Three bays, progressively shorter upper lights, broad parlor openings and low entrance without high stoop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/wp-content/uploads/2019/09/456-West-23rd-existing.jpg",
+      "use": "Historic Districts Council, published 2019, existing condition details. Segmental reveals with dark divided sash, transom, projecting slab sill and recessed grille below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308735\u2013308737 rows 394111\u2013394113. Survey center projects to tile 308736/394112. Bright narrow flat roof immediately east of two dark roofs, small interruptions near middle and rear, aligned street edge, garden behind. No large penthouse or tank evident."
+    }
+  ]
+}

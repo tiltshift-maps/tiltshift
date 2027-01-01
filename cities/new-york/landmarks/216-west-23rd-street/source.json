@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/216-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "The Hotel Chelsea (Chelsea Hotel, the Chelsea), one 1885 hotel on the lot labeled 216 West 23 Street. Main door at 222, Café Chelsea at 218 and El Quijote at 226. Local axes follow the photogrammetric frontage at -28.979 degrees. Plan spans 53.47 by 29.59 m including the 7.1 m high rear projection. Wall outline uses BUILDING rounded to millimetres with collinear points consolidated. Tile 3/-1_1 command 156 has a local anchor (0.007,0.030), isolated by a 4 m square. CityGML edges sit approximately 0.55 m east and 0.74 m back in local axes, so roof tiers are registered to the footprint. Used 42.1 and 44.8 m decks and 53.8 m central peak in both versions versus 172.26 ft (52.5 m) nominal roof. Eleven front levels including dormers and twelve rear consistent with PLUTO overall. Estimated floor spacing, mansard slopes, gable and chimney proportions, balcony ironwork, storefront divisions, canopy and blank blade, rear and side windows, terrace planting, skylight and tank and plant dimensions. No photo measurements or image assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1014130, DOITT 18970, BBL 1007720064",
+      "use": "Photogrammetric outline, placement, orientation and roof-height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1014130, DOITT 18970, BBL 1007720064",
+      "use": "Lot identity, hotel class, age, frontage and storey check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1014130, DOITT 18970, BBL 1007720064",
+      "use": "Roof tiers and low extension from matched CityGML faces in 3/-1_1 command 156",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hotelchelsea.com/",
+      "use": "Operator confirms current identity, hotel use, main address and associated restaurants."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hotelchelsea.com/dining-and-bar/cafe-chelsea",
+      "use": "Hotel lists this storefront at 218 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hotelchelsea.com/dining-and-bar/el-quijote",
+      "use": "Hotel lists this storefront at 226 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Hotel_Chelsea",
+      "use": "Aliases, front and rear level counts, five-part elevation, end gables and central pyramid."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/93779577@N00/53039180349/",
+      "use": "Brechtbug on Flickr, 10 July 2023, 8201, oblique from east. Red brick, closely spaced narrow openings, dark continuous galleries shortening on end bays, tall adjacent theatre building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/93779577@N00/53038408762/",
+      "use": "Brechtbug on Flickr, 10 July 2023, 8212, center and west. Banded pavilion, pale arched trim, twin dormers between stacks, striped entrance and lower restaurant canopy beside church."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/93779577@N00/53039386760/",
+      "use": "Brechtbug on Flickr, 10 July 2023, 8194, close view of projecting dark vertical sign case with wider foot and iron supports. Lettering excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394121–394124 columns 308754–308758. North up. Dark street roof with central pyramid, pale central glazing behind it, terracotta rear deck, two round tanks and fan plant toward east, low neighbors west and taller block east."
+    }
+  ]
+}

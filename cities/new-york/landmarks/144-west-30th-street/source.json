@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/144-west-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "150 West 30th Street (144\u2013154 West 30th Street, PLUTO label 144 West 30 Street), one 1926 office building. PLUTO and leasing agent agree on 20 stories. Local projection of the polygon gives 41.82 m along 30th, 29.63 m maximum depth, 1168 m\u00b2 and bearing 118.98 degrees. Used polygon vertices over the inconsistent shape_area attribute. 255.95 ft roof is 78.01 m, highest survey plane 79.1 m retained at tank caps. Tile 0_1 command 237 anchor within 2 cm of origin, nearest other anchor over 24 m away. Four metre mask. Aligned tiled roof to footprint by -0.55,+0.74 m locally and grouped close rear elevations, preserving staggered setbacks from 24.5 m aft and 41.8 m on street through 72.4 m. Both detail levels follow x = -20.28 m on the west. The finished 345 Seventh Avenue sections supersede generated command 221, whose east edge intrudes by about 0.58 m in isolated previews. Removed the old 0.62 m inset. At the base, contact spans y = -12.65 to -10.755 and -5.745 to -1.09 m, leaving the neighbor's 1.90 m deep court open. The rear contact shortens at 24.5 m and ends at 35 m. The forward contact shortens from the rear at 61.2 m (y = -4.68 to -0.97 at the 62.17 m slice). Section differences of 0\u20135 mm are below section precision. Above the highest sample the main wall continues on the survey line to 72.4 m. No neighbor cuts. Estimated story spacing, bay divisions, colors, ornament, shop subdivisions, return and rear windows, tank dimensions and mechanical details. Three tanks grouped on west roof within survey envelope. No signage. Front pairs and trim follow each continuous tier face, including the fifth pair from west at y 11.12 m from 62.5 to 66.1 m. Bay widths constrained at returns, occupancy keys retained. East generated wall clears by 0.55 m, rear meets within 1 cm. Current batch west silhouette agrees to rounding precision. Section heights above refer to prior review.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015152, DOITT 808245, BBL 1008050094 (object 389440). Party wall check BIN 1084283, DOITT 1114663, BBL 1008050097",
+      "use": "Position, plan, street rotation, roof height and mask. Check tile 0_2 command 5 at west.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008050094, BIN 1015152, DOITT 808245",
+      "use": "Lot address, office use, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808245, BIN 1015152, BBL 1008050094 (3/0_1/237). Party wall DOITT 158303, BIN 1015137, BBL 1008050003 (3/0_1/221)",
+      "use": "CityGML terrace changes, roof envelope and neighbor clearance in published survey tile.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1008050094",
+      "use": "Building biography connects the tax lot to 150 West 30th Street in CY 2024 and 2025 office energy records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bernsteinre.com/properties/150-west-30th-street",
+      "use": "Bernstein Real Estate active listing checked 2026, office identity and 20 floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_0c37aa93dbc6465dbe1ad5070c094126~mv2.webp",
+      "use": "Bernstein Real Estate, undated photograph viewed 2026. 150 over glazed west doors, ornamental border and paired upper sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_9592f0431ea949f9b84293dcb70fa912~mv2.webp",
+      "use": "Bernstein Real Estate, undated photograph viewed 2026. Street view across shops, pale three-level base, tall paired loft windows with brick spandrels and projecting stone fins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_2dd64b9950cf4e0aa80d782b2f62bada~mv2.webp",
+      "use": "Bernstein Real Estate, undated photograph viewed 2026. East wall with sparse windows toward street, contrasting vertical bands, stepped parapets and upper tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_d73f6f0245864805a5d462f8310235ed~mv2.webp",
+      "use": "Bernstein Real Estate, undated photograph viewed 2026. Opposite oblique shows west return windows, reddish party wall and projecting pier caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394107\u2013394110 columns 308769\u2013308772. Three circular caps in triangular cluster at west, pale equipment toward east, rear terraces jog at narrower east wing. Separate taller roof southwest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/12101/150-W-30-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026\u201327 property report links 144\u2013154 W 30th St to primary address 150 on block 805 lot 94. Address verification only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "East BIN 1083629, DOITT 366945, BBL 1008050087 and rear BIN 1015138, DOITT 363897, BBL 1008050005",
+      "use": "Neighbor anchor and clearance checks at commands 240 and 224 in 3/0_1.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "East BIN 1083629, DOITT 366945, BBL 1008050087 (3/0_1/240)",
+      "use": "Verify east survey mesh clears the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

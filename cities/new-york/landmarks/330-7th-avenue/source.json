@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/330-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "Southwest corner of Seventh and W 29th. NYC BUILDING vertices in city metres rotated into a -29.077 degree street frame, rounded to cm. L-shaped base about 37.13 m on Seventh and 29.13 m along 29th. The 4 m square mask covers only anchor 272. Older CityGML edges differ by roughly 0.5–0.8 m, so terrace widths are simplified and fitted inward to the current perimeter, especially at the south party line. Roof tiers from 63.1 to 78.6 m, west head 81.7 m (consistent with BUILDING 268.11 ft), east head 83.5 and high central head 88.9 m. PLUTO reports 1929 and 21 floors. GFP gives differing early 1920s dates and lists 22 with one below grade. Interpret as four base levels, ten shaft rows, six upper rows including receding levels and a service level. Story divisions, brick and trim tones, simplified ornament, canopy, rear openings, tank sizes and mechanical fittings estimated. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1014264, DOITT 226975, BBL 1007780043",
+      "use": "Photogrammetric L plan, placement, bearing, mask and 268.11 ft roof reference.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007780043, BIN 1014264, DOITT 226975",
+      "use": "Lot address, single O4 office building, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 226975, BIN 1014264, BBL 1007780043, tile 3/-1_1 command 272",
+      "use": "Roof tiers and bulkhead elevations, adapted to current footprint. Checked surrounding survey anchors.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/330-seventh-avenue",
+      "use": "GFP Real Estate, active 2026 leasing, office identity and renovation, contrasting history and floor figures."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/11473/330-7-Ave-New-York-NY-10001/",
+      "use": "PropertyShark, 2026 property report, alternate addresses 200 W 29th St and 328–336 7th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.operaamerica.org/national-opera-center/visitor-information/",
+      "use": "OPERA America visitor information, accessed 2026. National Opera Center is a tenant and uses the 330 Seventh Avenue entrance at the southwest corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/6216.../6216cfb843dfeb1f894f160c902231e93e51403bc23315593e247e5e6fb56c11-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown, viewed 2026. Street corner: three broad four-light groups south of a wide pier and three narrower triplets to the north, six groups returning down 29th, tall shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/6587.../6587fa0f56923e1ad4a367aeb927744e22109bcd8c5a9c5bb28785be860e62d9-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown, viewed 2026. Upper detail: pale projecting corbel course, closely spaced inverted brick steps and dark sash rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/e381.../e381f24c1e8d082929601cebce42484047236a7c25301e39e355064f7ae4f8d4-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown, viewed 2026. Avenue elevation: heavy bracketed shelf and triangular pediment on southern section, lighter stepped parapets at corner and ten repetitive shaft rows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/a50c.../a50c783bb9f1f1bafb0c3997222f967acd8484fd707c5c8d71ce1bbb555b172d-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown, viewed 2026. 330 entry: silver layered canopy, asymmetric glazed doors and framed transoms with bronze relief panels above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto, level 20 columns 308765–308768 rows 394108–394111. Dark L roof with two round tanks in line on southern leg, neighboring plant to their west, staggered rectangular heads across north wing and pale terraces facing both streets. White roof immediately south is separate."
+    }
+  ]
+}

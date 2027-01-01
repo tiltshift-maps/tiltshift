@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/525-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "525 West 23rd Street (525 W 23rd St), one 1910 four-story K2 commercial loft between The Tate and 521. NYC footprint in pack coordinates gives 7.98 × 29.75 m, 237.37 m² at −28.905°, versus nominal PLUTO 25 × 99 ft. Six vertices retained with east edge snapped by less than 3 mm to 521's projected custom wall at local x=3.989 m (centimetre-rounded evidence). West edge x=−3.991 to −3.988 m matches planned 527 footprint. Street line y=−14.873 m unchanged. Only command 14 at (−0.013,0.018) falls inside the 2 m square mask. Commands 13 and 16 have anchors at x=11.40 and −36.45 m. In standalone views their generated edges at x≈4.54 and −3.44 m leave an east gap and a west intrusion of about 0.55 m, with fronts about 0.75 m forward. Both neighbors have separate custom assignments. No cut or borrowed wall. Roof 39.43 ft (12.02 m). Estimated coping 12.40 m and rear enclosure peak 14.08 m at both levels. Rooflight, condenser arrangement, service projections, sash divisions, bracket, finishes and floor heights estimated. Street photos predate possible storefront changes. Party walls and rear simplified as blind.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012348, DOITT 547528, BBL 1006950023",
+      "use": "Photogrammetric perimeter, center, orientation, construction year, roof and replacement of tile -3_2 command 14.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006950023, BIN 1012348, DOITT 547528",
+      "use": "Check lot address, commercial class, single building, age, nominal dimensions and four stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 850090, BIN 1012347, BBL 1006950015 and DOITT 97522, BIN 1012349, BBL 1006957502",
+      "use": "Compare generated CityGML edges for commands 16 and 13 in -3_2 with shared survey lines beside BIN 1012348, DOITT 547528, BBL 1006950023. No neighboring geometry included.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bobknakal.com/wp-content/uploads/2024/06/BSJ-1Q2004.pdf#page=8",
+      "use": "Massey Knakal News, Q1 2004 p.8, photo date unknown. Front-on view identifies 525 with three broad horizontal window groups, loading opening left, separate right door and rooftop projection. A dark projecting bracket crosses the second story."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ettingerengineering.com/brochures/download/Sections/Brochure_RESIDENTIAL2.pdf#page=12",
+      "use": "Ettinger Engineering, The Tate, 2009 brochure, photo undated. 525 at right edge shows dark divided sashes, red brick piers, pale belts, shutter and projecting lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/dd/ddc7627deba401184ef426a7b492f3cfff06a1bd/521-west-23rd-street.jpg",
+      "use": "CityRealty photo of 521 West 23rd, year unknown. At left, low brick loft abuts ornate taller 521, with pale flat coping and recessed dark windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1006950023",
+      "use": "Mice NYC building history, 2026. Confirms 525 West 23 Street address, BIN and lot correspondence and September 2026 financing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/525-west-23-street-new_york",
+      "use": "StreetEasy, undated. Completed commercial property at 525, four stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394106–394108 columns 308731–308734. Narrow shadowed roof west of the three large rooflights on 521 and east of the broad pale roof of The Tate. Light rectangle toward street and small shapes along middle interpreted as rooflight and mechanical equipment. Rear details unclear."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/634666/525-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark 2026 listing confirms abbreviated 525 W 23rd St alias and commercial spaces."
+    }
+  ]
+}

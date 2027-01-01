@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/301-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "305 Seventh Avenue at West 27th, also 301 and 303. PLUTO labels the single 1920 commercial condo 301. Used its 21 levels with four stepped loft floors over 17, though GFP describes 20. Survey footprint in -28.98 degree axes spans 31.89 by 23.89 m with an 8.63 by 2.45 m northeast notch. Kept street lines x -15.61 and y -11.64. Tile 3/-1_1 command 271 is shifted about +0.55,-0.74 m relative to that outline. Followed registered neighbors along the north (y 11.5 stepping at x 8.20 to y 9.05) and east (x 16.84 to 16.81), producing a street base about 32.45 by 23.18 m. No custom neighbor present. Four metre square replacement around anchor (-0.02,0) excludes 275 (4.24,26.37) and 277 (32.02,1.88). No clipping. Simplified 63.3–64.1 m shoulders to 63.3, intermediate setbacks to 67.8 and 70.9, main upper roof 77.8 and service roofs 81.1–87.9 m per CityGML, using the highest core over the footprint record's 85.65 m nominal height. Straightened small survey variations and carried projecting central bays to street lines. Estimated storey spacing, sash, trim, shop divisions, exposed east openings and fan details. Photo references used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1015060, DOITT 655487, BBL 1008037502",
+      "use": "Position, outline and street lines, 281 ft roof check and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008037502, BIN 1015060, DOITT 655487",
+      "use": "Lot label, single commercial condominium building, year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1015060 DOITT 655487 BBL 1008037502, adjoining BIN 1015061 DOITT 387729 BBL 1008030004 and BIN 1015062 DOITT 532805 BBL 1008030007",
+      "use": "Registered roof heights, setbacks and party wall coordinates in tile 3/-1_1 commands 271, 275 and 277.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://nycpropertyfacts.com/ny/manhattan/301-7th-avenue-1008037502",
+      "terms": "reference-only",
+      "use": "2026 indexed city-record summary links 301–305, 303 and 305 to this parcel."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/properties/305-seventh-avenue",
+      "terms": "reference-only",
+      "use": "GFP Real Estate property listing, checked 2026. Current office identity opposite FIT, 1920 and alternate floor count."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/plonk/c60a.../c60a6a6c742bd0cc525c284ca9a5c7e711e34f9059744ec577f0db602c0c70e4-large.jpg",
+      "terms": "reference-only",
+      "use": "GFP Real Estate, undated corner photograph accessed 2026. Buff masonry shaft, three avenue groups and five along West 27th, pale three-storey base, dark decorative panels and central crown projections. Temporary sidewalk shed omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/03/305-seventh-avenue-photo-costar-group.jpg",
+      "terms": "reference-only",
+      "use": "CoStar Group via Commercial Observer, July 2009 EXIF, published 2017. 305 lobby at uptown end with dark blue canopy, bank wrapping corner, three-four-three sash rhythm on avenue, light horizontal belts and projecting pier caps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394113–394115 columns 308765–308767. Northeast corner of intersection, staggered street terraces, gray upper decks, light rectangular rear core and small equipment cluster beside eastern roof house. Lower light roof to east, dark adjoining roof uptown."
+    }
+  ]
+}

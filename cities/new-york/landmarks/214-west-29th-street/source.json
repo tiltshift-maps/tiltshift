@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/214-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-27",
+  "description": "East building only, 214–220 West 29th Street (entrance 214), of the jointly designated 29th Street Towers. NYC Open Data footprint projected in city metres, 846.79 m², street width 30.18 m, depth 26.62 m, rear return reaches 37.66 m overall. Street axis −28.98°. Nominal roof 232.75 ft (70.94 m). Used 21 decoded city roof planes for stepped profile including 30.7 m first terrace, 39.7, 47 and 54 m setbacks, 63.8 and 64.9 m shoulders and 72.5 m high service crown at both levels. Simplified small returns and registered CityGML edges to the footprint (roughly −0.55 m across, +0.75 m toward street), matching the western link and the two fire-wall returns to the adjoining surveyed mesh at both detail levels. A 4 m square catches only the central survey anchor. The western party line is about 0.55 m east and 0.75 m back from the footprint to avoid encroaching on the adjoining tower at 224 and its low connecting bay. These are separate structures outside this model. Floor spacing, ornamental profiles, shop divisions, side and rear openings, chimney and mechanical details are estimates. No lettering or sculpture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1014267, DOITT 807736, BBL 1007780048",
+      "use": "Photogrammetric perimeter, centroid, rotation, nominal roof and replacement anchor at 3/-1_1/262. Checked adjoining BINs 1014266 and 1014268 for mask exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007780048, BIN 1014267, DOITT 807736",
+      "use": "1925 office building, address, frontage check and 16 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 807736, BIN 1014267, BBL 1007780048",
+      "use": "21 CityGML roof faces in 3/-1_1/262 for terraces and crown. Checked adjoining DOITT 21270 at 3/-1_2/123 for party wall registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=20",
+      "use": "NYC LPC LP-2689, Sarah Eccles, August 2025. Street view from east shows chimney, grouped side lights and high shoulder above lower neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=21",
+      "use": "NYC LPC LP-2689, Sarah Eccles, August 2025. Looking up the east tower shows triplet sash windows, narrow ribs, stepped corner pinnacles and chamfered terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=22",
+      "use": "NYC LPC LP-2689, Sarah Eccles, August 2025. 214 over central revolving door, three shallow arches in mottled peach and cream surrounds and dark shop framing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2689.pdf#page=1",
+      "use": "NYC LPC LP-2689, Sarah Eccles, August 2025. Cover and pp. 5–6 identify the linked pair, aliases, 16-story east component, six main bays with a broad second story and divided upper openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394107–394110 columns 308763–308766. Larger east tower with shadowed angular street terraces, pale central roof between rows of equipment to west and broad light roof to east. Lower neighbor with paired tanks lies beyond the east edge. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/442-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "442 West 23rd Street only, one of the Fitzroy Townhouses. One 1855 C6 building on lot 68 per PLUTO. Five street levels and a setback sixth. NYC photogrammetric corners projected into city metres give 7.772 by 16.676 m at -29.064 degrees (millimetre rounding), overriding PLUTO's reversed front/depth labels. The footprint roof field is 72.33 ft (22.05 m). Used the more detailed CityGML front 19.8 m, rear 19.5 m and center 22.9 m with estimated fittings to 23.335 m at both scales. Local +Y toward 23rd. Tile 411 walls at X -3.36 to -3.31 and 4.41 to 4.45, Y ends -9.11 and 7.62, shifted about +0.55,-0.74 m versus footprints. Recentered all planes, steps at Y -2.85 and 3.37. Both levels meet planned 444 and 440 at X -3.886 and +3.886. Only anchor (0.013,0.011) in 2 m mask, neighbors at -7.76 and +7.82. Narrow in-lot cut removes generated 444 intrusion on west. Temporary east gap to generated 440 left for its pending correction. No adjacent custom mesh. Estimated window proportions, coursing, ironwork, forecourt planting, rear openings, terrace finishes, hatch and equipment from visual cues. Original simplified details, no photo-derived measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1012707, DOITT 400912, BBL 1007200068. Shared edges with 440 (BIN 1012706, DOITT 487821, BBL 1007200067) and 444 (BIN 1012708, DOITT 687153, BBL 1007200069)",
+      "use": "Photogrammetric plan, placement, shared walls and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200068, BIN 1012707, DOITT 400912",
+      "use": "Lot identity, class C6, year and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 400912, BIN 1012707, BBL 1007200068. Adjacent DOITT 487821 (BIN 1012706, BBL 1007200067) and DOITT 687153 (BIN 1012708, BBL 1007200069)",
+      "use": "CityGML roof heights and steps, survey anchor and intrusion check in new-york/3/-2_1 commands 410–412.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/442-west-23-street-new_york/e",
+      "use": "StreetEasy, Corcoran listing 23796286, July 2026 sale at 442, continuing residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/9e574f91b3faa43f691c17430574f612-full.webp",
+      "use": "Corcoran via StreetEasy, unit E, 2026 listing, capture undated. Number over left double door, paired lamps, two barred garden windows, three high black divided sashes with curved hoods and separate iron guards, planted enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2017/06/22030141/Exterior.jpg",
+      "use": "6sqft, 2017 publication, capture undated. Wider street photograph of 440 with numbered 442 at right. Pale facade, ground entrance and four upper tiers diminishing toward heavy dark bracketed cornice, continuous party line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/fitzroy-townhouses-442-west-23rd-street/52498",
+      "use": "CityRealty building listing, Fitzroy Townhouses name at 442."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b0/b0636e1fabc1bb04df5546e72db38b7c697143ff/fitzroy-townhouses-442-west-23rd-street-01.jpg",
+      "use": "CityRealty, undated garden duplex interior photo. Double-height dark steel grid facing garden and interior mezzanine."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos level 20 columns 308737–308739 rows 394112–394113. Center projects to tile 308738.407,394113.010. Gray central roof with dark square and pale small fixtures, darker rear terrace and recessed street terrace between brighter roofs. Continuous side walls. Equipment type uncertain."
+    }
+  ]
+}
