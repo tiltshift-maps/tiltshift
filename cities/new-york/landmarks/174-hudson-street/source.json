@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/174-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "174 Hudson Street, southeast corner at Vestry. NYC projected ring rounded to millimetres (collinear nodes omitted), 35.27 by 22.924 m turned -7.318255 degrees. Polygon dimensions agree with PLUTO 115 by 75 ft approximately. Ignored inconsistent shape_area field. Six levels, 76.22 ft (23.23 m) deck, 24 m cornice and 28 m diagonal penthouse. Removed CityGML plan displacement of about +0.24 east and -0.88 north in building axes. Both versions meet planned 19 Vestry at x=17.635 from y=-10.23 to 11.462. Tile 54 starts at x=17.64 to 17.66. Southwest abutter ends near y=-12.35 in full survey and -11.45 in intermediate tile, retaining the footprint boundary at -11.462 leaves the detailed survey registration gap. No neighbor cut. Central 4 m square catches only own anchor (within 0.12 m across levels). Estimated story spacing, trim, fire escapes, entrances, rear openings, roof colors and services including approximate tank peak 32.23 m. Construction dates differ between PLUTO (1901) and leasing site (1915), age not used.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002850, DOITT 490000, BBL 1002200031, object 49700. Shared edge with BIN 1002849, DOITT 525913, BBL 1002200029",
+      "use": "Photogrammetric outline, center, orientation, roof height and shared line with 19 Vestry.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002200031, BIN 1002850, DOITT 490000",
+      "use": "Address, one O5 office building, floor count and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 490000, BIN 1002850, BBL 1002200031, tile 3/-3_-4 command 51",
+      "use": "Roof and diagonal headhouse planes, registration and adjoining wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonalley.com/",
+      "use": "174 Hudson Street leasing site, viewed 2026. Current six-floor office identity and Vestry lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/1581/174-Hudson-St-New-York-NY-10013/",
+      "use": "PropertyShark address text, viewed 2026. Block 220 lot 31 also 174–178 Hudson and 21–25 Vestry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonalley.com/hero.jpg",
+      "use": "Hudson Alley, capture year unknown, viewed 2026. Corner photograph shows four Hudson and six Vestry bays, buff masonry, two black iron escapes, groups of four sash below triplet attic lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonalley.com/detail-arches.jpg",
+      "use": "Hudson Alley, capture year unknown, viewed 2026. Vestry detail shows recessed arches, paneled spandrels, pale mullion capitals and tightly spaced cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mro.primemanhattan.net/images/content/buildings/regular/2016-08-24/hudson-st/174//174-hudson-street-7.jpg",
+      "use": "Prime Manhattan, 2016 directory, capture undated. Vestry street elevation with projecting dark canopy over western bays, raised base and separate east door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto zoom 20 rows 394206–394208 columns 308723–308725. South of Vestry and east of Hudson, darker west deck, pale eastern patch, center vents, diagonal southeast housing beside circular tank, narrow adjoining east roof and southern courts. Visual observations only."
+    }
+  ]
+}

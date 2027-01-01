@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/19-vestry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "19 Vestry Street, single 1891 stable and loft now residential, five stories. NYC BUILDING projected into city metres gives 6.282 by 21.691 m at -7.31 degrees and roof 67.35380642 ft (20.53 m). Collinear east vertex omitted. Both levels retain the full outline and an estimated 21.41 m high point. PLUTO nominal 20 by 75 ft did not override photography-based survey. Tile -3_-4 command 54 anchor (0.02,0.01) alone in central 2 m mask. No adjacent custom mesh. Pending 174 Hudson and 17 Vestry meet the west and east survey lines respectively, east for front 20.35 m. Generated CityGML fronts sit about 0.88 m behind Vestry. West wall at local x approx -2.90 intrudes 0.24 m so clip only inside our western edge. East at +3.36 leaves temporary clearance until adjoining replacement. No adjustment of street line. Floor divisions, window proportions, escape, ironwork, rear openings, colors, parapets, roof patches and equipment are estimates. Opaque panels suggest recesses. No photographic assets reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002849, DOITT 525913, BBL 1002200029",
+      "use": "Photogrammetric plan, center, rotation, roof and party lines with DOITT 490000 and 1078848",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1002849, DOITT 525913, BBL 1002200029",
+      "use": "Address, floors, year, residential use and lot identity",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 490000, BIN 1002850, BBL 1002200031 and DOITT 1078848, BIN 1002848, BBL 1002200028 adjacent to BIN 1002849, DOITT 525913, BBL 1002200029",
+      "use": "Neighbor offset and intrusion check only, tile -3_-4 commands 51 and 55, DOITT 490000 BIN 1002850 BBL 1002200031 and DOITT 1078848 BIN 1002848 BBL 1002200028",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/4/4c/4cd27872e5e2feb2ae8ebdc22b21469fcacfe57b/19-vestry-street-00.jpg",
+      "use": "CityRealty 19 Vestry Street, frontal photo 00, year unknown. Three broad divided windows per upper floor, brick corbels, four iron platforms toward viewer left, dark doorway and broad closed panel at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/84/842b27e25aa4a77d6cbdaae9c14298b9aef333d3/19-vestry-street-01.jpg",
+      "use": "CityRealty 19 Vestry Street, oblique photo 01, year unknown. Plain pale east wall rises above garage, diagonal stair runs project out from brick, taller buff loft abuts west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308724–308726 rows 394206–394208. Narrow mottled flat roof east of broad light roof with tank and west of low recessed roof. Light patch toward front and long dark area toward east rear. Equipment type and arrangement uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=111",
+      "use": "NYC LPC Tribeca North district report, No. 19 Vestry, south side, historic stable and loft identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/19-vestry-street-new_york",
+      "use": "Current address and five residential lofts with north and south exposure. Municipal year preferred to brokerage dates."
+    }
+  ]
+}

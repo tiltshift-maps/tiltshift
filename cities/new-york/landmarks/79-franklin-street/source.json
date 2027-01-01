@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/79-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "79 Franklin Street, south side between 77 and 81. NYC footprint in city metres at the vertex mean gives 5.12 m frontage widening to 6.16 m behind, about 21.8 m deep, front normal 31 degrees east of north. PLUTO lists three floors and 71 ft building depth. Footprint roof field 48.35 ft (14.74 m) is a general check. Command 35 provides more specific 13.1 m front, 15.6 m stepped upper volume starting 6.16 and 7.38 m back, and 5.8 m rear deck from 13.39 m. Both levels follow those breaks and peak. Generated corners shifted about 0.12 m east and 0.91 m south relative to NYC, so register from front and interpolate to footprint party lines at both levels. Pending 77 (36) meets east side within grid rounding. Pending 81 (32) has generated west-side intrusion roughly 0.4 m across, clipped with an interior 0.56–0.59 m edge strip. No custom neighbors. Only command 35 has anchor within central metre. Stucco, reveals, shop proportions, sash and trim estimated visually. Shadow obscures roof detail. Rear windows, deck finish, low vent and skylight are interpretations. No tenant marks. Construction date not relied on.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+      "use": "Photogrammetric corners, shared lines with 77 and 81 Franklin and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+      "use": "Tile 3/-2_-5 command 35 roof tiers and return, compared with 32 (DOITT 567276) for west intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+      "use": "Lot identity, three floors, single mixed-use building and nominal depth",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+      "terms": "reference-only",
+      "use": "Lewis Architects, NYC LPC 2024 presentation, page 2 View Looking South. Between the fire escape at 77 and tall stone loft, pale three-bay facade, slim roof rail, short top windows and blank shop fascia."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cromwell-intl.com/travel/usa/new-york-w-s-burroughs/pictures/w-s-burroughs-77-franklin-0920_183515.jpg",
+      "terms": "reference-only",
+      "use": "Cromwell International, 2022 context, capture year uncertain. Oblique view beside 77 shows dark divided sash, pale capped pilasters, central glazed pair and separate right door under transoms."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cromwell-intl.com/travel/usa/new-york-w-s-burroughs/",
+      "terms": "reference-only",
+      "use": "Cromwell International, 2022 context. Identifies Happy Science as a former storefront association at 79 next to 77."
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=145",
+      "terms": "reference-only",
+      "use": "NYC LPC Tribeca East district report, 79 Franklin entry. South side converted dwelling with three square-headed bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1001740025&taxyr=2025",
+      "terms": "reference-only",
+      "use": "NYC Finance tentative 2026–27 roll retains one mixed-use building at 79 Franklin St."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308732–308735 rows 394224–394226. Narrow shadowed roof between broad light mechanical roof to west and white strip to east, brighter stepped section toward street, darker lower rear. Qualitative only."
+    }
+  ]
+}

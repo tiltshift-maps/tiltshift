@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/431-canal-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "Holland Plaza Building, also called One Hudson Square and marketed as 75 Varick. One freestanding block, no party walls or planned adjoining lots. NYC footprint centroid -74.00681865, 40.72345065. Converted WGS84 ring with pack scales, merging collinear points within 3 cm. In axes rotated -7.253 degrees the plan encloses 5847 m² with 116.4 m Canal, 3.03 m chamfer, 92.46 m Varick, 96.72 m Watts and 25.19 m Hudson faces. Used ring area rather than inconsistent shape_area attribute. CityGML tile exterior about +0.23,-0.89 m in those axes, so shifted plates back to footprint and squared minor survey noise. Only command 60 at local (0,0.01) in small center mask, no neighboring intersections. Watts setbacks 31.6 and 46.7 m, Varick 46.9 and 51.8 m, main roof 62.7 m, inner tiers 66.1, 72.5 and 77 m. Footprint height 245.44 ft (74.81 m) is a check, not the maximum. LPC counts 15 visible floors and three recessed including plant, PLUTO reports 17. Estimated intermediate floor lines, glazing divisions, brick colors, relief, parapets, entries, terrace planting, mechanical screens and fans. Upper plant simplified to survey envelopes with inferred louvers, service runs, cabinets and four fan housings reaching 78.55 m. Both levels retain this maximum and the same occupied rooms. Fine trim, ducts and shrubs omitted at distance. No lettering or artwork. The estimated limestone coping rises from 62.27 to 62.78 m, 8 cm above the terrace including at the chamfer. Other corner blocks project 4 cm above nominal floor lines. The 6 m square center mask needs no buildingCut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+      "use": "Photogrammetric exterior, centroid and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+      "use": "Single 1930 O6 landmark, lot address and 17-floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+      "use": "Registered roof plates, setbacks and heights in full-detail tile -3,-4 command 60, replacement anchor and separation from neighboring survey buildings.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsonsquareproperties.com/properties/75-varick/",
+      "use": "Hudson Square Properties, undated, checked 2026. Current office property name, lobby and roof amenity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=12",
+      "use": "NYC LPC, Christopher D. Brazee, 2013. Canal and Varick meet at a pale clipped prow with corner blocks. Stepping Varick skyline. LPC report pp. 1 and 6–7 identifies 73–93 Varick, 73–99 Watts and 431–475 Canal and describes elevations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=13",
+      "use": "NYC LPC, Virginia Kurshan, 2013. Unbroken Canal wall with raised central pier group, brown brick and dark loft sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=15",
+      "use": "NYC LPC, Christopher D. Brazee, 2013. Three recessed openings on Varick, single tall greenish metal entrance on Canal, banded stone piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=16",
+      "use": "NYC LPC, Christopher D. Brazee, 2013. Four Hudson bays and paired upper windows, dark roll-up doors with yellow guards on Watts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=17",
+      "use": "NYC LPC, Virginia Kurshan, 2013. Light sill edges, corner plaques, toothed crown and multi-light glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=14",
+      "use": "NYC LPC, Christopher D. Brazee, 2013. Varick has large shop windows beside the entry. Watts has a recessed middle section above the docks and a taller west end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024. Level 19 columns 154362–154365 rows 197100–197103. Freestanding wedge, recessed north court, east terrace, pale roof walks around planted edges, dark diagonal enclosure and east fan bank. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/01/hudson-square-properties-renews-two-leases-namesake-neighborhood/",
+      "use": "Commercial Observer, January 2026. Lease renewal and expansion confirm continuing office use at 75 Varick Street."
+    }
+  ]
+}

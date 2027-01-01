@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/44-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "44 Hudson Street, east side between Duane and Thomas. One five-story mixed-use loft, no separate facade address identified. NYC records give 1858, StreetEasy gives 1910, age unresolved. In city metres the seven footprint vertices reduce within millimetres to 7.326 m frontage by 24.92 m depth at -8.026 degrees, area 182.56 m². Prefer the actual outline over PLUTO's nominal 25 by 98 ft building. Roof 69.96 ft (21.32 m), modeled at tile plane 21.4 m with stepped 24.3 m south bulkhead at both scales. Tile anchor (0.001,0.016) in rotated metres isolated by 3 m square. Generated outline displaced roughly +0.25 m eastward along depth and -0.90 m across. Corrected roof to footprint and squared small quantization errors. Batch mesh projections agree with shared footprint lines within rounding. North 46 Hudson runs at y about +3.67 and returns at the rear corner. South 42 Hudson runs from -3.659 to -3.666 (0.029 m² projected intersection at survey precision). Keep y=±3.663 at both levels. Clip only the generated 46 intrusion inside the north edge, from its wall around +2.77. Generated 42 ends near -4.55, leaving a temporary seam in isolated shots. The two front and middle units sit on the 21.40 m membrane and both rear units on the estimated 21.49 m deck. Estimated floor divisions, colors, ironwork, stairs, sashes, ornament, parapets, rail, rear fenestration and roof fittings. No measured rear elevation. No signage or photographic content incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001564, DOITT 776069, BBL 1001440020. Adjoining BIN 1001565 DOITT 296342 BBL 1001447504 and BIN 1001573 DOITT 124906 BBL 1001447501",
+      "use": "Position, street and party lines, construction record and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001440020 (BIN 1001564, DOITT 776069)",
+      "use": "Lot address, age, count of buildings and floors, dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 776069, BIN 1001564, BBL 1001440020. Adjoining DOITT 296342 BIN 1001565 BBL 1001447504 and DOITT 124906 BIN 1001573 BBL 1001447501",
+      "use": "Roof planes and bulkhead, survey offsets and wall checks in tile 3/-3_-5 commands 82, 84 and 81.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/9d/9dbb678c89821fccc140d94a87218237b2369e70/44-hudson-street-00.jpg",
+      "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Oblique view shows deep green lower cornice with brackets, pale keyed trim and striped top piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/72/7256dccf5fbc90f68fe8cee5c0ded04b90a2eaf3/44-hudson-street-01.jpg",
+      "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Frontal view shows raised outside doors, central display and glazed transoms, four square-headed bays above two commercial levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/f5/f5a3514654bc257bb274a196b0bc660a9b534912/44-hudson-street-02.jpg",
+      "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Block view confirms tall plain exposed north wall, roof railing and lower brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/44-hudson-street/8562",
+      "use": "CityRealty gallery identification, 44 Hudson Street, reviewed 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/44-hudson-street-new_york",
+      "use": "StreetEasy, 2026 address and mixed-use five-story identity check, year differs from city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=91",
+      "use": "NYC LPC Tribeca West designation report, Hudson east side address, loft type and upper stone trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/2013/06/07/new-kid-on-the-block-manuelracim/",
+      "use": "Tribeca Citizen 2013, historical storefront address between Thomas and Duane."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394226–394228 columns 308720–308722. Narrow roof south of triangular corner site, darker front, light rear surface, central light rectangular curb with dark inset interpreted as skylight and scattered plant. Tank farther east excluded. Visual only."
+    }
+  ]
+}

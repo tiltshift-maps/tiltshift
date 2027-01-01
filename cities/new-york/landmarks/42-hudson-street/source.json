@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/42-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "42 Hudson Street, Tribeca West. One six-story 1896 store and loft, now mixed use. Both entrance transoms show 42. Westcove appears as a property alias. Prefer LPC and NYC records over conflicting listing dates. NYC footprint at -8.0245 degrees, rounded to millimetres with collinear points collapsed, 7.954 m frontage by 24.920 m maximum depth, southeast chamfer 1.119 by 2.648 m. PLUTO dimensions are nominal. CityGML main plane 22.2 m and 17.9 m rear shelf about 1.65 m deep, parapet 22.56 m from 74 ft roof field. Tile command 81 anchor (-0.03,-0.02) alone inside 2 m square. Generated front and north line are about +0.25 and -0.89 m off in local x and y. Registered both levels on the footprint, keeping rear shelf depth. Planned 40 Hudson meets y=-4 to x=8.16 (temporary survey gap about 0.87 m), 44 Hudson meets full y=3.954. Only trim generated intrusion of 44 within north edge, including its raised plane. Angled building 79 clears chamfer. No adjacent custom mesh. Floor spacing, sash, ironwork, simplified swags, projections, rear windows, terrace materials, roof lights, low plant and bulkhead to about 24 m are estimates. Street photos and aerial for appearance only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001573, DOITT 124906, BBL 1001447501 (base BBL 1001440019), object 1044725. Adjoining BIN 1001563 DOITT 471654 BBL 1001440018 and BIN 1001564 DOITT 776069 BBL 1001440020",
+      "use": "Site, street and party lines, rear chamfer, roof height and construction year. Check shared lines with 40 and 44 Hudson.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001447501, BIN 1001573, DOITT 124906",
+      "use": "Address, class, single building, floors and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 124906 BIN 1001573 BBL 1001447501. Context DOITT 471654 BIN 1001563 BBL 1001440018, DOITT 776069 BIN 1001564 BBL 1001440020, DOITT 458198 BIN 1077432 BBL 1001440023",
+      "use": "Roof step and elevation, registration and intrusion checks against tile 3/-3_-5 commands 81, 80, 82 and 79 respectively.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=90",
+      "use": "NYC LPC Tribeca West report p.83. Pelham, 1896, six stories, iron base, fixed awning and four openings per upper story."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/704/42-Hudson-St-New-York-NY-10013/",
+      "use": "PropertyShark identifies Westcove alias at 42 Hudson."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thelocalartisanguide.com/new-gallery-1",
+      "use": "Local Artisan Guide Tribeca 2026 lists Aztech Mountain at 42 Hudson."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b3/b3bb27c8ea2de7ebb19379e22069834bcd7857e8/42-hudson-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Full street view shows narrow brown mid-block facade, four canopy stays, projecting bracketed crown and banded red piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/d62154939f3595be10ff1beb531ce39a-p_e.webp",
+      "use": "StreetEasy via Zillow, year unknown. Closer facade shows second-floor transoms, low third-floor guard and swagged spandrel above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/623b5ec0bee5dc19405078a8/f6908a47-83d0-4c77-806c-ba2c7aa68067/aztech04.jpeg",
+      "use": "READYSETINC Aztech Mountain photo, year unknown. Both navy doors marked 42, central display, pale relief posts and dark ribbed canopy underside."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308720–308722 rows 394226–394228. Narrow roof opposite crossing between darker roofs, pale street strip, dark deck-like area, light central raised rectangle with glazing, lengthwise divided run and pale rear equipment zone. Tank belongs to separate angled building."
+    }
+  ]
+}

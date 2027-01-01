@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/17-vestry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "17 Vestry Street, former wagon shop now used by Fox Fodder Flowers. NYC polygon in pack metres is 6.037 by 20.345, rotated -7.31472 degrees, with corners rounded within 1 mm. Used coordinates over inconsistent area and nominal PLUTO dimensions. PLUTO's two floors plus LPC's recessed studio agree with command 55's 7.6 and 12.8 m roofs (BUILDING 41 ft or 12.50 m). Retained 3.09 m terrace depth, shifting CityGML back about 0.23 m west and 0.88 m north to the footprint. Center mask encloses local anchor (0.015,-0.001) alone. Both levels meet pending 19 Vestry west and 36 Laight / 15 Vestry east along full shared NYC sides. Command 54 anchor (-6.14,-0.67), edge x -3.04 to -2.995 coincident within 1/16 m tile rounding. Command 56 anchor (5.81,-17.15), edge x 3.23 leaves temporary 0.21 m gap. No substantive intrusion or custom mesh to cut. Estimated opening sizes, projecting sash angles, colors, parapets and equipment. Third floor and rear openings inferred, roof largely shadowed. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002848, DOITT 1078848, BBL 1002200028. Shared edges with BIN 1002849 DOITT 525913 BBL 1002200029 and BIN 1002847 DOITT 345805 BBL 1002200027",
+      "use": "Site center, outline, party lines, roof height cross-check and replacement anchor selection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002200028, BIN 1002848, DOITT 1078848",
+      "use": "Address, office class, age, two primary floors and alteration context.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1078848, BIN 1002848, BBL 1002200028, tile 3/-3_-4 command 55. East check DOITT 345805 BIN 1002847 BBL 1002200027 command 56",
+      "use": "Roof elevations and step depth, registration and adjoining wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=110",
+      "use": "NYC LPC Tribeca North designation report, 1992, printed pp. 104–105. Separate workshop, 1917 alterations, stucco and recessed studio conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.foxfodderflowers.com/",
+      "use": "Fox Fodder Flowers studio address confirmed December 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2019/02/17-Vestry-768x1024.jpg",
+      "use": "Tribeca Citizen, 2019. Street photograph shows number on left entry, wall lamp and closed gray garage with six small lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2025/06/Fox-Fodder-2.jpg",
+      "use": "Tribeca Citizen, June 2025. Brown plain parapet between taller buildings, three steel window banks with tilted center and right sashes, AC, unequal side glazing and open vehicle entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394206–394208 columns 308724–308726. Narrow shaded roof south of Vestry between weathered western roof and long eastern through building, dark front recess and lighter patch behind. Small equipment unclear."
+    }
+  ]
+}

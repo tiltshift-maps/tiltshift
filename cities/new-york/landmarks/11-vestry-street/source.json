@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/11-vestry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "11 Vestry Street (11 Vestry St), condominium between 3–9 and 13 Vestry. NYC records give 1909, six stories and six residential units. Historical build year uncertain. Original model in the city projection, centered at the footprint centroid. 9.762 m frontage rotated -7.319 degrees, 26.37 m main depth with a 1.804 by 2.557 m southeast tail. Straightened sub-centimetre deviations. Footprint roof 114 ft (34.75 m including estimated coping). Tile 3/-3_-4 #62 at local (-0.01,0.02) alone in 2 m replacement square. In street axes the tile outline runs about 0.24 m east and 0.90 m south of NYC corners. Restored roof breaks by subtracting 0.24 and adding 0.90 m, squaring small irregularities. Rear steps 15.9/19.2/22.6/26 m, front deck 23.8 m, upper roofs 28.5/30.9/34.6 m. Both levels meet pending 34 Laight (13 Vestry) at x=-4.951 to y=-9.09. Generated #58 wall reaches x=-4.69 to -4.71 until y=-10.15 before recessing, so clip only the interior intrusion on that run. No adjacent custom meshes. East #61 starts near x=5.04 and rear #63 follows y=-13.8 and -16.4, leaving narrow registration gaps to generated neighbors. Keep NYC line and stepped rear outline without extending onto adjoining land. Sash proportions, brick ties, colors, stoop and rail depths, parapets, rear openings, rooftop finishes, furniture, planting, skylight and mechanical details are estimates. No photo measurements or copied assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1066504, DOITT 443523, BBL 1002207501 (base 1002200025), adjacent BIN 1002846 DOITT 7555 BBL 1002200026",
+      "use": "Position, plan including rear return, common west line, year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002207501, BIN 1066504, DOITT 443523",
+      "use": "Address, single building, residential count, class and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 443523 BIN 1066504 BBL 1002207501, tile 3/-3_-4 #62. Adjacent #58 DOITT 7555 BIN 1002846 BBL 1002200026, #61 DOITT 197020 BIN 1066500 BBL 1002207502, #63 DOITT 310769 BIN 1066505 BBL 1002207505",
+      "use": "Eight roof planes and adjoining wall offsets, intrusion cut and anchor checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/1f/1f6a265814cd00b14d476aaf61eff73592e6e43f/11-vestry-street-00.jpg",
+      "use": "CityRealty, 11 Vestry Street, exterior 00, date unknown. Central stair and dark vented loading platform, paired doors flanking glass blocks, green four-bay framing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/ba55a12921dbd4d3fe923fe73e5a3d72ae27115f.jpg",
+      "use": "Compass 11 Vestry St building gallery, photo 1, date unknown. Separate street view showing tie stars, horizontal brick relief at narrower top row, pale roof tower and planting, brick neighbors on both sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/11-vestry-st-manhattan-ny-10013/281916572514156741/",
+      "use": "Compass, accessed 2026. Condo identity and six stories. Its 1890 date differs from city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/33kmonth-penthouse-with-a-custom-koi-pond-is-a-bit-of-bay-ridge-in-trendy-tribeca/",
+      "use": "6sqft, 2016. Triplex starting at sixth floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/01/20032913/11-Vestry-Street-Roof-Deck.jpg",
+      "use": "Bond New York via 6sqft, published 2016. Planted deck, warm tiled surface and perimeter seating."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/01/20032912/11-Vestry-Street-Terrace.jpg",
+      "use": "Bond New York via 6sqft, published 2016. Low brick and pale rendered walls behind the penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/1577/34-Laight-St-New-York-NY-10013/",
+      "use": "PropertyShark address text only, accessed 2026. 13 Vestry is 34 Laight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/1576/28-Laight-St-New-York-NY-10013/",
+      "use": "PropertyShark address text only, accessed 2026. 3–9 Vestry is Cobblestone Lofts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308725–308727 rows 394206–394208. Narrow roof immediately east of green-roofed neighbor, dark street terrace, pale offset upper volumes with taller eastern strip, repeated rear setbacks and small equipment clusters. Qualitative only."
+    }
+  ]
+}

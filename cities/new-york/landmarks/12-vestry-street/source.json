@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/12-vestry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "12–16 Vestry Street (PLUTO 12 Vestry), also 440–444 Canal Street, is one seven-storey office loft, built 1882–83. Projected NYC vertices give 604.6 m², Vestry frontage 23.06 m (PLUTO nominal 75 ft), Canal 22.60 m. Retained the six corners including the east notch against 4–10 Vestry. Roof deck at 26.8 m from 87.93 ft, CityGML 28.8 m used for high parapets and 31.8 m for the roughly 3.9 by 8 m east headhouse. Corrected the generated corners (about 0.13 m east and 0.90 m south) to the municipal footprint at both scales including the two planned walls of 200 Hudson (15.22 and 18.74 m). Two narrow internal cuts trim only generated 52's intrusion. The 3 m square replacement catches 57 at (0.004,-0.026), excluding 52 and 59. East generated neighbor 59 is also shifted, leaving a narrow seam on the oblique side. No extension onto its parcel. Estimated floor spacing, arch and cast-iron details, partially obscured service openings, side lights, parapets, paired roof lights, vents and trestle tank (33.04 m peak).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1002855, DOITT 838161, BBL 1002210035. Adjoining BIN 1002854, DOITT 807269, BBL 1002210030",
+      "use": "Six plan vertices, centroid, roof datum and west common boundary with 200 Hudson.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002210035, BIN 1002855, DOITT 838161",
+      "use": "Office use, seven floors, lot address and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 838161, BIN 1002855, BBL 1002210035. NYC tile 3/-3_-4 commands 57, 52 (DOITT 807269, BIN 1002854, BBL 1002210030) and 59 (DOITT 416713, BIN 1002853, BBL 1002210001)",
+      "use": "Survey roof planes and southeast bulkhead, replacement anchor and checks of generated party lines on both sides.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/04_07_09.pdf",
+      "use": "NYC LPC 2009 hearing agenda verifies Canal alias, 1882–83 construction and 1925 replacement facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonsquareproperties.com/properties/12-16-vestry/",
+      "use": "Hudson Square Properties current listing confirms building name and seven-storey office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16vestry.jpg",
+      "use": "Hudson Square Properties, 2024 upload, capture year unknown. Vestry Street view shows numbered east entrance, painted piers, stepped recess, west tank and red brick 3/4/3 rhythm."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel-4.jpg",
+      "use": "Hudson Square Properties, 2024 upload, capture year unknown. Upper street view distinguishes segmental heads from four round arches, attic lights, projecting piers and gray roof enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel.jpg",
+      "use": "Hudson Square Properties, 2024 upload, capture year unknown. Street detail shows dark door flanked by frosted glazing, rectangular transom and pale lintel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel-4-1.jpg",
+      "use": "Hudson Square Properties, 2024 upload, capture year unknown. Canal view between the lower tunnel building and taller loft shows nine window stacks, striped spandrels, pale masonry and tall parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394204–394207 columns 308724–308727. Light angled roof between larger mechanical roof and low triangular neighbor, two differently aligned rectangular roof lights, tank at southwest, dark east headhouse and small equipment toward Canal. Qualitative only."
+    }
+  ]
+}

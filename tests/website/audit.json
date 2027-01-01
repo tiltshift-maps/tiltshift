@@ -47166,6 +47166,107 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/11-vestry-street",
+   "audited": "2027-01-01",
+   "name": "11 Vestry Street",
+   "description": "11 Vestry Street (11 Vestry St), condominium between 3–9 and 13 Vestry. NYC records give 1909, six stories and six residential units. Historical build year uncertain. Original model in the city projection, centered at the footprint centroid. 9.762 m frontage rotated -7.319 degrees, 26.37 m main depth with a 1.804 by 2.557 m southeast tail. Straightened sub-centimetre deviations. Footprint roof 114 ft (34.75 m including estimated coping). Tile 3/-3_-4 #62 at local (-0.01,0.02) alone in 2 m replacement square. In street axes the tile outline runs about 0.24 m east and 0.90 m south of NYC corners. Restored roof breaks by subtracting 0.24 and adding 0.90 m, squaring small irregularities. Rear steps 15.9/19.2/22.6/26 m, front deck 23.8 m, upper roofs 28.5/30.9/34.6 m. Both levels meet pending 34 Laight (13 Vestry) at x=-4.951 to y=-9.09. Generated #58 wall reaches x=-4.69 to -4.71 until y=-10.15 before recessing, so clip only the interior intrusion on that run. No adjacent custom meshes. East #61 starts near x=5.04 and rear #63 follows y=-13.8 and -16.4, leaving narrow registration gaps to generated neighbors. Keep NYC line and stepped rear outline without extending onto adjoining land. Sash proportions, brick ties, colors, stoop and rail depths, parapets, rear openings, rooftop finishes, furniture, planting, skylight and mechanical details are estimates. No photo measurements or copied assets.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1066504, DOITT 443523, BBL 1002207501 (base 1002200025), adjacent BIN 1002846 DOITT 7555 BBL 1002200026",
+     "use": "Position, plan including rear return, common west line, year and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002207501, BIN 1066504, DOITT 443523",
+     "use": "Address, single building, residential count, class and six stories.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 443523 BIN 1066504 BBL 1002207501, tile 3/-3_-4 #62. Adjacent #58 DOITT 7555 BIN 1002846 BBL 1002200026, #61 DOITT 197020 BIN 1066500 BBL 1002207502, #63 DOITT 310769 BIN 1066505 BBL 1002207505",
+     "use": "Eight roof planes and adjoining wall offsets, intrusion cut and anchor checks.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/1f/1f6a265814cd00b14d476aaf61eff73592e6e43f/11-vestry-street-00.jpg",
+     "use": "CityRealty, 11 Vestry Street, exterior 00, date unknown. Central stair and dark vented loading platform, paired doors flanking glass blocks, green four-bay framing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.compass.com/m3/ba55a12921dbd4d3fe923fe73e5a3d72ae27115f.jpg",
+     "use": "Compass 11 Vestry St building gallery, photo 1, date unknown. Separate street view showing tie stars, horizontal brick relief at narrower top row, pale roof tower and planting, brick neighbors on both sides."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.compass.com/building/11-vestry-st-manhattan-ny-10013/281916572514156741/",
+     "use": "Compass, accessed 2026. Condo identity and six stories. Its 1890 date differs from city records."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.6sqft.com/33kmonth-penthouse-with-a-custom-koi-pond-is-a-bit-of-bay-ridge-in-trendy-tribeca/",
+     "use": "6sqft, 2016. Triplex starting at sixth floor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/01/20032913/11-Vestry-Street-Roof-Deck.jpg",
+     "use": "Bond New York via 6sqft, published 2016. Planted deck, warm tiled surface and perimeter seating."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/01/20032912/11-Vestry-Street-Terrace.jpg",
+     "use": "Bond New York via 6sqft, published 2016. Low brick and pale rendered walls behind the penthouse."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/1577/34-Laight-St-New-York-NY-10013/",
+     "use": "PropertyShark address text only, accessed 2026. 13 Vestry is 34 Laight."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/1576/28-Laight-St-New-York-NY-10013/",
+     "use": "PropertyShark address text only, accessed 2026. 3–9 Vestry is Cobblestone Lofts."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308725–308727 rows 394206–394208. Narrow roof immediately east of green-roofed neighbor, dark street terrace, pale offset upper volumes with taller eastern strip, repeated rear setbacks and small equipment clusters. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/11-vestry-street/model.py",
+   "recipeSha256": "d8a9ee01589a3eedf262acd5fd2c3feaa253e1057007ec067e96a9276bd37c6b",
+   "files": {
+    "landmarks/11-vestry-street.bkm": "ae6e8c4a7d1ad5c39e16515e2986c91000cd8858923367a7319bce3fb1d85d4d",
+    "landmarks/11-vestry-street-small.bkm": "bf25d8c740fe8717d02ec7f888596b2ebe49d3e1b9de8f458ffab1237561210e"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/11-worth-street",
    "name": "11 Worth Street",
@@ -48554,6 +48655,95 @@
    "files": {
     "landmarks/12-east-46th-street.bkm": "c38d154cac00330c6c718ad553ed487cb8a5bd96601b11f751f0814a454477c5",
     "landmarks/12-east-46th-street-small.bkm": "1d049ab530c274b6381ab19f8b824fd86112aaf6941ee3cf0aa07f82d5127058"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/12-vestry-street",
+   "audited": "2027-01-01",
+   "name": "12–16 Vestry Street",
+   "description": "12–16 Vestry Street (PLUTO 12 Vestry), also 440–444 Canal Street, is one seven-storey office loft, built 1882–83. Projected NYC vertices give 604.6 m², Vestry frontage 23.06 m (PLUTO nominal 75 ft), Canal 22.60 m. Retained the six corners including the east notch against 4–10 Vestry. Roof deck at 26.8 m from 87.93 ft, CityGML 28.8 m used for high parapets and 31.8 m for the roughly 3.9 by 8 m east headhouse. Corrected the generated corners (about 0.13 m east and 0.90 m south) to the municipal footprint at both scales including the two planned walls of 200 Hudson (15.22 and 18.74 m). Two narrow internal cuts trim only generated 52's intrusion. The 3 m square replacement catches 57 at (0.004,-0.026), excluding 52 and 59. East generated neighbor 59 is also shifted, leaving a narrow seam on the oblique side. No extension onto its parcel. Estimated floor spacing, arch and cast-iron details, partially obscured service openings, side lights, parapets, paired roof lights, vents and trestle tank (33.04 m peak).",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002855, DOITT 838161, BBL 1002210035. Adjoining BIN 1002854, DOITT 807269, BBL 1002210030",
+     "use": "Six plan vertices, centroid, roof datum and west common boundary with 200 Hudson.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002210035, BIN 1002855, DOITT 838161",
+     "use": "Office use, seven floors, lot address and frontage cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 838161, BIN 1002855, BBL 1002210035. NYC tile 3/-3_-4 commands 57, 52 (DOITT 807269, BIN 1002854, BBL 1002210030) and 59 (DOITT 416713, BIN 1002853, BBL 1002210001)",
+     "use": "Survey roof planes and southeast bulkhead, replacement anchor and checks of generated party lines on both sides.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/04_07_09.pdf",
+     "use": "NYC LPC 2009 hearing agenda verifies Canal alias, 1882–83 construction and 1925 replacement facade."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hudsonsquareproperties.com/properties/12-16-vestry/",
+     "use": "Hudson Square Properties current listing confirms building name and seven-storey office use."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16vestry.jpg",
+     "use": "Hudson Square Properties, 2024 upload, capture year unknown. Vestry Street view shows numbered east entrance, painted piers, stepped recess, west tank and red brick 3/4/3 rhythm."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel-4.jpg",
+     "use": "Hudson Square Properties, 2024 upload, capture year unknown. Upper street view distinguishes segmental heads from four round arches, attic lights, projecting piers and gray roof enclosure."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel.jpg",
+     "use": "Hudson Square Properties, 2024 upload, capture year unknown. Street detail shows dark door flanked by frosted glazing, rectangular transom and pale lintel."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/12-16-vestry-carousel-4-1.jpg",
+     "use": "Hudson Square Properties, 2024 upload, capture year unknown. Canal view between the lower tunnel building and taller loft shows nine window stacks, striped spandrels, pale masonry and tall parapet."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394204–394207 columns 308724–308727. Light angled roof between larger mechanical roof and low triangular neighbor, two differently aligned rectangular roof lights, tank at southwest, dark east headhouse and small equipment toward Canal. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/12-vestry-street/model.py",
+   "recipeSha256": "523c08ba93f49f44caea395b9908739690062dd1a11bc1e42e5fea3dc32e9908",
+   "files": {
+    "landmarks/12-vestry-street.bkm": "f7641af59602028f6b8b0c74bf66c62e6c67528fc3afc6888f6eb608b74397ba",
+    "landmarks/12-vestry-street-small.bkm": "9a5dfbb3dab8347b36720b6b67cdf29c31f3f0dd3a1713ae65585a38e1513571"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -50427,6 +50617,83 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/138-west-broadway",
+   "audited": "2027-01-01",
+   "name": "138 West Broadway",
+   "description": "One 1871–72 store and loft building on the west side between Duane and Thomas. Both doors are numbered 138 W Broadway. The pharmacy is a tenant. NYC footprint in pack metres gives a 7.344 by 14.205 m plan rotated 59.070 degrees, retaining the slight skew. Roof 56.72 ft (17.29 m). PLUTO lists 4 floors, 3 residential units and a shop. Tile 3/-3_-5 anchor 76 is within 4 cm of center. Only that anchor is replaced. In facade coordinates 77 (planned 142 West Broadway) extends to x=2.96 vs shared x=3.67 and begins 0.57 m streetward. Cut just the overlapping strip inside 138 at both levels. Its wraparound rear wall starts 0.52 m beyond this roof. Command 75 stops about 0.70 m short of the south line. Preserve those generated gaps and original street line without extending onto other property. No adjoining custom surface in local check. Painted iron trim profiles, 4.85 m store base, loft floor divisions, colors and segmental crown are interpretations. Party and back walls left plain. Brown forward roof area interpreted as decking, pale angular feature as an access hood with rooflight (estimated peak 19.02 m), small rear forms as vents. Their exact layout, uses and heights are uncertain. Original geometry with no sign graphics.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001567, DOITT 700146, BBL 1001440028 (object 335164). Boundary checks against BIN 1001566 DOITT 78142 BBL 1001440026 and BIN 1001568 DOITT 672685 BBL 1001440029.",
+     "use": "Position, footprint, shared walls, roof datum and generated anchor at 3/-3_-5/76.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001440028, BIN 1001567, DOITT 700146",
+     "use": "Address, four stories, S3 use, single building and age check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 78142 BIN 1001566 BBL 1001440026 and DOITT 672685 BIN 1001568 BBL 1001440029, tile 3/-3_-5 commands 77 and 75",
+     "use": "Check adjoining generated surfaces and limit intrusion clip to the inside of 138.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1713.pdf#page=58",
+     "use": "NYC Landmarks Preservation Commission, Tribeca West Historic District, printed p. 52. Block 144 lot 28, O’Connor design for Hynes Bros., three bays per loft, paired sash divisions, keystones and arched iron crown."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://apothecarygroup.com/tribeca/",
+     "use": "Apothecary Group current Tribeca shop listing confirms 138 West Broadway."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2018/05/Beverly-Hills-Apothecary-138-WBroadway.jpg",
+     "use": "Tribeca Citizen, May 2018 street photograph. White upper ironwork, pale divided sash, recessed dark fascia panels, same street number on left and right entrances."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2019/08/Tribeca-Apothecary-exterior.jpg",
+     "use": "Tribeca Citizen, August 2019 exterior photograph. Occupied shop with paired right doors, high glazed transoms, broad center display and slim sidelight between charcoal raised-panel posts."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394227–394229 columns 308722–308724, target on 394228/308723. Narrow roof between larger pale corner roof and dark roof to south, warm forward surface, pale angular central feature and darker back with small light forms. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/138-west-broadway/model.py",
+   "recipeSha256": "0ca0e727b688792de496fd04efc149667489ef7725b05068cfac36d59d31d55e",
+   "files": {
+    "landmarks/138-west-broadway.bkm": "54f8901e4d85e63b5f4890ca4ee93929e91714906c7be1aa3ad6d704d363d555",
+    "landmarks/138-west-broadway-small.bkm": "a8d0f1612aef2b5f387ca8ea55c5fba3af4688332318efe6fd4574c01ede6695"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/139-franklin-street",
    "name": "139 Franklin Street",
@@ -50846,6 +51113,83 @@
    "files": {
     "landmarks/141-willoughby.bkm": "b32da78da1a6ef51c62d183333b6e4fd671a12a42fd6a5d9b93077f1d1d7abd6",
     "landmarks/141-willoughby-small.bkm": "e34bd90fad1d55294ee3ebf24167b618d9ac712ef445d016dd73c393732f85d3"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/142-west-broadway",
+   "audited": "2027-01-01",
+   "name": "140–142 West Broadway",
+   "description": "1866 five-storey loft on block 144 lot 26, also 82 Thomas St. Local axes rotated -31 degrees. NYC plan simplified at collinear points gives 15.10 m on West Broadway, 20.58 m on Thomas and a 5.28 m wide rear leg reaching 28.14 m total depth. PLUTO 50 by 66.67 ft refers to main block. Mapped CityGML street edges are about +0.58 x and -0.74 y from footprint in these axes. Used footprint and shifted GML roof elbow back to it. Matched 84 Thomas built mesh edge from x -9.09 to -8.76 (up to 0.17 m adjustment), returning to survey at rear. Kept shared south line with pending 138 West Broadway, whose generated command 76 differs by only centimetres at tile precision. Two metre square removes anchor 77 alone. NYC 75.24 ft roof gives 22.93 m deck, GML 23.5 m rim and 25.6 m maximum at both levels. Estimated floor divisions, finishes, window profiles, door locations, platform, escape, roof deck, vent boxes and hipped skylight. Rear openings illustrative. No lettering.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+     "use": "Photogrammetric L plan, location, party lines, year and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+     "use": "Lot label, building count, age, class, storeys and frontage cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1001566, DOITT 78142, BBL 1001440026",
+     "use": "Registered roof levels, headhouse outline, horizontal correction and replacement anchor in 3/-3_-5/77.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1713.pdf#page=449",
+     "use": "NYC LPC Tribeca West designation report (1991), plate P4, lower street photograph. Six by eight bays, recessed arches, rusticated piers, deep dark cornice and center escape. Printed p.53 confirms aliases, architect Carl Pfeiffer, materials and loading platform."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2019/11/Clic-4.jpg",
+     "use": "Tribeca Citizen, November 2019, Clic exterior. Dark fluted iron columns, large display glass and thin transom bar above ribbed base."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://daytoninmanhattan.blogspot.com/2020/05/youngs-outcolts-1870-no-84-thomas-street.html",
+     "use": "Daytonian in Manhattan, 2020 lead street photo, left edge. Pale warm stone on Thomas with dark sash and base, adjoining red 84 Thomas and platform."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/2026/12/01/2025-shop-local-gift-guide-home-2/",
+     "use": "Tribeca Citizen 2026 shop guide confirms active storefront at 140 W Broadway and Thomas."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308721–308724 rows 394226–394229. Pale L roof around separate southern property, dark deck and service cluster toward 84 Thomas, isolated hood toward avenue and narrow pale rear extension. Qualitative observations only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/142-west-broadway/model.py",
+   "recipeSha256": "7bef32f712811a01a3427788fe58b714e8cef4785aba72b88fb37702bf6eba84",
+   "files": {
+    "landmarks/142-west-broadway.bkm": "adfeaab071dd62bd763a43834de4b9c972f9ffd5429d40c7c061a6564e1f3fb1",
+    "landmarks/142-west-broadway-small.bkm": "17181c5ffb160bbd91e930d439a112e6819d575019f4da30d3956ec3f0239117"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -52784,6 +53128,83 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/17-vestry-street",
+   "audited": "2027-01-01",
+   "name": "17 Vestry Street",
+   "description": "17 Vestry Street, former wagon shop now used by Fox Fodder Flowers. NYC polygon in pack metres is 6.037 by 20.345, rotated -7.31472 degrees, with corners rounded within 1 mm. Used coordinates over inconsistent area and nominal PLUTO dimensions. PLUTO's two floors plus LPC's recessed studio agree with command 55's 7.6 and 12.8 m roofs (BUILDING 41 ft or 12.50 m). Retained 3.09 m terrace depth, shifting CityGML back about 0.23 m west and 0.88 m north to the footprint. Center mask encloses local anchor (0.015,-0.001) alone. Both levels meet pending 19 Vestry west and 36 Laight / 15 Vestry east along full shared NYC sides. Command 54 anchor (-6.14,-0.67), edge x -3.04 to -2.995 coincident within 1/16 m tile rounding. Command 56 anchor (5.81,-17.15), edge x 3.23 leaves temporary 0.21 m gap. No substantive intrusion or custom mesh to cut. Estimated opening sizes, projecting sash angles, colors, parapets and equipment. Third floor and rear openings inferred, roof largely shadowed. No lettering or artwork.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002848, DOITT 1078848, BBL 1002200028. Shared edges with BIN 1002849 DOITT 525913 BBL 1002200029 and BIN 1002847 DOITT 345805 BBL 1002200027",
+     "use": "Site center, outline, party lines, roof height cross-check and replacement anchor selection.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002200028, BIN 1002848, DOITT 1078848",
+     "use": "Address, office class, age, two primary floors and alteration context.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1078848, BIN 1002848, BBL 1002200028, tile 3/-3_-4 command 55. East check DOITT 345805 BIN 1002847 BBL 1002200027 command 56",
+     "use": "Roof elevations and step depth, registration and adjoining wall check.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=110",
+     "use": "NYC LPC Tribeca North designation report, 1992, printed pp. 104–105. Separate workshop, 1917 alterations, stucco and recessed studio conversion."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.foxfodderflowers.com/",
+     "use": "Fox Fodder Flowers studio address confirmed December 2026."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2019/02/17-Vestry-768x1024.jpg",
+     "use": "Tribeca Citizen, 2019. Street photograph shows number on left entry, wall lamp and closed gray garage with six small lights."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2025/06/Fox-Fodder-2.jpg",
+     "use": "Tribeca Citizen, June 2025. Brown plain parapet between taller buildings, three steel window banks with tilted center and right sashes, AC, unequal side glazing and open vehicle entrance."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394206–394208 columns 308724–308726. Narrow shaded roof south of Vestry between weathered western roof and long eastern through building, dark front recess and lighter patch behind. Small equipment unclear."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/17-vestry-street/model.py",
+   "recipeSha256": "cff7b3d59cb1f5402e349180e2652bd2db74568db39f7e06701299d8b6638935",
+   "files": {
+    "landmarks/17-vestry-street.bkm": "5fe02c84189ca8f4bbf73aad40408ad063801c3832bf51e6cd595d36fb2068e7",
+    "landmarks/17-vestry-street-small.bkm": "19c77cd1f3322eaa7236be132428179f0a30fff6ef278cdd6c2ed85f4ca04500"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/17-west-24th-street",
    "name": "17 West 24th Street",
@@ -53094,6 +53515,89 @@
    "files": {
     "landmarks/172-fifth-avenue.bkm": "cf690ed6d4917e2b587fcd2e44a608e95da5a76d726f1aa8f4c98adb0c65d322",
     "landmarks/172-fifth-avenue-small.bkm": "0334db84f35ca5f361a99e4b231a3394e4a8b24c887b954492cdebcb506e46bb"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/174-hudson-street",
+   "audited": "2027-01-01",
+   "name": "174 Hudson Street",
+   "description": "174 Hudson Street, southeast corner at Vestry. NYC projected ring rounded to millimetres (collinear nodes omitted), 35.27 by 22.924 m turned -7.318255 degrees. Polygon dimensions agree with PLUTO 115 by 75 ft approximately. Ignored inconsistent shape_area field. Six levels, 76.22 ft (23.23 m) deck, 24 m cornice and 28 m diagonal penthouse. Removed CityGML plan displacement of about +0.24 east and -0.88 north in building axes. Both versions meet planned 19 Vestry at x=17.635 from y=-10.23 to 11.462. Tile 54 starts at x=17.64 to 17.66. Southwest abutter ends near y=-12.35 in full survey and -11.45 in intermediate tile, retaining the footprint boundary at -11.462 leaves the detailed survey registration gap. No neighbor cut. Central 4 m square catches only own anchor (within 0.12 m across levels). Estimated story spacing, trim, fire escapes, entrances, rear openings, roof colors and services including approximate tank peak 32.23 m. Construction dates differ between PLUTO (1901) and leasing site (1915), age not used.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002850, DOITT 490000, BBL 1002200031, object 49700. Shared edge with BIN 1002849, DOITT 525913, BBL 1002200029",
+     "use": "Photogrammetric outline, center, orientation, roof height and shared line with 19 Vestry.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002200031, BIN 1002850, DOITT 490000",
+     "use": "Address, one O5 office building, floor count and frontage check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 490000, BIN 1002850, BBL 1002200031, tile 3/-3_-4 command 51",
+     "use": "Roof and diagonal headhouse planes, registration and adjoining wall check.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hudsonalley.com/",
+     "use": "174 Hudson Street leasing site, viewed 2026. Current six-floor office identity and Vestry lobby."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/1581/174-Hudson-St-New-York-NY-10013/",
+     "use": "PropertyShark address text, viewed 2026. Block 220 lot 31 also 174–178 Hudson and 21–25 Vestry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hudsonalley.com/hero.jpg",
+     "use": "Hudson Alley, capture year unknown, viewed 2026. Corner photograph shows four Hudson and six Vestry bays, buff masonry, two black iron escapes, groups of four sash below triplet attic lights."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hudsonalley.com/detail-arches.jpg",
+     "use": "Hudson Alley, capture year unknown, viewed 2026. Vestry detail shows recessed arches, paneled spandrels, pale mullion capitals and tightly spaced cornice brackets."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://mro.primemanhattan.net/images/content/buildings/regular/2016-08-24/hudson-st/174//174-hudson-street-7.jpg",
+     "use": "Prime Manhattan, 2016 directory, capture undated. Vestry street elevation with projecting dark canopy over western bays, raised base and separate east door."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto zoom 20 rows 394206–394208 columns 308723–308725. South of Vestry and east of Hudson, darker west deck, pale eastern patch, center vents, diagonal southeast housing beside circular tank, narrow adjoining east roof and southern courts. Visual observations only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/174-hudson-street/model.py",
+   "recipeSha256": "359d22ccbf5bc00edd6d3b56ad278ca6ccd215a5014b81c6c1800cfee12e4c5a",
+   "files": {
+    "landmarks/174-hudson-street.bkm": "1184a6fdccccd556956e1892c32b4339d620e072c11ce8fcc11048158ef0550f",
+    "landmarks/174-hudson-street-small.bkm": "20c6911558d32fed29c0fccda50d3626672e0e2b75640c0e8b7d9db354d51c31"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -53597,6 +54101,83 @@
    "files": {
     "landmarks/19-kent-avenue.bkm": "140845a45153f7c4cd8daea11f0dedc72c759ab355f4791bf80ae4b688961d3f",
     "landmarks/19-kent-avenue-small.bkm": "084a7e846ef099a990d1d73afb15b882d5276ecfcff09827e36304c80818e034"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/19-vestry-street",
+   "audited": "2027-01-01",
+   "name": "19 Vestry Street",
+   "description": "19 Vestry Street, single 1891 stable and loft now residential, five stories. NYC BUILDING projected into city metres gives 6.282 by 21.691 m at -7.31 degrees and roof 67.35380642 ft (20.53 m). Collinear east vertex omitted. Both levels retain the full outline and an estimated 21.41 m high point. PLUTO nominal 20 by 75 ft did not override photography-based survey. Tile -3_-4 command 54 anchor (0.02,0.01) alone in central 2 m mask. No adjacent custom mesh. Pending 174 Hudson and 17 Vestry meet the west and east survey lines respectively, east for front 20.35 m. Generated CityGML fronts sit about 0.88 m behind Vestry. West wall at local x approx -2.90 intrudes 0.24 m so clip only inside our western edge. East at +3.36 leaves temporary clearance until adjoining replacement. No adjustment of street line. Floor divisions, window proportions, escape, ironwork, rear openings, colors, parapets, roof patches and equipment are estimates. Opaque panels suggest recesses. No photographic assets reproduced.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002849, DOITT 525913, BBL 1002200029",
+     "use": "Photogrammetric plan, center, rotation, roof and party lines with DOITT 490000 and 1078848",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1002849, DOITT 525913, BBL 1002200029",
+     "use": "Address, floors, year, residential use and lot identity",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 490000, BIN 1002850, BBL 1002200031 and DOITT 1078848, BIN 1002848, BBL 1002200028 adjacent to BIN 1002849, DOITT 525913, BBL 1002200029",
+     "use": "Neighbor offset and intrusion check only, tile -3_-4 commands 51 and 55, DOITT 490000 BIN 1002850 BBL 1002200031 and DOITT 1078848 BIN 1002848 BBL 1002200028",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/4/4c/4cd27872e5e2feb2ae8ebdc22b21469fcacfe57b/19-vestry-street-00.jpg",
+     "use": "CityRealty 19 Vestry Street, frontal photo 00, year unknown. Three broad divided windows per upper floor, brick corbels, four iron platforms toward viewer left, dark doorway and broad closed panel at right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/84/842b27e25aa4a77d6cbdaae9c14298b9aef333d3/19-vestry-street-01.jpg",
+     "use": "CityRealty 19 Vestry Street, oblique photo 01, year unknown. Plain pale east wall rises above garage, diagonal stair runs project out from brick, taller buff loft abuts west."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308724–308726 rows 394206–394208. Narrow mottled flat roof east of broad light roof with tank and west of low recessed roof. Light patch toward front and long dark area toward east rear. Equipment type and arrangement uncertain."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=111",
+     "use": "NYC LPC Tribeca North district report, No. 19 Vestry, south side, historic stable and loft identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/19-vestry-street-new_york",
+     "use": "Current address and five residential lofts with north and south exposure. Municipal year preferred to brokerage dates."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/19-vestry-street/model.py",
+   "recipeSha256": "3114f9e558d9ad699f3e07b866953a47581f39a926108f6053c471b24c227c97",
+   "files": {
+    "landmarks/19-vestry-street.bkm": "a9d22032074465f356ee5639de0813863207c17a1e2d4eeb1aaa6eb0f94fcc61",
+    "landmarks/19-vestry-street-small.bkm": "52617d2c0a7e8c72a86bcefa731413523250f1e80cad8c9b35255962468dbddb"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -54462,6 +55043,89 @@
    "files": {
     "landmarks/200-amsterdam-avenue.bkm": "b1df069b7b8a5e32d8c2bfa59ae5742adc5b760fa0b22695d6700e0eeb1e3451",
     "landmarks/200-amsterdam-avenue-small.bkm": "c711c47d64e94f307782f2106024146872716e9c1a21638b2c3045213d777b78"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/200-hudson-street",
+   "audited": "2027-01-01",
+   "name": "200 Hudson Street",
+   "description": "200 Hudson Street, 1927 O6 office loft. The five NYC footprint vertices enclose about 2379 m² with 68.91 m on Hudson, 65.56 m on Canal and 41.95 m on Vestry. CityGML in the tile is about 0.13 m east and 0.91 m south at corresponding corners. Both levels use the footprint, returning the upper chamfer ends to those street lines and shifting rooftop polygons back. The 15.22 and 18.74 m eastern runs meet planned 12 Vestry on both footprint segments. Generated 57 retreats roughly 0.23 and 0.72 m from these lines until replaced. No intrusion to cut. A 5 m square selects only anchor 52 at (0,-0.02), well clear of 57 at (32.25,-19.09). Survey faces give 5.6 m corner, 47.4 m deck and 50.4/52.2 m plant roofs. Footprint roof field 163.79 ft (49.92 m) is a cross-check. Estimated pier tips 49.24 m, tank crown 58.63 m. Twelve floors with estimated 9.37 m two-storey base and 3.74 m upper rhythm. Bay counts including obscured ends, entrances, blind party walls, finishes, roof ducts, fan housings, southwest low roof and tanks are interpretations. Photos used qualitatively only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002854, DOITT 807269, BBL 1002210030 and adjoining BIN 1002855, DOITT 838161, BBL 1002210035",
+     "use": "Photogrammetric footprint, common boundary, roof attribute, site and orientation.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002210030, BIN 1002854, DOITT 807269",
+     "use": "Office use, address, 1927 construction and twelve floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 807269, BIN 1002854, BBL 1002210030 and adjoining DOITT 838161, BIN 1002855, BBL 1002210035",
+     "use": "Registered roof faces, chamfer and penthouse profiles, anchor and adjacent wall check in level 3 tile -3_-4 commands 52 and 57.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hudsonsquareproperties.com/properties/200-hudson/",
+     "use": "Hudson Square Properties, accessed 2026. Active building name and office use at the northern edge of Tribeca."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://leasemark.co/nyc/buildings/200-hudson-street-manhattan",
+     "use": "LeaseMark 2026 address directory summary. 182–200 Hudson and 18–26 Vestry refer to the same lot."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/200hudson-1.jpg",
+     "use": "Hudson Square Properties, September 2024 upload, capture unknown. Canal and Hudson street view shows the two-bay cut corner, stepped brown brick fins with dark caps, narrow end windows, pale spandrels and fenced low point."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2024/01/1-00221-0030.Q7nc8tXM.jpg",
+     "use": "Commercial Observer, January 2024 upload, capture unknown. Hudson and Vestry street photograph shows gridded three-tier glazing, buff double base, pale ledge, portal and loading doors along Vestry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/200hudson-carousel-4.jpg",
+     "use": "Hudson Square Properties, 2024 upload, capture unknown. Elevated view along Vestry supports narrow vertical brick ribs and varied sash infill."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto, level 20 columns 308722–308727 rows 394203–394207. Pale clipped wedge, bent duct across north, unequal round tank tops, paired fans southeast, dark southwest rectangle and flush join to lighter Vestry neighbor."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/200-hudson-street/model.py",
+   "recipeSha256": "0487c50e41e8a5b5f300555ef92c2105e6dcd8c8a57a1065197bcc28299cad15",
+   "files": {
+    "landmarks/200-hudson-street.bkm": "f4b8c95ee4b1c2b28930364e65b63c355df039881c14044ad6a4ac9b818745f4",
+    "landmarks/200-hudson-street-small.bkm": "2ca72b750ee89cb2ceea75db4c7914ecf417f4901ee084663a618d11672a17ff"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -61643,6 +62307,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/34-laight-street",
+   "audited": "2027-01-01",
+   "name": "34 Laight Street / 13 Vestry Street",
+   "description": "One five-storey through-block co-op, 34 Laight aka 13 Vestry, distinct from 36 Laight and 11 Vestry. 1918 per LPC and city records. NYC footprint projected at -74.00734131, 40.72222920 in the pack plane, 8.824 by 53.579 m, rotation -7.315 degrees. Straight edges consolidated to millimetres, retaining the 7.81 m central recesses of 1.51 m west and 1.06 m east. PLUTO 29 by 175 ft agrees approximately. Generated roof coordinates are about 0.25 m east and 0.90 m south in this lot frame. Registered them to both street lines, retaining CityGML 19.5 m main roof, east end houses 22.4 and 22.2 m and smaller 22.2 m south service room. Cap to 22.59 m approximates 74.14 ft footprint height. Mask catches only command 58 at local (0.016,0.026). West clips limited to the intrusion of 56 inside the two straight wall sections pending 36 Laight. No cut east, where 62 (planned 11 Vestry) and 63 sit about 0.24 m beyond the line. Both levels retain the footprint, including the light wells. Brick relief, divisions, doors, dock and planting, parapets, terrace, roof finishes, lights and mechanical units are estimates. Laight base inferred from historic plate and comparable Vestry entrance. No photo measurements or imported imagery.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002846, DOITT 7555, BBL 1002200026, object 637637. Shared boundary checks with DOITT 345805 and 443523.",
+     "use": "Photogrammetric footprint, placement, party walls, roof height and date.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002200026, BIN 1002846, DOITT 7555",
+     "use": "Lot identity, five floors, frontage, depth and residential conversion.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 7555, BIN 1002846, BBL 1002200026. Tile 3/-3_-4 command 58, adjacent commands 56, 62, 63 (DOITT 345805, 443523, 310769).",
+     "use": "Four roof surfaces and heights, anchor selection and boundary conflicts.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8d/8daf7ebfffb31a127608b7bdf34dfc1322dd82ff/13-vestry-street-00.jpg",
+     "use": "CityRealty, 13 Vestry Street, photo 00, year unknown. Honey brick, raised east bay, paired and triple groups of dark subdivided sash and stepped corbels."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b5/b50cd6f280dcc6564009602c29f2449e3123a267/13-vestry-street-01.jpg",
+     "use": "CityRealty, 13 Vestry Street, photo 01, year unknown. Street number confirms north entrance. Pale double doors, high transoms, X panels, steps and clipped shrubs on former dock."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/13-vestry-street/4284",
+     "use": "CityRealty, reviewed 2026. Residential co-op, alternate Laight address and shared terrace."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=96",
+     "use": "NYC LPC Tribeca North report, 1992. Lot 220/26, Reissmann, 1918, both facade addresses, elevator placement and loading platforms."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=173",
+     "use": "NYC LPC, 1992 report plate P11, lower street photograph, exposure year unknown. Laight wide bay west, narrow opening east beneath projecting brick shaft, panelled spandrels and raised dock."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024, level 20 columns 308724–308727 rows 394206–394209. Narrow through roof between long light roof west and split lots east. Green northern surface and roof lights, crowded middle services, dark southern roof and eastern end projections. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/34-laight-street/model.py",
+   "recipeSha256": "a36af7289ad6a070ff3ba52445bf2082ec410b9ed61108b96ec8bed67c7836ef",
+   "files": {
+    "landmarks/34-laight-street.bkm": "a825949f4df8890c9c820c5ebaf107a286efbde5f0f8349ea46b886d3dcb5352",
+    "landmarks/34-laight-street-small.bkm": "b0bfdc12eac426d53654302362cca5d09566b282405ce09d019556e5cdde1539"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/34-north-6th-street",
    "audited": "2027-01-01",
    "name": "Edge Community Apartments – 34 North 6th Street",
@@ -62181,6 +62928,172 @@
    "files": {
     "landmarks/351-jay.bkm": "cd8fb1a03ae787ae3d808bf52ccda57c243ae4e41a1cf583daf1df32761089fa",
     "landmarks/351-jay-small.bkm": "c8acd16244c3116898f38856af48b182f9469968d1bc1e2b9405da20590e14e7"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/36-hudson-street",
+   "audited": "2027-01-01",
+   "name": "Mohawk Atelier",
+   "description": "Mohawk Atelier, one joined condominium and survey command. The 1891 Wood & Selick Building (36–38 Hudson / 163 Duane) and the former dwelling at 161 Duane share a core. Preserve both fronts in BIN 1001562. PLUTO reports 1910, altered 2005, eight floors. Seven street levels plus a recessed eighth at Hudson, four at 161. The footprint gives 16.40 m on Hudson and 19.79 m combined on Duane with a 20.52 m party line at planned 40 Hudson. Tile 3/-3_-5 command 74 anchor (-0.03,-0.03) alone falls inside the 3 m replacement square. CityGML corners (-12.78,-5.59) and (-10.53,10.66) versus footprint (-12.92,-4.65) and (-10.63,11.59) support translating roof breaks approximately -0.13 m east, +0.92 m north, snapping exterior vertices to the footprint at both levels. Narrow in-parcel shell cuts along the north and stepped east boundaries handle survey intrusions, retaining neighboring anchors 80, 79 and 72 and their roof steps. No adjacent custom mesh. Survey roofs at 13.1, 15.5, 19.3, 25, 25.2 and 27.7 m. Use the 94 ft (28.65 m) height as a limit for the estimated finial. Sash divisions, story intervals, storefronts, parapet slots, arch profiles, less visible return windows, terrace paving, skylight and equipment sizes and positions are interpretive. No text or artwork.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001562, DOITT 766516, BBL 1001447502",
+     "use": "Place, street lines, stepped footprint, 94 ft roof datum and common line with planned 40 Hudson (DOITT 471654, BIN 1001563).",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1001562, DOITT 766516, BBL 1001447502",
+     "use": "Condo lot identity, residential mixed use, eight floors including setback and alteration year. The administrative 1910 date conflicts with the architect.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1001562, DOITT 766516, BBL 1001447502",
+     "use": "Tile 3/-3_-5 command 74 anchor and six roof polygons. Check intrusions from 80 (DOITT 471654), 72 (DOITT 288588), 79 (DOITT 458198).",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://josephpelllombardi.com/?residential_page=the-mohawk-atelier",
+     "use": "Joseph Pell Lombardi Architect, project account, undated. Joined core, separate historic dates, sandstone, brick and iron, identity of 161 Duane."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.theroeblingteam.com/buildings/36-hudson-street",
+     "use": "Roebling Team building guide, undated. Alias 163 Duane and current residential identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://daytoninmanhattan.blogspot.com/2015/06/the-wood-selick-bldg-no-36-38-hudson.html",
+     "use": "Daytonian in Manhattan, 2015. Wood & Selick name and 36–38 Hudson address. Source of two street photographs below."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKOh69EuXVf9Jn3R_Gre5tJWxsrnaDJnJKlVzdn_CTzAust9kCPVSek65UBDlbxmcVM0KZ51x4kFU75Bi26Cjm2rprGHVTCmOZBnk86IsZ-Rwdnkw8UXO10m9K2ynQkAoP2pgkfFWPUiA/s400/163+duane.JPG",
+     "use": "Daytonian in Manhattan, published 2015, capture date unknown. Hudson view shows paired broad arches, two triplets of loft windows, banded ground piers and open parapet."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYuwjSF4a3PcAovjr5ojkLyLa0ClD7B1njnAk2-WzVwHFitNFxAz0ihvJLEpRqMRUuBmp7FGCR0MN88-HTbxaiMwUBXQctSgByaVBfUo2oKVRKla9IJAc5PomgsmVMgQCadcklNlRpPUY/s640/163+duane+street.JPG",
+     "use": "Daytonian in Manhattan, published 2015, capture date unknown. Corner view shows one broad arch and two small arches on Duane, warm buff brick, darker belts, projecting cornice and capped corner shaft."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2016/09/161-Duane-by-Daytonian-in-Manhattan-420x564.jpg",
+     "use": "Daytonian in Manhattan via Tribeca Citizen, published 2016, capture date unknown. Four narrow bays of red brick, dark fascia, green doors and bracketed top at attached 161 Duane."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, Office of Technology and Innovation, NYC Orthos 2024, level 20 columns 308720–308722 rows 394227–394229. North-up view confirms angled street corner, flush north wall, rear steps, lower Duane roof, dark inset upper roof with long glazed strip, terrace and clustered equipment near Duane. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/36-hudson-street/model.py",
+   "recipeSha256": "9c11be8965959e49bdbd08b036aabab91b3ff97bddaef752103499a4ffb393e7",
+   "files": {
+    "landmarks/36-hudson-street.bkm": "0cb8ee700b4d7e5e843693fc37c13287a3c02bacc2dfd0728b88ce92e0c95655",
+    "landmarks/36-hudson-street-small.bkm": "fb3518e0800319c920b47ce9b42c60e566d2a18af7308a1a1b81e3dcc93f0fe4"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/36-laight-street",
+   "audited": "2027-01-01",
+   "name": "36 Laight Street",
+   "description": "36 Laight Street / 15 Vestry Street, a 1910 Buchman & Fox warehouse converted to lofts. PLUTO lists 14 homes and an alteration in 2003. NYC footprint projected at city scale, rotated -7.32 degrees, collinear nodes simplified to mm precision. Laight 6.64 m, Vestry 6.08 m, depth 53.58 m, east notch 0.50 by 12.74 m and west jog 0.56 m. PLUTO frontage is a lot figure. Roof height 102.16 ft (31.14 m) agrees with 31.1 m CityGML maximum over the north headhouse. Survey terrace 25.8 m, southern elevations 29.8 and 28.5 m, northern shoulder 28.8 m. Roof rectangles regularized and shifted about -0.23 m across and +0.90 m along the building to undo the measured tile displacement. Both scales use NYC lines for planned 34 Laight (east, with separate light courts) and 17 Vestry (northwest). No existing adjacent custom meshes. Generated #58 temporarily stands about 0.24 m east. Two narrow cuts inside the west edge remove only the intrusions of #65 and #55 (about 0.22 and 0.23 m). The 1.2 m square replacement catches #56 at local map offset (-0.03,-0.01) and excludes all neighboring anchors. Estimates include floor spacing, keyed surrounds, cornices, pediment rises, court openings, deck finishes and mechanical units. Vestry glazing and entry layout inferred from historical description and live/work listing. Side walls kept plain where evidence is limited.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002847, DOITT 345805, BBL 1002200027, object 1031720. Adjoining BIN 1002848 DOITT 1078848 BBL 1002200028 and BIN 1002846 DOITT 7555 BBL 1002200026",
+     "use": "Position, stepped perimeter, height and common wall checks.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002200027 (BIN 1002847, DOITT 345805)",
+     "use": "Lot identity, 1910 date, seven floors, 2003 alteration and residential use.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 345805 BIN 1002847 BBL 1002200027, tile 3/-3_-4 #56. Neighbors #55 DOITT 1078848 BIN 1002848 BBL 1002200028, #58 DOITT 7555 BIN 1002846 BBL 1002200026, #65 DOITT 84760 BIN 1086557 BBL 1002207503",
+     "use": "Roof planes, anchor and registration checks, neighboring survey projections for intrusion cuts.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=173",
+     "use": "NYC Landmarks Preservation Commission, Tribeca North report (1992, photo capture year unknown), plate P11 lower street photograph. Narrow pale three-bay front between taller warehouse and lower broad industrial bays, strong top course and older shuttered base. Page 92 and Vestry cross-reference confirm both addresses, materials, pediments and iron piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f5/f5101dd58c1677753b4f5d556174de319086fb66/36-laight-street.jpg",
+     "use": "CityRealty, undated street photo viewed 2026. Slate blue tripartite entrance, fixed left pane, two sets of doors, dark divided sash, tapered pale lintels and sill courses on Laight."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/36-laight-street/24062",
+     "use": "Current loft rental identity and roof deck. Prefer LPC and city records for construction date."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/36-laight-street-new_york/1",
+     "use": "StreetEasy / Brown Harris Stevens listing ties 15 Vestry live/work entrance to attended 36 Laight lobby."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308724–308727 rows 394206–394209. Narrow through roof west of green roof and east of low Vestry parcel. Pale middle terrace, long dark southern run, darker north structures and small bright equipment clusters near both ends. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/36-laight-street/model.py",
+   "recipeSha256": "1e4649c8091a2aee6a33361e53e263c9c8b64e1806cdc0dc66d5dcb8356390e5",
+   "files": {
+    "landmarks/36-laight-street.bkm": "2fe0a5705320de4cc2f1655a164bbf4cd8c4d65d9a6da9dde85dbc4f9d32757d",
+    "landmarks/36-laight-street-small.bkm": "19e6bcd461102713c6081ec4b0d3723ccb9571ffd2796f3630585fbb61a7318f"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -64111,6 +65024,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/40-hudson-street",
+   "audited": "2027-01-01",
+   "name": "40 Hudson Street",
+   "description": "Original six-story loft at 40 Hudson Street, historically the J. T. Huner Co. Building. City of New York Open Data gives 1898 and a photogrammetric rectangle 7.742 m across by 20.529 m deep, long axis 8.024 degrees south of east. Use this over the nominal PLUTO 25 by 76 ft. Footprint roof height 91.12 ft (27.77 m) used as maximum including estimated plant housing. CityGML terraces at 23.1, 26.1 and 22.5 m from street to rear, interior breaks rounded after shifting roughly 0.26 m toward Hudson and 0.88 m north across lot locally. Both levels meet pending 42 Hudson at y=3.871 and 36 Hudson at -3.871. Tile 3/-3/-5 shows 42 extending to y=2.99 so trim only inside our north edge. Leave temporary south clearance to generated 36 at -4.76. Two metre replacement square catches command 80 near (0.03,-0.01), clear of 81 and 74 at y=7.85 and -13.89. No adjoining custom surface found. Estimated story divisions, stone and metal relief, abstract frieze, 23.9 m cornice, rear openings, atrium, deck, rooflight and equipment layout. No photo geometry or lettering.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001563, DOITT 471654, BBL 1001440018. Adjacent BIN 1001573 DOITT 124906 BBL 1001447501 and BIN 1001562 DOITT 766516 BBL 1001447502",
+     "use": "Footprint, orientation, shared edges, height and construction date.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001440018, BIN 1001563, DOITT 471654",
+     "use": "Address, loft conversion, construction year and six floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 471654, BIN 1001563, BBL 1001440018. Adjacent DOITT 124906 BIN 1001573 BBL 1001447501 and DOITT 766516 BIN 1001562 BBL 1001447502",
+     "use": "CityGML roof faces, registration and generated wall intrusion check via level 3 tile -3 -5 commands 80, 81 and 74.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://daytoninmanhattan.blogspot.com/2018/05/the-j-t-huner-co-bldg-40-hudson-street.html",
+     "terms": "reference-only",
+     "use": "Daytonian in Manhattan, 2018. Historical J. T. Huner Co. name, loft use and modernized spandrels."
+    },
+    {
+     "kind": "reference",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh27loxxCN_MGGiQduKEmEBIXg15JUApGx6xHYxBmXSnEpcb5Y0o8W1ZL1tWTfxFnq_me7Swa2HNie8L0I-qq-RrgbUrvK7r_-5vWg0mAEyZsWG_Ip0LiKVwbmkWgfC9schyphenhyphenjhbSE9ZHN0/s640/40+hudson.JPG",
+     "terms": "reference-only",
+     "use": "Daytonian in Manhattan, published 2018, capture date unknown. Full street photo shows light fluted pilasters around three rows of four sashes, gray spandrels, three attic lights and a projecting bracket cornice."
+    },
+    {
+     "kind": "reference",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMQzDVG6A1CDKqFSbSQQ8QZwR7r5bZ5JT72GuEcHTvbz4P5OSd5eLKWxWh3xgDZl3es1Yw_Qh6f70l7ySuyMCmRTbHrs5Klra5CigfkmeWc3ajFC-phX9nBO00jlByrBPxrnvcGJ286G4/s400/40+hudson+st.JPG",
+     "terms": "reference-only",
+     "use": "Daytonian in Manhattan, published 2018, capture date unknown. Second closer street view with passing car shows wood double doors on both sides of a broad display, transoms, blankable central sign panel and studded outer frame."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tribecawine.com/about-us/contact-us/",
+     "terms": "reference-only",
+     "use": "Tribeca Wine Merchants contact page checked 2026 for current storefront and number 40 on Hudson."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.cityrealty.com/nyc/tribeca/40-hudson-street/7337",
+     "terms": "reference-only",
+     "use": "CityRealty, checked 2026. Loft apartments, deck and penthouse atrium facing Duane Park area."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308720–308722 rows 394226–394228. East side of Hudson second roof north from Thomas, between broad angled southern corner and narrow northern roof with white rear equipment. Dark central raised section, long narrow light feature, small southern boxes and lower rear. Neighboring round tank excluded."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/40-hudson-street/model.py",
+   "recipeSha256": "e05343286b6b575a9651f31e8b469678e72011a345af45061b7f70273566a1ff",
+   "files": {
+    "landmarks/40-hudson-street.bkm": "7f5034a92a812ad20c46e657fa8deadad7b68e6d36a0b870bd8274ed84f22457",
+    "landmarks/40-hudson-street-small.bkm": "8f4e1f71963f03ae5f20788a343fa908955ba8f627e58ab54430d7402b5930c6"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-27",
    "id": "new-york/40-rector-street",
    "name": "40 Rector Street",
@@ -64813,6 +65809,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/42-hudson-street",
+   "audited": "2027-01-01",
+   "name": "42 Hudson Street",
+   "description": "42 Hudson Street, Tribeca West. One six-story 1896 store and loft, now mixed use. Both entrance transoms show 42. Westcove appears as a property alias. Prefer LPC and NYC records over conflicting listing dates. NYC footprint at -8.0245 degrees, rounded to millimetres with collinear points collapsed, 7.954 m frontage by 24.920 m maximum depth, southeast chamfer 1.119 by 2.648 m. PLUTO dimensions are nominal. CityGML main plane 22.2 m and 17.9 m rear shelf about 1.65 m deep, parapet 22.56 m from 74 ft roof field. Tile command 81 anchor (-0.03,-0.02) alone inside 2 m square. Generated front and north line are about +0.25 and -0.89 m off in local x and y. Registered both levels on the footprint, keeping rear shelf depth. Planned 40 Hudson meets y=-4 to x=8.16 (temporary survey gap about 0.87 m), 44 Hudson meets full y=3.954. Only trim generated intrusion of 44 within north edge, including its raised plane. Angled building 79 clears chamfer. No adjacent custom mesh. Floor spacing, sash, ironwork, simplified swags, projections, rear windows, terrace materials, roof lights, low plant and bulkhead to about 24 m are estimates. Street photos and aerial for appearance only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001573, DOITT 124906, BBL 1001447501 (base BBL 1001440019), object 1044725. Adjoining BIN 1001563 DOITT 471654 BBL 1001440018 and BIN 1001564 DOITT 776069 BBL 1001440020",
+     "use": "Site, street and party lines, rear chamfer, roof height and construction year. Check shared lines with 40 and 44 Hudson.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001447501, BIN 1001573, DOITT 124906",
+     "use": "Address, class, single building, floors and age.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 124906 BIN 1001573 BBL 1001447501. Context DOITT 471654 BIN 1001563 BBL 1001440018, DOITT 776069 BIN 1001564 BBL 1001440020, DOITT 458198 BIN 1077432 BBL 1001440023",
+     "use": "Roof step and elevation, registration and intrusion checks against tile 3/-3_-5 commands 81, 80, 82 and 79 respectively.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=90",
+     "use": "NYC LPC Tribeca West report p.83. Pelham, 1896, six stories, iron base, fixed awning and four openings per upper story."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/704/42-Hudson-St-New-York-NY-10013/",
+     "use": "PropertyShark identifies Westcove alias at 42 Hudson."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thelocalartisanguide.com/new-gallery-1",
+     "use": "Local Artisan Guide Tribeca 2026 lists Aztech Mountain at 42 Hudson."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/b3/b3bb27c8ea2de7ebb19379e22069834bcd7857e8/42-hudson-street-00.jpg",
+     "use": "CityRealty, capture year unknown. Full street view shows narrow brown mid-block facade, four canopy stays, projecting bracketed crown and banded red piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/d62154939f3595be10ff1beb531ce39a-p_e.webp",
+     "use": "StreetEasy via Zillow, year unknown. Closer facade shows second-floor transoms, low third-floor guard and swagged spandrel above."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/623b5ec0bee5dc19405078a8/f6908a47-83d0-4c77-806c-ba2c7aa68067/aztech04.jpeg",
+     "use": "READYSETINC Aztech Mountain photo, year unknown. Both navy doors marked 42, central display, pale relief posts and dark ribbed canopy underside."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308720–308722 rows 394226–394228. Narrow roof opposite crossing between darker roofs, pale street strip, dark deck-like area, light central raised rectangle with glazing, lengthwise divided run and pale rear equipment zone. Tank belongs to separate angled building."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/42-hudson-street/model.py",
+   "recipeSha256": "1a7400a1dce7a10166059a9400b545584a023e72f1ab855975d1b0df0ae855d0",
+   "files": {
+    "landmarks/42-hudson-street.bkm": "e20c329fe9af7bf73f5ad4bc451fc775674816997d1c4dc9850d805c75a3a3d1",
+    "landmarks/42-hudson-street-small.bkm": "4fc62e2c30d08fdce29570250883996d9ad92c4996afb1056404151d5e547350"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/42-walker-street",
    "name": "42 Walker Street",
@@ -65391,6 +66476,107 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/431-canal-street",
+   "audited": "2027-01-01",
+   "name": "Holland Plaza Building (75 Varick Street)",
+   "description": "Holland Plaza Building, also called One Hudson Square and marketed as 75 Varick. One freestanding block, no party walls or planned adjoining lots. NYC footprint centroid -74.00681865, 40.72345065. Converted WGS84 ring with pack scales, merging collinear points within 3 cm. In axes rotated -7.253 degrees the plan encloses 5847 m² with 116.4 m Canal, 3.03 m chamfer, 92.46 m Varick, 96.72 m Watts and 25.19 m Hudson faces. Used ring area rather than inconsistent shape_area attribute. CityGML tile exterior about +0.23,-0.89 m in those axes, so shifted plates back to footprint and squared minor survey noise. Only command 60 at local (0,0.01) in small center mask, no neighboring intersections. Watts setbacks 31.6 and 46.7 m, Varick 46.9 and 51.8 m, main roof 62.7 m, inner tiers 66.1, 72.5 and 77 m. Footprint height 245.44 ft (74.81 m) is a check, not the maximum. LPC counts 15 visible floors and three recessed including plant, PLUTO reports 17. Estimated intermediate floor lines, glazing divisions, brick colors, relief, parapets, entries, terrace planting, mechanical screens and fans. Upper plant simplified to survey envelopes with inferred louvers, service runs, cabinets and four fan housings reaching 78.55 m. Both levels retain this maximum and the same occupied rooms. Fine trim, ducts and shrubs omitted at distance. No lettering or artwork. The estimated limestone coping rises from 62.27 to 62.78 m, 8 cm above the terrace including at the chamfer. Other corner blocks project 4 cm above nominal floor lines. The 6 m square center mask needs no buildingCut.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+     "use": "Photogrammetric exterior, centroid and roof height cross-check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+     "use": "Single 1930 O6 landmark, lot address and 17-floor count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1002934, DOITT 475180, BBL 1002260001",
+     "use": "Registered roof plates, setbacks and heights in full-detail tile -3,-4 command 60, replacement anchor and separation from neighboring survey buildings.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.hudsonsquareproperties.com/properties/75-varick/",
+     "use": "Hudson Square Properties, undated, checked 2026. Current office property name, lobby and roof amenity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=12",
+     "use": "NYC LPC, Christopher D. Brazee, 2013. Canal and Varick meet at a pale clipped prow with corner blocks. Stepping Varick skyline. LPC report pp. 1 and 6–7 identifies 73–93 Varick, 73–99 Watts and 431–475 Canal and describes elevations."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=13",
+     "use": "NYC LPC, Virginia Kurshan, 2013. Unbroken Canal wall with raised central pier group, brown brick and dark loft sash."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=15",
+     "use": "NYC LPC, Christopher D. Brazee, 2013. Three recessed openings on Varick, single tall greenish metal entrance on Canal, banded stone piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=16",
+     "use": "NYC LPC, Christopher D. Brazee, 2013. Four Hudson bays and paired upper windows, dark roll-up doors with yellow guards on Watts."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=17",
+     "use": "NYC LPC, Virginia Kurshan, 2013. Light sill edges, corner plaques, toothed crown and multi-light glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/2537.pdf#page=14",
+     "use": "NYC LPC, Christopher D. Brazee, 2013. Varick has large shop windows beside the entry. Watts has a recessed middle section above the docks and a taller west end."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024. Level 19 columns 154362–154365 rows 197100–197103. Freestanding wedge, recessed north court, east terrace, pale roof walks around planted edges, dark diagonal enclosure and east fan bank. Qualitative only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/2026/01/hudson-square-properties-renews-two-leases-namesake-neighborhood/",
+     "use": "Commercial Observer, January 2026. Lease renewal and expansion confirm continuing office use at 75 Varick Street."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/431-canal-street/model.py",
+   "recipeSha256": "68791c493e2bc96dee9ce45e6e55cc4cbd885502f3c07857747932e359efbcf6",
+   "files": {
+    "landmarks/431-canal-street.bkm": "4f38299102c32729b50486f53f65feb77e5d1470c9a839bfa108085cb72a864c",
+    "landmarks/431-canal-street-small.bkm": "813878712e52ff3f6acae6f04f584f4deec5e3d37c3037aca78c02605bcc4d8c"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/432-park",
    "name": "432 Park Avenue",
@@ -65523,6 +66709,101 @@
    "files": {
     "landmarks/437-madison.bkm": "678981dfa81353cb1bfa477cac4acea8576054ac025b222efbaa3bd6ab68afb4",
     "landmarks/437-madison-small.bkm": "5638f9239c1fa6cdbc6a5a439ac863447c956a7e662a226ff65b13d878a8f4ff"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/44-hudson-street",
+   "audited": "2027-01-01",
+   "name": "44 Hudson Street",
+   "description": "44 Hudson Street, east side between Duane and Thomas. One five-story mixed-use loft, no separate facade address identified. NYC records give 1858, StreetEasy gives 1910, age unresolved. In city metres the seven footprint vertices reduce within millimetres to 7.326 m frontage by 24.92 m depth at -8.026 degrees, area 182.56 m². Prefer the actual outline over PLUTO's nominal 25 by 98 ft building. Roof 69.96 ft (21.32 m), modeled at tile plane 21.4 m with stepped 24.3 m south bulkhead at both scales. Tile anchor (0.001,0.016) in rotated metres isolated by 3 m square. Generated outline displaced roughly +0.25 m eastward along depth and -0.90 m across. Corrected roof to footprint and squared small quantization errors. Batch mesh projections agree with shared footprint lines within rounding. North 46 Hudson runs at y about +3.67 and returns at the rear corner. South 42 Hudson runs from -3.659 to -3.666 (0.029 m² projected intersection at survey precision). Keep y=±3.663 at both levels. Clip only the generated 46 intrusion inside the north edge, from its wall around +2.77. Generated 42 ends near -4.55, leaving a temporary seam in isolated shots. The two front and middle units sit on the 21.40 m membrane and both rear units on the estimated 21.49 m deck. Estimated floor divisions, colors, ironwork, stairs, sashes, ornament, parapets, rail, rear fenestration and roof fittings. No measured rear elevation. No signage or photographic content incorporated.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001564, DOITT 776069, BBL 1001440020. Adjoining BIN 1001565 DOITT 296342 BBL 1001447504 and BIN 1001573 DOITT 124906 BBL 1001447501",
+     "use": "Position, street and party lines, construction record and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001440020 (BIN 1001564, DOITT 776069)",
+     "use": "Lot address, age, count of buildings and floors, dimensions cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 776069, BIN 1001564, BBL 1001440020. Adjoining DOITT 296342 BIN 1001565 BBL 1001447504 and DOITT 124906 BIN 1001573 BBL 1001447501",
+     "use": "Roof planes and bulkhead, survey offsets and wall checks in tile 3/-3_-5 commands 82, 84 and 81.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/9d/9dbb678c89821fccc140d94a87218237b2369e70/44-hudson-street-00.jpg",
+     "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Oblique view shows deep green lower cornice with brackets, pale keyed trim and striped top piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/72/7256dccf5fbc90f68fe8cee5c0ded04b90a2eaf3/44-hudson-street-01.jpg",
+     "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Frontal view shows raised outside doors, central display and glazed transoms, four square-headed bays above two commercial levels."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/f5/f5a3514654bc257bb274a196b0bc660a9b534912/44-hudson-street-02.jpg",
+     "use": "CityRealty, 44 Hudson Street, capture year unknown, reviewed 2026. Block view confirms tall plain exposed north wall, roof railing and lower brick neighbor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/44-hudson-street/8562",
+     "use": "CityRealty gallery identification, 44 Hudson Street, reviewed 2026."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/44-hudson-street-new_york",
+     "use": "StreetEasy, 2026 address and mixed-use five-story identity check, year differs from city records."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=91",
+     "use": "NYC LPC Tribeca West designation report, Hudson east side address, loft type and upper stone trim."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/2013/06/07/new-kid-on-the-block-manuelracim/",
+     "use": "Tribeca Citizen 2013, historical storefront address between Thomas and Duane."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394226–394228 columns 308720–308722. Narrow roof south of triangular corner site, darker front, light rear surface, central light rectangular curb with dark inset interpreted as skylight and scattered plant. Tank farther east excluded. Visual only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/44-hudson-street/model.py",
+   "recipeSha256": "ea4650bfb2eef3ffd9042301de7c65c0543e722eaf4b4f16e1363c3e4e2d5c52",
+   "files": {
+    "landmarks/44-hudson-street.bkm": "e27af1d385c42194c7264367a971dd5bfe890be8f5946818ce535b23c1b50624",
+    "landmarks/44-hudson-street-small.bkm": "3413245cc2ca39394fe535de8ba2085028048acf03a02854fe4580d55df93c35"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -66277,6 +67558,196 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/451-washington-street",
+   "audited": "2027-01-01",
+   "name": "Fleming Smith Warehouse",
+   "description": "Fleming Smith Warehouse, 451–453 Washington / 135–141 Watts. NYC records give 1892, six floors, 50 ft frontage and 82.23 ft (25.06 m) roof. The photogrammetric perimeter supplies the outline. PLUTO lists a nominal 94 ft building depth. Projected six corners in city metres, omitting collinear points, about 30.49 by 15.19 m with a 3.19 by 3.10 m SE bite, Watts axis -7.71 degrees. Tile 3/-3_-4 command 110 anchor within 4 cm of origin, isolated 2 m replacement square. Commands 108 south and 111 east meet at the survey edges within tile rounding (about 3 cm), 107 and 109 clear the notch. No CityGML correction, cuts, pending lots or adjacent custom surfaces. Kept common walls plain. Main roof at surveyed height. Estimated 5.55 m base, floor divisions, projecting trim, patina, balconies, skylights, stacks, rear service box and stepped gables to 29.93 m including cap. Each 4.66 m Watts balcony keeps five estimated 8 cm posts from deck to rail in overview and 21 fine uprights up close. Stylized ironwork, no inscriptions. Photos used by eye only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002921, DOITT 38809, BBL 1002240024",
+     "use": "Survey position, perimeter including southeast recess, roof height, construction year and replacement anchor check against tile 3/-3_-4 command 110.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002240024, BIN 1002921, DOITT 38809",
+     "use": "Lot 24 block 224, address, age, residential class, six floors and frontage check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2013/cityrecord-02-13-13.pdf",
+     "use": "NYC City Record 2013, case 13-8990. Landmark address ranges and identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.tribecatrib.com/content/neighbors-say-private-club-destroys-north-tribecas-unique-atmosphere",
+     "use": "Tribeca Trib 2025. 135 Watts alias and residential conversion above club."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.tribecatrib.com/sites/default/files/imagecache/standaloneslideshow/club-combo-2.jpg",
+     "use": "Carl Glassman, Tribeca Trib published 2025, left photo. Dark Washington canopy, reddish base over gray plinth and contrast with adjoining masonry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_145.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Watts elevation with three gables and central stack of iron balconies."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_154.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Paired round heads, stepped rakes, small oculus and copper hood."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_162.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Central Watts door under projecting ironwork, additional east doors and rustication."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_169.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Shallow arch over triplets, blind arcade spandrel and iron ties."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_173.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Washington attic fanlight between two pointed dormers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_176.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Washington storefront and recessed 451 doorway under suspended canopy."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_Aug_2025_178.jpg",
+     "use": "Epicgenius, Wikimedia Commons, August 2025. Washington south end meets taller plain lot wall and canopy has slim stays."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 rows 394200–394202 columns 308717–308719. Dark flat roof at southeast corner of intersection, pale longitudinal line, rectangular lights and eastern equipment by notch. South neighbor has separate roof, east roof is lighter."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.maxwellsocial.com/tribeca/rooms/building",
+     "use": "Maxwell Social, undated venue page. Current occupancy and warehouse identity at Washington and Watts."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/451-washington-street/model.py",
+   "recipeSha256": "5b7e50bdcd16ab4428914b0810412f88199cac67563b3e67b2d739099f7ac93e",
+   "files": {
+    "landmarks/451-washington-street.bkm": "6fbf7b5069099f72513aff62e009437fd6d81c33725e774f1a962569fb724acf",
+    "landmarks/451-washington-street-small.bkm": "7c30fc950b1675b392dc58c22bfbd59f9ce342ba64c797f8dcbf29f0c80ff912"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/454-greenwich-street",
+   "audited": "2027-01-01",
+   "name": "Fouquet’s New York",
+   "description": "Fouquet’s New York (Hôtel Barrière), 456 Greenwich, with Brasserie Fouquet’s at 28 Desbrosses. PLUTO labels the one hotel 454 Greenwich, built 2021, footprint constructed 2022. Six projected vertices give about 1079 m² with 48.11 m on Desbrosses, 14.92 on Greenwich and 29.33 on Washington. Used polygon over inconsistent shape_area and lot dimensions. The 109 ft roof datum sets a 33.22 m maximum including estimated plant. Six brick floors to 24.2 m, recessed seventh to 28.24 and partial eighth to 31.78, east terrace, southwest fan banks and western service spine. Setback depths, light court above base, floor divisions, window depths, fixtures and planting estimated. Washington openings inferred from other elevations. No CityGML for target. Small replacement around tile 3/-3/-4 command 103 anchor (0.016,-0.006), also covers lower resolution anchors. 104 intrudes about 1.15 m² along Greenwich return, clipped only within our footprint. 108 meets Washington return within tile rounding, 105 and 107 stand clear across inner gap. No adjoining custom or pending walls. No street lines shifted.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1002927, DOITT 1296736, BBL 1002240032",
+     "use": "Six surveyed vertices, placement, replacement and 109 ft height. Compared adjoining generated outlines in tile -3/-4.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1002240032, BIN 1002927, DOITT 1296736",
+     "use": "One H1 hotel, 454 Greenwich Street lot label, age and eight floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://a.storyblok.com/f/287000/2000x1333/9271a60b69/new-york-fouquet-s-facade-galerie.jpg",
+     "use": "Barrière Hotels, undated street photograph. Greenwich canopy trusses and steps, two stacked double-height window registers, narrow paired attic openings, brick reveals."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/6010cf95c9ad3b7623288aa9/871afa66-5565-436b-a1ff-010f767daad9/Le-Fouquets-5.jpg",
+     "use": "National Travel, undated street photo. Desbrosses awnings split by a projecting entrance canopy, six groups of paired large bays and dark setback above west end."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394200–394204 columns 308716–308719. L-shaped setback, fan arrays at southwest bend, long equipment run to north, lighter furnished eastern deck, inset court and distinct neighboring roofs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.hotelsbarriere.com/en/collection-fouquet-s/new-york/restaurants-et-bars/le-vaux-rooftop",
+     "use": "Barrière confirms current hotel identity, 456 Greenwich and eighth floor rooftop venue."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.hotelsbarriere.com/en/collection-fouquet-s/new-york/restaurants-et-bars/brasserie-fouquet-s-new-york",
+     "use": "Operator confirms restaurant address on 28 Desbrosses."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://newyorkyimby.com/2022/07/456-greenwich-street-completes-construction-in-tribeca-manhattan.html",
+     "use": "Michael Young, 2022. Completion, three street frontages, courtyard and metal upper volumes."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=123",
+     "use": "LPC historic district report cross-references 22½ Desbrosses and 454–456 Greenwich on block 224 lot 32."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/454-greenwich-street/model.py",
+   "recipeSha256": "c8914d3dc52b50c81e38a9ee7e474778a20c8d917987bf546a0cd7359109841a",
+   "files": {
+    "landmarks/454-greenwich-street.bkm": "b2854cf815a62ad15f02c1f4f1ca7666f285a3a839695eacc36e940517f51d4d",
+    "landmarks/454-greenwich-street-small.bkm": "7264457d6e317fdb83ef8f77c8aba8edff4e1aa050b2e1bb87bf4a31c82986dc"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/459-lexington-avenue",
    "name": "459 Lexington Avenue",
@@ -66362,6 +67833,107 @@
    "files": {
     "landmarks/459-lexington-avenue.bkm": "3610bfabdbd2dff9fba7268bec1b57369c01e528f4a0304fe1c76e65911ba4f0",
     "landmarks/459-lexington-avenue-small.bkm": "ba04a7904e070786f962f8c7223a18fb5b0f1ee1930444e7602d3ff2a431b363"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/46-hudson-street",
+   "audited": "2027-01-01",
+   "name": "50 Hudson Street",
+   "description": "50 Hudson Street (One Duane Park), formerly the John F. Sarle Co. factory at 46–50 Hudson / 88–96 Thomas. The NYC polygon in pack metres gives 376.74 m², 18.53 m along Hudson and 35.09 m along Thomas, including the small rear jog. Collinear points consolidated. CityGML street roof 11.7 m retained. Its former 14.2/16.2 m additions and the footprint record’s 50.43 ft (15.37 m) roof predate the completed work. Three historic floors plus two glass-brick floors and a recessed penthouse reconcile the five-story street appearance with PLUTO’s six. Estimated from the surveyed base scale: 0.48 m upper street setbacks, 20.18 m terrace, 21.21 m parapet, 23.62 m penthouse and 25.71 m maximum including services at both levels. Roof equipment, terrace outlines, sash spacing, Thomas garage and bay grouping, coping, colors and room lights are interpretations. The 2024 aerial shows construction. Glazed brick simplified to cool masonry and reflective trim. Replacement 2 m square contains only command 84 at (+0.02,0). Re-registered from the old survey NW corner (-10.98,12.81) to (-11.10,13.70). Shared wall with planned 44 Hudson runs (-13.687,-4.650) to (10.988,-8.129), with the upper street setback on the same line. Existing generated 44 stops about 0.89 m short and 86 Thomas about 0.60 m short normal to its wall. Leave temporary gaps outside this parcel, no cuts or neighbor masks.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001565, DOITT 296342, BBL 1001447504 (base BBL 1001440022), object 1079862. Adjoining BIN 1001564 DOITT 776069 BBL 1001440020.",
+     "use": "Photogrammetric footprint, centroid, party line with 44 Hudson and historical roof check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001447504, BIN 1001565, DOITT 296342",
+     "use": "46 Hudson lot label, 1925 date, single building, six levels including penthouse.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 296342 BIN 1001565 BBL 1001447504, tile 3/-3_-5/84. Neighbors 82 DOITT 776069 BIN 1001564 BBL 1001440020 and 79 DOITT 458198 BIN 1077432 BBL 1001440023.",
+     "use": "Old roof planes, base height, registration and anchor clearance at 44 Hudson and 86 Thomas.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://manhattancondo.com/manhattan/tribeca/one-duane-park",
+     "use": "Manhattan Condo, 2026. Billing lot links One Duane Park, 46 and 50 Hudson."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=92",
+     "use": "NYC LPC, Tribeca West designation report (1991), entry for 46–50 Hudson. Thomas aliases, factory identity, twelve Thomas openings, bronze doors and stepped terra cotta trim."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/Permits/PermitFiles/COFA-19-24537.pdf",
+     "use": "NYC LPC 2018 approval text. Glass brick, punched single panes, sloped penthouse, screened mechanicals and Thomas garage proposal."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://newyorkyimby.com/2026/10/50-hudson-street-completes-vertical-expansion-in-tribeca-manhattan.html",
+     "use": "New York YIMBY, October 2026. Completed two-floor glass brick addition above three original stories at Hudson and Thomas."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2026/05/50-Hudson-2026-4-768x911.jpg",
+     "use": "Tribeca Citizen, May 2026. Street view facing Hudson. Triplet-single-triplet sash, paired gold doors and separate white right door, white steps on brown parapet."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2026/05/50-Hudson-2026-768x620.jpg",
+     "use": "Tribeca Citizen, May 2026. Oblique corner view. Tall single panes down Thomas, penthouse with copper-colored roof edge behind terrace."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2026/05/50-Hudson-2026-2-768x596.jpg",
+     "use": "Tribeca Citizen, May 2026. Close view. Reflective brick piers with bright vertical accents, slim metal surrounds and undivided glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2021/10/50-Hudson-4-420x560.jpg",
+     "use": "Tribeca Citizen, October 2021. Hudson street photo before crown. Raised brick surrounds, pale string courses, stepped parapet and abutting pale loft at right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394225–394228 columns 308720–308723. Wedge southeast of intersection, light terrace on Hudson, dark inset roof tapering toward Thomas lofts, central and rear rooftop structures and straight join at 44. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/46-hudson-street/model.py",
+   "recipeSha256": "fe4e9d9af4afab70057b2d9178b9fe84ff0f61496b6762a275043a6eff07a57a",
+   "files": {
+    "landmarks/46-hudson-street.bkm": "fac49fdd2b5de045b222ae2fda39bf91e5f6b5543d7efa122749334da39573de",
+    "landmarks/46-hudson-street-small.bkm": "3682afd9e3e5f839ae3389d3f673728b7ae9518b1ce19141744e5f4362c62540"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -66492,6 +68064,83 @@
    "files": {
     "landmarks/461-fulton.bkm": "0509b9fa64ace05f09eeb0e29c50423dcf12b3d759de679b7ed8f0044b5ca212",
     "landmarks/461-fulton-small.bkm": "01fc272ed8b5c3b3d0a5390236f37b464ed923d72e536b92466a77d7fc9e8656"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/47-hudson-street",
+   "audited": "2027-01-01",
+   "name": "Schepp Building",
+   "description": "Schepp Building, 47–53 Hudson / 165–169 Duane with Staple return. NYC projected polygon 716.66 m² rotated -8.961894 degrees, collinear points merged and walls squared within 3 mm. Main rectangle 30.18 by 23.44 m with 6.215 by 6.193 m southeast tower projecting 0.72 east and 0.88 south. Footprint roof 137.715 ft (41.98 m). Tile roof faces give 38.8 m deck, 42 m tower and 42.5 m irregular service roof, simplified and shifted about 0.29 west and 0.88 north in building axes to register with footprints. Small central mask selects only 98 (local 0.03,0.02), not 102 (-0.22,27.63). Both levels meet batch neighbor 55 Hudson at the footprint line y=11.861. Rounded adjacent silhouette runs at y=11.853–11.855, within 1 cm of that line. Its current generated south face reaches y=10.955–11.003 at detail. Clip inside our north boundary only, allowing for tile rounding. Ten stories per PLUTO and LPC with extra tower tier. Estimated story spacing, trim, blind bays, Duane canopy position, dormers, escape, simplified painted Staple windows, tank and ancillary roof fittings. Tank peak estimated 46.17 m. Overview retains seven wall-connected 4.62 m wide landings projecting 1.28 m, sparse posts, top rails, paired stringers and a small cornice landing, all estimated. No photo measurements or copied imagery.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001543, DOITT 770869, BBL 1001430001; adjoining BIN 1001544, DOITT 639668, BBL 1001430004",
+     "use": "NYC OTI photogrammetric outline, location, roof height, projection at southeast and common north wall.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001430001, BIN 1001543, DOITT 770869",
+     "use": "NYC DCP lot address, D4 class, 1881 date, ten floors and frontage check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 770869, BIN 1001543, BBL 1001430001; adjoining DOITT 639668, BIN 1001544, BBL 1001430004",
+     "use": "NYC OTI CityGML roof divisions and elevations, tile 3/-3_-5 commands 98 and 102 for registration, anchor and intrusion check.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=93",
+     "use": "NYC LPC Tribeca West designation report (1991), pp. 86–87. Block and lot, aliases, six Duane and five Hudson bays, granite, window changes by floor, two-bay Staple mansard return and identity of northern neighbor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/the-schepp-building-165-duane-street/625",
+     "use": "CityRealty current cooperative and address cross-check in December 2026 for 165 Duane and 53 Hudson. Eleven-story listing interpreted as including tower tier."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/e/ef/ef256877ce1603ba5650edf3b2561a5608e4a854/the-schepp-building-165-duane-street-00.jpg",
+     "use": "CityRealty exterior 00, capture year unknown, viewed 2026. Upward street view shows projecting tower with broad top arch, dark stacked escape on Hudson and dormers behind the cornice."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2018/05/165-Duane-by-Daytonian-in-Manhattan.jpg",
+     "use": "Daytonian in Manhattan via Tribeca Citizen, published 2018, capture year unknown. Duane view shows pale segmental base, dark canopy, red brick triplets with blind centers at corner, paired dormers with green caps and western water tank."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308718–308721 rows 394225–394227. Dark roof directly south of pale adjoining roof between narrow Staple and wide Hudson. Round western tank, long dark central core, equipment either side, green edges and square southeast crown."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/47-hudson-street/model.py",
+   "recipeSha256": "4c36780f1140ad3b941f62542340999e643b0f914d5a1452157be7bdba1d9e96",
+   "files": {
+    "landmarks/47-hudson-street.bkm": "4f1aad87fa9ea2cf138235af20b95fc8cfb73d9a7d45371f6f5b2f74021f2c56",
+    "landmarks/47-hudson-street-small.bkm": "55921d0779a8d3562cc809e8157f07629906e84fb95196e0a41d68838145ee41"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -69072,6 +70721,83 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/55-hudson-street",
+   "audited": "2027-01-01",
+   "name": "55 Hudson Street",
+   "description": "1891 American Express warehouse converted in 1983. PLUTO and street views support ten floors. Footprint vertices in the city plane simplify to 30.18 m across Jay by 31.50 m along Hudson, rotated -8.97 degrees. Used the polygon over inconsistent shape_area metadata and approximate PLUTO 102 by 100 ft building dimensions. Footprint height 135.26 ft (41.23 m) agrees with elevated structures. Registered tile shows 37.3 m field and 39.9, 40.5, 41.4 and 41.5 m houses. Shifted survey planes about 0.27 m west and 0.89 m north in street axes and squared centimeter noise to footprint, both levels. South edge joins planned 47 Hudson from (-17.36,-13.20) to (12.45,-17.91) east/north. Current 38.8 m adjoining roof ends 0.86–0.90 m short, with no custom neighbor or intrusion. No cut or extension. Center mask selects only command 102 near (-0.03,0.03), excluding 98 at (0.22,-27.59). Estimated bay and floor spacing, opening divisions and doors, simplified trim, Staple opening count, roof decks, planting, mechanical details and east tank rising to 44.93 m in both versions. Photographs used qualitatively only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001544, DOITT 639668, BBL 1001430004 (object 1026239). Shared edge with BIN 1001543, DOITT 770869, BBL 1001430001",
+     "use": "Center, orientation, four wall lines, constructed status and height cross-check. Common boundary from the prepared adjoining footprint.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001430004, BIN 1001544, DOITT 639668",
+     "use": "Lot identity, frontage and depth cross-check, one building, floors, class, construction and alteration years.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 639668, BIN 1001544, BBL 1001430004 and adjoining DOITT 770869, BIN 1001543, BBL 1001430001",
+     "use": "Registered roof surfaces and heights via NYC tile 3/-3_-5 commands 102 and 98. Checked anchors and south wall separation.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/55-hudson-street/196",
+     "use": "CityRealty, checked 2026. Current co-op at 55 Hudson with 57, 59 and 61 Hudson and 2, 4 and 6 Jay aliases."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cityrealty.com/nyc/tribeca/55-hudson-street/review/196",
+     "use": "Carter Horsley, CityRealty, undated. Former American Express warehouse, corner, brick parapet and segmental Staple openings with iron lintels. Used visible arch levels from photos."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/9c/9cedffb071f773b49cbc5787c9cda44018e5b06b/55-hudson-street.jpg",
+     "use": "CityRealty street photograph, year unknown, viewed 2026. Four deep round arches between outer square bays on each main elevation, paired narrower upper openings, light projecting cornice, tall red rooftop wall on Hudson."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/a7a4e6c174f4cbbfbd2e157862a0e7af-se_large_800_400.webp",
+     "use": "StreetEasy via Zillow, street photograph, year unknown, viewed 2026. Dark plinth, horizontally jointed two-story base with radiating lintels, recessed Hudson entry group toward south and separate Jay doorway."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394224–394226 columns 308719–308721. Pale roof directly north of darker contiguous roof. SW elbow, west boxes, east round tank, scattered glazing and garden clusters. Visual check only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/55-hudson-street/model.py",
+   "recipeSha256": "4fba1cad55fbb58e3cd76ac00a7991785d791cbe964c2007aed01b879b2ebb9a",
+   "files": {
+    "landmarks/55-hudson-street.bkm": "868988f9d43c05c520472ac2a4109bb88bbeb0944c4b529a1a203707d1d440c3",
+    "landmarks/55-hudson-street-small.bkm": "55c99fcd8d7f14480253434f91b954ebbae5ce599310dafc23dbae3212385b9a"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/55-leonard",
    "name": "55 Leonard Street",
@@ -69563,6 +71289,107 @@
    "files": {
     "landmarks/555ten.bkm": "975741320afc827eab3d6590f5891c39b0f0a08eedcb8a87ce7cf095e7019ce9",
     "landmarks/555ten-small.bkm": "8fe6753949833ae9af00e853665ffcc9bd19ed8670b00680e097e17c5c897928"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/56-hudson-street",
+   "audited": "2027-01-01",
+   "name": "Western Union Building (60 Hudson Street)",
+   "description": "Western Union Building at 60 Hudson, PLUTO 56 Hudson. One freestanding block with no adjoining meshes or planned shared walls. NYC BUILDING outline reduced to significant corners to centimetre precision at -30.9 degrees, about 4610 m², 90.28 m long by 54.87 m across at maximum, with three staggered western faces. Used the polygon rather than inconsistent tabulated area and lot depth. Tile anchor within 0.04 m of origin, isolated by a 4 m square. Registered CityGML to the footprint by subtracting 0.58 local x and adding 0.72 local y from matching east and long edges. Consolidated shallow roof variations around 55.6, 65.2, 83.8, 97.4 and 113.7 m, retained west 99.2 m shoulder and 118.3 m roof house maximum versus BUILDING 117.8 m. Both levels interpret 24 stories including mezzanine and double-height crown per LPC and owner despite PLUTO 23. Estimated bays, stepped entrance screen fitted to surveyed returns, bronze divisions, brick grading, coping, pier folds, dormers, equipment and lattice. The west terrace survey patch at 66.2 m is simplified into the 65.2 m shoulder. All four 2.4 m condenser housings sit directly on that modeled deck in close detail and are omitted at distance. No lettering. Photos consulted visually only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+     "use": "Photogrammetric block outline, orientation, position and roof height check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+     "use": "Lot label, 1930 age, office class and floor-count cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1001572, DOITT 659412, BBL 1001440040",
+     "use": "CityGML roof elevations and setbacks, registration and replacement anchor via tile 3/-3_-5 command 83.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://60hudsonnyc.com/",
+     "use": "60 Hudson, current building site checked 2026. Former Western Union headquarters in active use, 24 stories and entrances on Hudson and West Broadway."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://dorisarchive.blob.core.windows.net/finding-aids/FindingAidsPDFs/DOB_Drawings_REC0074_FA-MASTER.pdf#page=25",
+     "use": "NYC Municipal Archives DOB finding aid, block 144. 56–70 Hudson, 150–166 West Broadway and 2–24 Worth aliases. Follow LPC for Thomas Street instead of the inconsistent Thompson label."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://60hudsonnyc.com/wp-content/uploads/2026/07/overview-building-810x1024.jpg",
+     "use": "60 Hudson, July 2026 upload, capture unknown. Warm red graded brick, tall paired punched openings and broad blind strips, stepped low street screen and dark storefronts."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=19",
+     "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Hudson and Worth street view. Strong recessed vertical strips, stepped piers above the low screen. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=20",
+     "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. West Broadway street view. Closely spaced rectangular steel sash, paired storefront arches below louvers. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=22",
+     "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Hudson entrance close view. Fluted stepped brick head over tall bronze glazing and grouped doors. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=18",
+     "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Distant Thomas view, blind stair strip, successive ledges and shorter top tower. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1749.pdf#page=21",
+     "use": "NYC LPC LP-1749, Carl Forster, published 1991, photo year unspecified. Faceted Hudson parapet piers separating window pairs. Report confirms block 144 lot 40, address, floor grouping, brick and bronze."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto level 20 columns 308720–308725 rows 394223–394228. Full block surrounded by streets, chamfered central roof, west cooling bank, north lattice, pale east enclosure and fans on long terraces."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/56-hudson-street/model.py",
+   "recipeSha256": "574a8f5093cdb0eb721f906e169fcf455aae2530d46832419563342592438ec3",
+   "files": {
+    "landmarks/56-hudson-street.bkm": "cbc89f29e73b4211874f62de1ab06b14cd658fdd3ddb6e3d9a66e395e7e1b1ae",
+    "landmarks/56-hudson-street-small.bkm": "8d4a31cc6528fe92038293129e04fd7fe7d582893da9611e42f1b5fb8e863f7d"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -71641,6 +73468,107 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/67-franklin-street",
+   "audited": "2027-01-01",
+   "name": "Cast Iron House",
+   "description": "Cast Iron House, 67 Franklin Street (residential lobby), 361 Broadway (James White Building). NYC ring in city metres rotated -30.871459 degrees, omitting two collinear points. Franklin 50.29 m, Broadway 15.90 m, southwest recess 11.77 by 3.60 m, polygon about 742 square metres. 97.4 ft (29.69 m) roof, CityGML 30.1 and 33.3 m planes. Use 30.1 for the glazed roof and 33.3 for the south service core at both levels. Estimate historic cornice at 23.68, terrace, upper setbacks, penthouse framing, roof grilles, vents and light court windows. PLUTO RM, one building, nine levels including internal divisions. Model six exterior storeys plus the two penthouse levels. City records give 1915 but historic sources date the original to 1881-82. No lettering or surface imagery. In axes along the southern boundary, CityGML is displaced about +0.58 m along and -0.72 m across. Use current footprint throughout. Command 1 anchor within 0.03 m of centre, small replacement excludes commands 39 and 0 at about 34 and 12.45 m. Match planned 71 Franklin along C-D, trimming only its generated intrusion with an inboard strip (about 6.47 square metres overlap in full detail). The south survey wall recedes about 0.7 m at full detail and meets the line at level 2. No extension across that seam. Keep west notch open.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001905, DOITT 78020, BBL 1001747505, object 1038667. Shared west line with BIN 1001904, DOITT 582465, BBL 1001740028",
+     "use": "Photogrammetric ring, placement and roof height. Checked construction year and shared boundary.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001747505, BIN 1001905, DOITT 78020",
+     "use": "Lot address, class, floor and building counts and recorded age.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 78020, BIN 1001905, BBL 1001747505. Adjacent DOITT 582465 BIN 1001904 BBL 1001740028 and DOITT 840549 BIN 1001906 BBL 1001740033",
+     "use": "Matched CityGML roof elevations and shoulder, survey anchor and boundary checks in 3/-2_-5 commands 1, 39 and 0.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s-media.nyc.gov/agencies/lpc/lp/1225.pdf",
+     "use": "NYC LPC designation. James White Building, six bays on Broadway, eighteen on Franklin, stepped entablatures and pediment."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://6tocelebrate.org/neighborhoods/tribeca/",
+     "use": "Historic Districts Council distinguishes 359 Broadway from the corner landmark at 361."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/cast-iron-house",
+     "use": "Current condominium name, 67 Franklin and active listings. Disregarded conflicting 359 Broadway alias."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.dma-ny.com/projects/cast-iron-house",
+     "use": "Dean Maltz Architect. 1882 completion, internal duplexes, cantilevered ninth floor above terrace."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.architecturalrecord.com/articles/15273-cast-iron-house-by-shigeru-ban-architects",
+     "use": "Architectural Record 2021. Broadway retail, residential lobby moved to Franklin loading dock with glass and steel canopy."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.architecturalrecord.com/ext/resources/Issues/2021/09-September/Cast-Iron-House-01-B.jpg",
+     "use": "Architectural Record, Michael Moran, published 2021, capture year unconfirmed. street corner at dusk, dark sash, tall display glazing, high Franklin plinth and end lobby"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.architecturalrecord.com/ext/resources/Issues/2021/09-September/Cast-Iron-House-03.jpg",
+     "use": "Architectural Record, Michael Moran, published 2021, capture year unconfirmed. upper oblique, white floating frame, recessed lower glass, terrace and rooftop screen"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://daytoninmanhattan.blogspot.com/2014/05/w-wheeler-smiths-1882-no-361-broadway.html",
+     "use": "Daytonian in Manhattan, Nicolas Lemery Nantel, first photograph (361 Broadway-4.jpg), 2014. Street view during works, paired heavy dentil courses, square end piers and varied column bases. Scaffolding excluded."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto, level 20 rows 394224-394227 columns 308734-308737. North up, southwest corner of intersection, long white rim, inset roof, paired dark gridded fields, south equipment, exposed Broadway terrace and lower western neighbor."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/67-franklin-street/model.py",
+   "recipeSha256": "338b1a07d1c4d9faa396f07537c0677a6e07d54d4879de61e081d1037b57a365",
+   "files": {
+    "landmarks/67-franklin-street.bkm": "22a49d07290fbea0a2237a879f709957c103b004a14ba131afa8648631fb5e2a",
+    "landmarks/67-franklin-street-small.bkm": "5691f948cc33c34056ddf80630d41d74ada6cfd1ed10da6192cafe1766f1d169"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2027-01-01",
    "id": "new-york/67-gansevoort-street",
    "name": "Maison du KREWE – 67 Gansevoort Street",
@@ -72674,6 +74602,83 @@
    "files": {
     "landmarks/70-thomas-street.bkm": "9ec6e27f177803b01ac678f246a715212c51febc21823d63b0e11af9a875e340",
     "landmarks/70-thomas-street-small.bkm": "b6f023773838d11fb01c53e9d553d9f72a1c1b045d4c5b167caf87ecc93318b3"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/71-franklin-street",
+   "audited": "2027-01-01",
+   "name": "71–73 Franklin Street",
+   "description": "71–73 Franklin Street, south side of Franklin, one five-storey Tribeca East loft (1861 in both city datasets). The 71 lot label and shed number agree with the listing and the leasing banner gives both addresses. Existing shell only, omitting temporary scaffolding and proposed conversion. Local projection of the photogrammetric vertices gives 337.7 m², 15.55 m frontage at 149.129° CCW, 23.50 m east wall and 21.11 m west run before the rear jog. Used projected ring instead of inconsistent shape_area or nominal lot dimensions. Main deck 23.68 m just under BUILDING 77.89 ft (23.74 m), coping 24.2 m and lower return 6.3 m per tile 3/-2_-5 #39. Its east front corner is about 0.57 m eastward along the facade and 0.73 m rearward in local axes from BUILDING. Registered the two planes to the footprint, fitting the interior step approximately. East meets planned 67 Franklin from A to local (-7.238,0.500), west meets #38 (12.7 m high) to C. Generated #1 falls short on east, #38 agrees within tile rounding. No clipping. The rear clears 91 Leonard. A 3 m square replaces only the central anchor. Estimated storey breaks, stone profiles, ironwork, door placement behind the shed, rear openings, colors, shallow roof slopes, skylights, vents and front stair housing (26.22 m estimated maximum both levels). Night occupancy illustrative.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001904, DOITT 582465, BBL 1001740028; shared edges with BIN 1001905 DOITT 78020 and BIN 1001903 DOITT 3986",
+     "use": "Photogrammetric outline, origin, angle, roof and party lines.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001740028, BIN 1001904, DOITT 582465",
+     "use": "Lot identity, five floors, one structure and 1861 date.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 582465, BIN 1001904, BBL 1001740028; adjoining DOITT 78020",
+     "use": "Roof heights and low rear return, relative alignment and check of east party wall.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/fd0808d0c9d5d66acd5b12a419255af3-full.webp",
+     "use": "Avison Young listing via StreetEasy, active into 2026, exposure date unknown. Straight-on photo shows 71–73 leasing banner, six axes with broader second and fifth openings, heavy keys at the round arches, segmental caps above, dark bracketed cornice and two landings linked by diagonal flights."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2023/03/71-Franklin.jpg",
+     "use": "Tribeca Citizen, 6 March 2023. Oblique street photograph shows 71 on the shed, warm light stone, rusticated second floor, slender light metal railings, deep hood projections and lower western neighbor. Storefront largely hidden."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/71-franklin-street-new_york/1",
+     "use": "Avison Young via StreetEasy, listing withdrawn May 2026. Links 71 to 71–73 on the south side between Broadway and Church, five existing floors and a prospective conversion."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20220125/71-Franklin-Street.pdf#page=2",
+     "use": "NYC LPC presentation, January 2022. Existing conditions notes distinguish stone, cast iron storefront, pitched roof, stair housing and skylights from proposed rooftop work. Text only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308733–308735 rows 394224–394226. North-up view: paired gray roof strips between narrow roofs west and large pale eastern neighbor, dark roof lights, raised group near Franklin, irregular rear in shadow. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/71-franklin-street/model.py",
+   "recipeSha256": "c407a8d733c5d0d0488930e6cf035d599414b967f2bd0d006c0ca987f45a25a7",
+   "files": {
+    "landmarks/71-franklin-street.bkm": "2ab76a379e127b62010200000920f0ec7cffd59b800ce74a2b5fa1840509c1af",
+    "landmarks/71-franklin-street-small.bkm": "cacdbff28766f16377dd2fce6e45f860eb4ae8a96c994b5871d668dd55e42cd6"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -73730,6 +75735,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/77-franklin-street",
+   "audited": "2027-01-01",
+   "name": "77 Franklin Street",
+   "description": "77 Franklin Street, a four-story 1865 loft in Tribeca East, with Hesse Flatow at street level. Projected NYC polygon centroid -74.00453258, 40.71771963, area 128.73 m². Straight runs consolidated at sub-millimetre precision. NE-facing frontage 5.699 m (PLUTO 19 ft nominal), west and east sides 21.816 and 21.551 m, rear 6.186 m. Roof 59.4 ft or 18.11 m. Both levels retain the footprint, roof and estimated 18.46 m cornice ends. Tile 3/-2_-5 command 36 anchor (+0.026,-0.006) alone replaced. No adjacent custom mesh. Pending 79 Franklin shares NW–SW, with command 35 anchor (-5.099,2.744) retained. Its generated front party corner is about 0.14 m east and 0.90 m south of NW, putting about 0.55 m across the line. Convex shell cut confined to 77 trims only generated intrusion, including centimetre rounding on east line shared with command 38 (5.401,-2.819). No street alignment shift. Original styling. Storey divisions, sandstone profiles, ironwork, rear sash layout and roof fittings are estimates. Dark central roof rectangle interpreted as low glazed hatch, small front roof marks as vents. Photos used qualitatively only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001902, DOITT 335442, BBL 1001740026. Shared boundaries checked against BIN 1001901 DOITT 329126 BBL 1001740025 and BIN 1001903 DOITT 3986 BBL 1001740027",
+     "use": "Centroid, perimeter, facade orientation, roof height, construction date and replacement.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001740026, BIN 1001902, DOITT 335442",
+     "use": "Address, four floors, 1865 date, class S3 and frontage comparison.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 329126, BIN 1001901, BBL 1001740025",
+     "use": "Check generated 79 Franklin roof intrusion for clipping within 77 only.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+     "use": "Lewis Architects via NYC LPC, December 2024 presentation, Existing Conditions, Looking South (top middle). Number 77 over gallery doors, three bays of warm stone, two round-headed tiers below flatter top surrounds, paired brackets, black projecting cornice and two parallel descending fire stair runs. Capture date unspecified."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+     "use": "Lewis Architects via NYC LPC, 2024 presentation, Looking East (top left). Dark articulated iron piers, raised center entrance, broad right display glazing, pale blade sign and projecting grating. Capture date unspecified."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+     "use": "Lewis Architects via NYC LPC, 2024 presentation, Looking West (top right). Separate opaque left door and stepped capitals below escape. Capture date unspecified."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308733–308735 rows 394224–394226. Narrow shaded gray roof beside brighter 79, small dark rectangular feature near middle and several short marks toward street, no large setback or tank."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.artrabbit.com/events/sonia-louise-davis-a-promise-a-portal-possibility?__cc=1",
+     "use": "ArtRabbit 2026 exhibition listing confirms Hesse Flatow Tribeca still using ground floor at 77 Franklin."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=144",
+     "use": "NYC LPC Tribeca East designation report, 77 Franklin entry. Sandstone and cast iron, arched openings, four stories and historic store and loft use."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/77-franklin-street/model.py",
+   "recipeSha256": "12181e9748cf5ef756ce0536ef99a9d27becda0170182a9c6f74594fc58e55c7",
+   "files": {
+    "landmarks/77-franklin-street.bkm": "0218074b6cb220c269803723b4769ac52a5baf9c604914e9cf1c7fb7022ffc43",
+    "landmarks/77-franklin-street-small.bkm": "4c0b7762e5d416d1ca315cee4fef542c49c42fa709d44886f60f126d8eae495f"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-27",
    "id": "new-york/77-fulton-street",
    "name": "77 Fulton Street",
@@ -74303,6 +76391,89 @@
    "files": {
     "landmarks/787-seventh.bkm": "b981297390b6e5af8785f0fe4117e377ad813015e420201fe4c0ec747e5632c2",
     "landmarks/787-seventh-small.bkm": "4f4a890a2272fbea52daa4ea23c3bdca4f3a6c79aecec7d290a5f1b330efe525"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/79-franklin-street",
+   "audited": "2027-01-01",
+   "name": "79 Franklin Street",
+   "description": "79 Franklin Street, south side between 77 and 81. NYC footprint in city metres at the vertex mean gives 5.12 m frontage widening to 6.16 m behind, about 21.8 m deep, front normal 31 degrees east of north. PLUTO lists three floors and 71 ft building depth. Footprint roof field 48.35 ft (14.74 m) is a general check. Command 35 provides more specific 13.1 m front, 15.6 m stepped upper volume starting 6.16 and 7.38 m back, and 5.8 m rear deck from 13.39 m. Both levels follow those breaks and peak. Generated corners shifted about 0.12 m east and 0.91 m south relative to NYC, so register from front and interpolate to footprint party lines at both levels. Pending 77 (36) meets east side within grid rounding. Pending 81 (32) has generated west-side intrusion roughly 0.4 m across, clipped with an interior 0.56–0.59 m edge strip. No custom neighbors. Only command 35 has anchor within central metre. Stucco, reveals, shop proportions, sash and trim estimated visually. Shadow obscures roof detail. Rear windows, deck finish, low vent and skylight are interpretations. No tenant marks. Construction date not relied on.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+     "use": "Photogrammetric corners, shared lines with 77 and 81 Franklin and roof height check",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+     "use": "Tile 3/-2_-5 command 35 roof tiers and return, compared with 32 (DOITT 567276) for west intrusion",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1001901, DOITT 329126, BBL 1001740025",
+     "use": "Lot identity, three floors, single mixed-use building and nominal depth",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+     "terms": "reference-only",
+     "use": "Lewis Architects, NYC LPC 2024 presentation, page 2 View Looking South. Between the fire escape at 77 and tall stone loft, pale three-bay facade, slim roof rail, short top windows and blank shop fascia."
+    },
+    {
+     "kind": "reference",
+     "url": "https://cromwell-intl.com/travel/usa/new-york-w-s-burroughs/pictures/w-s-burroughs-77-franklin-0920_183515.jpg",
+     "terms": "reference-only",
+     "use": "Cromwell International, 2022 context, capture year uncertain. Oblique view beside 77 shows dark divided sash, pale capped pilasters, central glazed pair and separate right door under transoms."
+    },
+    {
+     "kind": "reference",
+     "url": "https://cromwell-intl.com/travel/usa/new-york-w-s-burroughs/",
+     "terms": "reference-only",
+     "use": "Cromwell International, 2022 context. Identifies Happy Science as a former storefront association at 79 next to 77."
+    },
+    {
+     "kind": "reference",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=145",
+     "terms": "reference-only",
+     "use": "NYC LPC Tribeca East district report, 79 Franklin entry. South side converted dwelling with three square-headed bays."
+    },
+    {
+     "kind": "reference",
+     "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1001740025&taxyr=2025",
+     "terms": "reference-only",
+     "use": "NYC Finance tentative 2026–27 roll retains one mixed-use building at 79 Franklin St."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308732–308735 rows 394224–394226. Narrow shadowed roof between broad light mechanical roof to west and white strip to east, brighter stepped section toward street, darker lower rear. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/79-franklin-street/model.py",
+   "recipeSha256": "800af191ba3749e42974d5c6ff97e4d173b5a25427394871c139e1304330ac5b",
+   "files": {
+    "landmarks/79-franklin-street.bkm": "7a0bb45749776114f3ef1b59c38574dca03072f9d646d0eb543f731cc4d9da3c",
+    "landmarks/79-franklin-street-small.bkm": "c09b105e1b2130dc27eaba611756044846a6ca3f5cc79de4df599501e8a09f05"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -75211,6 +77382,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/81-franklin-street",
+   "audited": "2027-01-01",
+   "name": "81–83 Franklin Street",
+   "description": "One 1862 D7 loft with stores, marketed as 83 Franklin. Six floors including the recessed addition. NYC photogrammetric corners give 15.21 by 28.73 m (437 m²), street edge at 149.13° CCW, preferred over nominal PLUTO 47 by 95 ft. Retained slight party-wall skew to millimetre rounding. Roof field 76.17 ft (23.22 m) near parapet. Tile 3/-2_-5 command 32 shows 23.6 m front strip, 26.6 m sixth floor inset 1.89 m, 28.9 m headhouse and 22.7 and 9.9 m rear steps. Recentered roof planes ~0.58 m toward 85 and ~0.72 m toward Franklin to recover footprint. Replacement centered on anchor within 3 cm of origin. Planned 85 and 79 Franklin meet west and east footprint lines respectively. Survey anchors 11.14 and 10.43 m off axis. Clip only inside west edge for generated 85 intrusion (~0.55 m), retain temporary gap to shifted 79 until replacement. Existing 83 Leonard projection clear. Facade heights, stone finish, sill ornaments, ironwork and glazing estimated. Side brick, rear openings, equipment count, secondary enclosure, roof finishes and skylight dimensions interpretive. Photos used by eye only.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001900, DOITT 567276, BBL 1001740023. Adjoining BIN 1001899 DOITT 112592 and BIN 1001901 DOITT 329126",
+     "use": "Photogrammetric outline, placement, height check and common walls",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001740023, BIN 1001900, DOITT 567276",
+     "use": "Address, class, six floors, age and nominal dimensions",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 567276, BIN 1001900, BBL 1001740023. Adjacent DOITT 112592 and 329126",
+     "use": "Survey roof planes, setback depths, neighbor intrusion and anchor review in tiles -2_-5 and -3_-5",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/uploads/2024/03/P1200710.jpg",
+     "use": "Forgotten New York, published 2024. Charcoal fluted frontage, fanlight at left, third-bay pediment and gridded displays."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/09/Martin-Nussbaum-Udi-Kore-81-Franklin-Street-credit-Propertyshark.jpg",
+     "use": "PropertyShark exterior in Commercial Observer, published 2025. End door against 85, pale balusters beneath sash and dark escape platforms."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/5c55d9a0e7af77da80ea8263e70f85fe-full.webp",
+     "use": "StreetEasy / Zillow, undated older view with pale storefront. Six rectangular bays across four upper rows, projecting hood mouldings, double central cornice brackets and four landings."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/83-franklin",
+     "use": "StreetEasy, reviewed 2026. 83 Franklin alias at 81 Franklin Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/2025/09/slate-avenue-realty-acquire-81-franklin-street-tribeca/",
+     "use": "Commercial Observer 2025 sale of existing six-story loft and retail building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://gothamdrywallinc.com/portfolio/81-franklin-street-tribeca/",
+     "use": "Gotham Drywall, undated project description confirms added sixth floor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394224–394226 columns 308732–308734. Broad tan roof between narrower lower buildings with front east skylight, paired service structures and condenser banks toward rear, pale rear terrace."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/81-franklin-street/model.py",
+   "recipeSha256": "8498dde48f2b16758e29273ca9b60059f81d15a80d3aa0aaad0c751df79d6732",
+   "files": {
+    "landmarks/81-franklin-street.bkm": "36bc533c75615d25153cf750c8419e6db0f63e06f517bb48f66d2a5d5b22f9ef",
+    "landmarks/81-franklin-street-small.bkm": "a242c2e093572e9c7b71ac0e2bec27ed1689c08e2e166fe676d5f7e4c8264972"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/81-willoughby-street",
    "audited": "2027-01-01",
    "name": "81 Willoughby Street",
@@ -76005,6 +78265,101 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/85-franklin-street",
+   "audited": "2027-01-01",
+   "name": "85 Franklin Street",
+   "description": "85 Franklin Street (85F, RBW showroom), single 1862 K4 building. Two above-grade levels plus basement, no proposed vertical extension. Photogrammetric plan about 7.12 by 28.73 m in map metres, street edge 30.88 degrees clockwise from east. Roof field 35.47 ft (10.81 m) used for crest. CityGML 10.5 m deck drops to 8.4 m for last 2.88 m. Registered back from tile offset of about +0.55 m along frontage and -0.72 m toward rear. Both levels meet planned 81 Franklin along east footprint line (generated 81 stops 0.54–0.60 m short, no intrusion or cut). West edge fitted 2–4 cm farther west to compiled 87 wall, another 5 cm at its low rear return below 4.1 m. Only anchor 125 at local (0.03,-0.01) replaced. Bay proportions, finishes, hardware, panel relief, rear fenestration, occupancy and low roof hatch, seams, vents and copings estimated. No photo-derived measurements.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001899, DOITT 112592, BBL 1001740022",
+     "use": "Photogrammetric plan, placement, shared boundary with BIN 1001900 and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BIN 1001899, DOITT 112592, BBL 1001740022",
+     "use": "Block 174 lot 22, address, two above-grade floors, commercial class and age.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "BIN 1001899, DOITT 112592, BBL 1001740022",
+     "use": "Roof levels and rear step from tile 3/-3_-5 command 125, compared with 3/-2_-5 command 32 (DOITT 567276) for wall registration.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecacitizen.com/wp-content/uploads/2018/11/85-Franklin.jpg",
+     "use": "Tribeca Citizen, 2018. Both piers numbered 85. Three tall tripartite upper steel windows, shallow scored crown, paired center doors with transom and flanking display glass."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecatrib.com/sites/default/files/images/85%20Franklin-R%20combo.jpg",
+     "use": "Tribeca Trib, 2018, left street photograph only. Low two-storey gap between taller lofts, projecting vertical silver ribs and dark sills. Right proposal excluded."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tribecatrib.com/sites/default/files/images/85%20Franklin-front%20combo.jpg",
+     "use": "Carl Glassman / Tribeca Trib, 2018, left photograph only. Ribbed central panel extends below the two side aprons, with two small grilles."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://rbw.com/85-franklin/",
+     "use": "RBW, 2026 review. Current showroom name 85F at 85 Franklin."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cdn.sanity.io/images/hmq9r66l/production/190500c32dfedbef9d2922757b35db0382a7aee9-6065x4043.jpg",
+     "use": "RBW, New Light opening photos, 2025. Interior looking out confirms retained divided upper glazing with dark metal transoms."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cdn.sanity.io/images/hmq9r66l/production/e13c19c2d370008e23624c3dc99a7a4f3dd3e0ea-4043x6065.jpg",
+     "use": "RBW, New Light opening photos, 2025. Pale metal framing at street level, tall shop glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.arkoslight.com/us-ca/journal/tm-light-designs-arkoslights-new-showroom-in-new-york/",
+     "use": "Arkoslight, 2026. Continued RBW showroom use and conversion of basement for lighting display."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI, 2024 north-up orthophoto, level 20 columns 308732–308734 rows 394224–394226. Narrow dark roof immediately west of broad tan roof with equipment and glazed opening, east of narrow pale roof. Lighter patch at back. Deep shade obscures equipment."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/85-franklin-street/model.py",
+   "recipeSha256": "4395ca981b34c597141ed29fe26e045626c4afcd7c000f6011e19b15d25c21cf",
+   "files": {
+    "landmarks/85-franklin-street.bkm": "8e0a970f8b1f6f6228877061aa82a47073aa8d2c0fca2ef4bc71b6428284f05c",
+    "landmarks/85-franklin-street-small.bkm": "f0ba4f55707d587c434d440adaab5d720988e00e28d26132f6404ef82b70f054"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/85-worth-street",
    "name": "85 Worth Street",
@@ -76436,6 +78791,95 @@
    "files": {
     "landmarks/888-seventh-avenue.bkm": "2b8cdcb0e9612ff8bd990e4739e65c2e8c993b320c007f37b9f86769fedeadf3",
     "landmarks/888-seventh-avenue-small.bkm": "26c9c90aba4c0e34d8060cd865a9831aa43660862a5f15ffe7cce95c396a3606"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/89-franklin-street",
+   "audited": "2027-01-01",
+   "name": "89 Franklin Street",
+   "description": "Five-story 1864–65 store and loft on the south side of Franklin between 87 and 91. Single address 89 Franklin Street, also a gallery venue. NYC footprint projected around its centroid measures 7.35 m across by 30.20 m at deepest, 213.82 square metres from vertices (disregard inconsistent shape_area). PLUTO 23.5 by 100 ft lot and nominal 24 by 95 ft building are checks only. Local rotation -30.8568 degrees. CityGML faces 21.6 and 9.5 m, translated about -0.56 across and +0.75 m toward street to register to footprint, putting rear step at y -9.94. Parapet uses footprint height 72.68 ft (22.15 m), estimated vent maximum 22.56 m at both scales. Both levels meet planned 91 Franklin at x -3.672. Clip only generated 137's intrusion inside west edge to x -3.08. East edge extended 0.034 m to x 3.713 to abut existing 87 Franklin west wall checked in both meshes, preserving y 14.565 frontage. No intersection with 73 Leonard. Anchor mask encloses 139 (-0.013,-0.030), excludes 137 (-7.185,-0.456) and 140 (7.299,0.771). Floor and bay proportions, frames, shading, pilaster and molding profiles, gallery and loft entrances, rear fenestration, occupancy, roof fittings and curb sizes estimated. No copied signage or imagery.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001897, DOITT 541780, BBL 1001740020 (objectid 1032165). Adjoining BIN 1001896, DOITT 694686, BBL 1001740019",
+     "use": "Position, stepped footprint, roof datum, date and common wall with planned 91 Franklin.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001740020, Manhattan block 174 lot 20 (BIN 1001897, DOITT 541780)",
+     "use": "Address, five floors, 1865 date, S5 class and frontage/depth cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 541780, BIN 1001897, BBL 1001740020. Adjacent DOITT 694686, BIN 1001896, BBL 1001740019",
+     "use": "Matched roof faces in New York tile 3/-3_-5 commands 139 and 137. Heights, rear step, registration and overlap check.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=148",
+     "use": "NYC LPC Tribeca East report, no. 89, block 174 lot 20, 1864–65. Marble upper front, diamond keystones and shared brick and limestone base treatment with separate nos. 87 and 91."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.savagewonder.org/recent-press/",
+     "use": "2026 gallery activity at 89 Franklin Street, M-ARCH Projects venue, confirms continued use."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.hionasgallery.com/about-1.html",
+     "use": "Hionas Gallery formerly at the same address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_January_2023_058.jpg",
+     "use": "Kidfly182, Wikimedia Commons, January 2023 street photo. Three round heads per floor between fire escape at 87 and flat openings at 91. Dark recessed surrounds, projecting horizontal bands and plain attic edge."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Tribeca_Manhattan_January_2023_059.jpg",
+     "use": "Kidfly182, Wikimedia Commons, January 2023 second street exposure. Pale divided lower sash, AC boxes at center of second and fifth and right of third floors, pilaster capitals, brown brick shop fascia."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://susanpenzner.com/wp-content/uploads/2018/10/89-Franklin-st-5.jpg",
+     "use": "Susan Penzner 2018 gallery interior looking out. Glazed paired entry with transom and separate display opening."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI, 2024 north-up orthophoto L20 columns 308731–308733 rows 394223–394226. Gray strip between bright white 91 and gray 87 with its tall front box. Pair of elongated lights near Franklin, small east-side fittings, pale seams and small central patch. Rear shadow obscures low wing details."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/89-franklin-street/model.py",
+   "recipeSha256": "44d70338d0f3de868a794324177fe362bfe73a23b6e6c1eb96330d6778c61fa4",
+   "files": {
+    "landmarks/89-franklin-street.bkm": "740b64143e5b4eabfe025532b6fa80edaa098bc780e7ad2316578c1e55b67883",
+    "landmarks/89-franklin-street-small.bkm": "55d6f0c0d299eb53ddfdfb9060e50b20c9bdecf92541e2b7d63bd71455e39f5e"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -76991,6 +79435,89 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/91-franklin-street",
+   "audited": "2027-01-01",
+   "name": "91 Franklin Street",
+   "description": "91 Franklin Street, Manhattan, the five-story Renwick & Sands store and loft built in 1865–66 for John Mack. Separate from the related fronts at 87 and 89 and the wider 93–95. NYC footprint projected in pack metres gives 7.022 by 30.08 m, local +Y toward Franklin, rotation -30.85452 degrees. Collinear side points simplified to millimetre precision. PLUTO front 23 ft agrees, use polygon over nominal 106 ft depth. Main deck 67.84 ft (20.68 m), consistent with tile roof 20.6 m. Survey roof edges at x about -2.95 and 4.06 and front y 14.32 show a roughly +0.56, -0.72 m displacement. Registered back to x ±3.511 and y 15.04, roof break y -10.20 becomes -9.48, keeping a 5.56 m return at 6.5 m. Both levels meet planned 95 and 89 along the city walls to y -13.30. Only the central survey anchor is replaced. Inside-edge shell cuts catch 95's eastward intrusion and minor coarse tile rounding at 89. The temporary full-detail gap to shifted generated 89 awaits that parcel's own model. No contact with custom 73 Leonard. Estimated storey spacing, recessed shop and secondary door proportions, sash divisions, stone tone, cornice projection, rear windows, roof curbs, lights and vent heights (maximum 21.33 m). Two of twelve loft windows per face lit at each detail. No signage graphics.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001896, DOITT 694686, BBL 1001740019, objectid 1051245",
+     "use": "Photogrammetric outline, position, Franklin frontage and shared walls, roof height and year.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001740019, BIN 1001896, DOITT 694686",
+     "use": "Block 174 lot 19, street address, five floors, age and frontage check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 694686, BIN 1001896, BBL 1001740019, tile 3/-3_-5/137. Adjoining DOITT 917558 (BIN 1001895, BBL 1001747502) and 541780 (BIN 1001897, BBL 1001740020)",
+     "use": "Roof step, low extension height, registration and generated party wall intrusion checks for commands 136 and 139.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=149",
+     "use": "NYC LPC Tribeca East designation report, 1992. Separate 91 address, architect, owner and period, later storefront veneer shared visually with 87 and 89."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5f/5fccd523e47dbd11dc77879cb246f384f9d7daa0/91-franklin-street.jpg",
+     "use": "CityRealty, 91 Franklin Street building photo, year unknown. Buff stone with three narrowing-height rows above tall second-floor openings, shallow segmental heads, bracketed metal cornice, red brick fascia and cream doors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Tribeca_Manhattan_January_2023_058.jpg",
+     "use": "Wikimedia Commons, January 2023, Tribeca Manhattan 058. At right beside the round arches of 89, dark divided sashes mixed with silver frames, low guards, slim projecting sills and plain stone piers. No front fire escape on 91."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.nestseekers.com/JUttLAdQ5SjChORJ.jpg",
+     "use": "Compass via Nest Seekers, 91 Franklin retail listing 2026, capture year unknown. Recessed pale glazed entry, blade sign perpendicular to the wall and a separate deep display reveal to its right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nestseekers.com/5531610/91-franklin-street-retail-new-york-ny-10013-usa-prime-tribeca",
+     "use": "Nest Seekers retail listing, 2026. Current Manhattan shop address and context for street photo."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308731–308733 rows 394223–394225. Narrow bright roof immediately east of wide dark terraced roof, west of two gray roofs. Short transverse rectangular features toward west front half and rear, small edge projections, shadowed low rear section. Rooflight and vent functions inferred."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/91-franklin-street/model.py",
+   "recipeSha256": "fbc02b1bc1b789597b4791b8b770b2d7d7464cee4cb485ae1fac61c1adc6d645",
+   "files": {
+    "landmarks/91-franklin-street.bkm": "58882c9907be807e43e43984a655f602d327181968fdb6731a41ae6cefe33619",
+    "landmarks/91-franklin-street-small.bkm": "0ade665d77fa22cfa9ce32747ab6f798430a19118468e4fccc7316034c6aa746"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/91-leonard",
    "name": "91 Leonard",
@@ -77292,6 +79819,95 @@
    "files": {
     "landmarks/924-broadway.bkm": "0eaae7b7b797de3f85bae29a39b0e04487a2848009954f34656d6b2146a70ca0",
     "landmarks/924-broadway-small.bkm": "4fc137f5f8dca55814ecb69e1a8113bd5ed716d525537c1351319045cc44a379"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/95-franklin-street",
+   "audited": "2027-01-01",
+   "name": "93–95 Franklin Street",
+   "description": "93–95 Franklin Street, one 1866 loft building with a rebuilt upper facade and setback addition (PLUTO alteration 2003, seven floors including the setback). NYC footprint projected about its centroid gives a 15.07 m front at -30.86 degrees, 19.53 m west depth and 28.34 m east depth with a 6.98 m rear leg. CityGML levels above ground are 15.1 m at the return, 27.5 at the cornice, 29.6 at the smaller front step, 30.6 over the setback and 34 at the eastern enclosure (footprint roof 111 ft or 33.83 m). Translated the roof layout locally -0.57 m across and +0.71 m forward from tile planes and snapped perimeter to surveyed walls. East edge x 6.84 meets planned 91 Franklin, whose generated wall temporarily sits about 0.57 m farther east. West neighbor command 135 meets within tile precision. At the back only, inset the return edge from -0.138 to +0.03 for the last 5.72 m to clear the existing 253 Church rear projections. A 2 m square selects only the command 136 anchor and its lower detail counterparts. No surface cuts. Estimated floor splits, stone relief, ironwork, glass, colors, unseen rear openings and roof fittings including interpretation of front strip as glazing. Photos viewed only for qualitative details.",
+   "checked": "2026-12-28",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "BIN 1001895, DOITT 917558, BBL 1001747502 (base BBL 1001740017), object 1082268",
+     "use": "NYC OTI placement, L outline, age and roof check. Adjacency checks against BIN 1001896 DOITT 694686 and BIN 1001894 DOITT 792409.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 1001747502, BIN 1001895, DOITT 917558",
+     "use": "NYC DCP address, class, floor count, alteration year and lot context.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 917558, BIN 1001895, BBL 1001747502, tile 3/-3_-5 command 136",
+     "use": "NYC OTI CityGML roof steps and heights, registration and anchor check. Command 137 (DOITT 694686) checked for party wall clearance.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgn6Q5kersOFp95RUbl3PMC2souN7ekF5YN2TgQYXY_0Pst8t4AjFstmR64qBCRKekibgS2v0ZvKAE8SsK3dMJb9vNRfkipKrq2dPzvyt1Ko8I1i_DCyJgpD6jx-ICfYifnKdl5FDW0G1R4wLy0oNFa6vw49_a0qvAoEtgAAN6AEaS0YXlHV2d7CRDEh_I/w640-h422/IMG_3961.jpg",
+     "use": "Daytonian in Manhattan, Tom Miller, published 2024 (capture date unknown). Ground floor close view shows paired doors at left, deep transoms, fluted columns with flared capitals and raised entrance toward right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzSSliXuKtWWO_1kcKwx9IcZ0hU3nBQ7Ac9gxipOaK_-CBHllLqO_SvW9BlOKpzQytiB8CDCNfn8fbCv1hMzbRYivfRMO_XCmJ3pNxLk9s8wUmSs_J605ubD48h0ND5_tFKvYCvjE1gTffAQHUf2oITJhzcARmoVoui3NniiBIiH3HOcLykKkMBKyIQh8/w424-h640/IMG_3957.jpg",
+     "use": "Daytonian in Manhattan, Tom Miller, published 2024 (capture date unknown). Oblique view shows the pale side wall, stepped skyline and column bases."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVSNSNoSKxxY_DoghTFbG1toH2XeAxm_YAs53scrilX6c4xxhmPE5zhWwrzqpbevfRgjowr7eroGgLflaYGjjWmWD-wibk-q3nTS2XiphpdAeNAxqE2KQEfPs4EWkdaoDx1qU_I0lpKtW6pEHAevpn8lT3oeAVPKov5huL5-bkYawtl4MLHYn3CN28Nz4/w480-h640/IMG_3959.jpg",
+     "use": "Daytonian in Manhattan, Tom Miller, published 2024 (capture date unknown). Six window axes, taller second level, alternating quoins, projecting hoods and bracketed crown."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://daytoninmanhattan.blogspot.com/2024/02/a-limestone-faced-phoenix-93-95.html",
+     "use": "Daytonian in Manhattan, 2024. Combined address, limestone, cast iron, fire and vertical reconstruction history."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://playgardenprep.com/",
+     "use": "Playgarden Prep, checked 2026. Current Tribeca premises at number 95."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/93-franklin-street-new_york/2",
+     "use": "StreetEasy, checked 2026. Residential listing under 95 identifies the building as 93 Franklin."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto z20 rows 394223–394225 columns 308731–308733. Dark stepped roof between pale neighbors, bright front rim, glazed-looking strip, eastern raised rectangle, rear equipment cluster and lower narrow return by Church Street."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/95-franklin-street/model.py",
+   "recipeSha256": "73802c6718686ff6c81870b587681acb056acc3dc713457301460c6233fd5224",
+   "files": {
+    "landmarks/95-franklin-street.bkm": "19b5f2c5d2e6f0e8dcd9173f4caff9a58fb7f5713aff253bdefe999d6d91b625",
+    "landmarks/95-franklin-street-small.bkm": "26b7aad8e7f03ae323c60246d1aa7505ba08f541006766c26f720599b7b68f09"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -174824,7 +177440,7 @@
  },
  "live": {
   "date": "2027-01-01",
-  "cited": 919,
+  "cited": 951,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -175399,6 +178015,60 @@
     "construction_year": "1914",
     "height_roof": "552.40313881"
    },
+   "1001543": {
+    "bin": "1001543",
+    "construction_year": "1881",
+    "height_roof": "137.71493746"
+   },
+   "1001544": {
+    "bin": "1001544",
+    "construction_year": "1891",
+    "height_roof": "135.26"
+   },
+   "1001562": {
+    "bin": "1001562",
+    "construction_year": "1910",
+    "height_roof": "94"
+   },
+   "1001563": {
+    "bin": "1001563",
+    "construction_year": "1898",
+    "height_roof": "91.12"
+   },
+   "1001564": {
+    "bin": "1001564",
+    "construction_year": "1858",
+    "height_roof": "69.96"
+   },
+   "1001565": {
+    "bin": "1001565",
+    "height_roof": "50.43"
+   },
+   "1001566": {
+    "bin": "1001566",
+    "construction_year": "1866",
+    "height_roof": "75.24"
+   },
+   "1001567": {
+    "bin": "1001567",
+    "construction_year": "1872",
+    "height_roof": "56.72"
+   },
+   "1001568": {
+    "bin": "1001568",
+    "construction_year": "1915",
+    "height_roof": "66.81"
+   },
+   "1001572": {
+    "bin": "1001572",
+    "construction_year": "1930",
+    "height_roof": "386.48764143"
+   },
+   "1001573": {
+    "bin": "1001573",
+    "construction_year": "1896",
+    "height_roof": "74"
+   },
    "1001605": {
     "bin": "1001605",
     "construction_year": "1861",
@@ -175464,10 +178134,60 @@
     "construction_year": "1866",
     "height_roof": "86.17"
    },
+   "1001895": {
+    "bin": "1001895",
+    "construction_year": "1866",
+    "height_roof": "111"
+   },
+   "1001896": {
+    "bin": "1001896",
+    "construction_year": "1866",
+    "height_roof": "67.84"
+   },
+   "1001897": {
+    "bin": "1001897",
+    "construction_year": "1865",
+    "height_roof": "72.68"
+   },
    "1001898": {
     "bin": "1001898",
     "construction_year": "1866",
     "height_roof": "73.06"
+   },
+   "1001899": {
+    "bin": "1001899",
+    "construction_year": "1862",
+    "height_roof": "35.47"
+   },
+   "1001900": {
+    "bin": "1001900",
+    "construction_year": "1862",
+    "height_roof": "76.17"
+   },
+   "1001901": {
+    "bin": "1001901",
+    "construction_year": "1815",
+    "height_roof": "48.35"
+   },
+   "1001902": {
+    "bin": "1001902",
+    "construction_year": "1865",
+    "height_roof": "59.4"
+   },
+   "1001903": {
+    "bin": "1001903",
+    "construction_year": "1865",
+    "height_roof": "41.69"
+   },
+   "1001904": {
+    "bin": "1001904",
+    "construction_year": "1861",
+    "height_roof": "77.89"
+   },
+   "1001905": {
+    "bin": "1001905",
+    "construction_year": "1915",
+    "height_roof": "97.4"
    },
    "1001920": {
     "bin": "1001920",
@@ -175612,6 +178332,56 @@
     "bin": "1002310",
     "construction_year": "1930",
     "height_roof": "347"
+   },
+   "1002846": {
+    "bin": "1002846",
+    "construction_year": "1918",
+    "height_roof": "74.14"
+   },
+   "1002847": {
+    "bin": "1002847",
+    "construction_year": "1910",
+    "height_roof": "102.16"
+   },
+   "1002848": {
+    "bin": "1002848",
+    "construction_year": "1917",
+    "height_roof": "41"
+   },
+   "1002849": {
+    "bin": "1002849",
+    "construction_year": "1891",
+    "height_roof": "67.35380642"
+   },
+   "1002850": {
+    "bin": "1002850",
+    "construction_year": "1901",
+    "height_roof": "76.22"
+   },
+   "1002854": {
+    "bin": "1002854",
+    "construction_year": "1927",
+    "height_roof": "163.79"
+   },
+   "1002855": {
+    "bin": "1002855",
+    "construction_year": "1883",
+    "height_roof": "87.93"
+   },
+   "1002921": {
+    "bin": "1002921",
+    "construction_year": "1892",
+    "height_roof": "82.23"
+   },
+   "1002927": {
+    "bin": "1002927",
+    "construction_year": "2022",
+    "height_roof": "109"
+   },
+   "1002934": {
+    "bin": "1002934",
+    "construction_year": "1930",
+    "height_roof": "245.44"
    },
    "1008626": {
     "bin": "1008626",
@@ -176890,6 +179660,11 @@
     "bin": "1066031",
     "construction_year": "1983",
     "height_roof": "430.96"
+   },
+   "1066504": {
+    "bin": "1066504",
+    "construction_year": "1909",
+    "height_roof": "114"
    },
    "1069590": {
     "bin": "1069590",

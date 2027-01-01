@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/77-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-28",
+  "description": "77 Franklin Street, a four-story 1865 loft in Tribeca East, with Hesse Flatow at street level. Projected NYC polygon centroid -74.00453258, 40.71771963, area 128.73 m². Straight runs consolidated at sub-millimetre precision. NE-facing frontage 5.699 m (PLUTO 19 ft nominal), west and east sides 21.816 and 21.551 m, rear 6.186 m. Roof 59.4 ft or 18.11 m. Both levels retain the footprint, roof and estimated 18.46 m cornice ends. Tile 3/-2_-5 command 36 anchor (+0.026,-0.006) alone replaced. No adjacent custom mesh. Pending 79 Franklin shares NW–SW, with command 35 anchor (-5.099,2.744) retained. Its generated front party corner is about 0.14 m east and 0.90 m south of NW, putting about 0.55 m across the line. Convex shell cut confined to 77 trims only generated intrusion, including centimetre rounding on east line shared with command 38 (5.401,-2.819). No street alignment shift. Original styling. Storey divisions, sandstone profiles, ironwork, rear sash layout and roof fittings are estimates. Dark central roof rectangle interpreted as low glazed hatch, small front roof marks as vents. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "BIN 1001902, DOITT 335442, BBL 1001740026. Shared boundaries checked against BIN 1001901 DOITT 329126 BBL 1001740025 and BIN 1001903 DOITT 3986 BBL 1001740027",
+      "use": "Centroid, perimeter, facade orientation, roof height, construction date and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740026, BIN 1001902, DOITT 335442",
+      "use": "Address, four floors, 1865 date, class S3 and frontage comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 329126, BIN 1001901, BBL 1001740025",
+      "use": "Check generated 79 Franklin roof intrusion for clipping within 77 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+      "use": "Lewis Architects via NYC LPC, December 2024 presentation, Existing Conditions, Looking South (top middle). Number 77 over gallery doors, three bays of warm stone, two round-headed tiers below flatter top surrounds, paired brackets, black projecting cornice and two parallel descending fire stair runs. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+      "use": "Lewis Architects via NYC LPC, 2024 presentation, Looking East (top left). Dark articulated iron piers, raised center entrance, broad right display glazing, pale blade sign and projecting grating. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241203/77-Franklin-Street.pdf#page=2",
+      "use": "Lewis Architects via NYC LPC, 2024 presentation, Looking West (top right). Separate opaque left door and stepped capitals below escape. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308733–308735 rows 394224–394226. Narrow shaded gray roof beside brighter 79, small dark rectangular feature near middle and several short marks toward street, no large setback or tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.artrabbit.com/events/sonia-louise-davis-a-promise-a-portal-possibility?__cc=1",
+      "use": "ArtRabbit 2026 exhibition listing confirms Hesse Flatow Tribeca still using ground floor at 77 Franklin."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_East1.pdf#page=144",
+      "use": "NYC LPC Tribeca East designation report, 77 Franklin entry. Sandstone and cast iron, arched openings, four stories and historic store and loft use."
+    }
+  ]
+}
