@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/160-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "160 Franklin Street, 1887 six-story S5 loft and shop. One building on lot 12. NYC footprint in pack metres 7.533 by 23.04 at -7.35 degrees, centered on the diagonals, straightened within 2 mm. PLUTO nominal 25 by 88 ft building depth conflicts with the explicit polygon, so the polygon controls. Roof field 75.42 ft (22.99 m) used for front coping. CityGML deck 22.2 m and notched west enclosure 24.5 m retained, correcting the generated shell about 0.23 m west and 0.90 m north onto the footprint. Command 218 anchor within 4 cm of center, only that anchor replaced. Planned 158 Franklin shares east, 104 Hudson west to local y 4.58 and 112 Hudson from 8.53 to 11.11. No existing custom mesh contact. Generated 104 extends about 0.25 m inward, clipped inside west boundary to y 3.685 only. East and NW survey rounding at centimetre scale. Bay spacing, 3.4 m upper floor intervals, ironwork, colors, glazing, rear elevation, parapets, hatch and vent details estimated. No photo metrics or reused imagery. Maximum 24.8 m including estimated hatch in both meshes. Frame 320 keeps the full storefront visible in portrait. Four of fifteen upper Franklin bays lit at both levels. Close 6213 triangles / 8936 compressed bytes, overview 3014 / 5855.\n\nFinal wall check, 2027-01-02. The block includes Borden House · 110 Hudson Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 41936, BIN 1002134, BBL 1001890012",
+      "use": "Placement, plan, roof height and party walls",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001890012",
+      "use": "Address, building count, class, age and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 41936",
+      "use": "Main roof and west bulkhead elevations and relative plan from tile -3_-5 command 218",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137628, BIN 1002133",
+      "use": "158 Franklin adjoining boundary and generated anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 43375, BIN 1066469",
+      "use": "104 Hudson adjoining boundary and generated anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 692305, BIN 1002136",
+      "use": "112 Hudson adjoining boundary and generated anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 43375",
+      "use": "104 Hudson generated east edge intrusion check for narrow internal cut",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/28191.jpg",
+      "use": "OLR via Linecity, capture year unknown. Three broad sashes on each of five loft tiers, pale flat crown, banded piers and middle rosettes. Boarded base superseded by shop photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/c072d72ca041139b08423573402250cf-se_large_800_400.webp",
+      "use": "StreetEasy building photo via Zillow, year unknown. Teal paneled end posts, red masonry, pale stripes, bracketed lintel and right display window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2014/03/Gurhan-facade.jpg",
+      "use": "Tribeca Citizen, published March 2014. Central glazed paired doors, raised lower panels, transoms and fluted ringed columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/160-franklin-street-new_york/sale/1858347",
+      "use": "BKREA listing confirms standing six-story 160 Franklin Street, retail below five lofts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/160-162-franklin-st-new-york-ny-10013/cs43297842",
+      "use": "CityFeet uses 160-162 for the same offering with a 160 Franklin setup sheet. No additional frontage modeled."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394217–394219 columns 308722–308724. Narrow gray roof just east of corner tank and west of paler patched roof, raised west strip toward front, mostly bare rear and small front projections. Tank belongs to neighbor."
+    }
+  ]
+}
