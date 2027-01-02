@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "new-york/476-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Robert Maynicke's 1903 loft at 474–476 Broadway, also entered at 38 Crosby Street. Not the earlier Hunt building. NYC outline in city metres gives 14.69 m along Broadway and 63.65 m depth at -32.208 degrees, narrowing after 28.67 m to a 7.13 m Crosby wing. Collinear points merged to millimetre precision. Prefer this polygon to nominal PLUTO 50 by 200 ft or reported area. NYC roof 153 ft (46.63 m), tile main roof 46.8 m with 50.8 and 50.2 m tiers. Restored CityGML to footprint by approximately -0.59 m lengthwise and +0.71 m across, retaining both tiers and the common y=5.94 wall with pending 478 Broadway in both meshes. Anchor near local (0.01,-0.01) alone replaced. Internal strip clips only generated 478 intrusion at y=5.21 to 5.94. South generated walls fall about 0.7 m short due to registration and are left intact. Street fronts stay on footprint. Floor heights, recesses, colors, ironwork, limestone mouldings, party-wall openings and rear arrangement estimated. Roof deck, skylights, plantings and round feature interpreted as a low silver tank on a solid curb are schematic. No images used as geometry or textures.\n\nFinal wall check, 2027-01-02. The block includes The Crosby (Roosevelt Building). That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 658562, BIN 1007013",
+      "use": "Constructed outline, orientation, centroid and roof check. MapPLUTO BBL 1004737501, base BBL 1004730008.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004737501",
+      "use": "One building, 11 floors, 1903, RM, address and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 658562, BIN 1007013",
+      "use": "Roof and two raised tiers, anchor and registration via level 3 tile -2_-4 command 365.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 719315, BIN 1079887",
+      "use": "Planned 478 Broadway shared wall, checked using adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 719315, BIN 1079887",
+      "use": "Command 378 on same tile. North intrusion and cut extent only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 539168, BIN 1007012",
+      "use": "Command 4 on same tile. Verify south Broadway clearance and roof exposure only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 455741, BIN 1079134",
+      "use": "Command 374 on same tile. Verify south Crosby clearance and roof exposure only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://sohobroadway.org/476-broadway-from-dry-goods-merchants-to-performance-spaces-and-art-galleries/",
+      "terms": "reference-only",
+      "use": "SoHo Broadway Initiative, 2022. Historic 474–476 site, replacement of earlier building and modern bank and residential use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/38-crosby-street",
+      "terms": "reference-only",
+      "use": "StreetEasy, current listing checked 2027. Existing 11-story building and Crosby entrance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/5587/38-Crosby-St-New-York-NY-10013/",
+      "terms": "reference-only",
+      "use": "PropertyShark, checked 2027. Additional alias 476 1/2 Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=82",
+      "terms": "reference-only",
+      "use": "NYC LPC 1973, Crosby block 473 lot 8, confirms architect, 1903 completion, brick, stone and iron, three bays at 38 Crosby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/property/1153184-38-crosby-street-8r",
+      "terms": "reference-only",
+      "use": "StreetEasy 8R listing, checked 2027. Multiple exposures including north and south on upper rear loft."
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/05/robert-maynickes-1903-476-broadway.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2020. Maynicke building, limestone base, beige brick, wreaths and monumental columns."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimrTfzm3tYzHN1FV9DkiaYsSqQJwgdwQOzxzmMZllK45t8anAAnJFi97uVr7QqyJx5eEFwa33C2lggAKBY-E7LIPcwiL53asL82Kb7g2mCPpwSgFfao2Im5Yzi9MlCElndPqy4kXOqVaQ/s640/476+bway.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, capture year unknown. Broadway from pavement, five bays between lower brick and pale neighbors, projecting black cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSbqsO3bk4P9f8EhJfwh4nKC2xMrEQOJX7G6lOTm9Jr1B_mFwmJ_Uk2EivUBraaMf0HRP-TIiHLsThFx6aS7vlCS91W401BAMR-K3XYCSwahY-BRq_z8GsBf1XVjhCZ_0Ut_nf6bhXHDY/s640/476+bway+det.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, capture year unknown. Base close view, twin scroll capitals, dark curved shopfront between columns and flanking doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixExnRwd7BTcjkuWNqEa-GSGWsdbs9FtzRjMwRx_aFmDgDO1gq2i6eRpSVrHXMQXf4-jd-msEh2raB2qhztVR2Z1SJ4E8ylMVEMzEVbQYvfp6KloUQBTWkyu4aCqlr0n2Uawhx6zmBun0/s640/476+bway+upper+%25282%2529.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, capture year unknown. Crown close view, arches over square windows, pale pilaster band and close-spaced brackets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0Qm6f-bxJHX2tYRpGq2kcr4Kmp-N3AOO8GDhB-ZCO6qhYKxpT_5uqs2jh_H2bsQSOb1qz6U5xuiYxTUmWv9BfkFDlcER9TehCjupOTCXQuLkZMexpmvob66Gdk5_WDzzTvlUPUJOT_xs/s640/476+bway+upper.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, capture year unknown. Upper street view, five midshaft rows with splayed lintels and divided dark sashes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394210–394213 columns 308746–308749. Broad west roof with darker inset terrace and scattered glazing, narrow bright wing by shadowed north neighbor, central light cap, round silver feature and long south-edge housing toward Crosby."
+    }
+  ]
+}
