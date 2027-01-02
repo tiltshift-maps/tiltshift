@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/7-east-15th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "SGI-USA New York Culture Center, 7 East 15th Street (historic 7–11, former YWCA and Rand School). NYC scale gives 22.72 × 30.698 m at -28.6644 degrees with collinear party-wall points simplified to the four corners. PLUTO counts 6.5 floors internally, while five tiers including the attic face the street. The footprint roof of 97.7 ft (29.78 m) agrees closely with the CityGML high plane of 30 m used for ridge and headhouse at both scales. Registered command 167 by moving about 0.55 m west and 0.75 m back in building axes to the footprint. Kept its 12.78 m front range, short central return, 21.6 m rear hall and lower west/east roofs at 8.9/10.4 m. Estimated the hip slopes from a 24.1 m eave, dormer, openings, trim, shallow entrance projections, rear fenestration and mechanical equipment. Replace only local anchor (-0.01,-0.03). No adjacent custom mesh. West x=-11.36 meets planned 73 Fifth then 79 Fifth at y=14.72, with about 0.36 m rear clearance to 79. Clip only inside this footprint where generated -1/-1 #135 reaches x=-10.78 and 0/-1 #175 reaches y=14.93 or wraps the west corner. East #174 meets x=11.36 within tile precision. Leave #169's roughly 0.55 m registration seam by the short southeast wall rather than bridging onto its lot.\n\nFinal wall check, 2027-01-02. The block includes The Kensington and Knickerbocker Building (79 Fifth Avenue). Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 697038, BIN 1016071, BBL 1008430008",
+      "use": "Photogrammetric perimeter, orientation, center and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008430008, BIN 1016071, DOITT 697038",
+      "use": "Lot address, 1887 date, M9 use and floor count check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 697038, BIN 1016071, BBL 1008430008",
+      "use": "Tile 0/-1 command 167, replacement anchor and registered roof partitions and heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 360889, BIN 1016069",
+      "use": "Check west adjacency and preserve neighboring anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 360889, BIN 1016069",
+      "use": "Check generated west roof and party wall registration for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "Check northwest adjacency and preserve neighboring anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "Check generated northwest roof and party wall registration for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 402324, BIN 1087180",
+      "use": "Check southeast adjacency and preserve neighboring anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 402324, BIN 1087180",
+      "use": "Check generated southeast roof and party wall registration for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1301308, BIN 1091051",
+      "use": "Check east adjacency and preserve neighboring anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sgi-usa.org/find-a-local-center/",
+      "use": "SGI-USA current directory confirms New York Culture Center and public address 7 East 15th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 407–409 via supplied text. 7–11 frontage, former YWCA and Rand School, five street tiers, attic and blind hip dormer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:7_East_15th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photo. Warm red brick with stone bands, dark sash grids, two-story faceted central bay and large arch with divided head."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjCypSThXJCMW71YakTms83Lp9ANtvSHjBcYyg_mEdFestB6nyB-vH9UoK1l_VxH1bk6jk0CIQjvdCUg35zJ1b_p-S6N_-CQY0apfS7jsvmLAWEui7p9Rd1fkrfQ0YApcrRosBibgbwy4/s640/ywca+15+st.JPG",
+      "use": "Daytonian in Manhattan, April 2013 article, capture date unknown. Oblique street photo shows paired outer arcade, four small attic lights per side, raised central pavilion and taller west neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiALuyaAimlVGvh34wdh7mXd6vr3w45NiWVKJAii5-l_QWHGY4777verd588NOHWW2GWBFCZpTnJenajIXJKdSFwPrhdLF08nT_Q-6XUlQKUhSMWLAlCKDhUa8Mirgnw9gRytmzDTr3dyc/s640/ywca+base.JPG",
+      "use": "Daytonian in Manhattan, published 2013, capture date unknown. Entrance photo shows stepped round arch, teal doors, globes on posts, fans above windows and iron fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2013/04/the-1887-ywca-bldg-no-7-east-15th-street.html",
+      "use": "Publication context for the two 2013 street photographs of the former YWCA."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394151–394154 columns 308768–308771. Red hip facing East 15th, smaller central front hip, dark cross ridge return, light mechanical unit and row of reddish caps behind, lower side strips beside contrasting neighbor roofs. Visual checks only."
+    }
+  ]
+}
