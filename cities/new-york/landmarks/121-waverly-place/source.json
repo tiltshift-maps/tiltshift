@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/121-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1843 walk-up cooperative, three stories above an exposed basement. NYC plan in pack metres rotated -32.783406 degrees, frontage 7.146 m, depth 21.514 m including faceted return, straight edges simplified within 2 mm. Main block 15.398 m deep to the end of the shared wall with planned 119. Planned 123 shares the first 7.38 m on the other side. Tile 3/-2_-2 CityGML lies about 0.60 m right and 0.69 m streetward in this frame. Both levels use the footprint lines instead, restoring the front and rear break. Anchor 426 at (0.01,0.03) alone replaced. Anchors 425 (7.43,2.13) and 427 (-11.75,4.57) untouched. Cut within western edge removes only generated 427 intrusion up to 0.63 m wide. 425 agrees to tile rounding. Use footprint 46.47 ft (14.16 m) for cornice, lower CityGML plane 8.4 m for extension, higher 16.1 m as maximum with estimated chimney rather than raising entire facade. Pale membrane, roof light, stack, vent, parapets, back openings, floor divisions, gate and trim dimensions interpretive. Depicts weathered brick and shutters as documented in 2023, completion of later facade changes unconfirmed.\n\nFinal wall check, 2027-01-02. The block includes Van Voorst — 123 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 157181, BIN 1008950",
+      "use": "121 Waverly Place, BBL 1005530040. Placement, footprint including folded garden return, frontage, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530040",
+      "use": "121 Waverly Place, DOITT 157181, BIN 1008950. Address, 1843 construction, three floors and four residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 157181",
+      "use": "Tile -2_-2 building 426. Roof split, height range, offset and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 42213, BIN 1008949",
+      "use": "119 Waverly Place shared eastern edge and tile anchor 425.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289986, BIN 1008951",
+      "use": "123 Waverly Place shared western edge and extent of party wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289986",
+      "use": "Tile -2_-2 building 427. Check western intrusion and retain its anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:121_Waverly_Place.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 oblique street photo. Low right entrance, two barred basement lights, planter fence, black paneled parlor shutters and stepped dark lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=2",
+      "use": "Village Preservation, December 2023 application posted 2024. Full front photograph shows fading white on red brick, three diminishing tiers and dark crown. Separate lower window photograph shows deep shutters and single sash division. Page 6 locates 121 between 123-125 and 119."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_fin_2027&pin=1005530040&taxyr=2027",
+      "use": "NYC Finance 2026-27 assessment confirms one walk-up cooperative at 121 Waverly Place, 121 Waverly Place Tenants Corp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394166–394168 columns 308748–308750. Narrow pale mottled roof beside much taller tank building to west, shadowed garden extension and terrace next door east. Small roof objects indistinct, no tank assigned here."
+    }
+  ]
+}
