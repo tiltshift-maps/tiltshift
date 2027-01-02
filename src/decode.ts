@@ -436,7 +436,7 @@ export function decodeTile(buffer:ArrayBuffer,masks:Mask[]=[],terrain?:Relief,re
   for (const layer of cutLayers) {
     const cuts=masks.filter(mask=>mask.layers.includes(layer));
     if(!cuts.length)continue;
-    m.cut(cuts.map(mask=>mask.ring),layer);
+    m.cut(cuts.map(mask=>mask.ring),layer,layer==='shell'&&spans.length?spans:undefined);
     if(layer==='road')m.labels=m.labels.filter(a=>a.role!==0||!hidden(a.x,a.y,'road'));
     if(layer==='overpass')m.labels=m.labels.filter(a=>a.role!==0||!hidden(a.x,a.y,'overpass'));
     if(layer==='outline')m.labels=m.labels.filter(a=>a.role!==0||!hidden(a.x,a.y,'outline'));
