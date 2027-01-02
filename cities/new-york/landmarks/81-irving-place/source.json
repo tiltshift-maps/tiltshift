@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/81-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "81 Irving Place (Gramercy Square Apartments), northwest corner with East 19th. One 1930 co-op. NYC footprint rotated -29.29 degrees, 28.68 by 15.12 m with 2.81 by 3.77 m NW notch. Registered CityGML extents x -14.13 to 14.57, y -8.18 to 6.97 vs footprint -14.66 to 14.01, -7.42 to 7.70. Shifted roof ~-0.55,+0.75 m in street axes and squared centimetric noise. Terraces at 36.0/36.2, 41.7/42.0/42.1, 45.2 and 48.1 m. Adopted surveyed central housing peak 58.4 m over the single footprint field 184.99 ft (56.38 m). Only command 239 anchor within 2 m square replacement. West service gap ~3.47 m. Both compiled detail levels checked against nearby custom meshes. North at 16 Gramercy Park South meets y 7.70, at 17 follows y 6.96\u20136.93 to 9.8 m then recovers footprint, at 18 inset to y 6.96 between x 2.64 and 7.04 up to rear terrace. Shallow pockets clear projecting window trim. No cut or planned adjoining lot. Floor distribution (12+2+1+1), bay and trim sizes, window rhythms away from street, canopy, rails, roof finishes and small equipment estimated. Blank upper enclosure interpreted as service pavilion. Original geometric ornament only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 769714, BIN 1017914",
+      "use": "Target perimeter, orientation, origin and roof-height comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750019",
+      "use": "Target address, residential co-op class, 1930 year and 16 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 769714",
+      "use": "Roof terraces and pavilion, generated replacement anchor in tile 0_-1 command 239.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/81-irving-place/623",
+      "terms": "reference-only",
+      "use": "CityRealty co-op identity and continued activity including 2026 transactions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkbefore.com/place.php?building=81_irving_place",
+      "terms": "reference-only",
+      "use": "New York Before: corner address also 123 East 19th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/history/buildings/81-irving-place/",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association: Gramercy Square Apartments name, Pelham, predecessor rowhouses and photo credits. Historical numbering does not extend the modeled lot to 18 Gramercy Park South."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/81-irving-place/facade.webp",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association, Eden, Janine and Jim 2009: dark steel grid casements, projecting center, setbacks with open rails and high masonry pavilion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/81-irving-place/windows.webp",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association, Beyond My Ken 2011: East 19th triple arches and pale colonnettes with dark casements."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gramercyparkblockassociation.org/assets/buildings/81-irving-place/balcony.webp",
+      "terms": "reference-only",
+      "use": "Gramercy Park Block Association, Beyond My Ken 2011: angled cream balcony cheeks and tapered supports."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMqp3WtN8EyEV4ukWaPsbpRS3sz9ihi2_T-Xpzf1YdagH04aj-EsScpui1uTBva_vEuORiQlfSYmkVrgdDyPogToD8BhjyBFnrf6AAyXKvS5SsZ0u3rl4VdqUvizdgf2LrapHQsjk-hH6AuA_NS50FeBIHYe9w7yjWLIgGDUUKdyO_a0p8FCvhwZFn/w480-h640/IMG_1475.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2022, capture year unknown. Corner view, long dark brick elevation with staggered balconies and street trees."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSRlIrD1gfzCEWaV5rExnON0dp2XVXN9yqddGeLzth7AM0QRB0HFn2EMRQfkq1H6E_5NrNIFIGL6wBUNTvSVEback_pjMR_WPzbj3Nz53ltSe_PWbNPrthOa2Lyu1S-a6b6-D07p8YrMLDTOCV17cBqVJTsT4mhrzFRVyoFLBTWnYqEs2sBZkKHr7q/w640-h480/IMG_1476.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2022, capture year unknown. Irving Place entrance at right with dark curved canopy and patterned base below continuous stone belt."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVHXVVyFkJJXpQHPs_UCEpYq6kwFZcz-VSkuGLjxO9Iwf3Ua77LUKqbE6PgozQcTmeuMsW7pp0NLrVlYecaa1HKaDG56I7WICP61umborfCq6b1Em3Axhl_WGy2BPXuOhVXUhUn0vyn9HmF5QtOxX8ifKL4V3MEZoPL99-WC5ec0c4kT2VAUNckZ6T/w480-h640/IMG_1473.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2022, capture year unknown. Irving Place narrow slit beside wide bays, high central arcade, terrace steps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308784\u2013308787 rows 394149\u2013394151. North-up: NW corner building with pale stepped roof, square raised center, narrower wings, brick terrace margins and alley west. Visual checks only."
+    }
+  ]
+}
