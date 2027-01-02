@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/43-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "43 West 29th Street (also 43A), four-story 1920 commercial loft. Rotated NYC survey ring at -29 degrees, 8.073 by 26.395 m, roof 50.8 ft (15.48 m), used over nominal PLUTO 25 by 95 ft. Both levels follow common footprint edges with planned 45 to west for 22.65 m and 39 to east for 25.22 m. Generated CityGML neighbors are shifted approximately +0.55 m across and -0.75 m along the lot. West overlaps by 0.54–0.58 m (12.13 square metres), east temporarily leaves about 0.55 m. Both pending replacements should resolve this. No cuts. Two metre square replacement catches only tile 0_1 anchor 270 at local (0.034,-0.007), nearest adjacent anchors over 11 m away. Estimated historic loft glazing divisions, colors, sill levels, shop doors and cornice profiles. Current storefront finishes unconfirmed. Rear openings and shadowed roof services illustrative, including a rear stair enclosure to 18 m and low vents. No photo measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 524030, BIN 1015755",
+      "use": "Survey footprint, placement, mask, height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008310009",
+      "use": "43 West 29 Street, one O5 building, four floors, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 72945, BIN 1015754",
+      "use": "West party wall at planned 45 West 29th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 68605, BIN 1015756",
+      "use": "East party wall at planned 39 West 29th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 72945",
+      "use": "Check generated western neighbor intrusion only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 68605",
+      "use": "Check generated eastern neighbor gap only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00831/0009.jpg",
+      "use": "NYC Department of Finance tax photo via 80s.nyc, 1980s, Manhattan block 831 lot 9. Frontal view shows broad horizontal windows with narrow upper lights between banded masonry piers, solid spandrels, tall glazed shop and projecting sign head."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00831/0010.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s, adjoining lot 10 looking along West 29th. At left the same low, wide-windowed loft ends in a shallow projecting cap against the much higher side wall of 39–41. Street sequence and relative heights only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12643/43-W-29-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026–27 property report text only. Cross-check 43 A alternate address against lot 9."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/43-west-29th-street-66814027915",
+      "use": "Noah & Co listing dated November 2026, four floors and third floor office offering at 43 West 29th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/4pXnGehActGohm40zoHw8q/leia-jewelry",
+      "use": "Manhattan Sideways, undated. Corroborates trading address 43 West 29th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394113–394115 columns 308777–308779. Narrow flat dark roof in shadow between light western roof with tank and taller eastern block, rectangular rear feature, small scattered roof fittings. Tanks belong to neighbors."
+    }
+  ]
+}
