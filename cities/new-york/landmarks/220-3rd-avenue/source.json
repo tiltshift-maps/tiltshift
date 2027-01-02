@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/220-3rd-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gramercy 19 at 148 East 19th Street, southwest corner with Third Avenue (220 and historically 220A). Original model of this single condo only. NYC footprint projected into pack metres gives 18.10 by 11.36 m at -28.57 degrees, near PLUTO's nominal 60 by 38 ft. Straightened collinear vertices within 1 cm. CityGML east edge x 9.62 vs 9.05 and north y 4.93 vs 5.68, so moved roof breaks about -0.56,+0.75 m to match footprint, simplifying the jogs. Seven full stories plus partial eighth reconcile listing and PLUTO. Used 87 ft (26.52 m) as cornice guide, terrace floor 26.65 estimated, guard 27.6 and stepped wings 31.6/31.7 m from survey, highest estimated equipment 32.155 m. West generated wall runs x -9.072 to -9.033 across y -6.24 to 6.235 up to 13 m. Fit both meshes at x -9.070 to -9.034 (about 2 cm adjustment), no west projections below 13 m. South generated roof y -6.40 to -6.45 leaves about 0.72–0.77 m due to registration, preserved the footprint there. No planned or custom abutter. 1.6 m central mask around anchor (-0.004,-0.022), next anchors over 8 m away. No cut. Estimated store divisions, entrance position, glazing colors, escape runs, story splits, screened party walls, parapets, terrace planting and mechanical boxes. Roof furniture and spiral stairs omitted. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 760872, BIN 1088759",
+      "use": "Target outline, placement, 87 ft roof and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008747504",
+      "use": "Target lot, 220 3 Avenue, eight levels, 16 residences and nominal building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 760872",
+      "use": "Registered roof planes and terrace layout, tile 3/1_-1 command 128.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 115171, BIN 1017887",
+      "use": "West adjoining generated face and clearance check only, command 116.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 346219, BIN 1017885",
+      "use": "South neighbor identification for clearance check, command 115.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 346219",
+      "use": "South generated roof edge clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/ba/ba563f3a98cdc4ef74dff7ab6c3a69265ed14a70/gramercy-19-148-east-19th-street-00.jpg",
+      "use": "CityRealty street photograph, capture year unknown. Third Avenue has three groups of paired openings and a long fire escape. Ribbon of low windows above two punched levels, pale glazed addition and a split skyline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/0dd87c59ee9a8f154b64e71550c2e9277d54d53f.jpg",
+      "use": "Compass street photograph, capture year unknown. E 19 St sign and Decor Gallery corner, buff and rose lower panels, irregular narrow and wide bays and four offset fire escape platforms on 19th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/gramercy-19-148-east-19th-street/47671",
+      "use": "CityRealty identifies both addresses, seven stories, duplex penthouses, 16 residences and 2026 transaction activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/58b4791ad2b857c893179e34/t/597b5080a803bb65fc3f2c22/1501253761270/2012_july_biz_broker_final.pdf#page=1",
+      "use": "Union Square Partnership July 2012 retail report. Decor Gallery at 220 Third and nail spa at 220A corroborate the corner storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308789–308791 rows 394152–394154. Southwest corner, high light gray return along west and separate corner wing around inset terrace with green areas and small roof fixtures, lower narrow buildings west and south."
+    }
+  ]
+}
