@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/45-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "45 Mercer Street, SoHo. One mixed-use five-storey building, recorded as 1868 in NYC data. Local X follows Mercer at 57.2033 degrees CCW. Footprint 7.43 by 30.24 m, front Y -15.12. Mask only around command 55 anchor (-0.008, 0.006). In tile -2_-4 the generated front is 0.61 m too far out and the sides about 0.70 m southwest of NYC plan. Returned both levels to plan including shared X 3.714 at planned 47 Mercer (command 28 temporarily intrudes 0.68–0.71 m, no cut). South edge fitted within 0.023 m to commands 54 and 56 at X -3.694 to -3.737 to -3.720. Rear clear by about 0.56 m to command 21. Corrected CityGML step to Y -1.82 and inset wall to X -2.55, upper rear Y 12.54 above 8.3 m L-shaped extension. Adopted footprint roof 59.55 ft (18.15 m) with stepped crown to CityGML 20.1 m. Estimates include division of roof height between crest and deck, service boxes, skylights, bulkhead, rear openings, sash and brickwork. Storefront interpreted from older views, current fittings uncertain. No temporary entrance enclosure, graphics or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 55419, BIN 1079899",
+      "use": "Position, footprint, roof height and replacement anchor check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740018",
+      "use": "Address, five floors, class and recorded age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 55419",
+      "use": "Upper and lower roof plan and elevations at tile -2_-4 command 55",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 501684, BIN 1007041",
+      "use": "47 Mercer common wall from planned lot projection",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 501684",
+      "use": "Temporary north intrusion check command 28",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 714371, BIN 1079898",
+      "use": "South front party wall check command 54",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 512713, BIN 1079900",
+      "use": "South rear party wall check command 56",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 286786",
+      "use": "Rear clearance check command 21",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/37/37d6dc78ae58b5464e6437d6517a9bf1e44de61c/45-mercer-street.jpg",
+      "use": "CityRealty 45 Mercer Street, undated Galli-era photograph. Four buff brick upper tiers, narrow outer sash and broad divided central lights, sill courses and raised ends around a shallow peaked crest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://3.bp.blogspot.com/-D5nGnVNMspc/WJx_j9b7VcI/AAAAAAAACdw/3ErnlYnKUGgROAWXc3WrwlVfpPA6tphEgCLcB/s1600/GalliRestaurant.jpg",
+      "use": "I Am Charlie, published February 2017, capture date unknown. Oblique street view of Galli, dark left door below recessed brick panel, projecting blade, restaurant enclosure between red brick and white cast iron neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://alltherestaurants.com/products/galli",
+      "use": "Former Galli restaurant at 45 Mercer Street, confirming the address of the photographed storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.oddsisternyc.com/about",
+      "use": "Odd Sister lists its current cafe at 45 Mercer St, SoHo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394209–394211 columns 308742–308744. Narrow roof between a larger terrace to the northeast and lower pale roofs to southwest. Contrasting dark and bright rectangles toward Mercer, irregular rear service area and lower return. Visual checks only."
+    }
+  ]
+}
