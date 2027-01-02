@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/23-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "No. 23 alone, the western member of the designated 19–23 row. NYC footprint in pack metres is 7.45 by 21.18 at -29.09 degrees, collinear vertices simplified to millimetre precision. PLUTO's nominal 25 by 73 feet and 1845, four units and 3.5 stories serve as checks. Raised basement, three main stories and attic lights. Roof field at 17.05 m from 55.95 ft, cornice at CityGML 17.2 m, lower rear section 11.8 m. In facade coordinates the tile roof spans x -3.18 to 4.28 and y -11.33 to 9.83. Corrected approximately -0.55 across and +0.74 back, placing the break at y 5.27. Both meshes meet No. 21's projected custom edge x 3.725 to 3.732 and planned No. 25 at x -3.73 over y -10.19 to 5.03. Tile 258 projects up to 0.02 m inside the west line pending replacement. Tile 261 leaves a temporary 0.54 m east gap. No clipping, 2 m square mask around command 259 alone. Estimates include floor spacing, ironwork, stoop, garden, rear openings, colors, skylight, stacks and vents. No measured interior or rear elevation.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 631790, BIN 1015385",
+      "use": "Photogrammetric outline, location, roof height and mask for BBL 1008180022.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180022",
+      "use": "Confirm No. 23, lot, age, residential use and 3.5 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 631790, BIN 1015385",
+      "use": "Roof step, elevations and registration check in tile 3/-1_-1 command 259.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 211326, BIN 1015384",
+      "use": "Check common west wall with No. 25 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568840, BIN 1015386",
+      "use": "Check east wall with No. 21 against batch silhouette only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568840, BIN 1015386",
+      "use": "Check generated offset and both roof edges at No. 21, command 261 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/emilio_guerra/5764658299",
+      "use": "Emilio Guerra, 2011, https://live.staticflickr.com/2171/5764658299_e6e67093d3_b.jpg — 23 on left dark door, lanterns, paired shuttered parlor openings, red brick, molded lintels, pale divided sashes and diamond attic frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:17-23_West_16th_St.jpg",
+      "use": "Beyond My Ken, 2010, https://upload.wikimedia.org/wikipedia/commons/e/e7/17-23_West_16th_St.jpg — count west from visible 17 to far left flat front at tan neighbor. Projecting dark cornice, balcony above planted areaway, three upper bays, unlike the bow of 17."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1587.pdf",
+      "use": "NYC LPC LP-1587, 1990. Block 818 lot 22 identification, basement grilles, six-panel entry with sidelights and transom, eared surround, balcony supports and window types."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/23-west-16th-street/528",
+      "use": "CityRealty current listing page, undated. Continued four-unit co-op identity at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394145–394147 columns 308763–308765. Cream roof beside shorter west building and bright white east roof, dark rectangular light toward front, small edge fixtures and shadowed rear extension. Visual comparison only."
+    }
+  ]
+}
