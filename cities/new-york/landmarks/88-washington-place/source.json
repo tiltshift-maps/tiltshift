@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/88-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "88 Washington Place condominium, 350 Sixth Avenue. PLUTO records the 1966 structure and 2006 alteration. The current exterior reflects the redevelopment. NYC footprint edges measure 39.98 m along Sixth and 23.91 m on Washington. The single 72 ft roof field (21.95 m) is superseded here by the more specific CityGML street cornice at 20.6 m, inner deck at 10.8 m and recessed L roof at 23.7 m. Applied approximately -0.12 m east and +0.92 m north to the generated tiers from corresponding outer corners, snapping edges back to the street and shared footprint lines. Both levels meet planned 340 Avenue of the Americas for 20.34 m (generated face about 0.74 m short normal to wall) and 82 Washington Place in two sections of 7.53 and 7.96 m (temporary tile intrusion about 0.2 m² from rounding). Only the 7.30 m rear contact with generated command 416 moves inward up to 0.03 m to meet its actual face. No cuts. Single 2 m square mask encloses command 367 at local (0.03,0.01), nearest other anchor over 20 m away. Estimates include floor spacing, bronze framing, paired and stacked openings, retail divisions, door recess shading, canopy, sconces, masonry courses, hidden court fenestration, terrace paving and planters, planted parapets and roof ducts and fans up to 24.62 m. Occupancy illustrative. No lettering. Photos viewed qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 373014, BIN 1008869",
+      "use": "Target plan, placement, street edges, roof cross-check and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005527504",
+      "use": "Target address, mixed occupancy, six floors, alteration and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 373014",
+      "use": "Tier outlines and elevations from command 367, tile 3/-2_-2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257954, BIN 1008870",
+      "use": "82 Washington Place shared line and temporary generated projection, command 373.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 124931, BIN 1008868",
+      "use": "340 Avenue of the Americas shared wall, command 363.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 124931",
+      "use": "Check generated south gap before planned replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 473127, BIN 1077887",
+      "use": "Command 416 rear party face for centimetre fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/45285511/88-W-Washington-Pl-New-York-NY-10011/",
+      "use": "PropertyShark alias check only. 350 Sixth Avenue, 346–354 Sixth Avenue and 88 West Washington Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2025/02/07/the-alternate-proposal-for-the-greenwich-village-historic-district/",
+      "use": "Village Preservation 2025 identifies the redeveloped corner and explains the earlier building date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2013/01/15112458/88-Washington-Place-today.jpg",
+      "use": "Village Preservation, 2013 archive path, capture year unknown. Five brick levels over retail, three vertical groups of wider windows along Sixth, light band below top floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/88-washington-place/33241",
+      "use": "CityRealty, current condominium listing and undated marketing view. Corner identity and roof planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mrenyc.com/previous-sales/",
+      "use": "MRE NYC identifies its exterior photographs as 350 6th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.tmxio.com/mre-319/ghN1EyOJMY0j/Exterior-Photo-1.jpg",
+      "use": "MRE NYC street photo 2024. Southern end abuts pale brick. Stone piers with lanterns, dark plinth, deep door shadows and glazed transoms along Sixth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.tmxio.com/mre-319/cwWwlS-c_aSb/Exterior-Photo-4-1-scaled.jpg",
+      "use": "MRE NYC street photo, capture year unknown. Washington Place sign and Eighty eight green canopy, six upper bays with wider center pair, dark corner brick accents and pale coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308744–308747 rows 394169–394172. Pale L roof, linear services along avenue wing, dark perimeter terrace at both streets, stepped inner deck and lower south neighbor."
+    }
+  ]
+}
