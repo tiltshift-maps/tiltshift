@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/32-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One condominium at 32–34 Greene with two restored iron fronts. NYC footprint in local metres spans 14.88 along Greene and 27.48 deep with a 0.93 rear jog, about 402 square metres projected. PLUTO nominal depth of 98 ft exceeds the polygon. Used the polygon and 81 ft (24.69 m) roof with five street floors. The 1915 database year does not describe the original ironwork. CityGML command 98 shifts approximately +0.70 across and +0.59 toward the rear in facade coordinates. Returned roof to footprint, interpreting 26.6 and 32 m as parapet levels with a lower front edge at the pediments. Terrace, long dark rooflight, blue inset, service enclosures, rear windows, colors, steps, story heights and ornament estimated. Both meshes follow the shared line at x 7.50 with planned 28–30 (temporary generated gap 0.74 m), and x about -7.38 at 93 and 95 Grand per local custom projections. Generated 77 temporarily intrudes about 0.70 m at 7.2 m high until replacement. Fit lower wall at command 82 to x -6.67 to -6.68 for 6.24 m up to 21.8 m then restore full outline. No cuts. Only the target anchor near (-0.01,-0.03) in 1.6 m square replacement. References consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 87449, BIN 1088479, BBL 1002307507",
+      "use": "Position, orientation, exterior polygon with stepped rear, roof datum and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002307507, BIN 1088479, DOITT 87449",
+      "use": "One five-story condominium, lot address, front and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 87449, BIN 1088479, BBL 1002307507",
+      "use": "Roof tiers and registration from tile 3/-2_-4 command 98.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 748416, BIN 1002991",
+      "use": "Party wall and replacement exclusion check, tile 3/-2_-4 command 71.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 748416, BIN 1002991",
+      "use": "Generated adjoining surface and offset check, tile 3/-2_-4 command 71.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 220696, BIN 1002993",
+      "use": "Party wall and replacement exclusion check, tile 3/-2_-4 command 82.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 220696, BIN 1002993",
+      "use": "Generated adjoining surface and offset check, tile 3/-2_-4 command 82.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 761890, BIN 1002995",
+      "use": "Party wall and replacement exclusion check, tile 3/-2_-4 command 77.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 761890, BIN 1002995",
+      "use": "Generated adjoining surface and offset check, tile 3/-2_-4 command 77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517881, BIN 1002996",
+      "use": "Party wall and replacement exclusion check, tile 3/-2_-4 command 16.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ctaarchitects.com/32-34-greene-street",
+      "use": "CTA Architects restoration project identifying both adjoining facades and replicated cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c0194fdc1c785b00cdf15a/1690310996594-EIZETPJKOTTHOSDC0KPT/DSC_3393-Pano+copy3_corrected.jpg",
+      "use": "CTA Architects, online 2023, exposure date unknown. The number 34 at the left entrance, four bays and triangular pediment, two stoops, three bays at right adjoining gray 28–30."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c0194fdc1c785b00cdf15a/1690310996573-MUQWFYZHNT4CG3L2YGHA/DSC_3413_corrected.jpg?format=1000w",
+      "use": "CTA Architects, online 2023, exposure date unknown. Projecting central columns under a curved crest, keystones, round fifth-floor arches over segmental openings, pale sash and bracketed eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crowntv-us.com/images/install/lesportsac/lesportsac-storefront-two-window-displays-greene-street.webp",
+      "use": "CrownTV 2026 case study, photograph date unknown. Paired display windows with cream pilasters and round bosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crowntv-us.com/work/lesportsac-soho-flagship/",
+      "use": "CrownTV 2026 identifies retail address as 32 Greene."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1002307507&taxyr=2026",
+      "use": "NYC Finance 2026–27 assessment identifies 32–34 Greene Street Condominium at 32 Greene."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394210–394213 columns 308739–308742. North up, immediately above the mansard roof. Long dark strip by Greene, stepped central roof with diagonal return, brown terrace and blue rectangle, cluster of small units at rear, Grand Street rear walls meeting north side."
+    }
+  ]
+}
