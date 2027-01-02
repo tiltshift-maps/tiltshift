@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/293-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1920 K2 shop, block 161 lot 60. PLUTO's 80 ft building depth appears to describe the upper floor. The photogrammetric ring in city metres is 6.286 by 37.89 at -26.97 degrees, squared within 5 mm. Tile 3/1_-11 command 6 has 8.3 and 5.2 m faces with a 24.59 m front block. Its local sides at -2.64 to -2.59 and 3.64 to 3.69 and front at -19.69 imply a shift about +0.53 across and -0.75 along. Restored both tiers to the footprint at ±3.143 and front -18.945, correcting roughly half a metre of generated intrusion into 295. Commands 31 and 4 meet those sides within 1 cm laterally. Both adjoining lots planned, no cuts. Only anchor (0.014,0.041) masked, versus (-7.69,3.06) and (6.19,0.03). Used 25.23 ft footprint roof as approximate main deck, CityGML tops as parapets. Rear deck, equipment interpretation, blank rear, masonry colors, brick repairs, window dimensions, shutter position and awning projection estimated. Two of nine glazed bays lit consistently. No imagery, text or graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 662085, BIN 3000478, BBL 3001610060",
+      "use": "Photogrammetric plan, position, street line, construction year and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 662085, BIN 3000478, BBL 3001610060",
+      "use": "Two roof elevations and depth of front block via tile 3/1_-11 command 6",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001610060, BIN 3000478, DOITT 662085",
+      "use": "Confirm address, class, floor count and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146800, BIN 3000479",
+      "use": "291 Livingston common west line, tile command 31",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 347743, BIN 3000477",
+      "use": "295 Livingston common east line, tile command 4",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://modcre.com/uploads/1798571811610-324406745.jpeg",
+      "use": "MOD Commercial Real Estate, 2026 listing, capture date unknown. Front view with 293 on yellow awning beside 291. Partly lowered shutter, offset paired doors, tall glass, four upper divisions, narrow outer sashes and bands of contrasting brick. Marketing image may be retouched."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/stories/new/2026/04-14-2026/ODM-CDE/Livingston%20horizontal%20ext.jpg",
+      "use": "New York Real Estate Journal, April 2026 publication, capture date unknown. Daytime photo of numbered 291 shows adjoining left edge of 293, red brick return, plain pale side, pitched yellow awning, metal shutter and glazed door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hotelandcapital.com/storage/2026/3/the-livingston-hotel-downtown-brooklyn_optimized.jpg",
+      "use": "Hotel and Capital, March 2026 publication, capture date unknown. Illuminated hotel entrance view independently shows the yellow valance and exposed party wall to the right of 291."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynmartialarts.com/contact/",
+      "use": "Brooklyn Martial Arts lists the studio at 293 Livingston Street. Address used as stable name given retail leasing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://modcre.com/listings/293-livingston-st",
+      "use": "MOD Commercial Real Estate listing confirms shop identity and context for front photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north up, level 20 columns 308799–308801 rows 394336–394339. Narrow light roof between approach to hotel and weathered 295, dark transverse step, rear clutter and small dark projections along east edge. Qualitative only."
+    }
+  ]
+}
