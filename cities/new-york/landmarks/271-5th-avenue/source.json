@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/271-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "271 Fifth Avenue (271 5th Ave), east side between East 29th and East 30th. Five levels including the double-height glazed restaurant frontage. NYC BUILDING ring projected at city scale gives 8.507 by 30.981 m, rounded to 8.508 by 30.98 with sub-centimetre collinear splits simplified. Use the polygon over PLUTO's nominal 26 ft frontage. Main 21.28 m depth agrees with PLUTO 70 ft. CityGML main roof 18.7 m (footprint height 60.43 ft or 18.42 m), rear 9.70 m at 14.1 m. Shift registered planes back from approximately +0.74 m across toward 267 and +0.56 m in depth to survey lines at both levels. The old 153 would intrude into planned 267 by about 0.75 m. Present generated 267 leaves 0.73–0.76 m daylight and 273 meets within 0.02 m. Both planned walls follow the common footprint. Rear 155 stands about 0.57 m clear. No cut. Mask ±1 m around center catches only 153 at local (0.021,0.012), next anchor over 8 m away. Bay proportions, colors, shop fit-out after tenant change, rear openings, parapets, vents and roof fixtures estimated. Maximum 19.695 m in both meshes. No signs reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 150328, BIN 1016923",
+      "use": "Photogrammetric ring, placement, party lines and roof height check for BBL 1008590003.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590003",
+      "use": "271 5 Avenue, five floors, mixed use S9 and depth cross-check for BIN 1016923.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 150328",
+      "use": "CityGML roof steps and elevations, tile 1_1 command 153, BIN 1016923.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 618885, BIN 1016922",
+      "use": "267 Fifth, check planned south boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1304957, BIN 1091583",
+      "use": "273 Fifth, check planned north boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 618885",
+      "use": "Check south generated wall offset, command 152.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 679466",
+      "use": "Check rear generated clearance, command 155.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/12/James-Famularo-Cole-Kleppinger-271-Fifth-Ave-credit-Meridian-Capital-Group.jpg?resize=1000,560",
+      "use": "Meridian Capital Group via Commercial Observer, published 2025. Number 271 at former Hortus canopy and right stair, tall dark four-part storefront, light stone and paired lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/32/32ac5d9540083d801a70a89aebe22601e6747aca/271-fifth-avenue.jpg",
+      "use": "CityRealty full elevation, capture year unknown, earlier Regal storefront. Matching right stair and stone surround, three rows of three slightly arched sash windows in reddish brown, dark cornice with four consoles. Disregard inconsistent listing floor count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/12/boston-udon-restaurant-yume-ga-arukara-nyc-nomad/",
+      "use": "Commercial Observer 2025, five-story mixed use and restaurant lease at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whatnow.com/new-york/restaurants/the-udon-restaurant-behind-a-bon-appetit-hot-10-has-opened-its-first-nyc-location/",
+      "use": "What Now October 2026 confirms Yume Ga Arukara opened at 271 with upstairs dining."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI orthophoto 2024, level 20 columns 308785–308788 rows 394117–394120. Pale narrow roof south of dark shadowed row, crosswise front band, scattered middle fixtures and dark rectangle, darker rear partly obscured. Twin tanks belong to distant tower."
+    }
+  ]
+}
