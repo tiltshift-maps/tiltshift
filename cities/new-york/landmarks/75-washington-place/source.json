@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/75-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "75 Washington Place, 1847 mixed-use row house including the garden-level Family Meal at Blue Hill. NYC footprint reduced to its four corners at centimetre precision, 6.857 by 25.793 m rotated -32.849 degrees. Four levels including attic above a partially exposed basement. Use footprint roof 49.37 ft (15.05 m), with estimated upstands and plant to 16.0 m per CityGML. Retain survey roof breaks about 14.38 and 21.50 m from front with 3.2 and 5.5 m rear tiers. PLUTO principal depth 46 ft is consistent with the first break. CityGML front about 0.69 m streetward and walls about 0.60 m right in facade coordinates. Reset both levels to exact shared footprint lines at x +/-3.429 m. Temporary 77 wall at -2.81 to -2.86 intrudes 0.57–0.62 m and 73 at 4.00 to 4.05 leaves 0.57–0.62 m until planned replacements. No cuts. One metre mask picks only command 393 at local (0.019,0.018). Estimated fenestration, colors, stoop, canopy, basement compressed above grade, rear openings and equipment. Shadow limits interpretation of rear roof. No inference of completed additions from proposed works.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 698201, BIN 1008898",
+      "use": "Photogrammetric outline, position, party walls, roof height and construction year for BBL 1005520066.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520066",
+      "use": "West Washington Place address variant, 1847 date, four levels, mixed occupancy and principal depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 698201",
+      "use": "CityGML main and rear roof tiers and registration check via tile -2_-2 command 393.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 688432, BIN 1008897",
+      "use": "Check shared survey boundary with 73 Washington Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 688432",
+      "use": "Test temporary generated contact with 73 Washington Place in command 392.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 303095, BIN 1008899",
+      "use": "Check shared survey boundary with 77 Washington Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 303095",
+      "use": "Test temporary generated contact with 77 Washington Place in command 394.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bluehillfarm.com/family-meal",
+      "use": "Blue Hill Farm, current Family Meal name and address at 75 Washington Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thevillagetrip.com/project/food-and-drink/",
+      "use": "The Village Trip 2026, earlier Marta restaurant at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.centurion-magazine.com/media/9313/blue-hill-restaurant-new-york-dan-barber-entrance.jpg",
+      "use": "Thomas Schauer via Centurion Magazine, year unknown. Frontal street photograph of Blue Hill shows the peaked canopy, glazed lower door, dining window, two planters and white divided sash beside the high stoop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resizer.otstatic.com/v2/photos/large/1/25318987.jpg",
+      "use": "OpenTable Blue Hill photo 25318987, year unknown. Oblique street view confirms descending entry, brick cheek wall, scored base, dark ironwork and restaurant identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/56292631e4b0100288a47902/1559762639109-98ZDISF3F5V914MCVJB5/modified%2B20190314_77washingtonpl_005-front.jpg?format=1500w",
+      "use": "PLAN Design Group, 2019 per file name. Numbered 77 at left and adjoining 75 at right. Right hand building has orange red brick, black double doors in pilastered brownstone surround, molded lintels, short attic lights and pale dentils below the lower cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20180109/75-Washington-Place.pdf#page=1",
+      "use": "NYC LPC 2018 presentation, indexed address and number on canopy cross-check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.villagepreservation.org/lpc_application/75-washington-place/",
+      "use": "Village Preservation 2018 application text, rear and rooftop alteration proposal only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308747–308749 rows 394169–394171. Narrow dark street roof with small light rectangle and grayer rear run between brighter western roof and shorter eastern neighbor. Qualitative check only."
+    }
+  ]
+}
