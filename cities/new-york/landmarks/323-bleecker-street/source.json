@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/323-bleecker-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC Open Data footprint projected in city metres, 170.54 m², 11.77 m along Bleecker, nominal PLUTO 40 by 66 ft. Six floors and 1902 per city records. Roof 66.71 ft (20.33 m), estimated high point 21.73 m. Tile -2/-2 command 460 anchor (+0.02,-0.03) alone inside 2 m square. No custom contact or generated north abutter. South edge (-5.313,-8.830) to (0.087,-6.591) meets planned 317–321 to rounding in both meshes. Generated 461 starts near (-5.17,-9.78), leaving ~0.91 m temporary gap, no intrusion or cut. Store arrangement interpreted from 2019 photos, present shop finishes uncertain. Bay spacing, floor divisions, ironwork, rear and court windows, parapets, roof opening and vent shapes and heights estimated. No photographic measurements or imagery used in mesh.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 691078, BIN 1010193",
+      "use": "Target on BBL 1005910043. Survey vertices, centroid, roof height, age and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005910043",
+      "use": "Target lot address, six floors, C7 use, building count, age and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 721605, BIN 1010192",
+      "use": "Check shared boundary with planned 317–321 Bleecker Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 721605",
+      "use": "Check temporary clearance to generated 317–321 Bleecker Street roof projection.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190813/323-325-bleecker-street.pdf#page=2",
+      "use": "NYC Landmarks Preservation Commission, 2019 presentation, page 2. Oblique street photo shows buff masonry, blank red side, six sash bays, central iron escape and arched top row with bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190813/323-325-bleecker-street.pdf#page=4",
+      "use": "NYC Landmarks Preservation Commission, 2019 presentation, page 4. Front photo shows 323 and 325 stacked above one door between two dark paneled transom shops, rusticated second floor and projecting air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190813/323-325-bleecker-street.pdf#page=3",
+      "use": "NYC Landmarks Preservation Commission, 2019 presentation, page 3. 1969 designation photo separates this six-bay facade from 327 and 317–321."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/668140/323-325-Bleecker-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 report text only, confirms continued mixed use and alternate address 323–325."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://slam.beta.nyc/address/?id=1010193",
+      "use": "BetaNYC SLAM, accessed 2027, address text confirms combined building and south store."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 rows 394164–394166 columns 308734–308736. Pale broad street roof narrowing into a long rear wing with side notches, small light feature near front, square raised feature near north recess and clustered rear fittings. Dark open area toward Christopher Street."
+    }
+  ]
+}
