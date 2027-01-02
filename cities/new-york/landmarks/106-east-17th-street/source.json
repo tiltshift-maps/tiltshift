@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/106-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "106 East 17th Street (formerly 59), block 872 lot 73. NYC footprint in pack metres rounded to 7.86 × 19.126 at -29.0602 degrees. PLUTO six levels interpreted as basement entrance, four red brick stories and 1917 stucco penthouse. BUILDING roof 62.38 ft (19.01 m), using more specific CityGML tiers 16.8 rear, 17.4 front cornice, 19.5 m stepped penthouse, with estimated low vent caps to 19.965 m. Corrected tile roof offset approximately -0.55 m along frontage and +0.74 m toward street, retaining 2 m setback and rear notch. Both meshes meet planned 104 at x=-3.93 from y=-4.76 to street. Only command 64 anchor replaced. Interior cuts remove generated 104 intrusion up to 0.55 m including displaced rear jog and east neighbor quantization sliver up to 0.02 m. No adjacent custom mesh. Sash divisions, floor spacing, stone profiles, colors, rear openings, skylights, parapets and vent identities and sizes estimated. Photographs used by eye for facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 254174, BIN 1017837",
+      "use": "Footprint, orientation and 62.38 ft roof check for BBL 1008720073.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008720073",
+      "use": "Address, residential class, 1853 date and six levels for DOITT 254174, BIN 1017837.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254174, BIN 1017837",
+      "use": "Tile 3/0_-1 command 64, roof heights and relative penthouse setbacks, registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 479950, BIN 1017838",
+      "use": "104 East 17th Street shared west wall and rear jog per planned lot.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 479950, BIN 1017838",
+      "use": "Command 91 temporary intrusion at west party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 113688, BIN 1017836",
+      "use": "East neighbor command 65 party line and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1976.pdf#page=39",
+      "use": "NYC LPC East 17th Street/Irving Place district report, printed p.29. Lot, former number, 1852–53 construction, materials and penthouse alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1976.pdf#page=77",
+      "use": "NYC LPC photo, 1980. Sidewalk-level glazed double door on right below short parlor sash, two segmental grille openings, projecting hoods and corbels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1976.pdf#page=78",
+      "use": "Carl Forster for NYC LPC, 1998. Number 106 beside raised 104, dark divided sash in three columns, flat middle lintels, two windows set back above cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/106-east-17th-street-manhattan",
+      "use": "Linecity rental history through 2025 corroborates continuing residential use and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308780–308782 rows 394153–394155. Pale upper deck between darker roofs, irregular east return, small dark projections and shadowed lower rear with rectangular patches. Neighbor to west steps away behind main wall."
+    }
+  ]
+}
