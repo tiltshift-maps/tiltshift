@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/17-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "17 East 17th Street (17 E 17th St), Manhattan condo and storefront between Nos. 15 and 19. No distinct building name or other entrance address established. NYC photogrammetric corners give 7.201 by 19.967 m at -28.9 degrees, with redundant collinear points simplified. Retain front and rear lines, fitting side edges within 2 cm to the adjoining custom wall projections from adjacent.json (west x -3.611 to -3.603, east 3.619 to 3.600). PLUTO nominal 25 by 78 ft and 1900 date differ from measured plan and reported 1912 history. Seven levels at street plus recessed eighth. Nominal roof 92.736331 ft (28.27 m). Use command 214 detailed planes 25.7, 28.9 and 30.2 m, translating roughly -0.55 x and +0.75 y to register both levels, front setback 4.80 m, west raised strip about 2.7 by 8 m. Replace anchor (0.02,0.003) alone. West generated command 211 extends to x -3.04, clip only inside west 0.60 m of survey plan. East 216 starts near +3.62. Both anchors outside, no custom cuts. Original estimates for brick and stone hues, floor intervals, stepped piers, gable relief, unsigned shop, rear glazing, parapets, deck, steps, pool and skylight dimensions. No image measurements or textures.\n\nFinal wall check, 2027-01-02. The block includes 15 East 17th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221418, BIN 1016118",
+      "use": "Constructed footprint, center, street alignment and nominal roof comparison for BBL 1008467504.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008467504",
+      "use": "Address, lot cross-check, building class and floor count for BIN 1016118, DOITT 221418.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221418, BIN 1016118",
+      "use": "3/0_-1 command 214 roof heights, steps, offset and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 209935, BIN 1016117",
+      "use": "Command 211 west survey intrusion and roof interface only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 209935, BIN 1016117",
+      "use": "West survey neighbor identification and retained anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 38189, BIN 1016119",
+      "use": "Command 216 east party wall clearance and retained anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/78/7837732feb08966227445413d20548ff1112f006/17-east-17th-street-00.jpg",
+      "use": "CityRealty exterior 00, undated. Seven street levels, four dark openings across each of five upper rows, muted brick jambs, pendant under shallow gable, pale two-level base and low peak over second floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/7ab1bb6c2425c32ee8f970eda085b339361e52c8/1500x1000.jpg",
+      "use": "Compass exterior, undated. Tree in front of dark glazed shop with No. 17 entrance to left, stone border, deep dark mullions and brick spandrels between contrasting neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/17-east-17th-street-manhattan-ny/281890080484756037/",
+      "use": "Compass condo identity, short address, current listings and ornamental masonry history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1626698-17-east-17-street-ph",
+      "use": "StreetEasy penthouse description confirms terrace, skylight and rooftop swimming pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, Office of Technology and Innovation, NYC Orthos 2024, L20 columns 308772–308774 rows 394148–394150. Narrow stepped roof between dark eastern roof and shadowed west building. Pale front terrace, raised west strip, rear blue pool and adjacent smaller glazing. Nearby round tank belongs farther west."
+    }
+  ]
+}
