@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/10-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "10 Jay Street, former Arbuckle sugar refinery in DUMBO, as adapted for offices. NYC footprint projected into the pack measures 60.079 by 27.331 m at -2.562 degrees, dropping collinear vertices. Roof field 130.7 ft (39.84 m). Use CityGML's 36.9 m and 40.4 m tiers with the upper floor set back 10.4 m from Pearl and 8.75 m from the park. Correct the generated envelope by about -0.16 m along local X and +0.91 m along Y to fit the footprint. Omit old 39.2 and 40.5 m projections on the now open lower terrace. Estimate plant and access core to 44.6 m on upper deck, parapets, screening and planting. Four open sides, no party walls. Central 4 m square mask targets only command 42 at local (0.03,-0.02), nearest other anchor over 56 m away. Floor spacing, restored sash and service bays, Jay canopy position, glass folds, trim depths, colors and occupancy are interpretive. Original surfaces, no image measurements or copied finishes. Local preview measured 13,269 triangles / 5,223 gzip bytes close and 2,547 / 2,584 overview. Park-side camera keeps Jay entrance and glass folds visible in portrait. The taller block across John screens much of the reverse view. North-up preview retains open lower roof, east fan banks and neighboring gaps. Park shoreline and street detail are inherited from the pack.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503953, BIN 3000002, BBL 3000010050",
+      "use": "NYC photogrammetric outline, center, angle, constructed status and 130.7 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503953, BIN 3000002, BBL 3000010050",
+      "use": "Matched survey command new-york/3/0_-8/42 for roof tiers, registration comparison and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000010050",
+      "use": "Brooklyn block 1 lot 50, 10 Jay Street. One O6 building, ten floors, 1898.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=51",
+      "terms": "reference-only",
+      "use": "NYC LPC DUMBO designation report, 2007. Historic aliases 10–18 Jay, 21–41 John and 17 Pearl. Paired openings, single extra John window, four-story pier treatment and shorter west end."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dumbo.nyc/buildings/",
+      "terms": "reference-only",
+      "use": "DUMBO Improvement District history identifies 10 Jay with the Arbuckle refinery and distinguishes 20 Jay."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.motifstudios.com/industrial-dumbo-building",
+      "terms": "reference-only",
+      "use": "Current venue listing confirms continued use at 10 Jay and freight access on Jay."
+    },
+    {
+      "kind": "reference",
+      "url": "https://oda-architecture.com/projects/10-jay/",
+      "terms": "reference-only",
+      "use": "ODA project portfolio, restored brick and new waterfront glass. Portfolio photography credited collectively to Dan Balilty, Imagen Subliminal and Pavel Bendov, individual capture years unspecified."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/dqdzzfm0/production/49a7900721a2b5beef56c7a2869a443da9c882d2-1753x1196.jpg?w=1000&auto=format",
+      "terms": "reference-only",
+      "use": "ODA, completed conversion, photo year unknown. River elevation with two strong crossbars, repeating alternating dark wedges and a recessed brick floor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/dqdzzfm0/production/3aa41906ef30f9c2a3a2b6954f5fb38e952f56f3-2515x1667.jpg?w=800&auto=format",
+      "terms": "reference-only",
+      "use": "ODA, completed conversion, photo year unknown. Park level looking up. Folded blue and silver panels, narrow dark seams and short rust-colored vent inserts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/dqdzzfm0/production/210452d028ec4cf9c8306515a6edd68c82ea7c7d-2400x1602.jpg?w=800&auto=format",
+      "terms": "reference-only",
+      "use": "ODA, completed conversion, photo year unknown. Corner detail. Shallow segmental heads, stone sills and taller divided sash above short openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/dqdzzfm0/production/1ed65f8499b1efc48572f16f389f11a954794f92-2500x1677.jpg?w=800&auto=format",
+      "terms": "reference-only",
+      "use": "ODA, completed conversion, photo year unknown. Street entrance with broad gridded storefront arches, paired sash, black base panels and rod-hung glass canopy."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/dqdzzfm0/production/d057387b301f639f7996dbc6a46a294c8a103093-2400x1610.jpg?w=800&auto=format",
+      "terms": "reference-only",
+      "use": "ODA, completed conversion, photo year unknown. Dusk from park at Pearl end. Brick cheek rises beside nine levels of glass and the adjacent pale building stands clear."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation, NYC Orthos 2024, level 20 rows 394274–394277 columns 308783–308786. North-up. Pale L-shaped open deck along park and west, inset upper roof with central elongated enclosure, fans to its east and planting along south. Open gaps to buildings across Pearl and John, plaza to east."
+    }
+  ]
+}
