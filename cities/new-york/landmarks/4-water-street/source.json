@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "id": "new-york/4-water-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Fulton Ferry Landing Condominium, 4 Water Street, Brooklyn. One mixed-use building including the restaurant, residential entrance and garage. NYC data list 1899 but current condo listings indicate 2007. Modeled the photographed modern building. Projected the supplied WGS84 geometry with city scale, reducing collinear points to six corners, 740.92 m², centroid -73.99371341,40.70316156. Water frontage 17.44 m trending 2.64 degrees south of east, west return 14.68 m, rear diagonal 38.19 m. Footprints roof 74 ft (22.56 m), six PLUTO stories. Followed the tile CityGML steps at 3.9, 11.6, 14.3, 15.1, 17.5, 17.7, 23.3 and 23.4 m, with a low estimated equipment allowance. Corrected roof registration about -0.12 m east and +0.92 m north from matching north corners and southern tip, snapping boundary vertices to plan. Kept common lines with planned 1, 7, 11 and 13 Old Fulton and 11 Front, including where generated Old Fulton rear edges temporarily fall short. Retained the intermediate recessed neighbor. Two metre replacement square catches only command 27 at (-0.02,0.03). Clip inside east edge only for 11 Front's shifted low roof intrusion of about 0.28 m. Estimated sash dimensions, cornice, storefront divisions, west return bay count, bridge and rear openings, upper cladding, terrace rails, plantings and roof fixtures. No applied graphics.\n\nFinal wall check, 2027-01-02. The block includes NYPD Brooklyn Property Office and 13 Old Fulton Street. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190, BBL 3000357501 (base BBL 3000350016)",
+      "use": "Projected outline and centroid, height cross-check and status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000357501, DOITT 194375, BIN 3391190",
+      "use": "Address, six floors, residential and commercial units and age discrepancy.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375, BIN 3391190, BBL 3000357501",
+      "use": "Registered roof tiers and anchor, new-york/3/-1_-8/27.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58291, BIN 3000080",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/13.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58291, BIN 3000080",
+      "use": "Generated neighbor edge and registration check, new-york/3/-1_-8/13.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 849969, BIN 3000075",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/16.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 559903, BIN 3000076",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/17.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 559903, BIN 3000076",
+      "use": "Generated neighbor edge and registration check, new-york/3/-1_-8/17.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/18.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "Generated neighbor edge and registration check, new-york/3/-1_-8/18.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 752485, BIN 3000078",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/19.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 752485, BIN 3000078",
+      "use": "Generated neighbor edge and registration check, new-york/3/-1_-8/19.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1282106, BIN 3425340",
+      "use": "Adjoining footprint and replacement exclusion check, new-york/3/-1_-8/30.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/4-water-street-brooklyn-3391190",
+      "use": "BuildNYC identifies Fulton Ferry Landing Condominium at this BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/4-water-street-brooklyn",
+      "use": "StreetEasy six-story condo and 2007 date, recent residential activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/dining/",
+      "use": "DUMBO business directory places Ignazio’s at No. 4 and Shake Shack at No. 2."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/0/9a3e5dd5-0765-4a2c-b4da-bcbe1c4c764f/origin.webp",
+      "use": "Compass street photograph, 2020 file metadata. Seven segmental heads per upper row below a dark bracketed cornice. Number 4 doors then cross-braced wooden garage and black shopfront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://eatthisny.com/wp-content/uploads/2025/01/IMG_4723.jpg",
+      "use": "Eat This NY, 2025 publication. Restaurant corner with divided transoms, low opaque kickplates, industrial lamps and narrow guards at residential sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://1.bp.blogspot.com/-YJI76TSo4kA/XvFPf9w7_1I/AAAAAAAAYqc/iBCPGAhS9n8GiF_7PEijJnrfTJHlOSnuwCLcBGAsYHQ/s1600/20200515_154035.jpg",
+      "use": "Blogger hosted photograph dated 2020 by filename. Inset restaurant door, pale sash crosses, red brick arches and projecting sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/9f/d6/7a/caption.jpg?h=-1&s=1&w=1100",
+      "use": "Tripadvisor visitor photo, year unknown. No. 4 on restaurant door and double row of transom lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up imagery, level 20 columns 308764–308767 rows 394280–394282. Broad light northwest terrace against Old Fulton row, two nested angled setbacks, darker high roof with pale equipment strip toward bridge, narrow low rear. Qualitative only."
+    }
+  ]
+}
