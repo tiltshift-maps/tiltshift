@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/114-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1909 Merchants’ Exchange Building, 114–116 Fifth Avenue / 2–6 West 17th Street. One 18-storey office building. NYC plan in tile metres rotated -29.093 degrees, 53.175 by 27.109 m with stepped south court. Collinear points consolidated to millimetre precision. The old mesh extends about 0.74 m into 110 Fifth's new envelope. Corrected CityGML by about -0.56 x, +0.74 y locally to the footprint, keeping the street fronts and the 26.825 m party edge at y -14.513 in both meshes. Adjoining custom projection matches within 0.005 m, top 56.55 m. Its temporary generated counterpart ends around -15.25. No cuts. A 3 m square catches only 225 at (0.019,-0.007), clear of 223 at (2.53,-28.94). Used generated roof planes 80.2, 83.2, 84.2, 85.4 and 87.3 m in preference to single footprint figure 255.14 ft (77.77 m). Estimated floor spacing, relief, rear openings, side bay subdivisions, service doors, tank forms and plant including 89.96 m high point. Omitted interior connection, lettering and fine carving.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 105730, BIN 1015394",
+      "use": "Location, recessed south plan and shared wall, construction year and height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180051",
+      "use": "Office class, address, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 105730, BIN 1015394",
+      "use": "Roof planes, registration and replacement anchor at 3/-1_-1/225.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 561436, BIN 1015393",
+      "use": "Adjoining generated survey wall and anchor check at 3/-1_-1/223.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 201–203 and address index. Block 818 lot 51, aliases, 1909 date, historical link to 110, materials, five and eight bays and removed top cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ll-holding.com/portfolio/114-fifth-avenue/",
+      "use": "L&L Holding current portfolio confirms current name, office use and 18 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2014/03/114-fifth-avenue.jpg",
+      "use": "Commercial Observer, 2014 upload, 2015 article, exposure date unknown. Fifth Avenue street view shows the narrow outer openings, intermediate paired lights and staggered three balconies above tall shops alongside 110."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/10/buildingphoto6.jpg",
+      "use": "CoStar Group via Commercial Observer, 2017 upload, 2019 article, exposure date unknown. Corner view shows pale masonry, broken portal pediment, repeated arches down 17th, strong corbel course and three great round heads on Fifth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308766–308770 rows 394146–394149. Pale open roof on corner, dark southern and western blocks, two round tank tops near a bank of equipment, small vent cluster on avenue half. Visual checks only."
+    }
+  ]
+}
