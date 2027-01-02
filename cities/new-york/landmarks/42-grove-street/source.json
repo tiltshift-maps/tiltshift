@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/42-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "42–44 Grove, the six-story 1914 apartment house with Buvette at 42. PLUTO lists one 42 by 86 ft building. Used the photogrammetric outline instead of nominal dimensions, rounded about a centimetre in axes rotated -156.71 degrees. Front 12.42 by 7.18 m and rear stem 8.21 by 19.27 m, 26.45 m overall. Tile 3/-2_-2 command 290 anchor (-0.008,0.008) alone in 1.6 m square. CityGML lies about 0.25 m towards 40 and 0.90 m rearward. Registered both levels to the footprint including the 7.18 m shared wall at x=6.396. No intrusion from 40, its temporary generated wall starts at x=6.62 and about 0.9 m back, leaving a 0.23 m gap until replacement. Other side open. No cuts. Kept CityGML 21.3 m field and 24.8 m raised plane (4.84 by 2.92 m on stem edge) over a single nominal footprint height of 23.39 m. Estimated skylight cap to 25.14 m at both levels. Pale roof squares interpreted as capped housings, function and detail uncertain. Storefront right bays, six-window rhythm behind the ironwork, sash and trim colors, floor spacing, rear and court windows, vents, roof fixtures and brick tones are estimates. Earlier upper facade presumed retained. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681513, BIN 1010016, BBL 1005880018",
+      "use": "Photogrammetric T outline, rotation, origin, construction year and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880018, BIN 1010016, DOITT 681513",
+      "use": "42 Grove Street, C7, one building, six floors, 1914 and frontage/depth checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681513, BIN 1010016, BBL 1005880018",
+      "use": "Tile 3/-2_-2 command 290, roof and raised enclosure planes, replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 635607, BIN 1010015, BBL 1005880017",
+      "use": "Common edge with planned 40 Grove from adjacent survey comparison only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 635607, BIN 1010015, BBL 1005880017",
+      "use": "Command 289, temporary generated wall clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyclandmarks.lunaimaging.com/MediaManager/srvr?mediafile=/Size4/NYClandmarks~2~2/2169/LP0489_651_40-48GroveSt.jpg",
+      "use": "NYC LPC, Greenwich Village designation 1969, exact photo year unknown, LP0489_651. Identifies 42–44 between 40 and the open gap to 48. Blank flank, full run of iron balconies with diagonal stairs, light keyed window heads and deep bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.cntraveler.com/photos/5a8335ae86e4b63c297d47db/master/w_1024%2Cc_limit/buvette-cr-courtesy.jpg",
+      "use": "Condé Nast Traveler, courtesy Buvette, capture year unknown. Door marked 42 between low dark framed displays, four upper transoms, left grille, cream fascia and brackets under iron escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/561d6ec2e4b0d4b5e86007b9/1597011370806-ZHOLQBQZK0FECYUZCNSL/BUVETTE%2BSTOREFRONT.png?format=1000w",
+      "use": "Meghan Farrell, 2020 upload, capture year unknown. Open café door, brass pull, bench seating, shaded brick and pale paneled pier with corbel beside the entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ilovebuvette.com/eat-drink-newyork-location",
+      "use": "Buvette New York, current location page, checked 2027. Confirms 42 Grove Street and adjoining dark double doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/42-grove-street/76935",
+      "use": "CityRealty 2026 listing text only, alternate 44 address and café occupancy. Used city construction date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394167–394169 columns 308733–308735. Red brown T roof next to white 40, gap to east, transverse central rise, pale square tops and darker elongated roof fittings."
+    }
+  ]
+}
