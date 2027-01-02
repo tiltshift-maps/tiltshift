@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/25-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC Open Data, City of New York. Rufus D. Smith Hall at 25 Waverly Place, also 251–253 Greene Street. One nine-story W6 building, 1900 in both datasets. Footprint vertices projected through the pack scale reduce to a 10.438 by 31.56 m rectangle to within 4 mm at -32.72 degrees. PLUTO's nominal 33.5 by 100.67 feet and BUILDING's 118.02 ft (35.97 m) roof serve as checks. Use tile -1,-2 command 15 CityGML 37.2 m deck and 40 m stepped west lift house, translated about -0.60 m along Waverly and +0.70 m up Greene to register with the footprint. A central 4 by 8 m replacement takes only the anchor at local (0.02,0.01). No cuts. Both meshes meet planned 1 University Place on x=-5.219 and part of 5 University Place at y=15.78 up to x about -0.18. Generated commands 16 and 93 temporarily intrude about 0.58–0.63 m and 0.71 m respectively (walls at x=-4.64 to -4.59 and y=15.07). Keep these intact pending full replacements. Historic facade interpretation with estimated buff masonry and trim, grouped window subdivisions, simplified portals and escape flights. Current door treatment and exact stair layout uncertain. Plain party and rear walls. Central plant, vents and tank shape, siting and elevation estimated visually with a 45.16 m peak in both meshes. All photographic material for visual facts only. Both scales retain the same dark window surrounds, sash bars and arch subdivisions. Overview substitutes flat sill faces for projecting returns. Batch silhouettes now confirm both University Place boundaries within 1 cm at the shared edges.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 699826, BIN 1008835",
+      "use": "Rufus D. Smith Hall position, edges, height and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005480021",
+      "use": "25 Waverly Place lot, use and nine floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 699826, BIN 1008835",
+      "use": "Roof tiers and anchor at command 15.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 751242, BIN 1008832",
+      "use": "Check planned University Place party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 751242, BIN 1008832",
+      "use": "Check temporary generated wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 169996, BIN 1080105",
+      "use": "Check planned University Place party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 169996, BIN 1080105",
+      "use": "Check temporary generated wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/jpg/nynyma_rec0040_1_00548_0021.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940, Manhattan 548-21. Number 25 over both Waverly entries, single plus triple upper bays, layered arch and small arched attic lights, rusticated base and Greene escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/jpg/dof_1_00548_0021.jpg",
+      "use": "NYC Department of Finance via 1940s.nyc, 1980s, exact year unknown. Low-resolution color tax frame shows pale corner shaft above darker courses, projecting crown, large end arches and escape still in place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/planning/download/pdf/applicants/env-review/nyu_core/08_feis.pdf#page=30",
+      "use": "NYC Planning NYU Core FEIS figure 8-20 photo 33, sheet dated 2011. South along Greene, blank high rear return, light projecting cornice, dark fire escape and elevated cylindrical tank behind Weinstein Hall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7096/25-Waverly-Pl-New-York-NY-10003/",
+      "use": "PropertyShark, undated. Smith Hall and Greene frontage aliases only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up, level 20 columns 308761–308763 rows 394174–394177. Narrow corner roof against taller University Place building, warmer Waverly end, dark central rectangular housing, clustered mechanicals and round tank toward rear beside lower adjoining roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/25-waverly-place-1008835",
+      "use": "BuildNYC permit index, 2026 Smith Hall alteration activity at 25 Waverly Place, confirmation of continued use only. Latest entrance finishes uncertain."
+    }
+  ]
+}
