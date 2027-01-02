@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/5-front-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "5–7 Front Street, Fulton Ferry. One mixed-use building with Titán at 5 and residential entrance at 7, formerly home to Gran Eléctrica and historically associated with Long Island Insurance Company. PLUTO dates it to 1834, exact construction date uncertain. Projected NYC footprint is 8.685 m across at 23.2175 degrees north of east, 15.70 m deep plus a 3.88 by 4.54 m rear west return. Collinear points consolidated to millimetre precision. NYC height 41.051 ft (12.51 m), tile CityGML masses 13.3 and 9.5 m. Used these as ridge and return heights, estimating eaves at 11.52 and 11.32 m, stack tops up to 13.91 m. Placed both levels on NYC plan, correcting tile main mass about +0.25 m along frontage and +0.90 m rearward. Local anchor -0.014,0.005 alone inside 2 m replacement. Pending 27 Old Fulton shares west line from front to local y 8.22. Command 11 anchor about -10.22,-1.13 retained. Its rounded edge crosses about 1 cm onto our side toward rear, narrow interior cut there only. East side open. Roof slope, skylights, flues, equipment, three stoops, trim, colors, sash dimensions and especially obscured rear openings are interpretive estimates. Yard excluded. Frame 420 brings the front closer in portrait to limit tree occlusion. No lettering or imagery reproduced.\n\nFinal wall check, 2027-01-02. The block includes Long Island Safe Deposit Company Building (Grimaldi’s). That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 201625, BIN 3000081",
+      "use": "Target plan, orientation, surveyed height and position on BBL 3000350049",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350049",
+      "use": "5 Front Street, three stories, mixed use, recorded year 1834",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 201625, BIN 3000081",
+      "use": "Main and rear roof levels and registration check via tile -1_-8 command 12",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 31344, BIN 3000072",
+      "use": "Adjoining 27 Old Fulton Street / 1 Front Street shared wall and anchor check via command 11",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://dumbo.nyc/buildings/",
+      "terms": "reference-only",
+      "use": "DUMBO Improvement District, undated building history. Paired address 5–7, former insurer and Gran Eléctrica, distinct from 1 Front."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.titan-nyc.com/",
+      "terms": "reference-only",
+      "use": "Titán restaurant, current address 5 Front Street, checked 2027-01-01."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nbktimes.com/radar-images/titan-d6a2dc/03.jpg",
+      "terms": "reference-only",
+      "use": "Titán via The New Brooklyn Times, 2026. Doors marked 5 and 7, divided restaurant door versus paneled center entrance, black lamps and stone capitals."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2017/08/brooklyn-architecture-7-front-street-fulton-landing-dumbo-10-1-of-1.jpg",
+      "terms": "reference-only",
+      "use": "Susan De Vries, Brownstoner, 2017. Oblique view shows blind buff gable with two stacks and rear duct, pale lower wall and iron rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2017/08/brooklyn-architecture-7-front-street-fulton-landing-dumbo-9-1-of-1.jpg",
+      "terms": "reference-only",
+      "use": "Susan De Vries, Brownstoner, 2017. Street elevation shows five upper bays on each floor, white lintels, three entries alternating with display windows and taller adjoining bank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308766–308768 rows 394282–394284. Light front roof and gray rear slope with two aligned dark skylight surrounds, exposed east edge beside open drive, angled neighbor west, shaded return toward trees. Qualitative only."
+    }
+  ]
+}
