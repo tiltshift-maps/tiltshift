@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/100-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "J Condominium (J Condo), 100 Jay Street. One 2006 building on BBL 3000537501, BIN 3391186, DOITT 1014182. NYC outline reduced to direction changes, 83.22 m along the block by 35.32 m maximum, local north rotated 2.622 degrees clockwise. CityGML podium corners average about 0.16 m east and 0.90 m south in that frame, so roof tiers are shifted west and north to register to BUILDING. No shared walls or planned adjoining lots. Single 6 m square around command 73 anchor, no cuts. Survey roof 326 ft (99.36 m), modeled main crown 100.1 m and tank top 107.4 m from tile, with terraces at 87.1, 90.5, 93.9 and 97.4 m. PLUTO 31 floors used as two podium levels plus 29 tower rows, although Hudson counts 33 and reports completion in 2007. Estimated floor divisions, faceted sail curvature and returns, balcony depths, podium slope, colors, shop divisions, deck planting, tank support and mechanical layouts. Original geometry, no imagery embedded.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1014182, BIN 3391186",
+      "use": "Plan, placement, 326 ft roof and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1014182, BIN 3391186",
+      "use": "Matched CityGML roof planes in new-york/3/0_-9/73, tower setbacks, equipment heights and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000537501",
+      "use": "Lot identity, 100 Jay Street, year, floors and building count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsoninc.com/media/filer_public/00/11/001100a5-81b6-40be-916d-da672cabaf1b/j_carousel_1.jpg",
+      "use": "Hudson Companies, 2018 image metadata, exposure year unknown. Jay and York street view shows a silver ribbed clerestory over tall gridded glazing, brown piers and a shutter on York."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsoninc.com/media/filer_public/7e/2b/7e2b6896-987b-4725-9f0c-88310fe46648/j_carousel_2.jpg",
+      "use": "Hudson Companies, 2018 image metadata, exposure year unknown. Bridge view shows three staggered glazed leaves above punched red brick and a tall corner window stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsoninc.com/media/filer_public/a8/81/a881a1d5-b185-438d-a6f1-2f6459f3632c/j_hero.jpg",
+      "use": "Hudson Companies, 2018 image metadata, exposure year unknown. Jay elevation shows two balcony runs, pale slab edges, narrower slots on the podium and the garage opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsoninc.com/media/filer_public/dc/05/dc055db0-129b-4c66-b354-094449d440d1/j_carousel_3.jpg",
+      "use": "Hudson Companies, 2018 image metadata, exposure year unknown. Street-level entrance photograph confirms number 100, suspended projecting hood, double-height glass corner and dark masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsoninc.com/projects/j-condo/",
+      "use": "Hudson Companies project account. West sail, commercial frontages on Jay, Front and York, 33-story description and completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/j-condominium-100-jay-street/review/41201",
+      "use": "CityRealty review identifies 136 Front Street and 99–103 York Street as aliases and three angled glass projections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/j-condominium",
+      "use": "Current listings confirm J Condominium at 100 Jay Street in Dumbo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://culturenow.org/site/b2e4cf2a-a5b6-4317-b198-5c52f8888672",
+      "use": "CultureNOW confirms Jay and Front entry court, 31-story description and sloped health club roof at York."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI orthophoto 2024, level 20 columns 308783–308787 rows 394283–394288. North-up view confirms separate bridge-side building, curved west edge, terraces stepping down south, tank on central raised block, light equipment clusters, pale paved deck and gray York pavilion."
+    }
+  ]
+}
