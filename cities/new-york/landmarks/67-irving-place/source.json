@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/67-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "67 Irving Place (also 67–69), the surviving 1910 printing loft undergoing residential conversion. Permanent fabric before the conversion, with the 2024 roof rather than proposed terrace. NYC footprint projected into city metres gives 13.928 x 24.281 m at 60.93963 degrees CCW, simplified collinear vertices and sub-2 mm rounding. PLUTO nominal 46 x 80 ft and 12 floors. Roof attribute 148.73 ft (45.33 m), using CityGML deck 45.5 m and 49.1 m bulkhead. Generated corners shifted about 0.55 m streetward and 0.74 m toward 65, so registered bulkhead back to footprint and held both planned walls at local x +/-6.964. Replace only command 134 near (0.02,-0.01) in east/north metres. Generated 65 stops short, leaving a temporary seam. Generated 71 crosses into the lot so cut its intrusion only inside the north edge over shared depth. Rear command 98 clears by about 1.2 m. Storey spacing, panes, entry and canopy, trim, abstract fluting in place of figural decoration, unseen north and rear fenestration, parapets, lantern, mechanical units and tank (estimated peak 50.78 m) interpreted. No temporary scaffolding, graphics or proposed new finishes.\n\nFinal wall check, 2027-01-02. The block includes 71 Irving Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 447480, BIN 1017869, BBL 1008740017",
+      "use": "Photogrammetric perimeter, placement, roof height and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740017",
+      "use": "Lot 17, block 874. Address, D6 class, 12 floors and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 447480",
+      "use": "Full detail tile 0_-1 command 134. Main deck, bulkhead, registration and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 772943, BIN 1017868",
+      "use": "Check common line with 65 Irving Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 772943",
+      "use": "Check generated wall at 65 Irving Place, tile 0_-1 command 133.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848803, BIN 1017870",
+      "use": "Check common line with 71 Irving Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848803",
+      "use": "Check generated wall at 71 Irving Place, tile 0_-1 command 233.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 320203",
+      "use": "Check clearance behind rear wall, tile 0_-1 command 98.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ma.com/67-irving-place.html",
+      "use": "Morris Adjmi Architects, undated. Identity, surviving 12-storey printing factory and residential restoration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/67-irving-place-manhattan",
+      "use": "LeaseMark, 2026/27 listing. Check 67–69 Irving Place address alias for same lot only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2025/12/renderings-reveal-office-to-residential-conversion-of-67-irving-place-in-gramercy-park-manhattan.html",
+      "use": "New York YIMBY, December 2025. Block between East 18th and 19th, former WeWork, conversion underway and completion anticipated 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/03/67-irving-place-photo-costar-group.jpg",
+      "use": "CoStar Group via Commercial Observer, published 2017, capture unknown. Oblique street photograph shows two-storey coursed base, brown spandrels, canopy, sparse south windows within contrasting bands and rear rooftop tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/04/Avi-Shemesh-Shaul-Kuba-67-Irving-Place-credit-PropertyShark.jpg?crop=1&h=489&quality=80&w=763",
+      "use": "PropertyShark via Commercial Observer, published 2025, capture unknown. Street photograph at right shows ten stacked rows of two, five and two sashes, pale panelled piers, three poles and bracketed green curved crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20, rows 394151–394153 columns 308783–308786. Tall second roof north of East 18th on west side of Irving. Gridded central light toward north side, round tank by rear north corner, pale adjacent bulkhead, small curb lights and south plant. Visual checks only."
+    }
+  ]
+}
