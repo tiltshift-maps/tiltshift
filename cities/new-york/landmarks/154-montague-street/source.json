@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/154-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "154 Montague Street, Brooklyn Heights. One mixed-use brownstone, PLUTO three floors interpreted as parlor and two upper stories above street retail. Footprint projected in pack metres about its centroid is 7.148 by 17.108 m at -19.95 degrees (collinear subdivisions merged, rounded within 3 mm). Prefer survey to nominal PLUTO 25 by 55 ft. Roof 54.853 ft = 16.72 m above grade. Estimated highest flue cap 17.63 m. Local x +/-3.574 shared with planned 152 and 156 at both levels. Tile 3/-1_-10 command 381 anchor (-0.013,-0.017) alone inside 1 m square. Command 383 west party face -3.581 to -3.564, up to 1 cm temporary intrusion from rounding. Command 379 east face 4.002 to 4.024, temporary gap 0.43-0.45 m with front about 0.79 m behind the survey. No cuts or displacement for either pending replacement. Upper brownstone tone, retention of historic hoods and stoop, rail layout, shop divisions behind scaffolding, story heights, courtyard windows and roof fixtures are estimates. Temporary scaffolding and lettering omitted. Original geometry, photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 582631, BIN 3002088, BBL 3002490038",
+      "use": "Constructed outline, orientation, centroid, mask and roof elevation above grade for 154 Montague.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490038",
+      "use": "Confirm 154 Montague Street, one S9 building, three recorded floors and 1879 record year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 129733, BIN 3002087",
+      "use": "Check common west wall with 152 Montague.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 246232, BIN 3002089",
+      "use": "Check shared east wall and longer lot coverage of 156 Montague.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 246232",
+      "use": "Check temporary generated neighbor offset at 156 via tile -1_-10 command 379 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://hatchingcatnyc.com/wp-content/uploads/2026/08/154Montague.jpg",
+      "terms": "reference-only",
+      "use": "The Hatching Cat of Gotham, 1940 photograph published 2026. Number 154 on broad left parlor display beside 152 at right, raised right portal, bracketed cornice and three hooded openings on each of two upper tiers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/661ee646c2a522697fe39c29_Pearle-Vision.jpg",
+      "terms": "reference-only",
+      "use": "Montague Street BID, Pearle Vision storefront, capture year unknown. Dark green fascia, broad low display with door to its right, framing display overhead and a narrower dark storefront under ironwork at right. Scaffold limits view."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.montaguebid.com/businesses?605707f0_page=2",
+      "terms": "reference-only",
+      "use": "Montague Street BID directory checked 2027. Pearle Vision, Mr. Fix and framing businesses listed at 154."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pearlevision.com/en-us/stores/ny/brooklyn-heights/7874/",
+      "terms": "reference-only",
+      "use": "Pearle Vision Brooklyn Heights, current retail address at 154 Montague verified 2027."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394314-394316 columns 308766-308768. Gray mottled flat roof between paler roofs, small dark rectangular features and edge projections, aligned front and similar rear extent to west neighbor, longer development east. Fixture types uncertain."
+    }
+  ]
+}

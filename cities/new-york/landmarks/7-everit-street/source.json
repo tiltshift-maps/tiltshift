@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/7-everit-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Detached former stable, now 7 Everit Street co-op, Fulton Ferry Historic District. PLUTO reports 1925 and a 1980 alteration, but historical reporting suggests older fabric. The 192.45 m² footprint gives a 23.94 m axis at -22.896 degrees, 6.80 m Everit face and 9.44 m rear with a 2.64 m shoulder. Collinear runs squared within 3 mm. CityGML in tile 3/-1_-8 is displaced about +0.48 m along and -0.80 m across this axis. Restored the outline and roof breaks to footprint coordinates, with 12.6 m front, 15.3 m middle and 12.8 m end roofs. Estimated flues reach 16.37 m. Both levels share the same envelope and room choices. A 2 m square covers only command 3 at local (0.01,-0.02). Nearest north wall clears by about 4.6 m. No adjoining mesh, cuts or shared walls. Estimated arch, hoist, parapet, trim, colors, window spacing and chimney heights. Obscured side and rear openings are conjectural. Terrace rails, plant, skylight and roof seams are simplified interpretations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 574074, BIN 3001474, BBL 3002010004",
+      "use": "Photogrammetric outline, centroid, axis, mask and roof check against 50.024762 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 574074, BIN 3001474, BBL 3002010004",
+      "use": "Roof tiers and breaks from registered CityGML faces in 3/-1_-8 command 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002010004, DOITT 574074, BIN 3001474",
+      "use": "Lot address, three floors, seven units, co-op class and alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/architecture/building-of-the-day-7-everit-street/",
+      "use": "Suzanne Spellen, Brownstoner, 2015. Former stable and warehouse between Old Fulton and Doughty, stucco finish and residential conversion. Historic date uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/03/7-Everit-St.-SSpellen-1.jpg",
+      "use": "Suzanne Spellen, Brownstoner, published 2015. Old Fulton corner view shows pale walls, staggered broad and slit glazing, raised middle with projecting gray chimney cheeks and metal flue caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/03/7-Everit-St.-SB-PS-1.jpg",
+      "use": "Scott Bintner for PropertyShark via Brownstoner, published 2015. Three upper axes, central loft doors, projecting hoist, gray dentils and shallow peak between end piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/03/7-Everit-St.-SB-PS-2.jpg",
+      "use": "Scott Bintner for PropertyShark via Brownstoner, published 2015. Red 7 at left of segmental double doors, divided upper lites, central dropped key and mostly blank flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/brooklyn-heights/7-everit-street/119653",
+      "use": "CityRealty building profile, checked 2027. Confirms present name and seven-unit residential co-op."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308763–308765 rows 394283–394285. Isolated narrow west end, wider east portion beside open parking, pale transverse high roof, light glazed-looking rectangle on west roof and furnished or equipment-covered terraces at ends."
+    }
+  ]
+}

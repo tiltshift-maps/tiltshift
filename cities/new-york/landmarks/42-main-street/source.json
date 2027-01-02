@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/42-main-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Bridgefront, 42 Main Street, Brooklyn. NYC records give one 2002 building on condo BBL 3000367502 (footprint base BBL 3000360034), ten stories, 21 residential units. Projected footprint about 24.02 by 13.91 m with a rounded SE corner, 2.558 degrees clockwise. Selected the polygon over PLUTO frontage fields. Ground retail, six balcony levels and three recessed floors. CityGML planes 25.7, 37.1 (footprint 120 ft = 36.58 m), 40.5 m. Corrected roof layout about 0.17 m west and 0.92 m north to register to surveyed walls. Front and Main setbacks about 4.5 and 4.4 m. Both meshes meet custom River Front at x -11.808 (projected overlap 0.012 square metres from rounding) and the batch 40 Main custom mesh along y 6.85 from x -2.20 to 12.204 (0.020 square metres projected overlap at rounded precision). Generated 40 Main currently reaches y 5.92 to 5.96, about 0.9 m inside this line, pending full replacement. No clipping. Three metre square mask catches only command 0 at (-0.03,0), excludes 1 (5.01,10.30) and 5 (-28.71,3.35). Window and shop spacing, upper curve interpolation, hidden elevations, capital flare, railings, terrace planters, paving, equipment and finishes estimated. No lettering or image content reproduced. Both base prisms extend from -0.40 m to the unchanged 4.55 m storefront ceiling. The old -0.12 m bottom fell outside the terrain adjustment range and cleared the batch-measured minimum grade (-0.307 m) by 0.187 m. The new bottom embeds 0.093 m there without shifting any facade detail. Local BM05 close 5833 triangles / 6026 compressed bytes, overview 2063 / 3643. Both reach 40.5 m. Tested 390 frame, pitch 23 and bearing -33 for clear views over Front Street. Street-photo dates unavailable.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 948127, BIN 3000085",
+      "use": "Location, full curved perimeter, 120 ft roof check, construction date and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000367502, BIN 3000085, DOITT 948127",
+      "use": "Brooklyn block 36 condo lot 7502, 42 Main Street, 2002, ten floors, one building",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 948127, BIN 3000085",
+      "use": "Tile 3/0_-8 command 0 anchor, survey setbacks, roof and machinery tiers",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 465058, BIN 3000084",
+      "use": "40 Main Street shared line from planned adjoining footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 465058, BIN 3000084",
+      "use": "Command 1 generated intrusion and anchor check for 40 Main Street",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254443, BIN 3329418",
+      "use": "Command 5 west roof heights and registration checked against River Front custom silhouette",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/ea/ea7cfe34898af4cb506975169a758ce74a07556c/bridgefront-42-main-street-00.jpg",
+      "use": "CityRealty exterior 00, capture year unknown. Corner shop glazing, cream piers, paired Front balconies and two tiers of terracotta-colored trumpet capitals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/242caa81b0ffa87185752f0732187b43-cc_ft_960.jpg",
+      "use": "Zillow 42 Main 5A exterior, capture year unknown. Main lobby below six black-railed balconies, beside yellow 40 Main, three-column window grids and dark storefront frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394282\u2013394284 columns 308772\u2013308774. Curved lower terrace on street sides, upper deck with long equipment bank toward north, western neighbor steps down. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/bridgefront-42-main-street/review/44031",
+      "use": "Bridgefront identity, seven lower and four upper flared capitals. Used city year over differing narrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/950283/42-Main-St-Brooklyn-NY-11201/",
+      "use": "Bridgefront alternate frontage 65\u201371 Front Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/dining/",
+      "use": "DUMBO directory confirms 67 Front retail address for corner coffee shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bhsusa.com/for-sale/brooklyn/new-york-city/dumbo/42-main-street-2b-new-york-city-ny-11201/RLS20113652-6275925",
+      "use": "Recent residential listing at 42 Main confirms continued use, south-facing grids and balcony."
+    }
+  ]
+}

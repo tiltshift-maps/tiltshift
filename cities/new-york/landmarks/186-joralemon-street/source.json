@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/186-joralemon-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1922 office building at 186–190 Joralemon Street. BIN 3002548, DOITT 441525, BBL 3002650040. City-projected footprint centroid and simplified collinear vertices yield 451.89 m² and a 19.47 m north front, consistent with PLUTO's 63 ft. Twelve stories. Use the more detailed CityGML massing (47.4 m deck and 50.1/52.3 m west headhouses) over the footprint's single 142.515 ft (43.44 m) value. Cause of discrepancy uncertain. Registered roof corners about 0.12 m west and 0.92 m north back to the footprint, fitting west edges to the wall. Both meshes retain front and rear shared segments with 184 Joralemon (9.91 and 4.79 m) and 50 Court (11.89 and 8.29 m). Generated command 9 temporarily overlaps 4.57 m², command 18 leaves 0.38 m minimum clearance. Both are planned replacements. Only command 13 anchor (0.005,-0.030 m) inside 3 m square mask. No cuts. Floor spacing, ornamental relief, glass colors, court and rear openings, parapets and mechanical units are estimates. No signs reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 441525, BIN 3002548",
+      "use": "Anchor, plan, north facade, roof height and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 441525",
+      "use": "Tile 0_-11 command 13 roof steps and registration check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 743641, BIN 3002547",
+      "use": "Check shared wall segments against planned adjoining footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 743641",
+      "use": "Generated neighbor wall position and height check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49529, BIN 3002549",
+      "use": "Check shared wall segments against planned adjoining footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49529",
+      "use": "Generated neighbor wall position and height check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002650040",
+      "use": "Block 265 lot 40, address, stories, office class, frontage and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=43",
+      "use": "NYC LPC Borough Hall Skyscraper Historic District, p. 37. Block and lot, 186–190 alias, 1921–22 Neo-Gothic design, limestone, terra cotta and metal crown surrounds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpday.com/property/186-joralemon-street/",
+      "use": "Joseph P. Day Realty current property listing confirms office identity at 186."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpday.com/wp-content/uploads/2015/12/186-joralemon.jpg",
+      "use": "Joseph P. Day Realty, 2015 upload path, capture date unknown. West approach, cream crown above buff piers beside red 184."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpday.com/wp-content/uploads/2015/12/186-joralemon2.jpg",
+      "use": "Joseph P. Day Realty, 2015 upload path, capture date unknown. East approach, grey Court Street block against broad buff end pier and narrow shaft lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpday.com/wp-content/uploads/2016/01/186joral_05.jpg",
+      "use": "Joseph P. Day Realty, 2016 upload path, capture date unknown. 186 on suspended metal canopy, twin sconces and brass entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jpday.com/wp-content/uploads/2016/01/J.P.-Day-Realty_web-file-19.jpg",
+      "use": "Joseph P. Day Realty, 2016 upload path, capture date unknown. Street perspective showing 186 beside 184, twin segmental arches, two triplets flanked by singles and dark metal upper spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308770–308772 rows 394321–394323. Pale flat front, raised west block, small scattered vents and deep shaded rear between light wells. Large circular equipment belongs to eastern neighbor."
+    }
+  ]
+}

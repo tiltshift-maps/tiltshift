@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/85-adams-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Beacon Tower, 85 Adams Street at York. One 23-storey condominium, 2006 per PLUTO. NYC footprint in local York axes (-2.62 degrees) rounded to centimetres, 29.48 by 20.25 m podium with a 16.56 by 9.20 m east wing and 1.63 m north jog. Anchor (0.01,-0.02) inside 2 m square replacement, nearest other anchors over 29 m away. Registered roof plan translated about -0.16 m along York and +0.90 m north in these axes, straightening tile quantization to agree with the footprint. Both levels retain the 69 Adams shared line at y=8.67 and x=10.06 return. Its temporary generated edge runs y=8.66 to 8.69 (about 1 cm intrusion west, 2 cm gap east), return x=10.05 to 10.06. No cuts, glazing or projecting trim on that party wall. The low building beyond the east wing is separated by about 5 m. NYC 283 ft roof field (86.26 m) is close to the upper occupied volume, not the screen. Used tile CityGML tiers of 6.2, 24.8, 65.2, 72.6, 80, 83.4, 87.9, 91.5 and 98.2 m including open U crown. Estimated 3.65 m residential rhythm, frame and spandrel dimensions, side windows, podium doors, garage, skylights, roof grid, curbs, tank and machinery. Concealed northern elevation treated as plain party masonry. Photos only for qualitative checks, no imagery or text reproduced. The supplied 69 Adams custom projection follows y=8.67–8.69 and x=10.07–10.08 along the jog, within about 2 cm of the common line. Its projected intersection with the rounded survey outline is 0.024 square metres. No wall shift or cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1078672, BIN 3391222",
+      "use": "Placement, complete perimeter, height reference and mask for 3/0_-9/74.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1078672",
+      "use": "Ten CityGML roof faces in 3/0_-9/74 for stepped heights, tower insets and screen.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000527501",
+      "use": "Brooklyn block 52 lot 7501, address, 2006 construction, one building and 23 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1302439, BIN 3427430",
+      "use": "69 Adams Street only, verify shared north boundary and short jog against generated 3/0_-8/31.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Dumbo,_Brooklyn_brick_building_(2022-05-15).jpg",
+      "use": "Aismallard via Wikimedia Commons, 15 May 2022. Street view across to York side shows asymmetric red shoulders, two pairs of central windows with transoms and a horizontal silver louver crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brooklynbridgepark.org/wp-content/uploads/2020/10/Conversion-Property-Appraisal-Part-2-of-3-final-8-14-2013.pdf#page=93",
+      "use": "Goodman-Marks Associates via Brooklyn Bridge Park, 2013 appraisal p.193 lower photo, capture date unspecified. 85 Adams caption, corner view with broad pale low fascia above glass, inset Adams tower and narrow single-window return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/dumbo/the-beacon-tower-85-adams-street/43378",
+      "use": "CityRealty, December 2026 listing. Current Beacon Tower identity, garage, roof terraces and alternate addresses 87 and 89 Adams and odd 63 through 77 York."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/e9/e95990eca9ce5b7ed43abaed12bd4d27383584e9/the-beacon-tower-85-adams-street-00.jpg",
+      "use": "CityRealty exterior, year unknown. Bridge behind the stepped brick and light metal tower, tall grouped openings and raised central section."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-beacon-tower",
+      "use": "StreetEasy, consulted January 2027. 85 Adams high rise with garage and 23 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394285–394288 columns 308779–308783. Stepped south terraces, pale L-shaped grid and screen around round brown tank and machinery, low eastern skylight by garden and adjoining northern roof."
+    }
+  ]
+}

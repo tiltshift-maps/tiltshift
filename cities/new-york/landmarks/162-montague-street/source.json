@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/162-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One mixed-use building at 162 Montague, Brooklyn. NYC plan in pack metres, 7.99 m wide, 17.02 m deep on east with 1.51 m additional depth west, front runs 19.971 degrees south of east. Retained the stepped survey over nominal PLUTO 27 by 55 ft and used roof height 52.388 ft (15.97 m). Three visible tiers above a partly exposed cellar, allowing rear upper accommodation consistent with PLUTO 3.5 floors. Estimated floor breaks, entry levels, ironwork, bay depth, material colors, rear openings and roof details. No excavation into map ground. Low curved lights suggest the small arcs visible over the facade. Rear casing and vent are illustrative in deep shadow. Highest point 16.71 m at both levels including fan guard. Only tile -1/-10 command 314 within 1.2 m square mask (local anchor 0.032,-0.004). Both meshes follow shared NYC lines with planned 160 west and 166 east. Generated 312 west intrudes 0.41–0.47 m, including higher roof tier, and 316 east leaves 0.40–0.42 m gap. Both generated fronts sit about 0.8 m back. No cuts or shifts for temporary neighbors.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 336298, BIN 3002092",
+      "use": "Target footprint, placement, roof elevation above grade and single replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490042",
+      "use": "Brooklyn block 249 lot 42, address, building count, class, nominal front and depth and fractional floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 124977, BIN 3002091",
+      "use": "Check shared party line with the planned adjoining parcel only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 124977, BIN 3002091",
+      "use": "Check temporary generated neighbor offset and roof heights only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 380228, BIN 3002093",
+      "use": "Check shared party line with the planned adjoining parcel only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 380228, BIN 3002093",
+      "use": "Check temporary generated neighbor offset and roof heights only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/60d0b6c7903979183eb95bd7/627e6b83d2107c0b300337a7_162%20Montague.jpg",
+      "use": "Arya Management, photograph year unknown, former sushi tenancy. Numbered red door under fanlight to right, three top sashes above unequal picture window and tall single, muted rose stone, thin coping and small arcs above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/661edeb3ecf18f911b20593f_Din-Sun-Dumplings.jpg",
+      "use": "Montague Street BID, capture year unknown. 162 plaque, Din above Lichee Nut, dark metal canted shop, lower entry between iron guards, deeply scored base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses/din-soup-dumpling",
+      "use": "Montague Street BID directory confirms Din at 162, consistent with both numbers in its shop photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.aryamgmt.com/properties/162-montague-street",
+      "use": "Property manager confirms continuing mixed residential and retail use at 162 and describes four stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308767–308769 rows 394314–394316. Narrow roof in shadow immediately west of tall red perimeter roof, opposite church. Attached on both sides with short rear and lighter rectangular roof detail. Equipment and roof profile uncertain. Visual checks only."
+    }
+  ]
+}

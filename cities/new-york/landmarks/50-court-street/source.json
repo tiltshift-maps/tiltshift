@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/50-court-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1913 Terminal Building, 46–50 Court Street / 194–204 Joralemon Street, Brooklyn block 265 lot 43. NYC Open Data footprint centroid and 870.4 m² irregular plan with 19.10 m Court and 39.54 m Joralemon faces, preserving stepped rear leg and west notch. PLUTO counts 13 floors but LPC and facade show 12 street levels, used here. Footprint roof 150.04 ft (45.73 m) differs from matched CityGML. Adopt the latter's two explicit surfaces at 49.7 and 53.3 m, interpreting the higher as service housing. Correct near +0.12 east, -0.92 north CityGML displacement by fitting main walls to footprint and translating housing west and north onto south line. Both meshes share 19.15 m with planned 52 Court and west segments about 11.9 and 8.3 m with planned 186 Joralemon. Generated 52 clears within rounding, generated 186 temporarily projects about 8.36 m² inside plan until replacement. No clipping. Only command 18 anchor (+0.02,+0.01 m) in 2 m square. Seven Court bays, estimated Joralemon and service counts, simplified limestone bands, terra cotta relief, arches, dark granite retail and south-end office canopy. Store divisions, colors, floor spacing, rear openings, parapet, tank and plant dimensions estimated. No tenant graphics. The long return uses 15 bays. Tank cap sets both maxima at an estimated 55.89 m. Verified close 9,786 triangles / 6,223 compressed bytes and overview 2,804 / 3,837. Northeast view keeps Court and sidewalk visible while the opposite block screens part of Joralemon.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49529, BIN 3002549",
+      "use": "Photogrammetric plan, centroid, party lines and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002650043",
+      "use": "Address, age, office use and assessment story count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49529, BIN 3002549",
+      "use": "Tile 3/0_-11 command 18 roof tiers, registration and mask anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 441525, BIN 3002548",
+      "use": "186 Joralemon common boundary only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 441525, BIN 3002548",
+      "use": "Command 13 temporary intrusion check only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592861, BIN 3002550",
+      "use": "52 Court shared line and command 23 clearance check only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/downtown/courtstreet/0950courtst.jpg",
+      "use": "Bridge and Tunnel Club, undated street photograph. Number 50 on canopy at left beside lower neighbor, charcoal stone piers, broad retail glass, pale second floor and bracket course. Tenant fit-out may have changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=35",
+      "use": "NYC LPC, Christopher D. Brazee, 2011 designation report, PDF p.35 corner photograph (capture year unspecified) and pp.35–36 entry. Seven one-over-one stacks on Court, long matching return, buff shaft, arched crown with blue accents, narrow surviving cornice. Names, address range, story count, south brick, tank and stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/50-court-street/",
+      "use": "PincusCo, 2026 alteration filing at 50 Court corroborates continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308770–308773 rows 394321–394324. Pale corner roof against western neighbor, dark elongated raised structure along south edge, nearby round tank, equipment and narrow southwest extension. Shadow obscures rear details."
+    }
+  ]
+}

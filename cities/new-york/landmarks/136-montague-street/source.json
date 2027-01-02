@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/136-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "136 Montague Street, Brooklyn Heights. One 1879 C7 building per PLUTO, four principal floors plus exposed lower retail. The photos distinguish Variety Mart (#A), the former Heights Salon above it and the elevated doorway beside 138. No lettering or tenant artwork. The photogrammetric footprint projects to 7.72 by 27.35 m on the city grid, about -20 degrees, versus PLUTO's 25.5 by 60 ft building which does not describe the full low extension. Footprint roof 63.756 ft (19.43 m), tiled CityGML high 19.7 m and rear 4 m. Use 19.43 m deck, coping to 19.69 and estimated skylight peak 20.34 m. Correct command 387 by about -0.44 m across and +0.81 m toward street in local axes. Recess west rear to y -0.48 and east to -7.40, split x -0.38. Retain survey frontage y 13.68 and west boundary x -3.87 to -3.85 in both meshes. Pending 134 agrees there, its interim generated walls reach x -3.42 to -3.44 (about 0.43 m inside) up to 16.7 and 4.1 m. On east bridge the roughly 0.44 m registration gap to the existing 19.2 and 4.4 m walls at x 4.27 to 4.30 only between y -13.06 and 12.88. Keep the west rear sash and sill inside the temporary wall. No cuts. Two metre square mask isolates anchor (-0.02,0.02), adjacent anchors (-7.52,0.35) and (7.77,0.72). Facade relief, arch curves, stair run, rear openings, roof fittings, colors and room lighting estimated. Lower shop simplified at grade. Present upper shop occupancy uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 20480, BIN 3002081, BBL 3002490029",
+      "use": "Photogrammetric plan, street line, roof height and placement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490029, BIN 3002081, DOITT 20480",
+      "use": "Lot address, year, classification and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 20480, BIN 3002081, BBL 3002490029",
+      "use": "Tile -1_-10 command 387, two roof levels, rear step and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808069, BIN 3002080",
+      "use": "134 Montague shared west line and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808069",
+      "use": "Command 388 temporary west wall intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96887, BIN 3335933",
+      "use": "Eastern adjoining building identification and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96887",
+      "use": "Command 416 adjoining east wall surfaces at both heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/8de365009a57f972676835adee0d9850e3c064bb_img_1_065b6/origin.jpg",
+      "use": "Compass, 138 Montague, capture year unknown — Full row photograph. Immediately right of numbered 138, three segmental bays by three tiers, shorter attic windows, paneled frieze and distinct close brackets, stairs left of gray shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/HeightsSalon.jpg",
+      "use": "Brooklyn Heights Blog, Mary Kim, October 2020 — Brownstone surrounds, paired sill supports, multi-light sash, pediment and iron landing beside blue-gray two-level storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/archives/91860",
+      "use": "Brooklyn Heights Blog, October 2020 — Identifies former Heights Salon at 136 and Five Guys at 138."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/dscn0020.jpg",
+      "use": "Brooklyn Heights Blog, July 2010 — Broad parlor display under three transoms over divided fascia for lower hardware shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses?605707f0_page=2",
+      "use": "Montague Street BID, undated — Variety Mart listed at 136 Montague Street #A."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/660abeaef59271e8c92dd750_LTah8kagSketjGg3KfKZ.jpeg",
+      "use": "Montague Street BID, undated — Blue gray lower retail surround, door left of broad display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 — North up level 20 rows 394313–394316 columns 308763–308766. Narrow light roof between more cluttered west roof and wide twin-bay east roof. Gray front patch with pale strip, dark curb features, rear step and pale low rear cap. Visual only."
+    }
+  ]
+}

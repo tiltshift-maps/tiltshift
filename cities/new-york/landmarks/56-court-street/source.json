@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/56-court-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "54–56 Court Street, a seven-story 1927 condominium. NYC footprint projected at -19.9062 degrees, 11.93 m frontage and 19.15 m depth, collinear subdivisions omitted. PLUTO dimensions are lot descriptors. The 82 ft (24.99 m) nominal height differs from the 27.8 and 32.6 m CityGML levels. Use those levels for the crown and stair/elevator housing, estimating deck at 26.55 m and Gothic tips at 30.16 m. Registered main roof spans local x -9.16 to 9.99 and y -6.80 to 5.16. Correct roughly +0.41 x and -0.83 y displacement back to the footprint including the penthouse. Both meshes meet planned 62 and 52 Court along y -5.962 and +5.964. Temporary generated south wall at -6.76 to -6.79 leaves about 0.81 m gap, north at 5.94 to 5.95 intrudes about 0.02 m below 15 m. No cuts. Only command 41 anchor near (0.02,-0.02) inside 3 m square, adjoining anchors at y -17.59 and 9.27. Facade proportions, simplified tracery, fire escape, storefront colors and doors, secondary roof structures, equipment, rear and north windows estimated. Shop treatments reflect historical photos, current tenancies not depicted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 12173, BIN 3397831",
+      "use": "Survey outline, alignment and nominal 82 ft roof at BBL 3002657502.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 12173, BIN 3397831",
+      "use": "Tile 3/0_-11 command 41, replacement anchor and two roof levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002657502, DOITT 12173, BIN 3397831",
+      "use": "Brooklyn lot identity, 1927 construction and seven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592861, BIN 3002550",
+      "use": "52 Court north party line and command 23 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 332619, BIN 3002552",
+      "use": "62 Court south party line and command 19 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 332619, BIN 3002552",
+      "use": "Compare south generated wall offset and height only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=37",
+      "use": "NYC LPC, Christopher D. Brazee, 2011 designation report (individual exposure date unspecified). 54–56 Court, two unequal pointed arches, three paired bays, left escape, pale brick and terra cotta with finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=36",
+      "use": "NYC LPC, Christopher D. Brazee, 2011 report, photo of 52 Court. At left the 56 awning, north corbel, projecting pale shaft, upper sash and exposed return meet the short neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=38",
+      "use": "NYC LPC, Christopher D. Brazee, 2011 report, 58–64 Court. Right edge shows south pinnacle and escape against taller plain facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/56-court-street-brooklyn/4b?similarHDP2=1",
+      "use": "StreetEasy, September 2026 listing history for 4B confirms continued condo use at 56 Court Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308771–308773 rows 394322–394324. Pale roof between long southern roof and narrow dark northern roof, raised south-central housing with lower west attachment, tan front patch, light rectangles and grouped equipment. Visual facts only."
+    }
+  ]
+}
