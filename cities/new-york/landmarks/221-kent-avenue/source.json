@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/221-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "58 Met / 58 Metropolitan Avenue, Williamsburg. PLUTO lists one seven-story building with 50 residences at 221 Kent Avenue (2008 versus footprint construction year 2011). Local axes rotated -38.31 degrees from the pack projection. Survey plan 1154.47 m² with 46.85 m on Kent, 20.60 m on Metropolitan and 23.22 m on North 1st plus a clipped corner. Collinear survey points combined. Roof 72.2813 ft (22.03 m) assigned to the seventh floor roof. Generated command 110 at the local origin is the only anchor in a 4 m square. North 1st neighbor command 45 is 8.4 m high, anchor about 22 m away. Follow its 28.59 m edge at the garage and southern wing (south corner within 0.011 m, moving outward up to 0.067 m at its north end), then return to the surveyed jog. No cuts. No adjacent custom or pending wall. Estimated court deck at 3.65 m, sixth roof 19.02 m, penthouse extents, stair and plant to 24.05 m, terraces, opening widths, apron colors, doors and planters. North 1st and court openings and garage placement inferred. No readable house numerals assumed. Night occupancy set by room_window at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1117257, BIN 3335746",
+      "use": "Target BBL 3023637502. Position, perimeter, height and construction record.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023637502",
+      "use": "221 Kent Avenue lot identity, floors, year and unit count for BIN 3335746.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 626767, BIN 3062433",
+      "use": "North 1st neighbor, tile 4_-5 command 45. Fit shared wall to generated edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.apartments.com/58-metropolitan-brooklyn-ny/x46x74m/",
+      "use": "Apartments.com, identity check linking 221 Kent with 58 Metropolitan, seven stories and 50 units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/58-met",
+      "use": "StreetEasy, current condo name, Metropolitan Avenue address and listings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2f/2f9ef270a714a71f7f3297e7bb3a1e818f25e4f4/58-metropolitan-avenue-00.jpg",
+      "use": "CityRealty 58 Metropolitan Avenue gallery 49191, photo 00, capture year unknown. Kent view from Metropolitan shows alternating wider and narrower multi-light openings, bronze aprons, opaque base glazing, brick portal and raised planting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/160ace52b758d3653e8d90f97beaff86-full.webp",
+      "use": "StreetEasy 58 Met unit 2B, Zillow photo hosting, capture year unknown. Metropolitan Avenue sign at the corner. Five bays across the short face, three at the upper step, Kent step starts farther down the block, thin dark coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/58-met/2b",
+      "use": "StreetEasy, listing identifying the corner photograph as 58 Metropolitan Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/03/03b55f4d39ceb99884aafcc00308eb913c32c58d/58-metropolitan-avenue-04.jpg",
+      "use": "CityRealty 58 Metropolitan Avenue gallery photo 04, year unknown. Paved roof seating area with terrace partitions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308848–308851 rows 394226–394229. Kent spine, two returning arms around a lower east court, divided terraces, pale mechanical clusters toward Metropolitan and separate long pale roof on North 1st. Qualitative only."
+    }
+  ]
+}
