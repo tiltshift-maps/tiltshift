@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/150-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Brooklyn Heights mixed-use rowhouse. NYC footprint in city metres rotated -19.970605 degrees, 7.67 m frontage by 25.26 m overall with west notch and 4.97 m rear wing. PLUTO 25 by 84 ft, 4 stories. NYC roof 52.24 ft (15.92 m), tile 380 CityGML 16.3 and 4.4 m tiers. Kept 15.92 m deck with 16.3 m parapets, estimated fans to 16.905 m. Registered tier break at local y -5.70 from notch and 152 corner. Generated main roof offset about +0.42 m along street and -0.82 m in depth, corrected to real footprint on both sides and levels. Planned 148 shares west edge x -4.18 to -4.17, temporary 382 upper wall intrudes 0.42–0.45 m and stops 0.85 m short of front. 152 shares east x 3.49 to 3.50 within tile rounding (~1 cm). No cuts. 1.6 m square mask around anchor (-0.03,0), adjacent anchors (-8.01,-0.90) and (7.45,2.85). Street glass, entry and metal ledge informed by photos. Three upper sash axes, hood profiles, bracketed cornice, rear openings, floor divisions, colors, depth of roof recess and mechanical details estimated. Photos do not resolve upper trim or rear elevations. No textures or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 43810, BIN 3002086, BBL 3002490036",
+      "use": "Photogrammetric polygon, orientation, placement, ground and roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490036, BIN 3002086, DOITT 43810",
+      "use": "Brooklyn block 249 lot 36, address, four stories, 1879 and mixed use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 43810, BIN 3002086, BBL 3002490036",
+      "use": "Roof tiers and anchor from 3/-1_-10 command 380. Check adjoining DOITT 319937, BIN 3002085 command 382 for temporary offset.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 319937, BIN 3002085",
+      "use": "148 Montague west party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 129733, BIN 3002087",
+      "use": "152 Montague east party line and generated command 383 check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://coopersquared.com/wp-content/uploads/2025/03/Housing-works.jpg",
+      "use": "Cooper Squared, Alessia Girardin, April 2023. Number 150 on center shop door, black kick plates and tall flanking panes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2019/10/housing-works-brooklyn-heights-montague-street-2019-4.jpg",
+      "use": "Brownstoner, Susan De Vries, 2019. Scored brown surround, layered projecting silver ledge with round downlights and broad glass above next to lighter 152."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2019/10/brooklyn-heights-housing-works-150-montague-street-1.jpg",
+      "use": "Brownstoner, Susan De Vries, 2019. Separate right entrance with sidelight, transom and narrower upper glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/brooklyn-life/housing-works-brooklyn-heights-thrift-shop-store-opening-150-montague-street/",
+      "use": "Brownstoner 2019. Former Halstead shop, separate from earlier Housing Works at 122."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkmag.com/wp-content/uploads/2024/03/montaguediner-2-1600x1067.jpg",
+      "use": "Brooklyn Magazine 2024. Right entry adjacent to diner numbered 148."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://shop.housingworks.org/wp-content/uploads/2026/01/housing-works-thrift-store-brooklyn-heights.jpg",
+      "use": "Housing Works 2026 upload, capture unknown. Confirms slender black door frame with brass pull and street number."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.housingworks.org/locations/brooklyn-heights-thrift-shop",
+      "use": "Housing Works current Brooklyn Heights location at 150 Montague."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/august-10-2010-2/",
+      "use": "Historic Districts Council 2010. Block 249 lot 36 address and Anglo-Italianate character."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240730/150-Henry-Street.pdf#page=8",
+      "use": "Ingui Architecture, NYC LPC 2024. Text on neighborhood precedents identifies full-width front roof cutout at 150 Montague."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308765–308767 rows 394314–394316. Dark front roof inset, lighter cross strip, pale main field with western service cluster and narrow light rear extension east of adjacent dark roof. Qualitative only."
+    }
+  ]
+}
