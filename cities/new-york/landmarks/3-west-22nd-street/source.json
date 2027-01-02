@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/3-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Spinning Wheel Building (3–7 West 22nd Street, including the No. 7 lobby), ten floors, completed 1901. NYC footprint projected at -29 degrees gives 24.725 by 30.019 m with a 7.75 by 9.68 m rear court. Collinear west edge merged. Use the measured 136.25 ft (41.53 m) roof, with parapet to the tile's 42.7 m and stepped west house to 45.3 m. Shift CityGML roof parts about 0.56 m west and 0.74 m back in street axes to register with the footprint. Both meshes keep the street plane at y=-13.866 and meet the batch No. 1 at x=12.359 (within about 1 cm of its projected edge). The lowest east panes start at 14.67 m with sill undersides at 14.54 m to clear the 14.51 m custom envelope. West fan boxes are limited to 0.72 m plus 0.09 m caps to match the 46.11 m peak in both levels. Individual previews show generated 167 about 0.55 m farther east. The 2 m square replacement contains only anchor 159 at (-0.032, 0.018). Removed the west cut because it opened the taller wall above the roof. Command 181 runs at x=-11.804 to -11.828 from y=-14.583 to 12.498 with successive heights 59.9, 57.7, 60.9 and 55.5 m. In both meshes fit the west face, front trim, coping and penthouse to x=-11.80 (0.566 m inside the footprint, 4–28 mm clearance before quantization), then return at y=12.51 to x=-12.366 for the rear 3.64 m. No neighbor clipped. Rear custom projections clear the survey by at least 1.27 m. Estimated floor spacing, relief, doors, sash colors, side and court openings, east mechanical enclosure, vents and two apparent round tanks to 46.11 m. Their functions and precise heights are uncertain. Ornament simplified without inscriptions. No photographic geometry or textures.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 832–834, block 824 lot 32. Name and street range, 1900–01 construction, two-story limestone base, terra cotta arcade, attic and irregular east brick fenestration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-3-7-west-22nd-street/",
+      "use": "Optimal Spaces office listing confirms current building name and No. 7 alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mywalkinmanhattan.com/wp-content/uploads/2023/02/7-west-22nd-street-3278906623-e1675572840570.jpg",
+      "use": "MywalkinManhattan, published 2023, capture date unknown. Street view up the light brick piers, dark sashes in triples and projecting dark corbelled crown. Temporary sidewalk shed omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2020/03/P1460269.jpg",
+      "use": "Forgotten New York, Catching 22, published 2020, capture date unknown. No. 7 and building identity visible at the wood and glass double door with dark iron surround, tall transom and pale channelled stone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noahre.com/hubfs/Flyers/C/8%2C993-36%2C000%20SF%20-%203-7%20West%2022nd%20Street%20%28Entire%20Floors%202-5%29.pdf?hsLang=en#page=2",
+      "use": "Noah Real Estate flyer, 2024 p. 2, photo date unknown. Three shallow arched heads per arcade, contrasting relief bands and square attic windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394133–394136 columns 308773–308776. Deep central rear notch, light west raised roof, eastern equipment cluster, two circular caps on rear wings and lower neighbor toward Fifth. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 191911, BIN 1015559",
+      "use": "BBL 1008240032. Photogrammetric plan, position, year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008240032",
+      "use": "Office class, single building, frontage, lot address, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 191911, BIN 1015559, BBL 1008240032",
+      "use": "Tile 3/0_0 command 159, anchor, roof tiers and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 154087, BIN 1080672, BBL 1008240028",
+      "use": "Tile 3/0_0 command 181, measure west party face, heights and rear return for clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 326975, BIN 1015560, BBL 1008240035",
+      "use": "Tile 3/0_0 command 167, verify eastern offset and anchor against batch No. 1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
