@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/453-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "453–455 Broome Street (57–59 Mercer), one 1873 six-storey cast iron corner. NYC footprint in pack metres 15.25 by 29.02 with 1.08 by 2.35 SW notch, rotated -32.785 degrees. PLUTO 50 by 96 ft building. Roof attribute 96.43 ft (29.39 m), tile 3/-2_-4 command 37 has 27.1 and 29.7 m planes. Shifted the roof about -0.59 local X and +0.71 Y to align to footprint at both scales, retaining angled cut and small projection. West side x -7.67 meets planned 457, current 27.7 m generated wall temporarily intrudes about 0.59 m and lower rear part 0.60 m. South y -14.59 meets planned 55 Mercer, currently a 0.68–0.74 m survey gap. No cuts. Two metre mask centered on local zero catches target anchor within 0.07 m at levels 1–3, other anchors over 15 m away. Estimated sill and floor levels, attic recess, entrance divisions, ornament, fire escape, roof plant and skylights (29.90 m peak at both scales). Simplified party walls and ironwork. No reference imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 371755, BIN 1007037",
+      "use": "Target outline, centroid, orientation, height and year for BBL 1004740012",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740012",
+      "use": "453 Broome Street lot, K4, one building, six floors, 1873 and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371755",
+      "use": "Roof levels and raised roof plan registered to the target footprint, command 37 in 3/-2_-4",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 374973, BIN 1007038",
+      "use": "55 Mercer shared south boundary only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 614674, BIN 1007036",
+      "use": "457 Broome shared west boundary only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 374973",
+      "use": "Check generated south wall and roof clearance at command 31",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 614674",
+      "use": "Check generated west wall and roof intrusion at command 35",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=65",
+      "use": "NYC LPC 1973, Broome entry. Griffith Thomas, paired addresses, six and eleven bays, recessed attic over fifth floor cornice, different second floor aprons."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/4urspace_location_images/location_510/images/493440983ad10d1ed439762cf96b2296.JPG",
+      "use": "4URSPACE location 510, 2015-01-11. Six Broome bays with dark divided sash, light columns and bronze-toned capitals, end door by 457 next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260310/54-Greene-Street.pdf#page=35",
+      "use": "Beyhan Karahan & Associates via NYC LPC, 2026 presentation, capture date unknown. Photo labeled 453 Broome shows corner door, transoms, warm gray quoined piers and escape on Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:453-467_Broome_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons 2011 street photo. Corner balusters, closely spaced cornice brackets, pale open stairs and long row of slender shafts on Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 rows 394207–394209 columns 308743–308745. Southwest corner at crosswalks. White raised roof on west with two runs of roof lights, darker equipment strip inside Mercer edge. Tank by rear of adjoining roof excluded."
+    }
+  ]
+}
