@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/443-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "443–445 Broadway / 22 Mercer Street, one 1860 loft conversion. Local X runs toward Broadway at −32.92575° from east. Projecting NYC vertices at city scale gives 60.98 × 15.53 m plus a 7.40 m stepped south spur. PLUTO nominal 200 × 50 ft and five floors refer to the historic body. Footprints lists 103 ft (31.39 m), between penthouse tiers. Prefer individual city mesh heights: 26.5 m body, 10.8 spur, 29.6/33.2 east, 29.7/33.4 west and 31.8/33.9 central services. Shift roof plans about −0.58 X and +0.71 Y to align with footprint. Retain both planned party lines at Y 8.16 and −7.37. 447 generated edge 8.14–8.16 (up to 2 cm temporary intrusion), 441 −8.10 to −8.06 (temporary gap). Mercer south neighbor command 11 instead remains offset. Extend contact locally to −8.07 for its 26.4 m wall, stopping at X −8.28. Fit low return to its 7.7 m step at −3.36/−10.52 and −5.56/−10.55 instead of survey −3.96/−9.85 and −6.15/−9.85, keeping outer end −14.77. No cut. Central mask takes only anchor near (0,−0.03), nearest neighbors over 10 m across. Fenestration, relief, balcony, roof decks, well covers, plant and parapets estimated. Interior atriums represented at roof only. No signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962262, BIN 1003023",
+      "use": "Target BBL 1002317501. Placement, through footprint with stepped annex, 103 ft roof attribute and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002317501",
+      "use": "BIN 1003023, DOITT 962262. Address, one building, 1860, five historic levels and nominal lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962262, BIN 1003023",
+      "use": "Target BBL 1002317501. Tile 3/-2_-4 command 20 anchor and registered roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 365928, BIN 1003022",
+      "use": "Check common party line and adjoining mass only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445827, BIN 1003024",
+      "use": "Check common party line and adjoining mass only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 430255, BIN 1003016",
+      "use": "Check common party line and adjoining mass only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 430255, BIN 1003016",
+      "use": "Fit lower stepped return and Mercer side against generated wall in command 11.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/550c83b9e4b06c8c5d0d405d/1443535163506-5ZFY4B7H8IM1EK7C09KF/image-asset.jpeg?format=1000w",
+      "use": "TRA Studio Architecture, 22 Mercer gallery, 2015 upload, capture year unknown. Broadway seen between dark storefront and numbered 447. Six stone arches per floor, small balustrade with urns, quoin strips and bracketed pediment.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/550c83b9e4b06c8c5d0d405d/1442932733289-3TWD0CDQIA6DCYZKZ3BZ/22Mercer_08.jpg?format=1000w",
+      "use": "TRA Studio Architecture, 22 Mercer gallery, 2015 upload, capture year unknown. Broadway close-up shows dark red sash, thin colonnettes and layered projecting hoods.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/550c83b9e4b06c8c5d0d405d/1443534738067-F20MLOTUIB920H3FLFK7/5.jpg?format=750w",
+      "use": "TRA Studio Architecture, 22 Mercer gallery, 2015 upload, capture year unknown. Mercer street view shows red brick, six bays with arched second story, rectangular upper windows and deep brown shop piers.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/550c83b9e4b06c8c5d0d405d/1444146372738-I1SH78QOQ3OL2DH0TA7D/22Mercer_10.jpg?format=750w",
+      "use": "TRA Studio Architecture, 22 Mercer gallery, 2015 upload, capture year unknown. Mercer detail confirms scroll keys, pale arch rims and capped iron piers.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.flickr.com/photos/epicharmus/2694170353",
+      "use": "Epicharmus, 2008, 443–445 Broadway. Six round heads across with continuous sill courses and paired hood brackets, shallow triangular crown.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.architectmagazine.com/project-gallery/22-mercer-street/",
+      "use": "Architect Magazine, 2014 project account. Five historic floors plus two penthouse levels, new light wells and separate storefront treatments.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://manhattancondo.com/manhattan/soho/443-broadway",
+      "use": "Manhattan Condo, 2026. Condo declaration links 443–445 Broadway with 22 Mercer Street.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.dickblick.com/stores/new-york/new-york-city-soho/",
+      "use": "Blick store locator, undated. Current 443 Broadway storefront address.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 rows 394213–394216 columns 308741–308744. Through roof below long bright narrow neighbor with two separated stepped penthouse groups, tan end terraces, dark rectangular roof openings and central equipment. Visual context only.",
+      "terms": "reference-only"
+    }
+  ]
+}
