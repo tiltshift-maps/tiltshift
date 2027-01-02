@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/201-varick-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Federal Building at 201 Varick Street, historically United States Appraisers’ Stores. One O3 building on block 581 between King, Hudson, West Houston and Varick. City year 1928, GSA completion 1929. Twelve floors. The footprint vertices reduce to a 122.35 by 61.15 m rectangle at -7.12 degrees, consistent with PLUTO frontage/depth (the footprint shape_area attribute does not match its polygon). Retained that street line throughout, correcting the tile envelope by about -0.23 m along local X and +0.89 m along local Y and squaring slight roof skew. Only command 58 has an anchor inside the 6 m square at center. No party walls or clips. Tile tiers at 29.6 m (central six bays recessed about 7.4 m south and 6.75 north), 46.4 m (2.4 m east step), 50.2 m main deck and 54.3–61 m roof houses. Footprint roof field converts to 60.56 m. Survey roof houses simplified to aligned rectangles. Floor spacing, minor cornices, glass versus infill, door positions, equipment (including low pale enclosure on King terrace) and roof finishes estimated. Original geometry with consistent individual night rooms at both scales. No photographic measurements, textures, signs or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 309859, BIN 1009755",
+      "use": "Footprint, position, orientation and roof height check on BBL 1005810001",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005810001",
+      "use": "Address, age, building count, floor count and class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 309859, BIN 1009755",
+      "use": "Roof levels and setbacks via new-york/3/-3_-3/58, including placement and mask check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-building-new-york-ny",
+      "terms": "reference-only",
+      "use": "GSA building history, name, streets and completion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.justice.gov/eoir/new-york-varick-immigration-court",
+      "terms": "reference-only",
+      "use": "DOJ current court address confirms 201 Varick Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://npgallery.nps.gov/GetAsset/ab3fe332-d5f1-49f5-931d-1c0f5f141eea",
+      "terms": "reference-only",
+      "use": "NPS National Register nomination, section 7. Nine and eighteen bays, six-bay recesses, Varick limestone and grouped sash, west triples, Houston main and arched secondary entries, Hudson metal canopy and King loading frontage."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Houston_St_Varick_St_td_08_-_201_Varick_Street.jpg",
+      "terms": "reference-only",
+      "use": "Tdorante10, Wikimedia Commons, 2018. Oblique northeast view shows buff brick, narrow groups of four, paired corners, pale sills and a stepped skyline."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Houston_St_Varick_St_td_09_-_201_Varick_Street.jpg",
+      "terms": "reference-only",
+      "use": "Tdorante10, Wikimedia Commons, 2018. Closer corner view shows small blind arches, corbel bands, dark transoms, two-storey stone return and broad dark Houston openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI Orthos 2024, level 19 columns 154363–154365 rows 197090–197093. Full block with opposing terrace cuts, pale axial roof houses, north fan banks and southern gridded equipment on a weathered deck, light structure in southern terrace. No adjoining roof."
+    }
+  ]
+}
