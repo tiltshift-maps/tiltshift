@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "id": "new-york/708-greenwich-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "708 Greenwich Street (Greenwich 10), one conversion spanning 704–706, 708–710 and 712. NYC BIN 1011760, DOITT 779802, BBL 1006317501. The NYC footprint projected onto city axes gives 37.81 m frontage at 11.27 degrees east of north and about 24.9 m north depth with a west jog to 28.6 m. The stable takes about 14.8 m of the frontage. PLUTO's nominal year and six floors describe the combined lot imperfectly. Retain four stable levels under a stepped two-level addition. The 23.16 m footprint roof figure is close to the 24 m CityGML main plane. Use mapped 17.4/17.8, 20.5/20.6, 24, 26.8 and 27.7 m levels and low 6.7 m rear return, simplifying minor jogs. Translate roof layout about 0.88 m north along frontage and 0.30 m inward to reconcile command 243 with the current outline. Mask only its central anchor. Cut inside the north rear boundary for command 247's roughly 5.9 square metre intrusion. 249 meets the front north line within tile rounding. Leave the small registration gap to 246/245 to the south rather than expanding beyond the survey. Planned 134 Charles is separated at the rear, no shared wall or custom overlap. Equipment including tank, parapets, deck details, colors, floor spacing, infill, current awnings and partially hidden side and rear openings are estimates. No imagery sampled or traced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 779802, BIN 1011760",
+      "use": "Site, full perimeter, 76 ft roof reference and constructed status, MapPLUTO BBL 1006317501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006317501",
+      "use": "Lot address, RM class, six floors, one building and nominal 1910 vintage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 779802",
+      "use": "Registered roof planes, step locations and heights in tile -3_-2 command 243.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 209827, BIN 1011744",
+      "use": "Checked separate planned 134 Charles outline behind property.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 543281, BIN 1011748",
+      "use": "Checked north party boundary at 714 against command 249.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 158287, BIN 1011746",
+      "use": "Identify adjoining survey command 247 for wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 158287",
+      "use": "Compare generated edge at command 247 with target footprint for clearance and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 836676, BIN 1011749",
+      "use": "Identify adjoining survey command 246 for wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 836676",
+      "use": "Compare generated edge at command 246 with target footprint for clearance and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74213, BIN 1011750",
+      "use": "Identify adjoining survey command 245 for wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 74213",
+      "use": "Compare generated edge at command 245 with target footprint for clearance and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 209827",
+      "use": "Compare generated edge at command 241 with target footprint for clearance and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2184.pdf#page=76",
+      "use": "NYC Landmarks Preservation Commission, 2006 designation report (photo capture year unspecified). 704–706 street photograph shows six tall round heads above shallower arches, deep dark metal cornice, divided lower glazing and sparse south windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2184.pdf#page=78",
+      "use": "NYC Landmarks Preservation Commission, 2006 designation report (photo capture year unspecified). 708–712 street photograph shows three pairs per upper row, yellow brick piers below a stone belt, brown entrance awning and slight break at northern addition. Pages 75–77 confirm former stable, warehouse and 1912 extension combined in 1978–80."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/76/76309b4cbcda94ba8ca027048c8190dcb41a40d9/708-greenwich-street-00.jpg",
+      "use": "CityRealty street photograph, year unknown. Flat red parapet, pale individual sills, scattered window units, two dark canopies at left, contrasting orange center awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/708-greenwich-street/4762",
+      "use": "CityRealty, sales through 2026, occupied residential identity, retail and roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/708-greenwich-street",
+      "use": "The Roebling Team, undated, Greenwich 10 alias and combined street numbers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308724–308726 rows 394162–394164. North-up view shows tank on north rear raised strip, pale roofs around dark L-shaped deck, light central housings, south terrace and separate lower corner roof."
+    }
+  ]
+}
