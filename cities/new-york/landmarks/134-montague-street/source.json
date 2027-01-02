@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/134-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "134 Montague Street, Brooklyn Heights. NYC footprint projects to 7.36 by 26.68 m at -19.97 degrees, center -73.99401278, 40.69448031, with 56.197 ft (17.13 m) roof. Used the coordinate ring over inconsistent shape_area and the nominal 25 by 60 ft PLUTO building dimensions. PLUTO gives 1879, C7, seven homes plus shop and five floors. CityGML tile 388 gives 16.7 m main and 4.1 m rear, with a 1.71 m jog. In street-aligned coordinates the generated front is at +12.53 instead of +13.34 and sides are about 0.43 m east. Rectified both levels to the actual footprint, retaining main depths about 18.57 and 20.28 m. The two planned lots meet both side lines. Pending replacement 132 projects about 0.42-0.45 m inside the west side, while 136 starts about 0.43 m beyond the east wall. No cuts. The 1.2 m square mask selects only the anchor at (0.02,0.01), distinct from (-7.50,0.01) and (7.52,-0.32). Estimated 14.24 m cornice over three residential window rows, fifth floor recessed 3.39 m based on approved addition and street profile. Parapet at 17.13 m, estimated service cap at 17.70 m. Rear openings, deck, rooftop fixtures, store recess, colors and ornamental profiles are interpretations. No lettering or imported artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808069, BIN 3002080",
+      "use": "Target outline, orientation, center, height and construction year for BBL 3002490028.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490028",
+      "use": "Address, five floors, building class and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808069",
+      "use": "Tile 3/-1_-10 command 388 roof planes, step and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 20480, BIN 3002081",
+      "use": "136 Montague shared east line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 281090, BIN 3002079",
+      "use": "132 Montague shared west line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 20480",
+      "use": "Check generated east roof and anchor, command 387.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 281090",
+      "use": "Check generated west roof and anchor, command 389.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://starbuckseverywhere.net/Brooklyn.htm",
+      "use": "Starbucks Everywhere lists store 10943 and June 2012 photography. Camera EXIF on the pair says 2011, inconsistent with the documented 2012 opening."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://starbuckseverywhere.net/bigimages/25/DSCN25803.jpg",
+      "use": "Starbucks Everywhere, published date attribution 2012. Number 134 over timber door on left under large paired consoles. Dark projecting display windows, scored brownstone and rectangular black sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://starbuckseverywhere.net/bigimages/25/DSCN25802.jpg",
+      "use": "Starbucks Everywhere, series dated 2012. Opposite oblique shows the street-level shop below a narrow fascia between the gray salon bay and high green optician stoop, projecting upper sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/8de365009a57f972676835adee0d9850e3c064bb_img_1_065b6/origin.jpg",
+      "use": "OneKey MLS via Compass, date unknown. Right edge past the salon shows the 134 entry and outer bay with round heads above a straight opening, dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.soleilholdings.com/images/montague.jpg",
+      "use": "Soleil Holdings, undated wider crop of the same row. Confirms three visible window levels at the edge of 134 and dark projecting bracket."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/06_02_09.pdf#page=3",
+      "use": "NYC LPC, 2009 item 8, block 249 lot 28. Anglo-Italianate residence, rooftop addition and rear change approved."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/archives/37959",
+      "use": "Brooklyn Heights Blog 2012. Former Nine West storefront and residential renovation. The previous Starbucks at 112 is separate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/archives/103348",
+      "use": "Brooklyn Heights Blog 2026, confirms move to 134."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/134-montague-street-brooklyn",
+      "use": "StreetEasy, accessed 2027. Active rental identity, five stories and eight units. Treat 2012 as renovation given LPC evidence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394313–394315 columns 308763–308765. Light roof immediately east of dark 132 and west of pale stepped 136, dark rectangular feature toward west, longitudinal raised shape east and grouped equipment above tan rear extension. Qualitative only."
+    }
+  ]
+}
