@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/184-joralemon-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "184 Joralemon Street, former offices and later Brooklyn Law School residence, now apartments. 1911, twelve floors per PLUTO and LPC, consistent with the photographed 3+6+3 composition despite an 11-story listing. Pack projection of footprint gives 7.55 m street face, 30.99 m depth, 4.66 m waist and staggered rear, axis 11.46 degrees east of north. Retain CityGML front/rear/core elevations 44.5/44.9/48.6 m rather than the single footprint field 41.27 m, uncertain datum/roof selection. Correct tile 9 front corner from local (4.22,14.30) to (3.92,15.18), applying corresponding core shift. Follow 186 planned common lines at x 3.92 and 3.72 m, leaving temporary generated gaps around 0.3 m and displaced court returns pending replacement. No cuts. West edge fitted to generated x -3.61 (up to 2 cm inward) behind its front at y 13.60. Two metre mask at tile 9 anchor within 3 cm of origin, next anchors over 9 m away. Rounded footprint and omitted collinear points. Inferred floor spacing, canted sash profiles, simplified stone carving, rails, canopy, rear and court windows, roof finishes, vents and parapets. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 743641, BIN 3002547",
+      "use": "BBL 3002650039. Photogrammetric H plan, bearing, position, 135.401 ft roof field and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002650039",
+      "use": "184 Joralemon Street, block 265 lot 39, 12 floors, residential class, 1911, frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 743641",
+      "use": "Level 3 tile 0_-11 command 9, roof planes, core and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 441525, BIN 3002548",
+      "use": "186 Joralemon Street planned shared boundaries, adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 441525",
+      "use": "Tile 0_-11 command 13, temporary east neighbor offset check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1000554, BIN 3391485",
+      "use": "Tile 0_-11 command 38, west party wall fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024. Level 20 columns 308769–308772 rows 394321–394323. Narrow light roof between low pitched west building and wider flat east neighbor, shaded constriction with raised core, pale rear wing. Small fittings indistinct."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.diguiseppe.com/uploads/2/3/5/5/23556958/5405222.jpg",
+      "use": "DiGuiseppe, undated. Full elevation between 186 and gabled brick neighbor, twin arches and right canopy, paired red angled sashes, banded brick shaft and light corniced crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.diguiseppe.com/uploads/2/3/5/5/23556958/7279819.jpg",
+      "use": "DiGuiseppe, undated. Looking up over canopy numbered 184, rustication, scrolled corbels, deep lower ledges and divided upper lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7b/7b8cb045bbc66e1ea4a8fdd9a65f0b8ed5de1b5e/184-joralemon-street.jpg",
+      "use": "CityRealty, undated. 184 canopy beside 186, black rails, red grille, keystone heads, corner quoins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/brooklyn-heights/184-joralemon-street/54379",
+      "use": "CityRealty. Rental identity and conflicting story listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.diguiseppe.com/184-joralemon-street1.html",
+      "use": "DiGuiseppe. Former law school housing and apartment conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=42",
+      "use": "NYC LPC Borough Hall Skyscraper Historic District 2011. Lot 39 identity, twelve stories, limestone, brick, balconies, west windows and neighboring 186–190."
+    }
+  ]
+}
