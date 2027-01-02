@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/93-grand-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "93 Grand Street, between 95 and 91, one four-story shop and loft building. NYC footprint in city scale 5.72 by 22.32 m, 147.145 degrees local X, including collinear simplification under 1 cm. PLUTO nominal 20 by 69 ft differs. Roof attribute 15.19 m, tile 77 upper 16.5 m and rear 7.2 m. Use upper deck estimate 15.9 and parapet 16.5. Generated front starts 0.70 m behind survey and is displaced 0.60 m toward 95. Restore front and step (local Y 5.36), keep shared x -2.859 at pending 95 (tile 16 differs up to 4 cm) and rear y 11.16 at planned 32 Greene (temporary tile 98 gap 0.70 m). Against unplanned 91 retain survey corners, jog inward 0.59\u20130.61 m from y -10.43 to 10.51 to fit command 80 x 2.27 to 2.25 to 2.265 on both tiers. No clipping. Central 2 by 3 m mask hits only 77, adjoining anchors over 6 m away. Floor spacing, relief, cornice, fire escape flights, rear openings, roof services and colors estimated. Historic and newer shop details simplified without signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 761890, BIN 1002995",
+      "use": "BBL 1002300027. Photogrammetric outline, center, party lines, 49.83 ft roof and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002300027",
+      "use": "93 Grand Street, four floors, one K4 building and 1869 register date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 761890, BIN 1002995",
+      "use": "Tile 3/-2_-4 command 77 upper and lower roof elevations and step.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 16090, BIN 1002994",
+      "use": "Command 80 at 91 Grand, party face fit on both roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517881, BIN 1002996",
+      "use": "Command 16 and common footprint boundary with planned 95 Grand.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 87449, BIN 1088479",
+      "use": "Rear line check with planned 32 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 87449, BIN 1088479",
+      "use": "Command 98 rear generated wall clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nychinatown.org/storefronts/grand/93grand_med.jpg",
+      "use": "Robert K. Chin, NYC Chinatown, 26 October 2008. Number 93 over central entrance beside paneled left doors, raised display base at right and gray pilasters. Number 91 next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nychinatown.org/storefronts/grand/93grand.html",
+      "use": "Robert K. Chin, date and address of 2008 Buckler photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/89c93828031983427aee4c1501f0dacd-cc_ft_960.jpg",
+      "use": "Zillow listing 2123032894, capture year unknown. 93 on dark shop transom, red brick neighbor on left, 91 with green trim on right. Three pale coursed upper stories with segmental hoods, corbelled sills, dark divided sash and central X-braced platforms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/cre/commercial-property/us/ny/new-york/93-grand-street/",
+      "use": "PropertyShark / Colliers September 2026 listing confirms continuing retail identity at 93 Grand Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308740\u2013308742 rows 394210\u2013394212. Narrow shadowed roof between paler roofs, bright small elements near street and in rear shadow. Low part hard to distinguish. Service boxes and duct are interpretive."
+    }
+  ]
+}
