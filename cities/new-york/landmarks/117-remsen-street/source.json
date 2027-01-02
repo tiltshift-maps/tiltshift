@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/117-remsen-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Congregation B’nai Avraham (Chabad of Brooklyn Heights), 117 Remsen Street. Three raised stories above a partly exposed basement. The footprint gives a 10.11 m street wall at -19.53 degrees, 15.59 m main depth and 22.37 m total to the clipped rear bay. PLUTO's nominal 78 ft depth differs, so the polygon controls. CityGML decks are 16.3 and 6.5 m, consistent at the front with the 52.88 ft roof field. Both meshes use the footprint corners in place of the generated plan shifted about +0.42 m along local X and -0.81 m along Y. West edge x -4.65 abuts 115 for 18.35 m, east x 5.46 abuts 123 for 15.59 m. Pending replacement of both, generated 115 intrudes 0.38 to 0.45 m and 123 leaves about 0.41 m clearance. No clipping. The 2 m square mask catches only command 339 at local (0.02,-0.01), with neighbors at (-8.69,1.01) and (11.85,3.65). Estimated floor divisions, stoop projections, cornice, stairs, colors and sash profiles. Unseen rear openings are illustrative. Pale roof patch, presumed hatch and small stacks up to 17.14 m are approximations, especially in rear shadow. No lettering or sculptural relief.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 579325, BIN 3002073, BBL 3002490012",
+      "use": "Photogrammetric outline, placement, orientation and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490012",
+      "use": "117 Remsen Street, M1, three floors and single building. Check frontage against 33 feet.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579325, BIN 3002073, BBL 3002490012",
+      "use": "Tile 3/-1_-10 command 339. Roof tiers, setback and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 174340, BIN 3002074",
+      "use": "115 Remsen shared west edge check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 84518, BIN 3002072",
+      "use": "123 Remsen shared east edge check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 174340, BIN 3002074",
+      "use": "Command 340 west wall and anchor comparison.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 84518, BIN 3002072",
+      "use": "Command 338 east wall and anchor comparison.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bnaiavrahambrooklynheights.com/directions.html",
+      "use": "Congregation B’nai Avraham identifies its building as 117 Remsen Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.heightschabad.com/templates/articlecco_cdo/aid/2321415/jewish/Location.htm",
+      "use": "Chabad of Brooklyn Heights uses the same street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynjewish.org/neighborhoods/brooklyn-heights/",
+      "use": "Brooklyn Jewish Historical Initiative history distinguishes former occupant Brooklyn Heights Synagogue, now at 131."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edkopel.com/congregation-bnai-avraham",
+      "use": "Ed Kopel, Architect, identifies this project as the brownstone facade restoration and wood sash replacement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/54244c73e4b0aded9e49f30e/1413289399002-Q6A74JEAUE8564K9SDG8/2014FD70_401_RT_HR.jpg?format=1000w",
+      "use": "Francis Dzikowski / OTTO via Ed Kopel, 2014 exterior. Three bays, shallow arched heads, wide left stoop and narrow black stair on right. Fire stair rises to center under scalloped black cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/54244c73e4b0aded9e49f30e/1413289413591-4HDOJ9AK6JZGBKIZNUKE/2014FD70_402_RT2_HR.jpg?format=1000w",
+      "use": "Francis Dzikowski / OTTO via Ed Kopel, September 2014. Project metadata confirms 117 Remsen St. Dark paired doors, round fanlight, projecting hood on paired brackets, lamps and flared stone steps with capped posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308764–308767 rows 394315–394317. Pale flat roof immediately west of dark larger roof, transverse light area toward front, darker western rectangle, narrow rear continuation in shadow and two street projections. Qualitative only."
+    }
+  ]
+}
