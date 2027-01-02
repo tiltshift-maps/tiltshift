@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/37-greenwich-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One 1845 corner house with retail at 37 Greenwich Avenue and residential alias 2 Charles Street. Seven NYC footprint vertices relative to the plan centroid, rounded to cm (136.74 m² projected, 7.27 m on Greenwich, 15.62 m on Charles). PLUTO 26 by 50 ft nominal building dimensions, one store and five residential units. Survey command 46 has a 4.4 m southwest wing and a 16.1 m main envelope. Its corners lie about 0.13 m east and 0.92 m south of BUILDING. Translated the interior tier break back and snapped the perimeter to BUILDING at both levels. Used 47.03 ft (14.34 m) for the roof deck and reserved 16.1 m for the estimated flue cap. No pending or custom adjoining walls. Generated 45 at (-10.29,-5.68) clears west by 3-5 cm, 47 at (5.08,-6.31) touches the south side within tile rounding (up to 2 cm inside, 0.085 m²). Only 46 at (0.02,0.00) replaced by a central 2 m square. A narrow convex shell cut on the inside of the south edge trims only the rounding intrusion. Retain both neighbors. Front sash sizes, stair runs above the first landing, swag relief, Charles Street bay count, infill positions, residential door, stair light, chimney and machinery are interpretations. The aerial shows work near the western end, so the roof finish and equipment arrangement are uncertain. The two entry panes stay lit under the vent at night, display windows remain dark and the upstairs lights use deterministic room occupancy. No imagery used for dimensions or reproduction.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 436, BIN 1010850, BBL 1006110057",
+      "use": "Seven plan corners, origin, frontages and 47.03 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006110057, BIN 1010850, DOITT 436",
+      "use": "One S5 building, four floors, lot address and 1845 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 436, BIN 1010850, BBL 1006110057",
+      "use": "Survey tier boundary and roof heights in -2_-1 command 46.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 368372, BIN 1010849, BBL 1006110056",
+      "use": "Check west party wall against command 45.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 637789, BIN 1010851, BBL 1006110058",
+      "use": "Check south party line and mask clearance against command 47.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://susanpenzner.com/wp-content/uploads/2023/04/37-greenwich-avenue-exterior-1024x612.png",
+      "terms": "reference-only",
+      "use": "Susan Penzner Real Estate, 2023 listing photo (capture undated). Three dark sash bays with brown lintels and projecting sills in warm brick. Grated landing with stair ascending left and drop ladder above inset shop panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.jonesroadbeauty.com/cdn/shop/files/gv_store_1200x.png?v=1684416506",
+      "terms": "reference-only",
+      "use": "Jones Road Beauty, 2023 storefront photo (capture undated). Entry marked 37, asymmetric glazing at the recessed threshold, projecting vent, two large display windows, muted teal pilasters and stepped fascia. No graphics reproduced."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.jonesroadbeauty.com/pages/our-stores",
+      "terms": "reference-only",
+      "use": "Jones Road Beauty store directory, current Greenwich Village shop at 37 Greenwich Ave."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thevillagesun.com/comings-goings-sushi-pies-egg-sandwiches-and-lots-new-at-chelsea-market",
+      "terms": "reference-only",
+      "use": "The Village Sun, 2023. Jones Road succeeded Jonathan Adler at the Charles Street corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.villagepreservation.org/wp-content/uploads/pdf/GV7.pdf",
+      "terms": "reference-only",
+      "use": "NYC Landmarks Preservation Commission, Greenwich Village Historic District report, 1969, Charles Street south side No. 2 and Greenwich Avenue pp. 286–287. Confirms alias, four stories, later swag cornice, two blocked windows and lower adjoining house."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308744–308746 rows 394157–394159. Pale angled corner roof south of Charles with small dark features, disturbed western patch, distinct narrow southern neighbor and lower southwest return. Qualitative only."
+    }
+  ]
+}
