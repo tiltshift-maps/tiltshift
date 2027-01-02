@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/59-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "59 Livingston Street, Brooklyn Heights. Single 1917 six-story apartment building between Clinton and Court. No separate named entrance verified. Footprint centroid at -73.99199425,40.69205064, street axis -19.92 degrees. Approximately 861.5 square metres with 28.59 m frontage and 42.73 m overall depth including rear jog, using the photogrammetric outline in preference to nominal PLUTO dimensions. Orthogonalized to centimetre precision. The 69.63 ft footprint height gives a 21.23 m deck. Interpret the 23.1 m survey level as street parapet, keeping both CityGML headhouses at 28.1 and 27.9 m. Roof relationships are estimates. Corrected CityGML about -0.43 m along frontage and +0.83 m rearwards to register with footprint. At planned 67 Livingston the common line is local x 13.58 interrupted by two light wells. Current generated east neighbor starts around 13.98 to 14.04, a temporary gap, no intrusion. West generated wall at -14.60 projects into survey by 0.42 m (4.55 square metres), so recess only the contacting lower wall to -14.59 from y -19.12 to -8.30 up to 16.1 m. Retain front and full upper outline. No cuts. Three metre square mask contains only command 1 at local east/north 0.02,0.01. Fenestration away from street, small rooftop fixtures, trim dimensions, colors, escape stairs and canopy depth estimated. Photos used for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 671790, BIN 3002545",
+      "use": "Photogrammetric perimeter, centroid and roof datum for the target on BBL 3002650006.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002650006",
+      "use": "Brooklyn block 265 lot 6, single building, address, 1917 date and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 671790",
+      "use": "Roof tiers and replacement anchor in level 3 tile 0_-11 command 1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 244739, BIN 3002544",
+      "use": "Check common boundary with planned 67 Livingston Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 244739",
+      "use": "Check current generated east face alignment in 0_-11 command 14.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 125522",
+      "use": "Check west adjoining generated wall and roof height in 0_-11 command 60.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 125522, BIN 3335935",
+      "use": "Identify west adjoining building in the survey lookup.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/59-livingston-street-brooklyn",
+      "use": "StreetEasy building profile, checked 2027. Confirms current address, six residential stories and garden courtyard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/44bb8c75282e141bf83096ac4a9645f4-full.webp",
+      "use": "StreetEasy / Zillow, 59 Livingston #2D, capture year unknown. Number 59 on brown canopy, columned entry, shell pediment and balustrade, paired arched panels on fourth floor, red fire escapes and bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/e47e9e6b54e3d9310d57a2eeae7cd8c8-full.webp",
+      "use": "StreetEasy / Zillow, 75 Livingston #30A, capture year unknown. Looking west from Court, 59 visible left beyond tower. Confirms twin red escapes rising five tiers, triplet end bays, pale top surrounds and exposed blank brick east return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.skyscrapercenter.com/building/70courtst3a.jpg",
+      "use": "Skyscraper Center, 2006 per EXIF. Partial view at left beyond Court corner confirms pale keyed lintels and pierced parapet at east end of 59."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 rows 394322-394325 columns 308769-308772. Dark flat front and rear roofs, west garden opening, deep east notches along narrow neighboring tower and raised structures at spine. Rear largely shadowed."
+    }
+  ]
+}
