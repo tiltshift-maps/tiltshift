@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/387-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "387 Jay Street, Brooklyn. One three-story K4 building, 1920 per PLUTO. The footprint projects to 6.122 by 16.368 m at -2.627 degrees, consistent with 20 ft frontage. Use the polygon over nominal 58 ft depth. The 41.02 ft height gives 12.50 m to estimated coping over the 12.1 m CityGML roof. Rear 5.44 m is single storey at 4.7 m. In rotated local metres command 270 runs x -8.02 to 8.34 and y -3.95 to 2.18. Register it about 0.16 m west and 0.89 m north to the footprint, putting the step at x 2.74. Both meshes meet planned 385 along y 3.061 to x 6.54 (generated edge 3.038 to 3.062, temporary intrusion up to 0.023 m). Planned 48 Willoughby begins near x 8.81, generated near 8.96. Southern generated roof stops at y -3.95 leaving 0.89 m registration gap. Preserve the footprint and leave neighbors uncut. Two metre square mask catches only 270 at (0.012,-0.016), excluding 285, 268 and 263. Original qualitative facade interpretation. Estimates include sash dimensions, shop doors obscured by traffic, blank panels, awning, rear windows, parapets, roof vent and plant layout and heights. Occupancy illustrative. Current tenant corroborated through 2026, storefront appearance based on 2024 photographs. No sign text or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843355, BIN 3000387",
+      "use": "Target BBL 3001510020. Plan, roof height, bearing, location and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001510020",
+      "use": "387 Jay Street, K4 retail, three floors, 1920, altered 1980. Check frontage and building count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843355, BIN 3000387",
+      "use": "BBL 3001510020. Roof break and two elevations from tile 3/0_-11 command 270.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 542209, BIN 3000388",
+      "use": "385 Jay Street shared northern wall and projecting front check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 714745, BIN 3000390",
+      "use": "48 Willoughby Street rear clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 787859, BIN 3000386",
+      "use": "Check clearance to generated southern roof, command 263.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 714745, BIN 3000390",
+      "use": "Check generated rear separation, command 268.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 787859, BIN 3000386",
+      "use": "Identify southern neighbor in command 263 to keep its anchor outside mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308784–308785 rows 394323–394325. Second pale narrow roof south of the dark corner, orange edge on Jay, pale open front roof and cluttered lower back with rectangular units and a dark duct-like bend."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(lNoUSbtyAsdX6uYPQDqejz)_(mapboy)_2024-04-04_15H02M27S427.jpg",
+      "terms": "reference-only",
+      "use": "Mapboy via Wikimedia Commons, April 4 2024. Oblique across intersection. Orange awning and blue panel immediately south of gabled tax shop, taller than low shops beyond. Projecting small horizontal sign and tall blade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(lNoUSbtyAsdX6uYPQDqejz)_(mapboy)_2024-04-04_15H02M28S595.jpg",
+      "terms": "reference-only",
+      "use": "Mapboy via Wikimedia Commons, April 4 2024. Closer along Jay. Flat pale frontage has a wide blank middle between two narrow dark sash stacks, two upper floors, gray divided fascia, orange canopy and white vertical sign at south edge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nycrestaurantinspections.com/facility/dunkin-1049",
+      "terms": "reference-only",
+      "use": "NYC Restaurant Inspections reports April 2026 inspection of Dunkin at 387 Jay Street, consistent with shop in photos."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.restaurantji.com/ny/brooklyn/dunkin-donuts-22/",
+      "terms": "reference-only",
+      "use": "Restaurantji 2026 reviews and address confirm coffee shop at 387 Jay."
+    },
+    {
+      "kind": "reference",
+      "url": "https://fresha.com/lp/en/bt/beauty-salons/in/us-new-york/downtown-brooklyn",
+      "terms": "reference-only",
+      "use": "Fresha identifies adjoining Fatou African Hair Braiding at 385 Jay as seen beneath gable, checking street sequence."
+    }
+  ]
+}
