@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/155-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1910 O6 loft office building, 12 floors. NYC projected footprint 17.73 by 27.02 m at -28.98 degrees, using polygon over PLUTO nominal dimensions. 153.13 ft roof (46.67 m) taken as coping over 46.2 m deck. Three CityGML rises to 49.2 west, 50 east and 49.1 m rear. Corrected local survey displacement (+0.55,-0.75 m) to the common footprints throughout. At both levels the finished 159 wall meets x=-8.865 m along the west side, returning at y=4.325 m above its 7.20 m arm. The arm meets y=13.510 m from x=-8.865 to 8.850 m. Omitted eight inferred rear openings and sills starting at z=5.745 m. No photo confirms the 0.75 m of glass that would remain above the arm. First retained rear sill at 10.205 m in close view. In isolated previews only, generated 159 intrudes 0.52–0.58 m west and 0.73–0.76 m rear below 17 and 7.2 m respectively. Generated 137 leaves a 0.54–0.58 m east gap and projects 0.74 m streetward. Retained the common footprint lines for both batch replacements. No cuts. Four metre square mask around command 113 anchor (-0.03,0.01), nearest other anchor (-10.63,4.07). Estimated floor pitches, colors, moldings, storefront divisions, sparse side and inferred rear windows, roof lights, plant and tank rising to 54.1 m. No temporary scaffolding, graphics or signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 348977, BIN 1014948",
+      "use": "Target corners, center, alignment, roof and survey anchor check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007990012",
+      "use": "Target address, office class, age and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 348977",
+      "use": "Target roof faces via 3/-1_1/113",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 748736, BIN 1014949",
+      "use": "137 West 23rd shared east boundary",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 187692, BIN 1014947",
+      "use": "159 West 23rd west and rear boundaries",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 748736",
+      "use": "Check generated east wall, command 92",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 187692",
+      "use": "Check generated west and rear walls, command 114",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tavros.wpenginepowered.com/wp-content/uploads/2018/11/155-West-23rd-Street-gallery.jpg",
+      "use": "Tavros, 2018 upload, capture unknown. Front with 155 W.23 leasing panels, channelled pale base, iron spandrels, three paired central bays between singles and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/6%2C933%20SF%20-%20155%20West%2023rd%20Street%20%28Floors%2010-12%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co., October 2025 cover photo, capture unknown. 155 at right entry, central fitness storefront, segmental portal left, sparse openings in west brick return, eight round-headed windows at crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394123–394125 columns 308761–308764. Pale roof between lower roofs, round tank at rear east, dark central rectangular panels, flanking raised structures and rear west machinery. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/155-west-23rd-street-manhattan",
+      "use": "LeaseMark address cross-check for 153–157 West 23rd on the same lot."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mcrepartners.com/property-item/155-west-23rd-street-2/",
+      "use": "MCRE Partners identifies 155 West 23rd as renovated twelve-story offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://solidcore.co/studios/chelsea",
+      "use": "Chelsea studio confirms 155 street address of tenant seen on the cover."
+    }
+  ]
+}
