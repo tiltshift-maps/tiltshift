@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/178-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "178 Franklin Street (178–180), six-story co-op. OTI corners give 9.811 by 24.464 m at -6.906 degrees. The PLUTO depth and footprint area attribute do not match the supplied coordinates so the ring governs. The tile anchor is within 5 cm of center, nearest other anchors 8.2 and 8.7 m away. A 3 m square mask selects only 254. Adjacent generated walls at local -4.91 and +4.90 m meet the surveyed sides within rounding. No custom neighbors or pending party walls in local evidence. Corrected the CityGML envelope by about -0.24 m across and +0.90 m towards the rear, retaining its 23.6 and 26 m levels and stepped east volume, simplifying small survey skews. OTI 87.36 ft roof figure used for 26.63 m maximum including estimated plant. Floors, rear openings, sash and masonry profiles, roof fittings and colors estimated. No copied lettering. Dates of construction vary among sources.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 327299, BIN 1002110",
+      "use": "OTI photogrammetric corners, constructed status, height and placement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001870002",
+      "use": "DCP block 187 lot 2, address, six floors and co-op use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 327299, BIN 1002110",
+      "use": "OTI stepped roof planes in tile 3/-3_-5 command 254, aligned to footprint. Command anchor and surrounding wall checks for replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/88/8823b2b4a21d71547f7b6e91ca2653bf76608a2b/178-franklin-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, undated street photo at https://www.cityrealty.com/nyc/tribeca/178-franklin-street/13983. Red brick, flanking tall portals and center glazing, 1-3-1 sash grouping, keyed lintels, paneled spandrels and pierced parapet ends. Lower neighbors flank it."
+    },
+    {
+      "kind": "reference",
+      "url": "https://live.staticflickr.com/7660/26353432164_a0a85d3b79_b.jpg",
+      "terms": "reference-only",
+      "use": "Mathilde Guerin, Flickr, April 2015 https://www.flickr.com/photos/117490727@N06/26353432164. Street detail shows green border around pale panel, vertical brick course and pale sill above. Blank tablet only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/919427/178-Franklin-St-New-York-NY-10013/",
+      "terms": "reference-only",
+      "use": "Address range 178–180 Franklin, five residential units."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/178-franklin-street-new_york/4",
+      "terms": "reference-only",
+      "use": "Co-op identity and continued use, fourth floor sold April 2025."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.realtyhop.com/building/178-franklin-street-new-york-ny-10013",
+      "terms": "reference-only",
+      "use": "Alternate listing name 180 Franklin Lofts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394217–394219 columns 308719–308721. Narrow shadowed roof between pale roof to west and short east neighbor below Powell. Rear separation and small light patches visible, shadow prevents confident equipment identification. CityGML governs setbacks."
+    }
+  ]
+}
