@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/89-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "89 Greene Street / 127 Spring Street, SoHo. Greene frontage also listed as 87–89. PLUTO calls this condo 127 Greene Street, also the address of a different block 514 property. Block 500 base lot 34 identifies this corner. NYC vertices in pack metres collapse to 8.129 by 30.068 m at -32.399 degrees (collinear breaks and under 2 mm skew simplified). Five floors. The PLUTO lot dimensions differ from the built outline, so the footprint controls both street walls. Footprint height 69 ft (21.03 m), using CityGML 21.3 m main plane and 23.7 m maximum with L-shaped bulkhead. Translated roof about -0.60 local X and +0.70 Y from registered tile to footprint on both meshes. Only 294 anchor at local (0.02,-0.02) within central 2 m square. West side x=-4.064 meets 129 Spring custom edge within projection rounding to y=13.55. Its generated stand-in 295 (anchor -7.75,-0.73) reaches x=-3.47 to y=12.85 so clip that sliver inside our wall only. North end clear. Neighbor roof planes are 14.2 m toward Spring and 4.4 m behind. Its batch silhouette and our wall agree within 1 cm. Estimated floor spacing, red brick and stone hues, grouped sash widths, iron shop piers, basement openings, escape, blind secondary walls, cornice and roof plant including low skylight and fans. No inferred tank. Photos for appearance only.\n\nFinal wall check, 2027-01-02. The block includes 129 Spring Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 103538, BIN 1007652, BBL 1005007507 (base BBL 1005000034)",
+      "use": "Constructed footprint vertices, anchor, rotation, shared wall, 69 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005007507, BIN 1007652, DOITT 103538",
+      "use": "Five floors, 1887, condominium and lot label cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 103538, BIN 1007652, BBL 1005007507",
+      "use": "Tile 3/-2_-4 command 294 roof planes and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 753785, BIN 1007653, BBL 1005000035",
+      "use": "Command 295, check 129 Spring generated edge for intrusion clip only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 753785, BIN 1007653, BBL 1005000035",
+      "use": "Adjoining 129 Spring identification and common boundary check against batch projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2008/cityrecord-09-17-08.pdf#page=3",
+      "use": "NYC City Record, 2008 LPC item 09-3072 links block 500 lot 34 to 89 Greene Street aka 127 Spring Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://816newyork.com/b/manhattan/127-spring-street",
+      "use": "816 New York, 2026 property record, BIN, condo identity and HPD registration corroborate continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/12%20December%202019/191022%20127%20Greene%20LPC%202%20v1.pdf#page=1",
+      "use": "Manhattan CB2, 2019, disambiguate separate 127 Greene on block 514."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brharchitect.com/project/19/89-Greene-Street",
+      "use": "Ben Hansen Architect, 89 Greene Street exterior photo set, project dated July 2007. Capture dates unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brharchitect.com/uploads/images/800px/89_greene_street/14kcjp_89greene_ext01_reduce_235.jpg",
+      "use": "Ben Hansen Architect, 2007 project, photo year unstated. Corner view shows long red Greene wall, paired end bays, narrower middle openings, iron escape, banded lower brick piers and low basement windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brharchitect.com/uploads/images/800px/89_greene_street/14kcjp_89greene_ext03_reduce_234.jpg",
+      "use": "Ben Hansen Architect, 2007 project, photo year unstated. Closer Spring view shows three wide divided sashes per floor, continuous projecting sills, dark fluted shop piers around central door and bronze-toned bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 cols 308745–308747 rows 394200–394202. Narrow gray corner roof along Greene, stepped raised area against west wall toward Spring, scattered vents, larger equipment at north end, lower roof next door and open break to north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/38936315/89-Greene-St-New-York-NY-10012/",
+      "use": "PropertyShark property report for 89 Greene Street, alternative street range 87–89 Greene St. Address check only."
+    }
+  ]
+}
