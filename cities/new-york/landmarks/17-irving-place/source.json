@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/17-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Irving Plaza at 17 Irving Place including its corner premises, 15 Irving Place / 119 East 15th Street. NYC Open Data, City of New York. Local axes rotated -28.46 degrees. 614.6 square metres, 31.42 m on E 15th by 19.39 m on Irving, with a 7.68 by 0.73 m north step. Collinear points simplified within 1 cm. Both levels match 117 E 15th custom face at x -15.60 (measured -15.606 to -15.596) and planned 21 Irving at y 9.60 over 23.73 m. Generated proxies intrude about 0.56 m west side and 0.76 m north side (10.24 and 17.49 square metres respectively) until replaced in batch. No cuts. Only command 60 anchor (-0.002,0.03) in 3 m square. CityGML outline displaced approximately +0.55,-0.75 m in local axes, translated roof equipment back accordingly. 14.6 m deck vs footprint 14.49 m, raised enclosure about 3.57 by 6.33 m to 18.4 m. Four levels, nine top bays on Irving above a largely blank hall. Estimated sash and storefront divisions, paint, grille, cornice, marquee projection, ducts and equipment. West portion of E 15th poorly seen, service doors and blank wall extent conjectural. Subject only, no adjoining lots modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260431, BIN 1017793",
+      "use": "BBL 1008710016. Photogrammetric footprint, origin, orientation, step and 47.54 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710016",
+      "use": "17 Irving Place, one P1 building, four floors, 62.5 by 102.5 ft check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260431, BIN 1017793",
+      "use": "Tile 3/0_-1 command 60 anchor and CityGML roof levels and raised enclosure corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 252763, BIN 1017814",
+      "use": "21 Irving Place, north party line in local adjacency evidence.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 252763, BIN 1017814",
+      "use": "Command 63 temporary north intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 304214, BIN 1017792",
+      "use": "Command 59 temporary west intrusion check against custom neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Irving_Plaza_entrance.jpg",
+      "use": "Wikimedia Commons, 2011 EXIF. Number 17 above metal-framed glass doors, paired stays and adjoining roller shutter.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.flickr.com/photos/25229906@N00/53668781234",
+      "use": "Robby Virus, Flickr, April 2022. Side view confirms number 17, deep red canopy, dark soffit grid and shallow reader board over entry.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Irving_Plaza_-_October_2026_(55634445820).jpg",
+      "use": "Ajay Suresh, October 2026, Wikimedia Commons. Red upper wall, light lintels, tall pale blank panel framed in muted red above marquee, four door leaves, grille to right.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://michaelminn.net/newyork/theatres/downtown/irving-plaza/2006-08-03_17-22-19.jpg",
+      "use": "Michael Minn, August 2006. Full corner showing number 15 next to 17, nine upper windows, lower pairs around narrow vertical panels on both fronts, side ACs and light belts. Earlier storefront finish disregarded.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ticketmaster.com/Irving-Plaza-tickets-New-York/venue/47",
+      "use": "Ticketmaster 2026-27 listings confirm active sponsored Irving Plaza at 17 Irving Place.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Irving_Plaza",
+      "use": "Name history only, formerly Fillmore New York at Irving Plaza.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://licensecheck.best/license/ny/0370-24-133374",
+      "use": "2026 liquor listing associates 119 East 15th with 15 Irving Place.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gmsllp.com/portfolio/irving-plaza/",
+      "use": "Gilsanz Murray Steficek, renovation included roof mechanical relocation and marquee work.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308779\u2013308782 rows 394158\u2013394160. NW corner, broad dark west roof, pale rectangular top toward Irving, parallel light duct runs turning inward at the south and clustered plant near center. Taller roof immediately north, distinct narrow roof west. Visual facts only.",
+      "terms": "reference-only"
+    }
+  ]
+}
