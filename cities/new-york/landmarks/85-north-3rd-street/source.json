@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/85-north-3rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Mill Building condominium and shops on Wythe and North 3rd (83–101, lot label 85). One 1910 building, altered 2006, six main storeys. NYC footprint in pack metres is 68.27 by 37.01 at -39.246 degrees. 72 ft nominal roof (21.95 m). Prefer the detailed 3/5_-5/229 CityGML tiers, interpreting the 23.5–23.9 m surfaces as deck, 25.9–29.7 m as setback structures and 33.4 m as the highest core. Simplified notches and terrace levels, lower central service area, estimated mechanical units, planting, screens and penthouse glazing. Brick rhythms, segmented heads, canopy depths, escape, rear bays and floor spacing are visual estimates. Generated shell offset +0.67 X, -0.65 Y corrected to footprint, retaining North Third and Wythe lines. Extend only east end x=34.135 to 34.80 at both levels to meet unplanned command 566 at x=34.801–34.807, y=-19.12 to 17.84, adjoining height 16.9 m. Command 585 starts beyond rear corner. No cut. 2 m square replacement catches 229 at (-0.002,-0.016), next anchor over 45 m away. No custom shared wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 837500, BIN 3392272, BBL 3023507501",
+      "use": "Target nyc-footprints survey for placement, height and roof comparison",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 837500, BIN 3392272, BBL 3023507501",
+      "use": "Target nyc-model survey for placement, height and roof comparison",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023507501",
+      "use": "Lot address, floors, use and dates",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 641458, BIN 3335727",
+      "use": "Check generated adjoining wall and roof elevation",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 641458, BIN 3335727",
+      "use": "Adjacent tile anchor and extent check only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1262910, BIN 3418134",
+      "use": "Adjacent tile anchor and extent check only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394225–394229 columns 308855–308859. Red roofs wrapping a dark mechanical center, divided decks on three edges, taller pale cap near Wythe and pale adjoining warehouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/fc/fcb3358cc8155f9ac4fa3852aa5d3e0c9754af73/the-mill-building-85-north-3rd-street-00.jpg",
+      "use": "CityRealty gallery 00, capture year unknown. Red sash heads, stone sills, thin red parapet and glazed rooftop room with pale core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/aac6d7d74e176c6a6ee22a4314e68779-full.webp",
+      "use": "StreetEasy 402 listing, 2025, capture date unknown. Wythe corner, five upper rows, olive retail wrap, small awnings, raised bays and cornice farther along North Third."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/636296b78783fe0dfc2f089a/t/68011a577d9c8145efb31204/1744902746228/85%2BN%2B3rd%2BSt.pdf#page=1",
+      "use": "Capricorn Retail Advisors 2025 flyer cover, capture year unknown. Paired white storefront arches at 85, projecting entrance canopy and escape over white end bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-mill-building",
+      "use": "Condominium name, Wythe corner, current listings and 83/85 aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://twelvechairsgallery.com/contact/",
+      "use": "Tenant identifies 101 North 3rd entrance and Wythe access."
+    }
+  ]
+}
