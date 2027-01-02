@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/129-perry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "129 Perry Street, also documented as Manuel Ramos Otero Residence. NYC records agree on 1902 despite 1910 in some listings. Six floors over a cellar shop. Survey frontage 7.54 m, depth about 29.6 m, axis 10.78 degrees west of north. Collinear vertices simplified to millimetre precision. Main deck at footprint height 70.65 ft (21.53 m), GML high plane 23.8 m interpreted as service maximum, low tail 10.1 m. Shifted GML break about 0.92 m back from street and 0.05 m east to register with footprint. Both levels retain the 131 Perry shared footprint line for the front 5.34 m and rear 6.95 m. Batch west silhouette intersection only 0.004 square metres at projection precision, generated command 86 slightly clear. No planned lots in this pass. Only command 89 anchor (0.019, -0.006 m local) within 1 m square. North command 119 clear. Removed both east cuts. Command 92 cuts previously spanned about 14.57 m (0.527 square metres per wall review), risking an 8.4 m opening above the low tail. Original simplified plan intersects 0.255 square metres of its 22 m street tier and 0.266 of its 18.5 m tier. Fitted both meshes and coping to registered faces, trimming only east ends of full-width courses and edge trim where needed. Front moves inward along the facade by 7.3 cm at street tapering to 3.6 cm at court, following the wall kink at local y -10.586 m. Rear moves inward 2.4 to 2.8 cm until y 13.464 m then resumes survey line. At 5 mm encoding precision the front has up to 1.3 mm contact overlap (0.0025 square metres), rear clearance under 3 mm. No neighboring wall removed. Floor spacing, colors, detail proportions, parapets, court and rear windows, housings, vents and dark rooflight interpretation estimated. Original geometry without image measurements. Local validation measured 4371 triangles and 4781 compressed bytes close, 1723 triangles and 3422 bytes overview. Both retain the 23.8 m maximum and individual room lighting. Frame 320 and 33 degree pitch clear the opposite roof on portrait and desktop.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 51259, BIN 1011863, BBL 1006330027",
+      "use": "NYC photogrammetric ring, position, construction year and roof datum",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006330027",
+      "use": "129 Perry Street, one C7 building, six floors and 1902 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 51259, BIN 1011863",
+      "use": "Tile 3/-3_-1 command 89 anchor, roof division and elevations",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 62968, BIN 1011864",
+      "use": "131 Perry common west boundary checked against batch silhouette in adjacent.json",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 62968, BIN 1011864",
+      "use": "Command 86 west wall clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 698069, BIN 1011862",
+      "use": "Command 92 anchor and registered 22.0 and 18.5 m party wall faces at the east boundary",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1118461, BIN 1078273",
+      "use": "Command 119 north wall and anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 698069, BIN 1011862",
+      "use": "Eastern neighbor identification and registered command 92 plan check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2024/08/NY_NewYorkCounty_GreenwichVillageHistoricDistrictAddititionalDocumentation_nomination.pdf#page=88",
+      "terms": "reference-only",
+      "use": "NYC LGBTQ Historic Sites Project, Greenwich Village district documentation hosted 2024, page 88 upper photo, capture year unknown. Manuel Ramos Otero Residence at 129. Red brown brick, four windows across, arched fourth story, green diagonal stairs and pale roof band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5ffbc790fe0aa2509286e921/1622651265263-G3MUCW7F100RWEMAE72U/IMG_4938.jpg?format=500w",
+      "terms": "reference-only",
+      "use": "Alteration Concept West Village, 2021 upload, capture year unknown. Entrance photograph confirms 129 Perry, raised central door, iron stair rails, ornament below sash and cellar access."
+    },
+    {
+      "kind": "reference",
+      "url": "https://alterationconceptwestvillage.com/",
+      "terms": "reference-only",
+      "use": "Alteration Concept West Village lists 129 Perry Street Floor C."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/129-perry-street-new_york",
+      "terms": "reference-only",
+      "use": "Rental building identity and six stories, listing age differs from NYC records."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394157–394159 columns 308724–308726. Narrow pale roof immediately west of broad dark corner building, central paired raised forms and dark rear patch, setbacks on both sides and pale rear extension."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/129-perry-street/132033",
+      "use": "CityRealty April 2026 rental profile, address and six floors with 24 apartments. Text only."
+    }
+  ]
+}
