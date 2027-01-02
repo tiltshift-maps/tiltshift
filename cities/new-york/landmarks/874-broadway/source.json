@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/874-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original MacIntyre Building (also McIntyre), 874 Broadway at East 18th. Projected NYC vertices give 6.31 m on Broadway, 27.53 m along 18th, 23.11 m east party line. Retained the full jogged plan at both levels. Tile 3/0_-1 command 36 CityGML corners are about 0.13 m east and 0.92 m south of the footprint. Shifted roof features west and north accordingly and snapped perimeter to NYC. Command 37 at planned 876 Broadway shares the north and stepped edges up to the court, 38 at planned 33 East 18th meets the east edge within tile rounding. Only the target anchor (-0.01,0.02) falls in the 3 m square replacement. No cuts. NYC roof field 52.06 m, CityGML levels 45.2 m main, 47.1 m service house and 53.8 m tower. Used the last as peak including finial, estimating the slopes, narrow shoulder and gables. Interpreted PLUTO twelve floors as ten continuous stories plus tower and attic. Floor spacing, trim, metalwork, colors, shop arrangement and awnings, rear openings and plant are illustrative. Dark aerial shadow limits identification of the pale cover, small rooflights and paired round equipment. No tenant identity inferred. Near 13,224 triangles and 12,697 compressed bytes. Far 2,978 triangles and 6,049 compressed bytes. Phone shows both street fronts without a frame override. Night orbit retains individual lit rooms and the north-up view keeps the east neighbor and north court intact.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 559449, BIN 1016147",
+      "use": "MacIntyre Building on BBL 1008470024, full plan, registration, 170.81 ft roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470024",
+      "use": "874 Broadway, single D0 building, 1892 and recorded twelve floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 559449, BIN 1016147",
+      "use": "Roof regions, corner tower and bulkhead levels from tile 3/0_-1 command 36, registered to NYC footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410268, BIN 1016146",
+      "use": "876 Broadway shared wall and light court check only, tile command 37.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 693442, BIN 1080755",
+      "use": "33 East 18th Street east party wall check only, tile command 38.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2014/02/874Broadway.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2014 upload, capture year unknown. Street view of five bays with broad ends, red shop awnings, three pale colonnaded rows, buff brick, giant arches and projecting top piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.superstructures.com/wp-content/uploads/2022/10/2010-874-Broadway.pdf#page=1",
+      "use": "SUPERSTRUCTURES, 2010 preservation submission, cover left street photograph, exposure year unstated. Narrow Broadway triplets, paired upper sash, contrasting arch trim, two peaked fronts. Cover right detail and restoration account confirm dark tile and copper."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC Landmarks Preservation Commission, Ladies’ Mile designation report pp. 66–69, tower above ten-story mass, oculus, corner shop, arcade, balconies and solid northern elevation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://augrented.com/nyc/1008470024-874-broadway",
+      "use": "Augrented included addresses for this residential building list 874 Broadway and 27 and 29 East 18th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/the-mcintyre-building-manhattan-ny/281895135753544485/",
+      "use": "Compass current co-op listing and sale history confirm continuing use at 874 Broadway and McIntyre spelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos z20 columns 308775–308778 rows 394146–394149. North-up corner above 18th, dark west crown, bright elongated roof section parallel to street, pair of circular tops near rear wing, tight against lighter east neighbor and alongside the Broadway neighbor. Qualitative only."
+    }
+  ]
+}
