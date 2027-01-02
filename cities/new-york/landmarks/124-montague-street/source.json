@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/124-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Two-storey retail and office corner in Brooklyn Heights. NYC footprint projected into pack metres at its centroid, rotated -20.056 degrees. 196.74 square metres, 7.16 m across by 27.66 m deep, 5.57 m straight Montague face, 2.29 m diagonal and 26.01 m Henry face. Use polygon over nominal PLUTO frontage. Roof 25.13 ft (7.66 m), tile 432 rounds to 7.7 m. PLUTO lists 1920, historical account suggests 1930, date uncertain. Anchor mask at local origin excludes 122 Montague (-7.37,1.59). Retain surveyed west line at both scales for planned 122. Its current tile 435 roofs at 4.8, 8 and 16.8 m reach roughly 0.41–0.45 m too far east and start about 0.8 m back from the street. Clip only on our side. Other three edges open. Estimate pale stone, buff tile shoulders, window divisions, canopies in photographed colours, stepped crown, roof edge and mechanical layout. Interpret roof transition as a low divider before rear plant, not a missing upper storey given continuous Henry windows. Rear wall simplified. Tenant finishes may have changed. All photos visual only.\n\nFinal wall check, 2027-01-02. The block includes 122 Montague Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 25645, BIN 3002067",
+      "use": "Target footprint, orientation, centroid, roof height and tile 3/-1_-10 anchor 432",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480036",
+      "use": "Target address, class, year field and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 319671, BIN 3002066",
+      "use": "122 Montague shared edge check and neighbor anchor 435",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 319671",
+      "use": "122 Montague generated roof intrusion at party wall, clipping limits only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sociallifeproject.org/content/images/2021/02/IMG_8645.jpeg",
+      "use": "Social Life Project, 2021 upload path, capture year unknown. Diagonal shop door, raised pleated corner with buff shoulders, seven blue upper shades along Henry, mixed lower shops, rooftop duct."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sociallifeproject.org/content/images/2020/10/IMG_8651.jpeg",
+      "use": "Social Life Project, 2020 upload path, capture year unknown. Looking along Montague, paired upper shades and fluted dividers, dark wide display canopy below chevron frieze, abuts taller white facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308762–308764 rows 394313–394315. Southwest corner, pale uncluttered front roof with cut corner beside taller row, equipment concentrated toward rear, trees along Henry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/122620/124-Montague-St-Brooklyn-NY-11201/",
+      "use": "Text only, 190–198 Henry Street alternate address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kiehls.com/stores/brooklyn.html",
+      "use": "Current corner retailer uses 124 Montague St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/agents/offices/124-montague-street-brooklyn-ny-11201/a0e4N00000OJsEwQAL/",
+      "use": "Office directory at same address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://urbanarchive.org/u/BvpnZkDKNSR/post/7d47fae2-9dfa-4860-bcae-c08e8123488f",
+      "use": "Historical identification of Art Deco corner beside 122 and differing date."
+    }
+  ]
+}
