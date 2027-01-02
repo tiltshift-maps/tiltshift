@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/129-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "NYC footprint and PLUTO give 1928, two floors and 29.72073576 ft (9.06 m) roof height. Use that deck and the map projection of the photogrammetric outline, 15.47 m along Montague at -19.64 degrees and 28.15 m up Henry before a narrower roughly 6 m return. Retain common line with planned 135 (399) at both scales. No offset apparent there beyond tile rounding. Replace only 400 at (-0.03,0.02) local. Rear 411 lower roof reaches about 0.82 m south of its NYC line. Clip that intrusion only inside the rear return. Resolve the survey wedge by ending the east end of the rear wall 0.26 m short at the adjoining footprint, keeping all of that neighbor. Notch clear of 407. Estimated 5.2 m second floor sill, parapet crest 9.98 m, six Henry bays, simplified relief, rear glazing, awnings and roof machinery up to 10.84 m. Show the photographed storefront arrangement without branding, uncertain after office conversion. No temporary scaffolding.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 402969, BIN 3001991, BBL 3002430022",
+      "use": "Target position, outline, roof elevation above grade and replacement of tile -1_-10 command 400.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002430022, BIN 3001991, DOITT 402969",
+      "use": "129 Montague, two commercial floors, construction year and lot identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 34363, BIN 3001990",
+      "use": "Check the east common wall with planned 135 Montague at command 399.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 569664, BIN 3001992",
+      "use": "Rear party wall limit, BBL 3002430027.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 569664, BIN 3001992",
+      "use": "Check offset of rear lower tier in tile -1_-10 command 411 and limit clipping to its intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 70009, BIN 3001993",
+      "use": "Verify clearance in the rear notch at command 407.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/01/129-131-Montague-St.-NS-PS-1.jpg",
+      "use": "Brownstoner, published 2014, capture date unknown. Corner view, long Henry window run, black return shade, raised centers and corner finials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/01/129-131-Montague-St.-NS-PS-2.jpg",
+      "use": "Brownstoner, published 2014, capture date unknown. Montague view, three upper openings with green shades, cream patterned parapet and projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZeoUehJ0DO7le4zqAnj80r3-Oo3ZH0q0uj_k-Ed0sa_a7XuhgyD7vMwlRQbrF_jmCr2qNcGt3YAFAC8Ty54dm5xC92nvyaBEmkoVPCR8hWUlyCPT1S_OeL3OHMFxDgiKWIETViu0s9vs/s1600/city_chemist1_MKMetz.jpg",
+      "use": "MK Metz, McBrooklyn, 2010. Number 129 on dark double door, glass displays on black base, geometric band above canvas awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/122543/129-131-Montague-St-Brooklyn-NY-11201/",
+      "use": "Address text only. 129–131 Montague and 183–191 Henry are aliases of the corner building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pineapplestreetbk.com/p/1-hotel-brooklyn-bridge-has-a-new",
+      "use": "Pineapple Street, 2026. Former City Chemist being fitted out as law office, continued existence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308763–308766 rows 394311–394314. Pale flat corner roof with scattered equipment, larger midroof box, rear notch by dark adjoining roof and narrower continuation along Henry. Qualitative only."
+    }
+  ]
+}
