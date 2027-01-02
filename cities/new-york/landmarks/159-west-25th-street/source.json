@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/159-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "159 West 25th Street, marketed as 157–163, one 1911 office loft building. NYC plan in pack metres 22.822 by 25.976, angle -28.980487 degrees, collinear vertices simplified to millimetre precision. PLUTO's 96 ft building depth differs, so use the photogrammetric footprint. Nominal roof 150.03 ft (45.73 m), modeled CityGML deck 48 m with east 50.9 and inner 52 m houses. Corrected tile plan by about -0.55,+0.74 m in street axes, keeping the facade at y -12.988. Both levels meet Lefcourt's front return at x -11.41 for 4.86 m then retain its 1.07 m slot. Planned east wall x 11.41, generated face currently 0.51–0.57 m farther east. Planned rear wall y 12.99, temporary 12.1 m generated rear wing intrudes 0.75–0.77 m. No cut. Command 198 anchor (0.04,-0.01) alone in 4 m square mask. Estimated double-height retail and mezzanine, pale third, seven brown and two pale upper rows, trim, rear and slot windows, terrace pattern, equipment and paired tank profiles up to 57.17 m. Storefront simplified without historical awning or lettering. Photography used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 240605, BIN 1015001",
+      "use": "Placement, complete plan, party lines and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008010008",
+      "use": "Lot label, office class O6, 12 stories and 1911 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 240605",
+      "use": "CityGML tiers and registration from tile 3/-1_1 command 198.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 443636, BIN 1015002",
+      "use": "151 West 25th shared east boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 749164, BIN 1015028",
+      "use": "152 West 26th shared rear boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 749164",
+      "use": "Temporary generated rear intrusion check, command 201.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 443636",
+      "use": "Temporary generated east clearance check, command 196.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2022/11/159-West-25th-Street.jpg",
+      "use": "PropertyShark via Commercial Observer, published 2022, capture unknown. Four triplet bays, round bosses, pale bands and top two floors, four-part lower glazing, historic striped shop canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img.peerspace.com/image/upload/f_auto%2Cq_auto%2Cdpr_auto%2Cw_1000/dd20jqcuc43ynwlwn2b3",
+      "use": "Peerspace Chelsea office listing, photo year unknown, inspected 2027. 159 W 25th above right-hand glass double doors with sidelights, dark transom, projecting blade and pale piers on granite feet against adjoining rustication."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.loopnet.com/Listing/157-163-W-25th-St-New-York-NY/27159100/",
+      "use": "LoopNet listing connects 157–163 West 25th to the 159 office address and Jay Suites Chelsea."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jaysuites.com/chelsea-nyc/",
+      "use": "Jay Suites current Chelsea location and operating address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394118–394120 columns 308763–308766. North up between large stepped corner complex and dark roof to east. Checkerboard front terrace, rear service zone, brown and light circular caps toward east and equipment to west."
+    }
+  ]
+}
