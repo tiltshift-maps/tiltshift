@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/60-north-3rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1910 three-family frame house, 60 N 3rd St. NYC polygon in city metres gives an 8.20 m oblique front, 10.80–11.04 m depth and 2.71 by 3.31 m rear wing. Used the polygon rather than nominal PLUTO 25 by 30 ft. Main roof 36.11 ft (11.01 m), with estimated raised fascia up to 11.91 m near the CityGML 11.4 m tier. Return 4.0 m from CityGML. Corrected tile 4_-5/13 roughly +0.66 m across and -0.69 m in local depth to NYC footprint at both scales. Kept facade endpoints. Both neighbors pending. Followed 62 from its recessed front to rear of house, resolving a taper of up to 9 cm inside the outline. Followed footprint side at 58 and clipped only generated intrusion within this lot from local x 3.12 to shared edge. Replacement centered on anchor (-0.02,0.01), excludes neighbor anchors (-9.76,8.67) and (7.52,7.68). Stoop compressed to 2.40 m projection to clear the rendered street. Sash sizes, stair pitch, canopy relief, ribbed fascia, rear openings and two low roof fittings are estimates. Shadow obscures roof detail. Photos are qualitative only, capture dates unknown except ortho. No sign text or artwork.\n\nFinal wall check, 2027-01-02. The block includes 58 North 3rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 791339, BIN 3062385",
+      "use": "Target location, outline, rear return and roof height, BBL 3023570011.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023570011",
+      "use": "Check address, 1910 date, three stories and three residences.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 791339",
+      "use": "Tile 4_-5 command 13 roof tiers and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1281403, BIN 3424928",
+      "use": "62 North 3rd party line and generated anchor check, command 79.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 349359, BIN 3256316",
+      "use": "58 North 3rd common line from planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 349359",
+      "use": "58 North 3rd offset of generated party wall and anchor check, command 111.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63dbde35ad1e345597477d68/901417e9-1de9-4ae3-bc0a-93749ff844aa/Facade+image_2.jpg?format=750w",
+      "use": "HIVE Developers, 58 North 3rd project, undated street photograph. House between red brick balconies and Guarapo. Three evenly spaced upper sashes per row, pale horizontal siding and high vertically ribbed fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/components/photo/pic_view.html?imgname=3-02357-0011.aULo3oPY&size=medium&type=uploaded&format=webp",
+      "use": "PropertyShark, undated oblique photo of 60. Left raised entry with patterned hood and slender ironwork, two lower sashes and darker basement band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/185136/60-N-3-St-Brooklyn-NY-11249/",
+      "use": "PropertyShark 2026–27 tax report, alias 60 N 3rd St, three-family frame house on block 2357 lot 11. Alteration filing does not establish completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.exrny.com/flyers/201762/5aljsQAbS7WXkRkOgIYB_58_North_3rd_St_Brochure.pdf#page=5",
+      "use": "EXR 2020 brochure, lower right exterior photograph. Narrow edge of house by 58 confirms siding above darker plinth at party line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308853–308854 rows 394225–394227. Short roof in shadow between two deeper roofs, small dark features, open yard behind and narrow rear projection toward 58. No obvious tall rooftop structure."
+    }
+  ]
+}
