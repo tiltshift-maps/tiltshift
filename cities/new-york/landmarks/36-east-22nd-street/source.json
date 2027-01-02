@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/36-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Story House, 36 East 22nd Street, Manhattan. NYC footprint DOITT 640475, BIN 1016254, MapPLUTO BBL 1008507507 (base BBL 1008500054). Nine stories, eight residences over retail. Plan 7.73 by 28.06 m at -29.43 degrees. The Open Data roof value of 120.92 ft (36.86 m) sits between the detailed 36 and 38.5 m survey tiers. Re-register the stepped upper roof about -0.56 m across and +0.74 m toward the street. Local street line y=14.03 and rear -14.03. West side fitted to the actual 34 East 22nd Street close and overview wall, approximately x=-3.33 to -3.27 instead of -3.865 (about 15 square metres projected intrusion), carrying that fit up the shaft. East x=3.865 meets the 278 Park Avenue South batch projection from y=-6.63 to 13.21, within rounding. Generated command 51 instead leaves 0.55 m daylight there pending replacement. No cuts. Only command 49 at local (0.01,0.03) inside the mask. Estimated floor spacing, arch and relief profiles, colors, canopy, blind party walls, rear openings, parapets, plant details and vents. No lettering or graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640475, BIN 1016254",
+      "use": "Photogrammetric plan, placement, bearing, anchor and roof height for 36 East 22nd Street, BBL 1008507507.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008507507",
+      "use": "Check address, one building, class RM, 1901 date and nine stories for BIN 1016254.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640475, BIN 1016254",
+      "use": "Roof tiers and registration from New York 3/0_0 command 49, BBL 1008507507.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 116656, BIN 1068310",
+      "use": "Check clearance to the eastern generated wall only, command 51.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4f/4f6b4bc75e3821a5c9c49dd5db954357d45d9596/the-story-house-36-east-22nd-street-00.jpg",
+      "use": "CityRealty exterior, year unspecified. Three tall bays with dark transoms and a split middle light, buff relief spandrels, three arches, pale two-story base and number 38 visible next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5fceeec11c15f507d7682ec6/0b121a57-bb3d-4d71-ab8b-5eb822a48ba0/JUA_exterior.jpg?format=1000w",
+      "use": "Jua official exterior photograph, year unspecified. Brown door frame left within large shop opening, narrow sidelight, pale stone courses and wall lamp beside the garage building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://juanyc.com/about",
+      "use": "Jua confirms the restaurant address as 36 E 22nd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/the-story-house-36-east-22nd-street/23772",
+      "use": "CityRealty identifies The Story House, former Frederick Warne office, residential conversion and angled glass and steel marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto zoom 20 columns 308781–308783 rows 394139–394142. Narrow shadowed flat roof between the pergola terrace and the longer roof with round equipment. Dark center, irregular lighter patches toward east edge. Equipment indistinct, no clear independent tank."
+    }
+  ]
+}
