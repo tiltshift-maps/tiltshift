@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "valladolid/san-bernardino-de-siena",
+  "checked": "2026-12-29",
+  "license": "MIT",
+  "origin": "survey",
+  "description": "Ex Convento de San Bernardino de Siena, barrio de Sisal, Valladolid. Church, vaulted nave, connected chapels, open cloister, two levels of arcades, service rooms, front loggia and planted atrium. The roof frame is rotated 41.11 degrees clockwise from local east. Roof heights, passage widths, parapets, yard walls, paths, plantings, vaults, details and warm lighting are illustrative. Excludes the public park, letter sign and detached garden noria whose location is not established by the numeric records.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 8f5. 76GHMQPR+83R4 (-88.20985797, 20.68585041, confidence 0.8854), 76GHMQPR+F3HM (-88.20977190, 20.68619018, confidence 0.8828), 76GHMQPR+C2C6 (-88.20999312, 20.68605616, confidence 0.7924), 76GHMQPQ+7VX2 (-88.21027648, 20.68572545, confidence 0.8076), 76GHMQPQ+7X86 (-88.21006118, 20.68565799, confidence 0.8320), 76GHMQPQ+6WQH (-88.21012726, 20.68558507, confidence 0.8004), 76GHMQPQ+6X7H (-88.21006977, 20.68553893, confidence 0.8194).",
+      "use": "Use the major roof as local origin, check the long edges, apse return, northern rooms, and fragments around the southern chapel yard. Distinguish the roof from the entire parcel.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-31-2025",
+      "record": "31sip FID 10656 San Bernardino de Sienna and 31m FID 45204, CVEGEO 3110200010330004. 31e FIDs 122281, 122484, 124082, 124142.",
+      "use": "Check church identity against the independent point, orient the atrium toward the northwest and keep paths clear of adjacent streets.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Yucatán. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-jo9nyev6g9k",
+      "record": "June 2023 UTM 16N tile_jO9NyeV6g9k.tif around 76GHMQPR+83R4.",
+      "use": "Compare relative height estimates and distinguish the recessed cloister court from the tall nave on its southwest side.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f514_2023_06_30/tile_jO9NyeV6g9k.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mexicancaribbean.com/photos/valladolid/convent-san-bernardino-hero.jpg",
+      "use": "Mexican Caribbean, undated, photographer uncredited. Compare arcaded front, gabled merlons, raised central entrance and exposed masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://visitamex.com/atractivos/ex-convento-de-san-bernardino-de-siena/",
+      "use": "VisitaMéx. Compare the forecourt with Abrhm Mrtz, CC BY-SA 4.0, and ochre-red shaded walk with Adam Jones, CC BY-SA 2.0, via Wikimedia Commons. Visual study only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.researchgate.net/publication/237043008_La_edificacion_de_conventos_franciscanos_en_el_siglo_XVI_en_Yucatan",
+      "use": "La edificación de conventos franciscanos en el siglo XVI en Yucatán. Qualitative context on stone vaulting and chapel structure at Sisal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463458159",
+      "use": "INEGI F16C66b, 1998 edition, visual comparison only. The diagonal chapel and square open cloister stand behind a broad forecourt, with a densely planted garden beyond. The detached well house is unresolved."
+    }
+  ]
+}

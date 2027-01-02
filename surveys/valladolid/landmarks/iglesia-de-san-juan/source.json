@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "valladolid/iglesia-de-san-juan",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "The west-facing church at Calle 40 and Calle 49 A sits behind an open approach. The nave footprint spans about 46.5 by 13 m. Higher returns at the west end support the twin tower placement. Their tapered tips are estimated from facade proportions because small peaks are poorly resolved by the raster. The separate northern roof record is outside this contribution. The colored glazing uses abstract panes. A search for aerial views of this church in Valladolid, Yucatán, including Wikimedia Commons, did not yield a verified vertical photograph. The building presence and height grid was inspected in plan. Roof curvature, rear elevation, bell and trim dimensions, fence spacing and lights are estimates. Photographs inform the design only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-31-2025",
+      "record": "Yucatán, 31sip FID 10939, Templo. Calle axes 31e FIDs 123418, 124427 and 124187.",
+      "use": "Identify the church, confirm street alignment and distinguish the entrance from the building centre.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Yucatán. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "Open Buildings v3, 8f5 polygon 76GHMQMX+PV9X, (-88.20025246, 20.68429500), confidence 0.8883.",
+      "use": "Estimate the plan, orientation and size. Adapt the perimeter to suppress the matching context roof.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-jo9nyev6g9k",
+      "record": "30 June 2023, tile_jO9NyeV6g9k, height and presence around [-88.200252532, 20.68429465].",
+      "use": "Check approximate roof levels and main volumes against the independent temple location.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f514_2023_06_30/tile_jO9NyeV6g9k.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Iglesia_Cat%C3%B3lica_San_Juan_Valladolid_Yucat%C3%A1n.jpg",
+      "terms": "reference-only",
+      "use": "Facade palette, tower or bell openings and outer fence."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_de_San_Juan_de_Dios,_Valladolid,_Yuc._IMG_1999_copy.jpg",
+      "terms": "reference-only",
+      "use": "Front proportions and arrangement of entry bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:San_juan_valladolid_yuc._-_panoramio.jpg",
+      "terms": "reference-only",
+      "use": "Side elevation, depth of the front and lighting context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463458159",
+      "use": "INEGI F16C66b, 1998 edition, visual comparison only. Long nave along an east-west axis with vegetation at the sides, approached across the narrow park from the west."
+    }
+  ]
+}

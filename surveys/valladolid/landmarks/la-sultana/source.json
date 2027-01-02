@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "valladolid/la-sultana",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "La Sultana, the narrow shop on the northwest side of Calzada de los Frailes. The DENUE frontage aligns with a small skewed Open Buildings return set back behind the street. The canopy, depth of the entrance court, screen walls, thatch, display rail, foliage and night lamps are interpretive. Adjacent rear buildings are excluded. The name describes the sampled establishment and does not date the structure.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 8f5. 76GHMQPR+XHQC (-88.20852891, 20.68746112, confidence 0.7751).",
+      "use": "Project roof polygons into the city frame and compare their axes and offsets to the street. A continuous roof is not a parcel boundary.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-31",
+      "record": "ID 8335261, LA SULTANA COLECTIVA DE DISEÑO MEXICANO, CLEE 31102463211001981000000000U0, Calle 41 A, sin número.",
+      "use": "Identify the street and frontage. Use the directory point as an access check only.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_31_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Yucatán, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-31-2025",
+      "record": "31e FID 123683, Calle 41 A.",
+      "use": "Verify street orientation and approach side and check clearances from the public right of way.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Yucatán. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-jo9nyev6g9k",
+      "record": "June 2023 UTM 16N, tile_jO9NyeV6g9k.tif near 76GHMQPR+XHQC.",
+      "use": "Compare height response and roof continuity. Decorative parapets and floor heights are interpretive.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f514_2023_06_30/tile_jO9NyeV6g9k.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/4c/cb/75/caption.jpg?h=1100&s=1&w=1100",
+      "use": "La Sultana Colectivo de Diseño Mexicano listing, Tripadvisor. Undated view through the entrance with pale limestone, timber, thatch and rear garden. Visual only, no material copied."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/4c/cb/76/caption.jpg?h=1100&s=1&w=1100",
+      "use": "La Sultana storefront detail, Tripadvisor, photographer uncredited. Timber plaques and textured limewashed reveal. No lettering reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463458159",
+      "use": "INEGI, F16C66B orthophoto, 1998. Visual context for the diagonal street with closely spaced frontages and wooded rear lots. The image predates current tenants and does not identify individual façades. No tracing or measurements."
+    }
+  ]
+}

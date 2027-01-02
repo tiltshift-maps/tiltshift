@@ -86,3 +86,11 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
 OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
+
+## Valladolid, Yucatán regional survey proposal
+
+* Fuente: INEGI, Marco Geoestadístico EIC 2025, DENUE November 2026 and CEM 3.0 for Yucatán, under [INEGI terms](https://www.inegi.org.mx/inegi/terminos.html). Adapted for the geographic frame, site checks, streets and terrain. No INEGI endorsement.
+* Google Research [Open Buildings v3](https://sites.research.google/gr/open-buildings/) tile 8f5 and Temporal 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tiltshift filters, generalizes and combines footprints with estimated presence and height. Contains modified Copernicus Sentinel data 2023.
+* © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. [WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Adapted vegetation classes and inferred trees.
+
+See the [survey register](surveys/valladolid/source.json) for input fingerprints. Reference photographs remain with their publishers and are excluded.

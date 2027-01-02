@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "id": "valladolid/iglesia-de-santa-lucia",
+  "origin": "survey",
+  "license": "MIT",
+  "checked": "2026-12-29",
+  "description": "Santa Lucía on Calle 42, opposite its namesake park. The short nave follows the rotated block and terminates in a lower eastern bay. The INEGI temple point falls toward the western gate. The long roof adjoining the north side of the rear bay is left untouched. The iron gate, finial posts, garden, shaded stone and curling bell gable are informed by front and oblique views. The origin is the fitted nave centre. Searches for drone views of Santa Lucía in Valladolid, Yucatán and the Wikimedia Commons church collection yielded no verified overhead photograph. The 2023 height and presence raster was reviewed in plan with v3 polygons. Vault profile, bell heights, paving, rear elevations, gate dimensions, vegetation and lighting are estimated. The small devotional panel uses abstract color.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-31-2025",
+      "record": "31sip FIDs 10612 (Templo Santa Lucía) and 10900 (opposite park), 31e FID 121592, 31m FID 45559.",
+      "use": "Identify the site and bound the forecourt by the road and statistical block. The public park across the road is outside this object.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/31_yucatan.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Yucatán. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "Open Buildings v3 tile 8f5, 76GHMQXX+J384, (-88.20229511, 20.69902664), confidence 0.9226.",
+      "use": "Nave placement, dimensions and long-axis direction.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "Open Buildings v3 tile 8f5, 76GHMQXX+H4XP, (-88.20213930, 20.69899004), confidence 0.7626.",
+      "use": "Size and place the lower adjoining eastern range.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-jo9nyev6g9k",
+      "record": "30 June 2023 height and presence bands in a 60 m window around [-88.202295074, 20.699026432].",
+      "use": "Check the change of roof level at the east end and the approximate nave height.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f514_2023_06_30/tile_jO9NyeV6g9k.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sefotur.yucatan.gob.mx/files-content/general/58801d241121e64c201afe59d86c5c01.pdf#page=12",
+      "use": "SEFOTUR Yucatán, Valladolid y sus Barrios, pages 22–23. Site identity and architectural description only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Church_of_Santa_Lucia,_Valladolid,_Yucat%C3%A1n,_Mexico.jpg",
+      "use": "Weathered west front with three bronze bells, scrolls, a central niche and fenced lawn."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Sta_Lucia,_Valladolid,_Yucat%C3%A1n._-_panoramio.jpg",
+      "use": "Side buttresses and garden railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Boveda_de_Ca%C3%B1on,_Santa_Lucia,_Valladolid,_Yucat%C3%A1n._-_panoramio.jpg",
+      "use": "Interior barrel vault and choir window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463458159",
+      "use": "INEGI F16C66b, 1998 edition, visual comparison only. Roof and forecourt share an oblique axis. A separate small park occupies the tapered block across the street."
+    }
+  ]
+}

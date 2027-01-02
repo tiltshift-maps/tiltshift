@@ -114,7 +114,11 @@ def register(city):
             text(item,'name')
             text(item,'use',8)
             parsed = url(item)
-            if city.name == "monterrey":
+            if city.name == "valladolid":
+                pins = json.loads(Path(__file__).with_name("valladolid_sources.json").read_text())
+                require(key in pins and item == pins[key], f"Unreviewed Valladolid layer {key}")
+                grant = item["termsUrl"]
+            elif city.name == "monterrey":
                 from monterrey_sources import SOURCES
                 layer = SOURCES.get(key)
                 require(layer is not None, f"Unreviewed Monterrey layer {key}")
