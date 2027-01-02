@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/63-flatbush-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "NYC Open Data, Brooklyn block 2106 lot 4. Single 1930 three-storey commercial building. Through lot with 6.51 m angled Flatbush front, 6.38 m Rockwell return and 17.0 m blank garden flank. Collinear vertices consolidated to four city-plane corners. Roof 37 ft (11.28 m), estimated front coping to 12.005 m. Both levels retain the same plan and main coping. Command 200 anchor (-0.017,0.021) replaced alone. Pending 61 meets the 19.53 m shared wall from (-10.38,0.47) to (8.51,5.41). Its generated command 201 anchor (-1.83,5.77) remains outside. Its south edge runs from (-10.27,-0.42) to (8.61,4.52), offset about 0.10 m east and 0.89 m south. Convex strip inside 63 trims that intrusion only. No custom neighbor found. Storefront spans visually into 61, only garden-end section modeled. Opening sizes, two upper sash bays, sign relief, paint, chase, shallow parapets, hatch and vents estimated. Rockwell service door, shutter and rear window arrangement illustrative, no separate rear number confirmed. No artwork, advertising or lettering reproduced.\n\nFinal wall check, 2027-01-02. The block includes 61 Flatbush Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 699974, BIN 3059157, BBL 3021060004",
+      "use": "Target outline, location, 37 ft roof and mask at tile 3/2_-12 command 200.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021060004, DOITT 699974, BIN 3059157",
+      "use": "Target address, three commercial floors and 1930 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 511205, BIN 3059158",
+      "use": "61 Flatbush shared boundary checked against planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 511205, BIN 3059158",
+      "use": "Adjoining generated wall position in command 201 for intrusion cut only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meyersuniforms.com/pages/Contact-Us.html",
+      "use": "Meyers Uniforms current Brooklyn retail address 63 Flatbush Avenue, 11217."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img-us.didaudo.net/us-locations/US/000/000/353/meyers-uniforms.jpg?fit=cover&h=600&output=webp&w=800",
+      "use": "MonaghansRVC uniform store guide via Didaudo, guide updated 2024, exposure date unknown. Oblique Flatbush street photo shows muted sage wall, short sash openings above deep cream and red fascia, divided blue-black display, right entry and high grille."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/04_17_2021_Brooklyn_Bears_Communtiy_Garden.jpg/500px-04_17_2021_Brooklyn_Bears_Communtiy_Garden.jpg",
+      "use": "Wikimedia Commons, Brooklyn Bears garden gate, 2021. Blank brown flank with raised vertical strip, exposed horizontal run, slim projecting vertical sign and higher neighboring roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Brooklyn_Bears_Rockwell_Plaza_Garden.jpg/500px-Brooklyn_Bears_Rockwell_Plaza_Garden.jpg",
+      "use": "Wikimedia Commons, Brooklyn Bears Rockwell Plaza Garden, October 2023. Newer view from Flatbush shows smooth gray finish with panel joints on the exposed wall and light coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394342–394344 columns 308806–308808. Southernmost light membrane roof abuts triangular garden. Small pale square near garden edge and short dark marks toward Rockwell, no large tower. Separate stepped roof to north."
+    }
+  ]
+}
