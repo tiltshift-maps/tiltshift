@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/47-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1873 cast iron loft, PLUTO 47 Mercer and also addressed as 49. NYC BUILDING vertices in pack metres give 15.175 m frontage at 57.222 degrees and 29.122 m depth including a low back strip. CityGML command 28 at -2/-4 gives 2.0 m rear, 28.7 m main and 31.7 m indented setback roof, consistent with six street floors plus a seventh set back and about 26 m main depth vs PLUTO 85 ft. BUILDING 107 ft (32.61 m) used as an approximate upper roof reference, allowing a higher estimated tank. Shifted registered planes about +0.71 m along Mercer toward 51 and +0.61 m inward to meet footprint, squared internal edges to centimetres. Planned 45 and 51 share surveyed lines at local x about -7.59 and +7.59. Generated 45 ends at -8.30 to -8.26 leaving temporary clearance, generated 51 starts at 6.85 to 6.89 intruding about 0.70–0.74 m below 10.5 m until replacement. No cuts. Rear generated faces begin beyond y 16.2 vs 14.56. Only anchor (0,-0.03) inside central mask. Floor spacing, mouldings, colors, storefront treatment, exposed side and rear windows, terrace paving and planting, equipment and tank proportions are interpretation. Roof renovations may postdate imagery. Estimated tank peak 35.30 m in both meshes. Camera pitch 17 degrees and frame 320 preserve the sidewalk below the facade across narrow Mercer. Final meshes 14702 triangles / 8733 bytes and 1856 triangles / 2772 bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 501684, BIN 1007041",
+      "use": "Plan, position, 107 ft roof field and 1873 date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004747503",
+      "use": "47 Mercer condo lot, age and seven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 501684",
+      "use": "Three roof levels and penthouse outline, command 28.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 66917, BIN 1007054",
+      "use": "Check planned 51 Mercer boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 55419, BIN 1079899",
+      "use": "Check planned 45 Mercer boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 66917",
+      "use": "Generated north wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 55419",
+      "use": "Generated south wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 286786",
+      "use": "Rear separation check, command 21.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 643225",
+      "use": "Rear separation check, command 57.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:47-49_Mercer_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. White six-bay facade above raised storefront with doors at ends, between buff and low red brick neighbors. High side sash visible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:47-49_Mercer_Street_top.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Divided sash, curved hood corners, slim round shafts, block quoins, deep bracketed crown with raised middle pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394208–394211 columns 308742–308744. Pale deck with long narrow planting near Mercer, recessed darker roof on 51 side, round light tank near its street end, small plant cluster and lower rear strip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/49-mercer-street-1007041",
+      "use": "BuildNYC 2026 records tie 49 Mercer to 47 Mercer condo and identify sixth floor, penthouse and terrace work."
+    }
+  ]
+}
