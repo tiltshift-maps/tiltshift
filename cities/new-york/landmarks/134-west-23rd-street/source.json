@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/134-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "134 only, western half of the paired 132–134 frontage. NYC BUILDING corners give 5.919 by 27.116 m at -28.984 degrees around their mean. Prefer those to nominal PLUTO 18.75 by 98.75 ft dimensions. PLUTO S3, four floors, 1910. Roof field 48.99 ft (14.93 m), tile front 15.2 and rear 9.3 m. Use 14.93 deck plus .26 parapet and estimated 15.85 guard centerline (15.88 maximum) in both meshes. Correct surveyed tile roof displacement of about +.56 x and -.76 y locally, restoring the step from y -2.80 to -2.04. Western planned footprint meets x -2.959. Generated 136 extends to -2.38 (temporary .58 intrusion at 25 m, rear .57 at 5.2 m). Eastern custom 132 meets +2.96 within .005 m, whereas generated 132 starts at +3.48 to +3.55. No cuts. Mask centered on command 320 anchor (.01,-.02), clear of 249 and 321 at x -12.47 and 5.71. Floor heights, trim, stair runs, shop glazing, rear fenestration, roof lights and plant are estimates. Both levels retain individual room lighting and the stepped profile. The close mesh has 4568 triangles (4424 bytes), overview 2324 (2739 bytes). A 320 frame keeps the camera over the street.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 99406, BIN 1014808",
+      "use": "Target outline, orientation, anchor, height and identity.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980062",
+      "use": "Target address, class, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 99406",
+      "use": "Target roof levels and step from tile -1_0 command 320.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 823460, BIN 1077832",
+      "use": "Shared western wall with planned 136.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 823460",
+      "use": "Command 249 western generated wall and roof overlap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805068, BIN 1014807",
+      "use": "Eastern boundary check at 132.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 805068",
+      "use": "Command 321 eastern roof and mask clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.kanorei.com/132-134-w23rd-street",
+      "terms": "reference-only",
+      "use": "Kano Real Estate, undated. Joint marketing name, four loft floors and skylights. Separate doors distinguish the two houses."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/110dfb_109e3d89eed340fe8fc43e8357ffe861~mv2.jpg",
+      "terms": "reference-only",
+      "use": "Kano Real Estate street photograph, year unknown. 134 visible at right beside ornate red building, 132 at left. Black storefront, tall faceted metal bay, two ochre upper floors with paired sash, diagonal stairs and dark projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2021/01/image00033-768x1152.jpeg",
+      "terms": "reference-only",
+      "use": "Michael Young, New York YIMBY, January 2021 publication. Oblique street photo of Graydon Chelsea includes the pair at lower right. Partial view of 134 beyond cornice break confirms dark roof guard, projecting bracket, light surround and upper iron landing. Lower facade outside frame."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.satorilaser.com/pages/chelsea-laser-hair-removal",
+      "terms": "reference-only",
+      "use": "Satori Laser Chelsea, undated current clinic listing confirms 134 W 23rd storefront."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394126–394128 columns 308763–308765. West 23rd bounds the dark narrow paired roofs on the northeast. Western strip alongside much broader multi-part roof, lower extension toward southwest. Shadow obscures equipment and roof openings. No distinct tower on this strip."
+    }
+  ]
+}
