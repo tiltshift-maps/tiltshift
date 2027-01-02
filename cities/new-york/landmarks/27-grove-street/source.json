@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/27-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "27 Grove Street, single C5 lot and four floors, 12 units. NYC records give 1848 and PLUTO reports alteration in 1989. Pack projection rotated 23.79 degrees gives 6.928 m frontage, 15.264 m main depth and a 3.897 m wide eastern wing extending another 5.913 m. PLUTO 22 by 65 ft is nominal. Consolidated collinear points within 2 mm. Retain y -9.526 on Grove. On west meet pending 25 at survey x -3.737 to -3.736 for first 7.62 m, then its wall retreats. Command 354 shared corner x -3.733 at y -1.896 differs by only millimetres, no significant intrusion. No touching custom model. East neighbor command 358 has 14.3 and 5.1 m tiers, x 2.949 to 2.947 then 2.921 versus surveyed 3.192, projecting 0.24 to 0.27 m west and starting 0.92 m farther toward street. Fit x 2.947 to 2.946 then 2.92 through y 5.143 on both meshes, returning immediately to survey beyond the low tier. No cut. 1 m square replacement around command 356 anchor (-0.02,0.02), neighbors at (-8.35,3.28) and (6.31,-1.75). No target CityGML. Use footprint height 46.68 ft (14.23 m) as flat deck over both volumes. Estimated 14.72 m parapet and 15.0 m vents. Positions and interpretation of roof patches as lights, vents and low housing uncertain. Rear openings, gate detail, AC sizes, floor spacing, colors and entry depth estimated. No photographic measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 705073, BIN 1010053",
+      "use": "27 Grove Street plan, registration, roof height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880076",
+      "use": "27 Grove Street identity, floors, class and dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 438957, BIN 1010054",
+      "use": "Shared line with planned 25 Grove Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 398897, BIN 1010052",
+      "use": "Identify eastern neighbor for wall fit",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 398897",
+      "use": "East neighbor registered wall and two roof tiers in tile command 358",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00588/0076.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph, block 588 lot 76. Three straight rows of three windows above two lower openings and dark right entrance, low areaway and thin belt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/19-31%20Grove%20Street__1555080052199__w1920.jpg",
+      "use": "Village Preservation, Greenwich Village Historic District 19–31 Grove plate, 2019 resource, exact capture dates unknown. Color photo shows red brick, dark sashes, AC boxes, entrance hood with two lights between fire escape house and raised stoop pair. Historic comparison shows header brickwork and corbelled parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394166–394168 columns 308731–308733. Gray roof between pale larger west roof and narrower east house. Narrow rear leg on east, light front rim, rectangular patches behind it and scattered small penetrations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/27-grove-street/",
+      "use": "Identity check only. 27 Grove rental property with recent alteration filings and 2025 registration."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/318-bleecker-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One S9 lot, 318–322 Bleecker Street. PLUTO lists 1910, not assumed to date the original separate houses. NYC footprint in city metres rotated 113.78 degrees, about 19.07 x 8.66 m with 2.98 x 2.44 m court and 1.58 x 2.30 m rear step. Roof 46.3 ft (14.11 m), CityGML 14.9 m interpreted as parapet, 17.8 m rear bulkhead. Corrected command 586 by about +0.88 local X and -0.27 Y onto footprint including bulkhead. Local side edges fitted to generated 582 (9.50 to 9.48) and 589 (-9.61), within 3 cm. At rear y=4.55 match planned 43 Grove from x=-8.01 to 1.57. Its current wall at y=4.79 to 4.80 leaves a temporary quarter metre gap, no intrusion. Only 586 anchor near (−0.02,0.02) in mask, no clipping. Nine bays inferred from visible rhythm and joined houses, north end partly unseen. Store divisions, sash and AC details, floor levels, court and rear glazing, vent caps and possible skylights estimated. No assertion of current shop tenants. All photographs qualitative only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 720212, BIN 1010046",
+      "use": "Photogrammetric outline, center and 46.3 ft roof. BBL 1005880063.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880063",
+      "use": "318 Bleecker, S9, four floors, six dwellings, one building. BIN 1010046, DOITT 720212.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 720212, BIN 1010046",
+      "use": "Roof levels and anchor in command 586, BBL 1005880063.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 694318, BIN 1010045",
+      "use": "South party wall check, command 582.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 582111, BIN 1010047",
+      "use": "North party wall check, command 589.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 166721, BIN 1083532",
+      "use": "43 Grove planned shared line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 166721, BIN 1083532",
+      "use": "43 Grove generated wall check, command 603.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/297e919fd8e5f720eb612738842300e5-se_large_800_400.webp",
+      "use": "StreetEasy via Zillow, capture year unknown, 318 Bleecker building photo. Pale variegated upper brick, dark casements with transom lights, thin sills and three escape platforms above red shop band.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/318-bleecker-street-new_york",
+      "use": "StreetEasy building page, address, four floors and photo context.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.shopify.com/s/files/1/0732/9117/files/221214_Corridor_Capture_00173.jpg?v=1672769459",
+      "use": "Corridor West Village, 2022 inferred from file date. Door numbered 322 inset between two glass displays over square dark tile bases, soldier brick course and slim projecting head.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://corridornyc.com/pages/visit",
+      "use": "Corridor shop directory confirms 322 Bleecker Street.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report2_LPC_greenwich_village.pdf#page=21",
+      "use": "NYC LPC Greenwich Village Historic District report, Area 6. Joined 318–322 frontage, continuous parapet and escape at 320.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308734–308736 rows 394165–394167. Long pale roof one parcel north of Grove corner, raised light rectangle along rear near darker Grove roof, scattered small dark fittings. Rear recess partly shadowed.",
+      "terms": "reference-only"
+    }
+  ]
+}

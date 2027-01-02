@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/32-washington-square-west",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "32 Washington Square West, 1925 D4 co-op, 15 stories with a recessed roof level. NYC footprint vertices in local axes at -32.84 degrees give 30.39 by 13.15 m before fitting, including a stepped north court. Use coordinates rather than inconsistent shape_area or nominal PLUTO dimensions. Relative to this footprint the tile is about +0.60 m toward the park and -0.70 m toward Washington Place. Restore street and rear lines and court, translate and regularize the CityGML penthouse accordingly, tucking its inner edge behind the court. Hold both north ends at y 6.55 instead of 7.25 to meet the actual No. 31 wall at 6.554 in both meshes. Rear gap to 389 about 2.78 m. Mask only command 385 at local (0,0.03), no cuts. Use CityGML 48.2 and 51.3 m terraces rather than single 160.82 ft (49.02 m) roof. Estimated tank peak 56.18 m. Window spacings and heights, less visible rear and court openings, simplified pilasters, ironwork, canopy, penthouse detailing, roof strips, vents and tank support are interpretations. No images embedded or measured. Overview keeps the exact inset glass panels and occupancy (43 of 208 Washington Place bays lit), street frames and single-face stone sills on floors 4–13. Fine sash bars remain close-only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 766161, BIN 1008894",
+      "use": "Photogrammetric outline, orientation, position and roof height check for 32 Washington Square West.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520062",
+      "use": "Address, 1925 date, D4 class, lot and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 766161",
+      "use": "Roof levels and penthouse steps, generated anchor and alignment comparison in 3/-2_-2/385.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/32-washington-square-west/798",
+      "use": "CityRealty, current co-op identity, 67 Washington Place entrance, age, floor count and terracotta ornament."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/33/33c915ce41a991dfb76cfcf1ff8b14a93c707d93/32-washington-square-west-00.jpg",
+      "use": "CityRealty street photo 00, year unknown. Paired six-bay park elevation, red brick with textured corner strips, light two-story pilasters, third-floor band and small projecting iron balconies. Thin pale sills contrast with dark sash frames on both street elevations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/4abdba2ae56b3b82c5ed990f59570613-full.webp",
+      "use": "StreetEasy / Zillow exterior, year unknown. Corner tower next to low infill on park, narrow and broad windows along Washington Place, pronounced upper bands and four high dark balcony projections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/76eae8711af19b656e800a821113c835-full.webp",
+      "use": "StreetEasy / Zillow 11W entrance photograph, capture year unknown. Number 32 on stone and rounded green canopy, brass poles, dark divided doors, planters and barred windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://onthesetofnewyork.com/locations/thefriend/thefriend67.jpg",
+      "use": "On the Set of New York, street view of entrance, capture year unknown. Door on right side of pale central surround, short iron balconies above and a narrow secondary green door toward park."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, zoom 20 columns 308748–308750 rows 394169–394172. U-shaped corner roof beside lower narrow neighbor. Pale stepped upper roof, gray strips, rear circular tank by court and dark perimeter terrace."
+    }
+  ]
+}

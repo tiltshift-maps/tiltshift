@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/38-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 1852 PLUTO house at 38 Grove, Manhattan. Three upper stories plus exposed basement. NYC photogrammetric ring simplified only at collinear points to 6.227 by 16.170 m at 23.294 degrees, centered on footprint rather than lot. PLUTO nominal 21 by 70 feet differs in depth, so no unsurveyed garden addition. Roof 46.21 ft (14.085 m), estimated chimney maximum 15.35 m. Tile 3/-2_-2 command 288 anchor local (0.001,0.017) inside 1 m square. Shared walls retained at x +/-3.1135 in both meshes for planned 36 and 40. Command 287 west clears by 0.008 to 0.035 m after quantization. Temporary 20.2 m eastern command 289 intrudes 0.22 to 0.25 m to y 7.21 before a recessed return. No cut or change to street line. Rear openings, roof colors and extent of lighter rear surface, lantern, plant and stacks interpreted, not surveyed separately. Stoop rise and projection, bay spacing, ornaments and floor heights estimated. The 0.45 m tree mask isolates the one generated trunk penetrating the stair run. Camera frame 320 and pitch 36 clear the Lyceum. Near 5531 triangles, 3488 bytes. Overview 2245 bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 48156, BIN 1010014",
+      "use": "BBL 1005880016. Photogrammetric footprint, position, replacement anchor and 46.21 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880016",
+      "use": "38 Grove Street, A5 single house, three stories, age and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 382713, BIN 1010013",
+      "use": "36 Grove Street shared western boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 635607, BIN 1010015",
+      "use": "40 Grove Street common eastern boundary and front return.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 635607",
+      "use": "Check temporary overlap of generated 40 Grove Street in tile -2_-2 command 289.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://townhousecenter.files.wordpress.com/2011/06/38_grove_facade.jpg",
+      "use": "Townhouse Center, June 2011, 38 Grove facade photo. Red brick, stepped lintels, tall parlor glazing with black guards, right stoop and triangular door pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/6395b02cffe7b0e8258740bbbb6f0292-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, capture year unknown, inspected 2027. Full facade between higher building on left and matching cornice on right. Three bays with shorter top sashes, dark brackets, banded base and iron areaway fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/38-grove-street-new_york",
+      "use": "StreetEasy Manhattan building page identifying second photo, West Village single townhouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://observer.com/2011/05/make-em-like-they-used-to/",
+      "use": "Observer, 2011. Confirms restoration of brick and reconstruction of stoop at 38 Grove."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1005880016",
+      "use": "MICE NYC, 2026 records. Current Manhattan address, single residence and historic district identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394167–394169 columns 308733–308735. Narrow roof between similarly deep west house and longer white roof east. Long pale raised rectangle with dark center, square greenish equipment toward street and light rear field. Visual interpretation only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-trees",
+      "record": "Forestry point at local (-2.435, 10.796), level 3 tile -2_-2 point command 206",
+      "use": "Check trunk inside reconstructed stair footprint and isolate that point for clearing.",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

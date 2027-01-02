@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/304-bleecker-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC footprint 5.80 by 25.74 m, local x at 113.4 degrees CCW from east. PLUTO lists three residences, the 2026 sale reports four. Modeled four visible stories without inferring apartment divisions. CityGML offset about -0.89 m across and +0.23 m into the lot corrected to footprint. Roof levels 13.6, 7.2 and 4.7 m with breaks 11.82 and 18.05 m behind frontage. Treat 49 ft as top of stepped parapet (14.94 m). NW wall set in 2 cm at front block and rear edge 2 cm to meet generated walls within tile rounding. SE neighbor's generated wall lies 0.87–0.91 m beyond shared line. Plain recessed stepped backing closes only that gap from y -12.64 to 10.39 below both roof profiles, leaving surveyed shop width intact. Mask 1 m square at anchor (0.007,0.022), nearest other anchor over 8 m away. No cuts. Rear bays, floor spacing, trim, lamps, roof curbs and plant positions, types and sizes estimated. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 426003, BIN 1010020, BBL 1005880025",
+      "use": "Constructed 1829, footprint, placement, 49 ft roof height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880025, DOITT 426003, BIN 1010020",
+      "use": "304 Bleecker Street, S3, four floors, one building, altered 2012.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 426003, BIN 1010020, BBL 1005880025",
+      "use": "Three roof tiers from tile -2_-2 command 291.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 117325, BIN 1010021",
+      "use": "SE shared boundary check, command 295.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 117325, BIN 1010021",
+      "use": "Measure SE generated party wall displacement and match backing to adjoining faces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 234471, BIN 1010019",
+      "use": "NW shared boundary and command 294 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1229575, BIN 1076891",
+      "use": "Rear shared boundary and command 305 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://yieldpro.com/wp-content/uploads/2026/02/304-Bleecker-Street.jpg",
+      "use": "Yield PRO, February 2026 sale photograph, capture year unknown. Red brick between tan and dark storefronts, three tall then three short sashes, five joined top lights, three raised parapet blocks. Gray-beige Joe & the Juice frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://yieldpro.com/2026/02/304-bleecker-street/",
+      "use": "Yield PRO 2026 sale and tenancy, residential count discrepancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/9/278112/304-bleeckerwv20210416v01final-L54-ooN.pdf#page=2",
+      "use": "RIPCO 2021 leasing brochure via MyEListing, page 2 street photo, capture year unknown. 304 in transom, twin display windows on paneled bases, setback entrance, separate right door and four lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://content.joejuice.com/locations/304-bleecker-street",
+      "use": "Joe & the Juice store listing confirms address and current identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/300-302-bleecker-street/1170",
+      "use": "CityRealty, adjacent combined 300–302 address check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto L20 columns 308734–308736 rows 394167–394169. Pale narrow front roof between charcoal and beige roofs, linear seams and small dark fixtures. Rear extension partly hidden by tree shadow. Qualitative only."
+    }
+  ]
+}

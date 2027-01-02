@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/13-university-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYU Languages and Literature Building, formerly Merck. PLUTO labels the single O5 building 13 University Place. NYU uses 19. Historic range 13–19 University Place and 32–34 East 8th. The FEIS dates construction to 1895–96 despite 1930 in both city tables. Rotated -32.74 degrees in city metres, 37.42 along University and 23.61 along Eighth with a 2.60 by 4.59 rear extension. The footprint height attribute converts to 29.85 m. Tile -1_-2 command 58 distinguishes 27.4 main roof, 10.4 light well and 30.2, 30.4, 31.6 and 32.3 m roof structures. Used those heights and translated roof features roughly -0.60,+0.71 in building axes to register with photogrammetric walls. Kept shared lines at y -18.49 against planned 5 University (generated 93 ends at -19.17 to -19.23) and x 11.63 against planned 36 E 8th (29 begins at 12.18–12.24, intrudes about 0.70 along the short return at y -13.90). Temporary seams left for their replacements. No custom surface adjoining. Four metre square mask selects only 58 near local zero. Estimated window rhythm, portal and cornice relief, pediments, rear openings, pale north roof surface, vents and skylight details. Photographs used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96888, BIN 1008833, BBL 1005480009. Adjoining DOITT 169996, BIN 1080105 and DOITT 749193, BIN 1008834",
+      "use": "Placement, footprint including rear jog, roof attribute and shared boundaries",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005480009",
+      "use": "Lot address, class, six floors and one building",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96888, BIN 1008833. Adjoining DOITT 169996, BIN 1080105 and DOITT 749193, BIN 1008834",
+      "use": "Roof faces, heights, mask anchor and neighbor registration checks",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/04/15072604/Historic-and-Cultural-Resources-Chapter-from-the-NYU-2031-Final-Environmental-Impact-Statement-2012-10_7_19.pdf#page=29",
+      "terms": "reference-only",
+      "use": "NYU Core FEIS 2012 via Village Preservation, fig 7-14 view 27 dated 2011. Corner photo shows paired windows bracketing three on Eighth, triplets on University, pale limestone below tan brick and twin copper pediments. Chapter history and address range."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Plenty_of_parking_19_University_Place%2C_Greenwich_Village%2C_New_York_%2850601133337%29.jpg",
+      "terms": "reference-only",
+      "use": "Spencer Means via Wikimedia Commons, 2020. Dark double doors, ornate projecting lintel, two shorter windows between three shell niches."
+    },
+    {
+      "kind": "reference",
+      "url": "https://i.pinimg.com/originals/2f/8a/ec/2f8aec66f354e8870f89472f796a08f9.jpg",
+      "terms": "reference-only",
+      "use": "Pinterest hosted street photo, year and photographer unknown. Broad glazed entry marked 19 University Place and NYU Languages and Literature Building, pale band and dark mullions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://jordanrussiacenter.org/?ID=2255.html",
+      "terms": "reference-only",
+      "use": "NYU Jordan Center confirms building name and current 19 University Place address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/13-university-place-manhattan",
+      "terms": "reference-only",
+      "use": "LeaseMark 2026 address cross-check only. Same NYU property at 13–19 and 34 East 8th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308761–308764 rows 394171–394174. Pale north field with square patch, long transverse south housing with central tail, smaller central cap, east mechanical row, southeast jog touching adjoining roofs."
+    }
+  ]
+}

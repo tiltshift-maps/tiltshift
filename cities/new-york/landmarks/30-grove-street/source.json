@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/30-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "30 Grove Street (30 Grove St), one 1852 house with a 2014 alteration in PLUTO. Four levels including garden entry. PLUTO nominal 21 by 53 ft, footprint 6.29 by 16.17 m rotated 23.32 degrees. Footprint roof 44.08 ft (13.44 m). Used the more specific packed CityGML 14.3 m main roof and 7.3 m rear tier, retaining its 4.73 m rear depth. In facade axes command -3/-2/203 is about 0.25 m west and 0.90 m back from the footprint. Registered both levels to the footprint, except west where the wall meets -3/-2/202 at x -3.38 to -3.42 (about 0.24 m extension), returning to the surveyed corner beyond its front. East x 3.14 to 3.15 meets planned 32 Grove. Temporary -2/-2/285 projects about 0.25-0.27 m into that side at both tiers until replacement. No building cuts. A separate 0.8 m square clear mask suppresses one generated tree at local (-1.31,11.31) for entrance visibility. The lamp at (1.00,11.61) stays. Mask around (0.007,-0.007) excludes neighbor anchors (-6.11,0.32) and (6.47,0). Roof greenhouse ridge estimated 17.53 m, setback, planting, terrace furniture, rear openings and mechanical units approximate. Sash divisions, stoop rise and iron ornament simplified by eye. No imagery used for measurement.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 33947, BIN 1010010",
+      "use": "BBL 1005880012. Placement, outline, party lines and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880012",
+      "use": "30 Grove Street, BIN 1010010, DOITT 33947. Address, floor count, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 33947, BIN 1010010, BBL 1005880012",
+      "use": "Roof tiers, depth of rear wing and registration against the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 255693, BIN 1010011",
+      "use": "32 Grove shared boundary only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 255693",
+      "use": "Generated east wall contact check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 159537",
+      "use": "Fit west party wall to adjoining generated face.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1004x/webp/f/f0/f0d0b75eb63fd5205ac9076cd85b74ad51cb3ff7/30-grove-street-west-village-townhouses.jpg",
+      "use": "Reserve Partners via CityRealty, published August 2021, capture year unknown. Low-angle street photo of 30 Grove. Two tall guarded parlor windows, three bays above, shorter top sashes, dark bracketed cornice, paneled door and glazed garden door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260113/48-Commerce-Street.pdf#page=39",
+      "use": "Gramercy Design via NYC LPC, January 2026, PDF page 39 center precedent explicitly labeled 30 Grove Street, capture year unknown. Independent street photo shows black stair running across rusticated base to right-hand landing, shallow triangular door hood, dark muntins and low ornamental fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/great-listings/top-manhattan-sales-amp-contracts-220-cps-back-top-40m-sale-townhouses-dominate-top-contracts/52481",
+      "use": "CityRealty, August 2021. Identifies Reserve Partners photographs and rooftop greenhouse at 30 Grove."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7982/30-Grove-St-New-York-NY-10014/",
+      "use": "PropertyShark address cross-check, abbreviated 30 Grove St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394168/308733",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308732\u2013308734 rows 394167\u2013394169. Pale divided glazing behind dark front terrace with light rectangular object, darker rear roof with clustered round fan-like units. Attached on both sides south of Grove."
+    }
+  ]
+}

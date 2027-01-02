@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/26-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "26 Grove Street (26 Grove St), one D1 building on block 588 lot 9, six stories, 43 apartments. City records give 1927, versus 1926 in some rental histories. Only 26 verified on the entry. NYC footprint projected in the city frame gives 328.49 m², 16.40 m street face at 23.2943 degrees, 25.77 m overall depth and an 11.14 m rear face. Collinear edges consolidated to millimetre precision. Roof height 74.12 ft (22.59 m) interpreted as coping above the tile's 22 m deck, with a 24.70 m stepped service core. Tile -3/-2 command 201 has anchor (-0.03,0) locally, isolated by a 1 m square. CityGML front y 10.85–10.87 versus footprint 11.743 and west edge -8.49 versus -8.242. Shifted roof features approximately +0.25,+0.89 m in the facade frame and fitted core to notch. Both levels meet planned 22 Grove at x -8.242 over y 3.807–11.743, retaining the footprint despite 0.03 m² temporary overlap with rounded command 200. East command 202 overlaps 1.11 m² at 15.4 m height. Inset only the affected flank from x 8.158 to 7.916–7.926 until y 8.71 below 15.48 m, restoring full width above and at street. Rear is clear of its lower 11.5 m tier. No cuts or other masks. Estimated eight upper bays, ground service gate, floor spacing, stone trim, brick relief, ironwork, AC positions, coping and vent shapes. Side and yard fenestration inferred, vent functions uncertain. Both meshes use the same room seeds.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 786362, BIN 1010008",
+      "use": "Photogrammetric plan, placement, frontage, roof height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880009",
+      "use": "Address, D1 class, age, residential units and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 786362, BIN 1010008",
+      "use": "Roof tiers, headhouse outline and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 320826, BIN 1010007",
+      "use": "Shared west wall check against planned 22 Grove.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 159537, BIN 1010009",
+      "use": "Adjoining east generated wall position and roof clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/a6710fd09bef4daf550745d9a9fdaf7f-full.webp",
+      "use": "Bond New York via StreetEasy #5E, 2025 listing, capture date unknown. Leafy view shows 26 in shallow arched transom, twin lanterns, pale stepped stone, paneled doors and left escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/77690347df174fc25772c73d422fa43a-full.webp",
+      "use": "Bond New York via StreetEasy #2C, 2026 rental, capture date unknown. Winter reverse oblique confirms 26, jutting dark brick headers, sash divisions, right escape, grated basement lights and end gate beside light brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394167–394170 columns 308731–308734. Dark T roof beside pale roof to west, central stepped raised area, isolated small front and rear projections and open side courts. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.solil.com/residence/26-grove-street/",
+      "use": "Solil Management residence listing, accessed 2027. Active address and six-story prewar elevator building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7980/26-Grove-St-New-York-NY-10014/",
+      "use": "PropertyShark text accessed 2027. Abbreviated alias, block and lot identity, alternate 1926 date."
+    }
+  ]
+}

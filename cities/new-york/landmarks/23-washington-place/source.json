@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/23-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYU Brown Building (formerly Asch), 23–29 Washington Place at 245 Greene Street. Ten floors and recessed laboratory penthouse. NYC plan rotated -32.76 degrees, Washington frontage 31.07 m, Greene 31.31 m. Retain the 0.79 m west step by the entrance. At Silver Center the remaining shared wall follows both compiled meshes at x -16.45 and -17.10 instead of -16.34 and -17.12, jog at y -1.41 instead of -1.36. Street line unchanged. CityGML roofs at 42.9 and 45.9 m, cornice near the 43.72 m footprint height. Shift roof plan -0.62 m along Washington and +0.69 m inward to register to walls. Retain surveyed rear y 16.28 outside the shared run. At 24 Waverly Place the permanent command 12 wall rises to 46.3–51.4 m. Fit both meshes to its bends from x -0.64 to 14.88 (penthouse ends at 13.69), moving the back inward 0.69–0.735 m to y 15.545–15.585, rounded inward on a 5 mm grid. Removes about 11.05 m² of overlap below the main roof and 10.23 m² at the penthouse. No cuts. Only command 7 lies inside the central 4 m square. Floor spacing, openings, court windows, trim, finishes, tank, flues, mechanical plant and lighting estimated. Lettering, artwork and memorial omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410121, BIN 1008823",
+      "use": "Brown Building location, replacement anchor, plan and 143.44 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005470008",
+      "use": "23 Washington Place, one W6 building, 1901, ten floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 410121",
+      "use": "Roof tiers, setbacks and notches from tile 3/-1_-2 command 7.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 245979, BIN 1008822",
+      "use": "24 Waverly Place common wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 245979",
+      "use": "Fit main rear wall and penthouse to retained 3/-1_-2 command 12 at 24 Waverly Place.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 184945, BIN 1008820",
+      "use": "Silver Center footprint as represented by adjacent custom wall, fit check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2128.pdf#page=17",
+      "terms": "reference-only",
+      "use": "NYC Landmarks Preservation Commission LP-2128, Carl Forster, published 2003 (capture year unspecified). Corner view shows triplets at ends, four broad lower Washington divisions, projecting entrance surround at west, dark cornice. Report pp. 9–11 confirms 29 entrance, Greene 245, materials and window groups."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2128.pdf#page=19",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-2128, Carl Forster, published 2003 (capture year unspecified). Greene Street view shows single middle bays, banded corner pier, pale fascia and dark infill, northern doorway by taller neighbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Greenwich_Village_Manhattan_Oct_2025_51.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, October 2025. Washington Place and Greene street signs and Brown Building identification. Buff brick, blue reflections in dark sash, paired central windows, arched attic with keys, dense brackets and louvers at left."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nps.gov/places/triangle-shirtwaist-factory-brown-building.htm",
+      "terms": "reference-only",
+      "use": "National Park Service, Brown Building address, former Asch name and NYU connection."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394176–394179 columns 308759–308762. Corner opposite crosswalks with pale L-shaped edge around a darker inset plant roof, central round tank, many west flues and bent east ducts. Rear court and separate roofs toward Waverly and Silver. Visual checks only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://trianglefire.ilr.cornell.edu/supplemental/timeline/pages/asch_building.html",
+      "use": "Cornell ILR confirms the standing NYU Brown Building, formerly Asch, at 23–29 Washington Place and 245 Greene Street."
+    }
+  ]
+}

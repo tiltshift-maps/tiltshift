@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/77-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "77 Washington Place (also 77 West Washington Place), Greenwich Village. One 1844 PLUTO lot building with five street levels. NYC footprint in pack metres, rounded to centimetres, 6.60 by 27.66 m at -32.843 degrees. CityGML gives 17.2 m front and 5.7 m rear rather than the single footprint attribute of 51.79 ft (15.79 m). Registered front y -14.51 vs footprint -13.83 and sides x -2.68/+3.90 vs -3.30/+3.30. Corrected about -0.61 x and +0.68 y, bringing the tier break to y 2.38. Planned 79 shares the first 6.66 m west then recesses, its generated 28 m wall temporarily intrudes by 0.61\u20130.64 m with the return about 0.71 m forward. Planned 75 shares 25.79 m east with a temporary generated gap around 0.60\u20130.63 m. Both scales follow surveyed boundaries. No cuts. 1.6 m square mask around command 394 at local (-0.016,-0.002), adjacent anchors (6.75,-0.92) and (-10.02,-3.41) excluded. Facade proportions, colors, ironwork, rear openings, deck and equipment approximated. Rear connection represented as continuous low survey volume with estimated roof glazing, internal garden unresolved in shadow. Set-back bulkheads estimated up to 20.41 m including cap. No photograph measured or reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 303095, BIN 1008899",
+      "use": "BBL 1005520067, center, party lines, orientation and roof check. Adjoining surveys DOITT 698201, BIN 1008898 (75) and DOITT 773520, BIN 1008900 (79) for shared extents only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520067",
+      "use": "Lot label, 1844 date, five levels and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 303095, BIN 1008899",
+      "use": "CityGML roof tiers and break. Compare registered party faces in tile -2_-2 commands 393 (DOITT 698201, BIN 1008898) and 395 (DOITT 773520, BIN 1008900).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/56292631e4b0100288a47902/1559762639109-98ZDISF3F5V914MCVJB5/modified%2B20190314_77washingtonpl_005-front.jpg?format=1500w",
+      "use": "PLAN Design Group, Washington SQ, 14 March 2019 (filename). Street photograph shows 77 on dark diamond glazed doors, rose brick, barred base, short left sash, two shuttered rows and paired piers above a bracketed shelf."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/04/15070509/77-washington-place.png",
+      "use": "Village Preservation, 2017 application photo, capture year unknown. Earlier street view confirms 77 at left under rounded hood, low fence and two basement openings, no shutters yet. Later PLAN appearance used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/lpc_application/77-washington-place/",
+      "use": "Village Preservation 2017 approval of street restoration and rooftop stair and elevator extensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/9260584-77-west-washington-place-ph",
+      "use": "Penthouse listing connects West Washington Place alias and 77 Washington Place to the renovated six-unit townhouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/77-washington-place/6014",
+      "use": "April 2026 listing text only, continuing residential use, carriage house and roof deck. Conflicting unit count disregarded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.77washington.com/",
+      "use": "Leasing name only. PLUTO preferred for year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 rows 394168\u2013394171 columns 308747\u2013308749. Pale open front roof and clustered light caps farther back, shadowed lower rear between neighbors. Round tank belongs to broader western building."
+    }
+  ]
+}

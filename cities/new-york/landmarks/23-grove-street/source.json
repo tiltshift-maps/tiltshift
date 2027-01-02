@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/23-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original six-storey apartment house. NYC footprint centroid, 178.49 m², Grove edge 7.20 m at 23.789° CCW, 29.68 m maximum depth including stepped rear. PLUTO gives nominal 25 by 94 feet and 25 units in one D3 building. NYC dates it to 1901 with a 1980 alteration, listings say 1888, date unresolved. Prefer the tile's three CityGML tiers at 23.4 m front, 22.9 m back and 25.8 m core to the single 68.99 ft (21.03 m) attribute. Rounded internal divisions and simplified core to the shaft returns. Corrected generated west front corner (-4.077,-14.919) to surveyed (-3.814,-14.044) in the street frame. Shared west line x about -3.81 for 6.85 m with pending 19 (generated face -4.08, temporary 0.26 m gap), east x 3.39 for 4.74 m with pending 25 (generated 3.390 to 3.386, about 0.011 m² temporary intrusion). Kept east front projection of 2.11 m. No custom contacts. 1.2 m square replacement encloses command 353 at (-.016,.025) only, neighboring anchors (-10.53,-5.24) and (8.76,.87). No cuts. Sash divisions, relief, stairs, fire escape, concealed court and rear openings, stacks and roof lights are estimates. No lettering or photographic content.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 631364, BIN 1010055",
+      "use": "Position, plan, shared wall lines and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880078",
+      "use": "Address, class, floor count, age and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 631364, BIN 1010055",
+      "use": "Roof planes, tier heights and registration at tile -3_-2 command 353.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 786433, BIN 1010056",
+      "use": "19 Grove party line check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 786433, BIN 1010056",
+      "use": "19 Grove generated offset check, command 352.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 438957, BIN 1010054",
+      "use": "25 Grove party line and command 354 fit check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/19-31%20Grove%20Street__1555080052199__w1920.jpg",
+      "use": "Village Preservation, 2019, upper photograph of 19–31 Grove. Taller narrow building beyond setback of 25, reddish projecting crown, blank exposed flank and iron escape. Address sequence checked against Village Preservation Then & Now photo index."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/19-31%20Grove%20Street__1555080052199__w1920.jpg#lower",
+      "use": "NYC Landmarks Preservation Commission via Village Preservation, circa 1965, lower designation photograph of 19–31 Grove. Four openings across, elaborate projecting cornice with inset fan, central landings and alternating trim above the paired fronts of 19–21."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/07/11084906/image-2.png",
+      "use": "Village Preservation, Connie Converse article published 2023, capture date unspecified. Cream channelled base, paired window divisions, relief panels, central recessed entry and steps with metal rails between dark adjacent base and set-back red brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.villagepreservation.org/2023/07/11/connie-converse-the-enigma-and-mystery-of-the-original-singer-songwriter/",
+      "use": "Village Preservation 2023. Identifies Grove Street entrance photo and former residence of Connie Converse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/23-grove-street/70610",
+      "use": "CityRealty 2026 rental profile. Address, six floors, red brick, 25 apartments, reported 1888 date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/23-grove-street/",
+      "use": "PincusCo 2026. Residential alterations and continued identity at 23 Grove."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024, level 20 columns 308731–33 rows 394166–68. North up. Pale roof extending farther into Grove than the gray roof to its east, narrow waist, darker central projection and offset pale rear return, distinct from the wide corner block to west. Qualitative only."
+    }
+  ]
+}

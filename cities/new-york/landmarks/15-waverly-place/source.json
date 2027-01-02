@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/15-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Waverly Mews, residential 23 Waverly Place with Greene Street gate and 15 at the east retail entrance. Single six-storey structure. PLUTO year field 1930 differs from accounts of earlier factory use, no historical dating inferred. NYC footprint projected in pack metres gives centroid -73.99436132, 40.73042198, 1501.78 m², frontage 43.20 m at -32.779°, depths 40.19 and 36.81 m with 14.05 m rear notch. Height 87.17 ft (26.57 m), tile roof 26.5 and irregular headhouse 29 m. CityGML displaced about +0.61 along and -0.70 across Waverly in local axes, corrected to footprint including core. Eastern wall x 22.055 to 22.052 shared for 28.58 m with pending 11, whose generated face x 22.64–22.66 leaves temporary 0.59–0.61 m clearance, no intrusion. Rear west wing only shortened from y 22.372 to 21.68–21.64 to fit tile 14 including its taller step. No clipping. 4 m square mask covers local anchor (0.03,-0.01) only. Both scales retain six levels, corner triples, two arcades, escape landings, planted terrace and raised core. Bay spacing, gate location along Greene, inferred rear windows, colors, trim, canopy depths, furniture, planting and vent layout estimated. Gate recess represented in relief, no courtyard interior. Photos consulted qualitatively only. Close 10,817 triangles and 6,093 compressed bytes. Overview 1,905 triangles and 3,030 compressed bytes. Frame 340 at bearing 49 and pitch 33 keeps the corner shops and sidewalk visible on portrait screens.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 810833, BIN 1008839",
+      "use": "Plan centroid, orientation, outline and roof height on BBL 1005480045",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005480045",
+      "use": "Lot label, six floors, D4 class and single building",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 810833, BIN 1008839",
+      "use": "Tile 3/-1_-2/13 roof, raised core and mask anchor check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 247117, BIN 1008838",
+      "use": "11 Waverly shared wall in projected adjoining survey",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 247117, BIN 1008838",
+      "use": "Tile 3/-1_-2/11 temporary eastern wall clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 577443, BIN 1008836",
+      "use": "Tile 3/-1_-2/14 rear party wall fit",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:15_Waverly_Place.jpg",
+      "use": "Beyond My Ken, 2011, Wikimedia Commons. Greene and Waverly signs at corner, two scales of arches, stepped quoins, iron landings and bracketed eaves. Former retail colors superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2025/05/GrnVilMN-15WaverlyPlace-MP-1-0.pdf#page=1",
+      "use": "RIPCO 2025 brochure, capture date unknown. Number 15 on light double door and short canopy at east end, dark divided shops beside rusticated light piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/21/217cc20ce479f72d574cede16a3686bd68ca371b/waverly-mews-23-waverly-place.jpg",
+      "use": "CityRealty Waverly Mews, date unknown, 2024 banner visible. Cream plinth, dark corner fascia, paired escapes on both streets, tripled end bays and narrow attic lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/ba/baec610edfef2cce239ab6ecd93233e5973a78fd/waverly-mews-23-waverly-place-01.jpg",
+      "use": "CityRealty Waverly Mews, date unknown. Twin 23 plaques, round gate with spokes and contrasting pale surround."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/waverly-mews-23-waverly-place/18",
+      "use": "CityRealty 2026 listings and building profile confirm cooperative identity, Greene gate, planted roof and six levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.23-waverlyplace.com/",
+      "use": "Address cross-check only. Waverly Mews aliases including 15 and 23 Waverly and Greene frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308762–308765 rows 394175–394178. Dark flat membrane around pale furnished street-side terrace, raised kinked center, two unequal rear arms, eastern seam with taller neighbor."
+    }
+  ]
+}

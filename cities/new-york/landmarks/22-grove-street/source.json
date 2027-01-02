@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/22-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Grove House, 22–24 Grove, single entrance evidenced at 22. NYC Open Data projection into pack metres gives 295.24 m² plan from polygon coordinates, 13.32 m front at 23.294° north of east, 25.23 m overall depth, 4.31–4.37 by 8.58 m east court and 2.14 by 2.07 m rear notch. PLUTO nominal 44 by 86 ft, polygon governs. Roof 63.88 ft (19.47 m), generated 19.5. Collinear vertices consolidated to mm precision. Command 200 anchor (-0.017,0.014) alone inside 1.4 m square. Planned 90 Bedford at local x 6.19 shares first 5.67 m and isolated further segments, generated rounding within cm. Planned 26 Grove shares first 7.94 m at x -7.13, generated CityGML wall at -6.89 to -6.87 starts 0.89 m back and temporarily intrudes 1.78 m². Both levels follow actual common footprint lines, no cuts. Estimated sash spacing, floor heights, base behind tree and shed, stone relief, fire stairs, rear and light court openings, parapets and equipment including inferred western core to 21.91 m and dark roof strips interpreted as glazed curbs. No photo geometry sampled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 320826, BIN 1010007",
+      "use": "BBL 1005880007. Photogrammetric polygon, centroid, height, wall orientation and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880007",
+      "use": "22 Grove Street, D4, one building, six floors, 35 units, 1930 and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 786362, BIN 1010008",
+      "use": "26 Grove common wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 712788, BIN 1010006",
+      "use": "90 Bedford common wall and side recess checks only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 786362",
+      "use": "Check offset of generated 26 Grove wall in command 201 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7979/22-Grove-St-New-York-NY-10014/",
+      "use": "PropertyShark address range 22–24 and Grove House alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/22-grove-street/4433",
+      "use": "CityRealty co-op identity and current building profile."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/0e/0e53b3b87fd53476d0d5a51cd0d0d6a637ce83f7/22-grove-street-00.jpg",
+      "use": "CityRealty, undated street exterior. Buff brick, triplet and single sash groups, patterned right pier, pale escape climbing left and raised parapet ends. Shed obscures ground floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/161fdaedb65d784ad88a2f1472da5525cb8b3211.jpg",
+      "use": "Compass, undated street photograph looking past red corner storefront at 90 Bedford. Lighter narrow facade and pale stairs immediately beyond, partially screened by tree."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/6d4fd736bb95334d8f8ee344d339216d-se_large_800_400.webp",
+      "use": "StreetEasy / Zillow, undated entrance photo. 22 on transom, green glass door frame, brass kick plate, fluted stone surround and central green relief simplified without artwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394168–394170 columns 308731–308733. Pale roof between gray Bedford and dark 26, deep court open to east, shadowed western core and several dark narrow rooftop features front and rear."
+    }
+  ]
+}
