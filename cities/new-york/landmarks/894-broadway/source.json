@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/894-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Goelet Building, 894–900 Broadway at East 20th. NYC footprint in local metres with collinear points simplified, approximately 897 m², straight street runs 23.59 and 33.01 m plus three short corner facets. Ten stories. 44.60 m deck from 146.34 ft, 45.70 m parapet from principal CityGML plane, roof houses to 47.8, 48 and 49.1 m. Matched southwest and northeast corners show generated geometry about 0.12 m east and 0.91 m south. Shifted roof houses back west and north, fitting edge points inside plan. Both levels meet planned 890 Broadway on the 24.06 m southern footprint segment. Its generated wall falls about 0.73 m short. Retained the roughly 0.55 m survey separation to planned 20 East 20th, whose generated west edge is further east. No adjoining custom mesh or intrusion. 5 m square replacement around command 11 anchor (-0.02,0.00), excluding commands 10 (3.35,-34.56) and 12 (26.54,-11.56). Estimated two tank assemblies to maximum 52.61 m, low roof lights, floor divisions, trim, colors, store openings and awnings. Rear walls simplified as plain masonry. Store fit-outs may have changed. All photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 696385, BIN 1016184",
+      "use": "Target plan, orientation, origin, 146.34 ft roof and mask at 894 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480061",
+      "use": "Target address, 1887 age, office use, one building and ten stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 696385",
+      "use": "Tile 3/0_-1 command 11 roof planes, raised housings and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 271751, BIN 1016163",
+      "use": "890 Broadway common southern wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 271751",
+      "use": "Command 10 southern generated roof edge and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 836910, BIN 1016183",
+      "use": "20 East 20th Street eastern separation check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 836910",
+      "use": "Command 12 east generated wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=93",
+      "use": "NYC LPC Ladies’ Mile report pp. 93–94. Block 848 lot 61, name, 894–900 range, 1905–06 enlargement, 3/3/4 bays, 2-3-4-1 story grouping and lighter east bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/477422452/goelet-building-new-york-city/",
+      "use": "Address aliases only, 900 Broadway and 14–18 East 20th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1008480061",
+      "use": "Recent building record corroborating identity and continued office building on lot 61."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2012/11/the-1886-goelet-buildling-nos-894-900.html",
+      "use": "Daytonian in Manhattan, Tom Miller, 2012 article and photograph credits."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFPSClU0iWjJiMO_1Zah9DjlO4TdDwbXE2oYQCwt4E7Xr88TtOFfe2rengzmrLAePxPzCEWMIfS7uJMfKVKy_Ueqx9PtMLD-sJHNgI6Vu_V5lar4dkFsMX-M3SMfeefC7xLChyphenhyphen1mNV6Pkt/s640/goelet+building.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2012, capture date unspecified. Overall street view, red brick, pale continuous frames around triple windows, rounded corner and shallow dark red crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4e6ytQhPsc7HiEeGr93Vkw596PWrfwYzvBHuxEAaMnpJ1Bkzcj8_SQ6Fk_TtWhkvm-Fq2RnMHwAvJUg5n2vqopnYkss17k1e-1NwydFUbpiFSsAgVz_InMqR0JUNBsYt4VtiFNjuzHSP_/s640/goelet+bldg.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2012, capture date unspecified. Corner entry numbered 900, green iron spandrels, dark awnings and alternating bands on round columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRmgSL2naLjG3sC0d2igsvXM1ajXXTDYwAef-XimFkiYI4eqSVC40iPw5ORD6sCm_L5Q_VzyAbtcSQtMqhq9NWmTfV3AJvXECrNsZ15qOT626bT5Ub45LTF_3GiM1eoGUdk2MCXms4_xsz/s640/goelet+bldg+broadway.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2012, capture date unspecified. Broadway detail, alternating arch stones, dark divided lunettes, square piers and dentil belt."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0X2v5dLFAVDVub3_T0nsn9Pv4xHIY_WWfMbju3MOYXjwB14MbMKo8JUBAz_S7YYG9SbomDGV_lfRYJBeTWgAjf2o3-e2y6TmnuM6u0mZyfvk387ppZpCWAaVb_KSBA7J-2mrnIll_JxLw/s640/goelet+bldg+b%27way.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2012, capture date unspecified. Single corner sashes with inset reddish panels between floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394142–394145 columns 308776–308779. Bright roof with rounded northwest corner, long western housing, central tank frame and smaller apparent tank near southern junction, small light rectangles, dark southern neighbor and gray eastern roof with long skylight."
+    }
+  ]
+}
