@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/27-washington-square-n",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Richmond Hill, 27–28 Washington Square North, also 172 and 174 MacDougal Street, one extant seven-story 1898 apartment house from the park to MacDougal Alley. PLUTO lot 55.5 by 123.08 ft. BUILDING plan in pack metres, origin at street corner, park frontage 16.328 m at -32.770504 degrees, west return 36.576 m, both court notches and tapered east party wall retained. Height field 98.15 ft (29.92 m) compared with CityGML deck 28.2 m and upper enclosure 32.2 m above grade. Adopted those two levels, estimated stacks near 29.9 m and parapet 28.79 m. Tile -1,-2 command 106 registered about +0.60 m along facade and -0.70 m in depth, corrected back to footprint for both meshes including roof house. Replace only the anchor at local (6.664,17.119). Planned No. 26 shares the sloping side from depth 2.534 to 9.336 m. Generated 107 edge within about 3 cm there at tile precision, anchor (19.522,11.347) well outside mask. No cut or custom conflict. Street sash groupings, cornice, granite portico, steps, fire escape and roof walk pads simplified by eye. Floor spacing, rail layout, chimney details, alley and court fenestration estimated. Visual references supplied no measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 421178, BIN 1008855",
+      "use": "BBL 1005510016. Position, complete footprint, orientation, year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005510016",
+      "use": "DOITT 421178, BIN 1008855. Address, lot dimensions, age, building count and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 421178",
+      "use": "Roof tiers and registration check in new-york/3/-1_-2/106.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 386648, BIN 1008854",
+      "use": "Check shared wall with planned 26 Washington Square North against command 107.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/the-richmond-hill-27-washington-square-north/3942",
+      "use": "CityRealty, undated. Current rental identity, alternate street addresses and seven stories. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/06/15022906/Greenwich-Village-Historic-District-Designation-Reports-Vol-1-and-2.pdf#page=148",
+      "use": "NYC LPC Greenwich Village Historic District report, 1969, Washington Square North 27–28 and MacDougal Street east side. Buff Roman brick, rusticated stone, Ionic granite portico, metal cornice and extent to alley."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2011/11/33.macdougal.jpg",
+      "use": "Forgotten New York, A Walk on Waverly Place, published 2011. Corner photograph shows paired outer windows and two singles toward park, belt courses, corner blocks, dark bracketed crown and iron escape toward alley."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/6a36cc6d8b55660bf7ba443d26f6eb25-se_large_800_400.webp",
+      "use": "StreetEasy, FirstService Residential, photo year unknown, 27 Washington Square North listing. Entrance close-up shows gray round shafts, scroll capitals, gridded paired doors, transom and curved iron rails on broad steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308751–308753 rows 394167–394170. White roof at park corner running to alley, east notches beside yard and No. 26, raised rear enclosure with dark center, perimeter stacks and rectangular paths."
+    }
+  ]
+}
