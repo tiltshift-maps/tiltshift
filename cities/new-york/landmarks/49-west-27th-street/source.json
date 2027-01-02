@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/49-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Radio Wave Building (Gerlach Hotel), 49–55 West 27th Street. PLUTO 1883, O6, 10 floors, 100 ft frontage. Rotated NYC footprint about 30.29 × 27.17 m, bearing along street 118.985°, simplified collinear west edge, 2.42 × 4.27 m side recess and 7.97 × 7.78 m rear court. Footprint roof 129.82 ft (39.57 m), using more detailed CityGML planes 40.7 m deck, 44.2 central and 44.3 west housings, 46.6 east corner. Moved registered roof layout about −0.55 m across and +0.74 m back in local axes to fit survey footprint. All three tile levels put the target anchor within 0.13 m of origin. Keep east wall x=14.95 at pending 45 West 27th line, leaving temporary ~0.55 m clearance to generated neighbor. West 7.8 m podium crosses x=−15.34 to about −14.8, trim inside solid footprint only either side of recess. No adjoining custom mesh. Estimated storey divisions, three-facet bows, simplified relief, storefronts, tower openings, blank party wall finishes, rear and court windows, parapets, vents and two tank sizes and supports. Photos for visual facts only. Estimated 0.91 m bow projection and tank radii 1.76 and 1.62 m, each including plinth and cap rises 4.70 m. Maximum 49.0 m at both levels. Close mesh 7210 triangles / 7876 compressed bytes, overview 1765 / 3683. Same 138 emissive triangles. Frame 320 keeps portal visible on phone. Taller neighbors obstruct rear and west orbit angles.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 284817, BIN 1015676",
+      "use": "Survey origin, bearings, two light courts, outline, construction year and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290007",
+      "use": "Address, single office building, age, frontage and ten floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 284817, BIN 1015676, BBL 1008290007",
+      "use": "Tile 3/0_1 command 88, replacement anchor, main deck, east tower and two raised roof sections.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808677, BIN 1015677",
+      "use": "Planned 45 West 27th common party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808677",
+      "use": "Command 95 east wall alignment and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996664",
+      "use": "Command 117 west podium intrusion check and narrow clipping inside target only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Radio_Wave_Building_49_West_27th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. West oblique confirms red brick side, coursed pale base, stacked projecting bows with pale spandrels and contrasting thin corner quoins."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Radio_Wave_Building_49_West_27th_Street_street_facade.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Close street view shows layered round portal, dark transoms, four central windows above and changing from rectangular to rounded heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/RadioWaveBlg.JPG",
+      "use": "Richardfalk2, Wikimedia Commons, 2010. Front elevation confirms twin three-light bows, four center axes, shell heads, bracketed cornice below two upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/800_Sixth_%26_Radio_Wave_Building.jpg",
+      "use": "Eden, Janine and Jim, Wikimedia Commons, September 2025. Still standing alongside 800 Sixth. Paired attic windows in brick piers and stepped brick parapet on west end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:Radio_Wave_Building",
+      "use": "Name, former Gerlach Hotel and facade range 49–55 West 27th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.patentpendingnyc.com/privateevents",
+      "use": "Current cellar tenant identifies 49 W 27th as the Radio Wave Building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394118–394120 columns 308774–308777. White roof with deep rear slot, short west notch, dark square southeast street corner cap, central box, elongated west housing and round tank tops on both rear wings. Distinct from narrow roof to east."
+    }
+  ]
+}
