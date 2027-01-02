@@ -130,6 +130,7 @@ const software=[
   ['NOAA ETOPO, globe relief','CC0 1.0','Include the requested <a href="#globe">dataset citation</a>','https://doi.org/10.25921/fd45-gt74'],
   ['Natural Earth, borders and shorelines','Public domain','Nothing','https://www.naturalearthdata.com/about/terms-of-use/'],
   ['ESA WorldCover, US land color','CC BY 4.0','Keep the <a href="#land-cover">credit and license</a> and note changes','https://creativecommons.org/licenses/by/4.0/'],
+  ['Monterrey parks and landscape · © OpenStreetMap contributors via OpenFreeMap and OpenMapTiles','ODbL 1.0','Credit the sources and share adaptations under ODbL. <a href="https://github.com/tiltshift-maps/tiltshift/issues/new?title=Monterrey%20landscape%20data%20request">Request a free copy</a>','https://opendatacommons.org/licenses/odbl/1-0/'],
   ['OpenStreetMap, optional live world layer','ODbL','Show the OpenStreetMap credit','https://www.openstreetmap.org/copyright']
 ];
 await writeFile(out+'index.html',`<!doctype html>
