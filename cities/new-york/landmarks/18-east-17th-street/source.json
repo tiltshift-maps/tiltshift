@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/18-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "18 East 17th Street, an eight-story 1897–98 store and loft by Israels & Harder. NYC footprint projected in city metres gives 7.568 × 25.214 m at −28.905 degrees, rounded to a rectangle within 2 mm. Roof 114.52 ft (34.9 m). PLUTO reports 25 × 89 ft building on a 25 × 92 ft lot. Used photogrammetric corners over nominal depth. Local +Y is the street. West x −3.784 follows the shared No. 16 footprint from y −12.607 to 12.607. Its temporary 34.6 m tile wall runs x −3.81 to −3.785, within 3 cm, no material intrusion. East x 3.784 retained. No. 20 generated 35 m west wall x 4.32–4.34 and front y 11.83 leave about 0.55 m lateral clearance and 0.78 m front offset. Its 37.5 m step begins beyond x 6.74. No cuts or shifts. Tile 0_-1 command 200 anchor within 0.03 m of center, 2 m square mask excludes 198 and 203 over 7.6 m away. Estimated floor spacing, colors, relief, refreshed storefront, rear windows, coping, plant, central roof light strip and tank with solid support (peak 39.76 m). Roof fittings interpreted qualitatively in shadow. No photo dimensions or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 82264, BIN 1016091",
+      "use": "BBL 1008440032. Survey plan, placement, rotation, height and replacement of command 200.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440032",
+      "use": "BIN 1016091, DOITT 82264. Address, lot, office use, age and eight floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 570502, BIN 1016092",
+      "use": "Check common west party line at No. 16 against the planned lot and command 198.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 636825, BIN 1016090",
+      "use": "Identify the east neighbor No. 20 for mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 636825, BIN 1016090",
+      "use": "Check adjacent generated wall and roof clearance at command 203.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report, 1989, pp. 473–474, block 844 lot 32. Date and architects, pale brick and stone, entry arrangement, transoms, blind balustrade, fifth and eighth story center ornaments and removed main cornice. No. 20 has different pediment levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-cloud.corcoranlabs.com/PropertyAPI/NewTaxi/3518/mediarouting.vestahub.com/Media/1918447",
+      "use": "Corcoran, 20 September 2005 (photo EXIF), view along row from No. 14. Immediately left of Beads of Paradise at No. 16 is No. 18 with dark broad second-story glass, pale rustication, center pair, projecting middle ledge and round hood over center fifth floor. Distinct from brighter No. 20 farther left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://beadsofparadisenyc.com/cdn/shop/files/sidewalk2026.jpg?v=1775240138&width=950",
+      "use": "Beads of Paradise NYC, 2026 sidewalk work photo. Left portion of photo shows west part of No. 18 beside the projecting bay at No. 16. Dark shop fascia and canopy, tall glass and narrow dark mullions above pale paneled frieze and dentils. Partial view only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://beadsofparadisenyc.com/",
+      "use": "Beads of Paradise NYC identifies adjoining storefront as 16 E. 17th St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.17th-st.com/",
+      "use": "17th St shop current postal listing confirms 18 East 17th Street, New York 10003. Address used as building name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308771–308773 rows 394149–394151. Third narrow roof east of parking area, pale between darker neighbors, transverse line near street, round tan tank toward east side near middle, elongated strip behind, shadowed rear. Equipment types uncertain."
+    }
+  ]
+}
