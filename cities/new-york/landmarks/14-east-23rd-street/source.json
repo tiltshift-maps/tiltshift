@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/14-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "14 East 23rd Street, also 14 E 23rd St, one loft building with ground retail and six residences. Four levels in PLUTO and full facade photo outweigh five in leasing press. 1920 is the municipal record year. Projected NYC polygon simplified only at collinear vertices to 7.908 by 28.475 m turned -28.93 degrees about its center. PLUTO nominal 25 by 96 ft and footprint roof 53.29 ft (16.24 m) are checks. Prefer detailed CityGML planes, squared within survey rounding and moved locally about -0.56 x and +0.74 y to undo the common displacement. Main 16.8 m, rear 9.46 m of depth at 6.5 m, east raised sections about 5.33 by 5.01 and 6.18 by 2.41 m at 19.8 and 20.2 m. Both levels meet planned 10 and 16 at x +/-3.954 from street y 14.238 back to -9.526 west and -11.96 east respectively. Generated 210 reaches x -3.386 so cut only an interior strip along the west wall. 212 starts near +4.5 leaving temporary clearance east until replacement. Lower resolution footprints already align within rounding. Two metre center mask catches 211 and its coarse equivalents only, adjoining anchors over 7 m away. Estimate story splits, ornament, sash, colors, rear windows, equipment and roof finishes. Shop arrangement informed by earlier tenants, current finish conjectural.\n\nFinal wall check, 2027-01-02. The block includes 10–12 East 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289399, BIN 1016302, BBL 1008510062",
+      "use": "Photogrammetric outline, center, angle, anchor check and nominal roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510062",
+      "use": "One four-story building, use, era and address check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289399, BIN 1016302",
+      "use": "Four roof planes from 3/0_0 command 211.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 702116, BIN 1016303",
+      "use": "No. 10 west party line in adjacent survey.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 332429, BIN 1016301",
+      "use": "No. 16 east party line in adjacent survey.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 702116, BIN 1016303",
+      "use": "Tile command 210 west intrusion extent.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 332429, BIN 1016301",
+      "use": "Tile command 212 east separation check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7a/7a1a1d8dc4ad8072fca1e248423c216efe6fc7aa/14-east-23rd-street.jpg",
+      "use": "CityRealty, capture year unknown, Live Bait era. Full front with five second-floor lights, two ranks of three hooded sash, cream and gold trim, six brackets and glazed roof projection."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/01/14-East-23rd-Street.jpg?w=750",
+      "use": "Commercial Observer, published 2021, capture year unknown. Flats Fix storefront has a central shop door and transoms, separate recessed 14 entrance at right and 16 next door at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2021/01/popeyes-takes-over-shuttered-taqueria-space-by-madison-square-park/",
+      "use": "Commercial Observer 2021 leasing report links Live Bait, Flats Fix and Popeyes at the same address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.popeyes.com/restaurants/restaurant_240703",
+      "use": "Popeyes current location directory checked 2027, confirms retail at 14 E 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394135–394138 columns 308780–308782. Narrow shadowed roof between wider light roof to west and sunlit central patch next door east. Bright front cap, darker interval and second light section toward midlot. Rear extension largely in shadow. Visual only."
+    }
+  ]
+}
