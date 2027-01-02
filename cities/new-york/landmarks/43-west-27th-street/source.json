@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/43-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "43 West 27th Street, an altered 1907 store and loft building now in residential and commercial use. LPC and PLUTO agree on the single address, lot 13, nine stories and construction by 1907. No separate facade alias found. The photogrammetric ring in city metres gives 7.515 by 28.072 m at -28.983 degrees, east indentation 1.552 by 6.966 m, roof 101.65 ft (30.98 m). Kept the footprint over PLUTO's nominal 25 by 96 feet. Command 99 rounds to 31 m with anchor (0.013,0.012) inside the 3 by 4 m mask. Other anchors at (-11.16,-0.32) and (11.44,-0.37) stay outside. East joints fit both Senton meshes within 15 mm of the survey including the 4.4 m court floor. West meets pending 45-47 at x about -3.596. Its generated 44.5 and 48.6 m surfaces run 0.54 to 0.58 m inside and its front is about 0.77 m streetward. Clip only within 43 along that edge, no shift of the frontage. The aerial agrees with the narrow roof between the wider neighbors and the side indentation. Estimated floor rhythm, window and shop divisions, simplified cartouche and ironwork, brick and stone tones, rear openings, deck furniture, planting, equipment and access house rising to 33.93 m. No tank assigned to this roof. Later cornice treatment follows the post-scaffold photo. Night occupancy is illustrative.\n\nFinal wall check, 2027-01-02. The block includes 45 West 27th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756360, BIN 1015678, BBL 1008290013",
+      "use": "Position, bearing, complete notched plan and roof height, tile 3/0_1 command 99.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290013, DOITT 756360, BIN 1015678",
+      "use": "Lot identity, nine floors, D7, 1907 and 2014 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808677, BIN 1015677",
+      "use": "West shared line with planned 45-47 West 27th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808677",
+      "use": "Check generated intrusion at both roof levels of command 95 for the west edge cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49949, BIN 1015679",
+      "use": "East wall and recess check against Senton Hotel, command 80 replaced by the existing mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf",
+      "use": "NYC LPC Madison Square North report pp. 115–116, Louis C. Maurer, lot, dates, four bays, eared limestone frame, cartouche, panelled spandrels, east brick flue and former missing trim. Carl Forster 2001 street photograph on PDF page 214 shows part of 43 at left of 39–41, including horizontal bands and plain parapet then."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/04/45w27-facade_.jpg?w=690",
+      "use": "Commercial Observer, published 2018, capture date unknown. No. 43 at right of 45, pale broad outer piers, dark divided sash and emphatic upper belt with a deep regularly bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/03/img_4854_2.jpg?w=690",
+      "use": "Commercial Observer, published 2017, capture date unknown. Scaffolding across the narrow adjoining facade to the right of 45."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://iconrealtymgmt.com/img/retail/33/F1646171356.pdf#page=1",
+      "use": "Icon Realty Management 2022 flyer, capture date unknown, street photo only. Dark framed shop glazing, side entry, high transom, stone jamb with darker plinth and projecting metal escape stair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/43-west-27-street-new_york",
+      "use": "StreetEasy current rental identity and common landscaped roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308775–308778 rows 394118–394121. Narrow dark roof, equipment grouped near street, pale rear terrace with edge objects, west-side central enclosure and indentation against pale Senton roof. Round tank lies west on adjoining roof. Qualitative only."
+    }
+  ]
+}
