@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/23-washington-square-n",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "23 Washington Square North (23 Washington Square N), single seven-unit house between 24 and 22. NYC records agree on 1836, unlike some listing dates. Local origin at west front corner, X rotated -28.82286 degrees. Projected ring about 192 square metres, oblique street edge 8.52 m, west wall 26.15 m, tail 4.10 m wide beyond 19.09 m and chamfer to east. PLUTO gives 27 ft front and 84 ft depth. Garden level plus three tall floors and low attic interpret 3.5 floors. Roof 67.32 ft (20.52 m) used as overall top including flues. Estimated 16.6 m cornice, 19.42 m ridge, 15.65 m terrace, roof falls, gabled room, shed, roof strips, vents, rear openings, colors, stair run and all ornamental dimensions. Level 3 -1_-2 command 110 anchor near local (4,11.3) alone replaced. Side commands 108 and 138 meet plan within tile rounding (~3 cm), no planned or custom abutters. Rear 113 projects 0.73 m inside narrow tail, clip only inside plan at local y 25.41 to 26.153, x 0.51 to 4.096. No shift to survey walls.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 179195, BIN 1008852",
+      "use": "Photogrammetric plan, placement, replacement anchor check, construction year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005510012",
+      "use": "Lot identification, address, age, residential class, floor count and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 303619, BIN 1008862",
+      "use": "Identify adjoining rear survey command 113 for overlap check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 303619",
+      "use": "Check generated rear neighbor encroachment against target plan to confine shell cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://lesliegarfield.com/properties/new-york/sale/23-washington-square-n",
+      "use": "Leslie Garfield 2026 listing confirms current address, seven apartments, Greek Revival facade and private roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d1jmv780d9wdow.cloudfront.net/images/2026/06/dcdfba26-45b1-422c-9926-f062907374ad_496d3981f25a4562bed0a04a994c244d.webp",
+      "use": "Leslie Garfield, 2026 listing image 1, capture date unknown. Straight street view shows black double doors on left, paired columns, dark shutters at parlor, two garden windows and a full width iron gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/05/15062543/21-2320Washington20Square20North__1574463785860__w1920-scaled.jpg",
+      "use": "Village Preservation, published 2020, upper street photograph of 21–23, capture year unknown. Left house has three attic lights below pale cornice, brown lintels, tall divided French windows and gallery brackets. Green door belongs next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2020/04/15/take-a-virtual-walk-visit-the-homes-of-greenwich-villages-social-change-champions/",
+      "use": "Village Preservation 2020 caption establishes right to left order of Nos. 21 through 23."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d1jmv780d9wdow.cloudfront.net/images/2026/12/compressed_db80368919a74b64b49cc6f6a4d6584c.webp",
+      "use": "Leslie Garfield, 2026 listing image 14, date of exposure unknown. Park side oblique confirms dark sloping roof with pale strips directly east of white roof pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d1jmv780d9wdow.cloudfront.net/images/2026/06/344107d0-46e1-437d-9727-bfe5016dc31d_0da8a23fcafa4fe0a17d39d128d9d3dc.webp",
+      "use": "Leslie Garfield, 2026 listing image 15, date of exposure unknown. Reverse oblique shows reddish gabled room opening onto terrace, smaller companion enclosure and party stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308752–308754 rows 394168–394171. Dark roof immediately east of pale flat roofs, differentiated rear volumes and narrow extension toward mews. White equipment enclosure to east excluded. Visual comparison only."
+    }
+  ]
+}
