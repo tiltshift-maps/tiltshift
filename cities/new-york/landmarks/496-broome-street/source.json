@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/496-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Two-story studio at 496 Broome Street. NYC footprint projected in the city frame gives 5.849 m frontage at -32.67634 degrees and 22.75 m depth, rounded to millimetres. Used the photogrammetric polygon over nominal PLUTO dimensions. Survey roof 33.95 ft (10.35 m), estimated parapet peak 11.22 m in both meshes. Sash and prism glass spacing, cast metal relief, stoop and colors estimated by eye. Roof deeply shaded, assumed simple membrane with low rear skylight of uncertain size and position, no confirmed tank or mechanical enclosure. Two of seven glazed bays lit at both scales. Mask centered on command 227 (anchor within 1 cm), nearest other anchor 6.15 m away. Both versions meet planned 498 and 492 Broome and 375 West Broadway at shared footprint lines, with no cuts. Current generated west face agrees within 0.02 m, east face leaves 0.59–0.63 m gap and projects about 0.71 m streetward, rear face intrudes 0.70–0.71 m temporarily. No custom mesh touching site. Broome alignment retained.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 383219, BIN 1007305",
+      "use": "NYC photogrammetric ring, placement, Broome alignment and 33.95 ft roof. Tile -2,-4 command 227.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004870005",
+      "use": "496 Broome Street, Manhattan block 487 lot 5, one F5 building and two floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 201066, BIN 1007304",
+      "use": "Shared eastern line check at 492 Broome.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 377811, BIN 1007306",
+      "use": "Shared western line check at 498 Broome.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 432966, BIN 1007308",
+      "use": "Rear boundary check at 375 West Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 201066",
+      "use": "Check temporary generated clearance on east, tile -2,-4 command 226.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 432966",
+      "use": "Check temporary generated rear intrusion, tile -2,-4 command 246.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/496_Broome_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2012. Number 496 over dark right door, paired stair rails, fluted piers, cream stepped pendant and two smaller end blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.cloudinary.com/jll-global-cmg/image/upload/v1716215899/Prod/DealX/Doc/3ff7b2ef-7b8b-489a-a6d9-3eaa9c8d1c45/496_Broome_Street___Setup_compressed.pdf#page=1",
+      "use": "JLL 2024 brochure, cover photograph (capture date unspecified). Four large split upper lights, two tall five-column grids and short grid over entry, fascia missing right end. Page 2 confirms block and lot. Skylight mentioned on page 9."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://serhant.com/properties/the-lennon-house-event-space-496-broome-street",
+      "use": "SERHANT Commercial listing updated November 2026. Confirms current two-floor event space and The Lennon House alias at 496 Broome."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308738–308740 rows 394202–394204. Narrow shaded roof on north side of Broome between light roofs, abutting cross-block rear mass. Equipment cluster to west belongs to neighboring roof. Fine detail obscured."
+    }
+  ]
+}
