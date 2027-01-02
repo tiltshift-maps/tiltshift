@@ -1,7 +1,7 @@
 import {withoutSurveyLawn} from './survey-context';
 import type {CityManifest} from './types';
 import {findRoofs} from "./labels/roofs";
-import {narrow} from './tiles/clusters';
+import {narrow,shareTerrain} from './tiles/clusters';
 import {shareCorners,shift,type Geometry} from './mesh';
 import { decodeModel, decodeTile, decodeOverview } from './decode';
 import {Kernel} from './wasm';
@@ -94,6 +94,7 @@ async function decode(job:Work) {
       narrow(mesh);
       if(position&&!overview)shareCorners(mesh);
     }
+    if(!position&&!overview)shareTerrain(mesh);
     if(position&&!overview&&job.roofHeight)findRoofs(mesh,job.roofHeight);
     send(id,mesh);
   } catch (error) {

@@ -65,6 +65,8 @@ if(task==='packed-cities') {
     const data=bytes(`tiles/${fixture}/${level}/${file}`);
     return {id:i+1,data,masks:masks(level,file),want:typescript(data,masks(level,file),terrain,ways)};
   });
+  const {shareTerrain}=await source('src/tiles/clusters.ts');
+  for(const job of jobs)shareTerrain(job.want);
   const {file,position}=models[0],model=bytes(`tiles/${fixture}/${file}`),overview=bytes(`tiles/${fixture}/overview.bka`);
   jobs.push({id:5,data:model,position,want:decodeModel(model,position,terrain)});
   jobs.push({id:6,data:overview,overview:true,want:decodeOverview(overview)});
