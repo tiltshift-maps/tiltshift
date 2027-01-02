@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/546-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "546–548 Broadway / 80–88 Crosby Street, one through-block loft on the 1866 NYC records. PLUTO nominal dimensions describe the narrow frontage and depth only. Rotated city footprint in local metres with collinear points consolidated and edges rounded to centimetres gives 15.18 m on Broadway, 61.12 m deep, widening to 38.11 m on Crosby including the 3.81 m low bay. Footprint roof 82.79 ft (25.23 m), using more differentiated tile 252 CityGML tiers instead at 8.9, 27.2, 29.1 and 31.5 m. Removed about +0.58 m along local X and -0.70 m along Y from survey roof registration to follow the footprint at both scales. Small north bulkhead simplified to rectangle. Anchor near (0.04,-0.01) alone replaced. Planned 550 meets y=8.15 at Broadway and 540 meets y=-18.86 at Crosby. South Broadway neighbor at -7.03 within tile rounding. No adjoining custom surfaces in local evidence. Low north survey neighbor reaches y=18.55, cut only inside low strip to y=19.24. Estimates include 35.95 m tank peak, tank placement and curb, roof lights and plant, parapet, colors, floor intervals, shop subdivisions, iron profiles and escape. Crosby brick elevation, bay counts and courtyard glazing approximate, no direct rear elevation measurement. No signage or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 793557, BIN 1007564",
+      "use": "Photogrammetric outline, orientation, location and roof-height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004970009",
+      "use": "546 Broadway, K4, one building, five floors, 1866 and nominal 50 by 200 ft dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 793557",
+      "use": "Tile 3/-1_-4 command 252 anchor, roof tiers and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 189989, BIN 1007562",
+      "use": "540 Broadway south Crosby party line check, command 251.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 484570, BIN 1007565",
+      "use": "550 Broadway north Broadway party line check, command 254.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 477178, BIN 1007563",
+      "use": "South Broadway party wall and anchor check, command 253.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 765271, BIN 1079956",
+      "use": "North Crosby neighbor identity and anchor check, command 244.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 765271",
+      "use": "Generated low roof intrusion at north edge of Crosby wing, clip inside assigned footprint only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/546-broadway-new_york",
+      "use": "StreetEasy listing text confirms both frontage ranges and mixed occupancy. Age taken from NYC records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.uniqlo.com/us/en/special-feature/sustainability/re-uniqlo-studio-store",
+      "use": "UNIQLO store list confirms current SoHo retail address 546 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20161115/558-broadway.pdf#page=12",
+      "use": "2016 LPC presentation, indexed page description only. 80–88 Crosby is the broad red brick frontage with light base and repeated rectangular openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2021/05/1-00497-0009.X_tpoEOj.jpg?quality=80&w=768",
+      "use": "PropertyShark street photograph published by Commercial Observer in 2021, capture year unknown. Five white iron bays, four loft rows over tall glazed shop, side and middle doors, broad end pilasters and projecting dentil crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.4travel.jp/img/thumbnails/imk/tips_pict/12/49/04/650x450_12490464.jpg?updated_at=1422038913",
+      "use": "4travel.jp street photograph, file update 2015, capture year unknown. White escape over right half with sloped stair flights, drop ladder and open balusters. Dark divided sash, small pilaster caps and separate transom lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 rows 394202–394205 columns 308751–308755. Narrow cluttered Broadway roof with round tank form and raised enclosures, widening to pale Crosby roof with dark hip and scattered rectangular roof lights, shadowed notch and lower north strip. Qualitative only."
+    }
+  ]
+}
