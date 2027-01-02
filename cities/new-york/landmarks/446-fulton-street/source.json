@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/446-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Liebmann Brothers Building at 446 Fulton Street, Brooklyn, wrapping onto Hoyt. Four floors per PLUTO and photos. Tax records give 1925 and alteration 1989, historical reporting dates the building to 1888. Modeled the surviving architecture with the older bronze shop treatment and no tenant graphics. NYC plan in city scale measures 10.64 m on Fulton, 29.62 on Hoyt, 7.62 at back and 29.77 along the west wall. Retained taper, combining collinear points. Nominal tax dimensions 30 by 100 ft are approximate. Used 56.553 ft (17.24 m) above local grade as main parapet height. Command 63 at (-0.025,-0.022) alone falls in the two metre mask. Command 62 wraps west and south at 9.8 m with identical shared tile vertices, within about 4 cm of the unrounded plan. No CityGML shift, cuts or custom party walls. Deck 16.51 m, turret profile to 21.68 m, urns, bay spacing, transoms, colors, side arcade count, shop doors and subway recess treatment are visual estimates. Hidden party elevations left plain. Roof in shadow, rear enclosure and two small mechanical units illustrative in form, position and height. Occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 556287, BIN 3000444, BBL 3001560026",
+      "use": "Plan, orientation, ground and roof heights and replacement anchor for tile 3/1_-11 command 63. Checked shared west and south edges against command 62 (DOITT 129441, BIN 3329437).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001560026, BIN 3000444, DOITT 556287",
+      "use": "Brooklyn block 156 lot 26, address and four floors, tax year fields and nominal dimensions for comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Downtown_Brooklyn_June_2025_020.jpg",
+      "use": "Wikimedia Commons, 2025 close view confirms dark ribbed turret drum, muted green cap, terracotta bosses and black spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Downtown_Brooklyn_December_2021_005.jpg",
+      "use": "Wikimedia Commons, 2021 wider corner view shows two projecting Hoyt bays and three Fulton arches beside the tower. The three dark fanlights are approximated as semi-ellipses 1.624 m wide rising from 14.69 to 15.35 m."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Downtown_Brooklyn_December_2021_006.jpg",
+      "use": "Wikimedia Commons, 2021 closer oblique shows paired flat windows with pale cross courses, parapet finials and arch keys."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Liebmann_Brothers_Building_446_Fulton_Street.jpg",
+      "use": "Wikimedia Commons, 2013 full elevation shows bronze storefront surround, dark corner entry and subway opening toward the back."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308788–308791 rows 394329–394331. Narrow flat light roof in shade at southwest corner, raised rear feature, small pale shapes toward west edge, lower dark roof wrapping around west and rear."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/architecture/building-of-the-day-466-fulton-street/",
+      "use": "Brownstoner, 2011. Article heading and text identify 446 Fulton and historical Liebmann association, 1888 construction despite URL numeral."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/446-fulton-st-brooklyn-ny-11201/cs43640916",
+      "use": "CityFeet leasing listing checked 2027. Continued corner retail building under 446 Fulton, former Kay Jewelers and Empire Cannabis, Hoyt subway entrance. No separate Hoyt shop address assumed."
+    }
+  ]
+}
