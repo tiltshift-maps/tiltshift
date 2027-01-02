@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/515-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One four-story K4 building, PLUTO year 1920. 155 m² bent plan centered on NYC footprint, roughly 7 m on Fulton and 5.1 m across the back. PLUTO nominal 20 by 52 ft does not describe the full dogleg. Roof 49.887 ft (15.21 m). Command 140 in 3/1_-11 agrees to tile rounding and its anchor is within 0.02 m of center. Only that anchor is replaced. West and north edges fitted within 4 cm to Offerman custom wall projection, keeping front on Fulton. East edge retained. Command 139 at 517 sits about 0.13 m east and 0.9 m south at corresponding turns, leaving clearance (minimum about 0.15 m), no cut or extension. No pending shared walls. Continuous pale screen over the shop, no visible upper windows. Estimated recess, sash, colors, blank sign panels, floor divisions, parapet and roof details. Pale roof patches interpreted as a divided skylight, equipment enclosure and rear fan unit, functions uncertain. Maximum estimated 16.53 m at both levels. One lit display of four storefront modules. No branding, imagery or temporary street decorations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 516555, BIN 3000302",
+      "use": "BBL 3001450046. Photogrammetric footprint, centroid, roof height, status and mask check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001450046",
+      "use": "515 Fulton Street, one K4 building, four floors and recorded 1920 construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 706822, BIN 3000301",
+      "use": "East neighbor identity for shared edge and mask check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 706822",
+      "use": "Check east neighbor generated roof and wall offset in 1_-11 command 139 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://victra.com/stores/ny-brooklyn-fulton/",
+      "terms": "reference-only",
+      "use": "Victra current store listing at 515 Fulton, Brooklyn. Verizon retailer."
+    },
+    {
+      "kind": "reference",
+      "url": "https://victra.com/wp-content/uploads/2022/08/3_NY-Brooklyn-Fulton_Exterior-Signage_1-1024x768.jpeg",
+      "terms": "reference-only",
+      "use": "Victra, 2022 upload, capture date unknown. Number 515 over recessed paired glass doors, long pulls, glass returns and metal edged display windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.bandana.com/companies/Verizon/20231025%20Downtown%20Brooklyn%20%28B%29%20Businesses-3226.jpg",
+      "terms": "reference-only",
+      "use": "Bandana, filename dated 2023-10-25. Front view shows 515 between Old Navy and 517, wide charcoal fascia, narrower projecting screen above and pale ledge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.licdn.com/dms/image/v2/D5622AQEjUEq__vZnjw/feedshare-shrink_1280/feedshare-shrink_1280/0/1701706867278?e=2147483647&t=2i66rHMuQ0f2HTsgFmpkghdulwh3uU3skCezQIwWsr4&v=beta",
+      "terms": "reference-only",
+      "use": "Booth Street leasing photo via LinkedIn, 2023 post, capture year unknown. Only street photo used. Left of outlined 517 is the pale blank upper wall of 515 with a fine horizontal band and shallow coping."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2016/11/248-Duffield-Street-1.jpg",
+      "terms": "reference-only",
+      "use": "New York YIMBY 2016 upload. Partial pale upper edge of 515 against taller arched Offerman facade at right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394328–394330 columns 308790–308793. Dark brown-gray bent roof between Offerman plant and white roof of 517. Light crosswise rectangles near front and bend, lighter equipment at rear. Round tank belongs to Offerman."
+    }
+  ]
+}
