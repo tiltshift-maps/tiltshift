@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/34-north-7th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Edge North Tower only, also 132 Kent Avenue, distinct from the taller South Tower and Edge Community Apartments. 205 residences, 15 reported floors. NYC footprint year 2008, PLUTO 2009. City projection centroid, 2782 square metres, block axes -39.48 degrees. Outline rounded to mm with redundant collinear points removed. Extents 85.73 by 63.14 m. Nominal roof 57.64 m, modeled survey crown 58.2 m over 46.7 m terraces. West wing 26.2 m, curved front 26.3 m and Kent return 20.4 m. CityGML breaks shifted about -0.69 x, +0.64 y in block axes to meet the footprint. Simplified roof transitions, louvres and HVAC. 3 m square selects command 1 at (-0.00,-0.04), leaving 69 at (29.69,-21.25). No adjoining custom mesh. Meet planned 27 North 6th on x -3.005 and stepped Kent wall y 3.03 to 6.24 at both levels. Generated neighbor currently falls short at west and projects east across x 35.982 near Kent. Cut confined to that intrusion inside our footprint. Estimated floor spacing, balcony runs, entrance placement, colors, courtyard, shop divisions, crown screen and equipment details. Photos used for visual facts only. The 5.6 m court link, 7.3 m porch, 32–35.5 m returns and 43.3–43.5 m shoulders are approximated from roof faces, with small breaks combined. A tall ground level and 3.12 m typical bay spacing approximate the mixed single and duplex floors. Continuous glass balcony panels sit on solid slabs in both meshes. Trim, cap grilles, minor access huts, parapets and fan details thin out at distance. The adjacent generated roof appears slightly separated until the planned wall replaces it. Courtyard landscape is left to the map.\n\nFinal wall check, 2027-01-02. The block includes Edge Community Apartments – 27 North 6th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1202855, BIN 3397391, BBL 3023247502 (base BBL 3023240020)",
+      "use": "Photogrammetric footprint, centroid, constructed status, 189.1201573 ft roof field and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1202855, BIN 3397391, BBL 3023247502, tile 3/4_-4 command 1",
+      "use": "Surveyed roof tiers, setbacks, mechanical volumes and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023247502, BIN 3397391, DOITT 1202855 (joined by MapPLUTO BBL)",
+      "use": "34 North 7 Street, one building, 15 floors, 205 dwellings and 2009 year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1221839, BIN 3397389",
+      "use": "Check only the common boundary with planned 27 North 6th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1221839, BIN 3397389, tile 3/4_-5 command 69",
+      "use": "Adjacent generated shell and anchor check for the small incursion at the Kent end.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dc2nzxe4zztjf.cloudfront.net/WE3-BUILDINGS/BUILDING-dc96c8dbf66255aba57fc75a61b4683f/property_photo_1af7fa912e81fee0f2a8bf2f99c4232572ab6ee8_1524776662.jpg",
+      "use": "Brownstoner, The Edge North Tower, capture year unknown. Street entrance has a thin projecting metal canopy, pale panel grid, dark plinth, paired punched windows, broad glass walls and blue balcony returns. Duplex bays on the left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brickunderground.com/sites/default/files/blog/images/180914AgingCondosTheEdge.jpg",
+      "use": "Brick Underground, 2018 article image, capture year unknown. North Tower at left of taller South Tower. Setback dark screen with projecting lid, pale framed lower wing, blue balcony stacks and glazed end bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/f0debe550a5ea31c18db0a14062cb15b2f481940.jpg",
+      "use": "Compass, 2012 image metadata. North building at far left above plaza. Stepped upper corner and projecting terraces above flat wing with separate vertical window stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 rows 394212–394217 columns 308853–308858. North-up. Bright crown with dark central grille, stepped terrace shoulders, equipment clusters, lower wings on either side of open court and abutting southern roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/132-kent-avenue/",
+      "use": "132 Kent Avenue alternate address, Edge 11211 Condominium, 205 dwellings and June 2026 alteration filings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-edge-north-tower/8w",
+      "use": "2026 residential listing at 34 North Seventh Street confirms North Tower identity and unit count."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/240-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1928 four-storey loft and retail building. The projected NYC ring covers about 1611 m² with 57.73 m on North 3rd, 27.09 m on Wythe and a stepped west end reaching 60.42 m overall. Local X azimuth 129.179 degrees. Collinear points consolidated to millimetre rounding. Use the 58.9 ft (17.95 m) roof for the deck, CityGML 18.9 m as parapet and 22.6 m as both bulkhead tops. Shift roof projections about -0.67 m in local X and +0.63 m in Y to register with footprint, squaring small quantization offsets. Only command 15 at local origin is replaced. The planned 53 North 3rd low wing meets the back line near Y 13.49 from X -30.54 to -7.07 (survey disagreement up to 3 cm). Clip only its generated intrusion to Y 12.82 inside our north edge, including its eastward offset to X -6.34. Its taller west wall stays across a gap, and command 21 remains across an alley. Estimated ten by five industrial bays, sash and AC pattern, pale pier relief, door locations, canopies, rear openings above the low wing, roof finishes, screen, planting and vent interpretation. No tenant graphics. Photographs used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 175 Kent Apartments. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 716201, BIN 3062362",
+      "use": "BBL 3023490023. Photogrammetric perimeter, placement, orientation and main roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023490023",
+      "use": "240 Wythe Avenue, single building, 1928, altered 2005, four floors and D7 mixed use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 716201, BIN 3062362",
+      "use": "Tile 4_-5 command 15, roof tiers and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1161265, BIN 3396768",
+      "use": "53 North 3rd Street adjoining wall and western gap check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1161265, BIN 3396768",
+      "use": "Command 72, check generated wall intrusion and limit shell clipping to the target side.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74526, BIN 3062361",
+      "use": "Command 21, check clear alley opposite the long back wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/240-wythe-avenue-brooklyn",
+      "terms": "reference-only",
+      "use": "StreetEasy. Current rental listing associates 63 North 3rd Street with this four-storey Wythe building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://augrented.com/nyc/3023490023-240-wythe-avenue",
+      "terms": "reference-only",
+      "use": "Augrented. Lot address cross-check, odd 63 through 79 North 3rd and even 240 through 244 Wythe. These are aliases, not verified individual door positions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5505cc38e4b04d6f09d54ce6/1459537089153-5NIZMK0F9FCF823R1TUB/shot5_exterior_facade.jpg?format=1000w",
+      "terms": "reference-only",
+      "use": "Dépanneur. 2016 upload, capture unknown. Door numbered 242 between deep black mullions, high transom, raised pale bases and awning valance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.shopify.com/s/files/1/0664/2387/files/adsum-9B3A6123.jpg?v=1576253906",
+      "terms": "reference-only",
+      "use": "Adsum. 2019 guide, capture unknown. Projecting rectangular blade on corner pier and slim upper sash bars."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ar.rdcpix.com/78b7b66b597472d0948d6647f39ad994c-f1522408464rd-w1280_h960.webp",
+      "terms": "reference-only",
+      "use": "Realtor.com neighborhood photograph. Year unknown. Matching Dépanneur shop seen across corner. Black awnings return on both streets, two-tone corner shaft and broad divided loft windows above with low horizontal rails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation. 2024 NYC Orthos level 20 columns 308853–308856 rows 394224–394227. Pale western terrace with central fixtures and divider, dark eastern membrane, two access structures, narrow break to west and parking court behind."
+    }
+  ]
+}

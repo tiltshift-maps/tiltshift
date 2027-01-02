@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/73-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Two-story 1960 light factory. The photogrammetric polygon projects to 29.682 m along North 9th by 30.394 m on Kent, simplified within 5 mm to a rectangle rotated -39.253 degrees. PLUTO lot frontage includes land outside this footprint. The 28.72 ft roof gives the 8.75 m membrane. CityGML levels 9.3 and 12.5 m interpreted as coping and stair cap, the latter about 2.51 by 6.09 m at the inland end of Ninth. Both meshes correct the tile roof offset of +0.67 m along Ninth and -0.63 m along Kent. Tile 5_-4 command 6 anchor near (0.01,-0.01) alone replaced. Command 8 at (49.02,28.90) retained, clipping only inside this footprint where the generated 67 Kent wall reaches y=14.56 instead of the shared y=15.197. No custom neighbor here yet. Command 9 at (22.66,0.02) meets x=14.84 to tile precision. Facade opening sizes, hidden Kent bays, exhaust hoods, guardrails, roof seams and a few low vent caps estimated. Paint has changed since the detailed historic photos. Muted grey and taupe base under warm blockwork is interpretive. No signage or graffiti. Night occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 415117, BIN 3061644",
+      "use": "BBL 3023020001. Photogrammetric corners, bearing, roof height and 1960 construction.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023020001",
+      "use": "73 Kent Avenue, Brooklyn. One 1960 F5 building, two floors. Cross-check for BIN 3061644, DOITT 415117.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 415117, BIN 3061644",
+      "use": "Tile 5_-4 command 6. Roof levels and southeast stair bulkhead, comparison to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 452399, BIN 3061645",
+      "use": "67 Kent Avenue planned party line along the northeast edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 452399, BIN 3061645",
+      "use": "Tile 5_-4 command 8, adjoining survey intrusion and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 676302, BIN 3061649",
+      "use": "Tile 5_-4 command 9, adjoining southeast wall and independent mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394209–394212 columns 308862–308864. Broad pale roof with parallel seams at street corner, sparse surface features, narrow raised end along Ninth and adjacent stepped roof toward North 10th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/statepark/23park.jpg",
+      "use": "Bridge and Tunnel Club, 16 June 2007. Ground view across East River State Park toward Kent. Small high windows with projecting hoods, small square corner light, horizontal ochre band and taller pale industrial neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224188/Application.BCP.C224188.2013-03-13.Phase_I_ESA.pdf#page=42",
+      "use": "Tenen Environmental, 87 Kent Phase I, 21 November 2013 field visit, report dated March 2014. Appendix B photo 16 looking north from Kent and North 9th. Five upper openings including four projecting units, lower glass block, twin shutters and end doors, light roof rail and tall end wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C224188/Application.BCP.C224188.2013-03-13.Phase_I_ESA.pdf#page=42",
+      "use": "Tenen Environmental via NYSDEC, 2013 field visit, Appendix B photo 15. Adjacent low garage is separate. Raised blind enclosure at end of factory has a lighter inner face."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://airrightexchange.org/nyc/brooklyn/community-district-1/n-8th-st-239",
+      "use": "Air Rights Exchange address index, accessed 2027. Odd 45–53 North 9th are on the 73 Kent lot. Address check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkrea.com/development-newsletter/november-december-2026",
+      "use": "BKREA late 2026 listings distinguish 73 Kent conversion offering at North 9th from 67 Kent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.commercialsearch.com/commercial-property/us/ny/new-york/73-kent-avenue/",
+      "use": "CommercialSearch listing accessed 2027. Existing two-story factory, corner of Kent and North 9th, block 2302 lot 1."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crexi.com/properties/2341967/new-york-73-kent-avenue",
+      "use": "BKREA via Crexi, 2026 marketing, photo sheet ffa2fd6bffdd45b9852d72aa11f2af2d.JPG. Interior views corroborate small regular windows and two adjacent loading bays."
+    }
+  ]
+}

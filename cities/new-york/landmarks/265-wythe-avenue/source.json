@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/265-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "265 Wythe Avenue / 79 Grand Street. NYC footprint projected at pack scale gives a 229.85 m² taper, 26.39 m on Wythe, 12.59 m on Grand, 24.75 m east and 5.93 m at north. The coordinate ring supersedes inconsistent attribute area and generic PLUTO dimensions. Roof 69 ft (21.03 m). PLUTO says 2014 and six floors with five residences, footprint and completion reporting point to 2016. Command 4_-5/115 anchor (+0.01,+0.02 m) alone in 2 m mask. No CityGML match or shift. Narrow cut inside east line addresses 0.09 m² of tile rounding into site from 4_-6/47 (9.6 m high), no shift to street edges. 4_-5/3 separated to north. Estimated 4.28 m base and 3.35 m upper pitches, recessed galleries, rails, rib spacing, colors, less visible east windows and service openings. Estimated successive Wythe/Grand retreats 1.65/2.35 and 3.35/4.40 m total. Dark roof, raised access and paired lights to estimated 23.63 m, small mechanical bank inferred from overhead. No branding.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1281277, BIN 3424060, BBL 3023797501",
+      "use": "Target polygon, placement, 69 ft roof and construction record. Base BBL 3023790046.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023797501",
+      "use": "Confirm address, mixed use, floor and residence counts, and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 177013, BIN 3062606",
+      "use": "Check generated party wall on Grand and clearance above its roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 718397, BIN 3062580",
+      "use": "Check separation beyond the narrow end on Wythe.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/the-new-skyline/environmentally-friendly-williamsburg-condo-265-wythe-avenue-sells-out/5630",
+      "use": "CityRealty 2016 reporting on alias 79 Grand, completion period, commercial base and full-floor homes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/265-wythe-avenue/72286",
+      "use": "CityRealty building profile, undated. Confirm corner identity and residential use. First gallery view is illustrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://terracrg.com/listing/vacant-retail-condos-prime-williamsburg",
+      "use": "TerraCRG listing for two Grand commercial units, checked 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://terracrg.com/storage/2026/06/Picture1.png",
+      "use": "TerraCRG, published 2026, capture unknown. Grand Street photo shows twin dark storefronts, three columns of square windows left of inset balconies and stepped terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ebhconcept.com/images/wythe/wythe-IMG_5935.jpg",
+      "use": "EBH Concept street photo, year unknown. Wythe looking south, two deep loggias above a windowed level, changing single and paired panes at north corner, two cantilevered end decks and receding rooftop floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ebhconcept.com/images/wythe/wythe-IMG_6858.jpg",
+      "use": "EBH Concept street photo, year unknown. Residential entrance confirms number and fine vertical metal ridges, recessed silver door and side panel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/fa/fa24943a0e78f44a97bea789caa2bec9b0f4a8dd/265-wythe-avenue-01.jpg",
+      "use": "CityRealty photo, year unknown. Two broad low landscape windows beyond recessed lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/2a/2a85e2cf59a683079b0a4d035f993245459c4b0a/265-wythe-avenue-12.jpg",
+      "use": "CityRealty photo, year unknown. Inset balcony has a solid knee wall, horizontal rails and pale soffit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 columns 308850–308852 rows 394231–394233. Taper east of Wythe and north of Grand, terraces along both streets, dark raised roof with light divided feature and small bright group toward narrow end. Distinct lower light neighbor to east. Visual observations only."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/68-north-3rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "68 North 3rd Street, also 252 Wythe Avenue, Williamsburg. One 1910 mixed-use building, four floors, altered 2011 per PLUTO. Projected NYC footprint 13.546 by 8.463 m, 114.6 square metres, long axis -39.7945 degrees. Collinear intermediate points simplified below a millimetre. Roof 50.99 ft (15.54 m), estimated hood peak 16.32 m in both meshes. Full tile 4 -5 command 19 has anchor (-0.012,0.024) m locally east and north inside the 2 m square replacement. Planned 254 Wythe shares the southwest edge from (-7.91,1.08) to (2.50,-7.59) m, with identical quantized endpoints on commands 18 and 19 within 3 cm of the survey. No CityGML adjustment or cut. Clear break to the northwest building. Shop proportions, paint, floor spacing, masonry bands, brackets, AC units, entry and roof fittings are visual estimates. Unseen rear treated as plain brick. No artwork or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 397812, BIN 3062388",
+      "use": "Plan, orientation, placement, replacement anchor and roof elevation above grade.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808255, BIN 3062389",
+      "use": "Check only, shared wall at planned 254 Wythe, tile 4 -5 command 18.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023570015",
+      "use": "Address, year, mixed use and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/185139/68-N-3-St-Brooklyn-NY-11249/",
+      "use": "PropertyShark, undated. Confirms secondary address 252 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.fahertybrand.com/ny/brooklyn/wil37/",
+      "use": "Faherty Williamsburg store listing, undated. Current shop at 252 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://p1.socds.net/llp/5032/photo_upload_e0b8b505d4141ea58bc364276c1c4534.png",
+      "use": "Faherty Williamsburg, photo year unknown. Four Wythe sashes over navy fascia, high transoms above six displays, orange right door, corner post and short step."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://shipwormandgribble.blogspot.com/2011/10/68-north-3rd-street-progress-report-1.html?m=0",
+      "use": "Shipworm and Gribble, October 2011 first progress photo. Three upper red brick stories, paired brackets, stepped pale lintels and unevenly spaced four bays on North Third with far entrance. Construction boarding obsolete."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pilgrimsurfsupply.jp/location/images/ph_brooklyn_1.jpg",
+      "use": "Pilgrim Surf + Supply Japan, undated former tenant photo. Short glazed corner return, layered fascia and column, dark frames, contrasting brick on North Third."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308854–308855 rows 394226–394228. Gray corner roof with dark raised central feature and adjacent light rectangle interpreted as access and skylight, minor vents, flush with paler southwest neighbor and separated to northwest. Visual observations only."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/256-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "256 Wythe Avenue (256 Wythe Ave), Brooklyn. DOITT 157672, BIN 3062395, BBL 3023570116. Single 1910 S3 building with three homes above a commercial base. NYC footprint projected to city metres gives 8.454 by 13.546 m, street edge at 50.2243 degrees CCW. PLUTO nominal 27 by 45 ft used only as a check. Roof 49.99 ft (15.24 m), estimated vent maximum 16.05 m at both levels. Collinear vertices simplified. Retain planned 254 common line and adjust southwest wall by up to 5 mm to x=-4.225 to meet supplied 258 custom wall, keeping facade line. Generated 258 CityGML edge sits about 0.61 m away into its own side, so expect temporary seam in individual preview. No cuts. Only command 17 anchor in 3 by 4 m mask. Interpret the four bays and escape from tax views with red brick and ground-floor changes seen in 2022. Shop subdivisions, blocked left door finish, rear openings, cornice profiles, floor spacing, vent and roof opening forms and dimensions estimated. No business identity assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 157672, BIN 3062395",
+      "use": "Building outline, placement, street alignment, construction year and roof height. Tile 3/4_-5 command 17 and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023570116",
+      "use": "Brooklyn lot identity, address, age, class and four floors for BIN 3062395.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808255, BIN 3062389",
+      "use": "Check common party wall with planned 254 Wythe at command 18.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 422817, BIN 3062390",
+      "use": "Check southwest neighbor identity at command 16 and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 422817",
+      "use": "Check offset of generated 258 Wythe roof against batch neighbor and shared line only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/256-wythe-avenue-brooklyn",
+      "use": "StreetEasy property text, reviewed 2027. Completed mixed-use building at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www3.propertyshark.com/mason/Property/185149/256-Wythe-Ave-Brooklyn-NY-11249/",
+      "use": "PropertyShark 2026-27 property report. Abbreviated alias and single commercial space."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02357/0116.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photograph. Lot 116 straight on shows four bays, three landings, parallel rising stairs and projecting dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02357/0017.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s. To the right of the projecting brick piers of 258 is the flatter facade of 256 with tall sash and a shared roofline."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenpointers.com/wp-content/uploads/2022/01/IMG_0933-1200x850.jpeg",
+      "use": "Greenpointers 2022, looking past the corner restaurant. Next facade has red masonry, cream lintels linked by thin bands, dark fire escape, reddish panelled base and brick infill with a high AC unit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenpointers.com/wp-content/uploads/2022/01/IMG_0929-500x404.jpeg",
+      "use": "Greenpointers 2022, closer view of boundary. Left edge of 256 beyond striped awning has covered opening and cream window heads beside black ironwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 columns 308853–308855 rows 394226–394228. Southwest of two similar pale roofs between darker corner roofs. Small elongated dark feature, pale square toward street and scattered vents toward rear. No large penthouse. Visual observations only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1281402, BIN 3423833",
+      "use": "Confirm rear clearance and camera obstruction by taller building at command 77.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

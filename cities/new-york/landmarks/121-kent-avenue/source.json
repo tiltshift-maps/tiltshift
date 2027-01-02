@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/121-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "121 Kent Avenue alone, the 1910 four-story mixed-use middle house of 119–123. NYC footprint projected in city metres, 7.856 m across at -129.228 degrees, depths 14.987 and 16.991 m with 2.004 m rear step. Collinear points simplified. Footprint takes precedence over nominal PLUTO 25 by 47 feet. Roof 44.32 ft (13.51 m), estimated chimney cap 14.345 m. Both levels meet planned 123 and 119 on survey lines. Tile 5_-5 local rotated anchors (0,0.01), (7.75,-0.68) for 123 and (-7.48,3.34) for 119. Only center replaced. 123 coincides within tile rounding. 119 generated CityGML faces at 13.6 and 5.3 m intrude about 0.62–0.66 m from left and front begins 0.65 m behind Kent. Clip inside target along this edge only, leaving street line and legitimate neighbor volumes. Estimated floor spacing, shallow entry recesses, metalwork, shutters, colors, parapets and rear openings. Dark roof with interpreted hatch, chimney and six small condensers, shapes, count and positions approximate. No lettering or artwork.\n\nFinal wall check, 2027-01-02. The block includes 119 Kent Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 763583, BIN 3062028, BBL 3023250007",
+      "use": "Target plan, orientation, position, height and replacement of tile 5_-5 command 25.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023250007, BIN 3062028, DOITT 763583",
+      "use": "Brooklyn block 2325 lot 7, address, age, use and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 587317, BIN 3062029",
+      "use": "119 Kent common wall and anchor check, command 26.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 772769, BIN 3062027",
+      "use": "123 Kent common wall and anchor check, command 24.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587317, BIN 3062029",
+      "use": "Command 26 upper and lower face registration and intrusion limit at 119 Kent.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/121-kent-ave-brooklyn",
+      "use": "Linecity, undated. 121 is a separate member of the 119–123 Kent Avenue complex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/121-kent-avenue-brooklyn/2lr",
+      "use": "StreetEasy, 2026 apartment listing corroborates continued residential use at 121."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://progressivepilateswilliamsburg.com/blog-ppw/2025/1/7/new-year-new-studio",
+      "use": "Progressive Pilates Williamsburg, January 2025. Studio move to 121 on Kent between N 6th and N 7th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/58d9a2579de4bb3d0fa9d86d/2ef7dc6e-2ae0-4b88-aa63-32105bb85ab2/unnamed.jpg?format=750w",
+      "use": "Progressive Pilates Williamsburg, 2025 post, capture date unknown. 121 transom over recessed double doors, twin projecting displays, separate right entrance, dark brackets, two swan-neck lamps and paneled shutters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b29245a2714e595994fc88c/1539711630604-UTJRSALU1KLRLVHEVOJ8/BJ3A0038-Edit.jpg?format=750w",
+      "use": "CW Realty, 2018 upload, edited street photograph, capture year unknown. Middle facade beyond corner building has peach brick, four shuttered openings per row, dark stepped crown shared visually with neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b29245a2714e595994fc88c/1539711694016-JCWRTPQGF6GFNQRYXHO4/119-123-kent-avenue.jpg?format=750w",
+      "use": "CW Realty, 2018 upload, earlier frontal photograph, capture year unknown. Before renovation, middle four bays show shallow curved heads and sills over the symmetrical shop with right stair door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394215–394217 columns 308857–308859. Middle dark roof between white corner roof and second dark roof, common street alignment, isolated dark and reddish projections and pale equipment at rear. Visual comparison only."
+    }
+  ]
+}

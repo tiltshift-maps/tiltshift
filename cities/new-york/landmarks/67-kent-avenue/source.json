@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/67-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Former Ko-Rec-Type factory, one 1932 industrial building. Two principal floors with higher clerestory and service volumes. NYC polygon projected into city metres gives centroid -73.95945856,40.72138563 and 3939.33 m², 121.40 m along North 10th at -39.2532 degrees, 30.18 m Kent depth stepping to 39.33 m over last 30.22 m at Wythe. Use actual walls over PLUTO lot frontage or inconsistent scalar area. Main 37.93 ft roof rounds to 11.56 m. Decoded CityGML tiers 10.5, 13.5, 13.9, 18.8 and 20.3 m. Rectified internal edges to centimetres after correcting roughly +0.66 x and -0.64 y survey displacement back to footprint. Small replace box takes only command 8 at (-0.03,0). Batch mesh 73 Kent meets y=-13.71 over 29.68 m, within 3 mm in the supplied projection. Individual preview instead shows command 6 about 0.60–0.63 m short. At the other end command 16 overlaps 5.79 m² of surveyed plan. Its 18.8 m tier rises 7.24 m above this hall. Keep that wall intact from grade, without a cut or added closure. Both meshes fit the return from survey x=27.29 to x=27.980 at y=-14.325, 27.985 at -17.390 and 27.955 at -22.860 (0.66–0.69 m east in local axes). Continue to the unchanged rear line at -13.71 across the 0.62 m registration gap. Shorten base and move only the first blind pier, preserving bay axes. Estimated finishes, sash spacing, gates, tower cap to 22.11 m, parapets and sparse exhaust equipment. Wythe, eastern North 10th and rear openings especially conjectural. Night lighting illustrative despite reported vacancy. No signage or temporary scaffolding.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/2023/06/kent-avenue-2022-part-1/",
+      "terms": "reference-only",
+      "use": "Forgotten New York identifies Ko Rec Type at the Kent and North 10th corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2023/06/P1160738.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten New York, Kent Avenue 2022 walk published 2023. Dark painted base, pale brick, triplets wrapping the low office, narrow windows by the entrance, four clerestories and long divided sash row."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fadingad.com/blog/LIC_williamsburg_12_02_2007/korectype01.jpg",
+      "terms": "reference-only",
+      "use": "Fading Ad Blog, 2007 street photograph. Capped open vent and second square stack, stepped coping and light brick tower."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fadingad.com/blog/LIC_williamsburg_12_02_2007/korectype02.jpg",
+      "terms": "reference-only",
+      "use": "Fading Ad Blog, 2007 street photograph. Tall dark subdivided tower opening and vertical brick coursing below the trim."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.fadingad.com/blog/LIC_williamsburg_12_02_2007/korectype03.jpg",
+      "terms": "reference-only",
+      "use": "Fading Ad Blog, 2007 street photograph. Tower side window stack and projecting trim at the upper corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/67-kent-avenue-brooklyn",
+      "terms": "reference-only",
+      "use": "LeaseMark 2026 PAD summary, lot aliases 67–71 Kent, 44–84 North 10th, 75–77 North 9th and 106–116 Wythe. No extension through other survey buildings to North 9th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.commercialsearch.com/commercial-property/us/ny/new-york/67-kent-avenue/",
+      "terms": "reference-only",
+      "use": "BKREA sale listing August 2026 confirms standing vacant multistory factory on Brooklyn block 2302 lot 6."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 19 rows 197104–197107 columns 154431–154434. Pale broad flat eastern roof with inset rear edge, stepped western plates and small dark fixtures near inside roof junction. Separate roof to southwest on Kent."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 452399, BIN 3061645, BBL 3023020006",
+      "use": "Photogrammetric perimeter, centroid, orientation, main roof height and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 452399, BIN 3061645",
+      "use": "Six roof regions and anchor from tile 5_-4 command 8.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023020006",
+      "use": "Check 67 Kent Avenue lot identity, two principal floors, 1932 date and factory class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 7501, BIN 3061647",
+      "use": "Fit the low return to both registered wall segments on command 16 at 18.8 m.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 7501, BIN 3061647",
+      "use": "Identify the adjoining building at the return from tile 5_-4 command 16.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 415117, BIN 3061644",
+      "use": "Shared line with batch model 73 Kent Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 415117, BIN 3061644",
+      "use": "Check current offset across shared line at command 6.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
