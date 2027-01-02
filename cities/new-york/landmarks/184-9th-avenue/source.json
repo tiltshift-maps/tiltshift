@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/184-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "184 Ninth Avenue (184 9th Avenue), Chelsea, the northern of Osborn's pair. One 1854 store and apartment building, including the Billy's Bakery frontage only. Projecting the NYC polygon at city scale gives 7.213 by 18.132 m (about 131 m²), X toward 182 at -118.906 degrees, rectangular to millimetres including the collinear point beside 186. Used vertices over inconsistent shape_area and nominal PLUTO 25 by 60 ft. Footprint height 48.85 ft gives 14.89 m roof field. Decoded level 3 tile -2_1 shows 15.6 and 5.1 m faces, interpreted as crown and low rear roof with the break about 13.6 m behind the facade. In recipe axes generated face centerlines are offset about +0.73 X and +0.54 Y, corrected to surveyed edges at both scales. Both pending neighbors keep their walls: 186 touches X -3.6065 to Y 6.31, 182 touches X +3.6065 to the rear. Generated 182 currently stops about 0.72 m short, 186 within tile rounding. No material intrusion or cut. Centered 2 m square selects only 271 (anchor within 0.03 m, adjacent anchors over 7 m away). Three bays, floor spacing, colors, console profiles and storefront dimensions estimated from qualitative evidence. Upper sash and cornice follow LPC, current upper details not all visible. Rear openings, dark roof lights/curbs, parapets, vents and service equipment interpreted, heights and exact layout uncertain. Individual lit rooms fixed across levels. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 483987, BIN 1013280",
+      "use": "Target BBL 1007450003. Photogrammetric perimeter, center, orientation, roof height, age and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007450003",
+      "use": "184 9 Avenue, one C7 building, four stories, 1854 and district. Nominal dimensions cross-check only.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 483987, BIN 1013280",
+      "use": "Two roof levels and rear break from registered faces in new-york/3/-2_1/271, translated to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 275174, BIN 1013279",
+      "use": "182 Ninth Avenue shared wall and separate anchor, command 270.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275174, BIN 1013279",
+      "use": "Check south neighbor generated roof and wall offset, command 270.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 684416, BIN 1013281",
+      "use": "186 Ninth Avenue shared wall and separate anchor, command 272.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://billysbakerynyc.com/pages/chelsea",
+      "use": "Billy's Bakery Chelsea location page confirms current flagship at 184 9th Avenue between 21st and 22nd Streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://billysbakerynyc.com/cdn/shop/files/bb_chelsea_800x_7648bf55-1159-4ecf-b976-92a71889b286.webp?v=1712052211&width=1920",
+      "use": "Billy's Bakery Chelsea photograph, 2024 asset version, capture year unknown. Pale glazed central shop door between white-framed displays, brick plinth, green benches and separate dark wood entrance at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/1aemqu6a6t65/5oetKgauRJVdTMVFUJsV0R/52d43aaaf6ca975d9ed85f3df7ced98f/billysbakery_chelsea_manhattan_nyc_chelsea-copy",
+      "use": "NYC Tourism + Conventions, See Chelsea in One Day storefront photograph, capture year unknown, inspected 2027. Oblique view shows pink-brown smooth facing, projecting blade, divided apartment door, high external AC at left, louvres, cafe curtains and recessed shop entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=47",
+      "use": "NYC Landmarks Preservation Commission, Chelsea Historic District Extension, Ninth Avenue entries for 182 and 184. Osborn pair, smooth brownstone aggregate facing, square-headed six-over-six sash and projecting wooden Italianate cornice with four consoles at 184."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1312939-184-9-avenue-3b",
+      "use": "StreetEasy listing for 184 Ninth Avenue 3B mentions upper skylight and four-story walk-up. Used for visual context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos, tile/20/{row}/{column}, rows 394118–394120 columns 308741–308742. Third roof north from W 21st on east side of Ninth. Dark rectangular field with pale front lip, rectangular features near front and rear on south side, smaller light rim near center and lower service area at back. Between busier 182 roof and mottled 186 roof with aligned street edges. Visual only."
+    }
+  ]
+}
