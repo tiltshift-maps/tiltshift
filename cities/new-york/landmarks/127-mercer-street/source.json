@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/127-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "131 Mercer Street (Site Building condominium), 127–131 Mercer, one six-story building on the 127 Mercer billing lot. Records differ on vintage, so no construction date assumed. City pack projection of the NYC polygon places the origin at the south frontage corner and turns the 15.172 m front 57.3215 degrees CCW. Depth 26.614 m, narrowing to 12.76 m after 13.052 m. South boundary adjusted 4–9 mm inward to the projected batch 104 Greene wall. The generated 431 wall is temporarily about 0.7 m clear. Tile 433 anchor (7.057,12.736) alone replaced. Tile 434 anchor (19.109,9.923) retained. Corrected approximate -0.70 m along-front and -0.60 m depth CityGML shift to meet planned 133 Mercer on the shared footprint line, trimming only the generated intrusion beyond x 14.44 within the first 13.052 m of our footprint. The light court stays open. Both levels use 81 ft (24.69 m) for the main street mass and interpret the tile's 29 m plane as a set-back roof behind an estimated terrace, keeping the 32.4 m rear corner step about 6.4 by 9.1 m. Roof interpretation uncertain in shadow. Roof lights, planting, machinery, rear windows, bay proportions, trim depths and floor breaks are interpretive. No photo measurements.\n\nFinal wall check, 2027-01-02. The block includes 133 Mercer Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 82023, BIN 1007627",
+      "use": "BBL 1004997501. Position, stepped plan, frontage and 81 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004997501",
+      "use": "BIN 1007627, DOITT 82023. Lot identity, six stories and mixed occupancy.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 82023",
+      "use": "BIN 1007627, BBL 1004997501. Roof tiers and replacement anchor in tile -2_-4 command 433.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 557396, BIN 1007613",
+      "use": "133 Mercer shared northern line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 557396",
+      "use": "Generated 434 intrusion along north party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137991, BIN 1007605",
+      "use": "104 Greene southern contact check against batch silhouette.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 137991",
+      "use": "Generated 431 south wall clearance and camera obstruction check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/6102/127-Mercer-St-New-York-NY-10012/",
+      "terms": "reference-only",
+      "use": "PropertyShark text only, undated. Billing lot 00499-7501 links 127–131 Mercer to the Site Bldg Condo at 131."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/soho/131-mercer-street/6354",
+      "terms": "reference-only",
+      "use": "CityRealty, undated. Existing condo, 127 alias, rooftop terrace and garden."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/36/361406732d8c10258ca798b1994eafefd3f1eb8c/131-mercer-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photograph, year unknown. Pale five-bay elevation, dark blue iron base with three broad lights between pedimented entries and prominent dark crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/2c4e5694f1dba157b77bd4831d7e3674-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy 131 Mercer Street via Zillow, street photograph, year unknown. Banded second floor, tall divided sash, fifth-floor shallow arches with keys and small dentils, panelled attic piers and relief on shop posts."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308748–308751 rows 394198–394201. Dark roof between taller southern complex and narrow tan northern roof with round tank. Pale rectangular back surface and scattered oblong rooftop features, front terrace in shadow. Tank belongs to neighbor. Qualitative only."
+    }
+  ]
+}
