@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/108-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Hampton Inn Manhattan-Chelsea at 108 West 24th Street. The four projected BUILDING corners give a 15.146 by 16.322 m tower rotated -28.982 degrees. PLUTO has a single H3 building, 2001 record year, 19 floors and a 50 by 98.75 ft lot. Used the narrower surveyed building outline over nominal 50 by 56 ft dimensions. Assumed a 3.9 m lobby and 18 guest levels at 2.7 m. Tile -1_1/103 gives 52.8–52.9 m decks (merged at 52.8), transverse huts at 55.5 and 55.6 and a central rear high zone reaching 59.2 m, close to the footprint roof field of 192.65 ft (58.72 m). Split the highest plane into an estimated core and tank. Tank profile, parapet, ducts, facade detailing, canopy length and planters are visual approximations. Extrapolated the alternating facade treatment upstairs and used a slightly tighter estimated rear bay spacing with plain lot walls where unseen. The roof survey is displaced locally about +0.55 X and -0.74 Y. Realigned roof divisions to the footprint, retaining both party lines at ±7.573 for planned 119 W 23rd west and 101 W 23rd east. West generated command 98 reaches x=-6.99, clipped only inside our footprint by a 0.62 m strip. East command 247 starts near +8.12, leaving a temporary survey gap. No custom neighbor intersects. The 2 m square replacement covers only our anchor (-0.019,-0.006).\n\nFinal wall check, 2027-01-02. The block includes 119 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 955993, BIN 1014958",
+      "use": "Photogrammetric footprint, orientation and center, height cross-check and link to BBL 1007990046.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007990046",
+      "use": "108 West 24 Street, hotel class, floor count, year and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 955993, BIN 1014958",
+      "use": "Tile -1_1 command 103 roof planes and heights, registration and party wall check against adjacent generated surfaces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hilton.com/en/hotels/nyccshx-hampton-manhattan-chelsea/hotel-location/",
+      "use": "Hilton hotel directory, checked 2027. Current name and 108 West 24th Street between Sixth and Seventh."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hotels.staticroot.com/image/upload/v1781144421/iypfb0p4alvbh2ks9upn.jpg",
+      "use": "lastminute.com hotel photograph, capture year unknown. Front view with 108, four two-part windows across, under-sill grilles, charcoal bands turning up alternate corners, pale beige infill and planted entrance court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.talentronic.com/photos/employers/232798/731385_l.jpg",
+      "use": "HHM Hotels employer profile via Talentronic, capture year unknown. Oblique view shows 108 over sliding doors, glazed vestibule return, dark side wall and deep canopy with enlarged end on two narrow metal posts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI orthophoto 2024, level 20 rows 394124–394126 columns 308766–308768. Small square roof between long west roof with tanks and lower east wing. Light perimeter, pale front equipment, darker central rear mass with round tan tank and lateral projections. Visual comparison only."
+    }
+  ]
+}
