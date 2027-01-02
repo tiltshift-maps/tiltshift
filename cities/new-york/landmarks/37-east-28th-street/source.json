@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/37-east-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1909 ten-story O6 office building, 37–39 East 28th. NYC photogrammetric polygon projected at pack scale, rotated -28.93 degrees and rounded to millimetres on common axes. 12.26 by 27.22 m with 6.20 m long side courts inset 4.00 west and 2.92 east. Main roof 116.79 ft (35.60 m). PLUTO frontage and depth are approximate. Both meshes retain x -6.19 and +6.068 along shared wings at 35 and 41, street y -13.62. Decoded tile 3/1_1 command 4 matches west within cm (up to 0.004 m intrusion). Command 48 temporarily leaves about 0.55 m east gap and projects 0.74 m streetward relative to planned 41. No cuts or offsets. Only command 5 anchor (-0.015,-0.027) in 2 m square mask. Estimated floor spacing, stone profiles, colors, storefront treatment based on older photos, court and rear openings, parapets, front plant and possible skylights, rear vents and tank assembly up to 41.24 m. Roof in deep shadow. No imagery reproduced. Preview at frame 320 and pitch 22 clears opposite towers. Close 10687 triangles and 13383 compressed bytes, overview 2716 triangles and 5127 compressed bytes. Both retain identical room selection and roof height.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74160, BIN 1016904, BBL 1008580030",
+      "use": "Target outline, orientation, placement, height, mask and party walls",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580030, BIN 1016904, DOITT 74160",
+      "use": "Address, use, count of stories and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 200670, BIN 1016903",
+      "use": "West boundary check at 35 East 28th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 179694, BIN 1016905",
+      "use": "East boundary check at 41 East 28th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 179694, BIN 1016905",
+      "use": "Check temporary registration gap at 41 against 3/1_1 command 48 only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/e-28-st/37/37-39-east-28th-street-4.jpg",
+      "use": "Prime Manhattan Realty, 2015-08-02 per EXIF. Pale piers, tripartite dark glazing in three bays, darker spandrels, arched penultimate row and center rise over bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/e-28-st/37/37-39-east-28th-street-6.jpg",
+      "use": "Prime Manhattan Realty, 2015-08-02 per EXIF. Central glazed 37 entry, right 39, left divided bar doors and curved canopy, shallow arches and keys, scroll capitals and dentils. 41 immediately right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/e-28-st/37/37-39-east-28th-street-1.jpg",
+      "use": "Prime Manhattan Realty, 2015-08-02 per EXIF. Close view confirms 37 on glass at lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC_Orthos_2024 north up level 20 rows 394124–394126 columns 308791–308793. Dark H roof, circular tank-like cap on neck, pale rectangular forms near street and small objects toward rear, separate round form to east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13183/37-E-28-St-New-York-NY-10016/",
+      "use": "PropertyShark 2026–27 lot report. Alternate address 37–39, block 858 lot 30."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tipsynomadnyc.com/home",
+      "use": "Tipsy NoMad current business page lists 37 E 28th, confirming continuing bar use under a different name."
+    }
+  ]
+}
