@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/33-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "33–35 Greene Street, also 88 Grand. CB2 dates the Italianate loft to 1873, differing from the 1910 tax record. NYC footprint centered at -74.00232414, 40.72187238, Grand axis -33.117 degrees, 30.52 by 19.86 m with 1.57 m rear jog. CityGML command 84 gives 23.2 m roof (footprint 23.32), 26 m lift and 3.2 m low return. Registered plan shifted back about 0.60 m west and 0.70 m north onto street and common lines. Kept north y=10.06 for planned 37 Greene (generated y=10.07–10.09, no intrusion). Only west face fitted from x=-15.65 to -15.02 through -15.06 against unplanned 23.6 m wall 125, preserving Grand alignment and survey notch position. Both levels use same fit. 3 m square mask contains only 84 at (-0.02,0.01), excluding 85 (2.05,16.29) and 125 (-19.6,4.4). No cuts. Estimated floor divisions, 12 and 8 bay rhythms, doors, paint, stair and bracket details, parapet, deck planting, skylight and equipment from qualitative views. Upper rear wall and roof fixture functions uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503841, BIN 1007082, BBL 1004750056",
+      "use": "Photogrammetric ring, position, street lines and 76.52 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004750056",
+      "use": "33 Greene Street, one D4 building, five floors, 65 by 100 ft lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503841, BIN 1007082",
+      "use": "Stepped roof heights and projections from tile 3/-2_-4 command 84.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 391786, BIN 1075678",
+      "use": "Shared wall check against planned 37 Greene and command 85.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1258672, BIN 1007083",
+      "use": "Identify western adjoining building in command 125.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1258672, BIN 1007083",
+      "use": "West party wall fit against generated face in command 125.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/fullboard_2003/06june2003.pdf#page=8",
+      "use": "Manhattan CB2 June 2003 item 12 confirms 33 Greene / 88 Grand and 1873 construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/33-35-greene-st-manhattan-ny-10013/436388514964749645/",
+      "use": "Current cooperative listing confirms combined Greene address and five floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2015/01/21012332/33-Greene-Street-Exterior.jpg",
+      "use": "6sqft, published 2015, capture unknown. Older corner view shows dark zigzag escape on Greene, transomed storefronts and a door one bay from the corner on Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/04/17044947/33-greene-street-Building-Photo.jpg",
+      "use": "Rinze via 6sqft, 2023. Cream escape, pale cast iron round shafts between panelled piers, short top sash, paired projecting brackets, blue Grand canopy and taller green neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/04/17045113/33-greene-street-Roof-Terrace-3.jpg",
+      "use": "Rinze via 6sqft, published 2023. Gray terrace with dark raised planters, grasses and loungers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto L20 columns 308739–308741 rows 394208–394210. Pale L-shaped perimeter around darker planted terrace with central dark skylight, pale rectangular raised section towards Greene, narrow dark rear recess and distinct next roof north."
+    }
+  ]
+}

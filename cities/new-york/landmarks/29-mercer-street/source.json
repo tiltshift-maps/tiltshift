@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/29-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "29 Mercer Street, SoHo. One 1868 five-storey building on block 230 lot 32. NYC footprint projected on city axes gives 7.144 by 28.77 m (collinear points simplified to within 1 cm), x heading 57.13 degrees CCW from east. PLUTO nominal 25 by 93 ft is a cross-check. Main deck at footprint 70.45 ft (21.47 m), CityGML 23.5 m used for estimated access housing peak, low 7 m rear tier about 2 m deep. Tile 3/-2_-4 command 17 is displaced by about -0.70 m across and -0.62 m in depth relative to footprint, corrected both levels. Local mask centered on its (-0.013,0.019) vicinity only. South command 53 anchor (-7.86,-0.74), face x -3.562 to -3.577 against -3.572 within tile quantization. North command 18 anchor (14.31,1.69), generated edge x 2.86 to 2.88 temporarily projects about 0.70 m into site and 0.63 m streetward. Pending 31 Mercer shares x 3.572 from front to about y 10.54. No cuts. Roof fixtures, vent group interpretation, finishes, rear windows, floor spacing and projecting details estimated. No photo measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 256573, BIN 1002999, BBL 1002300032",
+      "use": "NYC plan, orientation, placement, roof height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002300032",
+      "use": "Address, building count, age, floors and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 256573",
+      "use": "CityGML roof tiers and registration check in tile 3/-2_-4 command 17.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568645, BIN 1002998",
+      "use": "Shared line with pending 31 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568645",
+      "use": "Temporary projection from command 18 beside north wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 634337, BIN 1079568",
+      "use": "Check south party surface of generated command 53.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/mercer/02-29mercer.jpg",
+      "use": "Forgotten NY, Mercer Street series published 2015. Number 29 on paired doors, panelled transom, left display and raised right loading steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/mercer/03-29mercer.jpg",
+      "use": "Forgotten NY, Mercer Street series published 2015. Bent lamp arm, shallow shade and closely spaced console blocks under shop cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/2015/01/mercer-street-soho/",
+      "use": "Forgotten NY 2015. Address and location between Howard and Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2022/03/louis-burgers-1868-29-mercer-street.html",
+      "use": "Daytonian in Manhattan, 2022, opening photograph and account. Numbered entry, marble over iron, three segmental heads on each loft floor, finer top sash, central ladder and cross rails, arched metal crown. Capture date uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://816newyork.com/b/manhattan/29-mercer-street",
+      "use": "816 New York, 2026. Continued listing at same address, BIN and storey count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308740\u2013308742 rows 394211\u2013394213. Narrow pale roof along Mercer beside broader roof to north, central dark rectangular feature and small dark elements near edges, small front enclosure. Shadow and relief make individual fixtures and rear step uncertain."
+    }
+  ]
+}

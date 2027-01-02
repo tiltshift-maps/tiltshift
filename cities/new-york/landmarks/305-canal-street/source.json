@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/305-canal-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1863 five-story through loft, excluding 307–311 and the lower red building at 303. NYC footprint in pack metres rotated -32.902 degrees: Canal corners (-3.938,-20.559) to (3.891,-21.887), Howard (-3.932,21.228) to (3.897,21.224), width 7.83 m across block and 41.79–43.11 m deep. PLUTO nominal 25 by 136 ft. Footprint 70.93 ft gives deck 21.62 m. Tile 3/-2_-5 command 228 anchors near (-.02,.02), only anchor within 3 by 4 m mask. Its CityGML roof is displaced about +.60 across and -.71 along, so restore street lines and shift 4.16 by 3.35 m forward stair house back with roof, allowing rim clearance. Roof edge 22 and maximum 24.9 m in both meshes. Match unplanned 241 west face x -3.36 to -3.31 including 24.3 m step (about .6 m loss, effective width 7.23), east 134 x 3.875–3.879 within .02 m. Low 232 sits .60 m beyond east wall, leave existing recess. Shared edges with planned 425 and 427 Broadway at x 3.894–3.897 from y -2.624 to 21.224, generated 231 and 230 within about .02 m, no substantial intrusion. No cuts. Original simplified ironwork and stone profiles. Sills, color, Howard upper trim and escape extent, opaque side finish, lantern form and equipment positions estimated. Storefront scheme follows 2024 listing, no tenant implied.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 811133, BIN 1003007",
+      "use": "BBL 1002310003, through footprint, orientation, height and site.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310003",
+      "use": "305 Canal Street, one building, 5 floors, class D0 and 1863 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 811133",
+      "use": "Command 228 roof levels, bulkhead and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 378836",
+      "use": "Command 241 western adjoining wall and rooftop step.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 215649",
+      "use": "Command 232 low roof clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 724655, BIN 1003006",
+      "use": "Command 134 eastern party wall at Canal.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 528031, BIN 1003010",
+      "use": "427 Broadway planned shared edge, command 230.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 64565, BIN 1003011",
+      "use": "425 Broadway planned shared edge, command 231.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/24/11/47HowardExterior1SiteImage.jpg",
+      "use": "Staton Allen via Sinvin, November 2024 listing, capture date unknown. Canal 305 at right under transom, fluted gray posts, central double shop door and small stone balustrade above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/24/11/47HowardExterior2SiteImage.jpg",
+      "use": "Staton Allen via Sinvin, November 2024 listing, capture date unknown. Howard 47 at right pier, two end entrances, four high transoms, black bracketed iron fascia and platform overhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sinvin.com/listings/47-howard-street-305-canal-street/",
+      "use": "Sinvin 2024, paired storefront identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nychinatown.org/storefronts/canal/305canal_med.jpg",
+      "use": "Robert K Chin, NYChinatown 2007. Numbered side entrance next to red 303, dark iron cornice end blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storage.googleapis.com/cnow/img/06625/original.jpg",
+      "use": "CultureNOW PKSB 2009 EXIF. Rightmost pale three-bay facade with dark heavy cornice and square windows distinct from arched neighboring bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf",
+      "use": "NYC LPC 1973, Canal 305 and Howard 47 entries. Marble, iron, pediment, four brackets, modillions, three bays on both streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394215–394218 columns 308740–308742. Narrow continuous pale roof between wider west roof and lower roofs toward Broadway. Front equipment cluster, long ridged feature near middle, scattered small units toward Howard. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 378836, BIN 1087717",
+      "use": "Identify adjoining command 241.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 215649, BIN 1003012",
+      "use": "Identify adjoining command 232.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

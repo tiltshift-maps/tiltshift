@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/53-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "53 Mercer Street, now Maison F.P.Journe New York. PLUTO identifies one K4 building, 1868, three stories. The NYC footprint in pack metres is 7.859 by 29.122 m with a slight skew, street axis 57.222 degrees CCW. Interpolate the collinear side points. Roof field 37.27 ft (11.36 m), tile 3/-2_-4 command 32 CityGML tiers 11.6 and 5.8 m. Use 11.36 m deck plus coping, 11.6 m cornice and a lower last 2.45 m from the survey step. Highest estimated fan guard 12.395 m both levels. In street coordinates (+x toward 55, +y to rear), generated front y -15.17 vs -14.56, sides -4.66/+3.21 vs -3.93/+3.93 m. Correct both tiers to footprint. Planned 55 and 51 share those respective north and south survey lines. Temporary 55 wall x 3.207 to 3.238 intrudes 0.69–0.72 m and may hide right trim, 51 wall -4.66 to -4.605 leaves 0.68–0.73 m gap. Rear return of 55 begins beyond y 15.31. No cuts. Two metre square mask catches only anchor (-0.015,0.005), excluding (6.909,5.876) and (-8.025,-0.024). Original simplified details, estimated opening heights, finishes, roof services, unseen rear sash layout and occupancy. No lettering. Street-focused 320 frame to see over the opposite roof in portrait.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 457772, BIN 1007039",
+      "use": "53 Mercer Street, BBL 1004740014. Photogrammetric perimeter, orientation, placement, roof height and age.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740014",
+      "use": "53 Mercer Street, BIN 1007039, DOITT 457772. Address, K4 class, build year and three floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 457772, BIN 1007039",
+      "use": "BBL 1004740014. Roof levels, rear step and registration comparison with tile 3/-2_-4 command 32.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 374973, BIN 1007038",
+      "use": "55 Mercer Street, BBL 1004740013. Shared boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 374973, BIN 1007038",
+      "use": "55 Mercer Street. Wall and roof offsets in 3/-2_-4 command 31.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740013",
+      "use": "Adjoining 55 Mercer lot identification in tile survey.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 66917, BIN 1007054",
+      "use": "51 Mercer Street, BBL 1004747501. Shared boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 66917, BIN 1007054",
+      "use": "51 Mercer Street. Wall and roof offsets in 3/-2_-4 command 49.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004747501",
+      "use": "Adjoining 51 Mercer lot identification in tile survey.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.fpjourne.com/boutiques/maison-fpjourne-new-york",
+      "use": "F.P.Journe boutique directory checked January 2027. Current identity and address 53 Mercer Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://back.fpjourne.com/uploads/large_webp_Maison_F_P_Journe_NY_3_7552ece74b.webp",
+      "use": "F.P.Journe New York 2023 opening series, photo 3, capture date unconfirmed. Number 53 in left transom next to 55. Two rows of three divided sashes on red brick, light lintels, copper-toned bracketed cornice and four pale pilasters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://back.fpjourne.com/uploads/large_webp_Maison_F_P_Journe_NY_1_1edb5f5bb7.webp",
+      "use": "F.P.Journe New York 2023 series, photo 1, exposure date unknown. Along Mercer looking south, suspended pale blade on a dark arm at a decorated capital, deep cream storefront moldings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308742–308744 rows 394208–394210. Low narrow roof between taller 55 and shadowed 51, light equipment grouped toward rear, warm patch toward street. Shadows and relief displacement obscure outlines. Individual equipment, membrane color and placement approximate."
+    }
+  ]
+}

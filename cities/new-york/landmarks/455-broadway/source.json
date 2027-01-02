@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/455-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of 455–457 Broadway. NYC footprint projected in pack metres gives 14.652 by 30.381 m, front axis 57.08843 degrees CCW, retaining the slight side skew. PLUTO 1868 and six floors, interpreted as shop, four window rows and recessed sixth. Nominal 78.39 ft (23.89 m) compared with tile 34 terraces at 22.8, central roof 25.9 and opposed bulkheads 29.7 and 29.6 m. Registered those planes about +0.72 m across and +0.61 m back to footprint edges, simplifying small roof kinks. Front terrace about 9.47 m deep, rear about 6.5. Both levels follow planned party lines x about +/-7.33. Temporary 451 generated face x -8.04 to -8.05 leaves about 0.72 m clearance, 459 face x 6.64 to 6.63 intrudes 0.68–0.70 m pending replacement. No cuts. Only command 34 anchor (-0.01,-0.02) inside central 2 m square, adjacent anchors (-14.82,15.26) and (14.56,1.97) outside. No overlap with 107 Grand. Estimated floor splits, cast details, colors, sash and escape dimensions, rear openings, terrace planters and mechanical equipment. No photo geometry or signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 414240, BIN 1003019",
+      "use": "Target outline, alignment, center, mask and nominal roof check on BBL 1002310032.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310032",
+      "use": "455 Broadway, six floors, office use and lot identity for BIN 1003019, DOITT 414240.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 414240",
+      "use": "Five CityGML roof faces for BIN 1003019 via tile 3/-2_-4 command 34. Heights and corrected setback lines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 57412, BIN 1003020",
+      "use": "451 Broadway planned south party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 57412",
+      "use": "451 Broadway temporary generated side clearance at command 24.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 77385, BIN 1003018",
+      "use": "459 Broadway planned north party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 77385",
+      "use": "459 Broadway temporary generated intrusion at command 36.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.castironrealestate.com/toplisting-1",
+      "use": "Cast Iron Real Estate listing ties 455–457 Broadway lofts to the SoHo MUJI shop near Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.muji.us/pages/store-information",
+      "use": "MUJI USA identifies 455 Broadway between Grand and Howard as its SoHo store."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/5d5e53ed0659250fcbad76db3cff4a36-full.webp",
+      "use": "StreetEasy / Zillow, 455 Broadway exterior, capture year unknown. Green four-bay front between light stone and brown arcades, four rectangular upper rows, bosses on three piers, black escape shortening at top, bow over center and separate right lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c023eadeef2a32a70a5175/9f14d946-9d90-4c08-abe5-224b3fdb621a/455%2BBroadway%2BMuji.jpg",
+      "use": "Cast Iron Real Estate, capture year unknown. Store entrance left of paired fluted shafts with flared capitals, dentils, transoms and tall glazed door leaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thesocialny.com/wp-content/uploads/2018/05/177A3770.jpg",
+      "use": "The Social NY, published 2018, capture year unconfirmed. Upward shop view confirms narrow bronze-toned framing, high transom and projecting escape grate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394212–394214 columns 308742–308745. North up, second frontage south of Grand, between dark corner roof and brown front roof. Pale open front deck with rows of dark objects, long pale side enclosures on opposite sides of central volume and mechanical cluster toward back. Qualitative only."
+    }
+  ]
+}

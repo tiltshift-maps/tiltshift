@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/473-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Hohner Building, 473 Broadway / 46 Mercer Street only. NYC records show one 1895 eight-storey RM building. The 8.24 by 60.80 m footprint at 57.076 degrees takes precedence over nominal 26.23 by 200 ft PLUTO. Tile 3/-2_-4 command 47 has local anchor (0,-0.01), uniquely inside 2 m square. Shift roof divisions approximately +0.70 m across and +0.60 m along local axes to register to the footprint. Broadway and Mercer roofs 38 and 38.3 m, central connector and well 33.4 and 17.2 m, setback roofs 41.9 and 42.1 m versus 137 ft (41.76 m) footprint height. Both meshes meet planned 475 on x=4.12 despite command 46 temporarily entering 0.68–0.72 m and projecting 0.62 m forward. Planned 471 at x=-4.12 through y=2.17 differs by at most 0.03 m from command 48. Thereafter taper to command 59 from x=-4.09 to -4.12 at Mercer, within tile rounding. No building cuts. Shop subdivisions, vertical spacing, simplified carving, material colors, court openings, roof glazing, terrace planters and mechanical forms are visual estimates. Shared systems are schematic, no distinct tank silhouette resolved on this parcel.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1082144, BIN 1007052",
+      "use": "Placement, outline, year, roof check and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004747504",
+      "use": "473 Broadway address, mixed use, construction year, storeys and lot dimensions check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1082144",
+      "use": "Six roof zones and elevations from New York tile 3/-2_-4 command 47.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1074413, BIN 1007051",
+      "use": "475 Broadway planned common wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1074413",
+      "use": "Check temporary 475 Broadway intrusion at the common wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 242261, BIN 1007053",
+      "use": "471 Broadway planned south boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1017962, BIN 1088355",
+      "use": "Mercer side south wall fit against generated command 59.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/473-broadway",
+      "use": "Roebling Team building guide confirms the separate condominiums, shared facade history and 46 Mercer address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-hohner-building",
+      "use": "StreetEasy identifies the Soho Apartments, through-block entrances, atrium and shared mechanical systems."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=473-broadway",
+      "use": "Joseph Pell Lombardi Architect identifies the limestone loft building and conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2011/06/473Bwayw.jpg",
+      "use": "Joseph Pell Lombardi Architect street photograph, 2011 upload path, capture year unknown. Left half on Broadway has three arched bays, four small attic windows, paired-height bronze storefront and projecting green cornice above a brick flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/32/321e7e9593791a5b12196d0a2ef8757787425b7f/the-hohner-building-46-mercer-street-00.jpg",
+      "use": "CityRealty 46 Mercer Street exterior photograph, year unknown. Right half beside modern glazing has buff brick, four tall sash openings per row and dark green shop piers with screened transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308743–308746 rows 394209–394212. Paired pale roofs flank a deep central court. Gridded strips toward each street, terraces and smaller equipment clustered near inner ends. Only the southern parcel modeled."
+    }
+  ]
+}

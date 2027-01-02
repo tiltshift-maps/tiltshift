@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/53-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "53 Greene Street, SoHo, mixed-use condominium. BIN 1007078, DOITT 436298, BBL 1004757511 (former lot 48). No separate facade address found. NYC footprint projected 10.615 by 30.83 m at 56.896 degrees CCW, centered on diagonal midpoint. PLUTO dimensions 33.92 by 95 ft are descriptive, polygon controls. Command 50 anchor within 0.03 m of center, only anchor inside 3 m square. CityGML front about 0.60 m streetward and sides about 0.70 m south of footprint. Return front to y -15.415 and south to x -5.311 through -5.304 in both meshes. Planned 51 shares this line for 28.88 m, current generated wall at -6.00 to -6.04 leaves a temporary gap, no intrusion. North unplanned 208 reaches 0.69-0.72 m inside, so fit x 4.58-4.61 to y -0.85 then widen to 5.29 beside 209 (x 5.29-5.30). Fit low rear end to y 14.79 instead of 15.414 against command 179 at 14.81-14.83. No cuts. Main roof 25.2/25.4 m, rear one-story 3.7 m, central set-back roof 29.5 m, approximate tier breaks after correcting CityGML offset. Assign footprint 32.79 m maximum to estimated north mechanical return. Six street levels plus setback duplex. Arch profiles, floor subdivisions, gallery and entrance proportions, rear openings, terrace furniture, parapets, plantings, equipment count and exact mechanical layout illustrative. Visual references for facts alone, no image measurements or reuse.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 436298, BIN 1007078",
+      "use": "Photogrammetric outline, orientation, position, 107.592 ft roof and link from base BBL 1004750048 to condo BBL 1004757511.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004757511",
+      "use": "53 Greene Street, one mixed-use building, six floors, five residential units and 1867 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 436298",
+      "use": "Tile -2_-4 command 50 roof tiers and rear one-storey extension.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 632843, BIN 1007079",
+      "use": "Shared planned 51 Greene boundary, south side.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 632843",
+      "use": "Command 51 generated offset at south party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 409125",
+      "use": "Command 208 north party face and high bulkhead clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 804420, BIN 1084911",
+      "use": "Command 209 north rear wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 311504",
+      "use": "Command 179 rear wall line and heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 409125, BIN 1083492",
+      "use": "Adjoining survey anchor and coverage check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 311504, BIN 1007077",
+      "use": "Adjoining survey anchor and coverage check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/571f7d9a37013bf73c9e7086/1545078974933-1JDGZT2V6O2MET3BZZKB/facade+%287%29_Snapseed.jpg",
+      "terms": "reference-only",
+      "use": "Combined Architecture, restored street photograph, 2018 upload, capture year unknown. 53 on third-bay shop door, dark shop transoms between fluted pale columns, separate right entry, light marble, segmental arches, bracketed cornice and cream X-braced escape."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/571f7d9a37013bf73c9e7086/1506091511250-KRFCWXTX4YN9ILS9ALDW/WM_53+Greene+-+Front+Facade_BEFORE+copy.jpg?format=750w",
+      "terms": "reference-only",
+      "use": "Combined Architecture, pre-restoration street photograph, 2017 upload, capture year unknown. 53 on earlier second-bay door, five rows of four sash windows above store, same right-rising escape between brown brick and ornate white fronts. Superseded base and missing cornice excluded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.combined-architecture.com/53-greene/",
+      "terms": "reference-only",
+      "use": "Combined Architecture project identification, residential conversion and extension."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/120325.pdf",
+      "terms": "reference-only",
+      "use": "NYC Planning C 120325 ZSM confirms block 475 lot 48, six stories and proposed penthouse."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/soho/53-greene-street/review/56591",
+      "terms": "reference-only",
+      "use": "CityRealty description of marble frontage and setback duplex."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.wallpaper.com/design-interiors/aflalo-boutique-new-york-nordic-knots-studio",
+      "terms": "reference-only",
+      "use": "Wallpaper, 2025. Later Aflalo retail occupancy at 53 Greene, shop finishes may have changed."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308740-43 rows 394206-08. West side of Greene just south of large corner roof. Green street terrace, dark furniture shapes, central pale roof with grouped round fans, rear light terrace with planting and shadowed low end. Twin pyramidal lights farther south excluded."
+    }
+  ]
+}

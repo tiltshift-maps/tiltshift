@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/425-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One five-story loft at 425 Broadway between Canal and Howard. NYC map-scale footprint 7.559 x 30.734 m (232.31 m²), six vertices rounded to mm, 57.089 degrees CCW. NYC roof 77.43 ft gives 23.60 m deck. PLUTO nominal 25 x 100 ft and five floors. 3 x 4 m internal mask takes only tile 3/-2_-5 command 231 (local anchor .024,.004). No cuts or wall shifts. Planned 427 shares right edge, temporary 230 within 0.014 m. South 232 stands 0.67–0.75 m clear at its two heights, consistent with registration offset, kept actual facade line. Rear 228 temporary generated 22 m wall reaches y=14.76, intruding about 0.61 m, to be replaced by 305 Canal whose supplied near face y≈15.40 meets rear y=15.367 within 4 cm. Both meshes retain those footprint lines. Estimated storey divisions, glazing, iron profiles, steps, escape construction, awnings and palette. Blank party walls. Roof service housing, hatch, transverse plant and stack inferred qualitatively, types, heights and spacing approximate. Max 25.21 m. No sign art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 64565, BIN 1003011",
+      "use": "425 Broadway plan, position, rotation, roof height and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310010",
+      "use": "425 Broadway lot, 1869, five floors and O5 use",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 528031, BIN 1003010",
+      "use": "Check shared edge at 427 Broadway (command 230)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 215649, BIN 1003012",
+      "use": "Check southern neighbor identity (232)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 811133, BIN 1003007",
+      "use": "Rear neighbor identity (228)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 811133",
+      "use": "Check temporary rear overlap only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 215649",
+      "use": "Check south wall clearance only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ualny.com/properties/425-broadway",
+      "use": "United American Land property listing, current office and retail identity between Canal and Howard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a45939cf6dad28a3b6313d_425%20Broadway-2019-UAL-0791p_1600_06.jpg",
+      "use": "United American Land, 2019 per filename. Oblique view beside numbered 427 shows pinkish iron, flat windows with clipped upper corners, stepped entry, black awnings, ladder on right and short top landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/mateox/6005959576",
+      "use": "Matthew X. Kiernan / New York Big Apple Images, 2011. 425 visible on left awning beside 427. Three bays, four loft tiers with slender columns, repeated stairs rising right, dark bracketed cornice with broken curved pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260728/427-Broadway.pdf#page=3",
+      "use": "NYC LPC July 2026 presentation, exterior view labels corroborate adjacent 425 and 427 frontages."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308740–308743 rows 394216–394218. Narrow pale roof immediately south of large corner loft, small dark feature near street, crosswise cluster and raised-looking rear rectangle. Qualitative only."
+    }
+  ]
+}

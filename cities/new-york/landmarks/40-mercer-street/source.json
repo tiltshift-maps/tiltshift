@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/40-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "40 Mercer Street (40 Mercer), SoHo. NYC footprint centered at -74.00095449, 40.72121492 with collinear points simplified, 60.61 by 21.04 m along Grand at -32.93 degrees. PLUTO lot extends beyond this structure. The decoded CityGML podium is displaced +0.61 along Grand and -0.69 across it in local metres. Shifted tiers back to footprint, rounding minor roof jogs. Command 58 anchor (0,-0.03) alone within 2 m square mask. No custom contact, planned shared wall or generated neighbor within 8 m of footprint in tile. No cut. Leave passage and unsurveyed low glazing beyond north edge outside model. CityGML podium 22.3 m, east and west shoulders 45.5 and 49.2, main roof 53.2 (footprint 176 ft or 53.65 m), split mechanical tops 56.3–59.3. Interpret east roof as open blue sunscreen over lower return. Five floors plus eight, interpolated levels. Estimated glazing divisions, door positions, colors, blades, planting, pool and equipment details. Rear window rhythm especially uncertain. Public photos for visual observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996386, BIN 1087559",
+      "use": "Registered plan, center, orientation, 176 ft roof and MapPLUTO linkage.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004747506",
+      "use": "40 Mercer Street, one RM building, 13 floors, 2005 tax year built.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996386",
+      "use": "Roof tiers, heights and setbacks via new-york/3/-2_-4/58, checked against mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2014/cityrecord-07-07-14.pdf#page=5",
+      "use": "NYC City Record 2014 LPC 15-2081 identifies block 474 lot 7506 as 40 Mercer, 465 Broadway and 106–114 Grand Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/40-mercer-street-new_york/5",
+      "use": "StreetEasy 2026 sale confirms continued residential use and identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hines.com/properties/40-mercer-new-york",
+      "use": "Hines project profile, undated. Retail, wrap terrace, private pools, 13 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/en/projects/40-mercer-logements-soho/",
+      "use": "Ateliers Jean Nouvel, 38–44 Mercer, through passage, red west corners, blue east, sliding tower glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/2-49-840x1064.jpg",
+      "use": "Ateliers Jean Nouvel, 2017 upload directory, capture year unknown. Broadway head-on, 463 shop door, ten narrow bays, four rows above retail, railing and deep blue louver crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/3-48-840x1080.jpg",
+      "use": "Ateliers Jean Nouvel, 2017 upload directory, capture year unknown. Broadway oblique, spaced canopy blades and dark rear return with narrow punched openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/4-48-840x1084.jpg",
+      "use": "Ateliers Jean Nouvel, 2017 upload directory, capture year unknown. Mercer and Grand, broad west lights, wine corner panels, glass terrace edge and stepped tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jeannouvel.com/wp-content/uploads/2017/04/5-43-840x1073.jpg",
+      "use": "Ateliers Jean Nouvel, 2017 upload directory, capture year unknown. Grand detail, metal fins, blue end glass, bright sill panels and stone shop base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308742–308746 rows 394210–394213. Long planted setback along Grand, narrow back tower with two pale service clusters, dark gridded Broadway end, shadowed separation from next building."
+    }
+  ]
+}

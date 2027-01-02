@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/447-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "447 Broadway / 24 Mercer Street, one through loft. NYC 5zhs-2jue in city metres gives 7.162 m across by 60.981 m deep at 57.088 degrees CCW, narrower than nominal PLUTO frontage. Six survey vertices retained at both levels. Roof 81.66 ft (24.89 m), estimated parapets and central service housing up to 26.98 m. Five floors per 64uk-42ks and photos. Storefront based on 2024 appearance. Floor divisions, ornament, finishes, lighting, partially visible Mercer facade (including inferred bay repetition and doors), roof plant functions, sizes and placement estimated. Tile -2,-4 command 22 anchor within 1 cm of origin alone inside 2 m square mask. Both sides pending. Compared with footprint lines, generated 443 lies about 0.7 m away, 449 intrudes about 0.7 m (41.68 square metres below 21.4 m), both fronts about 0.6 m forward. Retain common footprint lines without cuts or shifts for planned replacements. No other parcel included.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 365928, BIN 1003022, BBL 1002310037",
+      "use": "Survey outline, position, constructed status, 81.66 ft roof and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310037, BIN 1003022, DOITT 365928",
+      "use": "447 Broadway lot 37, five floors, one O5 building, nominal 25 by 200 ft.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962262, BIN 1003023",
+      "use": "Shared boundary check with planned 443 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 300722, BIN 1003021",
+      "use": "Shared boundary check with planned 449 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962262",
+      "use": "Generated southern wall and roof offset check at command 20.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 300722",
+      "use": "Generated northern wall and roof offset check at command 23.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/447-broadway/447-broadway.pdf#page=1",
+      "use": "RTL retail flyer dated 2018, exposure date unknown. Oblique photo shows 447 above raised wood door at right, two steps, shop to left and white arcade next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2024/07/447-Broadway-credit-CO-WEB.jpg?quality=80",
+      "use": "Commercial Observer July 2024 file, capture date unconfirmed. Number 447 on right doorway, black shop fascia, warm tan three-bay arches with keys and fluted piers, top roundels and modillion cornice. Square windows belong to neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88bd28fccde6f454e84c00fa52199076-full.webp",
+      "use": "StreetEasy / Zillow 22 Mercer view, year unknown. At left of red six-bay neighbor, portion of 24 shows buff wall, narrow shallow arched sashes and light ground columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kahlab.app/locations/the-farm---soho",
+      "use": "The Farm access directions pair 24 Mercer and 447 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thefarmsoho.com/locations/soho/",
+      "use": "The Farm SoHo confirms active Broadway address south of Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394212–394216 columns 308741–308744. Pale narrow through roof between wider terraced building and plant-dense strip. Central raised form and small units near Mercer. Round tank further north excluded. Qualitative observations only."
+    }
+  ]
+}

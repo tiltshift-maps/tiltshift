@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/472-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gila Building, 472 Broadway. The 1878 date is historic. Model of the reconstruction, five street levels as in PLUTO and the photos, with the architect's sixth level interpreted within the roof profile. PLUTO reports 16.67 by 100 ft. The city polygon projects to 5.952 by 31.768 m at 57.794 degrees, roof attribute 86.88 ft (26.48 m). Used the single target anchor (-0.038,0.002) and a 2 m square mask. CityGML low outline is shifted about -0.71 across and -0.59 m in depth. Registered the 6.3 m base to the footprint, retaining the 6 m rear extension and bringing the 24.3 m upper tier to the Broadway line. Retained roughly 5.1 m upper width and the stepped 26.7 m headhouse. Local +Y toward Broadway. South base follows command 3 x -2.96 to -2.97 through y 14.04 (centimetre grid difference), then returns to survey. North fitted to command 4 x 2.23 to 2.30 from y -13.56 to 15.29, about 0.68 to 0.75 m inside the footprint, retaining the rear toe. Neither neighbor clipped. Estimated facade subdivisions, stylized openwork and finials, side and rear windows, roof decking, mechanical units and parapets. No photographic geometry or signs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 978451, BIN 1079133",
+      "use": "Photogrammetric outline, placement, roof check and MapPLUTO BBL 1004737504.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004737504",
+      "use": "Address, lot, floor and age cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 978451",
+      "use": "Roof tiers and setbacks in tile 3/-2_-4 command 373.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 526530, BIN 1007011",
+      "use": "South wall fit against generated command 3.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 539168, BIN 1007012",
+      "use": "Identify north neighbor at command 4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 539168",
+      "use": "Fit to adjoining north wall on tile 3/-2_-4.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=472-broadway",
+      "use": "Joseph Pell Lombardi Architect, undated. Six-story reconstruction of the 1878 design."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2011/05/472-Broadway.jpg",
+      "use": "Architect gallery, Brown Harris Stevens credit, capture year unknown (2011 upload path). Frontal photo beside numbered 474. Left lobby door, bronze shop framing, paired panes under two ornate arches and four narrow top lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2023/06/472-bway-2022.jpg",
+      "use": "Forgotten New York, 2022 per filename, published 2023. Gila crest and twin finials, deeply ribbed cornice, red brick flank with openings over low pale neighbor, numbered 474 on left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/2023/06/gila-building-soho/",
+      "use": "Forgotten New York 2023, Gila name, address and rebuilding history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hpdonline.nyc.gov/hpdonline/building/8324/overview",
+      "use": "NYC HPD, address range 472 alone."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos level 20 columns 308746–308748 rows 394211–394213. Narrow strip projecting past adjacent fronts, brown terrace surfaces, central dark rectangular enclosure and small equipment along south edge. Rear in shadow."
+    }
+  ]
+}

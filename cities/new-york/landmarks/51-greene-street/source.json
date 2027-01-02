@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/51-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "51 Greene Street, SoHo. NYC reports 1854 and one six-story building. Condo BBL supersedes base BBL 1004750049 for the lot lookup. Projected footprint 9.19 x 28.885 m, frontage axis 56.896 degrees CCW, 76 ft (23.16 m) roof. PLUTO nominal 28.67 by 88 ft is secondary to the polygon. Tile 3/-2_-4 command 51 places a 23.1 m main roof over about 27.15 m and a low 0.6 m rear strip over 1.72 m. Translate these divisions back to the footprint (about +0.70 m along frontage and +0.60 m inward). Planned 53 and 47–49 share the surveyed side lines. Pending replacement, generated 53 intrudes 0.68–0.73 m and 47–49 leaves about 0.70 m clear. No neighbor cuts. Central 3 m mask contains anchor (-0.04,0.01), nearest other anchors at x +9.93 and -11.92. Original interpretation of weathered brick, stone caps, paneled shop ironwork, stairs and hoisted ladder. Floor spacing, cornice, rear openings, roof deck, pyramidal lights, vents and equipment are estimates. No confirmed roof ladder extension or on-site tank. Photographs used only for visual facts. Both meshes peak at 25.17 m on the estimated service housing. Close 8907 triangles / 3660 compressed bytes, overview 2170 / 1990. Rails and room selection persist while treads, sash returns and roof ribs simplify. Solid landings stand in for open grating. Two of twenty upper street bays and both display windows lit. Frame 320 and 30 degree pitch clear the opposite roof on all four tested layouts. North-up comparison retains both adjoining roofs and the rear break.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 632843, BIN 1007079",
+      "use": "Target corners, street bearing and 76 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004757504",
+      "use": "Condo address, six floors and reported age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 632843",
+      "use": "Tile -2_-4 command 51 main and rear planes, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 436298, BIN 1007078",
+      "use": "53 Greene shared north line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 168468, BIN 1007080",
+      "use": "47–49 Greene shared south line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 436298 and DOITT 168468",
+      "use": "Commands 50 and 52 for generated wall offsets and height checks only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://premierequities.com/wp-content/uploads/2018/01/51Greene_1.jpg",
+      "use": "Premier Equities, 2018 upload, capture unknown. Four square-headed sash bays, mottled buff brick and repeated black diagonal stairs between red brick and pale arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://premierequities.com/wp-content/uploads/2018/01/51Greene_2.jpg",
+      "use": "Premier Equities, 2018 upload, capture unknown. 51 on dark left door beside 47–49, pale fluted piers and transoms, steps ending before right display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailboss.co/wp-content/uploads/2026/10/frame-reopens-its-soho-flagship-with-a-gallery-inspired-redesign-2.jpeg",
+      "use": "RetailBoss, 2026 publication. Reopened FRAME shop, warm display pair flanking entrance and suspended ladder below broad first landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailboss.co/frame-reopens-its-soho-flagship-with-a-gallery-inspired-redesign/",
+      "use": "RetailBoss 2026 confirms continuing storefront address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/5%20May%202018/51%20Greene%20-%20CB2%20-%20Presentation.pdf#page=3",
+      "use": "Studio Castellano, Manhattan CB2 2018, existing escape to sixth floor, roof extension only proposed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2015/08/20152424/51GreeneStreetPH6Roofdeck.jpg",
+      "use": "Douglas Elliman via 6sqft 2015. Timber decking and slatted fence, tank beyond fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto z20 columns 308740–42 rows 394206–08. Pale long roof with two faceted lights, central dark service cluster, narrow edge details, rear open break. Round tank is farther north."
+    }
+  ]
+}

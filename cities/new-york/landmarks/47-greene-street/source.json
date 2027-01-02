@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/47-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "47–49 Greene Street, one mixed-use loft between 45 and 51. The city footprint projects to 14.696 by 31.063 m at 56.896 degrees, frontage facing southeast. Use the 81.43 ft (24.82 m) roof with CityGML 25.9 m crown and 6.3 m rear tier, break about 25.05 m behind street. PLUTO year 1900 is administrative, not used to date architectural details. Tile 3/-2_-4 anchor 52 is at local (0.03,-0.02), isolated by a 2 m square. Roof edges shifted about -0.70 across and -0.60 in depth relative to footprints. Restore both party lines including at low level. Pending 51 (51) currently intrudes 0.69–0.71 m and pending 45 (206) leaves about 0.71 m until replacement. No cuts. Fit rear only to existing command 207 at y 14.96 to 14.93 instead of 15.53 to avoid overlap with its 5.7 m tier. Floor spacing, brick and iron profiles, stair flights, rear openings, roof terrace, glazed addition and machinery are original estimates.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 168468, BIN 1007080, BBL 1004757513",
+      "use": "Photogrammetric footprint, street alignment, placement and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004757513, 47 GREENE STREET",
+      "use": "One building, six stories, RM class and lot identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 168468, BIN 1007080, BBL 1004757513",
+      "use": "Survey roof tiers and setback in tile 3/-2_-4 command 52.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 632843, BIN 1007079",
+      "use": "Shared line at 51 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 562541, BIN 1079904",
+      "use": "Shared line and jog at 45 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 632843 (51 Greene), DOITT 562541 (45 Greene), DOITT 506259 (rear)",
+      "use": "Check generated side walls and fit the low rear extension to command 207.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/589cd37037c5811653d012e9/1746641172185-4VGI9Y12TUFUKSKJMT5P/Greene%2BSt.jpg?format=1000w",
+      "use": "St. Regis Properties, Greene Street, capture year unknown. Upward view shows red brick, dark projecting cornice, roof stair and pale sill courses above a black columned shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/589cd37037c5811653d012e9/f5c77791-506d-40b0-aa53-1c33cff43a24/Greene%2BSt2.jpg?format=1000w",
+      "use": "St. Regis Properties, Greene Street, capture year unknown. Street perspective shows two hanging flags, paneled shop doors, tall lower sashes and contrast with the white iron building to the left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/cf1ace0ab571230f7f8851a798e1ba9f-full.webp",
+      "use": "StreetEasy / Zillow, 49 Greene listing, capture year unknown (spring 2024 display). Both transoms read 47–49 between 45 and 51. Six bays, paired middle displays, two round shafts, alternate quoins, stepped lintels, bracket groups and diagonal flights rising left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dxastudio.com/project/greene-street-lofts",
+      "use": "DXA studio, Greene Street Lofts, 2022 project. Confirms combined address, six stories, restored iron and masonry, penthouse and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308740–308742 rows 394206–394209. Between pale double-skylight roof and narrow loft, low pale rear, lengthwise dark roof section, angular skylight toward street, equipment along north edge and pale open front deck. Qualitative only."
+    }
+  ]
+}

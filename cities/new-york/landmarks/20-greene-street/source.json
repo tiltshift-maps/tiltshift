@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/20-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "20 Greene Street (20–26 Greene, SoHo Greene), one 1880 loft building. Footprint center in pack coordinates (-833.38,-1988.27), 22.82 m along Greene at 57.15 degrees from east by 25.86 m, collinear vertices simplified. Six exposed stories and a recessed seventh. Footprint height 104 ft (31.70 m) is between the more specific CityGML roof tiers at 29.7 and 32.9 m, used here. Corrected the latter polygons approximately +0.70 m along Greene and +0.59 m streetward by comparing both ends of the lower tier with the footprint. Local X south edge -11.39 instead of -11.41 to meet command 95 (-11.39 to -11.40, height 26 m). North edge +11.41 matches the planned 28 Greene line. Its temporary generated command 71 runs at +10.67 to +10.74, intruding 0.67–0.74 m including a 33.8 m high section beside the front terrace. Kept intact pending replacement. Only anchor 68 (+0.02,0.00) inside 4 m square mask, adjacent anchors (-15.22,-0.47) and (18.89,-1.57) outside. No cuts. Original simplified ironwork, sash proportions, floor divisions, stoops, rear windows and penthouse glazing estimated. Roof deck finishes, planting, low guards, skylight and service units interpreted schematically, sizes and positions uncertain. Photos for qualitative checks only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 492919, BIN 1002990",
+      "use": "Center, orientation, party lines, mask, age and roof height cross-check for BBL 1002307503.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002307503",
+      "use": "20 Greene Street, seven levels, mixed condominium, age and district.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 492919",
+      "use": "Tile 3/-2_-4 command 68 roof polygons, setbacks, elevations and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 748416, BIN 1002991",
+      "use": "Check surveyed shared boundary with planned 28 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 748416",
+      "use": "Command 71 temporary generated party wall and raised projection check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 211152, BIN 1077582",
+      "use": "Check southern neighbor command 95 wall, anchor and roof clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hocekarchitecture.com/projects/cast-iron-facade-restoration-soho",
+      "use": "Höcek Architecture, undated. Restoration project at 20 Greene, six-story street elevation and cast iron construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/62091d9f45aa7d54b15c775e/1644764584538-CJ9GJYRWP317FCJQWP9Q/1.jpg",
+      "use": "ACHA / Höcek Architecture, capture year unstated, posted 2022. Frontal street photo shows 20 over entrance, two raised dark iron stoops, twin fluted center piers, ten bays and the dark shaft stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/62091d9f45aa7d54b15c775e/1644764584593-6W9A8ALAX8BIUWKWBEY6/3.JPG",
+      "use": "ACHA / Höcek Architecture, capture year unstated, posted 2022. Upper facade detail shows squat divided windows, shallow flat piers and deep consoles alternating with round reliefs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:8-34_Greene_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 11 August 2011. Oblique street photograph confirms the wide pale 20–26 building with straight cornice between a darker mansard front and a narrow fire escape facade, projecting stoops and continuous street line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/1709/20-Greene-St-New-York-NY-10013/",
+      "use": "PropertyShark address range 20–26 Greene Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/20-greene-street",
+      "use": "Roebling Team building guide, SoHo Greene alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/20-greene-street-new_york",
+      "use": "StreetEasy building listing checked for continued use as seven-story loft condominium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://20greenestph.com/the-residence",
+      "use": "20 Greene penthouse listing confirms rooftop terrace use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394211–394214 columns 308738–308741. Broad roof below 28 Greene and above the narrow light roof to the southwest. Pale upper surface toward the northeast, darker occupied terrace area opposite, dark projecting front bulkhead, long narrow central strip and clustered rear service structures."
+    }
+  ]
+}

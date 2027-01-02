@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/64-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One eight-story loft at 64–68 Wooster, numbered 64. NYC dates it 1899, the owner circa 1900. Projected footprint vertices give 19.78 m frontage by 22.62 m depth, not the longer PLUTO lot depth. Local +X runs down Wooster at -122.76 degrees. Used the actual ring over the inconsistent shape_area field. NYC roof attribute 112.69 ft (34.35 m), tile CityGML surfaces 36.5 and 39 m. Adopted the latter for parapet and 5.46 by 9.3 m north enclosure, deck estimated 36 m. Removed roughly +0.71 X and +0.61 Y registration shift from command 199, anchor (0.016,-0.022) alone inside 2 m square mask. North face x=-9.89 follows both surveyed footprints, with temporary 0.69–0.72 m generated 70 Wooster intrusion until its planned replacement. South edge x=9.871 to 9.892 follows command 201 within 2 cm of survey. No cuts, rear clear of custom 57–63 Greene. Floor divisions, stone relief, colors, AC units, roof plant, possible skylight and rear openings estimated. Party walls left plain. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 147111, BIN 1007281, BBL 1004860002",
+      "use": "Survey center, rectangular plan and street orientation, roof height check and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860002, DOITT 147111, BIN 1007281",
+      "use": "Single structure, address, O6 class, eight floors and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 147111, BIN 1007281, BBL 1004860002",
+      "use": "Tile 3/-2_-4 command 199 roof tiers, raised enclosure plan and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681201, BIN 1007282",
+      "use": "70 Wooster shared north line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681201, BIN 1007282",
+      "use": "Command 248 temporary north overlap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 950519, BIN 1007300",
+      "use": "Command 201 south party face fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/5845/64-Wooster-St-New-York-NY-10012/",
+      "use": "PropertyShark address range 64–68, block and lot identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.zarpropertyny.com/building64",
+      "use": "Zar Property NY current office and retail identity, approximate age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/691f42b4c765ce1ce59e8903/9e5aeb42-583e-4461-8c91-4fa4e65f7191/20250108_64WoosterSt-3749.jpg?format=1500w",
+      "use": "Zar Property NY homepage photograph, 2025 by filename. Twin doors marked 64, flanking 70 and 62, dark bronze storefront, rusticated piers and nine arches under deep bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/wordpress/2016/05/Zar-64-Wooster-Street.jpg",
+      "use": "New York Real Estate Journal, published 2016, capture date unknown. Upward view confirms six rectangular loft tiers, grouped triple sash, ornate spandrels, narrow bands across buff brick piers and projecting air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394203–394205 columns 308741–308743. Broad dark roof between lighter neighbors, pale rear plant clusters, dark central framing and irregular light surfaces near Wooster. Roof detail uncertain, possibly work in progress."
+    }
+  ]
+}

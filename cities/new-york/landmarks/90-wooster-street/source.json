@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/90-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Six-story corner office and shop, PLUTO 1890. Projected 5zhs-2jue polygon about 15.39 m along Wooster by 15.70 m along Spring, -32.78 degree rotation. Use CityGML 25.6 m deck over the footprint attribute 80.84 ft (24.64 m), 28.7 m south and 28.9 m northeast houses, 14.4 m southeast well. Relative to NYC footprints the tile roof is displaced about +0.58 m along Spring and -0.70 m along Wooster. Both legal shared edges coincide with 84 Wooster. No planned or custom adjoining mesh listed. Retain surveyed street lines and bridge only the rear gaps with short returns to command 259 at local x 8.418 to 8.457 and y -8.388 to -8.397, including the low well. Its 29.1 m walls remain intact. Only anchor 262 (-0.014,-0.008) inside 1.6 m square mask. Bulkheads simplified to rectangles. Dark roof upstands interpreted as skylight or equipment covers, vent count and position estimated. Floor divisions, arcade depth, ironwork, door recesses, trim and colors estimated visually. Numbering from street addresses in coverage, no lettering reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 803399, BIN 1007287, BBL 1004860014",
+      "use": "Placement, survey perimeter, frontage and roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860014, DOITT 803399, BIN 1007287",
+      "use": "Address, lot dimensions, office class, six floors and recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 803399, BIN 1007287, BBL 1004860014",
+      "use": "Tile 3/-2_-4 command 262 anchor and roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 516130, BIN 1007286, BBL 1004860011",
+      "use": "Check both shared edges in adjoining L.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 516130, BIN 1007286, BBL 1004860011",
+      "use": "Command 259 wall alignment and height at both joins.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860011",
+      "use": "Distinguish adjoining 84 Wooster lot from the separate 80 Wooster project.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860009",
+      "use": "Confirm 80 Wooster is a separate parcel.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/01/evergreen-peak-buys-sohos-90-wooster-street-for-44m/",
+      "use": "Commercial Observer January 2026 sale confirms standing six-story building and 138 Spring Street alias for 90 Wooster Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/01/90-Wooster_Credit_propertyshark.jpg",
+      "use": "PropertyShark via Commercial Observer, published 2026, capture unknown. Wooster steps at far right, black display frames and railing, buff brick piers, dark triplets and ornate capitals below bracket course."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2013/06/138-spring-street.jpg",
+      "use": "Commercial Observer 2013 archive, reused 2020, capture unknown. Across intersection at 138 Spring, both faces have three base openings, paired second-floor windows and a round-headed attic. Spring central shop approach and taller pale neighbor on both sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 columns 308743–308745 rows 394200–394202. Light corner deck, square housings toward party walls, dark narrow raised elements with small vents, adjoining L has separate tank. Qualitative only."
+    }
+  ]
+}

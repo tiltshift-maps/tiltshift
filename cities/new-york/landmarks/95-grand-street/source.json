@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/95-grand-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 1882 loft and store at 95 Grand Street on the south side between Greene and Mercer. No additional facade number identified. NYC polygon projected at its center gives 6.61 by 22.32 m, frontage heading 147.13 degrees CCW from east toward Greene, collinear vertices omitted. PLUTO nominal 20 by 72 ft used only as a check. Roof 70.23 ft (21.41 m), generated tile -2/-4 command 16 at 21.4 m, anchor (+0.01,+0.026) m inside a central 2 m square replacement. No adjacent custom masks. Both levels follow footprint contacts with planned 93 Grand on right, 35 and 31 Mercer on left and 32 Greene behind. Generated 93 Grand projects about 0.6 m inside (9.52 and 2.96 square metres at 16.5 and 7.2 m respectively), other generated neighbors stop about 0.60, 0.62 and 0.69 m short respectively. Leave temporary CityGML mismatch for planned replacements, no cuts or street shift. Four upper floors with asymmetric sash groups, estimated opening sizes, ironwork, cornice details and shop divisions combining different photo dates. No tenant identification intended. Estimated central roof glazing, smaller offset curb, lighter rear membrane, low plant and transverse rear enclosure to 23.56 m. Exact uses and heights of rooftop forms uncertain. Party elevations left blind.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517881, BIN 1002996",
+      "use": "BBL 1002300028. Position, footprint, constructed status and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002300028",
+      "use": "95 Grand Street, one building, five floors, S4 and 1882.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 761890, BIN 1002995 / DOITT 581, BIN 1002997 / DOITT 568645, BIN 1002998 / DOITT 87449, BIN 1088479",
+      "use": "Party boundary checks at 93 Grand, 35 Mercer, 31 Mercer and 32 Greene respectively.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 761890 (93 Grand), DOITT 581 (35 Mercer), DOITT 568645 (31 Mercer), DOITT 87449 (32 Greene)",
+      "use": "Check temporary generated neighbor projections against shared lines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mountainsoftravelphotos.com/USA%20-%20New%20York%20City/27%20SoHo/slides/13%20Shopping%20At%20Grand%20St%20And%20Greene%20St%20In%20SoHo%20New%20York%20City.jpg",
+      "use": "Mountains of Travel Photos, date unknown. From Grand and Greene beyond the two pale fire escape facades, red brick with wide divided openings, big attic arch, narrow round-headed right stack and dark bracketed crown. Earlier light shop finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/89c93828031983427aee4c1501f0dacd-cc_ft_960.jpg",
+      "use": "Zillow, 93 Grand listing, capture year unknown. 93 and 91 numerals on adjacent fronts. At left 95 has brick voussoirs with light keys, narrow dark sash and green iron base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://augustusbrown.com/assets/projects/Commercial/Wolf-Badger-New-York/_medium/SHUM_191105_NY_0250.jpg",
+      "use": "Augustus Brown, apparent 2019 photo from filename. Eastern shop pier abuts the pale Mercer colonnade, divided lower glazing and tall dark door under transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://imgix.bustle.com/wmag/2017/03/17/58cc4e41edc87d55516cc09e_DSC_0328.jpg",
+      "use": "W Magazine, 2017. Projecting blade at dark fluted shop post and high display glass beside recessed door. Lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.prnewswire.com/news-releases/from-london-to-new-york-wolf--badger-extends-its-support-of-independent-fashion-brands-to-the-us-with-the-opening-of-its-soho-store-595079801.html",
+      "use": "Wolf & Badger 2016 announcement links shop photos to 95 Grand, previously Trademark."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/95-grand-st-new-york-ny-10013/40012419/",
+      "use": "Showcase leasing record, undated. Continued mixed use under 95 Grand Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308740–308742 rows 394210–394212. Narrow gray roof between shorter pale row and broad red Mercer roof, central gridded feature and transverse box near back with small equipment clusters."
+    }
+  ]
+}

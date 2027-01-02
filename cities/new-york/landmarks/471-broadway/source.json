@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/471-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "471 Broadway, SoHo. NYC records give 1855, five floors, 66 ft (20.12 m) roof and one building. Using the 7.85 by 32.57 m footprint at 57.087 degrees, not the tax lot frontage. Local Y runs inward from Broadway at -16.284. Moved north side up to 1 cm to follow batch 473 at x 3.933 to 3.927 to 3.932. Generated #47 temporarily protrudes 0.68–0.72 m here, to be replaced in integration. No cut. Rear meets 10.7 m high #59 at y 16.259–16.290 (within 3 cm of survey). Open south side left plain brick. Tile 3/-2_-4 #48 anchor (-0.024,0.014) alone in 1 m mask. Observational estimates include floor spacing, finishes, rear upper windows, escape and bracket simplification, brown roof surface, 0.43 m parapet, central lantern rising to 21.09 m, vents and plant. No surveyed roof detail. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 242261, BIN 1007053",
+      "use": "Survey outline, position, 66 ft roof, construction year and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004747502",
+      "use": "Confirm address, five floors, four residences and historic district.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1082144",
+      "use": "Check temporary offset of generated 473 Broadway only. No geometry taken for 471.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1017962, BIN 1088355",
+      "use": "Check rear contact with generated command 59 and fit to its quantized edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1082144, BIN 1007052",
+      "use": "Identify adjoining command 47 for party wall review only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/bf811d08ea8b2b4efd8c1861a078b943-full.webp",
+      "use": "StreetEasy / Zillow, 471 Broadway exterior, undated Starbucks era. 471 on right entry, three divided sash bays on each of four brown upper levels, central red stair with four landings, deep bracketed cornice and patterned frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patch.com/img/cdn20/users/23221850/20190815/021731/styles/patch_image/public/think-coffee-soho___15141529878.jpg",
+      "use": "Paul Gordon / Think Coffee via Patch, 2019. Left storefront has black relief piers, a single broad pane below a split transom and deep fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://patch.com/new-york/soho-little-italy/think-coffee-opens-11th-nyc-location-soho",
+      "use": "Patch 2019 confirms storefront transition from Starbucks at 471 Broadway between Grand and Broome."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/471-broadway/20942",
+      "use": "CityRealty 2026 address and continued five-story loft use, roof access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394210–394212 columns 308744–308746. Narrow dark roof immediately south of larger pale stepped building, long framed skylight near middle and light boxes toward Broadway. Deep shadow at back, no clear tower."
+    }
+  ]
+}

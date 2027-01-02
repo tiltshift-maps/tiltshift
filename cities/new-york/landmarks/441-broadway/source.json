@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/441-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "441 Broadway alone. NYC plan in pack metres 7.403 by 30.203, local x at 57.089 degrees from east. Five floors. Use BUILDING 73.87 ft (22.52 m) for main deck, treating CityGML 24.8 m as upper envelope including estimated equipment. Keep its 8.1 m back tier and 3.8 m depth. Correct generated x about -0.70 and y -0.60 m back to footprint at both levels. Mask only 246 at local (0.001,0.027), nearest adjoining anchors (-14.94,0.33) and (11.05,15.51). No cuts. Planned 443 shares x 3.697 to 3.705, its temporary tile wall x 3.01 intrudes about 0.69 m and projects 0.57 m beyond the street. Neighbor archive unavailable for optional lookup, checked decoded geometry against NYC record. Planned 433 side x -3.785 to -3.777 leaves 0.079 m survey seam, starts 0.64 m behind street, generated x -4.52 to -4.45 leaves about 0.8 m. Keep both real boundaries. Floor spacing, storefront recesses, sash, ironwork, ornament profiles, rear openings, parapets, roof lights and plant are visual estimates. No lettering or tenant identity modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445827, BIN 1003024, BBL 1002310040",
+      "use": "Photogrammetric plan, placement, roof and construction date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310040",
+      "use": "441 Broadway, one O5 loft, five floors, 1876.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 445827, BIN 1003024, BBL 1002310040",
+      "use": "Roof tiers, height comparison and anchor from tile -2_-5 command 246.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962262, BIN 1003023",
+      "use": "443 Broadway common edge verification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1257099, BIN 1090587",
+      "use": "433 Broadway side clearance and front setback.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257099, BIN 1090587",
+      "use": "Generated side offset check at -2_-5 command 166.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962262, BIN 1003023",
+      "use": "Generated intrusion check at -2_-4 command 20 identified spatially against the NYC footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a4588714defd65563bf049_441%20Broadway-2019-UAL-0247p_1600_06.jpg",
+      "use": "United American Land 2019, 0247. Pale brick side piers, three green iron bays with fine divided glazing, raised spandrels, deep modillion cornice and dark display base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a4588a444a214a7d7274cb_441%20Broadway-2019-UAL-0239p_1600_05.jpg",
+      "use": "United American Land 2019, 0239. Looking down Broadway, narrow five-story loft between white grid storefronts and ornate round arches. Transom above display and side entries, projecting lower ledge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ualny.com/properties/441-broadway",
+      "use": "United American Land property page identifies these photos as 441 Broadway, retail and offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ualny.com/listings/441-broadway",
+      "use": "Owner retail listing verifies continuing Broadway address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20161115/558-broadway.pdf#page=8",
+      "use": "BKSK 2016 LPC presentation identifies 1908 facade on 1876 structure at 441."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308741–308744 rows 394214–394216. Narrow charcoal roof NW from Broadway between pale larger roofs, small bright cluster toward street, paired rectangular features in shadow, transverse row of small units near back and dark lower rear. Exact functions unclear."
+    }
+  ]
+}

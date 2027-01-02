@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/35-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of the 1867 five-story corner loft, historically the Dreyfus, Kohn & Co. Building, 35 Mercer / 97–105 Grand. Only the corner parcel is supplied. Projected NYC footprint corners yield 36.662 by 10.656 m at -32.8696 degrees, rounded to a rectangle within 1 cm (coincident intermediate points omitted). PLUTO corroborates 35 by 120 ft. Use polygon rather than inconsistent shape_area. Roof datum 21.5 m from CityGML, rim 22.07 m from 72.41 ft footprint height. GML extents in local metres -17.73 to 18.94 and -6.05 to 4.64 imply correction about -0.59,+0.70, applied to both tiers including the roughly 6.04 by 2.66 m bulkhead topping at 26.2 m. South shared line y=-5.328 meets planned 31 Mercer at both LODs. Generated 31 ends at -6.02 (temporary 0.69 m gap, no intrusion). Western x=-18.331 meets supplied 95 Grand projection within 2 cm and generated wall within 2 cm. No cuts. 3 m square mask encloses command 19 at (-0.009,-0.013), far from 18 at (2.27,-14.24) and 16 at (-21.64,-5.81). Photos inform appearance alone. Story spacing, shop divisions, steps, ironwork, air conditioners, roof colors, equipment clusters and probable skylight are estimates. Party elevations concealed in the row are plain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 581, BIN 1002997",
+      "use": "Photogrammetric plan, height, alignment, mask and verification of BBL 1002300030.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002300030",
+      "use": "Five floors, address, 1867 date, single building and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 581, BIN 1002997",
+      "use": "CityGML faces in tile -2_-4 command 19 for principal roof and raised headhouse, corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568645, BIN 1002998",
+      "use": "Shared boundary with planned 31 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568645, BIN 1002998",
+      "use": "Temporary generated neighbor check at command 18.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517881, BIN 1002996",
+      "use": "Check generated western abutment at 95 Grand, command 16.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2022/01/the-1867-dreyfus-kohn-co-building-35.html",
+      "use": "Daytonian in Manhattan, 2022. Historical name, sandstone and iron construction, distinct neighboring twin at 31–33."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEizLJPxDPiHFUp6_v__iCViUBWIuflAU3o1ecgdljiOTKDjrP57XAjRIeCBu5YSTLeyWMLF2KVraU5XkMfV8ZsZuwFwwLjxIk-CEYMvnL7SSU1yOTLH9NtcBRQXzhWdQcCaKOzaM5s_Bft92bd8iG0Gm6TrzG_Y-VT48h6VWd0JNwJG1hYu_Z05oZeU=s1300",
+      "use": "Daytonian in Manhattan, published 2022, capture date unknown. Grand view shows paired end bays framed by quoins, central fire escape, white iron shop columns and divided transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjzEtOQEUBrlPo5VDNiCsVmUotJTdKfTsvS7m3e4JZH3sq6ThP4jNJIVLgXxnor4n5kE1b4Ew-apJEs_yrmiwxIN4veKWhGdwl_GAYaLz7DpUIXN2hjZtBrOy_wHpmPFsHfHo4BUgS1Y9o515pJJVld7FVchu5RWQfOPX-_E_j3lC3ZQ28uAHFI76YP=s1300",
+      "use": "Daytonian in Manhattan, published 2022, capture date unknown. Mercer view shows four windows between quoin strips per loft floor, tapering heights, dark bracketed cornice, left entry and railed ramp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjJKd2CBU0UM8t3ROqDDDCeLd650jLrw1MoSAES7PfZ7yKVTlC6xBjZsMzhGqVGSTyoGC-bDQ0xddx_SiB6aQxbk_GhRPZKYRYVOQ9omAZaSI7OEH6C9uF4gf74tq1J3Onoq-3JJ3_n0txCgRCXHaRMy-d6FTVkleYnL1gwhAC0oTacQ6R2JA8svLor=s1300",
+      "use": "Daytonian in Manhattan, published 2022, capture date unknown. Oblique view separates the adjoining longer Mercer elevation with its own escape from the corner store."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/07/0705c442bc4bd4b28745831597b2c62ee81cbb75/35-mercer-street.jpg",
+      "use": "CityRealty, undated corner photograph. Same stone courses and corner pier with older blue shop trim. White scheme follows the 2022 photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/170193.pdf#page=13",
+      "use": "NYC Planning, 2017 property table associates 97–105 Grand with 35 Mercer on block 230 lot 30."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.realtyhop.com/building/35-mercer-street-new-york-ny-10013/4e/4604836",
+      "use": "RealtyHop listing, accessed 2027. Residential entry at 97 Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260224/41-43-Mercer-Street.pdf#page=69",
+      "use": "NYC LPC presentation, 2026. Nearby storefront inventory confirms 35 Mercer retail frontage identified with Alexander Wang."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394210–394213 columns 308740–308743. Red-brown roof along Grand distinct from pale 31 Mercer, pale bulkhead near Mercer along shared side, rectangular light feature opposite and equipment groups farther west."
+    }
+  ]
+}

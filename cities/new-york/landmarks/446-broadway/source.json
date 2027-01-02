@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/446-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "L’Atelier, 446–448 Broadway. NYC footprint projected into city metres gives 14.98 by 32.64 m at -122.907 degrees, 82.154 ft roof (25.04 m). Prefer surveyed geometry over PLUTO nominal 50 by 116 ft building. Five stories, 1877 per city data (1876 in preservation presentation). Command 152 anchor within 0.03 m of center, alone in 2 m square mask. North wall follows command 154 within 2 cm of footprint. South shares footprint line from local depth -15.24 to 16.32 but generated 151 begins at -14.61 with wall x 8.193 to 8.178 instead of 7.486 to 7.494. Plain joint fills 0.68–0.71 m void behind front up to 21.89 m below generated 21.9 m roof in both meshes. No cut. Street line retained. Original interpretation with estimated floor spacing, cast profiles, escape, unseen rear fenestration, roof light shapes, terrace furnishings and mechanical housings (highest estimated 28.01 m).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 611503, BIN 1003029",
+      "use": "BBL 1002320006. Photogrammetric outline, center, bearing, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002320006",
+      "use": "446 Broadway lot, one O5 building, age and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 596075, BIN 1003030",
+      "use": "BBL 1002320008. North party line verification against tile command 154.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 115198, BIN 1003028",
+      "use": "BBL 1002320005. South party line verification against command 151.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 115198",
+      "use": "Generated south wall alignment and lower roof limit for joint closure only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/01/446-Broadway-credit-PropertyShark.jpg",
+      "use": "PropertyShark via Commercial Observer, published January 2026. Oblique street photograph shows white six-bay front, wider offset low fire landing, hanging stair and two left entrance bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mma.prnewswire.com/media/1995080/KPG_Funds.jpg?w=1200",
+      "use": "KPG Funds via PR Newswire, published 2023, capture date unknown. Frontal street photograph shows L’Atelier entrance at left, paired door at right, center display panes, banded ends, column capitals and deep bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/01/alaffia-technology-lease-446-broadway/",
+      "use": "Commercial Observer 2026 lease report confirms five-story office building and L’Atelier name at 446 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/3%20March%202020/LPC%20Presentation%20DRAFT%20-%20446%20Broadway%20021020%5B4%5D.pdf#page=3",
+      "use": "NYC Community Board 2 preservation presentation, 2020. Historic 446–448 address range and identification as 446 Broadway, construction date on introduction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.scottbrownrigg.com/work/projects/446-broadway/",
+      "use": "Crown Architecture via Scott Brownrigg, undated project account confirms restoration and usable roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto level 20 columns 308743–308746 rows 394214–394217. Dark rectangular roof between lighter strip to north and narrow tank roof to south. Tan terrace toward north, three square lights south, equipment near rear. Visual observations only."
+    }
+  ]
+}
