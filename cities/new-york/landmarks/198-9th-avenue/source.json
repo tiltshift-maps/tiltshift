@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/198-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "198 Ninth Avenue, also 365 West 22nd Street. PLUTO and the constructed footprint identify the single four-story 1851 building. WGS84 corners in pack metres give a 7.694 by 22.758 m rectangle at -28.77 degrees (mm rounding). Used the polygon rather than inconsistent area metadata or nominal PLUTO dimensions. Decoded 3/-2_1/168 anchor (-0.023,-0.009) alone inside 3 m square replacement, versus (-0.439,7.891) and (14.726,5.594) for 169 and 174. Shifted GML roof edges back about 0.54 m along local X and up 0.74 m along Y to surveyed walls, retaining elbow at x=4 to 7.54, y=-0.81. No custom neighbors in supplied evidence. Both levels meet pending 200 Ninth at y=3.847 from x=-11.379 to 4.218 then preserve the narrow gap. Cut only its generated intrusion near y=3.10 within our north edge. Pending 363 West 22nd meets x=11.379 throughout, leaving a temporary gap to its generated x=11.90. Coarser tile anchors and outlines corroborate footprint placement. Roof height 48.36 ft gives 14.74 m deck, interpreting 16.6 m GML upper plane as high point of roof access (16.69 including estimated skylight), lower GML plane 6.8 m. Same profile and room choices at both levels. Lamp shapes, door depths, escape stairs, sash pattern, blind bay order, residential and service entries, rear openings, cornice returns, parapets, headhouse and equipment are illustrative. No sign text, photo material or street furniture reproduced.\n\nFinal wall check, 2027-01-02. The block includes 200 Ninth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 818854, BIN 1013337, BBL 1007460001",
+      "use": "Photogrammetric corners, center, axes, roof datum and replacement boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 563380, BIN 1013338",
+      "use": "Check 200 Ninth Avenue north party line and generated intrusion at command 169.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 242201, BIN 1013341",
+      "use": "Check 363 West 22nd Street rear abutment and registration at command 174.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 818854, BIN 1013337, BBL 1007460001",
+      "use": "Tile 3/-2_1 command 168, L-shaped main roof and lower service roof, anchor and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 563380, BIN 1013338",
+      "use": "Check 200 Ninth Avenue north party line and generated intrusion at command 169.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 242201, BIN 1013341",
+      "use": "Check 363 West 22nd Street rear abutment and registration at command 174.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460001",
+      "use": "198 9 Avenue, S5, four floors, 1851, one building, six residences and one commercial unit.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whoownswhat.justfix.org/en/address/MANHATTAN/198/9%20AVENUE",
+      "use": "JustFix, 2026 registration, confirms alias 365 West 22 Street for this corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=48",
+      "use": "NYC LPC Chelsea Historic District Extension report, 1981, printed p. 35. Burnett building, red brick type, three by five bays with two blind on side, metal lintels, broad modillions and historically connected rear shop at 367."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chelsea.lilliandloonyc.com/",
+      "use": "Lilli & Loo Chelsea currently lists 198 Ninth Avenue and exhibits both 2025 street photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.spotapps.co/spots/37/0b3fe0e29a4662a5f7593b71e4a5bd/full",
+      "use": "SpotHopper for Lilli & Loo, 2025, corner view. Number 198, red brick, dark fire escape across right bays, air conditioners, ochre corner pier and short display return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.spotapps.co/spots/55/70173b6bbe4b18877aa61fc533028c/full",
+      "use": "SpotHopper for Lilli & Loo, 2025, straight-on view. Recessed paired doors, pale transom panels, brown casework, partly lowered woven shades and orange lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://seasonedtwoperfection.com/wp-content/uploads/2017/02/16402947_10210203420416891_2678742985615748492_o.jpg?w=1000",
+      "use": "Seasoned Two Perfection, published 2017, previous HARBS frontage. Same step and inset central doors, earlier gray lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308742–308744 rows 394116–394118. Northeast corner by crosswalk, pale roof with raised light rectangle near street edge, dark inner notch and row of round-topped units behind, taller row north and angled bay to east. Visual comparison only."
+    }
+  ]
+}
