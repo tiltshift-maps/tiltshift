@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "new-york/11-old-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "No. 11 alone, the left house in the restored 11–15 Old Fulton Street group. Four floors including a shop, three dwellings. The photogrammetric polygon in pack metres gives 6.465 by 20.018 m at -36.514 degrees (long walls used for alignment, millimetric end skew squared, collinear points omitted). Prefer this to nominal PLUTO dimensions. Roof field 13.2 m with street cap to 13.34 m (footprint height 43.752086 ft), rear 4.3 m. Command 17 in 3/-1_-8 has its centerline about 0.64 m right and its front 0.65 m streetward in house axes. Translate both planes back, preserving the 14.16 m upper depth and 5.86 m low extension. A 2 m square selects the sole central anchor. Left command 30 and planned No. 13 command 16 meet at x ±3.23 within tile rounding. Planned 4 Water meets at y 10.01. Clip just inside that boundary from y 9.295 to 10.005 for its generated low roof beginning near 9.34. The batch projections of No. 13 and 4 Water meet the right and rear boundaries within 3 cm. The internal cut only affects the temporary generated 3.9 m rear roof, below our 4.3 m extension. Both meshes extend the full foundation to -0.50 m relative to the anchor. Renderer grade sampled at 4,001 points per edge ranges from -0.389 m at rear left to +0.398 m at front right. Minimum embedment about 0.11 m. This is a rendering allowance, not a measured basement depth. Estimated sash sizes and floor spacing, slim cornice, right escape flights and rail pattern, storefront finish following 2017 photos without branding, rear fenestration, coping and services. Interpret dark roof strip as roof light, small blocks as vents and curb. Equipment maximum 13.94 m. Exact post-tenant-change paint, rear details and equipment functions uncertain.\n\nFinal wall check, 2027-01-02. The block includes 13 Old Fulton Street and Fulton Ferry Landing Condominium. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 559903, BIN 3000076",
+      "use": "BBL 3000350009, constructed outline, location, orientation and 43.752086 ft height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350009",
+      "use": "BIN 3000076, DOITT 559903. Check address, four floors, use, district and 1839 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 559903, BIN 3000076, BBL 3000350009",
+      "use": "Tile 3/-1_-8 command 17. Check two roof levels and transfer depth of rear step to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 849969, BIN 3000075",
+      "use": "No. 13, command 16, planned right party line and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1282106, BIN 3425340",
+      "use": "Command 30, left party wall and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190",
+      "use": "4 Water Street, command 27, rear boundary and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375",
+      "use": "Rear generated roof edge for intrusion cut at 4 Water Street.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "Command 18 anchor check, beyond left neighbor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629925",
+      "use": "Exclude command 18 roof from adjoining walls.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.icecream.com/us/en/brands/haagen-dazs/shops/all-shops/dumbo",
+      "use": "Häagen-Dazs DUMBO store directory confirms current business at 11 Old Fulton Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/complex/11-15-old-fulton-street",
+      "use": "StreetEasy identifies 11–15 as three restored houses marketed together in 2017."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2017/08/starbucks-brooklyn-dumbo-13-old-fulton-street-opening-1-1-of-1.jpg",
+      "use": "Brownstoner, August 2017. No. 11 above former coffee shop entrance, light square piers, green bulkheads, tall cream divided sash and brick. URL slug mentions 13 but the door and article identify 11."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://starbuckseverywhere.net/bigimages/34/DSCN34589.jpg",
+      "use": "Starbucks Everywhere, 2017. Opposite oblique shows separate right door, alternating openings and black iron landing at the right over the shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://starbuckseverywhere.net/bigimages/34/DSCN34590.jpg",
+      "use": "Starbucks Everywhere, 2017. Closed shop door with high glazed transom, shallow stepped stone fascia and thin grille supports."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://2.bp.blogspot.com/_4vJbbbOAjRs/TJOKoomea1I/AAAAAAAAB18/KGiz_B1pEN8/s1600/IMG_1976.JPG",
+      "use": "Preservator, Old Fulton Street, published 2010. Pre-restoration row shows three bays per house, reducing window heights, projecting stone heads and thin dark eaves. Later escape arrangement takes precedence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 columns 308764–308766 rows 394281–394283. Left pale roof beside a decked roof, long dark inset toward right, small rear shapes and shadowed lower connection behind. Qualitative observations only."
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "USGS 3DEP n41w074.tif, New York terrain.bkh at BIN 3000076",
+      "use": "Verify foundation reach against the packed renderer grade along all four edges.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/dining/",
+      "use": "DUMBO directory lists Häagen-Dazs and Cinnabon together at No. 11."
+    }
+  ]
+}
