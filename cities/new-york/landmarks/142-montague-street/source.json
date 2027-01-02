@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/142-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "BIN 3002082 on BBL 3002490032. The photogrammetric footprint in city metres simplifies to 7.97 by 24.60 at -19.945 degrees (millimetre rounding). Use its full depth over the shorter PLUTO building field. CityGML tile 386 has an 18.1 m main roof 17.7 m deep and 7.1 m rear wing. Correct local east shift of 0.41–0.46 m and local south shift of 0.82–0.85 m at both levels. Footprint roof field 62.425 ft (19.03 m) is a height cross-check. Estimated top of access cover 19.38 m. Match planned 144 at x=3.985. Its generated west face x=4.40–4.41 temporarily leaves about 0.42 m clear. West generated faces at x=-4.017 to -4.008 and -3.993 to -3.986 clear the wall within tile precision. Only anchor 386 (-0.015,0.005) enters the 2 m square mask, nearest others over 7.6 m across. No clipping. Five stories per PLUTO and street photographs. Original simplified brownstone and shop detail. Sash profiles, floor divisions, colors, rear windows, terrace finish, parapets and interpretation of roof fixtures are estimates. Photos used only for qualitative checks. Omit changing awnings, signs and graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 716411, BIN 3002082",
+      "use": "Constructed outline, center, frontage alignment and roof height check for BBL 3002490032.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490032",
+      "use": "142 Montague Street, block 249 lot 32, five floors, one building and six residences.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 716411, BIN 3002082",
+      "use": "Tile 3/-1_-10 command 386 anchor, main and back roof elevations and break relative to frontage.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431998, BIN 3002083",
+      "use": "144 Montague east party line check, command 385.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 431998, BIN 3002083",
+      "use": "Check temporary generated neighbor offset and heights only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 678184, BIN 3341532",
+      "use": "West main wall and mask clearance at command 419.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 278759, BIN 3341533",
+      "use": "West rear wall and mask clearance at command 420.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/723b076942b09044d164fb52d674c828-se_large_800_400.webp",
+      "use": "StreetEasy, unit 5R listing (undated). Full elevation between Brooklyn Poets and stoop. Three tiers of three brownstone openings with projecting hoods, paired dark brackets and two AC units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2023/01/142-Montague_1200v2.jpg",
+      "use": "RIPCO Real Estate (capture unknown). Dark twin entrance on left, two raised displays, panelled fascia, Don upstairs. No projecting awnings in this view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsonre.com/wp-content/uploads/2016/07/142-Montague-Street.pdf",
+      "use": "Hudson Real Estate (2016 brochure). Page 1 confirms 142 on left awning and same paired doors and shop pillars."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/DSC_0082.jpg",
+      "use": "Brooklyn Heights Blog (2012). Former Ani Sushi opening. Fluted second floor piers with square bases and relief capitals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/9/277978/142montaguestreet-ef-jh-v4-X25-CHl.pdf",
+      "use": "RIPCO Real Estate (2021 brochure). Cover shows transom divisions and segmental sash heads with projecting sills above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.crexi.com/lease-assets/970557/8ddd65f23c6a4a778a8ccf93ede6ad76_716x444.jpg",
+      "use": "Crexi (undated). 142 door and pale surround immediately west of curved Brooklyn Poets shop bay at 144."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses",
+      "use": "Montague Street BID (directory checked 2027). Cross-check 142 Montague Street and neighboring Brooklyn Poets at 144."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI (2024). North up level 20 rows 394314–394316 columns 308764–308766. Center in 308765/394315. White roof between wider paired roof and next narrow building, dark equipment cluster, raised box toward east rear and enclosed lower terrace."
+    }
+  ]
+}
