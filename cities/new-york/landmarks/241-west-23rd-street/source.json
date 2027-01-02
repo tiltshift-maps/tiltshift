@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/241-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1898 loft cooperative at 241–243 West 23rd Street. PLUTO has one building, seven floors and 11 residences. Use the photogrammetric corners (12.326 by 28.226 m, -28.97 degrees, intermediate collinear points simplified) over nominal 40 by 99 ft. Roof field 26.5 m from CityGML, parapet near BUILDING 87.99 ft (26.82 m), 3.08 by 4.4 m east-front bulkhead to 29.5 m at both scales. Survey command 169 is shifted approximately +0.57 x, -0.75 y in street axes so return roof and bulkhead to footprint. Mask surrounds local anchor (0.02,-0.02) only. Planned 235 shares x=6.163 to y=12.75, retain that line despite temporary gap to command 168 at x=6.74 (anchor 15.13,-0.72). Command 171 (anchor -20.45,-2.92) intrudes to x=-5.61 on west until y=-4.56 then steps away. Clip only that strip inside our plan, retaining its projecting street front. No adjoining custom surface reported. Estimated facade relief, glazing, fire escape details, retail finish following tenant change, yard windows, blank party walls, roof panel interpretation and small plant. No photographic measurements or copied signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 574526, BIN 1014146",
+      "use": "Target plan, coordinates, height and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730022",
+      "use": "Address, stories, use, year and single building check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 574526",
+      "use": "Roof elevations and stair bulkhead plan from tile -1_1 command 169",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 754222, BIN 1014147",
+      "use": "Shared east line with planned 235 West 23rd Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 754222",
+      "use": "Check east survey boundary and anchor at command 168",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315531",
+      "use": "West generated wall intrusion and anchor at command 171",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315531, BIN 1076138",
+      "use": "Identify west adjoining survey building at command 171",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/bb/bb3f508377453a1b462dde85ac4126cab0b2afd6/241-west-23rd-street.jpg",
+      "use": "CityRealty street photograph, undated. Green diagonal fire stairs, interrupted green cornice, six crown windows, pale coursed outer piers and wide paired lower bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://235w23.com/#hero",
+      "use": "RDE Advisors, first hero street photo, year unknown. At left of 235, number 241 on dark blue canopy at right entry, stone pier, dark four-pane loft sashes, projecting sills and shadows under cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308755–308757 rows 394119–394122. Narrow pale flat roof with dark transverse rows, front east raised area in shadow, yard void to west. Pergola and round roof feature belong to broader eastern neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/666157/241-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark, 2026–27 listing, alternate address 241–243 and loft conversion identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newlondonpharmacy.com/pages/faqs",
+      "use": "New London Pharmacy, undated current store address at 241 West 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/241-west-23rd-street",
+      "use": "Roebling Team, 2026 pharmacy renovation and loft use."
+    }
+  ]
+}
