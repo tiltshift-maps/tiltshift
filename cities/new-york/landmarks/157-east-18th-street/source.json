@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/157-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Gramercy Regent, 157 East 18th Street, 1955. Single corner building, NYC footprint base BBL 1008740037 maps to BBL 1008747501. Six residential rows above retail as photographed despite six floors in PLUTO. Projected outline spans 30.51 by 26.25 m at -28.61 degrees, with two wings and splayed court. Used CityGML levels 6, 21.2 and 25.2 m including coping and stepped bulkhead over the 66 ft nominal footprint roof. Corrected GML shift (+0.55 along street, -0.74 up avenue) back to footprint throughout, including bulkhead. West wall x -16.66 meets planned 153 between y -12.67 and -8.23. Its temporary generated wall reaches x -16.09 through y -8.99, about 2.07 square metres overlap. Northern low wing fitted to generated face y 13.56 to 13.58 (centimetre rounding). No cuts. Two metre square mask at 110 anchor, adjoining anchors at (-23.15,-3.09) and (4.83,16.22). Estimated upper recess behind avenue escape, sash and brick courses, store divisions, canopies, rear openings, antennas and small vents. Shop colors illustrative, tenant changes possible. Images consulted by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 597728, BIN 1017882, BBL 1008747501",
+      "use": "Target outline, position, roof check, angle and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008747501, DOITT 597728, BIN 1017882",
+      "use": "Lot identity, 1955 date, building and floor counts",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 597728, BIN 1017882, BBL 1008747501",
+      "use": "Survey roof tiers and bulkhead, 3/1_-1/110",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 690601, BIN 1017881",
+      "use": "Check planned 153 East 18th shared wall",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 690601, BIN 1017881",
+      "use": "Check temporary intrusion at 3/1_-1/111",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 838793, BIN 1017883",
+      "use": "Check north contact with 3/1_-1/112",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/aa/aa5c6ff346ce72e95879d8ceb42eb0c42fd7ba4b/the-gramercy-regent-157-east-18th-street.jpg",
+      "use": "CityRealty, photo year unknown. Six tiers of dark sash, cream banded masonry, light metal fire escapes on both streets and paired windows around the corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.sideways.nyc/4evnG5F6oMTqlnu7QtCFaW/sunburst-espresso-bar-7.jpg",
+      "use": "Manhattan Sideways, photo year unknown. Sunburst at 206 Third Avenue, dark wraparound awning, framed corner glass, light stone base and extended blank buff return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/229hInqcIYyUcF4Btgx4h/sunburst-espresso-bar",
+      "use": "Manhattan Sideways corner cafe address check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nysonglines.com/3av.htm",
+      "use": "New York Songlines, historical storefront sequence 206 through 214 Third Avenue at East 18th, including cafe on corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/the-gramercy-regent-157-east-18th-street/3628",
+      "use": "CityRealty 2026 listing confirms seven levels, name, sales and residential address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-gramercy-regent",
+      "use": "StreetEasy identity and six-story listing convention, 53 homes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308788–308790 rows 394153–394156. Dark roof flanking deep entrance slot, offset central equipment, small pale fixtures, recess along Third, west edge adjoining pale roof."
+    }
+  ]
+}
