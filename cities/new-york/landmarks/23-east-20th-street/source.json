@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/23-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "23 East 20th Street, single narrow store and loft building now a co-op, north side between 902 Broadway and No. 25. No separate name established. NYC BUILDING in pack metres gives 5.988 by 23.074 m, 28.933 degrees clockwise, collinear points merged. PLUTO 20 by 72 ft building is approximate. Use 105.4 ft (32.13 m) roof as deck and CityGML 32.8 m as parapet. Command 23 roof edges about 0.54 m east and 0.74 m streetward in building axes were registered back to footprint. Rear 1.88 m drops to 21.3 m, west stair mass 35.7 m plus estimated coping. Estimated tank and cap reach 39.58 m at both levels. Two metre square replacement isolates command 23 anchor (-0.019,-0.011). No cuts. Both meshes follow planned No. 25 common line x 2.994 from y -10.394 north. Temporary command 0 starts x 3.54 to 3.56 leaving a 0.55 m gap, projecting about 0.72 m streetward on its own side. Checked both 902 Broadway meshes at x -2.995 to -2.994. Allow 0.111 m west relief at cornice heights 14.16–14.65 and 18.28–18.63 and 0.041 m above 22 m forward of y 5.48. Keep roof structures clear of projecting side windows. Rear neighbor about 1.12 m clear. Floor spacing, sash and relief, rear openings, retail fittings, escape, roof equipment and occupancy estimated. LPC and city date preferred to listing dates. No photo measurement, artwork or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 44549, BIN 1016202, BBL 1008490020",
+      "use": "NYC BUILDING polygon, placement, constructed status, roof datum, mask and orientation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490020, BIN 1016202, DOITT 44549",
+      "use": "Lot 20 address, frontage check, eight floors and one building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 44549, BIN 1016202, BBL 1008490020",
+      "use": "CityGML roof tiers and registration check in tile 3/0_0 command 23.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "Check shared east edge with planned 25 East 20th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "Check temporary generated east wall and roof step in command 0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 667–668, block 849 lot 20. 1899–1901, limestone base, splayed oriel, four sash rows, modillions, round arches and east openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/23-east-20th-street/2405",
+      "use": "CityRealty address and co-op identification, eight stories and seven residences."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/9a/9a609c8e41e456f585586932a88b0a009b15b6cf/23-east-20th-street.jpg",
+      "use": "CityRealty, capture year unknown. Oblique street photograph of No. 23 between tall pale western neighbor and lower red bay-fronted No. 25. Dark escape down buff facade, exposed brick east side and horizontal cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/spaces/e-20-st/23-e-20-st/105146/buildingphoto---2025-04-02t091811-147.jpg",
+      "use": "Prime Manhattan Realty, 2025 file date, capture unknown. Street door on right of dark display glazing, shallow step, carved pale jamb against adjacent storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.de-spec.com/hospitality-2/chilewich",
+      "use": "De-Spec, former Chilewich storefront at 23 East 20th, photograph CHILEWICH_STOREFRONT_WINDOW_NIGHT.jpg, undated. Confirms deep transom, dark base rail and decorated stone pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/23-e-20th-st-new-york-ny-10003/35443370/",
+      "use": "Showcase retail listing identifies former Chilewich location as 23 E 20th St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394142–394144 columns 308777–308779. Narrow roof immediately east of dark Broadway roof, round tan tank toward back, light service equipment and rear step. Qualitative only."
+    }
+  ]
+}
