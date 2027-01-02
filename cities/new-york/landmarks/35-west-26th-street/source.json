@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/35-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "35 West 26th Street alone, the western of the two similar Rosenblum fronts beside 37–43. PLUTO 1850 dwelling date, 1919 refacing per LPC. City scale footprint 7.40 by 28.82 m, grid -29 degrees. Roof 60.54 ft (18.45 m), parapet to CityGML 19.4 m, main depth 19.53 m then 8.6 m high extension. Tile 0/1 command 64 shifted roughly +0.55 m right and 0.75 m streetward relative to footprints. Returned both levels to footprint, step y=5.12. Local 3 by 4 m mask catches only anchor (-0.02,-0.01). West command 66 anchor (-18.82,-0.64), wall x=-3.13 to -3.15 temporarily intrudes 0.55–0.57 m. East command 63 anchor (7.64,-0.69), wall x=4.22–4.26 leaves about 0.54 m. Both planned replacements meet at x near ±3.70 to y near 13. No cuts. Sash count and proportions, shop doors, colors, trim relief, back windows, roof lights, east housing and vents estimated. Oblique photos partly obscure the base and number, identification by contiguous frontage and LPC lot sequence.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 676475, BIN 1015635",
+      "use": "Photogrammetric outline, placement, roof datum and mask for BBL 1008280013.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280013",
+      "use": "Lot address, age, floor count and S4 mixed use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 676475",
+      "use": "Matched survey roof faces in tile 0/1 command 64, height break and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273953, BIN 1015634",
+      "use": "West party line at 37–43 West 26th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 230020, BIN 1015636",
+      "use": "East party line at 33 West 26th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273953",
+      "use": "Generated west wall position from tile 0/1 command 66.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 230020",
+      "use": "Generated east wall position from tile 0/1 command 63.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=112",
+      "use": "NYC LPC Madison Square North Historic District report p.107. Lot 13 facade address and 1919 conversion, one grouped opening per upper story, brick and cast stone, banding and paneled parapet. Lot 9 next door is 37–43."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/35-west-26-street-new_york",
+      "use": "StreetEasy building listing checked for continued mixed use at this address, four apartments above retail. Age taken from city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.commercialsearch.com/images/D5F2021E-2401-4E5C-8E65-289CBE4E5182/Screenshot%2020260106%20at%204.02.15PM.jpg?height=675",
+      "use": "CommercialSearch, 2026 filename, capture year unknown. Truck foreground. Immediately right of the tall 37–43 loft the first narrow pale front has broad dark divided sash, strong light horizontal panels and a high flat crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.commercialcafe.com/images/10583880-58FA-47B3-BE84-1D7C869BFDDF/822447.jpg",
+      "use": "CommercialEdge via CommercialCafe, year unknown. Leafy tree and soccer ball view shows the two matching low facades to the right of 37–43. First has a projecting green shop canopy, pale edge strips and four grouped rows above the shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto z20 columns 308774–308776 rows 394121–394123. Pale roof between broad dark neighbor and striped roof, two dark squares in line and raised-looking patch along east edge. Rear in shadow. Qualitative only."
+    }
+  ]
+}
