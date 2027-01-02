@@ -52,14 +52,66 @@ test('returning through 156 MiB of streets and landmarks needs no reuploads',t=>
 
 test('a larger reserve is bounded and disappears with its landmarks',t=>{
   const {stream,visit,destroyed}=scene(t,32);
-  visit('m/skyline',130);
+  visit('m/skyline',162);
   visit('streets',85);
-  assert.equal(stream.retentionBudget,224*MiB);
-  assert.equal(stream.gpuBytes,215*MiB);
+  assert.equal(stream.retentionBudget,272*MiB);
+  assert.equal(stream.gpuBytes,247*MiB);
   visit('park',12);
+  assert.equal(stream.gpuBytes,259*MiB);
+  assert.deepEqual(destroyed,[]);
+  visit('blocks',14);
   assert.deepEqual(destroyed,['m/skyline']);
   assert.equal(stream.retentionBudget,112*MiB);
-  assert.equal(stream.gpuBytes,97*MiB);
+  assert.equal(stream.gpuBytes,111*MiB);
+});
+
+test('a compact automatic map retains compressed responses without raising the touch GPU budget',t=>{
+  const {stream,visit}=scene(t,8,'auto',true);
+  visit('m/first',18,390,844);
+  visit('m/second',20,390,844);
+  assert.equal(stream.retentionBudget,44*MiB);
+  assert.equal(stream.cache.limit,6*MiB);
+  const chunk=new ArrayBuffer(2*MiB);
+  stream.cache.remember('first',chunk);
+  stream.cache.remember('second',chunk);
+  assert.equal(stream.cache.copy('first').byteLength,2*MiB);
+  stream.cache.remember('third',chunk);
+  assert.equal(stream.cache.bytes,6*MiB);
+  stream.cache.remember('fourth',chunk);
+  assert.equal(stream.cache.bytes,6*MiB);
+  assert(!stream.cache.has('second'));
+});
+
+test('a compact viewport gets its own byte limit after resize',t=>{
+  const {stream,visit}=scene(t,16);
+  visit(null,0);
+  assert.equal(stream.cache.limit,12*MiB);
+  visit(null,0,390,844);
+  assert.equal(stream.cache.limit,6*MiB);
+  visit(null,0);
+  assert.equal(stream.cache.limit,12*MiB);
+});
+
+test('high quality on a large desktop can reuse a 330 MiB route',t=>{
+  const {stream,visit,destroyed}=scene(t,16,'high');
+  visit('streets',138);
+  assert.equal(stream.retentionBudget,310*MiB);
+  visit('m/bridge',12);
+  assert.equal(stream.retentionBudget,322*MiB);
+  visit('m/downtown',180);
+  assert.equal(stream.budget,310*MiB);
+  assert.equal(stream.retentionBudget,334*MiB);
+  assert.deepEqual(destroyed,[]);
+  visit('m/park',6);
+  assert.deepEqual(destroyed,['streets']);
+  assert.equal(stream.gpuBytes,198*MiB);
+});
+
+test('explicit low quality keeps the smaller compressed cache',t=>{
+  const {stream,visit}=scene(t,16,'low',true);
+  visit(null,0,390,844);
+  assert.equal(stream.cache.limit,3*MiB);
+  assert.equal(stream.retentionBudget,44*MiB);
 });
 
 test('evicted models cannot leave extra room for streets',t=>{
@@ -96,7 +148,8 @@ test('shrinking a window reclaims old meshes and respects pins',t=>{
 
 for(const [label,ram,quality,coarse,limit] of [
   ['missing memory hint',undefined,'auto',false,112],['small memory hint',4,'auto',false,112],
-  ['touch tablet',32,'auto',true,44],['low quality',32,'low',false,44],['high quality',32,'high',true,310]
+  ['touch tablet',32,'auto',true,44],['low quality',32,'low',false,44],['high quality on touch',32,'high',true,310],
+  ['high quality at 8 GB',8,'high',false,310],['high quality without a hint',undefined,'high',false,310]
 ])test(label+' keeps its existing limit',t=>{
   const {stream,visit}=scene(t,ram,quality,coarse);
   visit('m/block',24);

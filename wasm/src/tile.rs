@@ -577,12 +577,18 @@ pub fn decode<'a>(arena: &'a Arena, state: &'a State, masks: &[Mask], input: &'a
         if m.broken { return None; }
     }
 
+    let mut clipper = crate::mesh::Clipper::new(arena);
     let mut gone = 0;
     for layer in [Layer::Cut, Layer::Road, Layer::Shell, Layer::Overpass, Layer::Outline, Layer::Rail, Layer::Water, Layer::Pier] {
-        for mask in masks.iter().filter(|m| m.layers & layer as u32 != 0) {
-            m.cut(arena, mask.ring, layer);
+        let cuts = masks.iter().filter(|m| m.layers & layer as u32 != 0);
+        let spans = if layer == Layer::Shell && cuts.clone().nth(4).is_some() {
+            m.shell_spans(arena)
+        } else { &mut [] };
+        for mask in cuts {
+            m.cut(arena, mask.ring, layer, spans, &mut clipper);
             if matches!(layer, Layer::Road | Layer::Overpass | Layer::Outline) { gone |= layer as u32; }
         }
+        if layer == Layer::Shell { m.group_corners(arena, &clipper); }
     }
     let labels = labels.finish();
     let mut kept = labels.len();

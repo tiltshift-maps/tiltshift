@@ -23,12 +23,14 @@ In automatic quality, a window at least 960 CSS pixels wide with hover and a fin
 
 | Map | Ordinary budget | Extra room at 8 GB | Extra room at 16 GB or more |
 | --- | ---: | ---: | ---: |
-| Desktop | 112 MiB | 48 MiB | 112 MiB |
+| Desktop | 112 MiB | 48 MiB | 160 MiB |
 | Compact map in a desktop window | 44 MiB | 48 MiB | 48 MiB |
 
-Only resident landmark bytes count toward this allowance. Nothing is allocated in advance. A lower or missing memory hint, a coarse pointer, a narrower window or an explicit quality setting keeps the ordinary budget. The pan predictor still stops requesting the full edge at the ordinary threshold.
+Only resident landmark bytes count toward this allowance. Nothing is allocated in advance. High quality can retain up to 24 MiB of landmarks above its 310 MiB budget on the same desktop configuration with at least 16 GB of reported memory. Low quality, a missing or low memory hint, a coarse pointer or a narrower window keeps the ordinary budget. The pan predictor still stops requesting the full edge at the ordinary threshold.
 
 These are eviction thresholds per stream. Visible, requested and pinned meshes and the overview can exceed them. When a model is evicted, its contribution to the allowance goes away in the same pass. Run `node --test tests/loading/residency.test.mjs` to check the limits and the behavior on resize.
+
+The compressed response cache is separate. It holds up to 6 MiB on compact maps in automatic quality, 3 MiB in low quality and 12 MiB otherwise. A cached response saves a download but still needs decoding and a GPU upload. On a touch device the automatic geometry budget stays at 44 MiB.
 
 ## Many buildings at rest
 

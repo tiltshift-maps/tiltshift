@@ -20,6 +20,7 @@ import stillModels from '../hosting/still-models.json' with {type:'json'}
 import {lotRevisions} from './share-previews.mjs'
 import {homes} from './homes.mjs'
 import {compactCoverage} from '../site/ui/coverage.js'
+import {packOpening} from '../site/ui/opening-columns.js'
 import {pack} from './delivery.mjs'
 import {modelInput,placed,pullFiles,readPinned,release,served} from './tiles.mjs'
 
@@ -94,6 +95,19 @@ export async function nearby(out,found,first){
     }
   }
   return {host:base+pin.id+'/catalog.json',files:near,pairs,later}
+}
+
+// Keep nearby()'s files for older clients and the embedded home preview.
+// Only this release's map knows how to decode the smaller NYC response.
+export async function mapOpenings(out,near){
+  const path=near.pairs['new-york']
+  if(!path)return near
+  const pair=JSON.parse(await readFile(out+path,'utf8'))
+  const text=packOpening(pair)
+  if(!text)return near
+  const name='/start/'+hash('sha256',text).slice(0,20)+'.json'
+  await writeFile(out+name,text)
+  return {...near,pairs:{...near.pairs,'new-york':name}}
 }
 
 // Share the immutable manifest with /map. Knowing the two other names
@@ -206,8 +220,9 @@ export async function stage(out,consumeBuild=false){
   if(redirects.length)await writeFile(out+'/_redirects','\n'+redirects.join('\n')+'\n',{flag:'a'})
   const near=await nearby(out,found,first),page=out+'/map.html',html=await readFile(page,'utf8')
   if(!html.includes('<title>'))throw Error('Missing map page title')
+  const openings=await mapOpenings(out,near)
   await writeFile(page,html.replace('<title>',()=>
-    `<script>__NEAR__=${JSON.stringify(near)}</script>\n<title>`))
+    `<script>__NEAR__=${JSON.stringify(openings)}</script>\n<title>`))
   const scene=await firstScene(out,near)
   if(scene){
     const home=out+'/index.html',text=await readFile(home,'utf8')

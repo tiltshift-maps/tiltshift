@@ -8,6 +8,7 @@ import {standaloneLot} from './lot';
 import {TiltshiftLayer,type LayerOptions} from './layer';
 import {compactView} from './quality';
 import {coverRoot,coverCredit,dataCredit} from './cover';
+import {fitStreet} from './camera';
 import {selections} from './camera/selection';
 import {bindRotation} from './camera/rotate';
 import {bindCamera} from './camera/host';
@@ -97,7 +98,9 @@ export async function createMap(options:Options,preview?:Handover&{around<T>(mak
   const directory=await (catalog??loadCatalog(tiles));
   const el=typeof options.container==='string'?document.getElementById(options.container):options.container;
   if(!el)throw Error('Map container not found');
-  const {region,view}=opening(directory,city,place,!!host.center,el);
+  const {region,view:preset}=opening(directory,city,place,!!host.center,el);
+  const view=preset&&[host.zoom,host.pitch,host.bearing,host.elevation].every(v=>v===undefined)?
+    fitStreet(preset,host.maxZoom??undefined):preset;
   const {altitude=0,...start}=view??{center:[0,20] as [number,number],zoom:1.2,altitude:0};
   if(adaptivePitch&&!host.transformCameraUpdate&&!style&&!view&&host.pitch===undefined&&
       host.zoom!==undefined&&!matchMedia('(prefers-reduced-motion: reduce)').matches){

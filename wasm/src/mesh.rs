@@ -65,6 +65,29 @@ pub enum Layer {
     Pier = 1024,
 }
 
+/// The arena releases its temporary storage after a tile. Reuse a single
+/// triangle scratch area while cutting a block into several building sites.
+pub struct Clipper<'a> {
+    old: Buf<'a, [u32; 3]>,
+    pieces: [Buf<'a, u32>; 3],
+    parents: Buf<'a, u32>,
+}
+impl<'a> Clipper<'a> {
+    pub fn new(arena: &'a Arena) -> Self {
+        Self { old: Buf::new(arena), parents: Buf::new(arena), pieces: [0; 3].map(|_| Buf::new(arena)) }
+    }
+}
+
+/// Batching by source order keeps a short row of neighboring buildings together.
+/// Clipping only subdivides or removes triangles. The original bounds remain
+/// conservative as the end index changes under subsequent cuts.
+#[derive(Clone, Copy)]
+pub struct Span {
+    lo: Point,
+    hi: Point,
+    end: usize,
+}
+
 /// x y z normal, then material u v dims. A compact vertex is x y z material.
 type Quad = [u32; 4];
 
@@ -505,9 +528,31 @@ impl<'a> Mesh<'a> {
         }
     }
 
+    pub fn shell_spans<'b>(&self, arena: &'b Arena) -> &'b mut [Span] {
+        const SIZE: usize = 32;
+        if self.tris.len() < SIZE * 16 { return &mut []; }
+        let mut spans = Buf::with_capacity(arena, self.tris.len().div_ceil(SIZE));
+        let mut end = 0;
+        for row in self.tris.chunks(SIZE) {
+            let (mut lo, mut hi) = ([f64::INFINITY; 2], [f64::NEG_INFINITY; 2]);
+            for &face in row {
+                if !(32..64).contains(&(self.material(face[0]) & 255)) { continue; }
+                for corner in face {
+                    for axis in 0..2 {
+                        let x = self.pos(corner, axis);
+                        lo[axis] = min(lo[axis], x);
+                        hi[axis] = max(hi[axis], x);
+                    }
+                }
+            }
+            end += row.len();
+            spans.push(Span { lo, hi, end });
+        }
+        spans.finish()
+    }
     /// Subtract a convex loop after triangulation. Used on tiles touching a
     /// basin, plaza or a partially replaced building.
-    pub fn cut(&mut self, arena: &'a Arena, ring: &[Point], layer: Layer) {
+    pub fn cut(&mut self, arena: &'a Arena, ring: &[Point], layer: Layer, spans: &mut [Span], scratch: &mut Clipper<'a>) {
         let (mut x0, mut x1) = (f64::INFINITY, f64::NEG_INFINITY);
         let (mut y0, mut y1) = (x0, x1);
         for &[x, y] in ring {
@@ -535,40 +580,104 @@ impl<'a> Mesh<'a> {
             let ((l, r), (b, t)) = (over(0), over(1));
             !(r <= x0 || l >= x1 || t <= y0 || b >= y1)
         };
-        let Some(start) = (0..self.tris.len()).find(|i| hit(self, self.tris[*i])) else { return };
+        let mut all = [Span { lo: [f64::NEG_INFINITY; 2], hi: [f64::INFINITY; 2], end: self.tris.len() }];
+        let spans = if spans.is_empty() { &mut all[..] } else { spans };
+        let overlaps = |s: &Span| !(s.hi[0] <= x0 || s.lo[0] >= x1 || s.hi[1] <= y0 || s.lo[1] >= y1);
+        let mut begin = 0;
+        let Some((first, start)) = spans.iter().enumerate().find_map(|(i, s)| {
+            let range = begin..s.end;
+            begin = s.end;
+            if !overlaps(s) { return None; }
+            range.into_iter().find(|&j| hit(self, self.tris[j])).map(|j| (i, j))
+        }) else { return };
         // Triangles ahead of the first hit keep their place.
-        let mut old = Buf::with_capacity(arena, self.tris.len() - start);
+        let Clipper { old, parents, pieces: [poly, inside, outside] } = scratch;
+        let track = layer == Layer::Shell && !self.spans.is_empty();
+        let base = self.count() - parents.len() as u32;
+        if old.is_empty() { *old = Buf::with_capacity(arena, self.tris.len()); }
+        old.clear();
         for i in start..self.tris.len() { old.push(self.tris[i]); }
         self.tris.truncate(start);
-        let [mut poly, mut inside, mut outside] = [0; 3].map(|_| Buf::with_capacity(arena, 32));
-        for &t in old.iter() {
-            if !hit(self, t) {
-                self.tris.push(t);
+        let mut from = start;
+        for span in &mut spans[first..] {
+            let row = &old[from - start..span.end - start];
+            from = span.end;
+            if !overlaps(span) {
+                for &t in row { self.tris.push(t); }
+                span.end = self.tris.len();
                 continue;
             }
-            poly.clear();
-            for i in t { poly.push(i); }
-            for (j, &[x, y]) in ring.iter().enumerate() {
-                if poly.len() < 3 { break; }
-                let [u, v] = ring[if j + 1 == ring.len() { 0 } else { j + 1 }];
-                let distance = |m: &Self, i| (u - x) * (m.pos(i, 1) - y) - (v - y) * (m.pos(i, 0) - x);
-                inside.clear();
-                outside.clear();
-                for i in 0..poly.len() {
-                    let (l, r) = (poly[i], poly[if i + 1 == poly.len() { 0 } else { i + 1 }]);
-                    let (d, e) = (distance(self, l), distance(self, r));
-                    if d >= 0.0 { inside.push(l); }
-                    if d <= 0.0 { outside.push(l); }
-                    if d * e < 0.0 {
-                        let p = self.blend(l, r, d / (d - e));
-                        inside.push(p);
-                        outside.push(p);
-                    }
+            for &t in row {
+                if !hit(self, t) {
+                    self.tris.push(t);
+                    continue;
                 }
-                for i in 2..outside.len() { self.raw(outside[0], outside[i - 1], outside[i]); }
-                core::mem::swap(&mut poly, &mut inside);
+                poly.clear();
+                for i in t { poly.push(i); }
+                for (j, &[x, y]) in ring.iter().enumerate() {
+                    if poly.len() < 3 { break; }
+                    let [u, v] = ring[if j + 1 == ring.len() { 0 } else { j + 1 }];
+                    let distance = |m: &Self, i| (u - x) * (m.pos(i, 1) - y) - (v - y) * (m.pos(i, 0) - x);
+                    inside.clear();
+                    outside.clear();
+                    for i in 0..poly.len() {
+                        let (l, r) = (poly[i], poly[if i + 1 == poly.len() { 0 } else { i + 1 }]);
+                        let (d, e) = (distance(self, l), distance(self, r));
+                        if d >= 0.0 { inside.push(l); }
+                        if d <= 0.0 { outside.push(l); }
+                        if d * e < 0.0 {
+                            let p = self.blend(l, r, d / (d - e));
+                            if track {
+                                let parent = if l < base { l } else { parents[(l - base) as usize] };
+                                parents.push(parent);
+                            }
+                            inside.push(p);
+                            outside.push(p);
+                        }
+                    }
+                    for i in 2..outside.len() { self.raw(outside[0], outside[i - 1], outside[i]); }
+                    core::mem::swap(poly, inside);
+                }
             }
+            span.end = self.tris.len();
         }
+    }
+    /// Mirror Mesh.groupCorners. A cut can put the last vertex first in
+    /// triangle order. Restore the building intervals used by picks and tints.
+    pub fn group_corners(&mut self, arena: &Arena, clipper: &Clipper) {
+        let parents = &clipper.parents;
+        if parents.is_empty() { return; }
+        let count = self.count() as usize;
+        let base = count - parents.len();
+        arena.scope(|scratch| {
+            let map = scratch.slice::<u32>(count);
+            map.fill(0);
+            for &p in parents.iter() { map[p as usize] += 1; }
+            let tail = scratch.slice::<Quad>(2 * parents.len());
+            tail.copy_from_slice(&self.verts[2 * base..]);
+            let (mut end, mut shift) = (base, parents.len());
+            for i in (0..base).rev() {
+                let n = map[i] as usize;
+                map[i] = (i + shift) as u32;
+                if n == 0 { continue; }
+                if i + 1 < end {
+                    self.verts.copy_within(2 * (i + 1)..2 * end, 2 * (i + 1 + shift));
+                }
+                end = i + 1;
+                shift -= n;
+            }
+            for (i, &p) in parents.iter().enumerate().rev() {
+                let dest = map[p as usize] as usize;
+                map[p as usize] -= 1;
+                self.verts[2 * dest..2 * dest + 2].copy_from_slice(&tail[2 * i..2 * i + 2]);
+                map[base + i] = dest as u32;
+            }
+            for v in self.tris.as_flattened_mut() { *v = map[*v as usize]; }
+            for span in self.spans.iter_mut() {
+                span[4] = map[span[4] as usize] as f32;
+                span[5] = if span[5] as usize == base { count as f32 } else { map[span[5] as usize] as f32 };
+            }
+        });
     }
     /// All corners are in the same face. Preserve its normal and dimensions,
     /// interpolating the height and window coordinates.

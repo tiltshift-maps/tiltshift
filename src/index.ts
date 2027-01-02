@@ -2,7 +2,7 @@ import {pick} from './pick';
 import type {Batch} from './gl/scene';
 import type {cityCover} from './cover';
 import {groundAt,parseRelief} from './terrain';
-import { Camera, clamp, ease, interpolate, mercator, mix, sanitized, toGeo, toLocal, displacement } from './camera';
+import { Camera, clamp, ease, fitLandmark, interpolate, mercator, mix, sanitized, toGeo, toLocal, displacement } from './camera';
 import { Renderer } from './gl/renderer';
 import { Labels } from './labels';
 import { gestures } from './gestures';
@@ -142,8 +142,9 @@ export class TiltshiftMap {
       const [x,y]=toLocal(city,view.center),[u,v,h]=displacement(model.motion,this.time);
       view.center=toGeo(city,[x+u,y+v]);
       view.altitude+=h+groundAt(city.relief,x,y)-groundAt(city.relief,x+u,y+v);
+      return view;
     }
-    return view;
+    return fitLandmark(city,view,Math.max(1,this.height*1.58,this.width*.82));
   }
   private async read(id:string,root:string,signal:AbortSignal) {
     const files=this.options.initialFiles;

@@ -2,6 +2,7 @@
 // preload again, even for an identical same-origin request.
 import {surveyLinks} from './survey-links.js'
 import {coveredCell} from './coverage.js'
+import {restoreOpening} from './opening-columns.js'
 
 let files,ready
 const directory='/tiles/catalog.json'
@@ -15,6 +16,7 @@ async function unpack(response,id){
   if(!response)return
   const {catalog,city,fields}=await response.json()
   if(city.version!==1||city.id!==id||catalog.version!==1)return
+  restoreOpening(city)
   // The page pins deferred lists once for all cities. Keep accepting older
   // bundles with inline paths. Incomplete indexes fall back to the full files.
   for(const c of catalog.cities)if(c.later===true){
@@ -45,8 +47,11 @@ export function startFiles(city,{view,place,preferred,preview,windows,first,worl
       // A missing file, a disconnect or an early change of city restores
       // the ordinary fetch path for both files.
       const opened=pending.then(r=>unpack(r,city)).catch(()=>undefined)
-      offer(directory,opened.then(data=>data&&Response.json(data.catalog)))
-      offer(path,opened.then(data=>data&&Response.json(data.city)))
+      // The SDK consumes these readers once and only calls json(). Avoid
+      // serializing an entire city back to bytes just to parse it again.
+      const reader=key=>opened.then(data=>data&&{ok:true,json:async()=>data[key]})
+      offer(directory,reader('catalog'))
+      offer(path,reader('city'))
     }else offer(path,pending)
     return pending
   }

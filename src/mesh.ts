@@ -269,66 +269,141 @@ export class Mesh {
       }
     }
   }
+  // City blocks arrive in building order. Each span usually covers a
+  // short piece of a row. Only shell triangles can be clipped by a shell
+  // mask. Empty spans cover all the streets, trees and water at once.
+  private shellSpans(){
+    const spans:{w:number;s:number;e:number;n:number;end:number}[]=[];
+    for(let k=0;k<this.count;){
+      const end=Math.min(k+96,this.count);
+      let w=Infinity,e=-Infinity,s=Infinity,n=-Infinity;
+      for(;k<end;k+=3){
+        const type=this.i[8*this.ix[k]+4]&255;
+        if(type<32||type>=64)continue;
+        for(let j=k;j<k+3;j++){
+          const a=8*this.ix[j],x=this.f[a],y=this.f[a+1];
+          w=Math.min(w,x);e=Math.max(e,x);s=Math.min(s,y);n=Math.max(n,y);
+        }
+      }
+      spans.push({w,s,e,n,end});
+    }
+    return spans;
+  }
   /** Subtract convex loops after triangulation. Used by the decoder on
    * tiles touching a basin, plaza or a partially replaced building. */
-  cut(rings:Point[][],layer:CutLayer) {
+  cut(rings:Point[][],layer:CutLayer,buildings?:number[]) {
+    const base=this.vertexCount,parents:number[]=[];
+    const spans=layer==='shell'&&rings.length>=5&&this.count>=1536?this.shellSpans():undefined;
     for(const ring of rings) {
       const xs=ring.map(p=>p[0]),ys=ring.map(p=>p[1]);
       const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
       const count=this.count,old=this.ix;
-      for(let k=0;k<count;k+=3){
-        const a=old[k],b=old[k+1],c=old[k+2], mat=this.i[8*a+4];
-        const type=mat&255;
-        if ((layer==='water' && type!==2 && type!==31) ||
-            (layer==='pier' && type!==8) ||
-            (layer==='rail' && type!==23) ||
-            (layer==='road' && type!==14 && type!==15 && (type<19||type>30)) ||
-            // The municipal pavement survey may have a second copy of an
-            // elevated deck at grade. Include the curb faces (30) as well as
-            // their walkbed tops, or thin lines remain on the water.
-            (layer==='outline' && type!==15 && type!==14 && (type<25||type>30)) ||
-            (layer==='overpass' && type!==15 && !((type===19||type===22)&&(mat&0x1000000))) ||
-            (layer==='shell' ? type<32||type>=64 : type>=32) ||
-            Math.max(this.f[8*a],this.f[8*b],this.f[8*c])<=x0 ||
-            Math.min(this.f[8*a],this.f[8*b],this.f[8*c])>=x1 ||
-            Math.max(this.f[8*a+1],this.f[8*b+1],this.f[8*c+1])<=y0 ||
-            Math.min(this.f[8*a+1],this.f[8*b+1],this.f[8*c+1])>=y1) {
-          if(this.ix!==old)this.raw(a,b,c);
-          continue;
-        }
-        // A mask near a tile can miss all its triangles. Only allocate
-        // after the first hit, copying the untouched prefix in one go.
-        if(this.ix===old){
-          this.ix=new Uint32Array(old.length);
-          this.ix.set(old.subarray(0,k));
-          this.count=k;
-        }
-        let poly=[a,b,c];
-        for(let j=0;j<ring.length && poly.length>=3;j++){
-          const [x,y]=ring[j],[u,v]=ring[(j+1)%ring.length];
-          const distance=(i:number)=>(u-x)*(this.f[8*i+1]-y)-(v-y)*(this.f[8*i]-x);
-          const outside:number[]=[],inside:number[]=[];
-          for(let i=0;i<poly.length;i++){
-            const l=poly[i],r=poly[(i+1)%poly.length],d=distance(l),e=distance(r);
-            if(d>=0)inside.push(l);
-            if(d<=0)outside.push(l);
-            if(d*e<0){
-              const t=d/(d-e);
-              const blend=(n:number)=>this.f[8*l+n]+t*(this.f[8*r+n]-this.f[8*l+n]);
-              // All three vertices are in the same face. Preserve the face
-              // normal and dimensions, interpolating the window coordinates.
-              const p=this.vertex(blend(0),blend(1),0,this.i[8*l+3],mat);
-              this.f[8*p+2]=blend(2);
-              this.f[8*p+5]=blend(5);
-              this.f[8*p+6]=blend(6);
-              this.i[8*p+7]=this.i[8*l+7];
-              inside.push(p);outside.push(p);
+      // A clipped triangle produces only points in its original bounds,
+      // in its original position among its neighbors. Keep each span's
+      // end index current as triangles split or disappear.
+      let k=0;
+      const total=spans?.length??1;
+      for(let i=0;i<total;i++){
+        const span=spans?.[i],end=span?.end??count;
+        if(span&&(span.e<=x0||span.w>=x1||span.n<=y0||span.s>=y1)){
+          if(this.ix!==old&&end>k){
+            const next=this.count+end-k;
+            if(next>this.ix.length){
+              const larger=new Uint32Array(Math.max(next,this.ix.length*2));
+              larger.set(this.ix);this.ix=larger;
             }
+            this.ix.set(old.subarray(k,end),this.count);
+            this.count=next;
           }
-          for(let i=2;i<outside.length;i++)this.raw(outside[0],outside[i-1],outside[i]);
-          poly=inside;
+          k=end;
         }
+        for(;k<end;k+=3){
+          const a=old[k],b=old[k+1],c=old[k+2], mat=this.i[8*a+4];
+          const type=mat&255;
+          if ((layer==='water' && type!==2 && type!==31) ||
+              (layer==='pier' && type!==8) ||
+              (layer==='rail' && type!==23) ||
+              (layer==='road' && type!==14 && type!==15 && (type<19||type>30)) ||
+              // The municipal pavement survey may have a second copy of an
+              // elevated deck at grade. Include the curb faces (30) as well as
+              // their walkbed tops, or thin lines remain on the water.
+              (layer==='outline' && type!==15 && type!==14 && (type<25||type>30)) ||
+              (layer==='overpass' && type!==15 && !((type===19||type===22)&&(mat&0x1000000))) ||
+              (layer==='shell' ? type<32||type>=64 : type>=32) ||
+              Math.max(this.f[8*a],this.f[8*b],this.f[8*c])<=x0 ||
+              Math.min(this.f[8*a],this.f[8*b],this.f[8*c])>=x1 ||
+              Math.max(this.f[8*a+1],this.f[8*b+1],this.f[8*c+1])<=y0 ||
+              Math.min(this.f[8*a+1],this.f[8*b+1],this.f[8*c+1])>=y1) {
+            if(this.ix!==old)this.raw(a,b,c);
+            continue;
+          }
+          // A mask near a tile can miss all its triangles. Only allocate
+          // after the first hit, copying the untouched prefix in one go.
+          if(this.ix===old){
+            this.ix=new Uint32Array(old.length);
+            this.ix.set(old.subarray(0,k));
+            this.count=k;
+          }
+          let poly=[a,b,c];
+          for(let j=0;j<ring.length && poly.length>=3;j++){
+            const [x,y]=ring[j],[u,v]=ring[(j+1)%ring.length];
+            const distance=(i:number)=>(u-x)*(this.f[8*i+1]-y)-(v-y)*(this.f[8*i]-x);
+            const outside:number[]=[],inside:number[]=[];
+            for(let i=0;i<poly.length;i++){
+              const l=poly[i],r=poly[(i+1)%poly.length],d=distance(l),e=distance(r);
+              if(d>=0)inside.push(l);
+              if(d<=0)outside.push(l);
+              if(d*e<0){
+                const t=d/(d-e);
+                const blend=(n:number)=>this.f[8*l+n]+t*(this.f[8*r+n]-this.f[8*l+n]);
+                // All three vertices are in the same face. Preserve the face
+                // normal and dimensions, interpolating the window coordinates.
+                const p=this.vertex(blend(0),blend(1),0,this.i[8*l+3],mat);
+                this.f[8*p+2]=blend(2);
+                this.f[8*p+5]=blend(5);
+                this.f[8*p+6]=blend(6);
+                this.i[8*p+7]=this.i[8*l+7];
+                if(buildings)parents.push(l<base?l:parents[l-base]);
+                inside.push(p);outside.push(p);
+              }
+            }
+            for(let i=2;i<outside.length;i++)this.raw(outside[0],outside[i-1],outside[i]);
+            poly=inside;
+          }
+        }
+        if(span&&this.ix!==old)span.end=this.count;
       }
+    }
+    if(buildings&&parents.length)this.groupCorners(buildings,parents);
+  }
+  // A shell cut appends corners but leaves its triangles in building order.
+  // A high index on an early roof would advance the picking cursor past all
+  // later buildings. Keep each corner in its original building's tint range.
+  private groupCorners(spans:number[],parents:number[]){
+    const count=this.vertexCount,base=count-parents.length;
+    const map=new Uint32Array(count);
+    for(const p of parents)map[p]++;
+    const tail=this.i.slice(base*8,count*8);
+    // Open one gap per parent, moving contiguous runs backwards in place.
+    let end=base,shift=parents.length;
+    for(let i=base-1;i>=0;i--){
+      const n=map[i];
+      map[i]=i+shift;
+      if(!n)continue;
+      if(i+1<end)this.i.copyWithin((i+1+shift)*8,(i+1)*8,end*8);
+      end=i+1;
+      shift-=n;
+    }
+    // Filling the gaps leaves map[p] pointing at the original parent.
+    for(let i=parents.length-1;i>=0;i--){
+      const dest=map[parents[i]]--;
+      this.i.set(tail.subarray(8*i,8*i+8),8*dest);
+      map[base+i]=dest;
+    }
+    for(let k=0;k<this.count;k++)this.ix[k]=map[this.ix[k]];
+    for(let k=0;k<spans.length;k+=6){
+      spans[k+4]=map[spans[k+4]];
+      spans[k+5]=spans[k+5]===base?count:map[spans[k+5]];
     }
   }
   // Small bounds for visible water. The main thread can select a reflection

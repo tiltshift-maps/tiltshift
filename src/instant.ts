@@ -1,5 +1,5 @@
 import {TiltshiftMap} from './index';
-import {Camera,mercator,spin} from './camera';
+import {Camera,fitStreet,mercator,spin} from './camera';
 import {coverageAt,loadCatalog,local,openRegion,rootURL,solidAt,solidFootprint,pose as framePlace,streetView,type Catalog,type Loaded,type Region} from './catalog';
 import {tileURL} from './tiles/store';
 import {opening} from './opening';
@@ -47,7 +47,7 @@ const frame=()=>new Promise<number>(requestAnimationFrame);
  * downloaded. The promise resolves once MapLibre has taken over. */
 export async function createMap({onFirstView,terrainWindows,...options}:InstantOptions):Promise<Map> {
   const catalog=options.catalog??await loadCatalog(options.tiles);
-  let preview:Preview|undefined,late=false;
+  let preview:Preview|undefined;
   // Two import paths in flight can download MapLibre twice on mobile WebKit.
   let pending:Promise<typeof import('./map')>|undefined;
   // The host asks for its WebGPU renderer only once it has a map. Start that
@@ -77,8 +77,8 @@ export async function createMap({onFirstView,terrainWindows,...options}:InstantO
       let timer:ReturnType<typeof setTimeout>|undefined;
       const patienceElapsed=new Promise<void>(resolve=>{timer=setTimeout(resolve,patience);});
       try{
-        late=await Promise.race([shown.then(()=>false),patienceElapsed.then(library).then(()=>
-          Promise.race([ready.then(()=>true),wait(patience).then(()=>{throw Error('The city is late.');})]))]);
+        await Promise.race([shown,patienceElapsed.then(library).then(()=>
+          Promise.race([ready,wait(patience).then(()=>{throw Error('The city is late.');})]))]);
       }finally{clearTimeout(timer);}
     }
   }catch(error){
@@ -88,9 +88,9 @@ export async function createMap({onFirstView,terrainWindows,...options}:InstantO
   let map:Map|undefined;
   try {
     check();
-    // The preview is interactive now. Load the host while the remaining
-    // buildings arrive, and let the preview finish before building the host.
-    const [{createMap}]=await Promise.all([library(),late?undefined:preview?.complete]);
+    // Build the host while the interactive preview streams detail. Its
+    // data handover still waits for completion or a change of camera.
+    const {createMap}=await library();
     await preview?.quiet();
     const current=preview&&{...preview.display,...pose(preview.controls.getView())};
     map=await createMap({...options,catalog,...current},preview);
@@ -145,6 +145,8 @@ function open(options:Options,catalog:Catalog,windows?:InstantOptions['terrainWi
   const {center,zoom,pitch,bearing=0,elevation=0}=options;
   if(center&&(!Array.isArray(center)||zoom===undefined||pitch===undefined))return;
   const start=opening(catalog,options.city,options.place,!!center,box);
+  if(start.view&&[zoom,pitch,options.bearing,options.elevation].every(v=>v===undefined))
+    start.view=fitStreet(start.view);
   const view:View|undefined=center?{center:[...center] as LngLat,zoom:zoom!,pitch:pitch!,bearing,altitude:elevation}:
     start.view&&{...start.view,...zoom===undefined?{}:{zoom},...pitch===undefined?{}:{pitch},...options.bearing===undefined?{}:{bearing},
       ...options.elevation===undefined?{}:{altitude:elevation}};
@@ -270,7 +272,7 @@ function open(options:Options,catalog:Catalog,windows?:InstantOptions['terrainWi
       const place=region.places.find(m=>m.id===id);
       if(!place)throw Error('Unknown place '+id);
       const {clientWidth:w,clientHeight:h}=box;
-      map.flyTo(streetView(framePlace(place,w,h),region,Math.max(1.58*h,.82*w)));
+      map.flyTo(fitStreet(streetView(framePlace(place,w,h),region,Math.max(1.58*h,.82*w))));
     }
   };
   const ready=Promise.race([map.ready,broken]);

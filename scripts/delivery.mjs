@@ -61,9 +61,13 @@ async function encode(source,name){
 export async function pack(out){
   await mkdir(cache,{recursive:true});
   let count=0;
-  await processFiles(glob(['**/*.{js,mjs,css}','start/*.json'],{cwd:out}),async file=>{
+  // These two directories are read before opening shared model URLs.
+  // Leave the normal size cap and all other JSON files alone.
+  const directories=['ui/lots.json','ui/surveys.json'];
+  await processFiles(glob(['**/*.{js,mjs,css}','start/*.json',...directories],{cwd:out}),async file=>{
     const path=join(out,file);
-    if(!fits((await stat(path)).size))return;
+    const size=(await stat(path)).size;
+    if(!(directories.includes(file)?size>=minimum&&size<=4*1024*1024:fits(size)))return;
     await writeFile(path+'.br',await smaller(await readFile(path)));
     count++;
   });
