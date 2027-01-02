@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/54-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "54 Jay Street, Brooklyn, a three-story mixed-use house with Olympia Wine Bar. NYC records give 2000 and PLUTO reports alteration in 2012. Projected rectangle 21.182 by 5.851 m at -2.562 degrees, center -73.98687772, 40.70328258. PLUTO's nominal 50 ft building depth fits the deeper main volume approximately, with a lower rear extension on the 70.33 ft lot. Tile 3/0_-8 command 49 local anchor (-0.03,0.02) alone inside 1.6 m square. Generated roof displaced approximately +0.18 east along block and -0.90 across. Retained Jay line x=10.591, south y=-2.925 and west x=-10.591. Command 48 ends at y=-2.95, 45 at x=-10.61. No planned or custom contact. Unplanned 46 runs y=1.996 to 2.008 instead of 2.925, so both meshes stop at y=2.00 (4.925 m fitted width), no cut. Tile tiers 4.5, 10.5 and 7.7 m suggest 6.63 m rear extension and 1.69 m street terrace. Used 33.83 ft roof for deck at 10.31 m with 10.50 m coping, terrace deck 7.02 with stepped parapet and rail to 7.93. Estimated rooftop equipment to 11.085 m, skylight, details, finishes, floor divisions and unseen rear openings. Plain rendered south side. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 785544, BIN 3000032, BBL 3000300019",
+      "use": "Photogrammetric footprint, orientation, center, replacement mask, 33.83 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000300019, DOITT 785544, BIN 3000032",
+      "use": "Brooklyn block 30 lot 19 address, building class, units, floors, nominal lot and building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 785544, BIN 3000032, BBL 3000300019",
+      "use": "Tile 3/0_-8 command 49 anchor, three roof heights and relative lengths.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 220789, BIN 3000031",
+      "use": "Adjoining 52 Jay command 46 identification and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 220789, BIN 3000031",
+      "use": "North party wall fit to generated command 46.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 303509, BIN 3000033",
+      "use": "Command 48 rear south edge and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 605829, BIN 3000034",
+      "use": "Command 45 west edge and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=68",
+      "use": "NYC LPC DUMBO designation report (2007), 54 Jay entry between 52 and vacant 56. Store, three second-floor bays and recessed third floor with central sliding doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olympiawinebar.com/location",
+      "use": "Olympia Wine Bar confirms current 54 Jay Street storefront address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/68407e3eb5488e7fc1b7356d/ce91f16a-550d-4629-9724-80ede5f923ca/Olympia+upper+right+brick+corner+softened.jpg?format=1000w",
+      "use": "AmyElizabethStudio via Olympia Wine Bar gallery, undated. Number 54 on dark door surround, glazed left entry, wide window on pale relief kick panel and brick base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynbridgepark.s3.amazonaws.com/p/706/Tobacco%20Warehouse%20Parcel%20Appraisal.pdf#page=113",
+      "use": "Goodman-Marks Associates via Brooklyn Bridge Park, 2014 report printed p.110 lower photograph, capture date unknown. Across vacant corner, blank pale side, separate narrow left door, shutter housing, red brick with three pale sash windows and black rail between stepped piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto z20 columns 308784–308786 rows 394280–394282. Immediately north of parked cars on west side of Jay, light roof with equipment toward west, narrow terrace strip east, lower light rear with dark rectangular feature. Visual comparison only."
+    }
+  ]
+}
