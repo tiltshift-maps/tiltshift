@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/867-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Ditson Building (867–869 Broadway), southwest corner at East 18th Street. The LPC narrative also uses 867–871. Paragon Sports lists 867 Broadway for entry and 24 East 18th for returns. One five-story K4 store, completed 1883. Projected NYC polygon about -73.99053768,40.73773718 gives 970 m², 20.72 m on Broadway, 31.51 m on East 18th and 55.52 m along the south. Used ring instead of inconsistent shape_area. Footprint roof 80.17 ft (24.44 m), modeled as 24 m deck and 24.5 m coping, with localized gables. Tile 3/0_-1 #218 has 16.8 m rear well, 26.8 m core and 27 m tail bulkhead. Shifted roof breaks roughly 0.12 m west and 0.90 m north from comparison of corner vertices, tying exterior back to the NYC footprint at both details. Replacement square catches anchor (-0.01,0) and coarser equivalents, clear of #33 (3.05,-16.18) and #217 (-20.57,14.19). Adjacent draft 865 Broadway follows the 30.94 m south line (rounded projection overlap 0.008 m²). Individual preview still has a temporary ~0.83 m gap to generated #33. No other adjoining custom mesh found. Tile 3/0_-1 #217 (18–22 East 18th Street) intersects 27.20 m² of the 969.73 m² survey polygon, including 1.91 m² of the 30.3 m tier. Former cuts crossed about 40.64 m of edges and risked exposing 13.5 m above the court. Removed all cuts and lining. At both details fitted only the rear dogleg to 39.02 m of actual registered wall, following the 27.1 and 30.3 m bends, about 0.51–0.57 m inward on the street leg and 0.89 m on the tail (elbow moves 0.94 m). Short return to original East 18th endpoint. Court rim trimmed at intersection, 16.8 m deck retained. Fitted plan 942.34 m². Coarser generated tiles use unshifted footprint outlines so a sub-metre seam may appear at distance. Estimated rooftop tanks, supports, vents, boxes and peak 32.09 m, storefront divisions, fire stair, colors, ornament, floor spacing, louvers and window depth. Portrait frame 380 keeps the corner in view. Both cisterns stand on four posts with steel base plates and simplified diagonal bracing. Blank sign fascia. No photo measurements or borrowed artwork.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report, pp. 61–64 and entry for 18–22 East 18th. Block 846 lot 60, Ditson Building, 1882–83, Broadway 4/4/3 rhythm changing to 4/4/2, seven paired side bays, western doorway and fire escape location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://paragonsports.com/pages/contact",
+      "use": "Paragon Sports lists an operating store at 867 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://paragonsports.com/pages/faq",
+      "use": "Tenant identifies Broadway main entrance and 24 East 18th Street returns address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2025/07/ditson.jpg",
+      "use": "Forgotten New York, Ditson Building, published July 2025. Corner view confirms dark wraparound display base, red painted masonry, shallow arches and narrow iron stair against the long facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:867_Broadway_from_north.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, July 26 2011. Paired top lights with clipped corners and buff shafts, round pier ornaments, stepped corbels and capped piers. A pale roof tank stands on a braced open frame in the background, with precise location uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:867_Broadway_from_south.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, July 24 2011. Broadway entrance end, awning, dark louvers in southern stack, wide southern pediment and pale band across middle bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308773–308776 rows 394146–394150. Dark broad corner deck, sparse small vents, two round tan and silver forms at inner elbow, stepped narrow west tail between adjacent roofs. Equipment ownership and forms inferred visually."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vmsd.com/paragon-sports-store-undergoes-updates/",
+      "use": "VMSD, 2026. Continued Paragon Sports occupancy at Broadway and East 18th after interior updates."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 339942, BIN 1016138",
+      "use": "BBL 1008460060. Photogrammetric footprint, centroid, roof height and shared boundaries of the Ditson Building.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460060",
+      "use": "DOITT 339942, BIN 1016138. 867 Broadway, five floors, K4, 1883, block 846 lot 60.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 339942, BIN 1016138",
+      "use": "BBL 1008460060. Tile 3/0_-1 command 218. Main deck, rear recess and two raised roof planes, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 817777, BIN 1016137",
+      "use": "Check shared footprint with pending 865 Broadway on the south.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 817777, BIN 1016137",
+      "use": "Command 33 in 3/0_-1, check adjacent roof bounds and south seam only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 542582, BIN 1016139",
+      "use": "18–22 East 18th Street. Compare adjoining footprint in coarser tile to both west returns.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 542582, BIN 1016139",
+      "use": "Tile 3/0_-1 command 217. Fit rear party walls to registered bends including the 30.3 m tier, leaving the neighbor intact.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
