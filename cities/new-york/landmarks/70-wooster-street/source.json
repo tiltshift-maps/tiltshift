@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/70-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "70–72 Wooster, a single four-story building. The footprint projects to 18.484 by 28.816 m (about 533 m², ignoring inconsistent shape_area), local x south along street at -122.74454 degrees. Straight edges simplified within 5 mm. PLUTO nominal 60 by 95 ft, five homes plus commercial. Footprint roof 52.33 ft = 15.95 m, CityGML 16.4 m taken as parapet, rear 4.30 m deep at 7.8 m and south headhouse to 18.8 m both levels. Command 248 anchor (-.027,.006) alone inside 2 m square. Shift CityGML back about .70 m north and .62 m streetward to footprint. Both levels meet planned 64 at x +9.24 (generated 199 temporarily starts at +9.93 to +9.96 leaving daylight) and 74 at -9.24 except its actual inset (251 wall about -9.26). No generated intrusion requiring cuts. Existing 67 Greene rear tail meets y 14.41 on north part, 57 Greene projection clears by 2.35 m. No cuts. Facade divisions, ironwork, materials, door arrangement, rear sash, skylights and plant estimated. Shadow obscures much of roof and retail fit-out may have changed. No signage, art or imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681201, BIN 1007282, BBL 1004860005",
+      "use": "Photogrammetric corners, orientation, placement and roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860005, BIN 1007282, DOITT 681201",
+      "use": "70 Wooster Street, one D2 building, four floors, 1869 and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681201, BIN 1007282, BBL 1004860005",
+      "use": "Tile 3/-2_-4 command 248, anchor and three roof planes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 147111, BIN 1007281",
+      "use": "64 Wooster common south wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 147111, BIN 1007281",
+      "use": "Compare generated 199 wall and anchor before planned replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 126657, BIN 1007283",
+      "use": "74 Wooster north wall, recess and anchor check, command 251.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 361699, BIN 1007295",
+      "use": "67 Greene rear contact check against existing custom surface.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/70-wooster-street-new_york",
+      "use": "StreetEasy confirms 72 alias, four floors and residential and shop uses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/68d58bb348cfe219ac6363453f369c11-full.webp",
+      "use": "StreetEasy / Zillow, 74 Wooster TH listing, capture year unknown. At right, 72 Wooster over paired doors immediately beside number 74, pale brick piers, gridded mezzanine and dark projecting dentils, white upper sashes and AC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/691f42b4c765ce1ce59e8903/cf6a630d-894e-4501-94e9-2f37f7d1715f/20250108_64WoosterSt-3768.jpg?format=2000w",
+      "use": "ZAR Property NY, building64 gallery, 2025 per filename. Between red 74 and taller 64, nine windows in three groups, dark triangular hoods on middle openings, corbelled pale parapet and wide shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hypebeast.com/2026/9/look-inside-gentle-monster-reimagined-new-york-flagship-store",
+      "use": "Hypebeast September 2026 confirms redesigned store operating at 70 Wooster."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI NYC Orthos 2024, level 20 columns 308741–308744 rows 394202–394204. Pale roof between darker south roof and narrow terrace to north, lowered rear strip, scattered dark rectangular features, deep shadow from southwest. Visual check only."
+    }
+  ]
+}
