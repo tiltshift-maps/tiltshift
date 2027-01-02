@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/161-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "161 West 23rd Street between the Traffic Building (163) and Sinclair house (159). NYC plan in city metres rounds to 7.375 by 30.241, angle -28.98 degrees, about 223 m². PLUTO's nominal 25 by 94 ft building and 4 floors agree broadly. Use CityGML 18.4 m front and 5.8 m rear (8.62 m deep) instead of single footprint height 57.46 ft (17.51 m), interpreting the difference as parapet/cornice. Tile 3/-1_1 command 115 is shifted roughly +0.55 across and -0.75 along local Y. Restore both tiers to footprint x ±3.688, street y -15.12, split y 6.50. Both neighbors planned. Generated 114 east wall x 4.22 to 4.26 leaves temporary 0.53–0.57 m gap, 116 west wall x -3.67 to -3.66 projects about 0.02–0.03 m inside. Retain both untouched. Local 2 m square mask picks only 115 at (-0.015,-0.018), neighboring anchors at (10.26,2.46) and (-7.74,-0.01). No cuts. Original simplified facade, fenestration, awning extent, colors and ornament by eye. Rear openings, parapets, roof strip, curbs and plant are estimates, especially in shadow. Venue finishes may change.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 107893, BIN 1014946, BBL 1007990010",
+      "use": "Position, orientation, party lines, outline and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007990010",
+      "use": "Address, single four-story O9 building, 1925 record and 1989 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 107893, BIN 1014946, BBL 1007990010",
+      "use": "Survey roof tiers, split depth and registration in tile 3/-1_1 command 115.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 187692, BIN 1014947, BBL 1007990011",
+      "use": "159 West 23rd Street east party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 252648, BIN 1014945, BBL 1007990009",
+      "use": "163 West 23rd Street west party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 187692, BIN 1014947, BBL 1007990011",
+      "use": "Check generated east neighbor offset and lower rear connection.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2019/08/IMG_0229.jpg",
+      "use": "Historic Districts Council, Six to Celebrate, 2019. Right of Traffic Building, coral face, dark paired brackets and linked circular frieze, divided upper windows with sill blocks and wider glass below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/159-west-23rd-street/159-west-23rd-street.jpg",
+      "use": "RTL, 159 West 23rd listing, capture year unknown. Left of 159, twin upper bays, taller lower pair, three broad glazed divisions below, gold recessed door and separate glazed entrance numbered 161."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/163-west-23rd-street/163-west-23rd-street.jpg",
+      "use": "RTL, 163 West 23rd listing, capture year unknown. Immediately east of 163, dark navy paneling, curtained opening and pale striped awning with wine fringe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dreamhospitalitygroup.com/petite",
+      "use": "Dream Hospitality Group, 2026 events. Current use and address confirmation for PETITE at 161 W 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024. North-up level 20 rows 394123–394125 columns 308761–308763. Narrow pale roof east of white roof with paired skylights, transverse dark band toward street and small rectangular elements, rear largely shaded. No tracing or dimensions."
+    }
+  ]
+}
