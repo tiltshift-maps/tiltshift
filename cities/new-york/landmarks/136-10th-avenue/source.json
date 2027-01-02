@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/136-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1908 S4, four dwellings over a commercial floor. NYC polygon in pack metres rounds to 29.18 deep by 13.36 front at -29.14659 degrees, including collinear north point. Use polygon over rounded PLUTO building dimensions. Roof 68.07 ft (20.75 m), CityGML 20.8 m with front north, south and rear groups at 24.7, 24.4 and 25.2 m. Both levels translate those groups about -0.55 x and +0.74 y locally to align the surveyed shell. Replace only command 45 near (0,0.03). Batch mesh 134 meets y=-6.68 to within 0.002 m on the shared run. Solo preview shows generated command 42 at y=-7.43 to -7.40 (12.7 and 4.4 m), leaving a temporary gap. Removed the north cut that opened the 37.2 m tower up to 16.45 m above our roof. Both meshes keep the full street front and return at x=-14.03 onto command 72. Follow the 24.4 m podium to x=-10.95, tower to x=2.06 and 4.3 m wing to rear, y=5.945 to 5.972 to 5.915 instead of survey y=6.68. Fit the headhouse, chimney backs and parapets there and move four vents inward 0.40 m. Neither neighbor anchor (0.74,-10.15 or 0.78,17.5) is masked. Estimated floor heights, colors, sash and escape details, plain commercial openings, rear bays, flues and roof lights. No mural or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 814379, BIN 1012555, BBL 1007160004",
+      "use": "Photogrammetric boundary, center, height, year and lot match",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007160004",
+      "use": "Address, age, floor and unit counts and building class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 814379",
+      "use": "Tile 3/-3_1 command 45, anchor, roof tiers and registration",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 643834, BIN 1012554",
+      "use": "Planned 134 Tenth Avenue shared boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 643834",
+      "use": "Command 42 south neighbor anchor and both offset walls",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1114996",
+      "use": "Command 72 north neighbor anchor and survey intrusion at shared wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1114996, BIN 1088185",
+      "use": "Identify the adjoining north building at command 72 for wall alignment",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/10057/136-10-Ave-New-York-NY-10011/",
+      "terms": "reference-only",
+      "use": "PropertyShark 2026 listing, alternate address 136–138 on same parcel."
+    },
+    {
+      "kind": "reference",
+      "url": "https://816newyork.com/b/manhattan/136-10-avenue",
+      "terms": "reference-only",
+      "use": "816 New York, October 2026 building and permit history check."
+    },
+    {
+      "kind": "reference",
+      "url": "https://artreview.com/news-27-feb-17-lisson-gallery-open-second-new-york/",
+      "terms": "reference-only",
+      "use": "ArtReview 2017, Lori Bookstein and later Lisson gallery identity at 136."
+    },
+    {
+      "kind": "reference",
+      "url": "https://lisson.com/contact",
+      "terms": "reference-only",
+      "use": "Lisson current public NY locations on West 24th, so retain building name by address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.meer.com/attachments/b275534853e76083d9f2950bc054d25c387e733e/store/fill/410/308/e667bc026c16bdcdcdf03a93c15ec44c2de6888c72497cea3eb4d19618c9/Emily-Jacir-AP-3852-from-ex-libris-2014-Translation-and-painted-mural-25-x-50-feet-136-Tenth.jpg",
+      "terms": "reference-only",
+      "use": "Meer / Alexander and Bonin, 2014 street photo of 136 Tenth Avenue. Four openings per upper floor, central long lintel, staggered iron stairs, white base and pale south wall with small rear openings. Artwork omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f5/f5369b213a4cc73cf381054f9463cb8f36d3f7fd/456-west-19th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, capture year unknown, viewed 2027. Immediately right of the curved corner condominium, deep red brick, projecting charcoal cornice, keystones, white gallery surround."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/456_West_19th_Street.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons 2011, right edge shows chimney cluster and pale keyed lintels on red wall beside corner building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024, level 20 rows 394120–394122 columns 308729–308731. Pale long roof south of curved corner, prominent front north enclosure, narrow south projection and dark rear rectangles beside taller rooftop box. Qualitative only."
+    }
+  ]
+}
