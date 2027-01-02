@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/857-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "857 Broadway (also 25 East 17th Street), Manhattan. Four floors on the NYC photogrammetric plan, projected into pack metres with collinear intermediate points merged. East 17th run 31.49 m, chamfer 2.69 m, Broadway face 6.16 m, rear 7.96 m and north 31.56 m. Roof 63.68 ft or 19.41 m. Target tile 3/0_-1 command 222 anchor (+0.03,-0.03) alone in a 2 m square. No matched CityGML used for 857. Planned 859 Broadway and 23 East 17th meet the NYC north and rear lines respectively at both levels. Their generated surfaces shift roughly +0.12 east and -0.93 north, intruding about 0.75 and 0.54 m perpendicular to those lines. Two parcel-interior strips clip survey intrusions only. No custom neighbor abuts in the supplied projection. Estimated floor divisions, window intervals, castings, storefront subdivisions, escape, brick stack sizes, rear roof access and mechanical forms. Roof objects interpreted qualitatively, highest cap 21.65 m at both levels. Photos used only for visual facts.\n\nFinal wall check, 2027-01-02. The block includes 23 East 17th Street and 859 Broadway (Edwards House). Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 39152, BIN 1016122",
+      "use": "Target BBL 1008460019. Photogrammetric plan, corner, party lines, location and 63.68 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460019",
+      "use": "857 Broadway, block 846 lot 19, one four-story O5 building, recorded year 1847.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 224102, BIN 1016123",
+      "use": "859 Broadway shared north edge check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121",
+      "use": "23 East 17th Street rear party wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 224102",
+      "use": "Tile 3/0_-1 command 223. Check generated 859 Broadway intrusion along north edge.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315",
+      "use": "Tile 3/0_-1 command 221. Check generated 23 East 17th intrusion along west edge.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC Ladies’ Mile Historic District report pp. 50–51. Block 846 lot 19, converted Goelet dwelling, 1884 cast-iron front with one-bay return and rear extension, paired and tripartite projecting windows. Historic paint superseded by recent photographs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/12987/857-Broadway-New-York-NY-10003/",
+      "terms": "reference-only",
+      "use": "PropertyShark alternate address 25 E 17th St only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://jsmculture.com/2026/10/23/pret-club-union-square-frank-ape-brand-playbook-2026/",
+      "terms": "reference-only",
+      "use": "JSM Culture, October 2026. Pret at 857 Broadway on the East 17th corner, upstairs space."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:857_Broadway.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011. Street corner, columned entrance, gridded storefront transoms, two projecting side bays, fire escape stair direction. Temporary boarding omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_Manhattan_May_2025_001.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, May 2025. Staggered stair windows, long brick side, high and low landings and black sash divisions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_Manhattan_December_2025_002.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, December 2025. Three Broadway bays with ochre ribbed pilasters, single corner bay, deep bracketed cornice and brick chimney caps."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308773–308776 rows 394148–394151. Pale clipped roof against dark north neighbor, raised rear cluster, smaller fixtures along edges, open eastern roof. Visual reference only."
+    }
+  ]
+}
