@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/540-west-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "+Art at 540 West 28th Street. 2009 NYC records, 13 levels with retail. Rotated -29.482 degrees, 37.87 m frontage and 18.97 to 20.16 m depth including two court jogs. CityGML translated -0.55 m along and +0.74 m across to match the footprint. Roof survey 41.1 m versus footprint 133.21 ft (40.60 m), 3.88 m front recess above 28.5 and 34.2 m tiers, mechanical screen 44.6 and bulkhead 45.8 m. Mask only around command 98 at about (0,0.01). West x -18.82 preserves surveyed 0.06 to 0.21 m seam to planned 547 West 27th. Temporary generated wall x -18.48 to -18.33 overlaps by 0.34 to 0.49 m below 22.6 m, left intact for replacement. East generated face at least 0.75 m clear. Estimated floor spacing, entry bay, simplified bullnose trim and metal panels, parapets, roof plant, terrace planting and pergola. Rear glazing inferred, no attempt at individual private terrace fittings.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1112124, BIN 1088126",
+      "use": "Photogrammetric outline, placement and roof comparison",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006997502",
+      "use": "Address, 13 floors, age and single building lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1112124, BIN 1088126",
+      "use": "Tile -2_2 command 98 roof levels, mask anchor and setback geometry",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 317859, BIN 1012403",
+      "use": "Check planned west party line at 547 West 27th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 317859, BIN 1012403",
+      "use": "Command 95 temporary projection at west wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 816668, BIN 1012405",
+      "use": "Command 94 east clearance check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gf55.com/images/projects/multi-family-residential/art/art-02.jpg",
+      "use": "GF55 Architects, undated street photograph. Stepped brick street wall, paired end windows and higher west pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gf55.com/images/projects/multi-family-residential/art/art-03.jpg",
+      "use": "GF55 Architects, undated street photograph. Number 540 on projecting dark canopy, rounded clay reveals, offset mullions and riveted plates."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gf55.com/images/projects/multi-family-residential/art/art-04.jpg",
+      "use": "GF55 Architects, undated street photograph. Front view confirms double doors between tall glazed bays and alternating plates."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/45630569a002909377310034cc4cabb9-full.webp",
+      "use": "Sotheby’s International Realty via StreetEasy, undated photograph. 540 lobby, paired planters, transoms and glass retail doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/02/020729f215b9373c9c4646d9d14c84001a423533/art-540-west-28th-street-00.jpg",
+      "use": "CityRealty, undated oblique photograph. Blank east flank, asymmetric brick shoulders, charcoal setback facade and rooftop shade structure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/art-540-west-28th-street/43775",
+      "use": "CityRealty 2026 transactions and +ART condo identity, public completion dated 2010."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394094–394097 columns 308734–308737. Long stepped roof between pale neighbors, west headhouse, east fan enclosure, central plant and rear court."
+    }
+  ]
+}
