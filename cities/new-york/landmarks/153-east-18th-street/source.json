@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/153-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Easton, 153–155 East 18th Street. City of New York footprint projected on the city grid gives 12.825 m frontage, 23.818 m depth and an 8.67 m rear wing with two indented light courts. PLUTO gives 42.33 by 79 feet and six floors. City records give 1902, listings differ. Nominal 68.56 ft roof (20.90 m). Used tile 3/1_-1 surveyed tiers 22.5 and 24.6 m for crown and stair head, estimating deck at 21.84. Local X east along street at -28.5874 degrees. Corrected CityGML shift (+0.55,-0.74 m) to footprint including headhouse. Both meshes fit west edge only from x=-6.324 to -5.805 through -5.790 at command 18's 16.1 m wall, keeping street y=-11.025. East edge at x=6.501 meets planned 157 from y=-9.58 to -5.14. Temporary generated face x=7.06 to 7.08 leaves a gap, no intrusion. No cuts. 1.4 m square replacement at command 111, nearest other anchor over 9 m away. Guessed bow depths, colors, sash and floor proportions, escape, ornament, rear and court windows, coping, roof glazing and vent. Photos used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 690601, BIN 1017881",
+      "use": "Photogrammetric footprint, orientation, position, nominal roof and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740036",
+      "use": "One six-story apartment house, address, frontage and depth checks",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 690601",
+      "use": "Tile 3/1_-1 command 111 roof tiers and anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 597728, BIN 1017882",
+      "use": "157 East 18th Street shared east wall line from projected planned footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 597728",
+      "use": "Command 110 temporary eastern wall clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 155812",
+      "use": "Command 18 western generated wall fit and roof height check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:153-155_East_18th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2012. Six bays, red brick, paired bows, central escape, arched second floor and oval sidelights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:145-153_East_18th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2010. At right beyond lower red house, light rusticated base and console below projecting horizontal belt, street alignment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024, level 20 columns 308787–308789 rows 394153–394155. Pale roof, stepped neck, east headhouse with dark top and rear vent between lower west roofs and broad dark east roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/the-easton-153-east-18th-street/5347",
+      "use": "CityRealty 2026 text. The Easton name and 155 alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/8416097-153-east-18-street-hh",
+      "use": "StreetEasy listing checked for street number range and six stories. No map used."
+    }
+  ]
+}
