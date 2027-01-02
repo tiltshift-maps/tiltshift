@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/79-leonard-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "79–81 Leonard Street, one 1861 loft. NYC footprint in pack metres is 16.72 by 29.28 at -30.871 degrees, 80.7 ft (24.60 m) roof reference used for cornice. CityGML main roof 23.3 m, last 2.77 m of depth at 6.1 m, L-shaped front east bulkhead 27.5 m. Register the roof faces 0.56 m west along the facade and 0.72 m back from the street to match the footprint. Keep west x -8.357 to -8.366 at planned 75 Leonard even while generated command 121 projects 0.56–0.59 m inside and forward. On east only, carry wall from surveyed x 8.365 to 8.357 out to existing 83 Leonard mesh x 8.806 to 8.780 (both levels), retaining y -14.637 street datum. Rear clear of Franklin models. Replace only command 123 at local (0.015,-0.003), no cuts. Estimated story subdivisions, marble profiles, colors, stairs, escape, glazing and occupancy, rear windows and roof fittings. Bright aerial makes rear drop uncertain, retained survey break. No photos sampled for geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49387, BIN 1001886",
+      "use": "Survey perimeter, datum, facade line, bearing and roof height of 79–81 Leonard.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740005",
+      "use": "79 Leonard lot label, S9 class, five floors, 1861 and single building check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49387, BIN 1001886",
+      "use": "Tile -3_-5 command 123, anchor and roof tier geometry.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 331573, BIN 1001888",
+      "use": "Shared west edge with planned 75 Leonard.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 331573, BIN 1001888",
+      "use": "Command 121 temporary generated encroachment check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 788072, BIN 1084419",
+      "use": "Identify adjoining 83 Leonard command 128 for east mesh fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ctaarchitects.com/leonard-street",
+      "use": "CTA Architects restoration account, 79–81, Tuckahoe marble and replacement balusters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c0194fdc1c785b00cdf15a/1690311410848-JYMIRQ9QKE2JR627RDF0/color+2-15.jpg?format=1000w",
+      "use": "CTA Architects, 2023 upload, capture year unknown. West oblique, fluted pale columns, dark stepped doors, paired display bays and second-story balusters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/64c0194fdc1c785b00cdf15a/1690311410876-JI90YVJIROAL0EHENDDE/color+2-3.jpg?format=1000w",
+      "use": "CTA Architects, 2023 upload, capture year unknown. East oblique, 81 transom, white cross-braced escape, alternating segmental and pointed hoods across two triples with a bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dddd.pictures/about/",
+      "use": "D. D. D. D. gallery reports its current space at 79 Leonard since 2025."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI orthophoto 2024, level 20 rows 394225–394227 columns 308731–308734. Pale roof between gray roof and narrow 83, paired central raised lights, darker rear east enclosure and street east bulkhead, small west vents. Visual only."
+    }
+  ]
+}
