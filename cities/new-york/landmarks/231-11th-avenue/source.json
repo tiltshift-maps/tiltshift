@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/231-11th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1913 B&O Building, lot 70. NYC perimeter simplified at collinear points to 107.64 x 20.49 m at -28.996 degrees. PLUTO 231 11 Avenue, nine levels including mezzanine. Tile 3/-3_2 command 5 centered at local (0.02,-0.02), alone in 6 m square mask. Corrected CityGML about -0.55 along and +0.74 across to retain footprint at both scales. DSNY command 2 at (-44.63,-23.12) ends y=-11 vs our -10.245 along south, leaving 0.76 m survey seam below 21.3 m. No overlap, cut, custom or pending neighbor. Main deck 32.2 m, north houses 37.1 to 37.6, south complex 39.4 per roof faces vs 38.93 m footprint attribute. South volume split into estimated tank and stair head below same maximum. Bay spacing, floor divisions, finishes, pediments, loading stages, louvers, equipment and less visible rear and west details estimated. Omit temporary advertising and signs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 91300, BIN 1075683",
+      "use": "NYC photogrammetric perimeter, orientation, center and height check on BBL 1006700070.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006700070",
+      "use": "Lot identity, address, construction date, floor count and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 91300, BIN 1075683",
+      "use": "Registered roof planes and heights, survey anchor at 3/-3_2/5.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 420075, BIN 1012267",
+      "use": "Adjacent DSNY generated edge and anchor check only, BBL 1006700050, 3/-3_2/2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.northriverco.com/portfolio_page/b-o_building/",
+      "use": "North River Company current name and operation at 610 West 26th Street, including Printed Matter and Bedrock."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=78",
+      "use": "NYC LPC West Chelsea designation, 2008. Historic 239–243 Eleventh Avenue and 600–626 W 26th on lot 70. Reinforced concrete, 21 by four bays, eight stories plus mezzanine, cornices and roundels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images2.loopnet.com/d2/3c0eiqH7Gebgib5dEZ8-yiKtitjsr1c6m-NzrIvbVKc/document.pdf#page=1",
+      "use": "North River Realty leasing address 231 11th Avenue, Bedrock at southwest corner of 26th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.harlemrivercrossways.com/blog/wp-content/uploads/2022/06/WSRR-165..jpeg",
+      "use": "Harlem River Crossways March 2021 northeast street photo. Small punched windows, dark gridded mezzanine with clipped corners and vents, stages, rails, paired storefront and entrance canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.harlemrivercrossways.com/blog/wp-content/uploads/2022/06/WSRR-165-2.jpeg",
+      "use": "Harlem River Crossways August 2021 southeast street photo. DSNY screens lower south wall, cream banding at corners, prominent upper cornice and shallow gable with circular inset."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.northriverco.com/wp-content/uploads/2015/03/Bedrock_featured.jpg",
+      "use": "North River Company, file dated 2019, capture year unknown. Avenue sash divisions, narrow keystones, tower corbels and deep dock shadows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308726–308730 rows 394095–394100. Long pale roof, four street-edge houses with equipment between, round dark tank on central rear mass next to separate white DSNY roof."
+    }
+  ]
+}
