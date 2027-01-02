@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/150-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1960 D6 building, 220 residential units in PLUTO. Local X along East 18th at -29.101 degrees. NYC plan spans 59.00 by 27.87 m with recessed west range and open balcony corner. Vertices rounded to mm and straight runs consolidated. Footprint roof 37.77 m nominal. Prefer distinct CityGML west 35.9 and east 38.6 m tiers, headhouses 40.6, 41.2 and 43 m, highest tank assembly 48.2 m. Interpret the high square survey faces surrounding 45.6 m as an approximate envelope, using a round wooden tank on a square support per aerial. Roof finishes, vents, railing profiles, colors, shop and entry positions and glazing are estimates. Assume 13 floors west vs 14 east from roof difference, 2.63 m typical pitch. Rear windows speculative above neighboring tiers. Generated east edge x25.8 vs footprint 25.26 and front y12.51 vs 13.27 indicate about +0.55,-0.75 m registration error. Corrected both levels to plan and shifted roof details back accordingly. Shared line with planned 194 Third at y -14.60 from x .725 to 22.959. Its generated 8.8 to 16.1 m adjoining tiers currently end at y -15.29 to -15.37 leaving a temporary 0.69–0.77 m gap, no intrusion. No cuts. Replacement square 3 m at origin catches only target anchor (-.01,-.01), neighbor at (9.96,-18.14).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 379111, BIN 1017857",
+      "use": "Target perimeter, orientation, 123.9 ft roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008730040",
+      "use": "Target lot and address, class D6, year and fourteen floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 379111, BIN 1017857",
+      "use": "Command 45 in 3/1_-1. Wing elevations, roof equipment tiers and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 492522, BIN 1017856",
+      "use": "194 Third Avenue shared boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 492522, BIN 1017856",
+      "use": "Command 50, compare generated southern neighbor tiers and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/21/214573266fe628f10ec17420b2857004168dbc6c/150-east-18th-street.jpg",
+      "use": "CityRealty, year unknown. Third Avenue corner with five broad triplet stacks, a slim end stack and light slab edges on open rail balconies. Temporary scaffolding omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/efef1f69d81d801b5d5453893f645461d389b75c.jpg",
+      "use": "Compass, year unknown. East 18th entrance close view shows dark flat marquee and pale supports below stepped buff brick, bronze picture windows with split outer sashes and off-center grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/150-east-18-street-new_york",
+      "use": "StreetEasy current rental identity, former Gramercy Green name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/150-east-18th-street-manhattan-1008730040",
+      "use": "Pigeon HPD summary December 2026 confirms continued residential use, 138–150 East 18th and 196–202 Third Avenue aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/150-east-18th-street/19",
+      "use": "CityRealty building identification, garage, marble entrance and landscaping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 columns 308786–308790 rows 394154–394157. Dark west roof with solitary prominent hood, lighter deep corner roof, round tank near inside step, angular plant cluster and lower roofs south. Visual observations only."
+    }
+  ]
+}
