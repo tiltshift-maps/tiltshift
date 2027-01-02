@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/123-watts-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "123 Watts Street, Manhattan. NYC 1940 record, four floors. Projected vertices give 7.703 by 23.255 m (179.1 m\u00b2, consistent with PLUTO 25 by 75 ft, used polygon over inconsistent shape_area), -7.47 degrees. Tile 3/-3_-4 command 106 anchor (-0.022,0.007) in building axes, isolated by 2 m square. CityGML east by ~0.24 and south by ~0.88 m, returned to plan including Watts y=11.627 and east x=3.852 shared with planned 16 Desbrosses. Generated 139 starts at x=4.07 to 4.12, leaving temporary clearance, no intrusion. West fitted ~0.015 m inward to x=-3.836 at custom 465 Greenwich. Its front trim reaches x=-3.356 at base and -3.396 upstairs in detail, base pier -3.396 in overview, so last 0.327 m of jamb relieved around trim. Rear gap about 3.07 m. No cuts. Tile roof planes 7.3, 16.4, 20.6 m with estimated stair front transition at footprint height 60.99 ft (18.59 m), small vents to 21.20 m. Bay widths, glazing, bands, rail, roof fixtures, deck, rear windows and lighting estimates. Four occupied groups across 20 main front and rear groups, stable at both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102722, BIN 1002930",
+      "use": "City of New York. BBL 1002250004, assignment plan, centroid, axis and roof cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002250004",
+      "use": "City of New York. 123 Watts Street, BIN 1002930, DOITT 102722. Four floors, class O8, frontage and age cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102722, BIN 1002930",
+      "use": "City of New York. BBL 1002250004. Roof levels, step positions and replacement anchor from command 106.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 301756, BIN 1088434",
+      "use": "City of New York. Adjoining 16 Desbrosses footprint for east seam only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 301756, BIN 1088434",
+      "use": "City of New York. Check generated east neighbor clearance at command 139.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/0/3c96d6c0-1cfb-4c44-bad2-80dd32eca81a/origin.webp",
+      "use": "Compass, July 2023 listing exterior. Charcoal painted brick, five stacked panes over recessed left door, four triple windows above basement lights, brown lower aprons and rooftop rail. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/homedetails/123-Watts-St-Unit-Undisclosed-Manhattan-NY-10013/1360228484202969705_lid/",
+      "use": "Compass 2023 listing, address and four-storey live/work use with roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00225/0004.jpg",
+      "use": "NYC Department of Records Municipal Archives via 80s.nyc, 1980s tax photograph. Block 225 lot 4 placard, stepped left stair bay and four right openings in older light finish. Historical identification only, no reuse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/123-watts-street-new_york",
+      "use": "StreetEasy completed building record, four stories at 123 Watts, 2023 sale."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 rows 394200\u2013394202 columns 308720\u2013308722. Narrow dark roof west of green expanse, inset front deck, pale pair on eastern strip, dark transverse rear feature and shadowed tail. Visual interpretation only."
+    }
+  ]
+}
