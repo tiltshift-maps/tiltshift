@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/117-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Margarita at 117 Waverly Place. NYC footprint rotated into street axes (-32.783881 degrees), 8.236 m frontage, 26.701 m depth and 18.02 m roof from 59.13 ft. Retained both court offsets and diagonal return, omitting two intermediate collinear points. PLUTO supports five floors and one building. Tile 3/-2_-2 anchor 424 is within 4 cm of origin, anchors 425 and 411 outside the 2 m square replacement. No custom neighbors in local overlay. Meet planned 119 along west front and rear wings, planned 115 along east front wing at both levels. Generated 119 agrees within tile rounding. Generated 115 CityGML lies about 0.61 m away across the block face and projects about 0.70 m streetward. Leave temporary gap for planned footprint alignment. No cuts. Estimates include relief, colors, floor divisions, stoop and cornice heights, rear and court openings, AC boxes, low roof lights, stacks and stair enclosure (19.78 m maximum). No photo measurements or copied assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 104064, BIN 1008948",
+      "use": "Photogrammetric outline, position, shared walls, replacement and 59.13 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530038",
+      "use": "117 Waverly Place, one 1880 five-story C4 building, 12 residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 42213, BIN 1008949",
+      "use": "Check planned 119 Waverly Place party line and generated anchor only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 692086, BIN 1008947",
+      "use": "Check planned 115 Waverly Place party line and generated anchor only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 692086",
+      "use": "Check offset of 115 Waverly Place generated surfaces only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/the-margarita-117-waverly-place/3292",
+      "use": "CityRealty, checked 2027. Current rental name, address and five floors. Defer to city records for age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storymaps.arcgis.com/stories/1899ed0df9a6433aafd3677c0d685db8",
+      "use": "Village Preservation, French Flats (2025), 117 Waverly Place section. The Margarita, 1880 neo-Grec apartments. Carousel identifies the first two street photos as current at publication and circa 2020."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/1899ed0df9a6433aafd3677c0d685db8/resources/S2bHBVQ6wu9_cEGA_IxNE.jpg?w=900",
+      "use": "Village Preservation, French Flats, published 2025 (capture date unspecified). Frontal view shows two stone-base windows flanking a raised central entry, iron rails, basement grilles, four dark one-over-one sashes per upper floor and projecting air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/1899ed0df9a6433aafd3677c0d685db8/resources/1XHxARoocFVkbLVZP_59z.jpg?w=900",
+      "use": "Village Preservation, French Flats, circa 2020. Oblique view shows red brick, slightly advanced central pair, continuous sill and lintel courses, paired brackets below raised central tablet and corner crests."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, NYC Orthos 2024, level 20 columns 308748–308750 rows 394166–394168. Pale roof between the tan deck and the narrower adjoining roof, side recesses, broad garden end, prominent raised feature back from street and smaller edge projections. Equipment functions uncertain."
+    }
+  ]
+}
