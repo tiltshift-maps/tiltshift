@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/20-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Gramercy House, 20–24 East 20th Street. One 1903 loft building on block 848 lot 59. NYC polygon projected into city metres gives 22.899 by 22.850 m at -28.888 degrees about its center. Used actual corners over inconsistent area and PLUTO depth fields. Deck at 90.34 ft (27.54 m), CityGML rim 28.1 and two east heads 30.7/30.8 m. Command 12 is centered about +0.55,-0.75 m in frontage axes relative to footprint. Recentered roof including heads to match street and east party line with planned 26 East 20th. Command 14 stands about 0.53 m clear pending replacement. West wall follows supplied 894 Broadway custom edge within rounding (up to 0.017 m inset), retaining front corners. Only generated command 11 intrudes there, clipped inside west parcel edge to local x -10.85 through y 9.61. Central 3 m mask captures only command 12 near (0,-0.02). Floor divisions, trim relief, sash and storefront colors, rear openings, skylight dimensions and small rooftop vents are interpretive. No lettering. Original MIT geometry, NYC inputs retain city terms.\n\nFinal wall check, 2027-01-02. The block includes Goelet Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 836910, BIN 1016183",
+      "use": "Target BBL 1008480059. Photogrammetric outline, center, rotation and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480059",
+      "use": "20 East 20 Street lot identity, six floors and 1903 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 836910",
+      "use": "Tile 3/0_-1 command 12, roof heights, bulkheads and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 777417, BIN 1016182",
+      "use": "Planned 26 East 20th west boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 777417",
+      "use": "Command 14 east clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 696385, BIN 1016184",
+      "use": "Identify 894 Broadway at west party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 696385",
+      "use": "Command 11 west intrusion check and cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/the-gramercy-house-20-east-20th-street/22003",
+      "use": "CityRealty current co-op identity, alternate address range and relationship to Roosevelt birthplace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/fd/fd1b1458f70c327aa1b7e57456e4f91c667b6388/the-gramercy-house-20-east-20th-street-00.jpg",
+      "use": "CityRealty street photograph 00, capture year unknown. Four broad triplets, dark sash, pale belts over the store and third floor, green projecting crown and center display glazing between paired doorways."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npf-prod.imgix.net/uploads/Theodore_Roosevelt_Birthplace_from_west_2022-06-13-203820_dvxc.jpg?auto=compress%2Cformat&fit=max&q=80&w=900",
+      "use": "National Park Foundation street photograph of Roosevelt birthplace, 2022 asset, capture year unknown. At upper left the east return of 20–24 rises above its recessed neighbor with blank rough brick over smooth brownstone and a dark coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Theodore_Roosevelt_Birthplace.jpg/960px-Theodore_Roosevelt_Birthplace.jpg",
+      "use": "Wikimedia Commons, Theodore Roosevelt Birthplace, undated here. Upper right shows the adjoining loft’s high brownstone side facing the entry court, with lighter brick beyond its cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/ad/ad8984774af86f8f3f0361b2d21ddf920364a80e/the-gramercy-house-20-east-20th-street-01.jpg",
+      "use": "CityRealty interior photograph 01, undated. A pitched glass skylight with repeated narrow ribs spans the loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 685–686, block 848 lot 59. Snook & Sons 1902–03, 20–24 frontage, iron-spot brick, pilaster grouping, double entrances, sash, metal Doric crown and paired elevator heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394143–394145 columns 308777–308779. Pale square roof east of high white Broadway roof, long transverse skylight, east projections and small scattered fixtures. Set forward of reddish Roosevelt roof. Visual comparison only."
+    }
+  ]
+}
