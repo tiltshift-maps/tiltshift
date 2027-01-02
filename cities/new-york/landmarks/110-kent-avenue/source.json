@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/110-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Freestanding former Eugene Doherty Rubber Works at Kent and North 8th. PLUTO records one three-story O5 building, 1925 with 2005 alteration, nominal 50 by 100 feet. Age is an administrative value. Projected NYC vertices give 29.95 by 14.93 m after merging collinear points and rounding to cm, long axis -39.176 degrees. Roof field 39.8 ft (12.13 m) taken as parapet. Tile 3/5_-4 command 0 has an 11.8 m L and 6.4 m lower return. Its envelope is shifted about +0.67,-0.63 m in building axes relative to the current footprint. Registered both tiers back to footprint, retaining the 18.25 by 3.87 m lower roof. Anchor within 3 cm of origin, only one in 4 m square replacement. No adjoining walls, cuts or nearby custom masks crossing lot. Estimated window spacing and trim by eye, particularly inferred rear and park elevations, single tall openings below lower roof, fire escape layout, roof access core (14.77 m overall), equipment and height and material of the dark gridded deck cover. Simplified roof edges and service areas. No signage reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 25894, BIN 3061864, BBL 3023160049",
+      "use": "Photogrammetric outline, center, orientation, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 25894, BIN 3061864, BBL 3023160049",
+      "use": "Split roof levels and notch in tile 3/5_-4 command 0, corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023160049, DOITT 25894, BIN 3061864",
+      "use": "Brooklyn block 2316 lot 49, address, class, floor count, recorded age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.crexi.com/assets/1637665/9a122a74da93469aa032e08a778fd0ba_716x444.jpg",
+      "use": "Crexi listing 1637665, undated street photograph, viewed 2027. Sunny oblique view confirms red brick, central upper blank, brown four-leaf opening and park railings on either side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2022/06/110KentAvenue-WilliamsburgNewYork_Jon_Smilowitz_DouglasElliman_Photography_95490253_WEB.jpg",
+      "use": "Commercial Observer, Jon Smilowitz / Douglas Elliman, 2020 EXIF, published 2022. Kent and N 8th signs, stepped left door, two tall openings left and three right of broad opening, seven sash windows then six, tie plates and pale cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/doherty/P1160749.JPG",
+      "use": "Forgotten New York, Kent Avenue 2022 walk. Corner view shows side windows, projecting iron fire escape, ladder and upper roof projection."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/doherty/P1160750.JPG",
+      "use": "Forgotten New York, 2022 walk. Curved metal nameplate and brick dentil detail, lettering omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/2023/06/kent-avenue-2022-part-1/",
+      "use": "Forgotten New York, 2023. Identifies former Eugene Doherty Rubber Works and Biba’s at 110, historical association with 112 Kent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nmrk.com/properties/110-kent-avenue-williamsburg-lease",
+      "use": "Newmark listing, undated, reviewed 2027. Commercial property at 110 Kent, North 8th by Marsha P. Johnson Park, with roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/110-kent-ave-brooklyn-ny-11249/42293048/",
+      "use": "Marcus & Millichap via Showcase, 2026 sale offering. Continued presence as a commercial building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2022/06/marceau-hotel-110-kent-avenue/",
+      "use": "Commercial Observer, 2022. Marceau was a proposed use, not assumed to be the present name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394212–394214 columns 308858–308860. Independent park-side building, long dark gridded cover with central recess, pale Kent edge and lower southwest roof, light square feature near the elbow. Qualitative only."
+    }
+  ]
+}
