@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/123-remsen-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Charles Condon House, historically 121–123 Remsen, longtime Brooklyn Bar Association clubhouse. One constructed footprint and one office building on lot 10. PLUTO records three floors and 1856, while Ariel describes an 1870s house with four floors. Date unresolved. Modeled three brick stories over an exposed basement plus occupied mansard. The projected city polygon reduces to 12.78 × 27.19 m at -19.52 degrees (under 1 cm rectification), including low rear hall beyond the PLUTO building depth. Footprint roof 16.05 m. Used the more detailed tile's 16.6 m main roof, 6.5 m rear and 20 m notched rooftop structure. Registered CityGML about 0.42 m west and 0.80 m back toward the yard to restore the surveyed party lines and front. West shared run about 15.59 m, east 15.07 m. Planned 117's generated face temporarily intrudes 0.39–0.43 m, 125 aligns to within 3 cm. No cuts. Only command 338 at local (0.01,-0.02) inside 1 m square mask. Estimated stoop, trim, window dimensions, mansard curve, parapets, rear openings, vent and duct details. Blank party walls. No signage or flag artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 84518, BIN 3002072, BBL 3002490010",
+      "use": "Photogrammetric perimeter, orientation, placement, 52.6647524 ft roof cross-check and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 84518, BIN 3002072, BBL 3002490010",
+      "use": "Roof tiers and penthouse in 3/-1_-10 command 338.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490010, DOITT 84518, BIN 3002072",
+      "use": "Brooklyn block 249 lot 10, address, class, year and story check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 579325, BIN 3002073",
+      "use": "West shared boundary check at planned 117 Remsen.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579325, BIN 3002073",
+      "use": "Check existing west generated wall at command 339.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843329, BIN 3002071",
+      "use": "East shared wall at planned 125 Remsen, command 302.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arielpa.nyc/assets/img/news/press-834.png",
+      "use": "Ariel Property Advisors, published April 2026, capture date unknown. Street photograph shows red brick between pale rusticated strips, paired segmental windows with individual air conditioners, wood doors under columned pediment, broad pink stone steps and gray mansard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynbar.org/userassets/BROOK/BROOK/userimages/p2_123_Remsen_photo%203_15_1918.jpg",
+      "use": "Brooklyn Bar Association, 1918 newspaper street photograph. Historic 121–123 double frontage with one center entrance, arched middle dormer under a raised crest and flanking triangular hoods. Earlier front fence absent in recent view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arielpa.nyc/news/press-releases/ariel-property-advisors-marketing-historic-brooklyn-bar-association-headquarters",
+      "use": "Ariel Property Advisors, April 2026. Identity, address, sale offering, fourth level and basement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynbar.org/?pg=News&blAction=showEntry&blogEntry=153089",
+      "use": "Brooklyn Bar Association, October 2026. Departure from 123 Remsen announced, hence historic house name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394315–394317 columns 308765–308767. Dark main roof between light neighbors, raised offset block on east half, stepped back edge and deeply shadowed rear with bent light run and small equipment toward west. Qualitative only."
+    }
+  ]
+}
