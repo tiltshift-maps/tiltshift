@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/20-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Taylor Building, 20–26 West 22nd Street. One 16-story office and store building on block 823 lot 55. City of New York Open Data. Simplified collinear footprint points to 31.114 by 27.186 m at -29.01 degrees. Tile 3/0_0 command 118 anchor within 0.03 m of origin, sole hit in 5 m square. Registered CityGML by -0.55 m along frontage and +0.74 m toward street. Deck 60.5 m plus parapet and cornice to 61.12 m (BUILDING 201.07 ft or 61.29 m), west, central and east houses 64.8, 64.5 and 64.7 m. Both levels meet planned 28 West 22nd on x=-15.56 for 26.66 m and 15 West 21st on x=15.56 for 24.01 m. Temporary generated 117 intrudes by about 0.01–0.02 m, 120 leaves 0.51–0.56 m gap. No clipping, no adjoining custom mesh. Estimated floor spacing, relief, colors, rear and side openings, roof plant, steel supports and tank sizes including 73.99 m maximum. Street photos and orthophoto for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 509438, BIN 1015540",
+      "use": "Photogrammetric outline, orientation, shared boundaries, anchor mask and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230055",
+      "use": "Lot 55, 20 West 22 Street, O6 office, 16 floors and 1911 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 509438",
+      "use": "Command 118 roof heights and profiles registered to BUILDING.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 450428, BIN 1015541",
+      "use": "Shared west boundary with planned 28 West 22nd, command 117.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 223070, BIN 1015531",
+      "use": "Shared east boundary with planned 15 West 21st, command 120.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 223070",
+      "use": "Check temporary east wall gap against command 120.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 843–844, block 823 lot 55. Taylor Building 20–26, Louis Korn 1910–11. White brick, stone and terra cotta, Chicago windows, side openings and triple-height upper order."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://absre.com/wp-content/uploads/2020/09/20W22_IMG_2519_070422-copy-scaled.jpg",
+      "use": "ABS Partners, July 4 2022 EXIF. Number 20 at east lobby, curved dark canopy, west segmental freight pediment, black shop frames and upper cartouches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2022/06/20-west-22nd-street.jpg",
+      "use": "PropertyShark via Commercial Observer, June 2022 publication, exposure year unknown. Looking up from pavement, 22 on display glass, four broad triplets between single axes, projecting AC boxes, deep dark eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/20-west-22nd-street-manhattan",
+      "use": "Leasemark 2026 office record confirms current Taylor Building name, 16 floors and recent activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 rows 394133–394136 columns 308770–308773. Bright rectangular roof, two unequal tanks in tandem on central framing, flanking service houses and scattered small vents. Lower roofs on both sides and rear separation."
+    }
+  ]
+}
