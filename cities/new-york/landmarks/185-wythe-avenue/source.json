@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/185-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1946 E1 warehouse including The Brass Factory on floor two. NYC footprint on pack scale spans 71.15 by 60.71 m, rotated -39.295 degrees. Retain the slight skew, merge collinear vertices. The footprint's 54.03 ft (16.47 m) nominal height is close to the low roof. Use the matched survey's 15.6 and 19.1 m decks and 22.6 m headhouse. Register tile roof edges back to the footprint by -0.67 m along North 4th and +0.62 m along Wythe toward North 5th. East generated wall starts at local x 36.23 vs footprint 35.57, leaving about 0.66 m clearance. Keep the street lines and that seam, no cuts. Only command 231 has its anchor in the central 3 m square. No adjoining planned lots or intersecting custom masks. Four levels, with estimated floor spacing, sash divisions, colors, rounded portal, service doors, rear openings, coping, central plant housing and fan bank. Assume the historic ribbon composition survives, with newer office glazing. Loading and east elevations least certain. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 479741, BIN 3062293",
+      "use": "Footprint, orientation, replacement center and nominal roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023420001",
+      "use": "Brooklyn lot address, class, age, four floors and building count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 479741, BIN 3062293",
+      "use": "CityGML tiers and step lines in tile 3/5_-5 command 231.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257289, BIN 3256314",
+      "use": "Clearance check only against generated east neighbor command 236.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1257289, BIN 3256314",
+      "use": "Identity check of east neighbor in the tile, excluded from replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02342/0001.jpg",
+      "use": "NYC Department of Finance tax photograph via 80s.nyc, 1980s, exact year unknown. Slate identifies 185 Wythe, Brooklyn block 2342 lot 1. Four stacked industrial ribbons turning the corner, pale heads, narrow vertical stair lights, lighter upper sash and brick spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dpdk-cms-2025.live.dpdk.com/sites/default/files/styles/original/public/2025-09/DPDK_New%20York-1-min.jpg.webp?itok=ktIUCb5Z",
+      "use": "DPDK New York office photo, filed 2025, capture year unknown. 185 Wythe on right leaf. Black glazed pair, golden waist panels, transom, rounded red brick reveals and two shallow steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02342/0031.jpg",
+      "use": "NYC DOF via 80s.nyc, 1980s, exact year unknown. Historical 87 North 4th yard view shows banded side wall at left, before infill. Not used for present clearance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thebrassfactory.com/home",
+      "use": "The Brass Factory, undated, current second-floor office address at 185 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/593601613a0411aacfd8f9a8/1514388302202-L2CBFCTV2DZ2IYO8SO6J/letsseeAK_008_DSC_4176.jpg",
+      "use": "The Brass Factory office interior, capture year unknown. Broad exterior glazing split by narrow uprights and a horizontal transom behind desks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/185-wythe-avenue-brooklyn",
+      "use": "LeaseMark, 2026/27 listing, alternate addresses 75–79 North 4th and 68–86 North 5th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/3023420001",
+      "use": "Mice NYC, 2024 benchmarking address 80 North 5th on this parcel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto z20 columns 308857–308861 rows 394222–394227. Weathered pale Wythe deck with clustered fans, darker eastern field, central stepped white housings and narrow rear service space. Visual comparison only."
+    }
+  ]
+}
