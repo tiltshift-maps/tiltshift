@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/400-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of the 1886 five-story corner warehouse, 400 West 14th Street (37–45 Ninth Avenue), BBL 1006460043. NYC footprint projected in city metres and aligned at -29.07878 degrees, sub-mm straightening of collinear edges. 15.035 by 32.016 m with a 7.724 by 4.633 m southwest recess. PLUTO dimensions are nominal. Tile 3/-3_0 command 46 gives deck 19.7 m and rear headhouse 22.4 m. Use footprint roof 66.37 ft (20.23 m) for parapet. Shift CityGML back about 0.55 m west and 0.74 m north in block coordinates to survey lines at both levels, including rear housing. No adjoining custom mesh. Planned 408 West 14th and 29 Ninth meet at x=-7.811 and y=-17.108 respectively. Until replaced, command 47 intrudes about 0.53–0.58 m (14.56 square metres projected, tiers 6.2–20 m) and command 40 sits about 0.72 m clear at 26.9–32.6 m. No cuts. 4 m square replacement encloses only 46 at local (-0.035,0.012). Floor spacing, trim, door and sash proportions, escape, rooftop service units and blank billboard (estimated crown 31 m) are interpretations. Concealed party walls simplified. No lettering, artwork or photographic assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 251159, BIN 1012237",
+      "use": "Photogrammetric plan, placement and roof height for BBL 1006460043",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460043",
+      "use": "Block 646 lot 43, address, date and five floors for BIN 1012237",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 251159",
+      "use": "Roof tiers and generated anchor at command 46",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 794166, BIN 1012236",
+      "use": "Shared west boundary with planned 408 West 14th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 415718, BIN 1012238",
+      "use": "Shared south boundary with planned 29 Ninth Avenue",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 794166",
+      "use": "Measure temporary west intrusion of generated command 47",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 415718",
+      "use": "Check south separation of generated command 40",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailbymona.com/wp-content/uploads/2024/11/400-West-14th-Street-MONA-Office-Flyer.pdf#page=1",
+      "use": "MONA, November 2024 flyer cover, photo date unspecified. Number 400 on separate west door beneath shallow black canopy. Fluted dark piers, projecting capitals, transoms and glazed door beside it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://noahre.com/hubfs/Flyers/C/6%2C449%20SF%20-%20400%20West%2014th%20Street%20Sublease%20%28Entire%203rd%20and%204th%20Floor%29-1.pdf#page=1",
+      "use": "Noah Real Estate, 2026 flyer cover, photo date unspecified. Four red brick upper stories with six windows across 14th and three groups of four on Ninth, pale lintel courses, fire escape in northern group, brick panels at crown and high corner sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308729–308731 rows 394135–394138. White roof, diagonal sign steel near intersection, open middle, equipment toward west edge, rear step and housing beside pool building. Visual checks only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=245",
+      "use": "NYC LPC Gansevoort Market designation report via Village Preservation. Block and lot, Ninth Avenue aliases, Joseph M. Dunn warehouse, rooftop sign history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gucci.com/us/en/store/new-york-400-w-St",
+      "use": "Gucci Meatpacking store directory confirms active retail address at 400 West 14th Street."
+    }
+  ]
+}
