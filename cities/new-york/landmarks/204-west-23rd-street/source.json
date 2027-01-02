@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/204-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Chelsea Savoy Hotel on the southwest corner of Seventh Avenue and West 23rd, distinct from Hotel Chelsea farther west. NYC BUILDING projected in the city frame gives 22.578 by 29.404 m at -28.98 degrees, retaining the rectangular ground perimeter to millimetre rounding. Used the polygon over the inconsistent shape_area field. Roof 83.12 ft (25.33 m), modeled 25.34 m following the 25.4 m tile tier within rounding. PLUTO reports six floors, 1920 and a 2015 alteration. These dates do not establish the age of the present facade. Shifted the registered CityGML outline about -0.55,+0.74 m locally onto BUILDING, carrying the 4.69 by 10.58 m west recess and its 9.8 m floor with it. Both levels meet planned 206 at x=-11.289 from y=-10.31 to 14.70 where built. Command 155 reaches x=-10.73 at heights 7.4, 11.1 and 17.2 m, so a 0.61 m strip just inside our west edge clips its intrusion only. Command 145 anchor near 0,0 alone inside replacement. South command 44 ends around y=-15.42, leaving about 0.72 m clearance to the true rear line. Retained that generated alignment and its tall stair projection. Estimated floor divisions, colored piers, sashes, entrance and bank glazing, unlettered signs, blind party faces and court lights. Dark roof with estimated service boxes, coping and vent sizes and positions, maximum 27.29 m. No image measurements.\n\nFinal wall check, 2027-01-02. The block includes 206 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273353, BIN 1014127",
+      "use": "BBL 1007720047. Photogrammetric perimeter, origin, facade angle and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007720047",
+      "use": "Lot label, class H3, six storeys, building count and age fields.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273353",
+      "use": "Tile 3/-1_1 command 145. Roof heights and light court plan corrected to BUILDING perimeter.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848201, BIN 1014128",
+      "use": "206 West 23rd Street common west boundary and length from adjacent survey projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848201",
+      "use": "Command 155 west wall steps and intrusion limit for clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 719162",
+      "use": "Command 44 south neighbor roof and wall clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.chelseasavoynyc.com/contact-location",
+      "terms": "reference-only",
+      "use": "Chelsea Savoy Hotel current identity and guest address at 204 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://locations.td.com/us/202-w-23rd-street-23rd-street-7th-avenue",
+      "terms": "reference-only",
+      "use": "TD Bank lists its Seventh Avenue corner branch at 202 W 23rd. Storefront treatment generalized for changes since the hotel photo."
+    },
+    {
+      "kind": "reference",
+      "url": "https://image-tc.galaxy.tf/wijpeg-adcy88d5viz55wqkxqgh2b1a3/20130415-10-mg-5353-orig.jpg?width=800",
+      "terms": "reference-only",
+      "use": "Chelsea Savoy Hotel exterior photo, filename suggests 2013, capture date unverified. Corner view shows five tiers of five openings on 23rd and eight on Seventh, offset blind brick field with short bands, blue vertical piers, dark sills and narrow green corner panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://image-tc.galaxy.tf/wijpeg-blteanw4twi990b2zxdfg8ot7/chelsea-savoy-hotel-nyc-entrance-glass-door.jpg?width=800",
+      "terms": "reference-only",
+      "use": "Chelsea Savoy Hotel entrance photograph, year unknown. Glazed double door left, lobby pane on stone plinth right, green transom band below louver, three square planters."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394123–394125 columns 308757–308760. Dark roof on southwest corner, west notch between two returns facing narrow adjoining roof, raised strip near street, pale small caps and rear mechanical cluster next to pale southern neighbor."
+    }
+  ]
+}
