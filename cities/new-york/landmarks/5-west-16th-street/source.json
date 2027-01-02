@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/5-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Individual landmark No. 5, north side of West 16th between Nos. 7 and 3. NYC footprint corners in city metres give a 10.133 by 22.343 m rectangle at -29.092 degrees. PLUTO's 86 ft depth differs, so the photogrammetric outline governs. Command 276 anchor (0.01,-0.01) alone falls in the 2 m replacement. Relative to that outline the tile roof is about 0.56 m east and 0.74 m streetward in local axes. Both levels use the NYC shared lines at x -5.066 and 5.067 for planned Nos. 7 and 3. West command 273 reaches x -4.49 to -4.53, clipped only within this parcel through y 6.35. East command 278 starts around 5.61, leaving a temporary gap until No. 3 is registered. No custom neighbor found. Roof breaks corrected to local y -6.38, 2.94, 6.05 and 9.37. CityGML heights 20.9, 18.3, 17.3, 11.5 and 9.4 m take precedence over nominal 62 ft. Three stories above exposed basement plus recessed fourth. Estimated 16.22 m cornice and 1.37 m penthouse setback within front tier, 0.74 m bow projection, shop and 1.86 m stoop as facade details. Estimated trim, colors, divisions, vents, low plant, chimney positions and rear openings. Maximum 21.71 m including chimney. Photos for qualitative observations only. The west survey front projects beyond the cut at the street, retained outside the footprint pending No. 7. Tested frame 320 at pitch 24 to clear the opposite roof. Close 4531 triangles / 4781 compressed bytes, overview 2421 triangles / 3275 bytes. Both keep individual room lighting, stoop supports and roof profile.\n\nFinal wall check, 2027-01-02. The block includes 7 West 16th Street Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 400952, BIN 1015391, BBL 1008180037",
+      "use": "Photogrammetric footprint, alignment, nominal roof and identity.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180037, BIN 1015391, DOITT 400952",
+      "use": "Lot 37 on Manhattan block 818, address, four floors, 1846 and class C5.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 400952, BIN 1015391, BBL 1008180037",
+      "use": "Roof tier depths and elevations from tile 3/-1_-1 command 276.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 586857, BIN 1015390, BBL 1008180035",
+      "use": "7 West 16th Street west party line and intrusion check, command 273.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 9535, BIN 1015392, BBL 1008180039",
+      "use": "3 West 16th Street east party line and clearance check, command 278.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 586857, BIN 1015390, BBL 1008180035",
+      "use": "7 West 16th Street west party line and intrusion check, command 273.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 9535, BIN 1015392, BBL 1008180039",
+      "use": "3 West 16th Street east party line and clearance check, command 278.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/W_16_St_Jun_2026_09.jpg",
+      "use": "Epicgenius via Wikimedia Commons, June 2026. Number 5 above lower paired shop doors, three angled display lights with small grid transoms, white pilasters, bowed red brick above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/W_16_St_Jun_2026_10.jpg",
+      "use": "Epicgenius via Wikimedia Commons, June 2026. Broad stone steps and black rails, wood leaves in a dark recess with white projecting surround, tripartite eastern sash and narrow sash on bow."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/5-9_West_16th_St.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, December 2010. Rightmost house adjoins another bowed house to west. Two stacked upper sash rows, modillions and tall entrance. Older paint superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1581.pdf",
+      "use": "NYC Landmarks Preservation Commission LP-1581, description pp. 5–6. Confirms identity, 1912 shop alteration, raised basement and recessed 1918 penthouse with paired tripartite openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308765–308767 rows 394147–394149. Light street roof behind curved edge beside darker roof to west. Central clutter and pale rear roof, tight party walls. Equipment types uncertain."
+    }
+  ]
+}
