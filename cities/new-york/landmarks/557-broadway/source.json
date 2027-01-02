@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/557-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Scholastic Building, only the modern 557 Broadway wing through to 130 Mercer Street, part of 555–557 Broadway. Excludes the connected 549–555 building and Little Singer at 561. NYC 1999 records, architectural completion reported as 2001. Ten floors. Projected 60.09 by 15.78 m before the angled light court, local X bearing 123.32 degrees. Used NYC footprint over nominal PLUTO 50 by 200 ft. Recessed glass behind the street frames. The 133 ft (40.54 m) roof reference is close to the top occupied tier. Used CityGML 42.9 m crown, 45.7 and 45.9 m housings and open 48.5 m screen, shifting roof details about -0.62 X and +0.70 Y to register with footprint. South edge matched within a centimetre to supplied 549 Broadway batch silhouette, leaving a temporary roughly 0.7 m gap to generated command 255. North meets planned 561 along y 8.581, clipping only its generated intrusion (roughly 21 square metres). Low Mercer neighbor has centimetre-scale quantization at boundary. Replacement centered on local anchor (-0.012,0.016), no adjacent anchors. Floor divisions, trim, door layout, canopy depth, colors, court windows, fans and ductwork are estimates. Roof shadows limit service detail. Original simplified geometry, no graphics. Close 15,908 triangles / 8,193 compressed bytes, overview 3,204 / 2,781. Both peak at 48.5 m and use the same room seeds. Broadway framing keeps the red crown and canopies visible in portrait. Reverse centers the well and taller neighbors obstruct the lateral orbit, limiting inspection of Mercer from this camera.\n\nFinal wall check, 2027-01-02. The block includes Little Singer Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 957687, BIN 1088114, BBL 1004980009",
+      "use": "NYC constructed footprint, rotation, court returns, placement and 133 ft roof reference.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980009",
+      "use": "557 Broadway lot identity, 10 floors, O6 and 1999 record year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 957687, BIN 1088114",
+      "use": "Full detail tile -1_-4 command 257, anchor, roof tiers and mechanical enclosure.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 587043, BIN 1007574",
+      "use": "561 Broadway planned shared edge check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587043, BIN 1007574",
+      "use": "Command 376 intrusion and anchor check along 561.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 480359, BIN 1007576",
+      "use": "Command 255 south party wall and anchor comparison only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 942381, BIN 1088113",
+      "use": "Mercer low neighbor command 383 boundary and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ma.com/scholastic-building.html",
+      "use": "Morris Adjmi Architects, ten-story Scholastic infill, steel, terra-cotta and stone and industrial Mercer elevation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/scholastic_02_half_width_left_8.jpg?w=650",
+      "use": "Paul Warchol via Morris Adjmi Architects, capture year unspecified. Broadway frontal view, three bays of double-height round columns, denser top colonnade and layered red cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/scholastic_02_half_width_right_9.jpg?w=650",
+      "use": "Paul Warchol via Morris Adjmi Architects, capture year unspecified. Broadway detail, sage spandrels and thin divisions behind pale cylinders with bolted red steel flanges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/scholastic_06_half_width_right_6.jpg?w=650",
+      "use": "Paul Warchol via Morris Adjmi Architects, capture year unspecified. Mercer view, five paired tiers with outward flaring red steel posts, diagonal shoulders and three suspended canopies. Historical storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.esrtreit.com/wp-content/uploads/sch-terra-sign-min-1200x800.webp",
+      "use": "Empire State Realty Trust street photo, year unspecified. Later retail frontage with dark column feet, olive canopy edges, black fascia panels and tall clear doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.esrtreit.com/properties/office/130-mercer-office-space-for-rent-in-soho-nyc-esrt/",
+      "use": "ESRT identifies the current headquarters as 130 Mercer and 555–557 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sephora.com/happening/stores/new-york-soho",
+      "use": "Current retail address 557 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-announces-plans-to-create-new-retail-space-at-557-bro.html",
+      "use": "Scholastic 2014 release distinguishes 2001 wing from 555 and explains move of office entry to Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos level 20 columns 308750–308753 rows 394199–394202. Narrow through roof between larger neighbors, shaded Mercer half, recessed side court and paired fan forms inside a Broadway-side rectangular screen. Visual check only."
+    }
+  ]
+}

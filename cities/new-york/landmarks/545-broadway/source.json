@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/545-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original through-building at 545 Broadway and 116 Mercer Street. NYC constructed footprint and PLUTO agree on 1885, one six-story K4 lot. LPC confirms both elevations and date (preferred over StreetEasy's 1900). City projection gives 7.55 by 62.06 m rounded to cm, local X at 56.6812 degrees CCW. Side vertices collinear to millimetres. End infill recessed 0.23 m behind iron piers. 90.69 ft (27.64 m) to survey roof interpreted as parapet, deck 27.32 m and cornice 27.70 m. Tile 3/-2_-4 command 410 at local (0.012,-0.016), roof 27.6 m, alone inside 3 by 4 m replacement. Pending 543 and 547 meet at x=-3.775 and +3.775 on both meshes. Commands 409 and 412 anchor at x=-7.53 and +7.64. Both generated fronts project about 0.6 m further toward Broadway. Generated 543 ends at x=-4.49 to -4.44 leaving temporary clearance. Generated 547 extends to x=3.05 to 3.09 so only the internal north strip x=2.987 to 3.773 is cut, retaining its external mass. No custom neighbor present. Floor intervals, paint, shop joinery, relief and individual AC units interpreted by eye. Mercer iron treatment inferred from LPC and Broadway, folded shutters illustrative and current shop uncertain. Deep shadow obscures roof, two estimated elevator housings and small plant, peak 30.13 m. No tank confidently attributable. Overview retains the orders and same room seeds with simpler shafts, trim and equipment.\n\nFinal wall check, 2027-01-02. The block includes 547 Broadway / 118 Mercer Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 24622, BIN 1007578",
+      "use": "Target survey outline, position, construction year and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980016",
+      "use": "Target lot address, class, age and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 128482, BIN 1007579",
+      "use": "543 Broadway shared south boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 362418, BIN 1007577",
+      "use": "547 Broadway shared north boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 128482",
+      "use": "Check generated 543 wall offset",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 362418",
+      "use": "Check generated 547 intrusion for local clipping",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf",
+      "use": "NYC LPC 1973 district report, 498-16 entries on Broadway and Mercer. Samuel A. Warner, 1885, two three-bay iron elevations and historic Mercer shutters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/545-broadway-new_york",
+      "use": "StreetEasy listing checked 2027, completed six-story mixed use building also called 116 Mercer Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/2020/02/onAikBnF-545Broadway.pdf#page=1",
+      "use": "Sinvin 2021 brochure p.1 street photograph at right, capture date unknown. Cool blue grey iron, diminishing tiers of three sash windows, tapered shafts, deep dentilled cap between taller pale and shorter red facades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2019/09/IMG_1047-e1569868978920.jpg",
+      "use": "SoHo Broadway Initiative 2019 street photo. 545 above timber paired shop doors, broad high transom, slender iron divider and heavy paneled side pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/db/db4ccaf7ad909bff5aff69e783fd1fbcff6813fb/116-mercer-street.jpg",
+      "use": "CityRealty 116 Mercer listing updated 2026, photo undated. Shows Broadway side with 545 above doors, inset spandrels, square relief blocks and scattered sash AC boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 rows 394200–394204 columns 308749–308752. Slender continuous shadowed roof between taller pale terrace complex to south and paired circular tank tops on lower row to north. Raised shapes toward ends, central equipment uncertain. Visual only."
+    }
+  ]
+}

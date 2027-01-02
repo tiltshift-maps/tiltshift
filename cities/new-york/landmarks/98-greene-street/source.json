@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/98-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "98 Greene Street only, the southern half of the matching pair with 100. The 96 & 98 conversion project covers separate buildings. NYC records give 1881 and five stories with retail and residences. Footprint projected in pack metres is 7.795 by 28.484, centered at -73.9997412, 40.72418497 and rotated -122.68953 degrees. Collinear points consolidated and sub-3 mm skew squared. PLUTO nominal 25 by 100 ft lot does not set the walls. Roof field 74.77 ft (22.79 m), matched tile main plane 24 m, rear 6.5 m. Use 23.55 m deck, 24 m parapet, 24.18 m end blocks, last 2.60 m low behind loft. Tile 428 anchor local (-0.023,-0.011) alone inside 2 m replacement. Compared to footprint the generated shell shifts +0.67 to +0.74 m toward 96 and about +0.58 m inward. Both levels keep planned 100 and 96 walls at x=-3.898 and +3.898 respectively, retaining the street line. Trim the 430 intrusion only inside 98. Temporary gap to 426 until 96 joins. No custom neighbors in adjacent inventory. Estimate story heights, cast profiles, display divisions, rear openings, fire stair and front ladder, coping and low service boxes. No distinct tall tank or full rooftop addition identified on this strip. Simplify rails with wires and omit fine sash, grate and mechanical detail at distance. Same room selection in both meshes.\n\nFinal wall check, 2027-01-02. The block includes 100 Greene Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 598463, BIN 1007602, BBL 1004990004",
+      "use": "98 Greene Street plan, axis, construction year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990004",
+      "use": "98 Greene Street lot, floor and building counts, use and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 598463, BIN 1007602, BBL 1004990004",
+      "use": "Tile 3/-2_-4 command 428, roof and rear step, mask anchor and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "96 Greene Street: DOITT 418263, BIN 1007601, BBL 1004990003. 100 Greene Street: DOITT 811999, BIN 1007603, BBL 1004990005.",
+      "use": "Shared edges against planned adjoining lots.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "96 Greene Street: DOITT 418263, BIN 1007601. 100 Greene Street: DOITT 811999, BIN 1007603.",
+      "use": "Tile 3/-2_-4 commands 426 and 430 respectively, check both wall offsets and limit cut to intrusion from 100.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/09_11_07.pdf#page=4",
+      "terms": "reference-only",
+      "use": "NYC LPC 2007, application 07-9345 ties 98 to block 499 lot 4 and identifies the 1881 Mettam neo-Grec store."
+    },
+    {
+      "kind": "reference",
+      "url": "https://josephpelllombardi.com/?residential_page=96-98-greene-street",
+      "terms": "reference-only",
+      "use": "Joseph Pell Lombardi, undated project description distinguishes two five-story loft conversions. Use NYC date over conflicting 1879 attribution. Project illustration is not evidence of completed roof work."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.corner.inc/place/pJFeBRfcd2pt",
+      "terms": "reference-only",
+      "use": "Corner, October 2026 listing for alice + olivia at 98 Greene, corroborates continuing shop identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m3/c974685a2cf827dcf23fe549c2ebc26a285dbbc9.jpg",
+      "terms": "reference-only",
+      "use": "Compass street photograph, capture year unknown. Right half of matching pair beside 100, cream finish, central shop doors between display lights, rounded lower window heads, continuous escape with diagonals and a broader lowest walk. Separate cross rails on 96."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/48/48ce6c7cc1fac2dccdbd0c862cd9b42126452582/100-greene-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photograph of 100 and adjoining 98 at right, year unknown. Darker finish on 98 in this view, tall divided sashes behind railings, tightly spaced cornice brackets and stepped pier head at party line. Prefer Compass finish matching identified retail."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308747–308749 rows 394199–394201. North up, narrow pale roof southeast into block beside more developed tan roof to north, small scattered edge objects, dark rear break before opposing row. Equipment types uncertain. Visual reference only."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/115-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "115 Spring Street, the western of the paired loft fronts with 113. NYC records agree on 1878 and PLUTO gives five stories, four residences plus a shop. Used the footprint vertices projected at city scale (11.734 by 29.035 m, street axis -32.6895 degrees), ignoring anomalous shape_area and nominal lot width. Roof 76 ft (23.16 m), interpreted 25 m CityGML plane as upper limit including cornice and service headhouse. Survey 5 m rear extension retains 2.20 m depth. Tile 3/-2_-4 commands 413/415/416 put shared edges at local x +6.44 to +6.46 and -5.30 to -5.27, street y -15.25. Restored both levels to footprint x about +/-5.87 and y -14.518, shifting the rear break with the shell. No existing custom contact. Pending 113 meets east wall (temporary survey gap about .58 m), pending 119 meets west wall (only in-parcel sliver cut from generated mass). Anchor mask centered on 415 at (0,.01), excludes neighbors at (11.67,0) and (-9.58,.47). Original estimates include floor divisions, castings, bowed rails, shop fittings, unseen rear windows, roof colors, deck, skylight spacing and service equipment. No signage or imagery reproduced.\n\nFinal wall check, 2027-01-02. The block includes 119 Spring Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 314532, BIN 1007624",
+      "use": "Position, footprint, roof height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 314532",
+      "use": "Roof tiers and setback, tile 3/-2_-4 command 415",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 418511, BIN 1007623",
+      "use": "Check adjoining footprint and shared wall with planned neighbor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 418511",
+      "use": "Compare adjoining CityGML planes and measure map intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 587071, BIN 1007625",
+      "use": "Check adjoining footprint and shared wall with planned neighbor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587071",
+      "use": "Compare adjoining CityGML planes and measure map intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004997504",
+      "use": "115 Spring Street, class, floor count, lot age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/records/pdf/DOB-Drawings_Finding-Aid_REC0074.pdf#page=38",
+      "use": "NYC Municipal Archives finding aid, historical address 115-117 Spring for former lot 41, distinguished from lot 39."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/115-spring-street/7148",
+      "use": "CityRealty 2026 listing confirms standing loft building between Greene and Mercer. Used municipal year over conflicting 1900 header."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/93/931a70ca83e84700d4f4ce0ed3fb6120cc215b5c/115-spring-street.jpg",
+      "use": "CityRealty street photo, capture year unknown. Four upper tiers, five bays, projecting bracketed crown and four escape landings with repeating diagonal flights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/77f9d9eb8c4fd3526435a9d76dd55e18-full.webp",
+      "use": "StreetEasy / Zillow, 115 Spring #2 listing (2026, capture year unknown). Pale cool iron shafts, rusticated ends, bowed rails left of center, dark divided sash, left service doors, shop door second from left and 115 on right door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sneakerbardetroit.com/wp-content/uploads/2016/08/adidas-Originals-SoHo-NYC-Store-5.jpg",
+      "use": "Sneaker Bar Detroit, 2016 shop interior, daylight glazing at back of retail space. No assumption of continued tenancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York NYC OTI 2024 north-up ortho, level 20 rows 394200-394203 columns 308746-308748. Between narrow west roof with street-end tank and striped eastern roof. Distinct warm front strip, staggered glazed rectangles, raised rear service cluster and dark court behind."
+    }
+  ]
+}

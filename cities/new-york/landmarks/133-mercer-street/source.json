@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/133-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "133 Mercer Street (133 Mercer St), Soho loft co-op over retail. One building on block 499 lot 22, eight floors, 1901 in PLUTO (some listings use 1900). No additional frontage identified. OTI footprint projected in the city grid gives 8.68 m frontage by 21.17 m deep, narrowing to 6.65 m after 11.51 m, X along Mercer at 57.316 degrees from east. Collinear points consolidated to millimetre precision. Roof field 104.69 ft (31.91 m) agrees approximately with the CityGML 31.6 m deck plus estimated parapet. Command 434 at local (-0.009,0.029) alone in 2 m square mask. CityGML street corner (-4.615,-10.501) vs footprint (-3.944,-9.895), opposite front corner (4.071,-10.497) vs (4.739,-9.894). Both meshes use footprint and shift the 34.8 m headhouse about +0.69,+0.60 m with it. Pending 127 Mercer meets x=-3.94 to y=3.16. Existing 433 stops about 0.7 m short until replaced. North 435 follows x=4.74. Cut only inside x=3.96..4.74, y=-2.81..1.61 where generated 436 reaches x=4.03 instead of respecting the notch. Rear 438 begins near y=11.27. No neighboring custom mesh listed. Floor spacing, ornament, escape, canted bay depth, shop arrangement, court windows, parapets, central skylight and apparent rear tank (36.09 m peak) are visual estimates. Rear openings and equipment particularly uncertain. Original shapes only, no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 557396, BIN 1007613, BBL 1004990022",
+      "use": "NYC OTI plan, pivot, street and party lines, height check and replacement",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990022, BIN 1007613, DOITT 557396",
+      "use": "NYC DCP lot address, floors, age and class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 557396, BIN 1007613, BBL 1004990022",
+      "use": "NYC OTI tile -2_-4 command 434 anchor, main roof and raised bulkhead",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 82023, BIN 1007627",
+      "use": "127 Mercer shared footprint edge check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 82023, BIN 1007627",
+      "use": "433 generated party wall offset check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 259016, BIN 1007612",
+      "use": "435 street-side north wall check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 236234, BIN 1007610",
+      "use": "436 north intrusion extent for shell cut",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 404301, BIN 1007609",
+      "use": "438 rear clearance check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/3b/3be52c0bd795c289eea47f74e0f7056304d7d25a/133-mercer-street-00.jpg",
+      "use": "CityRealty 133 Mercer gallery, street photograph 00, undated. Tall narrow red brick front between lower roofs, pale arched base, black shop with left display and separate doors, broad light crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/17abdc75c1d33f03a91c71781ae9f5ef-full.webp",
+      "use": "StreetEasy via Zillow, upward street photograph, year unknown. Visible 133 over right door, seven full iron balconies with intermediate right landings and top ladder, paired stone medallions, contrasting metal middle bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Agent_Provocateur,_133_Mercer_Street,_New_York,_NY_10012,_USA_-_October_2012_C.jpg",
+      "use": "WestportWiki, Wikimedia Commons, October 2012. Shop detail, gridded transom turning back to masonry and dark metal grating above. Historic finish only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/6/60/605e211de6e3ca3bed98b90a3a9a82283ccc8e91/133-mercer-street-01.jpg",
+      "use": "CityRealty interior photograph 01, year unknown. Canted side panes around broader center window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/80/80761d95dc73914ceee782faabc91d7fd8395541/133-mercer-street-03.jpg",
+      "use": "CityRealty interior photograph 03, year unknown. Perpendicular brick walls with rectangular dark divided sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/133-mercer-street/4545",
+      "use": "CityRealty, undated building profile. Confirms existing eight-story co-op with six residential units off Prince."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/6090/133-Mercer-St-New-York-NY-10012/",
+      "use": "PropertyShark, undated. Primary address and abbreviated 133 Mercer St alias, converted loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/records/pdf/govpub/5242ferry_house_26_w_56_desig_rep.pdf#page=6",
+      "use": "NYC LPC 2009 Ferry House report, architect biography identifies 133 Mercer as brick and limestone store and loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394198–394200 columns 308749–308751. Long buff roof with north notch, pale raised rectangle near front, dark central rectangle and circular feature toward rear. Taller than flanking roofs. Qualitative only."
+    }
+  ]
+}

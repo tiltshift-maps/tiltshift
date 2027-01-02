@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "new-york/111-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "111 Mercer Street, one SoHo retail and loft condominium, base BBL 1004990032, condo BBL 1004997507. The 109–111 marketing range includes a distinct frontage at 109 on the 92 Greene footprint. 113–115 is also separate. Survey and PLUTO give 1879 but published dates vary. The NYC outline projects to 7.673 by 27.368 m centered at -73.99950823, 40.72390588 with frontage running 57.31 degrees CCW from east. Used the actual outline to millimetre rounding over nominal PLUTO 25 by 100 ft. Compared 99 ft (30.18 m) summary height to CityGML planes. Five street levels to 23.6 m with rear deck at 24.4, central setback at 28.1 and narrow upper volumes to 32.9 southwest and 30.8 northeast reconcile seven recorded levels with a triplex including roof access. Small skylight ribs bring both meshes to 33.15 m. Squared minor tier skew and corrected tile 3/-2_-4/425 roof registration by about +0.72 across and +0.61 m inward in facade coordinates. A 2 m square mask contains only anchor (0.02,0). Command 417 at (11.52,0.02) reaches local x 3.09–3.15 so cut only its intrusion inside x 3.06–3.835 up to the planned 115 wall. Command 423 anchored at (-4.82,22.73) stops around -4.55 leaving a temporary seam until planned 92 Greene meets x -3.837 for the first 21.9 m before the court. No custom neighbors. Estimated floor divisions, trim relief and color, escape geometry, rear openings, terrace guards and rooftop equipment including skylight and condenser details. Photos used for visual facts only. Tested frame 320 looking along Mercer to clear the opposite roof in portrait. Neighbors obscure reverse and side orbit views. Near 8247 triangles and 8655 compressed bytes with braced open grating. Overview 2373 triangles and 4086 bytes with simplified landings, retained rails and matching occupancy (3 of 15 street bays).\n\nFinal wall check, 2027-01-02. The block includes 115 Mercer Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650305, BIN 1089337",
+      "use": "NYC OTI constructed outline, midpoint, orientation and 99 ft height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004997507",
+      "use": "NYC DCP single building, address, mixed use, floor count and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650305, BIN 1089337",
+      "use": "NYC OTI registered roof tiers and replacement anchor at tile -2_-4 command 425",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 13607, BIN 1007618",
+      "use": "NYC OTI shared footprint line with planned 115 Mercer",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 13607, BIN 1007618",
+      "use": "NYC OTI command 417 intrusion check on northeast side",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "NYC OTI partial party wall with planned 92 Greene including 109 Mercer frontage",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "NYC OTI command 423 southwest wall and court clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/8a/8aabcba0cf7e05b00f2322511cf9993f5ce93707/111-mercer-street.jpg",
+      "use": "CityRealty street photo, year unknown. Four three-bay loft rows, ivory projecting belts, bracketed crown, pale escape with diagonal flights and right drop ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/571bb0dc746fb91673b9eb97/53effbfe-111b-4e61-98fc-1395dd44cb93/ME%2BEM%2BSoho%2BLow%2BRes%2BFor%2BWeb-2.jpg?format=750w",
+      "use": "DCP Architecture SoHo Retail, 2024 fit-out, exposure year unknown. Oblique sidewalk photo shows fluted lower shafts, round upper shafts, white panelled piers and dark steps under display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/kwdn1ewlse0d/5P7NksCevJ0SdtnvXGd79l/5e4c5a2f9fab619fc22e6e2b49875b74/Mercer_Street.jpg?w=700",
+      "use": "ME+EM current store photograph, year unknown. Frontal view confirms 111 on left transom, paired doors on both sides of central raised window and dentils below escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meandem.com/us/stores",
+      "use": "ME+EM confirms current SoHo address at 111 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/111-mercer-street/19613",
+      "use": "CityRealty four residences, loft conversion, triplex with east and west terraces and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.loopnet.com/Listing/109-111-Mercer-St-New-York-NY/33907422/",
+      "use": "Retail marketing alias 109–111 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260224/41-43-Mercer-Street.pdf#page=68",
+      "use": "2026 LPC presentation distinguishes 109, cast iron 111 with rooftop addition and 113–115."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/yMU56vlrHfFkPyz49Ru_x38eCzHtX9FZ0Tn2pE2tRrE/document.pdf#page=3",
+      "use": "Cushman & Wakefield description of 2024 retail renovation and retained iron columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/8967324-111-mercer-street-penthouse",
+      "use": "StreetEasy triplex description confirms glass roof terrace guard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/111-mercer-street/review/19613",
+      "use": "Carter Horsley describes skylit stair and six stories, interpreted as excluding roof access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 rows 394200–394202 columns 308747–308749. Narrow roof between broad light paved terrace with angular glazing to northeast and pale plant-lined setback to southwest. Open ends, shaded central raised strips with bright equipment and rear court. Shadow limits precision."
+    }
+  ]
+}

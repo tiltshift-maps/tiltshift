@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/543-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Through loft at 543 Broadway and 114 Mercer Street. PLUTO one building, ten floors, nominal 25 by 198 feet. Projected NYC footprint 7.485 by 62.059 m at 56.690643 degrees CCW, retaining 0.013 m shear with collinear points consolidated. Both meshes meet planned 541 and 545 Broadway on the footprint edges. No existing custom contact. Tile -2_-4 local anchors 409 (-0.01,-0.04), 407 (-9.23,-0.11), 410 (7.53,-0.02). Central 2 m square removes only 409. Shift CityGML about +0.69 X and +0.62 Y to align with BUILDING, square up headhouses inside walls. 541 generated edge X -4.43 to -4.40 leaves temporary gap until adjoining correction. 545 X 3.73 to 3.75 matches within tile rounding. No building cut. Use CityGML deck 39.4 m (BUILDING 127.4 ft or 38.83 m), bulkheads 43.9 and 43.3 m. Estimate paired tanks to 45.22 m, mechanical cabinets, parapets, side openings, stairs, story levels and architectural relief. Photos for qualitative checks only. No lettering or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 128482, BIN 1007579",
+      "use": "Target plan, orientation, anchor and roof height check. MapPLUTO BBL 1004987502.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004987502",
+      "use": "543 Broadway, 1903, one ten-story building and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 128482",
+      "use": "Roof and both headhouses from level 3 tile -2_-4 command 409.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 254041, BIN 1007580",
+      "use": "541 Broadway shared wall and command 407 anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254041",
+      "use": "Generated 541 Broadway wall and roof alignment check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 24622, BIN 1007578",
+      "use": "545 Broadway shared wall and command 410 anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394201–394204 columns 308749–308752. Long weathered roof between darker neighbors, two round tan tops near middle, staggered end housings and boxy plant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/114-mercer-street/review/2382",
+      "use": "CityRealty, Carter Horsley, undated. Through address, marble, missing top cornice and floor count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/114-mercer-street/2382",
+      "use": "CityRealty listing checked 2027 for continuing identity and use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/a0/a06bf960e256b04666ffac1c9ffec6095783474f/114-mercer-street-00.jpg",
+      "use": "CityRealty exterior, year unknown. Narrow pale front rising above lower lofts, paired bays and plain top."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/6fd39036409f689a9268eee9dce29b3e-full.webp",
+      "use": "StreetEasy via Zillow, year unknown. Broadway fluting, round medallions, divided third-story arch, paired arches under deep bracketed ledge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/08c86106efe658be27d6fa474ec02dc95fb1bfa0.jpg",
+      "use": "Compass exterior, year unknown. Four-part display with end doors, transoms, scored piers and darker second-floor upper lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/1d00e36d5f4fb4efecdbe7d4f5d567a5-full.webp",
+      "use": "StreetEasy via Zillow, year unknown. Mercer red brick elevation with four windows per row, central metal fire escape and steps to raised storefront beside door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/14d24bd8ab253a763495b57dd976a899-se_extra_large_1500_800.webp",
+      "use": "Zillow photo, year unknown. Upper brick side wall with openings above neighbor."
+    }
+  ]
+}

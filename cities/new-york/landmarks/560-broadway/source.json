@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/560-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "100 Crosby Street, also 560–566 Broadway, 72–78 Prince and 98–104 Crosby. One six-storey 1884 commercial building. Centroid of NYC exterior less court in city projection. Collinear vertices consolidated, Broadway 29.79 m, Prince 61.28 m, Crosby 33.62 m, south 61.16 m, open court 13.28 by 5.55 m. Footprint roof 88.42 ft (26.95 m), modeled deck 27.18 m with cornice near CityGML 29 m. Survey tile 3/-1_-4 command 229 outer corners shifted about +0.13 east and -0.925 north relative to footprint. Both levels use footprint directly, western 32.6 and 32.9 m roof tiers translated back. Planned 558 Broadway meets south line throughout. Command 225 wall differs by -17 to +10 mm normal to line from tile rounding, no significant intrusion or cut. Two metre anchor mask around 229 only, nearest other anchor over 22 m away. Estimated floor divisions, ironwork, arch profiles, trim, storefronts, secondary window counts and court openings. Interpret western tier as combined bulkhead and tank plinth, tank peak estimated 38.39 m. Eastern hipped cap, gridded banks (function uncertain), mechanical clusters and exact placement estimated. Simplified roof equipment, no lettering. Original geometry, photographs for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 670341, BIN 1007567",
+      "use": "Outline, court, placement, age and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004970018",
+      "use": "Address, six floors, office class and 1884 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 670341",
+      "use": "Registered roof tiers and correction to surveyed footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 475919, BIN 1007566",
+      "use": "558 Broadway shared line and clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/100-crosby-street",
+      "use": "GFP Real Estate owner listing, current office identity, former Broadway name, architect Thomas Stent and Aritzia retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:560-566_Broadway.jpg",
+      "use": "Beyond My Ken, 2011, Wikimedia Commons. Address ranges, square second level heads, segmental upper windows and burgundy sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:560_Broadway_from_west.jpg",
+      "use": "Beyond My Ken, 2011, Wikimedia Commons. Broadway four, two, four grouping, central pediment, banded piers and three-window Prince return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/f94f.../f94f241fb672c5350150048049f0e341193e03899743d1f9d42cf89008ab6610-small.jpg",
+      "use": "GFP Real Estate, undated photo. Prince brick side has narrow repeated punched bays and a continuing cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/7ffb.../7ffb2063f98fa77fe5793f4b670409c9ce23921e34fa981982bbcb81bccf59f2-small.jpg",
+      "use": "GFP Real Estate, undated photo. Crosby lobby has dark posts, warm doors and ribbed glazed canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/01/Jeff-Gural-Neith-Stone-560-Broadway-credit-Aritzia.jpg",
+      "use": "Aritzia via Commercial Observer, published January 2025, capture date unknown. Night corner photograph shows two levels of cream awnings with deeper upper drop replacing old green shades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394200–394203 columns 308752–308756. Full block depth along Prince, south party line adjoining lower roof, dark central opening, round western tank, broken gridded strips on both long sides and green hipped eastern roof."
+    }
+  ]
+}

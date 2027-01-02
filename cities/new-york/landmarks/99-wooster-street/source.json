@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/99-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original model of 99 Wooster Street, Gay Activists Alliance Firehouse (former Engine Company No. 13), now Thuma SoHo. One three-story commercial building on Manhattan block 501 lot 30. LPC dates construction to 1881-82 despite the 1888 administrative date. NYC polygon in pack metres is 7.845 by 28.55 at 56.8833 degrees, rectangular to millimetre rounding with two collinear intermediate points. Used projected vertices over legacy area or PLUTO nominal 25 by 98 ft building fields. Roof field 48.42 ft gives 14.76 m deck. Tile 3/-2_-4 command 276 shows front 16 m and rear 11.8 m, step 16.75 m from street. Interpret 16 as crown and upper limit including estimated low south bulkhead. Local +Y runs inward. Registered front at -14.87 versus footprint -14.275, south wall near -4.63 versus -3.922 and north near 3.22 versus 3.923. Realigned both levels about +0.70 across and +0.60 inward, step at +2.48. Shared with planned 97 for first 20.54 m and 101 for 26.11 m. Leave generated south gap until 97 is corrected. Clip only generated intrusion inside north edge for 101, no existing custom neighbor. Replacement centered on generated anchor (-0.004,-0.012), adjoining anchors (-7.62,-4.01) and (11.44,-1.20) outside. Bay widths, floor divisions, colors, relief, transoms, roof fittings and unseen rear fenestration are estimates. No lettering or artwork. Same room selections and roof limits at both scales.\n\nFinal wall check, 2027-01-02. The block includes 101–103 Wooster Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221218, BIN 1007715",
+      "use": "Photogrammetric outline, placement, shared lines, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005010030",
+      "use": "One three-story commercial building, address, block, lot and age cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221218",
+      "use": "Tile 3/-2_-4 command 276 roof elevations, step and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629578, BIN 1007714",
+      "use": "101 Wooster common north wall limits only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629578",
+      "use": "Command 278 generated intrusion and anchor check at 101 Wooster.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 785439, BIN 1007716",
+      "use": "97 Wooster common south wall limits only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 785439",
+      "use": "Command 274 generated gap and anchor check at 97 Wooster.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/GAAFirehouse_001_Square-1200x1200-1.jpeg",
+      "use": "NYC LGBT Historic Sites Project, 2021 upload, capture date unknown. Earlier storefront. Red brick, darker frieze, two arched center pairs with narrower upper pair, stone courses and repeated cornice brackets between taller buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.ctfassets.net/t15gr55mpxw1/2CBbH2ObMxj33NpxKgA5Nr/f3685d312c58c8deec8e4da9ccfe9ac1/Locations-NY-Desktop.jpg?w=900",
+      "use": "Thuma flagship locations street photo, viewed 2027, capture year unspecified. Brown-black paneled outer piers and slim inner posts, glazed central double doors flanked by narrow doors, square grids and colored upper transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thuma.co/pages/soho-flagship",
+      "use": "Thuma current flagship and cafe at 99 Wooster, verified 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2019/06/GAA-Firehouse.pdf",
+      "use": "NYC LPC designation LP-2632, 2019. Historic names, construction chronology, single facade address and set-back south roof bulkhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos, level 20 columns 308743-308745 rows 394197-394200 north up. Narrow shadowed roof between high light roofs on west side of Wooster, deeper rear than neighbors, tank on adjoining roof. Small fittings unclear. Visual check only."
+    }
+  ]
+}

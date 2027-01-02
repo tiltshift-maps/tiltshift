@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/129-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC block 500 lot 35, single Federal house at 129 Spring between Wooster and Greene, former Manhattan Bistro, restored as COS. Four levels including attic. NYC footprint centered -74.00041616, 40.72406191, 7.3844 by 28.58 m at -32.3813 degrees, squared within millimetres. NYC roof 13.88 m, modeled at CityGML 14.2 m with a 12.23 m deep front and 4.4 m rear shop. Registered command 295 roof shifted about +0.58 across and -0.71 along in building axes, corrected to footprint at both levels. Two metre replacement square around local zero contains only 295 (0.01,0.01). West 296 runs at 24.7 m from (-3.12369,-15.00274) to (-3.11242,13.57152). The old cut exposed up to 20.3 m above the shop. Removed it entirely. Fit both meshes to that wall by bringing the west edge in 0.57–0.58 m along 27.86 m, returning to the NYC outline over the final 0.72 m. Spring frontage remains at y -14.29, fitted width 6.82 m. Narrowed west jamb and small display, moved pipe and bracket and shortened affected trim and roof seams. Original room lighting retained. East 294 starts at x 4.26, leaving a temporary 0.57 m gap in solo preview. Batch 89 Greene Street meets x 3.69 within about 6 mm, with a street projection to 3.61 where the cornice stops. Rear 446 starts beyond y 18. No neighboring anchors replaced. Estimated eave, slope, dormer and trim dimensions, shop recess, rear windows, skylight placement and mechanical equipment. No signage reproduced. NYC dates the house to 1817, Office AO describes it as 1810.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://officeao.com/wp-content/uploads/2015/01/COS-facade-OAO.jpg",
+      "use": "Office AO, 2014 project, posted 2015. Restored red brick, two ranks of three two-over-two sashes, layered dark heads, arched dormers, narrow left and broad middle display, recessed right entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/129_Spring_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2012. Before renovation, paired gables on pitched front, shorter top sashes, left downpipe, taller buildings tight on both sides. Older burgundy trim superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://officeao.com/wp-content/uploads/2015/01/COS-skylight-OAO.jpg",
+      "use": "Office AO 2014 project, posted 2015. Interior shows long pitched glazed light with dark ribs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://officeao.com/portfolio/cos/",
+      "use": "Office AO 2014 restoration at 129 Spring, steel and glass storefront and new roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260224/41-43-Mercer-Street.pdf#page=36",
+      "use": "NYC LPC presentation, 2026 storefront context identifies 129 Spring and COS."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hauntedrooms.com/new-york/nyc/haunted-places/manhattan-well",
+      "use": "Haunted Rooms, checked January 2027. COS and prior Manhattan Bistro at the Manhattan Well address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up level 20 columns 308745–308747 rows 394200–394202. Second roof west from Greene with paired projections at Spring, dark recessed rear between tall roofs, pale equipment in shadow. Details uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5848e8c759cc68590d39e604/1623286166679-K885STNKPU9QSDMC7613/Panorama2.jpg",
+      "use": "Wide Angle Curve, COS Retail, capture year unconfirmed (2016 collection in window). Street oblique shows narrow brick pier, gray pipe and projecting blade beside the narrow display, dark framing and glass return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wideanglecurve.com/cos-retail",
+      "use": "Wide Angle Curve identifies the Office AO project as 129 Spring Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.shoppingcities.com/destinations/united-states/new-york/stores/cos/",
+      "use": "2026 COS Spring Street listing confirms the store at 129 Spring Street."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 753785, BIN 1007653",
+      "use": "NYC outline, street bearing, center, 45.53 ft height and constructed status for BBL 1005000035",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005000035",
+      "use": "Lot 35 address, four floors, K2, 1817 and 2014 alteration",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 753785, BIN 1007653",
+      "use": "Tile 3/-2_-4 command 295 anchor, two roof heights and tier depths",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 103538, BIN 1007652",
+      "use": "Common boundary with the corner lot at 89 Greene Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 103538, BIN 1007652",
+      "use": "Command 294 east wall and anchor clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 209875, BIN 1007654",
+      "use": "Command 296 west party wall endpoints, height, fit and anchor clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 942312, BIN 1088209",
+      "use": "Command 446 rear separation and anchor check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 209875, BIN 1007654",
+      "use": "Identify west neighbor and check its survey anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

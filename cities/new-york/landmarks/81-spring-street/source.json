@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/81-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Bayard House (The Bayard), 79–81 Spring / 74–76 Crosby. NYC projected centroid, six principal stories, 503.1 m² stepped footprint with collinear points omitted, 14.96 m Spring and 34.32 m Crosby edges, 2.50 by 6.16 m rear notch. The tile anchor at local (-0.04,0.01) alone falls inside the 2 m square replacement. Shifted CityGML back about -0.60,+0.72 m in local axes onto city lines, retaining the skew south facade. Both levels meet pending 83 Spring at x=-7.635 with an interior cut to x=-6.99 through y=10.89 for its displaced generated east edge only. Pending 540 Broadway meets y=17.79 within tile rounding. No adjacent custom surfaces. Survey deck 26.3 m, simplified stepped addition 29.9 and rear room 29.7 m vs BUILDING 99 ft (30.18 m). Storefront, upper sash, side bay rhythm, fire escape, courses, penthouse glazing, planting, trellis, skylight and equipment up to 30.69 m are estimated. Original forms only, no graphics.\n\nFinal wall check, 2027-01-02. The block includes 83 Spring Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 945846, BIN 1007568",
+      "use": "NYC perimeter, orientation, centroid and 99 ft height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004977502",
+      "use": "81 Spring, 1885, one RM building, six floors and seven units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 945846, BIN 1007568",
+      "use": "Tile 3/-1_-4 command 247 anchor, roof levels and setback outlines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 397558, BIN 1007570",
+      "use": "83 Spring common west boundary only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 397558, BIN 1007570",
+      "use": "Command 248 east wall intrusion check and interior clipping limit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 189989, BIN 1007562",
+      "use": "540 Broadway north seam and generated command 251 alignment check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/55944f65e4b01ddade32ee1b/1435946457113-2F0NINN3D0KM39SJ18AG/Exterior.jpg",
+      "use": "Collaborative Construction Management, exterior, 2015 upload path, exposure year unknown. Corner night photograph shows five upper rows in two triplets on Spring, red brick, pale heads and thin bands, deep bracketed crown and Crosby stair galleries."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://press.moma.org/wp-content/uploads/2025/09/2534-MoMA_DesignStoreSoho-321-Web-450x300.jpg",
+      "use": "Eric Petschek for MoMA, 2025. Spring street-level photograph shows black framing, right-hand group beginning with a tall glazed door beside the central brick pier, raised display windows and pale plinths."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://press.moma.org/news/moma-design-store-soho-reopens-with-a-bold-new-vision-for-design-discovery/",
+      "use": "MoMA, 2025 reopening and restored store at 81 Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://manhattancondo.com/manhattan/soho/81-spring-street",
+      "use": "2026 active registration at 79 Spring as Bayard House Condominium associated with 81 Spring."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/6066/76-Crosby-St-New-York-NY-10012/",
+      "use": "Bayard House alternate frontage 74–76 Crosby, identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/790558-the-bayard-76-crosby-st-2a",
+      "use": "The Bayard at 76 Crosby also listed under 81 Spring, corner loft conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, L20 columns 308752–308754 rows 394204–394206. Planted street perimeter, slatted canopy toward Spring beside green cover, dark stepped central rooftop with green patch, smaller rear service cluster and notch beside 83 Spring. Qualitative only."
+    }
+  ]
+}

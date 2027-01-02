@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/119-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "119 Mercer Street is the northern, right-hand member of the 117–119 Mercer Street pair. Only 119 is modeled. The 1891 city records show one five-story K4 building. Projecting the NYC polygon into city metres gives 7.425 by 25.406 m at 57.322 degrees, retaining the slight shear and dropping collinear vertices. PLUTO's nominal 25 by 100 ft would extend beyond the surveyed rear. The 68.18 ft (20.78 m) footprint height is lower than command 427's 22.9 m main roof. Use the latter for the crown with a 22.25 m deck. The CityGML front is about 0.58 m too far streetward and 0.72 m toward 117, so both meshes follow the footprint instead. Its 26.7 m front-left patch is uncertain and inconsistent with the low roof visible in newer photography. Interpret as a low curb and rooflight instead, with maximum height 23.45 m at the escape ladder. Three dark squares interpreted as rooflights, vent blocks, rear windows, floor spacing, ornament, colors and escape details are estimates. No tank assigned from the neighboring roof. Both planned party walls meet on NYC lines. The generated flanks of 117 and 121 intrude by up to about 1 and 2.5 cm respectively due to quantization. Limit shell clipping to the surveyed plan and replace only the central anchor at local (-0.036, 0.003), clear of neighbors at x -7.62 and 7.52. No custom neighbors in local projection.\n\nFinal wall check, 2027-01-02. The block includes 117 Mercer Street and 121 Mercer Street. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 416620, BIN 1007616",
+      "use": "Target footprint, orientation, constructed status and roof-height comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990028",
+      "use": "119 Mercer Street, block 499 lot 28, floors, lot and use cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 416620, BIN 1007616",
+      "use": "Command 427 in tile 3/-2_-4, roof tiers and registration against footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 123208, BIN 1007617",
+      "use": "117 Mercer shared south wall and generated neighbor check, command 418.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 302121, BIN 1007615",
+      "use": "121 Mercer shared north wall and generated neighbor check, command 429.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2017/03/feathers-furs-and-violence-nos-117-119.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2017. George Provot pair, two buildings at 117 and 119. Brick, stone and iron construction."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNhrg2VjTr7mMA_2HW2UNLAUMKVSRxMA7F7qENhVODYM3lWvVhzjCmL6uOumyPeh8RMmsAFiJtgA1S2qU4L2Zp4GfQQsjkWRBngHQAGKeEyG686nV-rw6OhehIL9QDCbCawzAO17kS8Zs/s640/117-119+mercer.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2017, capture date unknown. Frontal street photo. Right half has two shop doors around a display, banded piers, four upper openings and half the central fire escape."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3lbo-yYh9wqb0PLsZLGW6Y2h5VqSox2YvzEfPPgyxN2NO56niJcDkPkJS3dm7mt_83tdxn8uH-PkRopp5sOnWP9xO4FA7Ie3yD_Nl7UcQ14FKqg6mnwBvrVWxojm1cSNp_ItilpHCJRg/s640/DSC_1913.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2017, capture date unknown. Detail photograph. Light iron dividers and rectangular swag panels between loft windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnq-H27wroC28gOtTfhjkyIpKGH4AyX24i3jIvU8_cK7McKbFfIWyjan7XGM7gHt7XHw_lKjtO47Yvr70_7wB9CKQnWZthtM-LjZvhW5Vtry24mkPD6ucXo-17cZRGAm5EPuMhM6f3DXA/s640/DSC_1912.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2017, capture date unknown. Oblique street photo. Shop at right, projecting landings, brick round heads above a strong belt, closely bracketed cornice and ladder over the lip."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.rag-bone.com/store-details?formattedAddress=New+York%2C+NY+10019%2C+USA&lat=40.7686973&lng=-73.9918181&storeID=stores-new-york-soho",
+      "terms": "reference-only",
+      "use": "Rag & Bone store directory confirms active SoHo store at 119 Mercer St, matching the right-hand storefront. Address only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394199–394201 columns 308748–308750. North up. Pale narrow roof between tank roof toward 117 and more developed terraces toward 121. Three staggered dark squares and small edge equipment, no obvious tall front penthouse. Visual observations only."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/115-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "115 Mercer Street condominium, the combined 113–115 Mercer fronts. NYC footprint center -73.99943448, 40.72399333, frontage 15.40 m at 57.32 degrees CCW from east, depth 27.37 m, about 422 m² using the polygon rather than the inconsistent shape_area field or PLUTO's nominal 50 by 96 ft. PLUTO lists one building, 1872, altered 2004, seven floors and eight residences. Five visible levels plus two recessed levels. Prefer the CityGML tier profile to the single 86 ft footprint attribute. Command 417 edges near x -8.42/+7 and y -14.28/+13.08 corrected by about +0.71 m along Mercer and +0.60 m inward to the surveyed walls, squaring minor roof jogs. Street deck 23.3 m, rear steps 19.5/24.2, duplex terraces 27.3/27.5, angular upper roof 31.4, estimated vent top 31.99 m. Both meshes follow the same taper and shared footprint lines with planned 111 and 117. Existing 111 survey stops about 0.7 m short, 117 within centimetres. No intrusion, no cut. Only anchor (-0.02,0.02) inside 3 m square mask, adjacent anchors at x -11.52 and +11.67. Estimated sash divisions, rear openings, store arrangement, finishes, cornice relief, terrace rails, sloped atrium and plant. Visual references observed qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 13607, BIN 1007618",
+      "use": "Constructed outline, placement, orientation and 86 ft nominal height. MapPLUTO BBL 1004997506.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004997506",
+      "use": "Address, single condominium building, age, floor and unit checks for BIN 1007618.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 13607, BIN 1007618",
+      "use": "Roof tier heights and setbacks from matched CityGML faces in tile 3/-2_-4 command 417.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650305, BIN 1089337",
+      "use": "Check common south wall with planned 111 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650305, BIN 1089337",
+      "use": "Check generated south wall registration and clearance in command 425.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 123208, BIN 1007617",
+      "use": "Check common north wall with planned 117 Mercer and generated command 418.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/c/ca/ca2fd84f16443f0446e075560555b3e36401cf4d/115-mercer-street-00.jpg",
+      "use": "CityRealty street photograph, capture year unstated, reviewed 2027. Paired three-bay limestone-toned fronts with four upper tiers of shallow arches, rusticated central pier, deep brackets and twin broken curved pediments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/1c/1c6bc48d48ec935a9c671e6e425fb5f0c971efd3/115-mercer-street-01.jpg",
+      "use": "CityRealty street photograph, capture year unstated, reviewed 2027. Four white round storefront columns, pale square piers, dark transoms and double doors, residential entry just left of center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/9e/9e9f3323b973ed7aa64b3904e8b3533b22bd6cf6/115-mercer-street-04.jpg",
+      "use": "CityRealty street photograph, capture year unstated, reviewed 2027. Oblique view confirms projecting cornice blocks, receding upper window heights, planter boxes on left and neighboring red facade on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/115-mercer-street/19614",
+      "use": "CityRealty building profile, reviewed 2027. Current twin conversion, duplex, terraces and glass atrium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/115-mercer-street",
+      "use": "Roebling Team, reviewed 2027. Combined 113–115 frontage and current 115 Mercer condominium identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024, level 20 columns 308747–308750 rows 394200–394202. Broad pale terrace between narrower lots, darker angular roof near street, sloped gridded glass toward rear and grouped mechanical units. Neighboring tank farther north excluded."
+    }
+  ]
+}

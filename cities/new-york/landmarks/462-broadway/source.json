@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/462-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "462 Broadway, one six-storey through building in the SoHo-Cast Iron Historic District. PBDW dates construction to 1880 despite the municipal 1900 field. The 5zhs-2jue ring projected in city metres gives 1965.45 m², 62.808 along Grand and 31.293 on the ends, rotated -32.208057 degrees. Redundant collinear points omitted. Roof 98.93 ft (30.15 m) taken at cornice. Command 377 anchor within 3 cm of centre, 3 m replacement square. No adjacent custom or pending lots. Both neighboring footprint lines meet local y=15.646, west x=-29.57 to 0.36, east 5.10 to 30.45. CityGML-derived command 374 instead reaches y=14.914–14.957 and shifts about 0.6 m toward Crosby. Clip only inside this building to the shared line, preserving all three neighbor tiers. Command 3 (29 ft roof, encoded 8.8 m) runs from (-29.5837,15.6702) to (0.3616,15.6238), crossing the footprint by about 0.163 m². Removed its cut entirely. Both meshes follow that wall below 8.8 m with inward rounding on the 5 mm grid, under 5 mm normal clearance in the registered preview including origin rounding, returning to the survey line above. Brick forms the rear wall directly instead of an offset facing. The separate Crosby cut remains at x=5.63 to 31.13, y=14.880 to 15.646, below the rear parapet crest of 30.34 m. No street front shifts. Floor subdivisions, trim, doors, rear brick finish, fire escape and rooftop structures are interpretive. Round roofs read as three possible tanks, modeled with estimated heights up to 37.05 m above grade. Skylight, service rooms, fans and parapets estimated from qualitative appearance. No imagery or lettering reproduced. The camera faces the Grand and Crosby corner with a 320 frame for portrait visibility. Close 19,943 triangles and 13,691 compressed bytes. Overview 3,639 triangles and 5,498 compressed bytes. Reduced shaft relief, brackets, roof detail and railing infill retain the main silhouette and room pattern.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 154109, BIN 1079877, BBL 1004730001",
+      "use": "Photogrammetric perimeter, centre, orientation, 98.93 ft roof height and replacement of -2_-4 command 377.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004730001",
+      "use": "One commercial building, six floors, Broadway lot label and alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 455741, BIN 1079134",
+      "use": "Verify common wall on Crosby half of north boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 526530, BIN 1007011",
+      "use": "Fit both lower rear walls to tile -2_-4 command 3 through 8.8 m and verify against the shared footprint line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 455741, BIN 1079134",
+      "use": "Compare generated tiers in -2_-4 command 374 with footprint boundary for clipping inside target only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/170192.pdf",
+      "use": "NYC City Planning Commission, 2017. One building at 462–468 Broadway, 120–130 Grand Street and 22–28 Crosby Street. Freight access on Crosby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:462_Broadway_full.jpg",
+      "use": "Wikimedia Commons, Beyond My Ken, 2012 listing. Historic Mills & Gibb name at Broadway and Grand, distinct from their later Park Avenue South premises."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/462-broadway-new-york-ny-10013/cs5739868",
+      "use": "CityFeet leasing listing, undated. Continued commercial identity of the renovated six-storey property."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pbdw.com/462-broadway",
+      "use": "PBDW Architects restoration project, 2018. Cast iron on all three fronts, historic date and restoration of windows and shop fronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b60d4cf89c172fef993f19b/1683220674746-KFVEBFM6HCOEPW7WL9X7/2018FD28_402_HR.jpg?format=1000w",
+      "use": "PBDW Architects, 2018 project photographs credited to Francis Dzikowski and Adelaide Palum. Broadway and Grand corner with cream horizontal bands, tall display base and dark frieze under projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b60d4cf89c172fef993f19b/1683220758594-BB73SF7E3IV69BY3SYLT/2018FD28_417_HR.jpg?format=1000w",
+      "use": "PBDW Architects, 2018 project photographs credited to Francis Dzikowski and Adelaide Palum. Slender round columns with flared capitals and square feet in front of dark double hung sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b60d4cf89c172fef993f19b/1683220709355-52NF0W5VTK3FN9Z95JHY/2018FD28_442_HR.jpg?format=1500w",
+      "use": "PBDW Architects, 2018 project photographs credited to Francis Dzikowski and Adelaide Palum. Grand from Crosby, three-window ends, seven segmental heads either side of central four on highest floor, wider square intermediate posts and louvered bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b60d4cf89c172fef993f19b/1683220720132-0YPOOKHVTQVY2EV73DSK/2018FD28_460_RT_HR.jpg?format=500w",
+      "use": "PBDW Architects, 2018 project photographs credited to Francis Dzikowski and Adelaide Palum. Crosby street elevation, five escape platforms just right of centre with diagonal stairs and X guards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b60d4cf89c172fef993f19b/1683220697796-BZNBD6SFH3G81O102A1P/2018FD28_403_HR.jpg?format=1000w",
+      "use": "PBDW Architects, 2018 project photographs credited to Francis Dzikowski and Adelaide Palum. Broadway elevation, paired groups of six openings, central rusticated pier, door to its right and regular pale cornice brackets. The 462 transom identifies the entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394211–394215 columns 308745–308748. Pale continuous roof around three street edges. Dark elongated ridge and paired fans on Broadway half, round caps near centre and Crosby, raised rectangular area toward northeast. Lower adjoining roof north of Broadway portion and taller stepped neighbors north of Crosby portion."
+    }
+  ]
+}

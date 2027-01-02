@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "new-york/109-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "109–111 Spring Street including 107 Mercer, one 1878 five-story loft and retail building. NYC footprint projected into city metres and reduced to straight runs at centimetre precision. Front west corner origin, 14.78 m along Spring at -32.69 degrees, depth 31.39 m, east return at 23.72 m out to 22.61 m. PLUTO nominal 50 by 100 ft. Command 411 in 3/-2_-4 places anchor at local (8.69,17.09), alone in 3 m mask. CityGML walls displaced about +0.60 across and -0.71 along depth compared with footprint. Restored footprint lines on both meshes including common walls with pending 113 Spring and 92 Greene. Inward shell cuts only for their generated intrusions (west to 0.66 and rear from 30.62), no adjoining anchors removed. Eastern low roofs retained including a small gap by the middle service area. Use CityGML roof levels 6.6 m rear court, 26.1 m principal roof and 30.5 m maximum at inset rooftop house in preference to single 79.53 ft (24.24 m) footprint value. Spring cornice to main roof, five floors, two triplets and central iron landings. Floor divisions, ornament, shop finishes, side and Mercer openings, mechanical units, glazing and skylight layout estimated. No recent close Mercer elevation confirmed. Close 7550 triangles / 4237 compressed bytes, overview 2702 / 2753. Same room_window samples and roof silhouette, simplified sash, steps on fire escape and frieze at distance. Frame 370 and pitch 36 keep both raised entries visible over the opposite roof in portrait.\n\nFinal wall check, 2027-01-02. The block includes 113 Spring Street and Mercer Greene. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257052, BIN 1007622",
+      "use": "Photogrammetric outline, placement, age and roof cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990037",
+      "use": "109 Spring Street lot, class DB, five floors and 1878 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 257052",
+      "use": "Three roof levels and extent of rear well and rooftop house, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 418511, BIN 1007623",
+      "use": "113-Spring shared footprint line check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 418511",
+      "use": "113-Spring generated intrusion at party wall and cut extent",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "92-Greene shared footprint line check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996190",
+      "use": "92-Greene generated intrusion at party wall and cut extent",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 190910, BIN 1007621",
+      "use": "Check eastern neighbors and avoid their survey anchors",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 370490, BIN 1079961",
+      "use": "Check eastern neighbors and avoid their survey anchors",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 371912, BIN 1079962",
+      "use": "Check eastern neighbors and avoid their survey anchors",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371912",
+      "use": "Check side gap between generated roof and assigned wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=109-spring-street-107-mercer-street",
+      "use": "Joseph Pell Lombardi Architect identifies 107 Mercer as the same five-story loft conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2011/07/109SpringSt.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2011 upload path, capture year unknown. Full Spring elevation shows two triplets of rectangular sash, pale bands and pier accents, dark bracketed crown, four iron landings across middle pair."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bonikacaroline.com/assets/images/work/IMG_9346.jpg",
+      "use": "Bonika Caroline, 2018 image metadata, capture year uncertain. Left storefront at 109 has a central raised double entrance, short black steps, taupe frames, transoms, fluted cream end piers and slim intermediate columns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.samedelman.com/stores/99905",
+      "use": "Sam Edelman store directory confirms current Spring retail address 109."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20180109/109-111-Spring-Street.pdf#page=2",
+      "use": "NYC LPC 2018 presentation identifies combined Spring facade as 109–111."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308747–308749 rows 394201–394203. Pale long roof with rectangular glazed ridge toward east, equipment on west, dark crosswise raised volume at Mercer end and shaded rear notch between adjoining roofs. Qualitative only."
+    }
+  ]
+}

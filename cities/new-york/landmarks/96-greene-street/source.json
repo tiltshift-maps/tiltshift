@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/96-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "96 Greene only, the southern half of the 96 & 98 Greene Street loft conversion, with separate surveyed structure and frontage. Five street storeys, 1879 in both municipal records (architect gives 1880). NYC polygon projected to city metres gives 7.377 by 28.484 m at -122.6895 degrees across the facade, compatible with nominal PLUTO 25 by 93 ft building. Used polygon vertices over inconsistent shape_area. Footprint height 74.18 ft (22.61 m) sets crown. Interpreted CityGML 23.9 m as upper flat roof over a recessed penthouse, with estimated 21.38 m deck, 4.46 m front terrace and edge vents to 24.56 m. Kept 6.3 m low rear roof, registering survey break at local depth coordinates 11.50 to 11.58. Local X toward 92, Y into lot. Tile 3/-2_-4 shifts about +0.71 X and +0.60 Y relative to footprint. Both meshes meet planned 98 and 92 on NYC walls at X -3.688 and +3.689. Only 426 anchor (0.037,-0.007) in replacement. Clip generated 428 intrusion to X -2.92 inside parcel (edge -3.00 to -2.96). Generated 423 starts at +4.38 leaving temporary daylight until replacement. No existing custom wall. Floor divisions, paint, columns, simplified escape platforms, ladder, door, rear openings, penthouse extent and small roof fittings are estimates. Original geometry with no image dimensions or textures.\n\nFinal wall check, 2027-01-02. The block includes 98 Greene Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 418263, BIN 1007601",
+      "use": "Target ring, centre, party lines, roof height and construction year for BBL 1004990003.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990003",
+      "use": "Target lot label, floor count, class, age and nominal dimensions for DOITT 418263, BIN 1007601.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 418263",
+      "use": "Tile 3/-2_-4 command 426, anchor and two roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "92 Greene common south wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 598463, BIN 1007602",
+      "use": "98 Greene common north wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996190",
+      "use": "Command 423 anchor and south generated wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 598463",
+      "use": "Command 428 anchor and north intrusion limits.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2021/04/14225250/Cast_Iron_District_02_0031-696x1024.jpg",
+      "use": "Village Preservation, Edward LaGrassa collection, 1969. Rightmost building next to then vacant parking lot has three tall bays, vertical ladder and cross-braced landings with broader bottom platform."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/92_Greene_Street.jpg/960px-92_Greene_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2012. Left edge shows 96 adjoining gray 92. Pale recessed upright panels, fluted bases, round bosses and narrow metal platform end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=96-98-greene-street",
+      "use": "Joseph Pell Lombardi Architect, conversion account and illustrative elevation, date unknown. Distinct Fernbach cast iron front on right, combined interiors and set-back penthouses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20251209/102-Greene-Street.pdf#page=11",
+      "use": "NYC LPC presentation, 2025. Comparison at 96 identifies Jil Sander storefront with paired central doors between displays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/12%20December%202017/102%20Greene%20Street_CB2_Presentation_Lowres.pdf#page=7",
+      "use": "DXA via Manhattan CB2, 2017. Fernbach attribution, bracketed cornice, capitals and surviving escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308746–308749 rows 394199–394202. Southern of two adjoining narrow pale roofs east of Greene above wider stepped 92, partly shaded with light transverse seams, small party edge protrusions and dark rear court. No distinct tank apparent."
+    }
+  ]
+}

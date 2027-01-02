@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/100-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "100 Wooster Street, five-story loft co-op with storefront, SoHo. NYC photogrammetric outline projected in city metres, 263.50 m² by coordinates (shape_area attribute inconsistent), 7.51 m on Wooster, 35.62 m deep, 8.51 m across rear. PLUTO nominal 25 by 124 ft building dimensions used only as a cross-check. Roof 63.28 ft (19.29 m). Local +Y faces Wooster at compass 302.42°. Collinear points simplified to millimetre precision. Both meshes retain stepped court, rear flare and same roof profile. Tile 3/-2_-4 command 299 anchor within 2 cm of origin, only this anchor replaced. 102 Wooster planned at x≈3.74 from y=-16.72 to 18.08. Its generated command 300 is shifted about -0.72 across and -0.59 along, intruding about 24.5 m². Narrow shell cut inside our edge only, no shift of facade. 93 Greene meets only the rear corner and command 298 clears. Batch 139 Spring silhouette follows x≈-3.78 from y=7.52 forward within rounding (0.023 m² projected intersection), retained as shared wall. Generated 268 leaves about 0.70 m gap here until integration. Floor divisions, finishes, trim, stepped base, rear and court sash, low parapets and shadow-obscured roof details are estimates. Interpret shapes as front rooflight, small access housing reaching 21.49 m and two rear units. Both levels use identical room seeds. No sign lettering.\n\nFinal wall check, 2027-01-02. The block includes 102–106 Wooster Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 651879, BIN 1007637",
+      "use": "Target footprint, ground-relative roof height, orientation, placement and replacement anchor on BBL 1005000001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005000001",
+      "use": "100 Wooster Street, one building, five floors and loft co-op use. Target DOITT 651879, BIN 1007637.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 941764, BIN 1007638",
+      "use": "Check planned party wall with 102 Wooster.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 647841, BIN 1007673",
+      "use": "Check rear corner contact with planned 93 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 941764",
+      "use": "Check intrusion of generated 102 Wooster and bound shell cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 647841",
+      "use": "Check clearance of generated 93 Greene.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 958266",
+      "use": "Check generated Spring Street wall against batch neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4b/4b8f7e498fa4d624331707afcfaadd5a1f54d1e2/100-wooster-street.jpg",
+      "use": "CityRealty, photograph undated, accessed 2027. Whole facade with older lighter shop paint, three base openings and left residential door. Four tiers of four tall rectangular lights, russet banded piers, ribbed sides, turned colonnettes and shallow crown.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.media.amplience.net/i/mulberrygroup/STORE_GALLERY_00?w=768",
+      "use": "Mulberry, undated flagship photograph accessed 2027 via https://www.mulberry.com/us/wooster. Black paneled double doors, glazed transom, faceted posts with round bosses, raised threshold and adjacent display glass.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.mulberry.com/us/store-locator/new-york-wooster-street",
+      "use": "Mulberry store directory, accessed 2027. Confirms current shop address 100 Wooster Street.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/soho/100-wooster-street/17661",
+      "use": "CityRealty building page, accessed 2027. Residential identity and photo attribution for same street number.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308744–308746 rows 394198–394201. Narrow, deeply shaded run behind Wooster frontage between taller roofs, small interruptions toward front and rear. No clear large tank on this strip. Nearby bright broad roofs and round tank excluded. Qualitative only.",
+      "terms": "reference-only"
+    }
+  ]
+}

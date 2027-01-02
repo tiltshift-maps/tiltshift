@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "new-york/535-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "535 Broadway, Manhattan, 1852 store with lofts. NYC BUILDING corners projected in the city frame give 8.040 by 28.009 m at 56.684 degrees, collinear vertices collapsed and millimetre skew rounded. Roof 19.99488 m rounded to 20. PLUTO nominal 25 by 94 ft used only as a cross-check. Tile 3/-2_-4 target 404 anchor (-0.03,0) alone in 2 m square. No adjacent custom or planned walls in local evidence. Command 403 wraps south and rear at x about -4 and y 14 within tile rounding, left intact despite its low outdated 10.2 m profile. North 405 (537 Broadway) has a 27.3 m tier at terrain 8.436 m, or 27.123 m relative to our 8.613 m anchor. Its registered edge from (3.31139,-14.63862) to (3.29911,41.82075) occupies 19.94 m² of the survey plan. Removed the 28 m cut and artificial closure, restoring the neighbor through the full height including 7.12 m above our main roof. Both meshes fit the north edge to x 3.310 at the front and 3.305 at the rear within 2 mm on the mesh grid. South edge and Broadway line fixed. Fit the same four bays, glazing and trim proportionally to 7.33 m clear frontage, move the last rear bay and vent stacks inward for clearance, retain original light seeds. No shell masks. Actual 535 highest modeled feature is estimated rear bulkhead 22.34 m. Both levels share envelope, individual room lighting and wall fit. Floor breaks, stone colors, sash divisions, equipment, blind side and rear treatment estimated. Lowest rear lights raised above 403. Glazed shop follows documented pre-hoarding configuration as current tenant fit-out uncertain. No signage or imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 507931, BIN 1007582, BBL 1004980021",
+      "use": "Photogrammetric ring, centroid, orientation and 65.6 ft roof at BBL 1004980021, tile 3/-2_-4 command 404.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980021",
+      "use": "535 Broadway, K4, one building, five floors, 1852, block 498 lot 21.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 822522, BIN 1007583",
+      "use": "Check generated command 403 along south and rear walls and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 621950, BIN 1007581",
+      "use": "Identify adjoining command 405 and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 621950",
+      "use": "Fit north party wall to the registered 27.3 m tier of command 405 at both detail levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "3DEP n41w074, New York terrain.bkh at city XY (-531.802,-1725.539) and (-540.875,-1708.5625)",
+      "use": "Data available from U.S. Geological Survey, National Geospatial Program. Relative ground at 535 and tile 3/-2_-4 command 405 anchors to verify height above the shared roofline.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250304/535-Broadway.pdf#page=4",
+      "use": "Tricarico Architecture+Design via NYC LPC, March 2025 presentation p.3 left street photo, capture date unspecified. Four rectangular bays per upper tier, shortening toward a plain cornice, warm pink stone, sash grids and window AC boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250304/535-Broadway.pdf#page=4",
+      "use": "Tricarico Architecture+Design via NYC LPC, 2025 p.3 upper right street photograph, exposure year unknown. Narrow lower five-story frontage between modern 529 and ornate 537. No outside stair on 535."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20250304/535-Broadway.pdf#page=4",
+      "use": "Tricarico Architecture+Design via NYC LPC, 2025 p.3 lower right oblique, undated earlier storefront. Broad display, pale piers and fascia, projecting blade and recessed right entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308749–308751 rows 394202–394204. Narrow tan strip between pale roofs on west Broadway, shadow along edge, scattered pale objects and more clutter toward Mercer. No clear tank here. Rear forms hard to distinguish in shadow. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2020/08/UNFASHIONAL-scaled-e1598888970878-768x768.jpg",
+      "use": "SoHo Broadway Initiative, published 2020, capture date unknown. Oblique photograph shows low pale plinth, single large display, projecting left blade, stepped fascia, right transom and glazed door immediately beside 537."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/soho-broadway-gets-unfashional/",
+      "use": "SoHo Broadway Initiative, 2020. Identifies photographed storefront as 535, formerly Lucky Brand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkdaily.net/building/bin-1007582",
+      "use": "NewYorkDaily property and permit index for BIN 1007582, 535 Broadway. Five floors, apartments over a shop, Popmart interior alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.connectcre.com/stories/avison-young-markets-soho-property-with-pop-mart-flagship-store/",
+      "use": "Connect CRE, 2024. Five-story 1852 building and Pop Mart lease. Retail names are not building aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/02/535-Broadway-Preliminary-Draft-Presentation-1-30-25.pdf#page=2",
+      "use": "Manhattan Community Board 2, January 2025 presentation, full facade photo between numbered 529 and 537. Four bays of reducing sash heights, layered stone bands, simple top lip, AC units. Capture year unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/02/535-Broadway-Preliminary-Draft-Presentation-1-30-25.pdf#page=3",
+      "use": "Manhattan Community Board 2, January 2025 presentation, frontal shop photo. 535 on temporary covering, transom over recessed double door, adjacent 537 visible. Capture year unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theexploreist.com/usa/pop-mart-opens-7000-square-foot-flagship-on-fifth-avenue-nyc",
+      "use": "The Exploreist, December 2026, confirms SoHo lease at 535 Broadway. Final shop appearance uncertain."
+    }
+  ]
+}

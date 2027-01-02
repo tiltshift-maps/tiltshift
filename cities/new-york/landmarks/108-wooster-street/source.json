@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/108-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "108 Wooster Street, also 108–110 and 112–114, one 1889–90 loft co-op. Local X runs south along Wooster at -122.42323 degrees from east. NYC footprint vertices give 30.24 by 29.63 m in the city plane, rounded to millimetres. The published shape_area conflicts with that polygon and the PLUTO 100 ft frontage, so the polygon controls. Roof surfaces of command 302 give 25.9 m main deck, 7.7 m rear court and 28.6 and 29.2 m service houses, used over the 74 ft nominal height. Registered roof tiers shifted about -0.71 m along and -0.59 m inward to restore the footprint edges, squaring centimetre-scale noise. A 3 m square selects only anchor (-0.012,0.003). North command 303 intrudes 0.70–0.73 m, cut only within our north strip. South command 300 starts about 0.7 m beyond the common wall. Keep the surveyed line at x about 15.12 for planned 102 Wooster, accepting the temporary seam. No adjoining custom mesh. Floor spacing, lintels, ironwork, storefront subdivision, escape flights and hidden rear openings estimated. Rooflight and equipment layout approximate, including attribution of the tan tank to the south rear corner and estimated 34.29 m peak. No imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 702096, BIN 1007639",
+      "use": "Envelope, facade alignment, site center, 1890 and 74 ft nominal roof",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005000005",
+      "use": "Lot address, class D0, 1889, single six-storey building and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 702096",
+      "use": "Tile 3/-2_-4 command 302, anchor, registered roof tiers and rear recess",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 941764, BIN 1007638",
+      "use": "102 Wooster pending south party wall check only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 941764",
+      "use": "Command 300 south generated wall clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 79554",
+      "use": "Command 303 north generated intrusion limits only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/108-wooster-street",
+      "use": "Roebling Team building guide, 108–110 and 112–114 Wooster aliases, Jardine attribution, 1889–90 and co-op identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/108-wooster-street/5",
+      "use": "CityRealty 2026 listing confirms continuing six-story SoHo co-op between Spring and Prince."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/00/00f9d570b419ffaef3924a5ff5811fd4dd8c8edf/108-wooster-street.jpg",
+      "use": "CityRealty street photo, year unknown. Paired iron escapes at outer groups, upper triplets, pale horizontal bands and small dark openings under roof edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/86cf4a19784cf9cc1fc6b3e0ca3bee78-se_extra_large_1500_800.webp",
+      "use": "StreetEasy 108 Wooster building photo via Zillow, year unknown. Red brick, tall divided windows with corner bosses at the stone heads, raised piers, isolated AC units, dark storefront beam."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/2022/04/108WoosterStreet.pdf#page=1",
+      "use": "Sinvin 2022 brochure cover, capture year unknown. Flanking glass displays with low grilles, raised double doors, pale transoms and charcoal cast iron capitals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308744–308747 rows 394197–394200. Broad dark roof on east side of Wooster between taller southern complex and narrower northern roof. Pale-edged skylights, elongated raised strip near center, recessed rear with crosswise structure and round tan tank near south rear edge. Qualitative only."
+    }
+  ]
+}
