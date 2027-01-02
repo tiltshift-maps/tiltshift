@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/161-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-story 1920 mixed-use loft. NYC footprint in pack metres at -28.98051 degrees, 6.83 m frontage and 30.17 m maximum depth including stepped tail. Main deck at footprint 45.8 ft (13.96 m), CityGML 14.2 m informing parapet scale. Lower survey roofs 7.2 and 4.2 m at about 21.65 and 26.03 m back. CityGML in tile -1_0 command 241 shifts roughly +0.55 m along frontage and -0.74 m in depth versus NYC footprint. Applied roof runs from footprint front, keeping planned 163 west and 215 Seventh east and rear footprint boundaries at both levels. Replace only central anchor (0,0.02), west anchor (-6.97,-1.84) and wrapping neighbor (-12.18,19.57) outside. Small interior cuts for generated western intrusion to x about -2.84 and rear intrusion near y 12.15 and 14.7 only. Temporary east gap until planned neighbor alignment. Original detail estimates include sash subdivisions, ACs, sign-free storefront beyond left door, rear windows, parapet rise, rooftop enclosure, skylight, vents and mechanicals. Historic center ornament omitted.\n\nFinal wall check, 2027-01-02. The block includes 163 West 22nd Street and Chelsea Seventh. Those models replace the survey geometry that prompted 5 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 97580, BIN 1014792",
+      "use": "Target footprint, orientation, height and mask on BBL 1007980011",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980011",
+      "use": "Address, age, class and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 97580",
+      "use": "Three roof heights and terrace breaks",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 175245, BIN 1014791",
+      "use": "163 West 22nd shared west line",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431948, BIN 1068238",
+      "use": "215 Seventh Avenue shared east and rear lines",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 175245",
+      "use": "West generated intrusion check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 431948",
+      "use": "East clearance and rear generated intrusion check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/jpg/nynyma_rec0040_1_00798_0011.jpg",
+      "use": "NYC Municipal Archives tax photo via 1940s.nyc, circa 1940. Slate 798-11, shallow raised center peak, horizontal loft openings with narrow end sashes, storefront transoms and left entrance. Historic configuration only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a3/a3dd9673040c500714287c93ac5715253554fac4/163-west-22nd-street.jpg",
+      "use": "CityRealty, capture year unknown, viewed 2027. Right edge beside red 163 shows 161 door and transom, charcoal brick, dark sash, left upper AC boxes and start of raised parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308759–61 rows 394125–28. Narrow light deck east of gray seamed roof with a raised west volume, dark rectangular skylight and scattered vents. Rear steps shaded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/161-west-22-street-new_york",
+      "use": "StreetEasy, checked 2027, address and mixed-use loft identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/161-west-22-street-new_york/4",
+      "use": "StreetEasy fourth-floor listing, checked 2027, corroborates large skylight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://snible.org/ucb/",
+      "use": "Historic UCB storefront address check only, viewed 2027."
+    }
+  ]
+}
