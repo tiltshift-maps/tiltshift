@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/123-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Only the southwest four-bay section of the unified 119–123 Kent frontage. NYC footprint projected with pack scales, 7.445 m front running southwest at -129.23 degrees from east, 14.987 m deep, collinear subdivisions simplified. Used polygon over nominal PLUTO 25 by 47 ft building dimensions. Roof 46.65 ft (14.22 m), estimated coping to 14.45 and fans to 15.075 m. No observed upper setback. Front unchanged. Meet planned 121 on the NYC line from (-3.450,7.624) to (8.157,-1.857) at both levels. Tile 5_-5 has footprint geometry, no CityGML correction. Shared tile vertices within 3 cm, opposite command 565 starts about 0.63 m behind front and follows southwest wall within grid rounding. No substantive intrusion or clipping. 2 m square mask isolates command 24 near (0,0), leaving 25 at (5.45,5.57) and 565 at (-1.05,-30.37). Story spacing, colors, shutter panels, lintels, paired display windows, door allocation and recess, rear openings and all roof fixtures are interpretations. Dark rooftop rectangles treated as low roof lights and light rear row as condensers, exact functions and counts uncertain. No shop branding. Local preview: near 3746 triangles / 3444 bytes, overview 1608 triangles / 1832 bytes. Frame 320 and pitch 46 clear the opposite building on the phone. Three of twelve upper street windows lit at both levels. Side orbit partly occluded by retained taller neighbor.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 772769, BIN 3062027, BBL 3023250006",
+      "use": "Photogrammetric perimeter, placement, height and replacement anchor for 3/5_-5 command 24.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023250006, DOITT 772769, BIN 3062027",
+      "use": "Brooklyn block 2325 lot 6, address, 1910, alteration 2015, S5, four stories and six residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 763583, BIN 3062028",
+      "use": "121 Kent common party line and retained command 25.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1304408, BIN 3429275",
+      "use": "Check opposite wall and preserve neighboring command 565.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2023/06/P1160752.jpg",
+      "use": "Forgotten New York, Kent Avenue 2022 walk published 2023. Street photo from North 7th shows 123 at far right, repeated dark shuttered sash, warm brick, deep dark continuous crown and dark glazed retail base beyond 121."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1024x/webp/d/d9/d91e2b80b2eb1ea56eef3d606883c267d0c578bb",
+      "use": "CityRealty construction photograph, early 2017. Right edge shows part of lighter brick 123 adjoining red 121, aligned upper window courses, straight middle heads and shallow curved lower heads. Hoarding obscures shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/rental-building-offers/williamsburg/renovation-respect-the-new-123-kent-avenue-launches-leasing-2-bedrooms-3325-month/11943",
+      "use": "CityRealty 2017 text confirms leasing name 123 also used for 119–123 renovation. Only one footprint here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/123-kent-avenue-brooklyn",
+      "use": "StreetEasy building profile confirms completed mixed use, four stories, six apartments at 123 Kent Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.corner.inc/place/ppHNNNSwQ2WU",
+      "use": "Corner October 2026 lists former Chip City shop at 123 Kent as closed. Use building address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 rows 394215–394217 columns 308857–308859. Southwest dark roof of three between 121 and long low roofs on later redevelopment site. Shared straight Kent frontage, four scattered central features and pale row toward backyard. Neighbor 565 in current pack supersedes older south roofscape."
+    }
+  ]
+}
