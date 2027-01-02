@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/40-main-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "40 Main Street (also 38 Main), Brooklyn, south side of Howard Alley. PLUTO lists one four-story S2 building, 1930, altered 2000. Upper pairs of slit windows and stacked corner lights represent subdivisions within the upper stories. Projected OTI corners give 14.406 m depth by 6.895 m frontage at -2.558 degrees, rounded to millimetres. PLUTO 30 ft building depth approximates the taller portion only. Footprint roof 59.17 ft (18.03 m), with CityGML resolving east, middle and west decks at 17.7, 19.9 and 8.2 m. Translated tile roof breaks by -0.15,+0.92 m in building axes and snapped perimeter to footprint. At both scales the south wall at y=-3.448 abuts planned 42 Main along the whole depth. Generated 42 north wall y=-4.36 to -4.38 leaves temporary 0.92 m gap, no intrusion. No cuts. Mask 3 m square on command 1 (0.013,0), clear of command 0 (-5.03,-10.30). Estimated color breaks, parapets, window dimensions, ramp, exhaust, rear openings and mechanical cluster. Highest estimated fan cap 20.425 m at both scales. Older photos inform unbranded shop, current fit-out uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 465058, BIN 3000084, BBL 3000360033",
+      "use": "OTI photogrammetric outline, center and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000360033",
+      "use": "DCP Brooklyn block 36 lot 33 address, alteration, class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 465058",
+      "use": "Three roof tiers and registration in 3/0_-8 command 1",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 948127, BIN 3000085",
+      "use": "42 Main common wall check against planned footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 948127",
+      "use": "Generated neighbor offset and mask clearance in 3/0_-8 command 0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/64dbae4730f4160c1be0a41899add379-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, 40 Main Street Brooklyn listing, capture year unknown, Miso era. Three tall second level openings, four paired slit rows and projecting corner with dark cantilever caps, light roof rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/downtown_brooklyn_2/06-howard-alley_.jpg",
+      "use": "Forgotten New York, Howard Alley, published 2010. Mustard facade with red upper alley wall, silver flue, small vents and high side slots. Miso at right of ramp, separate left door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/downtown_brooklyn_2/05-howard-alley_.jpg",
+      "use": "Forgotten New York, published 2010. Shop corner south of alley, charcoal lower wall opposite rusticated Sweeney facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.alohaalleynyc.com/visit",
+      "use": "Aloha Alley, current tenant, undated. Confirms 40 Main at Howard Alley and access ramp."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/120602/40-Main-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark 2026-27 property report, textual confirmation of 38 Main alternate address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308773–308774 rows 394281–394283. Shadowed narrow roof between the alley and rounded corner neighbor, pale spots centrally, darker west end. Insufficient contrast for equipment count or heights."
+    }
+  ]
+}
