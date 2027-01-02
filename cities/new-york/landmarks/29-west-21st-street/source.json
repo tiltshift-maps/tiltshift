@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/29-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Iron Lofts, 29 West 21st Street. The 1909 footprint record and PLUTO (1910, altered 2009) describe the same converted loft. Six floors on the street and a recessed seventh agree with photos, historical account and seven PLUTO floors. Photogrammetric ring projected in pack metres, 8.21 by 27.02 m at -29 degrees, simplified within centimetres. Main 74.55 ft roof gives 22.72 m. CityGML planes at 24.1, 27.1 and 23.0 m interpreted as front parapet, duplex and lower rear, breaks 1.86 and 14.01 m from street. Corrected generated envelope about -0.55 m along frontage and +0.74 m into block. West planned 31 wall x about -4.12 vs our -4.11, generated 109 temporarily protrudes 0.53-0.56 m. East custom Spero silhouette x 4.11 meets our 4.10-4.11, generated 116 temporarily starts about 0.54 m beyond. No cuts. Only 113 anchor (0.01,0.04) within central 2 m square. Brick tones, ironwork, sash, corbels, recessed door depths, rear openings, parapets and two small rear service units estimated. No copied imagery or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 277827, BIN 1015529, BBL 1008237508",
+      "use": "Placement, facade line, outline, roof and year. Compared adjoining DOITT 970360, BIN 1015528 on west and DOITT 37954, BIN 1015530 on east for shared boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008237508",
+      "use": "29 West 21st Street, one building, class RM, seven floors and alteration history.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277827, BIN 1015529, BBL 1008237508",
+      "use": "Tile 3/0_0 command 113 roof breaks and elevations. Checked west command 109 (DOITT 970360, BIN 1015528) and east 116 (DOITT 37954, BIN 1015530) for registration and party walls.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f5/f5583f5a0f22ca52b788cfcb3e2d9f8566e5639a/iron-lofts-29-west-21st-street.jpg",
+      "use": "CityRealty, Iron Lofts gallery, photograph undated. Three broad sash bays across five upper rows, light metal spandrels, central display between two entrances, red neighbor left and Spero entrance right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/02/james-ware-sons-1909-29-west-21st-street.html",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020. First photograph DSC_3753.JPG shows 29 on gridded left transom, iron strap with diamond ends, mottled brick, fluted hanging brackets and projecting cornice. Account confirms seventh floor addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/iron-lofts-29-west-21st-street/18026",
+      "use": "CityRealty confirms current condominium name, address and six residences. Source of gallery photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/29-west-21-street-new_york/maisonette",
+      "use": "StreetEasy 2026 listing confirms continued residential use at number 29."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Spero_Building",
+      "use": "Spero occupies 19–27 immediately adjoining, consistent with entrance in both photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394134–394136 columns 308769–308771. Narrow dark roof between planted terrace around white stepped roof to west and much larger pale tank roof to east. Small pale patches in shadow, machinery uncertain. Neighbor terraces and tanks excluded."
+    }
+  ]
+}
