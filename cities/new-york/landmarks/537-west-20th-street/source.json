@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/537-west-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "David Zwirner 20th Street, separate from the galleries on 19th. City construction year 2011, gallery opened 2013. NYC footprint about 30.14 by 26.25 m on a -28.87 degree axis (small collinear vertices consolidated and corners squared within 1 cm). Nominal roof 75.41 ft / 22.99 m. Local tile 3/-3_1/8 has a 6.6 m exhibition hall, 18.5 and 23.3 m steps, 26.6 m front core, 26.9 m east plant and 26.8 m well with 28.5 m screen. Rounded those planes in plan and corrected CityGML by about -0.55 m along frontage and +0.74 m inward. Front y -13.12. Keep west x -15.07 shared with planned 120 Eleventh at both scales despite temporary command 9 intrusion of 0.52–0.57 m. Extend east alone from +15.07 to +15.62 to meet installed 529 Arts at x 15.619–15.632 in both meshes. No cuts. Only command 8 anchor (-0.004,0.009) inside 2 m square. Bay sizes, reveals, concrete pours, rear openings, wood panels, planting, monitor profiles and mechanical equipment estimated. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1255840, BIN 1012293",
+      "use": "Photogrammetric perimeter, position, rotation, construction record and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006920011",
+      "use": "537 West 20 Street, single five-storey O5 property and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1255840",
+      "use": "Eight CityGML roof faces and representative anchor in level 3 tile -3_1 command 8.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 402761, BIN 1012292",
+      "use": "Check common west edge with planned 120 Eleventh Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 402761",
+      "use": "Compare temporary west intrusion at command 9.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 8706",
+      "use": "Check east edge at command 7 against installed 529 Arts wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.davidzwirner.com/galleries/new-york",
+      "terms": "reference-only",
+      "use": "David Zwirner current directory, 537 West 20th Street listed separately from West 19th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.davidzwirner.com/chapter/expanding-to-chelsea-and-london",
+      "terms": "reference-only",
+      "use": "David Zwirner identifies the 2013 Jason Schmidt street photograph, address, gallery opening and former garage."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.sanity.io/images/juzvn5an/release-adp/f6d99ce55eeb476dbe0699633018e59f06705625-756x1000.jpg",
+      "terms": "reference-only",
+      "use": "David Zwirner / Jason Schmidt, 2013 oblique exterior. Five bays left, three right continuing one storey higher, wood service panel with inset door at brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/06/02_David-Zwirner-20th-Street.jpg",
+      "terms": "reference-only",
+      "use": "Selldorf Architects, frontal street photograph posted 2015, capture year unknown. Deep double door between large lights, long horizontal wood boards, taller first window row, blank stepped core and small louver on setback wall."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.selldorf.com/projects/david-zwirner-20th-street",
+      "terms": "reference-only",
+      "use": "Selldorf Architects project account, board formed concrete, four north-facing sawtooth lights, planted roofs."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto level 20 rows 394112–394115 columns 308725–308727. Parallel roof lights behind narrow front bar, pale terrace, square street projection and dark eastern equipment area beside taller light roof. Qualitative only."
+    }
+  ]
+}
