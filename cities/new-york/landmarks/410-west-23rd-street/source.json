@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/410-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "410 West 23rd Street, a six-story Chelsea cooperative. NYC footprint in pack metres is 28.90 by 18.19 at -29.06448 degrees, keeping the slight skew to millimetre rounding. PLUTO gives nominal 95 by 58 feet. Command 397 anchor (-0.008,0.030) within the 3 m square replacement. Neither 391 (19.36,-7.94) nor 403 (-21.97,-0.59) is selected. CityGML edges x -13.91/+15.01 and y -9.85/+8.35 indicate roughly +0.55 east and -0.74 back in local axes. Both levels use footprint walls and move the L house back into registration. Planned 416 west and 400 east meet x +/-14.45, with 400 also returning behind part of the rear wall. Cut only inside west edge to x -13.79 for the intruding generated 416 shell. Temporary gaps at generated 400 east and rear await that model. No custom neighbor detected. Prefer the coherent CityGML 22.3 m deck and 25.3 m maximum over the single footprint height 66.99 ft (20.42 m). Street rhythm, 3.12 m upper spacing, trim, 0.84 m front parapet, stair projections, vent and hatch sizes and positions are estimates. Rear openings are inferred, party walls plain. No shop names or graphics reproduced.\n\nFinal wall check, 2027-01-02. The block includes 416 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445604, BIN 1012698",
+      "use": "Photogrammetric wall lines, orientation, center, and 66.99 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200049",
+      "use": "Address, six stories, D4 class, 1920 record and 95 ft frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 445604",
+      "use": "Tile 3/-2_1 command 397 anchor, main plane and L-shaped roof house elevations and plan.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 501066, BIN 1012697",
+      "use": "Shared boundary with planned 400 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 501066",
+      "use": "Tile 3/-2_1 command 391 anchor and east gap and rear wing check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805697, BIN 1012699",
+      "use": "Shared boundary with planned 416 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 805697",
+      "use": "Tile 3/-2_1 command 403 anchor and west intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/a0/a00f231879ad6f466ba68443436fba902adca57f/410-west-23rd-street-00.jpg",
+      "use": "CityRealty street photograph 00, undated. Number 410 over a burgundy canopy and raised entry, narrow iron stair and pale framed grilles below paired dark sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/20/20d0c623b87c8baa4c42126b779beb9b3c6e3df9/410-west-23rd-street-01.jpg",
+      "use": "CityRealty street photograph 01, undated. Full elevation with five upper rows, opposing fire escape runs between separated singles, an extra narrow western stack, thin light coping, two eastern shop bays and residential western base. Ten openings per upper row. Storefront tenants differ from photo 00."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/410-west-23rd-street/5070",
+      "use": "CityRealty identifies the co-op and 1988 conversion. Disregard malformed 24rd Street alternate in light of visible 410, NYC records and current listings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/410-west-23-street-new_york",
+      "use": "StreetEasy active co-op listings under 410 West 23rd Street confirm continuing identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/410-w-23rd-st-manhattan-ny-10011/281910097683176613/",
+      "use": "Compass identifies West 23rd Street Owners Corp and abbreviated 410 W 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/NWTprMFctQcZQpmWg18P5/health-food-vitamin-city",
+      "use": "Sideways lists a shop visible beside the entry under 400 West 23rd. Retail directory numbering does not determine the party line. Only 410 legible as a principal facade number."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophotography, level 20 columns 308740–308742 rows 394113–394116. Pale rectangular roof between stepped west roof and dark east corner, low longitudinal divisions, panel-like patches toward street, central dark irregular raised feature with scattered small vents. Rear yard behind west portion and low return behind east. Qualitative only."
+    }
+  ]
+}
