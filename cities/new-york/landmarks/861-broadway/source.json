@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/861-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "861 Broadway, Manhattan, west side between East 17th and 18th, separate from 859 and 863. No other facade address established. Four-story altered Italianate dwelling with retail below three apartments. The NYC polygon centroid is the placement origin. Full quadrilateral in city metres, 8.044 m along Broadway at 79.0 degrees CCW from east, 19.932 m north wall, 21.200 m south and 3.261 m rear. Used surveyed edges over nominal PLUTO depths. Roof 57.14 ft (17.42 m), interpreted as coping and cornice with membrane 0.34 m below. Estimated flues to 18.74 m at both scales. No CityGML shape for target in lookup. Generated 3/0_-1/225 anchor (+0.008,+0.020) inside 2 m square replacement, 223 and 224 anchors well outside. Keep shared footprint lines with pending 859 and 863 in both meshes. Their generated front corners are respectively about (+0.11,-0.93) and (+0.15,-0.89) m from their surveyed positions. Clip only the intrusion of generated 863 within a roughly metre-wide strip inside our north boundary. Temporary gap to shifted 859 left for its own replacement. No neighboring custom mesh present at either wall. Heights of stories, metal details, glazing divisions, colors, blind party walls, single rear stack of openings, low roof fittings and pipes are interpretations. Photos viewed qualitatively only. Two of eleven upper street bays and one shop pane lit at both scales.\n\nFinal wall check, 2027-01-02. The block includes 863 Broadway. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805, BIN 1016124",
+      "use": "Target 861 Broadway on BBL 1008460021, four plan vertices, centroid and 57.14 foot roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460021",
+      "use": "Target 861 Broadway, DOITT 805, BIN 1016124. Single building, S3, four floors and three residences.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 439490, BIN 1016125",
+      "use": "863 Broadway north common wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 224102, BIN 1016123",
+      "use": "859 Broadway south common wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439490",
+      "use": "Generated 863 Broadway geometry at 3/0_-1/224, intrusion check and local cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 224102",
+      "use": "Generated 859 Broadway geometry at 3/0_-1/223, clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), printed pp. 55–56, 846/21. Altered brick dwelling circa 1842, Italianate, five-part show window and iron cornice. Historical fire escape omitted based on later photo.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/09/primaryphoto-1221-e1537818605345.jpg",
+      "use": "CoStar Group via Commercial Observer, published 2018, capture year unknown. Full street view between 859 and 863. Red brick above five transomed lights, two rows of three tall sash windows with projecting heads, dark cornice with six brackets and no visible fire escape.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://c8.alamy.com/comp/2BM42E9/venchi-861-broadway-new-york-nyc-storefront-photo-of-an-italian-chocolate-shop-in-the-union-square-neighborhood-of-manhattan-2BM42E9.jpg",
+      "use": "Alamy 2BM42E9, capture year unknown. Venchi storefront photo shows 861 by single left entry, two central display panes, paired right doors, two projecting lamps and separate 863 entrance beyond.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pincusco.com/property/1008460021-2/",
+      "use": "PincusCo 2026 property activity confirms continued use of 861 Broadway address on this Manhattan lot.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394148–394150 columns 308774–308776. North-up view west of Broadway south of 18th. Dark tapered roof between longer adjoining roofs, open street end and small light and dark service shapes toward pinched rear. No distinct tall tank on this wedge.",
+      "terms": "reference-only"
+    }
+  ]
+}
