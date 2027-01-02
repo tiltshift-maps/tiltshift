@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/148-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "148–150 Franklin Street, the western Slade warehouse, now a co-op. Projected NYC corners give 12.352 by 24.852 m at -7.351 degrees. 84.51 ft (25.76 m) membrane, approximately 26.2 m parapet matching CityGML main plane, 27.8 m SW rise and 28.7 m east housing. Generated roof is about 0.24 m east and 0.88 m south in facade axes. Registered the rises to the footprint with small parapet clearances. Both meshes use the NYC front and party lines. Anchor (-0.004,-0.012) only replaced. West command 223 extends to x -5.91 to -5.96 versus -6.18 party line, clipped only inside our footprint. East command 230 starts x 6.39 to 6.44 versus 6.18, leaving temporary seam until planned 144–146 meets the same line. North custom 28–30 North Moore clears rear. Only western portion of shared iron escape included. Estimated storey divisions, finish colors, sash, brickwork, ironwork, awning, rear fenestration, hatch and equipment shapes and occupancy. No assumption of access to interiors.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 597021, BIN 1002130, BBL 1001890007",
+      "use": "Photogrammetric corners, center, bearings, party lines, 84.51 ft roof and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001890007",
+      "use": "Lot 7 on Manhattan block 189, 148 Franklin label, class D4, seven floors, 1883 and one building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 597021, BIN 1002130, BBL 1001890007",
+      "use": "Roof planes and replacement anchor in 3/-3_-5 command 226. Compared shared boundaries with 223 west (DOITT 732799, BIN 1002131) and 230 east (DOITT 530565, BIN 1002129).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 530565, BIN 1002129",
+      "use": "Common eastern line with pending 144–146 Franklin Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/8e736edbbca9b6bf77fcbb5f5c7b6f85-se_extra_large_1500_800.webp",
+      "use": "StreetEasy via Zillow, 148 Franklin building photograph, year unknown. Six tiers of narrow, single, paired and escape-side openings, lintels, decorative brick panels, air conditioners and suspended hood. 146 belongs to the adjoining half."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/ed1f6c8e457f0170107adc3c19d23b78b4cc7c30/640x480.jpg",
+      "use": "Compass, 152 Franklin Street listing photograph looking up the block, year unknown. Target at right beside twin tall arches of 152. Projecting western stair bay with round portal, dark iron base and higher parapet end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=290",
+      "use": "NYC LPC Tribeca West report, pp. 282–283. Lot 189/7, J. Morgan Slade warehouse, 148–150 mirrored with 144–146, shared escape and eastern door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/148-franklin-street-new_york",
+      "use": "Completed co-op listed as 148, marketed as 150 Franklin Street, seven stories and nine units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308723–308725 rows 394217–394220. Pale roof immediately east of dark deck and tank of 152, two squarish lights, equipment near eastern edge, gap behind and adjoining pale eastern roof. Tank excluded."
+    }
+  ]
+}
