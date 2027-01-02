@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/41-east-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "41 East 28th Street, including the storefront numbered 43. PLUTO lists one seven-story D0 building, 18 apartments and 20 total units. City year 1910 conflicts with some marketing dates. NYC footprint projected in city metres is 12.792 by 26.536 at -28.9285 degrees, including collinear points simplified to four corners. Roof field 75.15 ft (22.91 m), modeled to CityGML main plane 23.2 m, L-shaped rear 25.5 m and long east volume 27.2 m. Corrected generated roof approximately -0.54 m along frontage and +0.75 m inward to meet both planned footprint lines at x ±6.396. No cuts. Temporary 37 mesh intrudes up to 0.03 m on west and has a court from y -2.85 to 3.35. Generated 45 leaves about 0.53 m east gap and starts farther forward. Both retain their own lots. The only masked anchor is command 48 at (-0.017,0), with 5 and 49 over 10 m away. Street piers at survey front with inset sash and projecting cornice. Estimated story spacing, finish, AC boxes, light court and rear openings, roof glazing, tank interpretation and size, terrace planting and vents. Shop colors reflect undated facade photo, current fit-out uncertain. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 179694, BIN 1016905, BBL 1008580032",
+      "use": "Target center, footprint, roof height and construction record",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580032",
+      "use": "Address, D0 classification, reported age, floors and units",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 179694, BIN 1016905, BBL 1008580032",
+      "use": "Three roof planes in 3/1_1 command 48, corrected to the footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74160, BIN 1016904",
+      "use": "37 East 28th, west shared wall and court check (command 5)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 34608, BIN 1016906",
+      "use": "45 East 28th, east shared wall check (command 49)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 34608, BIN 1016906",
+      "use": "45 East 28th generated roof offset and clearance check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/3d/3d7726e0f4ab8620f69270d2526baeed0ebcdeaf/41-east-28th-street.jpg",
+      "use": "CityRealty exterior, capture year unknown. Number 41 at left, middle hardware shop, deli marked 43 on right, six rows of sash and broad central glazing above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/0109c6baf7065e62b54cd0a4ac4f3d4d65b4e7fd.jpg",
+      "use": "Compass, September 2020 EXIF. Pale masonry piers, projecting sill courses, sash AC units and shallow raised central parapet between taller ornamented west building and shorter red brick east building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/41-east-28th-street/2572",
+      "use": "CityRealty building profile, co-op and reported private roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/41-east-28-street-new_york",
+      "use": "StreetEasy active building record for seven-story loft co-op at 41, 18 residences."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394124–394126 columns 308791–308793. East of the indented taller roof, dark front deck area, pale long east strip, blocky rear and round tank-like feature near west court. Shadow obscures smaller fixtures."
+    }
+  ]
+}

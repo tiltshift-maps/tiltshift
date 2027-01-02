@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/39-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original 1914 office loft at 39–41 West 29th Street, one 12-storey building. NYC photogrammetric vertices give a 14.814 x 26.046 m rectangle to centimetre precision at -28.98 degrees, versus nominal PLUTO 50 x 86 ft. Footprint roof 46.57 m, modeled as front coping above 46.2 m deck. Tile 3/0_1 command 271 CityGML outer edges are about +0.55 x and -0.74 y off in building axes. Registered its 50.8 west, 50.3 east and 50.7 m L-shaped back houses to the footprint, simplifying edges and allowing for coping. Paired tanks on solid bases estimated to 55.55 m, central skylight inferred, equipment finish, ornament, floor spacing, rear and side openings and current shop fit are estimates. No copied imagery. Both scales retain shared west x -7.407 to y 12.20 against pending 43, whose generated command 270 spans x -7.38 to -7.44 along the seam (temporary intrusion about 3 cm at front). Virgin Hotels custom meshes project 4.67 square metres over plan, predominantly high overhang starting at 76.85 m. Match podium skin below 17 m by tapering east x 7.34 to 7.285 instead of 7.407, restoring full width above. Street y -13.023 fixed. Local anchor (0.016,0.032) alone inside 2 m square mask, adjacent anchors over 11 m away. No cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 68605, BIN 1015756, BBL 1008310010",
+      "use": "NYC plan, center, party lines, date, height and target mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 524030, BIN 1015755",
+      "use": "Check common boundary with 43 West 29th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008310010",
+      "use": "Office classification, 12 floors, 1914 date, frontage and depth cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 68605, BIN 1015756",
+      "use": "CityGML roof heights and tier positions corrected to footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/39-west-29th-street-manhattan",
+      "use": "LeaseMark 2026 lot alias 39–41 and current commercial identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rudderpg.com/properties/39-west-29th-street",
+      "use": "Rudder Property Group current sales listing confirms office identity adjacent to Virgin Hotel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ffbynuxifknaduajopqh.supabase.co/storage/v1/object/public/building-photos/rudderpg/c3cc6fdf-c16c-4615-a884-3dfab6a10672.jpg",
+      "use": "Rudder Property Group street photograph, capture date unknown, also published in 2014. Number 39 over left door, dark ribbed shop fascia, twin outer grilles, pale lower three floors, brick middle with three pairs flanked by singles, five arches and dentils above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.1.sqspcdn.com/static/f/659702/24142461/1388695654990/39West29thBrochure.pdf#page=1",
+      "use": "Rudder Property Group January 2014, same street image cropped. Top floor skylight and separate freight entrance described."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00831/0010.jpg",
+      "use": "NYC Department of Finance via Municipal Archives and 80s.nyc, 1980s tax photograph, exact year unknown. Block 831 lot 10 board and westward address end 41. Opposite oblique shows broad plain lower west wall above short neighbor, lighter upper wall with scattered openings and pale arcaded crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394113–394115 columns 308777–308780. Dark rectangular roof between narrow lower loft and glass hotel, pair of circular caps toward rear, flanking raised rectangles and central strip. Shadow limits equipment identification."
+    }
+  ]
+}

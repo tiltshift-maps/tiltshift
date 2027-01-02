@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/273-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "273 Fifth Avenue, also 273 5th Avenue, one mixed-use building. PLUTO year 2024 versus constructed 2025 in footprints and completed listing. Survey ring in local metres x ±15.49, y ±3.80, rotated -28.98 degrees. Five floors and 20.42 m roof datum. Full 30.98 m base including recessed glazing and trim, 11.28 m upper depth inferred from PLUTO 37 ft and full-floor apartment program. Estimated 5 m low roof, 3.6 m residential pitch, fascia courses, glass guards, rear windows, terraces, deck, mechanical units and 22.69 m maximum including estimated lift head. No completed overhead available in supplied imagery. Both levels keep south y -3.80 shared with planned 271 (within 1 cm), whose generated north face y -4.57 to -4.51 leaves a temporary gap, no intrusion. Generated 275 projects 0.73-0.76 m into footprint, starting x -14.96 and stepping down from 18.7 to 7.8 m at x 6.33. Fit north side alone to y 3.06 tapering to 3.03 aft, keeping Fifth frontage at x -15.49. No cuts. 2 m square mask at command 194 anchor (0.02,0.01), well clear of neighbors at y -8.08 and +7.43. No shared coverage with custom 277 or 3 East 29th.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1304957, BIN 1091583",
+      "use": "BBL 1008590004, tile 3/1_1 command 194. Outline, position, bearing, mask and 67 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590004",
+      "use": "BIN 1091583, DOITT 1304957. Lot label, five floors, S4 and 37 ft building depth for upper volume.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 150328, BIN 1016923",
+      "use": "Planned 271 Fifth Avenue south party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 432788, BIN 1016950",
+      "use": "275 Fifth Avenue north neighbor anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 432788",
+      "use": "Tile 3/1_1 command 154, fit north side to generated wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 150328",
+      "use": "Tile 3/1_1 command 153, temporary gap check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://platform.reverecre.com/api/project-file/9f64a320-1e1d-417f-8547-1b624dd3297d/273%20Fifth%20Avenue%20-%20Teaser%20Flyer.pdf#page=1",
+      "use": "Upland Property Advisors, 2025 flyer, page 1 exterior photo (PDF object 57, capture date unstated). Between 275 and 271. Recessed shop glazing, single and double entries, service plate, asymmetric sidelights, central Juliet guards. Text confirms terraces and elevator."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/f88e6a0864ae636ff0ba5882d3c44db0-full.webp",
+      "use": "StreetEasy via Zillow, completed facade, capture year unstated (2025 or later). Across Fifth, 273 transom flanked by 275 and 271 addresses. Four rows of three tall openings, mirrored side mullions, silver-grey jointed surround and horizontally stacked crown just above neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/273-5-avenue-new_york",
+      "use": "StreetEasy listing checked 2027. Links street photograph, confirms 2025 completion, address, four units and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2024/06/foundations-underway-for-273-fifth-avenue-in-nomad-manhattan.html",
+      "use": "New York YIMBY June 2024 construction report confirms foundation stage and rear slab during aerial year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto L20 columns 308786–308788 rows 394117–394120. Shadowed narrow site between pale 271 roof and dark frontage south of twin-tank tower 277, running southeast from Fifth. Predates finished roof, used for block context only."
+    }
+  ]
+}

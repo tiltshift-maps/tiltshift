@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/7-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "7 West 24th Street, historically the William H. Falls house. The city records a single five-story K4 building with 1925 dating, although the historical account describes an older house with a two-story commercial alteration. Placement uses the constructed footprint centered at -73.98994113, 40.74278692, rotated -28.98 degrees. In city metres it spans 7.885 by 19.817 with a 58 ft (17.68 m) roof. PLUTO reports 24 by 92 ft on a 24 by 98.75 ft lot. The encoded roof and footprint agree on the shorter depth so no inferred rear extension. Command 195 in 3/0_0 has local anchor (-0.013,-0.022), alone inside the 2 by 3 m mask. Retained y=-9.909 street face and y=9.908 rear. Both meshes follow the taller generated west wing of 194 from x=-3.395 to -3.378 (0.55 to 0.56 m inside surveyed west edge), giving about 7.33 m clear frontage. East x=3.944 to 3.95 follows the existing 10 Madison Square West mesh within 1 cm of survey, including the step to the court podium at y=6.21. No cuts. Estimated floor divisions, ironwork, simplified scrolls and hood mouldings, colors, AC boxes, rear windows and room occupancy. Shadow obscures roof details, so flat deck at 17.41 with assumed low flashings, hatch and vent to 17.97 m. The tank behind the cornice in the street view cannot be assigned to this house and is omitted. No photos measured or reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1014857, BIN 1015601",
+      "use": "Constructed outline, placement, street direction, 58 ft roof, mask and party walls.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008260033",
+      "use": "7 West 24 Street, lot and building dimensions cross-check, five floors and K4 class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146248, BIN 1015604",
+      "use": "Identify adjoining western building for clearance in tile 0_0 command 194.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 146248",
+      "use": "West shared face in decoded command 194, fit to its projecting wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 367681, BIN 1015602",
+      "use": "Eastern shared edge check against command 196 and its existing replacement at 10 Madison Square West.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2017/02/the-wm-h-falls-house-7-west-24th-street.html",
+      "use": "Tom Miller, Daytonian in Manhattan, February 2017. Historical Falls house alias, former baths and commercial storefront conversion. Publication date for both photographs, capture dates unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPMhraUgFQ15UL0W7OJZhiby3aKWIO9ieB1UjBc9RSQKVr1s4nWpidUKzqqtJOs3obSlxXRWp070ul6cV1KlCP6tisMeiI554y4Yeh2zYdp2Kw85UyfA0wu_3Q3eThoNo9rbR_KxOl2to/s1600/IMG_0312.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, IMG_0312, published 2017. Number 7 by the left entrance, red three-bay upper front, three successively shorter sash tiers, projecting window units, hooded heads and six dark cornice brackets between taller buildings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA9EnoD96nvm9sxZMCuflwI1WYznAdkEwZqRJiyZk96Ej9W61E-R48Z4G7QJ7M938f_auFcpxfEvDymikSQmg1vBRNKd1TL6c5h7mr0tBGhrqScIIOYDObV2Va2xRwl7qWUWWo58OELkU/s1600/IMG_0319.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, IMG_0319, published 2017. Close street view shows the five-part iron window with a wide middle light, two narrow divided sashes, low crossbar, paired lamps and closely spaced brackets below the ledge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/7-west-24-street-new_york",
+      "use": "StreetEasy building listing, undated. Address and five-story walk-up identity opposite Eataly."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI orthophoto 2024, level 20 rows 394128–394130 columns 308775–308777. Narrow shadowed roof slot on north side of West 24th between a pair of large fans to the west and the mechanical terrace to the east. Round tanks farther north. Small roof features unclear."
+    }
+  ]
+}

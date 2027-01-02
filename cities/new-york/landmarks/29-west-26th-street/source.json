@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/29-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Von Hoffman Building, 29 West 26th Street. Seven stories. Footprint projected at -29 degrees gives 6.69 by 27.39 m with a 0.78 by 3.92 m east notch. Retained surveyed edges over PLUTO nominal 25 by 97 ft. Used registered tile roof 28.3 m and 30.8 m high point over footprint height 87.58 ft (26.7 m). Deck estimated 27.88 m. Corrected CityGML about -0.55 across and +0.74 m into block to match footprint, including 3.55 by 4.70 m west bulkhead. Shared west x about -3.29 for 25.72 m with planned 31. Its temporary generated wall reaches -2.72 to -2.77 (0.52–0.57 m intrusion, 23 and 6.9 m tiers). No cut. East mesh starts beyond x 4.82. Only anchor (-0.01,-0.02) within central 3 by 5 m mask, neighboring anchors at x -7.11 and 11.77. Both levels retain same walls and maximum. Floor spacing, moldings, columns, glass, muted green canopy, roof unit and rear openings estimated. Historic photos establish architectural character, current shop fit-out uncertain. No lettering or copied artwork. Close 7377 triangles and 13316 compressed bytes. Overview 2758 triangles and 5974 bytes. Frame 340 at pitch 39 and bearing 33 clears the opposite roof for the phone opening.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 455993, BIN 1015638",
+      "use": "BBL 1008280016. Photogrammetric outline, origin, side notch, street line, height cross-check and status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280016",
+      "use": "29 West 26 Street, one seven-story building, 1894, lot and building dimensions for comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 455993",
+      "use": "Tile 3/0_1 command 59 roof and bulkhead levels, registration and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 30191, BIN 1015637",
+      "use": "31 West 26th Street shared line from adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 30191",
+      "use": "Command 60 temporary west intrusion and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 520215",
+      "use": "Command 58 east clearance and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:29_West_26th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photograph. 29 on the right awning beside 31, slim buff brick front, green cornice and three window axes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:29_West_26th_Street_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photograph. 29 on dark double doors at left, steps, long transom, stone jambs and Von Hoffman panel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:29_West_26th_Street_closeup.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photograph. Lower fluting on two giant shafts, small paired columns above the bracket shelf and keystones at level two."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=110",
+      "use": "NYC LPC Madison Square North report, block 828 lot 16, former Von Hoffman hotel, Renaissance Revival masonry and pressed metal crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/29-west-26-street-new_york",
+      "use": "StreetEasy building directory, continued loft identity and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308775–308777 rows 394121–394123. Narrow tan roof between stepped lower west roof and wider pale east roof, pale rectangular cap toward west near middle and small rear rectangle. Visual comparison only."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/19-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "19 West 24th Street (19W24, also listed as 19–21 West 24th), one twelve-story office loft. City projection of the photogrammetric footprint gives 15.212 by 25.538 m at -28.98359 degrees, collinear points collapsed to millimetre precision. PLUTO nominal building depth 92 ft differs, so used the footprint. 45.68 m roof, 46.9 m CityGML edge treated as parapet. Shifted CityGML tiers about -0.56 m across and +0.76 m back in street axes to register with that footprint, simplifying to 49.6 east, 50.3 west and 51.1 m central stepped house. Twin tank interpretation, conical caps to 54.56 m, plant, floor spacing, color, relief and less visible side and rear openings estimated. Ground floor reflects the dated photo, current tenant finishes uncertain. Original geometry, no lettering. Mask around local anchor (-0.016,-0.034) excludes neighbors. West 4.9 m annex meets x=-7.61 and wraps behind, custom 17 begins about x=7.61 to 7.63 with zero survey overlap. Neither moved. No pending shared lot. Cut only inside rear right footprint from x=.30 to 7.60 and y=11.895 to 12.765 for the generated 1.7 m apron beginning around y=12.01, preserving its mass beyond our rear line.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 50656, BIN 1015598",
+      "use": "Footprint corners and orientation, center, 149.87 ft roof and construction year for BBL 1008260026.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008260026",
+      "use": "19 West 24 Street, single 1910 O6 building, twelve floors and 2015 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 50656",
+      "use": "Tile 3/0_0 command 142, anchor and roof planes corrected to surveyed footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1026073, BIN 1015597",
+      "use": "Check west and rear wall contact of command 141 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 668399, BIN 1015606",
+      "use": "Check rear neighbor command 144 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 668399",
+      "use": "Limit cut to intrusion of 1.7 m rear apron into this footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2016/06/19-west-24th-street-61416.jpg",
+      "use": "Commercial Observer, published 2016, capture date unknown. Upward street photograph shows continuous projected center sills, two large transomed loft floors, relief rectangles at outer bays and deep dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2024-04-29/w-24-st/0019/19-west-24th-street-building-property-profile-photo.jpg",
+      "use": "Prime Manhattan Realty, 2024 file path, exposure date unknown. Street photograph shows 19 freight left, 19W lobby right next to 17, divided blue-green shopfront, paired doors, buff brick, 1-5-1 upper bays, pale attic plaques and regularly spaced cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://madisonsquareportfolio.com/flatiron-district/",
+      "use": "Madison Square Portfolio property listing checked 2027, 19 West 24th distinct from 119, twelve stories built 1910, office identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/19-west-24th-street-52386667808",
+      "use": "Noah & Co listing, checked 2027. Alternate 19–21 W 24th address for same loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rew-online.com/new-leases-bring-madison-square-portfolio-towers-to-full-occupancy/",
+      "use": "Real Estate Weekly 2016, 19W24 shorthand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rew-online.com/kaufman-organization-secures-5400-square-foot-lease-at-19-west-24th-street-for-j-lindeberg-corporation/",
+      "use": "Real Estate Weekly 2022, windows on all four sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308774–308776 rows 394127–394129. North up: pale rectangular deck between low roofs, two round covers in line behind street cornice, long east enclosure, shorter west enclosure, small plant bank across rear. Visual checks only."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/1-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1 West 22nd Street (1 W 22 St), historic Philipsborn & Co. premises. Schickel & Ditmars, 1904 per LPC and both NYC records, one three-story commercial building. Mapped 6.273 by 35.416 m at -29 degrees (222.16 square metres), retaining the rear link to 12 West 23rd beyond the nominal 20 by 99 ft PLUTO building. Command 167 alone at local origin inside 1 m square. Correct its approximately +0.55 x, -0.75 y CityGML bias to the photogrammetric corners. Step at corrected y=7.6 from 12.4 to 14 m, 44.7 ft footprint roof interpreted as front parapet at 13.62 m. West wall x=-3.136 meets planned 3 West 22nd through y=12.31. Cut only inside our footprint where generated 159 intrudes to x=-2.57 from street to y=11.56. Rear wall y=17.706 meets No. 12, whose projecting sill trim below the roof is internal to the joint. At east close low joints only across the registration gap to 172 Fifth at x=3.664 up to 5.15 m, generated 170 at x=3.66 to 8.1 m and 182 Fifth at x=3.684 to 6.5 m, leaving court open alongside 178 Fifth. Both levels use these lines. Estimated cream finishes, story heights, sash and ironwork profiles, escape depth, display doors, lights and parapet from historic views. Roof equipment and raised glazed curbs conjectural in deep shadow. No lettering. Photos for visual checks only.\n\nFinal wall check, 2027-01-02. The block includes Spinning Wheel Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 326975, BIN 1015560, BBL 1008240035. West boundary check DOITT 191911, BIN 1015559, BBL 1008240032.",
+      "use": "Photogrammetric plan, centre, bearing, roof and year. Confirm shared edge with planned No. 3.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 326975, BIN 1015560, BBL 1008240035",
+      "use": "Lot identity, class, 1904 date, three stories and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 326975, BIN 1015560, BBL 1008240035. West DOITT 191911, BIN 1015559, BBL 1008240032. East from south to north DOITT 329611, BIN 1015561, BBL 1008240036. DOITT 414606, BIN 1015562, BBL 1008240037. DOITT 232206, BIN 1015564, BBL 1008240041. Rear DOITT 758585, BIN 1015567, BBL 1008240046.",
+      "use": "Tile 3/0_0 command 167, two roof levels, registration and replacement anchor. Commands 159, 169, 170, 173 and 171 for party interfaces, intrusion and mask checks against installed meshes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 831–832, block 824 lot 35. Date, architects, three bays, galvanized iron, lattice, blank stucco east side and historic rear extension."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2015/01/philipsborn-cos-no-1-west-22nd-street.html",
+      "use": "Daytonian in Manhattan, 2015. Philipsborn tenancy and address. Author photographs below dated November 2014 by EXIF."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1vOB0_YuHL3a6j735_5rr0dBoXl0uapKdsdRMhC7xiyfTU7VkrJfIQLEg0xn1fbP8NF_SPrV-Ah0xwapOq68-SU5IEWqK_hRthCuKx4U7lfBNV3KQmj4zim6JMeFny59nS-FOIZ03XH0/s1600/1+west+22nd.jpg",
+      "use": "Daytonian in Manhattan, Tom Miller, 2014. Front with No. 3 to left and 172 Fifth arch to right. Cream shop frame, flanking doors, three lamps, blank east return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzMZrCnuau_IkEa7-GuVI3kOhDjGtM7QBJMRc9XwDyBaKhGjJSyYkE6neC6khybGVCW5AKkmdCcF_4yANmcXImIHNp0P8skzgaRdxXZOYcET4k0zEKqOZ3WEduIWAZihYaK7KEh7m07gM/s1600/1+west+22nd+street.jpg",
+      "use": "Daytonian in Manhattan, Tom Miller, 2014. Opposite oblique shows divided second centre, single third centre, transoms at sides, right bowed balconies and projecting upper ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgk1T__OnJ7mW_znEHnhnExvFu9YnSnxbZvXTRd5BXVZukMAND893tZxWN2GHCcpII-z_Q_RmIulMB1KrgnRpyacr75nbu2b4tcKfBggsrtEBmiC9WYYQo21bLMIx763EBk_7c9Yr5ItVw/s1600/1+w+22.jpg",
+      "use": "Daytonian in Manhattan, Tom Miller, 2014. Upward detail of dentils, pilaster capitals, round and crossed lattice motifs and high plain attic panel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/2023/03/28/plant-based-dining-in-flatiron-nomad/",
+      "use": "Flatiron NoMad Partnership 2023. Juice Press in the photographs listed at 1 West 22nd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12451/1-W-22-St-New-York-NY-10010/",
+      "use": "2026–27 property listing cross-check only. Address, three stories and block/lot agree. Prefer LPC and municipal 1904 date over listed 1910."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 columns 308774–308776 rows 394133–394136. Narrow shadowed strip parallel to the larger west loft, low Fifth Avenue return and apparent continuation to 23rd Street. No clear independent water tower. Small equipment unclear."
+    }
+  ]
+}

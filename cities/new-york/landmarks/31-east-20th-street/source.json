@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/31-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "City of New York open data. BIN 1016206, DOITT 364750, BBL 1008490024. One four-story altered house with shop, 1845 in PLUTO. Six footprint vertices reduce to a 6.367 by 27.20 m rectangle at -28.933 degrees in the city frame (collinear jogs under 1 mm). At both levels the 13.6 m CityGML front and 4.6 m extension are registered back from local x +0.53 to +0.58 and y -0.73 to -0.77 m. Break at y 3.60, main deck 13.32 m following 43.72 ft, cap at 13.60. No. 29 shares x -3.183 through y 12.15. Its temporary generated wall intrudes 0.53–0.56 m. No. 33 custom projection runs x 3.195 to 3.182, meeting x 3.184 within 12 mm despite a temporary generated gap over half a metre. No cuts. 2 m square covers only command 3 anchor (0.002,0.015), other anchors over 6 m away. Storefront color and details depict the documented Singapura period, current ’ino finish unverified. Window spacing, floor heights, rear sash, coping, vent and skylight forms and positions estimated. Equipment crest 13.978 m close, overview retains the same stack height including top grille.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 364750, BIN 1016206",
+      "use": "Target plan, placement, party walls, 43.72 ft roof check and anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490024",
+      "use": "Target address, four floors, 21 by 90 ft nominal dimensions and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 364750, BIN 1016206",
+      "use": "Target roof planes and break, tile 3/0_0 command 3",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315042, BIN 1016205",
+      "use": "No. 29 shared west boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315042, BIN 1016205",
+      "use": "No. 29 generated intrusion, command 2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194802, BIN 1016207",
+      "use": "No. 33 temporary survey geometry, command 4",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://rtl-re.com/properties/31-east-20th-street/31-east-20th-street.pdf#page=1",
+      "use": "Winick via RTL, 2024 brochure, photo date unknown. Oblique street photo shows 31 E 20th St, tan brick returns, dark sash, two projecting AC units and curved lights above turquoise and gold Singapura panels beside the pink neighbor.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.crexi.com/lease-assets/843889/be98d3d8496b4fecb7653406a18307bb_716x444.jpg",
+      "use": "Crexi lease 843889, year unknown, Singapura era. Separate frontal photo with number 31 above four tall panes, inset dark door left, exposed pipe and glazed door on right.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.inonyc.com/frequently-asked-questions/",
+      "use": "’ino, undated. Current restaurant at 31 East 20th Street.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.getbento.com/accounts/f2005f1a60c9a60c866cee3cb6512930/media/images/87521Ino_AlexStaniloff_091826-133-Edit_3.jpg",
+      "use": "’ino / Alex Staniloff, 2026 per filename. Pitched skylight over rear dining area.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=673",
+      "use": "NYC LPC Ladies’ Mile report, printed p. 673, block 849 lot 24. Four stories, three sash per upper floor, mirror of 29 with tan veneer and separate entrances.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394142–394144 columns 308778–308780. Eastern of paired pale narrow roofs, dark oblong near seam and round details toward west, low rear in shadow beside taller eastern mass. Roof hardware identification tentative.",
+      "terms": "reference-only"
+    }
+  ]
+}

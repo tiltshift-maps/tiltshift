@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/15-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "16 West 22nd Street (16–18 West 22nd / 15–17 West 21st), one through-block 1910 office loft. NYC footprint projected at -29.012 degrees, 17.505 m south and 16.568 m north frontage, depth 59.884 m. Survey governs over apparently reversed LPC widths. Collinear corners consolidated within millimetres. Roof height 150.46 ft (45.86 m) used for parapet, 45.1 m deck and west runs at 46.8 m, lift house at 48.5 m from registered tile. Roofs shifted about -0.55 m in local X and +0.75 m in Y back to footprint. Anchor (-0.02,0.01) alone replaced. Narrow internal cuts remove generated eastward intrusions of about 0.52–0.58 m along west walls adjoining batch custom models x=-7.978 at 19 West 21st and -9.281 at 20 West 22nd. These prior cuts affect only temporary generated neighbors, not the custom meshes. Existing 7 West 21st retains its own mask and mesh. Checked both levels. Centimetre clearances to its walls retained, with small corner reliefs up to 0.21 m below 9.05 m for projecting returns. Tank sizes and top about 54.23 m, vents, court windows, trim and storey spacing estimated. South base inferred from LPC and north counterpart. Both tank bases have closed 9 cm shelves at 49.58 m, downward disks at 49.34 m and 15 cm returns under the cone rims. No photo-derived measurements.\n\nFinal wall check, 2027-01-02. The block includes Spero Building and Taylor Building. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 223070, BIN 1015531, BBL 1008230029",
+      "use": "Photogrammetric outline, placement, orientation and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230029, DOITT 223070, BIN 1015531",
+      "use": "Single office building, 1910, twelve floors and lot address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 223070, BIN 1015531, BBL 1008230029",
+      "use": "Tile 3/0_0 command 120, roof deck, raised roof planes and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 37954, BIN 1015530",
+      "use": "19 West 21st Street shared wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 509438, BIN 1015540",
+      "use": "20 West 22nd Street shared wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 37954, BIN 1015530 (command 116)",
+      "use": "Generated intrusion check at 19 West 21st Street.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 509438, BIN 1015540 (command 118)",
+      "use": "Generated intrusion check at 20 West 22nd Street.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279565, BIN 1090231",
+      "use": "East neighbor anchor exclusion, command 185.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report (1989), pp. 783, 841–842. Block 823 lot 29 links both address ranges. Three triplets, shallow arches, pilasters, four versus seven display panes and lost cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/16-west-22nd-street",
+      "use": "GFP Real Estate current property listing, 16 West 22nd Street, through-block identity, 1910 Birkmire design, twelve storeys and buff brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/b733.../b733ed821c878d455773ebb8bfb7907f89f2b9114a3b714015a124414262b267-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown. Full north front beside No. 20. Dark two-level glazing below pale rusticated piers, ornate third floor, three groups of three sash, shallow keyed heads and flat crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/fd0c.../fd0cc7e0f16bc0d5fb674860ebc6d460e94c9ff367a1b81f3fb7b0d41f267c39-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown. No. 16 entrance detail. Glazed double doors with vertical pulls, black transom framing, low steps, dark sconce and warm granite plinth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394134–394137 columns 308770–308774. Narrow dark through roof with opposing recesses between pale neighbors. Two unequal round tanks on southern wing, long west-edge structures and sparse northern fixtures. Shadow obscures central equipment."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/268-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gramercy Park Lofts, entrance 270 Park Avenue South, northwest corner of East 21st. The footprint vertices reduce to a 22.258 by 29.684 m rectangle at -29.439 degrees within millimetres. Use the coordinates over the inconsistent shape_area field. PLUTO confirms 13 levels including the penthouse. The 175.09 ft (53.37 m) footprint height is near the upper CityGML roofs. Used the six mapped elevations 46.3, 49.5, 51.9, 52.3, 53.6 and 54 m above grade, simplifying jogs of the west housings. In street axes the generated outline is about +0.56 m east and -0.74 m north of the footprint. Corrected the whole roof back to the surveyed fronts. Both meshes meet planned 49 East 21st at x=-11.129 through y=10.535 and 278 Park Avenue South at y=14.842. Only command 53 has an anchor in the central 3 m square. Inside-edge shell cuts clear the temporary west intrusion to x=-10.55 and north intrusion to y=14.09, preserving both neighbors. Two-storey stone base, nine brick rows and two crown rows. Estimated floor divisions, bay widths, AC units, relief, door and glazing details, parapets, terrace partitions, equipment and tank profile. Hidden party elevations treated conservatively as plain masonry. Original work, no image measurements or copied graphics.\n\nFinal wall check, 2027-01-02. The block includes Gramercy Place and 49 East 21st Street. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1083, BIN 1016252",
+      "use": "Photogrammetric plan, center, street fronts and party lines, 175.09 ft roof cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008500039",
+      "use": "Lot 39 on block 850, 268 Park Avenue South, one 1927 D6 building with 13 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1083",
+      "use": "Roof tiers, heights, alignment and replacement anchor from 3/0_0 command 53.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 867730, BIN 1016251",
+      "use": "Check planned west party line at 49 East 21st Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 116656, BIN 1068310",
+      "use": "Check planned north party line at 278 Park Avenue South.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 867730",
+      "use": "Check west neighbor command 50 anchor, roof and intrusion along shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 116656",
+      "use": "Check north neighbor command 51 anchor, low wing and intrusion along shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/58/585faf9ee91ee430a6cf3f35ae1e4ba1eb24feaa/gramercy-park-lofts-270-park-avenue-south-00.jpg",
+      "use": "CityRealty, Gramercy Park Lofts exterior 00, capture year unknown. 270 visible over entrance, broad shop glass, paired windows with recurring AC boxes, decorated spandrels and projecting high cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/e34e2ed9-2095-4d35-9ddd-5d8d641827d6",
+      "use": "Mirador Real Estate, September 2025 (EXIF). Corner view shows the 270 lobby at the avenue end closest to 21st, side arch, light base, brown brick piers, broader top lights and rooftop railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308782–308785 rows 394141–394144. Light long roof strip parallel to avenue, round silver tank near north side, darker west housings, divided terraces and distinct adjacent roofs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/bsa/downloads/pdf/decisions/198-08-BZ.pdf",
+      "use": "NYC BSA 198-08-BZ confirms the address range 268–276 Park Avenue South, block 850 lot 39 and twelve stories plus penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/gramercy-park-lofts",
+      "use": "StreetEasy building listing confirms Gramercy Park Lofts name and current rental use at 270 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://miradorrealestate.com/developments/270-park-avenue-south",
+      "use": "Mirador building page identifies the corner photo and current residential entrance address."
+    }
+  ]
+}

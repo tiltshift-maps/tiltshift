@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/240-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "240 Fifth Avenue, the five-story converted dwelling on the west side between W 27th and W 28th, block 829 lot 38. NYC BUILDING ring projects to 25.296 by 8.655 m at -29.04 degrees, x +/-12.648 and y +/-4.328 m. Prefer the actual polygon over PLUTO's nominal 95 ft depth. Roof 70.29 ft (21.42 m) taken at coping. Tile 3/0_1 command 137 anchor (-0.03,0.02) alone inside 2 m square. No custom contact or planned adjoining lots. At both levels retain front and rear x. Fit y to generated walls, south -5.09 (0.76 m gap to command 135 at 46 m), north +3.58 (0.75 m intrusion by 138 at 18.9 m stepping down to 8.1 m near x -9.44). No cuts. These adjustments preserve width within 2 cm. Estimated arched sash, shop divisions, recess and canopy, floor elevations, rear fenestration, finishes, parapet, rooflight, condensers and 23.39 m maximum stair cover. Roof deep in shadow. Model the documented masonry exterior. Tenant fit-out and later changes uncertain. Exclude temporary wrap and proposed glass design.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 780044, BIN 1015688",
+      "use": "BBL 1008290038. Photogrammetric ring, center, Fifth Avenue line, depth, azimuth, replacement and roof elevation above grade.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290038",
+      "use": "BIN 1015688, DOITT 780044. Check 240 5 Avenue, one commercial building, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568534, BIN 1015689",
+      "use": "North adjoining generated wall and two roof tiers at tile 0_1 command 138.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96025, BIN 1015687",
+      "use": "South adjoining generated tall wall at tile 0_1 command 135.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=85",
+      "use": "NYC LPC Madison Square North district report, 2001. Block 829 lot 38, converted brownstone, cement stucco, bronze and granite shop base, shallow arches and sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:242_Fifth_Avenue.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street photo. Right bay of 240 on left of frame has a shallow curved head and projecting pale sill. Ornate triangular crown belongs to 242."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:242_Fifth_Avenue_from_front.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, March 2013 street photo. At left, 240 has a dark two-floor storefront, curtained second level and shorter top sash above two tall ones. Plain roof edge and brick stack at party line."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.baunetz-id.de/fm/1980/SICIS%20Company%20Profile%202023-05%20ENG%20MR.pdf#page=56",
+      "use": "SICIS company profile May 2023, street photograph on left of page 56, capture year unknown. Full three-by-three upper bays, wide display, slim canopy and recessed entry at right between the tall loft and pedimented 242. Page 55 wrap confirms 240 Fifth Avenue. Only street photos used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/240-5-avenue-new_york",
+      "use": "StreetEasy building facts checked January 2027. Completed five-story commercial property at 240 5th Avenue. Use city records for age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto level 20 rows 394121–394123 columns 308781–308783. Narrow dark flat roof between much brighter tall southern roof and lighter paired rooflights to north. Small light rectangular patch toward avenue and irregular rear service area. No clear tank on target. Equipment interpretation tentative."
+    }
+  ]
+}

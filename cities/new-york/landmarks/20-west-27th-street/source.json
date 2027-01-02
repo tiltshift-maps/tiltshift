@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/20-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Six-story store and loft co-op on Block 828 lot 60. NYC footprint projects to 7.89 by 29.21 m at -29 degrees, frontage at local y +14.60. PLUTO 25 by 65 ft building on a 98.75 ft lot understates the full plan. Prefer CityGML stepped section over uniform 82 ft footprint height. Command 67 offset about +0.55 x and -0.73 y corrected to survey corners, retaining 22.58 m main depth to y -7.98, 26.3 m cornice, 5.3 m rear roof and 6.62 m extension. Only its anchor (-0.03,0.02) masked. No planned neighbors or cuts. Custom 18 east edge of site near x 3.94 to 3.95, rounded to 3.95 (projected survey intersection 0.31 m² including trim). Generated 22–24 reaches x -3.41 to -3.36, 0.54–0.59 m inside survey, heights 3.7/48/50.8 m. Fit shared west side to within a few cm of these faces, returning to survey width ahead of y 12.91. Same fit and heights at both levels. Estimated floor spacing, muted finishes, ironwork profiles, glazing, rear openings, terrace, hatches and utility housing to 27.77 m. Roof detail uncertain in deep shadow. Storefront represents photographed condition, current tenancy unknown. No lettering or photo geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1048428, BIN 1015660",
+      "use": "Plan, street corners, orientation, 82 ft roof reference and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280060",
+      "use": "Address, lot dimensions, six floors, D0 use and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1048428",
+      "use": "Tile 3/0_1 command 67 roof split, elevations and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 288398",
+      "use": "Tile 3/0_1 command 68 east wall faces and elevations for west party wall fit",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/26/26bac37ed4787059c7b628e48a6cc53f37f73565/20-west-27th-street-00.jpg",
+      "use": "CityRealty, undated street photo. 20 W 27th on green shop sign, separate left door, oval pier ornaments, tan brick, broad center lights with transoms and diamond iron panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/6%2C000%20SF%20-%2022%20West%2027th%20Street%20%28Entire%207th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate 2023 flyer, first page exterior photograph above the renovation rendering. Partial No. 20 immediately left of numbered 22 entrance, green awning and dark cartouche below diamond panels, thin balcony, multi-light top sash and projecting bracketed cornice between taller lofts. Capture date unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/20-west-27th-street/59375",
+      "use": "CityRealty co-op identity and roof access/terrace, undated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=125",
+      "use": "NYC LPC Madison Square North report pp. 120–121 via Architectural Trust. Lot 60, 1910–11 LaFarge, Morris & Cullen loft for Astor, three bays, cast iron, copper cornice and sixth-floor railing. Xavier Union and Catholic Club occupied a previous house."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 columns 308776–308778 rows 394121–394123. Narrow dark strip between broad light roof to west and tank building east, lighter rectangles and lower rear area. No clear tank on target."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/20/394122/308777",
+      "use": "NYC OTI 2022. Shadowed narrow roof between distinct neighbors with round tanks, pale objects toward rear. Equipment types unclear."
+    }
+  ]
+}

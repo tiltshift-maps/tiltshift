@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/35-east-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "35 East 28th Street (35 E 28th St), three-story 1915 commercial loft with Bono's Cafe storefront. NYC footprint 184.25 m², 6.351 by 29.011 m at -28.92335 degrees, roof 38.23 ft (11.65 m), estimated stepped coping peak 12.776 m in both meshes. PLUTO nominal 21 by 99 ft. Full-depth base, assuming two equal upper floors gives about 13.62 m depth from PLUTO bldgarea 3849 sq ft less footprint, divided by twice frontage. Rear step, 4.32 m shop height, rear lights, mechanical units and trim sizes are estimates. Both planned neighbors meet surveyed party lines to rounding. West shared length 25.95 m. Tile command 3 currently projects 0.53–0.57 m east into this lot and about 0.75 m streetward, temporary until replaced. East command 5 within 0.02 m across both contact runs separated by 6.20 m court. No cuts or alignment shifts. Two metre square mask contains only command 4 anchor (-0.001,-0.011) m. Rose Hill custom mesh clear behind.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 200670, BIN 1016903, BBL 1008580029",
+      "use": "Photogrammetric footprint, center, street bearing, roof height and replacement of tile 3/1_1 command 4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580029, DOITT 200670, BIN 1016903",
+      "use": "Address, O5 class, 1915 date, floors, nominal dimensions and bldgarea for upper depth estimate.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "West shared boundary with pending Parkwood.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74160, BIN 1016904",
+      "use": "East shared boundary interrupted by the adjoining light court.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "Check only of registered west neighbor roof projection in generated tile 3/1_1 command 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whereyoueat.com/r_gallery_images/rgallery-33479/202507152020079454.jpg",
+      "use": "WhereYouEat, 2025 file date, capture unknown. 35 on separate pale paneled right door, 33 next door, stainless cheeks, wine red projecting awning, black loft sash and blade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img05.restaurantguru.com/r234-photo-Bonos-Cafe-2021-09-1046775.jpg",
+      "use": "Zomato via Restaurant Guru, September 2021 file label, capture unknown. 35E on awning, bright underside, paired glass entry with left display window and narrow right light."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f0/f0948afeb396b138b3012851c3114d8dfc4e9a3c/the-parkwood-31-east-28th-street-00.jpg",
+      "use": "CityRealty, year unknown. Immediately right of Parkwood 33 entrance, two tiers of broad transomed glazing, light masonry and stepped central parapet with small cap. Older green canopy superseded by red."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88051b95f3e139db12565f9d2bc5a53f-se_extra_large_1500_800.webp",
+      "use": "StreetEasy via Zillow, year unknown. Upper left edge of 35 beside Parkwood shows pale stepped profile and recessed top light."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://guide.cantinarooftopnyc.com/restaurants/bonos-cafe-40581729",
+      "use": "NYC Restaurant File, 2026 inspection listing corroborates cafe address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13182/35-E-28-St-New-York-NY-10016/",
+      "use": "PropertyShark 2026–27 listing confirms commercial identity and alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 columns 308790–308793 rows 394124–394126. Narrow dark strip between taller Parkwood roof and inset court of eastern building. Tank silhouettes belong to taller surroundings. Shadow prevents resolving rear roof break or individual equipment. Visual comparison only."
+    }
+  ]
+}

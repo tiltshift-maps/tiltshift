@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/12-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "12 West 27th Street (historic 12–16), Buchman & Fox store and loft, 1912–13. Single 18-floor office building on block 828 lot 56. Projected NYC footprint about 405.15 m², 14.39 m frontage by 29.87–29.95 m deep with a 4.70 m rear notch, rotated -29 degrees. Used polygon rather than PLUTO's nominal 50 ft frontage or inconsistent shape_area. Straight edges simplified within centimetres, west wall matched to 18 West 27th (about 1–2 cm adjustment). No planned adjoining parcels. Tile 3/0_1 command 61 anchor at local (0.037,-0.008) alone in metre-square mask. No cuts. Generated east neighbor retains its roughly 0.54 m survey offset. CityGML plan shifted about -0.55 x and +0.74 y to register with the footprint, tiers squared to walls. Deck 73 m, rear stub 75.9, east shoulder 76.7, west return 77.5 and east elevator top 81.3 m in both meshes versus single footprint height 262.68 ft (80.06 m). Estimated floor spacing, sash, relief, door divisions, shallow Gothic heads, sloped coping, colors, lot-line and rear windows, chimney and mechanical housings. Plain geometric trim substitutes for figurative ornament. No lettering or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 483581, BIN 1015658, BBL 1008280056",
+      "use": "Position, notched footprint, orientation, year and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280056, Block 828 Lot 56, BIN 1015658, DOITT 483581",
+      "use": "Office use, address, construction year, frontage and 18 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 483581, BIN 1015658, BBL 1008280056, tile 3/0_1 command 61",
+      "use": "Roof levels, bulkhead plan and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hmprop.com/portfolio/12-west-27th-street/",
+      "use": "Himmel + Meringoff current property listing, undated. Confirms office address, 18 stories, lobby and Broadway proximity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hmprop.com/wp-content/uploads/2022/07/HM_12W27-1.jpg",
+      "use": "Himmel + Meringoff street photograph uploaded 2022, capture year unknown. Pale flanking piers, dark seven-file shaft, pale crown, three groups of display windows with blue-gray iron bands, service and entrance bays on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2015/02/12-west-27th-street.jpg",
+      "use": "Commercial Observer street photograph published February 2015, capture year unknown. Earlier vacant shop glass on left, paired narrow right entries, bracketed belts and upper piers between low tan neighbor and red brick loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=123",
+      "use": "NYC LPC Madison Square North designation report, 2001, 12–16 West 27th entry. Historic range, architect and dates, limestone and terra cotta, ironwork, arches at 15 and 18, top columns and inclined parapet, east lot-line windows and elevator house, west chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394121–394123 columns 308777–308779. Bright street coping, pale rectangular cap on east raised mass, vented housings on interrupted western strip, narrow rear spur beside open notch. Round tanks on adjoining roofs excluded."
+    }
+  ]
+}

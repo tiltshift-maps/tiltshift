@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/278-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gramercy Place at 280 Park Avenue South, including the former Bank for Savings facade with the 278 market entrance and the East 22nd Street wing. One 1986 PLUTO condominium, modeled with a lobby and 26 estimated apartment rows on a 2.72 m rhythm. Footprint ring in block axes (-29.45 degrees), 62.28 by 29.96 m overall, preserving chamfer and notches to centimetre rounding. Anchor of command 51 within 3 m square mask. Registered CityGML by about -0.55,+0.74 m locally to match the avenue and 22nd St, snapping back to the footprint including batch neighbor 268 south wall y=-16.33 and 36 west x=-34.18. Command 49 reaches x=-33.61 so the existing internal cut removes its generated intrusion under the 40.4 m west wing (neighbor maximum 38.5 m). Custom meshes are unaffected. Command 53 stops at -17.08, leaving a temporary 0.75 m gap until replacement. City model tiers 15.6 bank, 40.4 west, 75.6–75.9 main (unified at 75.6), 79.5 east, 80.7 pool, 82.7 service, 85.9 and 91.8 core in metres. Prefer these to single footprint 84.12 m height. Simplified roof outlines and interpreted upper ring as cylindrical tank on solid core. Bay folds, unseen elevations, glazing, lobby position, awnings, trim, oculus, skylight and plant are visual estimates. Both levels share the same two angled panes per folded bay and the room tint of the front pane. Fine sash bars and vents remain close only. PLUTO and Highline give 27 floors, CityRealty counts 26.\n\nFinal wall check, 2027-01-02. The block includes The Story House. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 116656, BIN 1068310, BBL 1008507503",
+      "use": "Site, ground outline, mask anchor and 276 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008507503",
+      "use": "Lot label, 27 floors, 1986 and mixed condominium use",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 116656",
+      "use": "Survey roof polygons and elevations from 3/0_0 command 51",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640475, BIN 1016254",
+      "use": "Check common west boundary of 36 East 22nd",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1083, BIN 1016252",
+      "use": "Check common south boundary of 268 Park Avenue South",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640475",
+      "use": "Generated west intrusion at command 49",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1083",
+      "use": "South wall offset check at command 53",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:280_Park_Avenue_South.jpg",
+      "use": "Beyond My Ken, 2010, street photograph. Three arches on each frontage, diagonal square-headed bay, green canopies, bank balustrade, projecting brick bays and dark vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c8/c83a04867854fe01bd1a63f24fd73e944e256eff/gramercy-place-280-park-avenue-south.jpg",
+      "use": "CityRealty Gramercy Place exterior photo, date unknown. Full east crown with circular window and stepped shoulder, three central dark vertical stacks, narrower 22nd Street return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mortonwilliams.com/our-locations",
+      "use": "Morton Williams store directory confirms 278 at 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyplacecondominium.com/",
+      "use": "Highline Residential building page confirms residential identity and 280 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkbefore.com/place.php?building=gramercy_place_condominiums",
+      "use": "Address text only, 38 East 22nd Street alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308782–308785 rows 394139–394143. Chamfered low roof along Park, long glazed strip on western pavilion, dark round tank near middle, mixed terrace and equipment surfaces, lower west link. Visual observations only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/gramercy-place-280-park-avenue-south/2989",
+      "use": "CityRealty listing confirms the bank base, condominium, roof pool and current identity. Story count differs from PLUTO."
+    }
+  ]
+}

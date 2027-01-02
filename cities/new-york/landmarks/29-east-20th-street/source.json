@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/29-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "29 East 20th Street, western member of the tan pair. NYC footprint rotated -28.93342 degrees, 6.470 by 25.750 m including a collinear west vertex 0.47 m from front. PLUTO four stories, 1838 and 1959 alteration agree with LPC. CityGML 13.0 m main roof (footprint height 43.72 ft or 13.33 m including modeled coping), 3.8 m rear kitchen, break about 17.18 m behind street. Tile coordinates relative to center along and into row show generated front -13.64 vs -12.875 and side lines -2.69/+3.79 vs -3.235/+3.235. Corrected both levels to shared footprints, shifting roof break from +3.53 to +4.30. Pending 27 temporarily intrudes 0.53–0.57 m on west at both roofs and pending 31 leaves 0.53–0.56 m clearance east until replaced. No clipping. 1.6 m square mask catches only anchor (-0.01,-0.03), adjacent anchors at x -6.79 and +6.42. Storefront as photographed in 2025 brochure, current tenancy and later fit-out uncertain. Sash depths, floor divisions, rear openings, roof finishes, interpretation and placement of vents, lights and rear mechanical unit estimated. Highest estimated stack 14.28 m at both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315042, BIN 1016205",
+      "use": "BBL 1008490023. Center, plan, height check and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490023",
+      "use": "DOITT 315042, BIN 1016205. Confirm address, four floors, age and alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315042",
+      "use": "Tile 3/0_0 command 2. Main and kitchen roof levels and break, registration and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 828695, BIN 1016204",
+      "use": "Common wall with 27 East 20th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 828695",
+      "use": "Tile 3/0_0 command 1. Check temporary party wall offset.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 364750, BIN 1016206",
+      "use": "Common wall with 31 East 20th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 364750",
+      "use": "Tile 3/0_0 command 3. Check temporary party wall offset.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 671–672, block 849 lot 23. Altered dwelling, 1959 front, tan veneer and three double-hung windows per upper story, mirrored neighbor 31."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/29-east-20th-street/29-east-20th-street.pdf#page=1",
+      "use": "RTL Real Estate 2025 brochure cover, capture date unknown. 29 visible on brown shop post beside gridded glass. Red stoop building 27 to left, tan horizontal brickwork, dark sashes, middle grilles and projecting AC boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/31-east-20th-street/31-east-20th-street.pdf#page=1",
+      "use": "RTL Real Estate 2024 cover, capture date unknown. Close street view across boundary. At left the right edge of 29 has a recessed black glazed entrance with horizontal bars and projecting head, separated by buff brick pier from turquoise storefront numbered 31."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/29-east-20th-street-manhattan-1016205",
+      "use": "BuildNYC 2026 permit activity, address continuity and rear kitchen roof work. Equipment may have changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.restaurantji.com/ny/new-york/mizu-sushi-/",
+      "use": "Restaurantji lists prior tenant Mizu Sushi at 29 as closed in 2026. No signage reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394142–394144 columns 308778–308780. Western half of pale pair east of stoop house, darker low rear, round dark feature west of center and rectangular dark features toward east. Qualitative only."
+    }
+  ]
+}

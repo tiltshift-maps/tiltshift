@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/49-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "49 East 21st Street condominium. NYC footprint vertices give 22.937 by 25.376 m at -29.439 degrees in city coordinates. PLUTO reports 12 floors and 1913, with 43 residences. Use surveyed outline over nominal PLUTO depth and survey year over conflicting listing dates. Registered CityGML command 50 anchor (+0.015,+0.005) alone in 2 m square. Local survey shell shifted about +0.57 along street and -0.74 toward street relative to footprint. Reverse that shift for roof housings and hold both shared walls at +/-11.469 m for planned 41 East 21st and 268 Park Avenue South. Clip only command 45 intrusion within west edge (up to 0.58 m). Temporary gap about 0.55 m to generated east wall until its replacement. CityGML 46.4 m main roof vs footprint 151 ft (46.02 m), central stepped 49.1 and eastern 49.8 m. Estimated vents reach 50.36 m. Estimated facade divisions, trim, colors, rear sash, side patches, parapets and skylight and equipment details. Retail appearance follows undated exterior, tenancy uncertain. No photographic geometry or artwork.\n\nFinal wall check, 2027-01-02. The block includes Manhattan Mini Storage — 41 East 21st Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 867730, BIN 1016251",
+      "use": "Target four corners, orientation and roof height check. MapPLUTO BBL 1008507506.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008507506",
+      "use": "Target address, single building, floor count, class and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 867730",
+      "use": "Tile 3/0_0 command 50 anchor and three roof levels, including the stepped central housing.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 89840, BIN 1016250",
+      "use": "Shared west line at 41 East 21st Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1083, BIN 1016252",
+      "use": "Shared east line at 268 Park Avenue South.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 89840",
+      "use": "Tile 3/0_0 command 45 west survey intrusion and exposed party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1083",
+      "use": "Tile 3/0_0 command 53 east roof and wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/49-east-21st-street/40181",
+      "use": "CityRealty, checked 2027, current loft condo identity and address, 43 units. Listing construction date differs from NYC records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2b/2b11bb620387137c4ccb8e8dd16738f403324ea6/49-east-21st-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Street view up the facade shows lighter vertical piers and dark grouped loft windows over a green diamond-patterned commercial base, pale lintel at right next to a different building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/ee/eea6d45778cd75f61dc3d84937ea61aa5eba5334/49-east-21st-street-01.jpg",
+      "use": "CityRealty, capture year unknown. Entrance transom spells Forty Nine over glazed double doors with brass accents, rectangular sconces, dark jambs and five carved blocks below dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 rows 394141\u2013394143 columns 308782\u2013308784. Pale stepped center roof with adjacent glazed grids, western mechanical cluster and long eastern strip against the next roof. Round silver tank farther east belongs to neighbor."
+    }
+  ]
+}

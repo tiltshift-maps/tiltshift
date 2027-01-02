@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/19-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Spero Building, 19–27 West 21st Street. One 1908 twelve-story office loft. NYC footprint rotated -29 degrees gives 32.07 x 27.02 m, consistent with PLUTO frontage (depth taken from footprint). Main roof 46.6 m vs footprint 153.14 ft. Tile 116 CityGML translated locally about -0.55,+0.75 m to undo its displacement, rectangularizing tiers at 48.9,49,49.6,50,50.5 and 51.8 m. Side strips interpreted as service enclosures. West edge -16.02 matches planned 29 within 2 cm of survey, east +16.05 follows batch 15 wall within 1 cm. Generated 113 temporarily intrudes up to 0.56 m west (about 14.8 square metres to survey), 120 leaves about 0.55 m east until replacement. No cuts. 3 m square mask encloses only 116 near (-0.005,-0.023), flanking anchors (-20.12,0.05) and (23.99,15.85). Front piers at survey line with recessed glass and projecting shows. Estimated story divisions, ornament, colours, rear openings, rooftop finishes, skylights, vents and tank on rear west housing (estimated peak 56.64 m). Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 37954, BIN 1015530",
+      "use": "Site, footprint, alignment and roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230024",
+      "use": "Office lot, address, year and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 37954",
+      "use": "Tile 0/0 command 116 anchor and roof tier positions and elevations",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 277827, BIN 1015529",
+      "use": "West shared boundary at 29",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277827",
+      "use": "Check temporary west projection and anchor 113",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 223070, BIN 1015531",
+      "use": "East shared boundary at 15 checked against batch geometry",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 223070",
+      "use": "Check east generated wall and anchor 120",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.19w21.com/",
+      "terms": "reference-only",
+      "use": "Okada & Company current marketing identity, twelve-story offices and renovated lobby."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/6438831f3bcf747f37338ff2/a744e122-174e-44a1-b798-d017798c5689/19+W+21st+St_DSC_1193-HDR-Edit.jpg?format=1000w",
+      "terms": "reference-only",
+      "use": "Okada & Company DSC 1193, capture year unknown. East approach shows 19 on right lobby, three projecting display bays, blue-green metal and pale stone portals."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/6438831f3bcf747f37338ff2/9dabd2bf-4caa-446a-b562-39d67d0a3e5b/19+W+21st+St_DSC_1219-HDR-Edit__web.jpg?format=1000w",
+      "terms": "reference-only",
+      "use": "Okada & Company DSC 1219, capture year unknown. From west, opaque freight doors, canted glass, triplets, six pronounced crown piers, dentils and segmental heads."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC Ladies’ Mile report 1989 pp. 784–785, block 823 lot 24. Spero name, address range, buff brick and limestone, steel sash and paired upper stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308770–772 rows 394134–137. Light membrane, two central rooflights, front corner projections, tank toward rear west, dark east neighbor and narrow lower west roof."
+    }
+  ]
+}

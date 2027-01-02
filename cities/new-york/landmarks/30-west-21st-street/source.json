@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/30-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "30 West 21st Street (historic 30–32), 1907 office loft, BIN 1015506, DOITT 355751, BBL 1008220058. LPC and renovation evidence favor 12 stories despite PLUTO's 15. The city footprint projects to 14.67 x 25.44 m at -28.93 degrees, above a 37 ft ground datum. Footprints roof 153.68 ft (46.84 m) used for deck, CityGML 47.8 m for parapet and 50.1 m for eastern 2.65 x 8.7 m housing. Command 105 plan is shifted about +0.55 x and -0.75 y in building axes. Re-registered to footprint including front y=12.72 at both levels. Match planned 22 W 21 at x=7.336. Temporary command 107 starts at 7.87–7.91, leaving a half-metre gap, no intrusion. West command 128 reaches x=-7.31 at front to -7.37 at y=-6.4 below 27.4 m. Fit west return within centimetres, preserving rear line. 3 m square replacement contains only 105 at (0.01,0.03), other anchors (-9.89,3.20) and (22.81,-0.02) retained. No cuts. Front relief, floor spacing, grilles, bracket profiles, rear sash spacing, roof finishes, plant and apparent round tank on solid base (estimated peak 52.13 m) are interpretive. Both meshes use the same room_window inputs and 52.13 m peak. Close 6475 triangles / 6622 compressed bytes, overview 3264 / 4683. Camera frame 365, pitch 31 and bearing 170 clear the opposite roof and show the storefront and sidewalk on phone.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 355751, BIN 1015506",
+      "use": "Target footprint, orientation, anchor, 1907 date and 153.68 ft roof check for BBL 1008220058.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008220058",
+      "use": "Target lot address, office class and reported floors cross-check for BIN 1015506.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 355751",
+      "use": "Target roof planes and east service bulkhead, tile 3/0_0 command 105.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58036, BIN 1015505",
+      "use": "Planned eastern neighbor common footprint edge and anchor check, command 107.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58036",
+      "use": "Check generated eastern party wall registration and height, command 107.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1299491, BIN 1089403",
+      "use": "West wall fit to generated neighbor and mask clearance, command 128.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), printed pp. 807–809. Block 822 lot 58, historic 30–32, Buchman & Fox twelve-story loft, 1–4–1 rhythm, five upper openings, western rear windows. Historical 34 garage separate. Modern photos supersede missing cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/5%2C281%20SF%20-%2030%20West%2021st%20Street%20%28Entire%2012th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co. hosted 2025 brochure cover, photograph date unknown. Frontal street view with paired shallow arch entrances, dark shop grid, transoms, warm mullions and pale masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/2%2C110%20SF%20-%2030%20West%2021st%20Street%20%28Partial%203rd%20Floor%29.pdf?hsLang=en#page=5",
+      "use": "Noah & Co. hosted 2023 brochure, capture dates unknown. Page 5 oblique street photo shows projecting bracket shelves, cartouche, iron grilles, coursed end bays and low narrow west neighbor. Page 2 street vista shows 30 flag beside the same four-window center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wonderworkscorp.com/30-west-21-st-wonder-works-construc",
+      "use": "Wonder Works Construction renovation account, undated. Current office identity and twelve-story count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyc.nomadgroup.io/buildings/30-west-21st-street/",
+      "use": "Nomad Group, current leasing identity and office use at 30 West 21st."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto z20 columns 308768–308770 rows 394135–394137. Long pale roof, open west strip, east service spine, round brown rear feature and rectangular units. Taller block contiguous east, narrow dark roof west. Qualitative only."
+    }
+  ]
+}

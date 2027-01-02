@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/254-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of 254 Fifth Avenue, BBL 1008300040. Footprint projects to 6.04 by 24.15 m at -28.88 degrees, used over nominal PLUTO dimensions. Roof 85.27 ft (25.99 m) taken at coping. CityGML 22.5 m front and 25.6 m upper roof with 2.53 m setback, realigned by about -0.55 m along local X and +0.74 m along Y to NYC footprint. Both meshes meet planned 256 at local Y about 3.02. Only the generated intrusion inside 254 is clipped from Y 2.26 to the line. Small central mask selects anchor (0.015,0.026), excluding 256 and hotel. South wall fitted to existing Fifth Avenue Hotel mesh from Y -3.014 to -3.065 (under 5 cm change), preserving projecting hotel trim. Five street stories plus inferred recessed sixth reconcile LPC and PLUTO. Estimated floor spacing, four-light divisions, storefront and awning, colors, rear openings, rail, glazed slope and low mechanical curbs. No signage reproduced.\n\nFinal wall check, 2027-01-02. The block includes 256 Fifth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 739653, BIN 1015730",
+      "use": "Photogrammetric footprint, orientation, constructed status and roof height on BBL 1008300040",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300040",
+      "use": "Address, O5 class, 1865 origin, 1990 alteration and six floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 739653, BIN 1015730",
+      "use": "Tile 3/0_1 building 174, two roof planes and horizontal registration check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 688131, BIN 1015731",
+      "use": "Shared north wall with planned 256 Fifth Avenue via adjacent survey polygon",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 688131, BIN 1015731",
+      "use": "Tile 3/0_1 building 175, check south edge intrusion against planned shared line",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://perkinseastman.com/wp-content/uploads/2020/10/the-fifth-avenue-hotel-4.jpg",
+      "use": "Perkins Eastman, evening street photograph, capture year unknown. Immediately right of the bank, dark fascia and canopy below bright tall second-floor glazing, three low dark window bands, plain buff parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/256_Fifth_Avenue.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011. Left of numbered 256, pale brick with thin projecting window surrounds, dark vertical divisions, railing above. Older shop treatment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Fifth_Avenue_Hotel_NYC.jpg",
+      "use": "Transpoman via Wikimedia Commons, June 2024. Oblique daylight confirmation of shallow dark strips on narrow tan front between hotel and ornate neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308782–308785 rows 394119–394121. Narrow gray roof north of bright bank roof, small rectangular equipment, gridded glazing behind street edge. Shadow obscures rear. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=90",
+      "use": "NYC LPC Madison Square North report, entry 254 Fifth Avenue, block 830 lot 40. Original residence, 1947 brick refacing, five visible stories, metal columns and projecting ribbon window frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kraamnyc.com/",
+      "use": "Kraam Thai, current 254 5th Avenue restaurant address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/2024/05/29/new-neighbor-kraam/",
+      "use": "Flatiron NoMad Partnership, 2024. Confirms Kraam at 254 Fifth Avenue."
+    }
+  ]
+}

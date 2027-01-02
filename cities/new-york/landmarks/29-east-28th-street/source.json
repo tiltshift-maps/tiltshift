@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/29-east-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "29 East 28th Street, former St. Anthony Club (Delta Psi). Five visible levels including storefront and dormers. PLUTO's 1925 year conflicts with the historical 1879 account. Footprint 7.91 by 27.88 m at -28.923 degrees, centered at the polygon midpoint. Use CityGML 17.5 and 12 m tiers over the single 16.37 m footprint height. Translate the surveyed tier split to y 2.18 from 1.43, removing the generated offset of about +0.56 across and -0.76 along the lot. East x 3.953 matches planned 31, whose temporary generated face x 4.48–4.53 leaves a gap, no intrusion. Both levels fit 79 Madison's decoded west party surface x -3.43 to -3.54 through y 8.772, narrowing the survey by 0.41–0.54 m before returning to the footprint. Front stays y -13.942. No cut. Two metre square mask selects only command 11 at (0.015,0.024), command 3 at (10.91,-0.95) untouched. Estimated floor divisions, shop openings, blank fascia, brick trim, arch, slope, dormers and concealed rear glazing. Roof plant, flues, duct and divided rooflight are conjectural in deep aerial shadow. Maximum 18.56 m including stack.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 760671, BIN 1016901",
+      "use": "BBL 1008580026. Center, bearing, exterior outline, 53.69 ft roof comparison and replacement mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580026",
+      "use": "29 East 28 Street, lot 26 block 858. Five floors, one building, 25 by 92 ft nominal building dimensions and mixed residential and commercial use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 760671, BIN 1016901",
+      "use": "Tile 3/1_1 command 11. Roof tiers, depth break and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "31 East 28th Street shared east boundary check via planned lot projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "Tile 3/1_1 command 3. Temporary generated east wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mywalkinmanhattan.com/wp-content/uploads/2021/01/29-east-28th-street-2024-3498390092-e1723476868420.jpg",
+      "use": "MywalkinManhattan, 2024 image of 29 East 28th. Frontal view of buff interlocking quoins, gridded central triplet, dentilled arched hood, paired upper windows, dark sashes and red shop fascia left of separate door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2024/06/P1220426.jpg",
+      "use": "Forgotten New York, published 2024. Oblique street view confirms two projecting white gabled dormers on slate mansard between tall masonry neighbors, bracketed shelf and lamps over red storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/2024/06/28th-street-west-to-east-part-two/",
+      "use": "Forgotten New York, June 2024. Photo identification as number 29 and Delta Psi clubhouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2014/02/the-1879-st-anthony-club-no-29-east.html",
+      "use": "Tom Miller, 2014. Former St. Anthony Club name, Renwick attribution, 1879 history and mansard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/695189/29-E-28-St-New-York-NY-10016/",
+      "use": "PropertyShark 2026–27 tax listing corroborates current address and one commercial space."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, 2024 NYC Orthos, level 20 rows 394123–394125 columns 308790–308792. Deeply shaded narrow strip between pale broad roof to west and larger irregular equipment roof east, rear open toward Rose Hill. Individual fittings indistinct. Visual comparison only."
+    }
+  ]
+}
