@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "new-york/35-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Echelon Chelsea, 35–39 West 21st (main door 37) through to 38 West 22nd. PLUTO 2007, one building, 15 stories. NYC outline in city metres rotated to a -29.1 degree frontage, about 31 m across, 60 m through, 7.4 m north wing. PLUTO front 99.4 ft and footprint roof 153 ft are nominal. Tile 3/0_0/127 gives 43.1 and 43.4 m terraces, 46.1 roof and 48.6 bulkhead, 3.7 court link and 24.2/26.7 north wing. Corrected tile displacement of about +0.55 x and -0.75 y by registering tiers to street fronts. Simplified collinear vertices, inset front backing about .31 m for relief. Match planned 31 and 36 on east and 40 on west (straighten up to .24 m intermediate kink). Temporary generated 40 intrudes about 12.7 square metres and 31 and 36 stand about .55 m away. Unplanned west 239 overlaps original by 14.44 square metres so fitted lower wall to x -14.34 to -14.47 instead of -14.89 to -15.01, returning above 19.7 m. No cuts. Only target anchor near local zero replaced. Original stylization. Floor spacing, bay depths, palette, side openings, secondary facade, courtyard finishes, railings and machinery estimated. Photos for visual facts only. Local validation: near 11,141 triangles / 4,518 compressed bytes, overview 2,885 / 2,750. Both retain the 48.6 m crown and deterministic room lighting. Tested 21 degree pitch, bearing 55 and frame 330 to clear the opposite building and keep the entrance and sidewalk in portrait.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107018, BIN 1088714",
+      "use": "Target outline, orientation, roof and site position, BBL 1008230017.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230017",
+      "use": "One D6 building, 15 floors, 2007, address and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107018",
+      "use": "Tile 3/0_0/127 roof tiers, setbacks, bulkheads and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 613009",
+      "use": "West neighbor command 239 wall fit and roof height.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 124131, BIN 1015544",
+      "use": "Planned party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 124131",
+      "use": "Generated neighbor registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 765839, BIN 1015545",
+      "use": "Planned party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 765839",
+      "use": "Generated neighbor registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970360, BIN 1015528",
+      "use": "Planned party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 970360",
+      "use": "Generated neighbor registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/54dbdc47e4b08185d28394b5/1550355214418-8JGTUYONVOTPBQOEKI4H/echelon_ext_main.jpg",
+      "use": "Inessa Binenbaum, Echelon exterior, 2019 upload, exposure year unknown. Four central tripartite bays, paired openings in tan brick bookends, faceted bays at base and crown, lower west neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.slcearch.com/content/uploads/2007/01/35-West-21st-5-700x525.jpg",
+      "use": "SLCE Architects, Inessa Binenbaum, project 2007, photo year unknown. Sidewalk view of 39, central 37 and 35, charcoal entrance surround, vertical sconces, grilles and recessed shop doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.slcearch.com/content/uploads/2007/01/35-West-21st-7-1000x750.jpg",
+      "use": "SLCE Architects, Inessa Binenbaum, photo year unknown. Oblique street view shows mostly plain west party wall with inset window stack and penthouse setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.slcearch.com/project/echelon-35-west-21st-street/",
+      "use": "Architect identification, through-block site and completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.echelonchelsea.com/",
+      "use": "Current rental building name and public entrance address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/echelon-chelsea-37-west-21st-street/review/44891",
+      "use": "38 West 22nd alias and bandcourse levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.engr.psu.edu/ae/thesis/portfolios/2009/dpd5003/buildingstatistics.html",
+      "use": "Penn State, Daniel Donecker, 2009. T arrangement with eight-story rear wing, connecting court, bulkhead and cooling equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI NYC_Orthos_2024, level 20 rows 394132–394136 columns 308767–308771. Pale fore terrace, central rectangular headhouse, paired dark equipment east and ducts west, narrow separate roof between two neighbors across shadowed court."
+    }
+  ]
+}
