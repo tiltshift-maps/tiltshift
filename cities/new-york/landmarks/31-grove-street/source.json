@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/31-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "31 Grove Street, single 1841 A5 house in the Greenwich Village Historic District. Three stories above exposed garden level. NYC footprint projected about its center at 23.789 degrees, rounded collinear walls, 6.71 by 17.80 m with 0.74 m west notch for final 4.37 m (PLUTO nominal 21 by 58 ft). Footprint roof 44.74 ft (13.64 m). CityGML main and garden roofs 13.90 and 10.10 m. Registered tile sits about 0.26 m west and 0.90 m forward in house axes. Restore front to y -8.71 and rear to 9.09, shoulder at 4.72. Fit east x 3.27 to existing Lyceum mesh through y -1.27, leaving its diagonal and court clear. Extend west party wall only from -3.44 to about -3.69 to meet generated 358 (14.3 m to y 3.85 then 5.1 m). Keep front alignment and rear jog. Replacement centered near 359 anchor (0.008,0.028), west anchor (-6.49,-0.93) outside. No cuts. Estimated individual floors, stone profiles, steps and ironwork, sash sizes, courtyard finishes, roof guards, terrace paving, skylight and mechanical layout. No lettering. Photos for qualitative checks only. Estimated four condensers up to 14.825 m in both meshes and one four-panel stair light, with the lower deck rail at 11.13 m. Counts and functions uncertain from above. Close 6368 triangles / 5709 gzip bytes, overview 3745 / 4282. Local view targets the front rooms at 49 degrees pitch. Street tree screens some lower windows. Both neighbors retained.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 505861, BIN 1010051, BBL 1005880074",
+      "use": "Photogrammetric outline, placement, age and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880074, BIN 1010051, DOITT 505861",
+      "use": "Address, floors, class, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 505861, BIN 1010051, BBL 1005880074, 3/-3_-2/359",
+      "use": "Two roof elevations, alignment and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 398897, BIN 1010052, BBL 1005880075, 3/-3_-2/358",
+      "use": "Generated adjoining west wall and anchor for seam check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/11/02033729/31_Grove__LBarrett-19-1040x1560.jpg",
+      "use": "Travis Mark via 6sqft, 2023. Number 31 on right black door, stone pilasters, urn-like stoop posts, parlor guards, two barred lower lights, red brick and pale divided sash with molded hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizaF3_McirJnlLsctNSJPRWDfmXkZGdUzS6JOwNIU3SmDFsVwFfVT6gQbYg8lluqTn-CJ_gaJcw9SvvME6t5cDUbyFVIG7yzhXapk0aHmyVbUtmICS6GIjc93VZxIB5_wlsrH5z2rLhq4/s1600/DSC_3261.JPG",
+      "use": "Daytonian in Manhattan, Lyceum article, 2018. Oblique view at left shows the tall paired parlor lights and dark entry immediately west of Lyceum, with another matching portal farther west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1X5yJ1_IvPdG-oW3mmLo3LKZbdIfFj7APBSVbw_-wp3_diHMSLTonpo9ePCzLq362hFmkBjoc82_wadaUbr3UqJCT53yllwJrqvUmotHOxLOaVQF2Y9zHr7K_HuTQIF-vt1Hx-cNXbRw/s1600/DSC_3258.JPG",
+      "use": "Daytonian in Manhattan, Lyceum article, 2018. Edge view at left shows white sash and continuous brick meeting banded taller neighbor beside its paired arched openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/11/02033724/31_Grove__LBarrett-18-1040x1560.jpg",
+      "use": "Travis Mark via 6sqft, 2023. Garden view shows three metal-framed levels, asymmetric wood mullions, twin top panes and terrace railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/this-17m-west-village-townhouse-is-a-glass-walled-modern-home-behind-a-restored-historic-facade/",
+      "use": "6sqft, 2023. Address, restored Greek Revival pair, renovation and private roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/31-grove-street/60010",
+      "use": "CityRealty, 2025. Address and alternate address both 31 Grove Street between Bedford and Bleecker. Use city records for age and classification."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 rows 394166–394168 columns 308732–308734. Narrow roof just west of large notched Lyceum. Dark rectangular glazing beside pale surface, street-end cluster, distinct lower rear terrace before garden shadow."
+    }
+  ]
+}
