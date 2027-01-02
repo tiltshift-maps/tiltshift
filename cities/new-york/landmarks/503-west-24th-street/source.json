@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/503-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Getty (The Residences by Peter Marino), 503 W 24th. Gallery at 501, Hill Art Foundation at 239 Tenth. One mixed-use building. Manual NYC footprint rotated -28.86 degrees, 21.62 m on 24th by 24.01 m on Tenth, including both north recesses, rounded to centimetres. PLUTO frontage 78.92 ft agrees with avenue side. Used PLUTO 11 levels and 137 ft (41.76 m) roof rather than inferring storeys from double-height glass. PLUTO year 2015 and footprint year 2020 differ from reported 2018 completion. Floor heights, variable corner loggias, interior court glazing, metal panels, doors, roof garden, pool and fan enclosure to 46.45 m estimated. Both meshes use the same envelope and room selection. Only command 30 in 3/-2_2 has its anchor inside the central 4 m mask. No target CityGML. Pending 245 Tenth wraps west and north. Its footprint agrees within centimetres on contact segments, leaving the rear light court. Retained Getty lines, trimming only on Getty side at west x -11.875 and north y 13.59 for generated walls at x -11.34 to -11.285 and y 12.84 to 12.88. Kept both street fronts and surrounding mass. All imagery used for visual facts alone.\n\nFinal wall check, 2027-01-02. The block includes 245 Tenth Avenue. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279513, BIN 1090212",
+      "use": "The Getty, BBL 1006967503. Position, stepped envelope, roof and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006967503",
+      "use": "Target lot, address, residential count, floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105205, BIN 1088748",
+      "use": "245 Tenth Avenue shared wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1105205",
+      "use": "245 Tenth Avenue generated tiers in tile -2_2 command 82, intrusion checks and trim on Getty side only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wwglassllc.wpenginepowered.com/wp-content/uploads/2019/05/The-Getty-239-10th-Avenue-Photo-1.jpg",
+      "use": "W&W Glass, Pavel Bendoff, 2019 upload, capture date unknown. Detail of overlapping black metal fascia, wide piers and thin vertical glazing bars."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wwglassllc.wpenginepowered.com/wp-content/uploads/2019/05/The-Getty-239-10th-Avenue-Photo-2.jpg",
+      "use": "W&W Glass, Pavel Bendoff, 2019 upload, capture date unknown. Street corner at dusk, alternating bay widths, tall gallery and penthouse glazing, dark ribbed roof box."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.sanity.io/images/a9d9nfpg/production/a3b46ea28c86b74e7fb6aec3d02ed00a95cc075f-896x1120.jpg",
+      "use": "Lehmann Maupin, undated street photograph viewed 2027. Stone panels below transom beside 501 door and slim posts under adjacent canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.shvo.com/wp-content/uploads/2021/09/Getty_carousel_1-608x850.jpg",
+      "use": "SHVO, 2021 upload, capture date unknown. From High Line, stacked west corner cutouts and glazed guards above gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 rows 394105–394107 columns 308735–308737. Green corner roof with long turquoise rectangle towards 24th, central equipment with pale rim and light paving toward north. Separate dark and silver roofs beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.shvo.com/portfolio/the-getty/",
+      "use": "SHVO confirms 503 and lower four gallery levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lehmannmaupin.com/locations/new-york",
+      "use": "501 gallery, 2026–27 exhibition schedule."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hillartfoundation.org/foundation/about-contact/",
+      "use": "Third floor at 239 Tenth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-residences-by-peter-marino",
+      "use": "Residential alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/project-gallery/the-getty-by-peter-marino/",
+      "use": "2018 completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wwglass.com/project/the-getty-239-10th-avenue/",
+      "use": "Photo credits, avenue alias and black painted panels."
+    }
+  ]
+}
