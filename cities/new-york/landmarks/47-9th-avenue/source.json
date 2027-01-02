@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/47-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "401–403 West 14th Street (47–59 Ninth Avenue), former Western Beef. City of New York 1923 record, altered 2006. Projected NYC ring in street coordinates clockwise (m): 0.048,16.367 / 10.332,16.163 / 19.085,16.049 / 18.565,-16.350 / -19.018,-16.350 / -18.435,12.966 / -18.360,16.733. Area 1227.6 m². Keep both street lines (37.58 and 32.40 m) and straight west boundary with planned 405 at both scales. Its current CityGML extends roughly 0.55–0.62 m inside (18.28 m² total at three heights) until replaced. Fit north edge to 41.2 m generated neighbor, trimming up to 0.17 m at avenue end. No cuts. 4 m square mask at centroid catches command 100 within 0.04 m, excludes 101 and 116. Interpret 53.12 ft (16.19 m) roof figure as high masonry ends. Estimate main deck 13.65 m, fourth floor behind parapet, terrace, paired skylights, plant, billboard size and steelwork, openings, canopy and colors. Blank angled sign, no graphics. Photo dates unknown unless specified. Original geometry, visual observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 338278, BIN 1012535, BBL 1007120029",
+      "use": "City of New York plan, centroid, wall lengths, orientation, roof datum and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007120029",
+      "use": "Block 712 lot 29, one four-floor building, lot address, class and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 213395, BIN 1012534",
+      "use": "405 West 14th shared west line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 213395, BIN 1012534",
+      "use": "Temporary western intrusion check against tile -3_0 command 101.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279549, BIN 1090217",
+      "use": "Fit north party wall to command 116 in -3_0.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a0deaf8f14aa1be900b9857/1513826079733-VAK68EAGEG9T2UCYL0LL/401+w14th_completed+building.jpg",
+      "use": "Laurie Cheung, 401 West 14th project gallery (2017 upload), completed corner at dusk. Six spans along 14th, tall corner entry, three visible levels, high end panels and folded billboard on steel legs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a0deaf8f14aa1be900b9857/1513826079331-BNTVFC6GBPMM1N8VV9H9/401+w+14th_completed_side.jpg",
+      "use": "Laurie Cheung, same project (2017 upload), sidewalk view toward Ninth. Dark outriggers and ties beneath a glazed canopy, fine black factory grids, projecting masonry caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cookfox.com/wp-content/uploads/2019/04/401-West-14th-Street-secondary-image.jpg",
+      "use": "Ryan Browne via COOKFOX (2019 upload), Ninth Avenue straight on. Six bays, end gables, triple red diamonds, blank paired middle attic panel and separate northern doorway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cookfox.com/projects/401-west-14th-street/",
+      "use": "COOKFOX confirms terracotta and stucco, recessed office, terrace and retained billboard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=282",
+      "use": "NYC LPC Gansevoort Market designation, block and lot tie the two address ranges together."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261117/401-West-14th-Street.pdf#page=3",
+      "use": "November 2026 LPC presentation, existing building and canopy still present, proposed tenant changes excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.citylandnyc.org/western-beef-building-gets-facelift/",
+      "use": "CityLand, Western Beef identification at northwest corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 columns 308729–308732 rows 394133–394136. Dark recessed roof with twin light rectangles, west service bay, open deck at street sides, folded sign and fan banks toward intersection, canopy on 14th. Abuts narrow lot west and much taller block north."
+    }
+  ]
+}

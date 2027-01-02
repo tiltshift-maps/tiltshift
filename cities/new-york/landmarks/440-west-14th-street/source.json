@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/440-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "DVF flagship and headquarters at 874 Washington, including the joined 440, 442 and lower 444 West 14th fronts. NYC footprint corners in pack metres give 23.208 by 31.010 at -28.97444 degrees, collinear vertices consolidated to millimetre precision. Used the whole footprint over PLUTO's single 25 ft building frontage and inconsistent area attribute. Five recorded floors read as shop, three historic upper rows and setback studio, plus the architect's sixth level within the glass penthouse. Used the five CityGML tiers 14.7, 17.3, 20.6, 20.9 and 24 m over the nominal 75 ft roof. Shifted roof coordinates about -0.55 m along 14th and +0.75 m up Washington to match footprint edges (generated west -11.08 to -11.04 vs -11.604, front 14.75 to 14.78 vs 15.505). Planned 446 shares x=-11.604 throughout both meshes. Its provisional generated wall and plant reach -11.08 to -11.02, a temporary 0.52–0.58 m intrusion pending replacement. 860 Washington lies at least 0.68 m beyond rear. No cuts. Two metre square mask catches only command 54 near (-0.01,0.01), neighbors 55 and 66 at (-19.29,-0.01) and (-5.11,-31.03). Facets, roof planting color, machinery, stacks, facade relief, doors, 2.96 m canopy projection, lower wing divisions and bay sizes estimated. Hidden back simplified. Ordinary scattered occupancy replaces event lighting.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1158179, BIN 1012227",
+      "use": "Perimeter, orientation, position, 75 ft nominal roof check and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460018",
+      "use": "One K3 building, five recorded floors, lot address and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1158179",
+      "use": "Registered roof tiers, setbacks and mask anchor from tile -3_0 command 54.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 72843, BIN 1012224",
+      "use": "446 West 14th Street common wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 72843",
+      "use": "Generated west neighbor wall and roof check at command 55.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1277086, BIN 1089295",
+      "use": "860 Washington rear separation check, command 66.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dvf.com/pages/the-dvf-flagship",
+      "use": "DVF, current flagship page checked 2027. Confirms 874 Washington boutique, offices and planted roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.com/WORKac/project/diane-von-furstenberg-hq",
+      "use": "WORKac project account, publication year unknown. Three retained facades and six levels including penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storymaps.arcgis.com/stories/1899ed0df9a6433aafd3677c0d685db8",
+      "use": "Village Preservation French Flats, 2025. Distinct historic 440 and 442 buildings joined for DVF."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20170502/440-West-14th-Street.pdf",
+      "use": "NYC LPC submission, 2017. Address text check for 440 and 444 only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/1899ed0df9a6433aafd3677c0d685db8/resources/lr4lNY83egfRuHCayT2u2.jpg?w=1000",
+      "use": "Village Preservation, French Flats 442 entry, capture year unknown. 440 above glazed main door, four narrow bays per upper row, verdigris cornice, lower brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/651344c15e9ed913545fbbf6/e90d8e7a-74d4-4a10-ba5a-1c83937a79dd/DVF_02_AL.jpg?format=1000w",
+      "use": "Tillotson Design Associates DVF_02_AL, year unknown. Corner street view with 440, continuous suspended canopy, shop columns and three upper rows under rooftop stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/22/22f3438d858bbccab8b5e7314e1492c1.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+      "use": "WORKac via Archinect, photo year unknown. Elevated view of glass triangulation, setback studio and planted roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/89/89e882d7e653a7355fcf7179e50b4e6c.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+      "use": "WORKac via Archinect, photo year unknown. Washington street view, single, paired and central quartet windows, brick piers and dark projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/f0/f085bc65f3c3512e9a0f1ec9d0e880a2.jpg?fit=crop&auto=compress&format=&enlarge=true&w=1200",
+      "use": "WORKac via Archinect, photo year unknown. Street detail of 440 portal, broad double doors, fluted columns and canopy ribs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, zoom 20 rows 394132–394135 columns 308724–308727. Faceted blue-green wedge in rear east, planted rectangle toward 14th, darker service strip along west against neighboring roof. Qualitative inspection only."
+    }
+  ]
+}

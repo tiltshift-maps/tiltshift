@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/428-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1887 five-story market and office building. Footprint projected into the city frame measures 15.22 by 62.54 m at -29.08 degrees. Both NYC footprint boundaries coincide at x=7.61. Keep that line north of y=-0.988, including the recess before command 53 starts at -0.230 (x=7.615 to 7.601). Command 49 stays generated and is 24.4–27.9 m tall. Its west wall runs through (8.200,-32.015), (8.155,-25.890), (8.180,-0.988). Approximate this face with 4–6 mm nominal clearance from y=-31.27 to -0.988 in both meshes, extending only the shared backing, roof and coping by 0.54–0.58 m. This follows the original command 51 east edge near x=8.15–8.20 without shifting street bays. No adjacent custom wall or building cuts. Only anchor 51 (-0.004,-0.033) in 2 m mask. Corrected CityGML roof registration by about -0.56,+0.74 m locally. Deck 19.2 m, parapet to footprint height 65.4 ft (19.93 m), end houses 23.1/23.5 m and central 10.06 by 5.56 m house 23.9 m. Estimated tank peak 28.64 m, roof fittings, skylights, canopy reach, materials and fenestration including less certain 14th Street bay arrangement. No artwork or signage reproduced. Frame 405 looking down Washington keeps the long facade and sidewalk in portrait.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 5213, BIN 1012229",
+      "use": "Target position, outline, age and roof datum",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460027",
+      "use": "Target lot, floors, address, use and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 5213",
+      "use": "Roof planes and bulkheads at tile -3_0 command 51",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 214611, BIN 1012241",
+      "use": "South half of east party line, command 49",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 214611",
+      "use": "Check adjoining generated wall offset at command 49",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 244537, BIN 1012230",
+      "use": "North half of east party line, command 53",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2014/cityrecord-06-06-14.pdf#page=4",
+      "use": "NYC City Record 2014 LPC notice, John Jordan market building at 859–877 Washington aka 428–432 W 14th and 427–429 W 13th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://masonre.com/wp-content/uploads/2025/08/875W_WASHINGTON_ELEVATION_HR-scaled.jpg",
+      "use": "MasonRE / Bjorg Magnea, 2025 upload, capture unknown. Washington street elevation, ten triplets of sash windows, hood moulds, punched brick panels, shop transoms and rounded suspended canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2019/05/875-washington-street-e1556918540840.jpg",
+      "use": "Commercial Observer 2019, capture unknown. West 13th corner with asymmetrical short elevation, blind stack, light flat lintels, contrasting bands and canopy return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.milrose.com/wp-content/uploads/2026/03/875-Washington-Street_002-1024x675.jpg",
+      "use": "Milrose 2026 upload, capture unknown. Upper storeys, panelled cornice, banded wood tank on steel and metal housing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308725–308728 rows 394133–394137. Through-block dark roof east of Washington, tank north of central plant, east condenser runs and southern raised strip. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://masonre.com/landlord/875washington/",
+      "use": "MasonRE current leasing listing, undated. Confirms 875 Washington Street spans the Washington frontage between West 13th and West 14th."
+    }
+  ]
+}

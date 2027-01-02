@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/413-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Only the four-bay eastern section of the Gillen Building (413W14). NYC corners give 25.16 by 30.28 m, rotation -29.145 degrees. PLUTO records four floors, O5, 1914. Use footprint roof 17.50 m for terrace. Older CityGML field 20.5 m treated as upper envelope near the pediment, not a uniform deck. Keep front housings at 22.5 and 22.4 m, interpret 22.7 m high tier as approximate guide to new rear volume. Estimate 22.64 m roof, vents to 23.08 m. Bay divisions, trim, storefronts, rooftop depths, planting, lights, mechanicals and finishes estimated. Back and sides mostly blind where attached. Tile 3/-3_0 target face displaced +0.57 x and -0.76 y in building axes, restored to footprint at both levels. Batch mesh 409 shares x 12.58 (0 m² projected overlap), temporary generated face x 13.15–13.16 leaves a gap, no intrusion. West face x -12.59 within 2 cm. Shorten back to y 15.11 from 15.14 for tower face 15.109–15.115. Only command 113 anchor (-0.015,0.022) inside 3 m square. No cuts or custom mask contact. Camera aimed 1.64 m behind the facade to include storefront and roofline in portrait.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 507278, BIN 1080357",
+      "use": "NYC plan corners, placement, 57.43 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007120021",
+      "use": "NYC lot label, four floors, age and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 507278",
+      "use": "NYC CityGML tiers and replacement anchor in tile -3_0 command 113.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 139810, BIN 1012532",
+      "use": "NYC shared east wall check against planned 409.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 139810",
+      "use": "Temporary east side generated face check, command 103.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 845106, BIN 1012531",
+      "use": "Generated west party face and anchor check, command 104.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279552, BIN 1090216",
+      "use": "Rear tower interface and anchor check, command 115.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/10/413-west-14th-street-as-of-november-2017-photo-propertyshark.jpg",
+      "use": "PropertyShark via Commercial Observer, November 2017. 413W14 dark suspended canopy on left, renewed glazing, four lights across with upper transoms, shield drops on pale piers. Construction fencing obscures thresholds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/07/09140414/image-1.png",
+      "use": "John T. Krawchuk, Village Preservation, early 1990s east end. 415 visible, four broad bays below shallow pediment with paired raised ends beside narrow-windowed masonry neighbor. Old loading frontage superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2025/07/09/how-one-developer-architect-partnership-changed-west-14th-street/",
+      "use": "Village Preservation 2025, Gillen name, east section vs full 413–435 group, historic photo identification."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.412w15.com/",
+      "use": "Rockpoint property site, renovated loft identity within 412W15 development and distinction from tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20170110/413-435-West-14th-Street.pdf",
+      "use": "NYC LPC presentation 2017, 413–419 address and proposal for glazed rooftop addition at east end. Context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 columns 308728–308730 rows 394132–394134. Pair of dark green fields divided by pale path, three front and two inner rooflights, pale rectangular raised rear roof, edge services and higher tower behind. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cetraruddy.com/mobile-project/meatpacking-office-building",
+      "use": "CetraRuddy, undated project description. Renovated 413–419 West 14th Street loft attached to separate 412 West 15th tower."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/446-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Former John Morrell & Co. market, 446–448 West 14th (446 entry, Puttery NYC). PLUTO gives one three-story 1937 building, altered 2010, 50 by 103.25 ft. Map projection of the photogrammetric plan gives 15.36 by 31.00 m, rotated -28.968 degrees. Keep that street line and the shared edge with planned 440 at local x 7.68. Generated 55 is east 0.53–0.57 m and back 0.73–0.76 m, so subtract about 0.55 and add 0.75 respectively for its roof features. Temporary gap to generated 54 of 0.52–0.57 m, no intrusion. Rear clearance about 0.8 m to planned 860. Extend only the concealed west joint 0.19–0.20 m to the High Line custom wall at x -7.89 to -7.87 on both levels, stopping just short of its front. The 0.187 square metre silhouette overlap is upper trim above the lower wall, starting at 18 m. Shift the west bulkhead another 0.12 m east so its cap stops at -7.56 with about 0.04 m clear of the projecting ribs. Local 4 by 5 m mask takes only 55 at (-0.003,-0.013), other anchors over 19 m away. No cuts. Interpret 45.3 ft (13.81 m) as historic facade height and CityGML 16.4 m plane as covered roof level, retaining three service masses to 18.3, 19.1 and 20 m. Estimate parapets, shallow glass pitches, terrace arrangement and pole, vents, floor divisions, stone relief and 3.6 m canopy projection. Side and rear surfaces simplified where enclosed. Night occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 72843, BIN 1012224",
+      "use": "Target BBL 1006460014. Photogrammetric perimeter, placement, roof and age.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460014",
+      "use": "Target DOITT 72843, BIN 1012224. Address, age, class, floor and building counts and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 72843, BIN 1012224",
+      "use": "Target BBL 1006460014. Roof planes and bulkheads from tile -3_0 command 55.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1158179, BIN 1012227",
+      "use": "East shared boundary with 440 West 14th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1158179, BIN 1012227",
+      "use": "East generated edge registration check, command 54.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1277086, BIN 1089295",
+      "use": "Rear clearance at 860 Washington, command 66.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyrej.com/img/stories/new/2026/02-24-2026/ROP/446%20West%2014th%20St-paper.jpg",
+      "use": "New York Real Estate Journal, February 2026 publication, capture year unknown. Front view shows 446 over right door, dark base, broad central glazing, five canopy hangers, six central steel lights between singles on each upper floor, shield panels and a shallow peaked roof frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dxastudio.imgix.net/0niopo07lbvk/3Mc98Zbj1UQT3QkDs02Bd5/1b82bb1c244d47105191a5a9c08c5b83/JR-450-8-3-1-edit.jpg?q=80&w=1100",
+      "use": "DXA studio, High Line Building street photograph, date unknown. Looking west from Washington: pale stone between lower red brick and dark High Line gallery, deep projecting metal canopy and narrow vertical piers. Distinguishes corner and tower from this building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storage.googleapis.com/revere-user-uploads/project%2Fa2773015-6f87-4c67-b7ad-a59547696300%2F8c78e17a-af1b-49f9-be2a-dda98771b74e",
+      "use": "Avison Young via Revere, undated sale photograph also published by NYREJ in 2026. Full framing confirms roof pole, warm metal door rails and taller top windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308724–308726 rows 394132–394135. Shadowed roof immediately west of angular DVF skylight, separated from High Line tank roof. Bright outdoor seating near street, long central dark gridded cover and service volumes at sides. Details in shadow uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=220",
+      "use": "NYC LPC designation report, entry for block 646 lot 14. Historic address range, John Morrell & Co., limestone and steel canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.puttery.com/locations/new-york-city/",
+      "use": "Puttery NYC venue and 446 entrance address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.avisonyoung.us/w/avison-young-brokers-the-sale-of-22-285-square-foot-retail-building-at-446-w-14th-street-for-23-point-5-million-dollars",
+      "use": "February 2026 sale announcement confirms three stories and year-round rooftop use."
+    }
+  ]
+}
