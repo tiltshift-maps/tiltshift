@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/31-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "31–33 West 21st Street, 1907 loft building converted to condominiums. Eleven street stories and a setback upper penthouse. NYC footprint in pack metres measures 16.63 by 27.02 m (449.14 m²), street edge at local y -13.505, rotation -28.992 degrees. The 56 ft PLUTO frontage describes the lot. Roof field 152 ft (46.33 m), tile roof planes 42.7 and 46.6 m. Shifted CityGML plan about -0.55 m across and +0.74 m back in local axes to register with the footprint. Retained upper roof notches and included skylights within the 46.6 m top. Internal 4 by 5 m mask encloses only command 109 at (0.014,0.019). West follows adjoining custom 35 from (-8.322,-13.186) toward (-8.243,16.114), within 5 cm of survey including the slight rear taper. Temporary generated 127 reaches x -7.76, about 0.56 m inside. East x 8.306 to 8.316 matches planned 29 to about 1 cm. Generated 113 starts x 8.84–8.88 leaving a temporary gap. Both adjoining meshes are due for replacement. No cuts. Window spacing, floor divisions, relief, colors, shop details, rear openings, terrace planting, skylights and equipment are estimates. Party elevations left plain, including uncertain exposed portions. No original projecting cornice assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970360, BIN 1015528, BBL 1008237503 (base BBL 1008230020)",
+      "use": "Target position, footprint, rotation, year, roof check and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008237503",
+      "use": "Lot address, class, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 970360, BIN 1015528, BBL 1008237503",
+      "use": "CityGML main roof and penthouse heights and setbacks, tile 3/0_0 command 109.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 277827, BIN 1015529",
+      "use": "Check common line with planned 29 West 21st Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107018, BIN 1088714",
+      "use": "Check western neighbor at 35 West 21st Street and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107018, BIN 1088714",
+      "use": "Compare temporary west side generated faces, command 127.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277827, BIN 1015529",
+      "use": "Compare temporary east side generated faces, command 113.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a6/a6e1efbb75347d673f85e8e1c0b5181b24df1d7f/31-west-21st-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Oblique conversion-era photo shows twin green faceted bays in red brick between pale lower and upper stories. Exposed western elevation predates current neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/f367cd93f357ebe7bb466a703563b857-full.webp",
+      "use": "StreetEasy via Zillow, capture year unknown. 31 on right wood double entry beside 29, globe lights, console lintel, dark storefront metal, rusticated piers and patterned stone frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 787–788, 31–33 West 21st, historic lot 20. Three entrances, canted bays floors four through nine, flat top pair of stories and removed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/33-west-21-street/",
+      "use": "PincusCo, 33 address cross-check with 31 condominium and 2026 alteration filing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/31-west-21st-street/14661",
+      "use": "CityRealty condominium name and conversion check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308769–308771 rows 394134–394136. Bright notched penthouse with central dark roof lights, perimeter greenery and open front terrace, between broad western block and narrow lower eastern roof."
+    }
+  ]
+}
