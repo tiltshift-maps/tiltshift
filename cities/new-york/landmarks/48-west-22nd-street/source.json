@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/48-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of the six-storey 1903–04 loft and store, now a co-op. Projected footprint 6.812 by 27.644 m at -28.85076 degrees, collinear points merged, nominal roof 21.37 m. Used survey corners over PLUTO nominal 23 by 94 ft. Estimated floor divisions, carved stone relief, sash, colors, rear windows, parapet, plant and two pale rooftop housings (highest 23.33 m). No signage. Both meshes mask only the anchor of 3/0_0/238 near local (-0.006,0.023). No cuts. At 46 the surveyed line x=3.406 runs to y=12.45. Temporary 102 sits 0.56 m east and 0.74 m back, leaving a gap until replaced. At 50 the shared line x=-3.406 runs from -12.43 to 12.40. Decoded -1_0/275 intrudes to x=-2.84 to -2.86 from y=-13.18 to 11.66. Fit only that interval with centimetres clearance at x=-2.82, returning to survey over the 8.1 and 15 m tiers at 8.24 and 15.14 m (step near y=-4.4). Full street line and upper outline retained. West archive unavailable, association checked by shared corner coordinates and projected generated ring. Visual references only, no image dimensions or artwork used.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 201567, BIN 1015548",
+      "use": "Target BBL 1008230069. Photogrammetric corners, orientation, 70.1 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230069",
+      "use": "48 West 22 Street, block 823 lot 69, six floors, D0, residential units and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 627754, BIN 1015547",
+      "use": "46 West 22nd Street east party boundary via planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 357016, BIN 1015549",
+      "use": "50 West 22nd Street shared west edge and endpoints verified against BBL 1008230070.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 357016",
+      "use": "Fit west face to adjacent generated survey tiers at -1_0 command 275, keeping their roofs intact.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 627754",
+      "use": "Check temporary generated east wall offset in 0_0 command 102.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/651d953b5210d544c67ff8c8_48%20West%2022nd%20Street%20new%20v5.pdf",
+      "use": "KSR 2023 brochure, cover photograph, capture date unknown. Number 48 on both dark entrances with 50 up steps at right. Broad shop glass, gridded transoms and ridged stone jambs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/63/63dfb457ca68f3234cfb05b978ae08966aae9325/48-west-22nd-street.jpg",
+      "use": "CityRealty exterior, undated. Older awnings marked 48 beside 46. Pale piers, shallow segmental arch, broad central sash and narrow flanking windows, paneled spandrels and projecting crown. Later shop treatment from KSR."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/48-west-22-street-new_york",
+      "use": "StreetEasy building listing, undated. Current co-op identity under 48 West 22nd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), printed page 858 via local text. Lot 823/69, Parish & Schroeder, 1903–04, painted brick and stone, glass block, cartouches, metal cornice and exposed brick sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, L20 columns 308767–308770 rows 394132–394134. Narrow white roof projecting ahead of both lower roofs, raised pale rectangles toward west and rear, darker east equipment and transverse band. Tanks farther west and east belong to other properties."
+    }
+  ]
+}
