@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/135-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "133–135 Montague Street, Brooklyn Heights. PLUTO lists one 1929 K2 building with two floors on lot 20. Used the current seven-vertex OTI plan over nominal PLUTO depth (73 ft), 12.104 m frontage at -19.633 degrees, west and east depths 27.39 and 27.13 m, roof 32.039 ft (9.77 m). Projected in pack metres. Tile 3/-1_-10 command 399 anchor (-0.017,+0.016) alone falls inside the central 2 m square. Commands 400 and 398 anchor at (-12.52,7.08) and (6.92,-7.73). Both use footprint geometry within tile rounding (~3 cm) of planned 129 along full west edge and 137 along front 17.40 m east. No custom neighbors in adjacent check, no offset correction or cut. Trim projects toward street. Estimated limestone relief, storey divisions, scrolls, canopy, rear openings, weathering, mechanical layout and heights (parapet 10.515 m, fan hubs 10.94 m at both details). Conceptual extra floors excluded. Photographs consulted by eye only. No marks or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 34363, BIN 3001990, BBL 3002430020",
+      "use": "Location, perimeter, bearing, height and replacement of tile -1_-10 command 399.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002430020",
+      "use": "Brooklyn block 243 lot 20, address, floor count, class and reported date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 402969, BIN 3001991",
+      "use": "West party line check at 129 Montague, command 400.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 654970, BIN 3001989",
+      "use": "East party line extent at 137 Montague, command 398.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.citymd.com/urgent-care-locations/ny/brooklyn-heights",
+      "terms": "reference-only",
+      "use": "CityMD Brooklyn Heights operating location at 135 Montague, checked January 2027."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.citymd.com/sites/default/files/2024-04/Brooklyn-Heights.jpg",
+      "terms": "reference-only",
+      "use": "CityMD, April 2024 upload path, capture date unknown. Black hood on left, lanterns, projecting blade, three transomed central clinic windows, pale panelled spandrels, two round insets and right secondary door."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:133_Montague_Street_Brooklyn_Heights.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken, Wikimedia Commons, 6 January 2013. Shows 133–135 as one facade. Four tall columns, alternating frieze bosses, dentils, three open baluster runs, scroll hood over right door. Former shop graphics omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://marinarchitects.com/current/projects/135-montague-street/",
+      "terms": "reference-only",
+      "use": "Marin Architects describes two existing levels and labels the additional two as conceptual."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto L20 columns 308764–308766 rows 394311–394314. Narrow weathered grey roof east of broader dark roof and west of short white roof, shared street line, scattered raised elements concentrated toward street and east, open yard behind. Equipment types uncertain."
+    }
+  ]
+}
