@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/27-old-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Long Island Safe Deposit Company Building, now Grimaldi’s at 1 Front Street. PLUTO lists 27 Old Fulton Street, one two-story commercial building, 1869 (architect dates it to 1868). Photogrammetric polygon projected in the pack frame gives 195.27 m², 9.48 m on Old Fulton, 2.42 m chamfer, 9.14 m on Front and 17.23 m shared with planned 5 Front. Used coordinates over inconsistent shape_area and lot dimensions. Roof datum 47.308 ft (14.42 m), estimated deck 14.05 m, projecting consoles and exhaust to 16.03 m maximum. Original estimated floor spacing, relief, door, steps, tracery, grille spacing and colors. Roof seams, service housings and exhaust positions approximate, obscured rear treated as plain. Tile 3/-1_-8 command 11 anchor within 4 cm of origin, isolated by 3 m mask. Command 12 anchor (8.93,5.03) retained. Its 13.3 and 9.5 m generated tiers project about 0.26 m across the common line (street corner offset +0.11 east, -0.93 north). Narrow internal cut along that edge only. Both levels follow the NYC wall and original frontage with no shift. The separate 5 Front batch draft reports 0.026 m² projected intersection (its simplified outline gives ~0.4 m², about 2–3 cm along the wall). Retained the surveyed party line. The existing cut applies only to lower generated geometry. Renderer terrain along the eight edges ranges from -0.439 to +0.349 m relative to the anchor. Both wall bases use local z=0 to activate terrain adjustment, reaching -0.739 m downhill instead of the old fixed -0.25 m. Endpoint and intermediate checks give at least 0.30 m embedment. This is a rendering allowance, not surveyed foundation depth.\n\nFinal wall check, 2027-01-02. The block includes 5–7 Front Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 31344, BIN 3000072",
+      "use": "BBL 3000350001. Placement, photogrammetric footprint, 47.30810933 ft roof height, construction year and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350001",
+      "use": "27 Old Fulton Street lot label, two floors, one building, K2, 1869 and historic district.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 201625, BIN 3000081",
+      "use": "Adjoining 5 Front Street common wall check against the batch draft and generated neighbor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 201625",
+      "use": "Tile 3/-1_-8 command 12, eastern neighbor survey volumes and intrusion relative to shared footprint line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://buildnyc.ai/building/1-front-street-3000072",
+      "terms": "reference-only",
+      "use": "Address cross-check only. The same building is listed under 1 Front Street and 27 Old Fulton Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.grimaldispizzeria.com/location/1-front-street-brooklyn/",
+      "terms": "reference-only",
+      "use": "Operator confirms current restaurant and 1 Front Street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0956.pdf#page=15",
+      "terms": "reference-only",
+      "use": "NYC LPC Fulton Ferry Historic District report, historical 25–27 Cadman Plaza West name, matching street elevations and iron guards."
+    },
+    {
+      "kind": "reference",
+      "url": "https://scaranoarchitect.com/project/1-front-st-brooklyn-ny-11201/",
+      "terms": "reference-only",
+      "use": "Architect identifies Long Island Safe Deposit Company, Italianate cast iron, 1868 attribution and diagonal entrance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://scaranoarchitect.com/wp-content/uploads/2025/09/1-Front-St-Brooklyn-NY-11201.-1-2-1024x683.png",
+      "terms": "reference-only",
+      "use": "Scarano Architect, 2025 upload, capture date unknown. Street photo shows white three-bay wings around a single chamfered entry, balusters above the door, projecting end brackets and dentils."
+    },
+    {
+      "kind": "reference",
+      "url": "https://res.cloudinary.com/the-infatuation/image/upload/c_scale,w_1200,q_auto,f_webp/images/Grimaldi_s2_vzclbk",
+      "terms": "reference-only",
+      "use": "Noah Devereaux for The Infatuation, 2025 upload, capture date unknown. Front Street photo shows black grilles, quoin panels, tall paired upper arches with circular tracery, medallions and direct junction to lower red brick facade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20, rows 394282–394284 columns 308766–308768. Light gray seamed roof at clipped corner west of contrasting white and gray roof with two dark skylights. Mechanical cluster toward shadowed rear and scattered vents. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-dem",
+      "record": "n41w074.tif, New York terrain.bkh cell containing -73.99323182, 40.7026364",
+      "use": "Check wall contact on the 128 m renderer grid around BIN 3000072. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    }
+  ]
+}
