@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/16-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "16 East 23rd Street (16 E 23rd St), loft co-op, also marketed as the Menlo Park Ceramics Works Factory Building. One building, six street levels per PLUTO and photos, plus recessed roof accommodation consistent with listings counting seven. PLUTO year 1900 is approximate given the 1892 facade alteration. Photogrammetric corners give 7.131 by 26.198 m, -28.93064 degrees, collinear vertices simplified. Prefer these to nominal 25 by 85 ft PLUTO and inconsistent shape_area. Local +Y faces the park. Tile command 212 anchor (-0.025,0.009) alone replaced. CityGML sides about -3.02/+4.11 and front 12.35 vs footprint +/-3.566 and 13.10 m. Shift roof divisions about -0.55 across and +0.75 forward, snap edges to footprint at both detail levels. Join planned 14 and 18 on those common boundaries. No adjoining custom surface in adjacent evidence. Command 211 anchor (-7.53,-1.14) retained, cut only its intruding east edge inside our west line to y=12.375. Command 213 anchor (7.38,-2.40) retained, temporary half-metre seam to its displaced west wall awaits 18. CityGML roof levels 23.0 street, 23.4 rear and 26.3 m central step with two returns. Use footprint 94.32 ft (28.75 m) as highest flue estimate at both levels. Original simplified cast ornaments, sash proportions, neutral shop and canopy, side masonry, rear openings, deck, skylights, flue and plant are estimates. Photographs consulted qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 14 East 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 332429, BIN 1016301",
+      "use": "Target BBL 1008510061. Placement, boundary, street line, roof height check and limits of clipping.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510061, DOITT 332429, BIN 1016301",
+      "use": "Target address, building count, class, floors and dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 332429, BIN 1016301, BBL 1008510061",
+      "use": "Tile 3/0_0 command 212. Roof steps, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289399, BIN 1016302",
+      "use": "Check planned shared line at 14 East 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289399, BIN 1016302",
+      "use": "Tile 3/0_0 command 211. Check adjoining faces and anchor at 14 East 23rd Street for intrusion cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756986, BIN 1016300",
+      "use": "Check planned shared line at 18 East 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 756986, BIN 1016300",
+      "use": "Tile 3/0_0 command 213. Check adjoining faces and anchor at 18 East 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/popup.php?id=38",
+      "use": "Metropolitan Chapter, Victorian Society in America. No. 16, 1892 Le Brun & Sons commercial cast-iron refronting."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg38_a.jpg",
+      "use": "Metro VSA 2010 frontal photograph. Four tiers of four tall paired windows with low meeting rails, short transom row over old shop, separate right door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg38_b.jpg",
+      "use": "Metro VSA 2010 detail photograph. Six curved heads with slender columns above swag relief, dentils, deep brackets and raised ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/90/90a6d7d88956386c2fee932d94a8723c40310ee0/16-east-23rd-street-00.jpg",
+      "use": "CityRealty street photograph, year unknown. Number 16 between lower cream front at 18 and ornate No. 14. Pale projecting cornice, exposed side above neighbors and dark former canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/16-east-23rd-street/6078",
+      "use": "CityRealty co-op listing counts seven levels and describes roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/16-east-23-street-new_york/ph",
+      "use": "StreetEasy penthouse listing gives marketing alias and park-facing terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.diginn.com/locations/ny/new-york/16-east-23rd-street/",
+      "use": "DIG Madison Square Park location confirms current retail address at 16 East 23rd Street. Earlier signage omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos level 20 rows 394136–394138 columns 308780–308782. Narrow pale stepped central roof behind darker street terrace with light rectangular patch, shaded rear between longer adjacent roofs. Small equipment uncertain."
+    }
+  ]
+}
