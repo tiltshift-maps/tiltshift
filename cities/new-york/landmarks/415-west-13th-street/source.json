@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "id": "new-york/415-west-13th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "415 West 13th Street, including the 412 West 14th Street north unit. NYC footprint projected from southwest corner at -29.07835 degrees, rounded to millimetres with collinear points combined. 30.294 by 23.973 m south block, 15.408 m wide east continuation to 62.54 m. MapPLUTO five floors describe the street wall only. Three further floors behind a 5.95 m terrace. CityGML roof steps 24.1 and 35.7 m (footprint roof 120 ft or 36.58 m), east plant to 42.8 m, north roof 16 m with 18.7 and 19 m housings. Roof plan shifted about -0.55 m across frontage and +0.74 m in depth from tile faces to match both street lines. Simplified the 0.45 m rear roof jog to the common cross wall. Anchor at local (18.47,26.08) only. Clip generated 48 and 114 intrusions of about 0.54 m within west edges only. Planned 418 West 14th meets x=14.886 from y=37.59 to 62.54. East 43 meets footprint to tile precision, 50 has an apparent 0.55 m survey gap left intact. No neighboring custom surface. Inferred floor divisions, colors, dock, steps, rails, storefront infill, upper back openings, cladding seams, roof finishes, fan and tank sizes, skylights and plant arrangement. Tenant details may have changed. No imagery used for measurement.\n\nFinal wall check, 2027-01-02. The block includes 414–418 West 14th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut. It retains a separate cut at another wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 266450, BIN 1086105, BBL 1006467501",
+      "use": "NYC BUILDING 1081486, base BBL 1006460035. Placement, L outline, 120 ft roof cross-check and anchor mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 266450, BIN 1086105, BBL 1006467501",
+      "use": "Lot label, 1901 vintage, 2002 alteration and five-floor street wall cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 266450, BIN 1086105, BBL 1006467501",
+      "use": "3/-3_0 command 64. Registered roof polygons, terrace, mechanical elevations and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 334645, BIN 1012240, BBL 1006460056",
+      "use": "Adjoining survey command 48 on 3/-3_0. Check common edge and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 334645, BIN 1012240, BBL 1006460056",
+      "use": "Check generated roof extent at adjoining edge, 3/-3_0 command 48.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650203, BIN 1088856, BBL 1006460032",
+      "use": "Adjoining survey command 114 on 3/-3_0. Check common edge and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650203, BIN 1088856, BBL 1006460032",
+      "use": "Check generated roof extent at adjoining edge, 3/-3_0 command 114.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 830286, BIN 1012239, BBL 1006460049",
+      "use": "Adjoining survey command 43 on 3/-3_0. Check common edge and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 778105, BIN 1012235, BBL 1006460037",
+      "use": "Adjoining survey command 50 on 3/-3_0. Check common edge and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 778105, BIN 1012235, BBL 1006460037",
+      "use": "Check generated roof extent at adjoining edge, 3/-3_0 command 50.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sec.gov/Archives/edgar/data/850779/000153949725002375/n5285_x2-ts.htm",
+      "use": "2025 loan disclosure, unit 1N at 412 West 14th and three south units, addition and office occupancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/10/union-investment-sells-retail-condo-415-west-13th-street/",
+      "use": "October 2026 sale confirms continued existence and 415 address, Bumble and Bumble tenant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/projects/415-west-13th-street",
+      "use": "Selldorf Architects, 2002 project. Five added floors including two in glazed brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/01_415-West-13th-Street.webp",
+      "use": "Todd Eberle for Selldorf Architects, 2015 upload path, exposure year unknown. Street oblique, canopy ties, narrow side openings above lower east building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/02_415-West-13th-Street.webp",
+      "use": "Todd Eberle for Selldorf Architects, 2015 upload path, exposure year unknown. Frontal view, ten openings per row in single ends and four pairs, four broad glazed bays between high black cheeks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/03_415-West-13th-Street.webp",
+      "use": "Todd Eberle for Selldorf Architects, 2015 upload path, exposure year unknown. Street view looking up, shallow arches, pale sills and buff to black brick transition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/04_415-West-13th-Street.webp",
+      "use": "Todd Eberle for Selldorf Architects, 2015 upload path, exposure year unknown. Roof-level view, transoms and silver tank behind left shoulder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/05_415-West-13th-Street.webp",
+      "use": "Todd Eberle for Selldorf Architects, 2015 upload path, exposure year unknown. Oblique skyline view, open terrace, dark side wall and stepped service silhouette."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2023/05/415West13thStreet_EF_20230522_V1_CP.pdf#page=1",
+      "use": "RIPCO 2023 brochure cover street photograph, capture year unknown. Raised dock, stairs, broad glazed openings, steel railings, braces and hanging lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:412_West_14th_Street_(51352343881).jpg",
+      "use": "Eden, Janine and Jim / edenpictures via Wikimedia Commons, 2021. North storefront, dark masonry and three bays of two large screened window rows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394134–394138 columns 308726–308730. North up. Dark south roof behind pale full-width terrace, twin fans west and raised dark volumes east. Narrow pale north wing east of the large roof at 418 with plant in a line and smaller side structures."
+    }
+  ]
+}
