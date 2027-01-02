@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/209-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "NYPL Muhlenberg Library (Muhlenberg Branch), 209 West 23rd Street. One 1906 P8 individual landmark, three public stories with a higher rear volume. The right arch is the entrance. No alternate door number established. NYC photogrammetric ring in pack metres is 11.657 by 23.525 m, rotated -28.979635 degrees, retaining the measured facade and party lines to millimetre rounding. Used this polygon over nominal PLUTO front and depth. Footprint height 60.93 ft (18.57 m). CityGML tile 3/-1_1 command 161 gives front deck 15.3 m, high rear and front right bulkhead 18.9 m. Corrected about +0.56 x and -0.74 y survey mesh displacement back to footprint, squaring split at local y 2.43 and right block to about 3.15 by 2.66 m. Rear coping included in height. One metre replacement catches only anchor (-0.034,0.016). West strip x -5.825 to -5.195 inside footprint trims command 163 intrusion only, ready for planned 213 West 23rd. East wall x 5.828 meets planned 224 Seventh and the supplied 228 Seventh custom edge (x 5.825 to 5.837 over y 2.94 to 8.70, within projection rounding). Generated east facades temporarily stand about 0.55 m off. No east cut. Estimated limestone courses, three arched bays, divided sash, unlettered attic at 16.65 m, simplified ornament, lanterns, parapets, ducts and plant. Rear windows including high service row inferred, side party walls plain brick. Same two of nine front bays and two rear rooms lit at either detail. Photos used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 213 West 23rd Street (Former McBurney YMCA). That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 423869, BIN 1014150",
+      "use": "Photogrammetric perimeter, placement, construction year and roof height check for BBL 1007730038.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730038",
+      "use": "Address, class, storey count and age for BIN 1014150, DOITT 423869.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 423869",
+      "use": "Registered roof tiers and heights for BIN 1014150 on BBL 1007730038, command 161 of 3/-1_1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 269287, BIN 1014149",
+      "use": "Common west boundary with planned 213 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 269287",
+      "use": "Command 163 intrusion on west edge for clipping inside library.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843203, BIN 1014151",
+      "use": "East party line with planned 224 Seventh Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843203",
+      "use": "Command 157 east clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 495835, BIN 1014153",
+      "use": "East contact check at 228 Seventh Avenue against library perimeter.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 495835",
+      "use": "Command 162 generated east wall clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archives.nypl.org/nypla/5837",
+      "use": "NYPL Archives, Muhlenberg Branch name, 1906 opening and 209 West 23rd address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cfsny.org/locations/muhlenberg-library/",
+      "use": "Center for Family Support, March 2026 venue listing confirms current library name and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whatsfree.nyc/event/ev-00ac6c504310c5ae/muhlenberg-cinema-club-saturday-night-fever/",
+      "use": "November 2026 Muhlenberg Library cinema program listing at 209 West 23rd, continued use check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:NYPL_Muhlenberg_Branch,_Manhattan.jpg",
+      "use": "Mcmillin24 on Wikimedia Commons, 2009 street photo. Pale masonry, red brick block above right edge, projecting bracketed cornice with raised end panels, dark divided upper sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:NYPL_Muhlenberg_Branch.jpg",
+      "use": "Beyond My Ken on Wikimedia Commons, 2012 street photo. Three round arches, paired doors on right between lanterns, keystones, continuous belt, hood mouldings on middle floor and simpler top surrounds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308758–308760 rows 394121–394123. Pale open rear roof behind white lengthwise plant and bent duct on lower front, dark right block. Green roof complex west, low roofs east towards Seventh Avenue. Visual comparison only."
+    }
+  ]
+}
