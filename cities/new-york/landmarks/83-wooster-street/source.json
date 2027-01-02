@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/83-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1876 loft, both 83 and 85 on the facade. NYC footprint projected in pack metres gives 397.93 m², frontage 14.64 by 27.18 deep, street axis 57.335 degrees CCW from east, 23.98 m roof. Prefer surveyed vertices over PLUTO nominal 43 by 98 ft. Collinear points simplified. Two metre square mask about command 261 anchor (+0.01,-0.01 m). Both meshes share south x -7.324 to -7.319 with planned 391 West Broadway. Command 260 currently leaves about 0.70 m temporary gap, projects about 0.64 m streetward and rises to 26.6 m there. No cut. North commands 264 and 265 start near x 7.34 to 7.31, inset to 7.302 at y 11.06 for rounding, keeping the street front fixed. No adjoining custom masks. Storey divisions, stoops, sash and stone details, escape, side openings, blank sign field, unseen rear windows, membrane plant and access house (27.04 m peak) estimated. Tank appears south of the roof division and excluded.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 836801, BIN 1007319",
+      "use": "Photogrammetric outline, orientation, centre, mask and 78.68 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004870030",
+      "use": "83 Wooster Street lot label, 1876, five floors and one structure.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 481739, BIN 1007312",
+      "use": "Check planned south party line at 391 West Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 481739",
+      "use": "Compare tile -2_-4 command 260 south wall clearance and roof tiers only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 233030, BIN 1007317",
+      "use": "Check north wall clearance at command 264.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 466722, BIN 1007316",
+      "use": "Check north wall clearance at command 265.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190625/83-Wooster-Street.pdf#page=1",
+      "use": "NYC LPC June 2019 presentation, existing photo at left, capture date unspecified. Red front, ivory cornice, irregular north openings and chimney above blank sign field."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20190625/83-Wooster-Street.pdf#page=4",
+      "use": "NYC Municipal Archives via LPC, 1930s tax photograph marked 487-30-M and 1980s photograph at right. Five bays, horizontal sash bars, paired corbels, central flights sloping down right, double doors flanking a single display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://observer.com/wp-content/uploads/sites/2/2016/09/storefront_desktop-c.jpg",
+      "use": "Observer 2016 storefront photograph. 83 and 85 plaques on diamond relief pilasters, white panelled door pairs, rectangular transoms and separate dark steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/b0/b0c416b94351ae2a50f27dabcdbcb5e6f8ae93f7/83-wooster-street.jpg",
+      "use": "CityRealty building portrait, year unknown. White base, dark iron escape against red brick and graduated window heights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/80-Wooster-Street.pdf#page=17",
+      "use": "HS2 Architecture via NYC LPC November 2026, secondary elevation comparison identifies standing 83 Wooster with exposed brick side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/5883/83-Wooster-St-New-York-NY-10012/",
+      "use": "PropertyShark address range corroboration, undated, 83–85 Wooster."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394200–394202 columns 308741–308743. Pale roof beside low northern returns, raised light square toward street, linear dark runs and scattered vent groups, rear separation and round tank next door. Qualitative only."
+    }
+  ]
+}
