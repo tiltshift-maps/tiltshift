@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/14-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Sterling Building only, south side of East 17th beside the open parking lot. LPC's eight and a half stories read as PLUTO's nine with a porthole attic. NYC footprint in city metres rounded to 7.532 by 25.88 at -28.9 degrees, collinear points merged. Prefer footprint to nominal 25 by 90 ft PLUTO. Roof field 118.44 ft (36.10 m). Tile 3/0_-1 command 197 has a 34.5 m lower deck, L-shaped 36.4 m front and 36.6 m housing. Corrected CityGML by about -0.55 m across and +0.74 m toward the street to match footprint at both details. Original east edge x=4.32 to 4.35 intruded about 0.56 m into No. 16. Shared edge x=3.766, planned neighbor's current generated edge 3.775 to 3.784 (rounding gap under 2 cm). No cut, no custom abutter. 3 by 4 m replacement centered on 197 anchor (0.003,0.007), excluding 198 at (7.586,-0.019). Estimated 37.8 m pediment tip, floor divisions, simplified pale masonry, sash and ornament, obscured retail glazing, west ghost gable, side and rear openings, roof colors, parapets, vents and skylight. No tank inferred on this roof. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 125810, BIN 1016093, BBL 1008440034",
+      "use": "Target outline, orientation, mask and roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440034",
+      "use": "Address, D0 co-op use, nine levels and 1897 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 125810, BIN 1016093",
+      "use": "Tile 3/0_-1 command 197 roof steps and heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 570502, BIN 1016092",
+      "use": "16 East 17th Street shared wall check only, command 198",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 470–471, block 844 lot 34. Sterling Building, 1896–97, buff brick and stone, east doorway with arch, display to west, canted second floor, Ionic order, attic and exposed western chimney shafts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/6b/6b458e41ff299fa8fa33a2fef4f8737200118662/14-east-17th-street.jpg",
+      "use": "CityRealty No. 14 street photograph, capture year unknown. Narrow building immediately west of arched No. 16, heavy light piers around dark transomed bay, three sash axes and dark triangular crown. Shed obscures doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/d6/d6d81167cc314f9403c7ee46b3806ab6c21dae49/16-east-17th-street.jpg",
+      "use": "CityRealty No. 16 street photograph, capture year unknown. No. 14 on right, distinct view showing two tall engaged shafts, decorated panels, row of five with slender dividers and three circular attic openings under metal cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.researchgate.net/publication/321003666_Above-Ground_Archaeology_Of_Demolished_Buildings",
+      "use": "Above-Ground Archaeology of Demolished Buildings, discussion of figure 1. West lot wall retains pitched outline of demolished No. 12 and later openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/14-east-17th-street-manhattan-1016093",
+      "use": "2026 scaffold and vault work filings at 14 East 17 Street, BIN and continued co-op identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/14-east-17th-street-manhattan",
+      "use": "14–16 complex label, No. 14 separately addressed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308771–308773 rows 394148–394151. Western strip beside parking, dark flat front, central rectangular crosswise housing and clutter at rear. Round tank tops appear on next roof east. Visual comparison only."
+    }
+  ]
+}
