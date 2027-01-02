@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/420-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "420 West 23rd Street Condominium, Chelsea. NYC footprints centered at -74.00239408, 40.74665994 give 23.228 by 25.314 m at -29.07 degrees, collinear east vertices combined and corners squared within 2 mm. PLUTO gives 11 floors, one 1985 building. The 129 ft roof agrees with the 39.3 m CityGML high point. In the local street frame the generated plan spans x -11.08 to 12.18 and y -13.41 to 11.91. Shifted roof breaks about -0.55 x, +0.74 y and squared to footprint. Kept rear 3.3 m apron and stepped returns, street terrace 7.9, main 34.8, headhouse 37.8 and interpreted the 39.3 tier as tank over a lower curb. Command 404 anchor (0.01,0.025) alone in replacement. Batch 426 west and 416 east walls match x +/-11.614 within about 1 cm. West generated 421 at x -11.03 to -11.08 intrudes, so cut only inside west boundary to y 11.91, leaving anchor -15.26,-0.81. East generated 403 begins at 12.14 with anchor 18.82,2.97. Temporary east gap left for 416. Estimated floor spacing, arch and masonry detail, neutral finishes, balcony dimensions, canopy, antennas, coping, roof plant and tank proportions. Rear openings and balcony repetition inferred from front and aerial, side lights approximate. Photos for observation only, no image measurements.\n\nFinal wall check, 2027-01-02. The block includes 426 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 687277, BIN 1012691",
+      "use": "420 West 23rd Street, BBL 1007207501. Survey perimeter, orientation, center and roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007207501",
+      "use": "BIN 1012691, DOITT 687277. One building, 1985, 11 floors, address and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 687277, BIN 1012691",
+      "use": "BBL 1007207501. Command 404 of 3/-2_1, anchor and five roof levels, setback depths and service core.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1116501, BIN 1086502",
+      "use": "Command 421 west survey intrusion and anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 805697, BIN 1012699",
+      "use": "Command 403 east survey gap and anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/420-west-23rd-street-manhattan-1007207501",
+      "use": "Pigeon, address range 420–424 West 23rd Street for this condominium."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/420-west-23rd-street/212",
+      "use": "CityRealty, 2026 sale activity, identity and residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/26/26fb24207b9b7eeffbbdb0c6ce74d01aca90b842/420-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Street oblique shows red brick side with sparse openings, projecting end balconies, high patterned podium and dark canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/b71d4938380c09ebb371231b07f83bad-cc_ft_960.jpg",
+      "use": "Zillow MLS S1817748, capture year unknown. Straight street view confirms 420 canopy, three arches per side, nine balcony levels, central five-light groups between paired sash, AC grilles, pale courses and rooftop antennas."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/98/981964b19636d53ba07684907b9eae07daa0c547/420-west-23rd-street-03.jpg",
+      "use": "CityRealty, year unknown. Balcony view shows white vertical pickets and solid slab."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394113–394115 columns 308739–308741. North up, between narrow western roof and pale eastern roof, broad front terrace, rear corner projections, round tan tank behind central raised structure, perimeter equipment."
+    }
+  ]
+}
