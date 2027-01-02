@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/216-3rd-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "216 Third Avenue (216 3rd Ave), Sathi storefront, 1900 S4 with three floors. NYC footprint in city metres 5.545 by 17.709 at 61.4125 degrees, roof 31.52 ft (9.61 m). PLUTO nominal 18 by 60 ft. Tile 3/1_-1 anchor 113 at local (+0.024,-0.018) alone in central metre mask. No adjoining custom or planned lot. South 112 meets within 0.02 m, follow its line. North 115 extends 0.71–0.78 m inside the nominal +2.773 edge and starts 0.55 m streetward. Fit both meshes to x 2.006–2.038 along its 11.1 m section and 2.038–2.061–1.996 beside its 8.1 m section, returning to survey width at y 7.465. Keep surveyed facade y -8.854, no cuts. Estimated opening dimensions, rear bays, colors, vestibule depth, low roof flashing, mechanical and hatch forms and locations including 10.47 m high point. No lettering or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 322755, BIN 1017884",
+      "use": "Target BBL 1008740042, photogrammetric placement, footprint, mask and roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740042",
+      "use": "Target BIN 1017884, DOITT 322755. Address, age, class, stories and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 838793, BIN 1017883",
+      "use": "South party wall check against tile command 112.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 346219, BIN 1017885",
+      "use": "North neighbor identification for tile command 115.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 346219, BIN 1017885",
+      "use": "Fit north wall against generated adjoining CityGML faces at both roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.nestseekers.com/JUttUjjEBzOjacr5.jpg",
+      "use": "Nest Seekers listing 5553369, capture year unknown. Straight-on view between 214 and red brick restaurant. Blue gray brick, three white sashes per upper floor, stepped dark caps, four AC units, plain cornice and rooftop boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://munanyc.com/pluto-images/funnel/images/dc0d15b1-479b-48e9-8987-2e3feeca6407?fit=cover&h=768&w=768",
+      "use": "Muna, Visit Sathi, capture year unknown. Oblique exterior confirms projecting burgundy glazed enclosure, short red valance, stacked stone apron, narrow adjacent doorway and red brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sathinewyork.com/",
+      "use": "Sathi restaurant address 216 3rd Ave and telephone match storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/216-3-avenue-new_york",
+      "use": "StreetEasy completed building and Third Avenue alias, three stories and active sale listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024, level 20 rows 394153–394155 columns 308789–308790. Narrow gray roof with longitudinal lines between shadowed roof to south and lighter stepped roof to north, rear toward green court. Small equipment unclear in shadow."
+    }
+  ]
+}
