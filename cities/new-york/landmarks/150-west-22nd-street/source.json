@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/150-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Chelsea Castle, 150–154 West 22nd Street. One 1910 commercial loft, 12 floors. NYC footprint simplified at collinear points to 18.802 by 26.414 m at -29.12 degrees, roof 149.42 ft (45.54 m), modeled at tile height 45.6 m. Shifted CityGML plans locally -0.55 m X and +0.75 m Y to register with surveyed walls. Central and east bulkheads simplified to rectangles reaching 48.8, 49.4 and 49.6 m. Both meshes meet pending 156 at west X -9.40 from Y -4.66 to 13.20 and 146 at east X 9.40 from Y -7.73 to 12.31. Current east survey starts around X 9.94, west ends around -9.41. No cuts. Central mask catches 229 alone. Estimated story spacing, colors, Gothic relief, shop glazing, side and rear windows, roof deck, gridded skylight, vents and two supported tanks reaching up to 52.43 m. No signage or figurative work.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 735054, BIN 1014781",
+      "use": "Photogrammetric plan and position, roof height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007970070",
+      "use": "Office class, address, single building, year and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 735054, BIN 1014781",
+      "use": "Tier heights and bulkhead plans from tile -1_0 command 229",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1039176, BIN 1014782",
+      "use": "West party line check with pending 156 West 22nd",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "East party line check with pending 146 West 22nd",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "Check generated eastern wall clearance at command 305",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.150w22.com/",
+      "use": "M. Rapaport, undated, reviewed 2027. Current owner marketing confirms Chelsea Castle name, commercial use and occupied ground floor at 150."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://redwoodnyc.com/buildings/150-w-22nd-st-midtown-south-ny-10011/",
+      "use": "Redwood Property Group, undated. Confirms floor count, upper windows on four sides, skylight and terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://redwoodnyc.com/wp-content/uploads/2015/09/150west22_5_facade-scaled.jpg",
+      "use": "Redwood Property Group street photograph, 2015 upload path, capture year unknown. Paired pointed doors numbered 150 and 154, five central lights between single outer stacks, oval relief, pale base and raised end cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://redwoodnyc.com/wp-content/uploads/2018/08/150-W-22-Ground-Floor-storefront.jpg",
+      "use": "Redwood Property Group street photograph, 2018 upload path, capture year unknown. Different storefront tenant, pale metal frame around central display, narrow flanking glass, green spandrel and curved second-floor head."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.150w22.com/_img/1080/source-images/150-west-22nd-street/chelsea-castle-upper-facade-v1.webp",
+      "use": "M. Rapaport, undated upper facade detail. Crossed metal spandrels, bracketed ledge and close vertical fins at crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI orthophoto 2024, level 20 columns 308759–308761 rows 394127–394129. Street terrace, central square bulkhead, two long east structures, west pair of tanks and rear pale skylight between them and east service block. Visual checks only."
+    }
+  ]
+}
