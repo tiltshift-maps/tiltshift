@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/18-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "18–20 West 21st Street, south side between 16 and 22. One 1907 commercial loft. PLUTO lists 11 floors but LPC and facade rows indicate 12 including both glazed base levels. NYC projected corners give 15.364 by 25.434 m at -28.94 degrees, centered on the footprint, not the longer 92 ft tax lot. Straight runs simplified within 5 mm. The 144.43 ft (44.02 m) footprint height corresponds approximately to the base of the cornice. Used CityGML deck 45.2 m and stepped 48.9–51.2 m roof faces, shifted -0.55 m across and +0.77 m toward the street in local axes from packed bounds [-7.15,8.26] by [-13.49,11.95]. Both meshes meet planned 22 at x=-7.68 (temporary 107 projects to -7.13, up to 0.56 m inside) and custom 16 at x=7.680 from y=-6.14 to street, within 4 mm of survey (temporary 126 starts around 8.22). No cuts. Only 115 anchor at (-0.035,0.015) in 2 m mask. Estimated trim, entrance division, floor spacing, rear windows, equipment, terrace finish and tank shape/height within roof envelope. Public photos used only for visual observations. Address range verified by district entry, frontage sequence and lot records, individual door numerals unclear.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 591564, BIN 1015504",
+      "use": "Target BBL 1008220052, footprint, construction status, placement and roof height. West party line checked against DOITT 58036, BIN 1015505.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008220052",
+      "use": "Target DOITT 591564, BIN 1015504, address, use, age and reported floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 591564, BIN 1015504, BBL 1008220052",
+      "use": "Roof terraces and bulkhead levels, generated anchor 3/0_0/115. Adjacent wall checks on 107 (DOITT 58036, BIN 1015505) and 126 (DOITT 1223536, BIN 1088616).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 804–805, block 822 lot 52. Address range, Fouchaux store and loft, 12 levels, paired casements, brick rustication, segmental and round heads, pediments and two entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/58dd27a36a4963e5f5c892a9/1503985462935-LK2GNI224P7X66B5R3SB/IMG_1980brighter.jpg?format=1500w",
+      "use": "AR Architecture, 16 West 21st Street gallery, IMG_1980brighter, 2017 upload, capture unknown. At right of numbered 16 the target begins with deep rustication on a darker plinth, garland plaque, metal glazing and layered lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/58dd27a36a4963e5f5c892a9/1503811348085-7KO87J5YC9SDCD07OYSW/IMG_2108finished.jpg?format=750w",
+      "use": "AR Architecture, IMG_2108finished, 2017 upload, capture unknown. Looking up at east part of target at right, framed outer sash and keystones, paired arch and pediment beside a deep dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_a413e3dc492e4489b46d0269046fd71f~mv2.webp",
+      "use": "Bernstein Real Estate, 22 West 21st Street gallery, undated. Street oblique shows narrower buff frontage immediately left of 22 between broad loft and white infill. Paired center windows and four-part gallery above dark shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/16-west-21st-street/52492",
+      "use": "CityRealty exterior illustration 00, undated, supplementary context only. Seven repeated shaft rows on adjoining facade, then two more ornate rows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/5%2C150%20SF%20-%2018%20West%2021st%20Street%20%28Entire%203rd%20Floor%29.pdf?hsLang=en",
+      "use": "Noah & Co 2025 leasing flyer confirms continued office identity under number 18."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308769–308772 rows 394136–394138. Dark roof between broad pale roof and short narrow mechanical roof, tan street terrace, stepped side and transverse structures, circular tank near rear west corner."
+    }
+  ]
+}
