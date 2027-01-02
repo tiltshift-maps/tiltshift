@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/549-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Charles Broadway Rouss Building, 549–555 Broadway / 120–126 Mercer Street. Single through-block office building including the fourth bay, excluding 557 Broadway and the Rouss annex across Mercer. NYC photogrammetric corners give 29.47 by 62.06 m at 56.691 degrees, with collinear subdivisions omitted. PLUTO nominal 99 by 200 ft, 1890, O6, twelve floors. Ten regular facade levels plus raised roof accommodation. Footprint roof field 157.11 ft (47.89 m). Used tile CityGML planes at 41.6, 45, 46, 48.7, 49, 51.1 and 52.3 m, simplifying small jogs and estimating slopes, twin gables and terrace. Local CityGML edges about -0.70 m across and -0.61 m along the lot relative to the plan. Registered back to footprint at both scales. Anchor (0.04,0) only inside 3 m replacement. Pending 547 anchor (-18.88,-0.01), shared south wall except recess from y -4.53 to 4.71, temporary ~0.7 m gap on its side. Pending 557 anchor (21.95,-0.34), shared north wall from y -29.06 to Mercer. Narrow shell cut inside our north edge only for its generated intrusion from y -29.70 to 30.45. No adjoining custom mesh present. Estimated floor heights, stone courses, trim, doors, colors, occupancy, largely unseen Mercer fenestration, blank party walls, skylights, fans, tanks and plinths. Original unlettered detail. Close 6,624 triangles / 10,409 compressed bytes. Overview 2,381 triangles / 4,530 bytes. Both peak at 52.3 m and use identical room seeds. The overview drops fine sash bars, rustication, balusters and mechanical trim.\n\nFinal wall check, 2027-01-02. The block includes Scholastic Building · 557 Broadway. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 480359, BIN 1007576, BBL 1004980011",
+      "use": "Through-block plan, orientation, center and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980011, DOITT 480359, BIN 1007576",
+      "use": "549 Broadway lot, office class, age and twelve recorded levels.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 480359, BIN 1007576, BBL 1004980011",
+      "use": "Tile -1_-4 command 255 anchor, seven roof planes and relative elevations.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 362418, BIN 1007577",
+      "use": "547 Broadway planned party wall and mid-block recess.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 957687, BIN 1088114",
+      "use": "557 Broadway planned party wall and street setback.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 362418, BIN 1007577",
+      "use": "Tile -2_-4 command 412 anchor and south wall registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 957687, BIN 1088114",
+      "use": "Tile -1_-4 command 257 anchor and intrusion along north wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/549-broadway-new_york",
+      "use": "StreetEasy building description, through-block addresses and office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://urbanarchive.org/city/ny/post/92c0c03a-ae61-462f-92b5-37f381b332b1",
+      "use": "Urban Archive, Rouss identity, three original bays and fourth addition adopting 555."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/555-broadway/",
+      "use": "PincusCo, 2026 sale and alteration filings, distinct from 557, current identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hoffarch.com/project/scholastic-headquarters/",
+      "use": "Hoffmann Architects + Engineers, granite base, cast iron and sheet metal through floor ten, roof terrace restoration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2014/03/555-broadway.jpg",
+      "use": "Commercial Observer, published 2014, capture unknown. Oblique Broadway photo shows deep shop transoms, recessed doors, second-floor balustrade and paired orders above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.voicemap.me/uploads/sound_bite_image/image/44792/webp_full/20_SH_VM_Charles_Brroadway_Rouss.webp",
+      "use": "VoiceMap / TellBetter, undated. Frontal street photo shows four triplets, alternating belt courses, five rusticated piers, central crest and two triangular dormers beside red steel frontage of 557."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hoffarch.com/wp-content/uploads/2-Scholastic-After_03-480x520.jpg",
+      "use": "Hoffmann Architects + Engineers, undated restoration photograph. Fluted top pilasters, large cornice brackets and slate slope behind pale gable."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/scholastic_06_half_width_right_6.jpg?w=480",
+      "use": "Morris Adjmi Architects, undated Mercer street photo of adjoining building. Red brick with projecting bands at right edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ma.com/scholastic-building.html",
+      "use": "Morris Adjmi Architects, undated contextual elevations, qualitative check of arched upper lights on Broadway and more utilitarian brick Mercer face."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394199–394203 columns 308749–308753. North up. Broad light terrace along south edge, stepped central roof, paired fans, two round caps and long housings beside higher north strip. Distinct narrower roof with another fan pair to north. Visual checks only."
+    }
+  ]
+}
