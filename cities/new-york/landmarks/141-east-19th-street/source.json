@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/141-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "141 East 19th Street on Block Beautiful. NYC footprint centered at -73.98546821, 40.73678273, rounded to 6.038 by 16.076 m at -28.57 degrees (PLUTO 20 by 53 feet). Four recorded floors interpreted as garden level and three graduated sash tiers, with a roof studio. Footprint 46 ft (14.02 m) used for cornice, tile 3/1_-1 command 75 CityGML planes 16.9 and 13.4 m for studio and lower rear 2 m. Corrected its roughly +0.53 x and -0.75 y local displacement to the footprint. Both levels meet planned 139 and 143 on x +/-3.019. Only command 75 anchor (-0.02,-0.01) inside central 2 m square. Generated 139 (76, anchor -6.47,0.46) reaches x -2.45, so clip its intrusion inside our west edge up to -2.40. Generated 143 (74, anchor 6.16,0.01) meets east line within tile quantization. No adjacent custom mesh. Estimates include sash and garden door dimensions and right-hand entry position behind fence, cornice projection, colors, rear fenestration, parapets, roof monitor, skylight and mechanical layout (17.74 m maximum). Omit sculpture, simplify planting. Address preferred over listing alias because of inconsistent listings.\n\nFinal wall check, 2027-01-02. The block includes Frederick Sterner House · 139 East 19th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 660276, BIN 1017923, BBL 1008750035",
+      "use": "Target outline, orientation, 46 ft roof datum, anchor and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750035",
+      "use": "Address, single residential lot, four floors and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 660276, BIN 1017923",
+      "use": "Main and rear roof heights and depth break, registration check against footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260918, BIN 1017922",
+      "use": "139 East 19th Street shared west line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260918, BIN 1017922",
+      "use": "Generated west neighbor intrusion check and interior clip extent.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 648782, BIN 1017924",
+      "use": "143 East 19th Street shared east line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.alamy.com/east-19th-street-is-in-the-gramercy-park-historic-district-of-new-york-city-usa-2025-image703817381.html",
+      "terms": "reference-only",
+      "use": "text-photo / Alamy 3CW1J71, 29 September 2025. White stucco immediately beside sage shutters, three dark hooded sash bays, barred lower windows, paired figures between them, planted iron guards above."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2017/01/19thstreet139.jpg",
+      "terms": "reference-only",
+      "use": "Ephemeral New York, 2017. At right of 139 the white house has deep black bracketed eaves, projecting multi-light roof window with flat dark cap, shorter top sash and tall parlor lights."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2017/01/19thstreetfullview.jpg",
+      "terms": "reference-only",
+      "use": "Ephemeral New York, 2017. North row on right looking west, white front between shuttered yellow and red brick houses, iron area fence and projecting figure visible through branches."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nysonglines.com/19st.htm",
+      "terms": "reference-only",
+      "use": "New York Songlines, undated. Identifies paired jockeys with 141 and distinguishes 139."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/sybrina-house-141-141-east-19th-street/19158",
+      "terms": "reference-only",
+      "use": "CityRealty, undated. Sybrina House 141 listing alias only. Image appears to show adjacent 139 and was excluded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hdc.org/testimony/hdclpc-november-27-2012/",
+      "terms": "reference-only",
+      "use": "Historic Districts Council 2012. Address and Sterner alteration circa 1910 of early 1840s house explain different survey years. Approved rear alteration including large glazed upper opening, execution uncertain. No plan dimensions used."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308788–308790 rows 394151–394153. Dark roof between red-tiled eaves to west and bright white neighbor east. Blue-gray rectangle toward street, scattered pale equipment toward garden. Qualitative only."
+    }
+  ]
+}
