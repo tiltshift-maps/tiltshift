@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/44-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "4 Union Square South, the 1971 K2 retail block redeveloped by Vornado. PLUTO 44 East 14 Street, one building, seven floors, alteration 2003. Six glazed levels facing the square plus a recessed upper mass interpreted as level seven. Footprint in city metres about centroid at -29.78 degrees, rounded to centimetres, 48.93 m frontage, 62.41 m deep, 37.11 m rear, 15.74 m University face. Use polygon over nominal PLUTO building width. Footprint roof 104.43 ft (31.83 m), CityGML main 32.3 m, lower 26.1 m, lift hall 31.7 m and service tiers 29.9 to 36.2 m. Simplified steps shifted -0.56 x and +0.73 y to align survey corners. Both meshes meet the finished 38 East 14th along the 30.38 m west wall at x -23.98 and the 10.77 m wing at y -0.25. Local sections at 1.8173 and 4.7361 m put the common corner at (-23.975, -0.255), within 5 mm per axis. Generated #5 differs by up to 4 cm. Omit the 5.20–5.43 m belt here only and begin close ribs at 8.75 m above the 8.71 m neighbor roof. Retain upper belts and full rear trim. Wing south y -15.99 and return x -12.15 meet 119 University and 39 East 13 custom silhouettes, zero reported intersection. Temporary generated #2 intrudes about 0.56 m before replacement and #2/3 leave about 0.74 m behind wing. Keep real lines. East party infill only to generated x 25.50–25.54 at y -32.28 to -6.58 and 15.96 to 29.42, preserving court and both fronts. Coarse neighbors generalize to footprint. No cuts. Central 3 m square contains target anchors within 0.06 m on levels 1–3, nearest other anchors about 30 m away. Estimated finishes, bay and floor dimensions, blank sign panels, screen, tank sizes and supports (peak 41.07 m), mechanical equipment and parapets. University upper rows extrapolated from lower facade. Service wall articulation, vents, rear shutters and door conjectural. Original geometry, no imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 173231, BIN 1009216, BBL 1005650011. 38 East 14th Street DOITT 725992, BIN 1009215. 39 East 13th Street DOITT 46259, BIN 1009213. 119 University Place DOITT 797619, BIN 1009214. East rear DOITT 465070, BIN 1080132. East front DOITT 821328, BIN 1080133",
+      "use": "Target position, outline, age and roof check. Party boundaries and isolation from neighboring anchors.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005650011, DOITT 173231, BIN 1009216",
+      "use": "Address, retail class, building count, age, nominal dimensions and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173231, BIN 1009216, BBL 1005650011. East rear DOITT 465070, BIN 1080132. East front DOITT 821328, BIN 1080133. Southwest DOITT 46259, BIN 1009213. West DOITT 797619, BIN 1009214",
+      "use": "Tile 3/0_-1 command 1 roof subdivisions and heights. Compare east faces 231 and 232 and temporary generated contacts 2 and 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/44-east-14th-street-manhattan",
+      "use": "2026 address cross-check only: 40–48 East 14th, 4 Union Square South, 123–125 University and 43–51 East 13th. Recent interior work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vno.com/street-retail/property/4-union-square/3311744/landing",
+      "use": "Vornado Realty Trust: current name and retail tenants, redevelopment completed 2005."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sephora.com/happening/stores/new-york-union-square",
+      "use": "Store confirms 40 East 14th on the west portion of the main facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/de2f06996278835f72c712add1a12bf43df1fabe++600+0/rusq_22kcjp_4unionsq_sephora_retail_170_edit_1758002569.jpg",
+      "use": "Vornado Realty Trust, January 2022, frontal photo 170: five broad bays with narrower outer openings, pale piers and silver spandrels, three grocery bays, dark two-bay fascia and taller teal lift hall at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/4d209a51d91a05523b92c6e33e0be661a1dc8080++600+0/rusq_22kcjp_4unionsq_sephora_retail_167_1758002574.jpg",
+      "use": "Vornado Realty Trust, 2022, photo 167 from square: raised cylindrical tank on steel legs, projecting open roof screen, thin flue, relationship to taller neighbor on east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vno.com/file/8484a2578274c77a8c6ecc8db4720d38b1f0ad5d/vno_4_union_square_south_retail_flyer_1433395282.pdf",
+      "use": "Vornado 2014 leasing flyer page 1, photo date unknown: 125 University Place, paired shop windows, pale masonry piers and silver fascia next to red brick. Page 3 confirms rear loading use only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394158–394162 columns 308770–308774. Lower wraparound roof and west spur, raised front west rectangle, three round tank tops, paired fans and transverse plant row on inset main deck. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sec.gov/Archives/edgar/data/2097938/000188852426017622/exh_102.xml",
+      "use": "2026 SEC filing confirms 4 Union Square South at 44 East 14th Street with Burlington, Whole Foods and DSW."
+    }
+  ]
+}
