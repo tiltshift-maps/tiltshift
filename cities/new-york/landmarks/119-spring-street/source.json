@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "new-york/119-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "119 Spring Street, a five-storey SoHo loft and shop. NYC footprint in city metres is 7.43 by 29.95 m with Spring frontage at -32.69 degrees from east. Survey area 222.51 m². Retain the east line and frontage alignment over nominal PLUTO 25 by 92 ft building dimensions. Recess glazing behind front piers. PLUTO and footprint list 1879, though real estate reports vary. Footprint roof attribute 79.15 ft (24.12 m) is below the CityGML roof. Follow the latter's 26.1 m main deck, 29.7 m front right headhouse and 9.7 m rear extension. Survey command 416 is shifted about +0.58 m across and -0.73 m along the lot in local axes. Register roof breaks back to front and sides, slightly inset the headhouse behind cornice. Replace only anchor (0,0.02). West command 293 at (-7.89,0.75) intrudes 17.87 m² into the NYC plan. Its 26.3 m wall runs from (-3.117,-15.720) to (-3.121,12.869), then the 29.2 m tier returns to (-3.088,15.712). The old cut removed about 30.54 m of edge, exposing up to 19.5 m above the extension. No shell cut now. Both meshes follow these segments inward 0.59–0.62 m from the shared footprint edge. Move west coping and narrow the left pier, display, window and trim ends locally to fit the 6.84 m available front without moving the street plane or changing room lighting. East command 415 at (9.58,-0.44) starts at x 4.29 leaving about 0.57 m in isolated preview. Batch 115 Spring meets the surveyed x 3.719 to 3.712 line within rounding. Batch 92 Greene clears the rear. Storey divisions, ironwork, glass, rear openings, rooflight, vents and plant are estimates. Aerial shadows and displacement obscure roof fixtures, no tank confidently assigned. No photo measurements or transferred artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 587071, BIN 1007625",
+      "use": "Target outline, orientation, centroid and roof cross-check on BBL 1004990042.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990042",
+      "use": "Target address, five levels, age and lot check for BIN 1007625, DOITT 587071.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587071, BIN 1007625, BBL 1004990042",
+      "use": "Tile 3/-2_-4 command 416 roof tiers and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 314532, BIN 1007624",
+      "use": "115 Spring shared wall check against planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 314532, BIN 1007624",
+      "use": "East shell and anchor clearance in command 415.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 349081, BIN 1007626",
+      "use": "West generated shell intrusion and anchor clearance in command 293.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-tanks",
+      "record": "BIN 1007625, gjm4-k24g filter bin=1007625",
+      "use": "No inspection match returned. No affirmative tank identification.",
+      "url": "https://data.cityofnewyork.us/d/gjm4-k24g",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/lowermanhattan/soho/119springstreet/0112-28-11.jpg",
+      "use": "Bridge and Tunnel Club, 28 December 2011. Oblique view of projecting pale fire escape grates and dentils beside darker corner facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/lowermanhattan/soho/119springstreet/0212-28-11.jpg",
+      "use": "Bridge and Tunnel Club, 28 December 2011. Close view of round white shaft, leafy capital and transomed double entrance in earlier shop finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/d2adc2c65a4c115b8b0cddf7a3297922-full.webp",
+      "use": "StreetEasy / Zillow, 119 Spring Street building photograph, DASH era, year unknown. Four tiers of three tall windows, white projecting brackets, diagonal stairs rising right and rooftop box with dark vent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/11/spring-st-view-copy_v2.jpg",
+      "use": "Commercial Observer, 2018, illustrated leasing view with altered signage. Central entrance between broad glass displays, rusticated edges, drop ladder on right. Conceptual storefront only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2018/11/soho-retail-properties-refinanced-with-54m-loan-in-nkf-arranged-deal/",
+      "use": "Commercial Observer 2018 distinguishes former DASH at 119 from adjacent 121 and reports glazing renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://milled.com/lisaeldridge.com/join-me-in-nyc-UWgu1Ah_JmFcQUOC",
+      "use": "Lisa Eldridge via Milled, May 2026. Shop opening confirms continued use at 119 Spring Street, no permanent tenant assumed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308746–308748 rows 394200–394203. Narrow midblock roof beside Greene corner, dark central strip and scattered pale equipment toward back. Large paired gridded skylights belong to broader neighbor. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "Rear command 423 stops at local y 15.70 or farther, clear of the low rear extension.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.averagesocialite.com/nyc-events/2026/6/1/lisa-eldridge-soho-pop-up-nyc",
+      "use": "Average Socialite, 2026. Temporary shop at 119 Spring through November, supporting continued retail use."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 349081, BIN 1007626",
+      "use": "West shared survey endpoints compared with registered wall of command 293.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
