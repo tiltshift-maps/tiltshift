@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/19-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Yeshe Nyingpo Temple, the c.1846 Rev. Richard W. Dickinson House, LPC 19 West 16th Street Building. PLUTO M9, 3.5 floors, 25 by 68 ft building on 92 ft deep lot. Three principal floors over exposed basement. NYC footprint projects to 7.64 by 21.18 m, rotation -29.0918 degrees. Roof 53.62 ft (16.34 m) plus coping to CityGML 16.6 m, rear 5.37 m deep at 10.7 m. CityGML local front y -11.30 to -11.33 vs -10.59 surveyed, west wall x -3.27 vs -3.82, east +4.37 vs +3.82. Shift back about 0.55 m west and 0.73 m rearward including roof break to y 5.22. Both levels meet planned 21 on west and batch 17 wall x 3.818 to y 7.62 east within rounding. Generated 21 temporarily intrudes 0.55–0.57 m on both tiers, generated 17 leaves about 0.53 m until replacement. No cuts. Mask 2 m square contains only command 263 at (0.006,0.006), adjacent anchors x -7.63 and 8.95. Original interpreted geometry. Estimated floor spacing, portal, 2.32 m stoop rise and 4.27 m projection, grilles, sash and colors. Yard openings conjectural. Roof lights, low raised cover, rear vent and edge stacks simplified from qualitative overhead features, locations and heights estimated including maximum 18.20 m. No tank assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 322249, BIN 1015387, BBL 1008180024",
+      "use": "NYC BUILDING object 1045430, photogrammetric plan, alignment, roof height cross-check and placement of replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180024, DOITT 322249, BIN 1015387",
+      "use": "Manhattan block 818 lot 24, address, age, class, story and frontage checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 322249, BIN 1015387, BBL 1008180024",
+      "use": "CityGML roof tiers and depths in 3/-1_-1 command 263. Compare adjacent commands 261 and 265 for displacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "21 West 16th Street, DOITT 568840, BIN 1015386, BBL 1008180023",
+      "use": "West shared line check from planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "21 West 16th Street, DOITT 568840, BIN 1015386",
+      "use": "Command 261 generated west party wall and roof projection check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "17 West 16th Street, DOITT 158230, BIN 1015388",
+      "use": "Command 265 generated east wall check against supplied adjoining custom projection.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dudjomtersar.org/",
+      "use": "Dudjom Tersar, current temple name and Manhattan address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1585.pdf",
+      "use": "NYC LPC designation 1990, historical identity, Greek Revival casements, eared surround, transom, modillions and former balcony removal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2023/03/the-rev-richard-w-dickinson-house-19.html",
+      "use": "Daytonian in Manhattan, 2023, historical Dickinson name and context for IMG_2042."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSX3ADfdKyZDg7q3oP5ucxr_kewN1pR6LUlzRVdDx-m05nK4GKSuocPbRSvzoeqBwRigj1wsOfFqNUmnu_AGllzUGi3qYiJ_R_sryYRzsa5UBOpfBhhBUXIhJPECMZ0Rky6-eD9WyduRagvW3h_xO9s9SmVq3ib5brfNjLtgpJVHzAcf14De7jof98/w480-h640/IMG_2042.jpg",
+      "use": "Daytonian in Manhattan, published 2023, capture date unknown. Door 19 at right, brown wood and brass, tan stone frame, black trim, dark lower parlor panels, air conditioners and red brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://storage.ghost.io/c/3e/3b/3e3b259f-e5a2-4287-97e8-4888d22daaef/content/images/wp-content/uploads/2018/02/nyc-tibetan-monastery-yeshe-nyingpo-19-w-16th-street-chelsea-landmark-nyc.jpg",
+      "use": "Michelle Young, Untapped Cities, 2018 upload, capture date unknown. Across street in winter, three upper bays, raised straight stair with iron rails, fenced area, black cornice between pale-trimmed house and bowed neighbor. https://www.untappedcities.com/secrets-chelsea-new-york/"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308763–308765 rows 394145–394147. Straight pale roof immediately west of bowed front, elongated light cover forward, dark rectangular fixtures mid-roof, edge projections and shadowed lower rear. Qualitative only."
+    }
+  ]
+}
