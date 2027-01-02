@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "id": "new-york/55-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "55 Mercer Street (55 Mercer Lofts), west frontage. NYC footprint gives 7.16 m at Mercer, depth 37.60 m and a 7.11 m deep rear widening to 11.74 m. PLUTO nominal 25 by 125 feet and 1872 differ from the outline and KLM's 1871. Used surveyed vertices simplified to centimetres, local axes rotated 57.2 degrees. Roof 80.17 ft (24.44 m), tile planes 24.5/28.1/24.5 m. Corrected command 31 about +0.71 local X and +0.60 Y. Anchor (0.03,-0.005) alone inside 3 m square. Both meshes meet 53 Mercer at x -2.95 (temporary generated gap 0.70 m), and batch 453/457 Broome along x 4.21 within a centimetre (temporary commands 37/35 extend about 0.7 m across). Below 4.72 m fit the unplanned courtyard returns of 33 and 30 at x 3.54 to 3.48 and y 16.56 respectively. The retained 52 Greene shell (3/-2_-4 command 25) has a 5.20 m extension crossing about 4.43 m\u00b2 of the unadjusted rear. Fit its near edge from (-7.528,16.522) to (-0.23,16.56) at both detail levels below 5.20 m, within 5 mm of the decoded line. The 4.72\u20135.20 m course restores the returns over 33 and 30 only. Full surveyed rear at y 17.146\u201317.155 above that extension. No cuts. Original qualitative estimates for storey divisions, iron profiles, crest, side and rear openings, terrace, penthouse glazing, roof finishes, skylight and plant. Five facade levels plus setback. Highest fan caps 28.945 m at both levels. Side sash starts at 11.80 m above the lower 53 Mercer roof. The default pitch of 30 degrees and frame 320 clear the building opposite.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 374973, BIN 1007038, BBL 1004740013",
+      "use": "Photogrammetric L plan, position, party lines and 80.17 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740013",
+      "use": "55 Mercer Street label, one building, five floors, year and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 374973, BIN 1007038",
+      "use": "Roof steps and replacement anchor in 3/-2_-4 command 31.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 457772, BIN 1007039",
+      "use": "Check shared south line with 53 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221749, BIN 1007032",
+      "use": "Check rear line with 52 Greene.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221749, BIN 1007032",
+      "use": "3/-2_-4 command 25. Fit rear wall below the 5.20 m extension roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 636436, BIN 1007034",
+      "use": "3/-2_-4 command 30. Check low courtyard return.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 457772, BIN 1007039",
+      "use": "3/-2_-4 command 32. Compare temporary generated side against shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 133362, BIN 1007035",
+      "use": "3/-2_-4 command 33. Check low courtyard return.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 614674, BIN 1007036",
+      "use": "3/-2_-4 command 35. Compare temporary generated side against shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371755, BIN 1007037",
+      "use": "3/-2_-4 command 37. Compare temporary generated side against shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/564fe1dfe4b02e24589cb0cd/1559149385273-DICFOUNWQGYRYHURXN27/55mercer2.jpg",
+      "use": "Historical Windows of New York, 2019 case study, capture undated. Left transom numbered 55, three white bays, decreasing sash heights, paired interior columns and bracketed crest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.jsdelivr.net/gh/LinDAO2/klm-assets@main/img/properties/KLM15_55mercer-front-v2.jpg",
+      "use": "KLM Equities, undated street photograph on 2026 site. Red 53 at left, double doors either side of raised display, fluted bases, small turned balustrade, rounded opening corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://klmequities.com/properties/55-mercer-street?details=1",
+      "use": "KLM Equities, 2026 site. Current address, residential lofts over retail, 1871 attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/55-mercer-street-new_york",
+      "use": "StreetEasy building description, 55 Mercer Lofts alias only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/564fe1dfe4b02e24589cb0cd/1559151562599-CQ17IT52CKNRJYC4KP7D/55mercer.jpg",
+      "use": "Historical Windows of New York 2019 case study, undated interior. Exposed brick and spaced side windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260224/41-43-Mercer-Street.pdf#page=68",
+      "use": "NYC LPC presentation February 2026, textual identification of one-story addition at 55."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 Orthos level 20 rows 394207\u2013394210 columns 308742\u2013308745. North up. Dark regular front deck, pale middle with dark rectangular light and side equipment, darker widened back. Tank belongs to Broome side."
+    }
+  ]
+}
