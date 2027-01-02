@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/6-west-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC tile 3/0_1 command 133, single four-storey commercial building. Survey projected in pack metres at -29.04 degrees gives 7.665 m front, 29.314 m depth and 1.546 by 10.562 m east rear recess. Used polygon over nominal PLUTO dimensions. Rounded to 5 mm, fitting east party face to x 4.070 to 4.075 at No. 4 (both custom meshes start at 4.070 at front, under 1 cm correction). West follows common footprint with planned No. 8. Temporary command 131 reaches x -3.55 against roughly -3.59, up to 4 cm intrusion from grid rounding. No CityGML in target lookup. Only anchor near local (0.01,0.03) masked in 2 m square, adjacent anchors (-7.34,-0.63) and (7.99,-1.34) outside. No clipping. Used 59.16 ft (18.03 m) roof datum. Parapets, headhouse, skylight, vents, chimney and rear openings are estimates, particularly in shadow. Floor splits, profiles and storefront colors interpreted by eye. Retained separate address despite joint marketing with 8. PLUTO year may reflect alterations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 337753, BIN 1015693, BBL 1008290045",
+      "use": "Placement, footprint, street alignment, rear notch and roof height for 6 West 28th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290045, DOITT 337753, BIN 1015693",
+      "use": "Check address, four floors, commercial class and nominal frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848706, BIN 1015694",
+      "use": "Check shared western line with planned No. 8.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 195241, BIN 1015692",
+      "use": "Cross-check eastern abutter No. 4 at command 134 against its existing replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMRQQVVkgQCZvy_swdyhTnDHX-FOUytjQ0xK2t4pyNjJfHP9YDlliiQ99LtlXHdS7rXY3u79VeqQEbRiaelJ0H5oxvH7ltlBrw3nCC_Au3qxuy6lPFkySiIF6zAIa0S3U8s6DspjzY0wVw/s1600/bancroft+015.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, 2013, bancroft 015. Number 6 between red and tan buildings, two tall square-headed openings below two round heads, projecting second floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWjMzgIlgyRlxGMiF6Iv371FGr18KVVPgd4SOyyDRFPafaTAoQ37vEhePiHXANuCDf78nZTc8ondDJt9LvEE75eLvoiDKhm9ciYjAfFJkayYEaLebxPbSu_ZjmnC0kDAVcnrSsKvwH7GiV/s1600/bancroft+016.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, 2013, bancroft 016. Oblique detail of corbelled hoods, pale keys, dentils and small pointed transoms in groups of five, nine and five."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2013/10/the-checkered-past-of-no-6-west-28th.html",
+      "use": "Photo provenance and history of alterations at No. 6."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://jtreholdings.com/wp-content/uploads/2018/08/8-W-28th-street-1.jpg",
+      "use": "JTRE Holdings, 2018 upload, capture date unknown. Left of No. 8, No. 6 has dark left entry, white shop grid with central door, dark upper transom lights and no older window AC boxes. Used this storefront phase."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mskims.co/",
+      "use": "Ms. Kim’s current second floor address confirms separate use of 6 West 28th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/6-west-28th-street-4714878075",
+      "use": "Noah & Co listing uses combined 6-8 W 28th St alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308780–308783 rows 394120–394122. Light roof beside dark western roof, open front section, dark rectangle and pale raised oblong near mid-depth, back in deep shadow. Qualitative only."
+    }
+  ]
+}
