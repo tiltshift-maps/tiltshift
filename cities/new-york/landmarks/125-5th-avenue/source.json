@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/125-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One five-story commercial building on block 848 lot 4. PLUTO calls it 125 5 Avenue and records the original 1851 construction, O5 and nominal 45 x 100 ft. LPC documents the joining of 125 and 127 in 1921–23. Projecting the footprint into city metres gives 13.952 x 30.56 m at -118.82 degrees, rounded to straight shared edges within 2 mm. Used CityGML main deck 17.4 m (footprint roof field 55.34 ft or 16.87 m), rear 3.74 m deep single-story section at 5 m and front 3.14 x 4.09 m headhouse through 20.5 m including cap in both meshes. Command 89 anchor near local (0.01,0.01) alone in 3 x 4 m replacement. Survey mesh runs about +0.74 m south along Fifth and +0.54 m into block versus footprint. Shifted steps and roof box back, fit walls to footprint. South x=6.976 meets planned 123, whose generated wall starts around 7.70. North x=-6.976 follows 129 custom wall until its recess near y=6.30. Narrow in-lot cut only trims command 90 intrusion up to its turn at y=6.84. Custom trim projections at 129 and 119 retained, rear edge y=15.28 meets their returns. No custom geometry cut. Colors, store layout, tracery, floor spacing, parapet and pinnacle heights, rear fenestration and escape design are estimates. HVAC layout speculative in shadow. Photos used for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes 129–131 Fifth Avenue & 4 East 20th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 299549, BIN 1016157, BBL 1008480004",
+      "use": "Photogrammetric perimeter, orientation, center and 55.34 ft roof cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 299549, BIN 1016157, BBL 1008480004",
+      "use": "Lot address, class, five floors, 1851 date and nominal 45 by 100 ft dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 299549, BIN 1016157, BBL 1008480004",
+      "use": "Tile 3/0_0 command 89 roof planes, rear step, headhouse and anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 344619, BIN 1016156",
+      "use": "Pending 123 Fifth common south wall check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 654764, BIN 1016155",
+      "use": "119 Fifth rear lot adjacency check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 659850, BIN 1016187",
+      "use": "Command 90 intrusion at north party wall and rear clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 344619, BIN 1016156",
+      "use": "Command 88 south clearance and alignment",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 654764, BIN 1016155",
+      "use": "Command 87 southeast rear clearance",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 659850, BIN 1016187",
+      "use": "129 Fifth common north wall check alongside supplied custom projection",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rumpf.com/img/2eba8404-0e02-415b-ba1a-9f210c765922/125-5th-ave-2.jpg?fm=jpg&q=80&fit=max&crop=1467%2C2200%2C0%2C0&w=600",
+      "use": "Rumpf Highstreets, undated oblique street photo. Pale warm cladding, projecting pointed piers and patterned relief, dark shop portals close to the middle entrance and a metal roof enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rumpf.com/img/2eba8404-0e02-415b-ba1a-9f210c765922/125-5th-ave.jpg?fm=jpg&q=80&fit=max&crop=2200%2C1467%2C0%2C0&w=600",
+      "use": "Rumpf Highstreets, undated frontal street photo. Two groups of three lights on four upper floors, broad split middle windows, three pinnacle positions and continuous lower cornice between taller north building and narrow south building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rumpf.com/properties/125-5th-avenue",
+      "use": "Rumpf Highstreets property identity and renovated commercial use. Used LPC for construction chronology."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://skinneymedspa.com/nyc-flatiron/",
+      "use": "Current second-floor business identifies the operating address as 125 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), 125 Fifth Avenue, pp. 243–244. Block 848 lot 4, original pair of dwellings, 127 north shop, Irving Margon conversion, terra cotta, quatrefoils, blind arches and later escape alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 columns 308772–308775 rows 394141–394143. Shadowed lower roof between tall northern complex and narrow adjoining roof south, small light mechanical features near north side and dark interior court. Rear connections and equipment indistinct."
+    }
+  ]
+}
