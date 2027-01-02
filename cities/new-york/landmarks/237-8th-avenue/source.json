@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/237-8th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1910 corner walk-up at Chelsea Crossing. PLUTO labels the retail frontage 237 8 Avenue. The residential address is 301 West 22nd Street. NYC footprint projected in city metres and rotated -28.306 degrees, 26.54 by 25.76 m overall, rounded to millimetres with collinear vertices consolidated. Open 4.21 by 14.27 m entry court and shallower stepped rear court. Used tile -2_1/245 roof elevations 22.9 and 26.5 m instead of the single nominal 67.65 ft (20.62 m) height. Registered the 6.54 by 3.31 m high roof section with the footprint by correcting the observed CityGML shift of +0.54 and -0.76 m in block axes. Replacement covers the central anchor only. North wing ends meet the batch 249 Eighth Avenue surface at local y 13.21 within rounding. Two narrow cuts inside those ends remove only temporary generated 246 intrusion from y about 12.44. No cut across the court or custom neighbor. West side separated by an open gap. Story heights, ground level finishes, escape ironwork, window spacing, hidden entrance and rear openings, parapets, chimney and skylight details are estimates. Shop divisions, colors and tenants may have changed. Simplified corner awnings without graphics.\n\nFinal wall check, 2027-01-02. The block includes 300 West 23rd Street. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 188300, BIN 1013361",
+      "use": "Photogrammetric outline, centroid, roof height check and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460038",
+      "use": "Single six-story C7 building, 44 residences, lot label and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 188300",
+      "use": "Roof and raised southeast volume from tile -2_1 command 245, aligned to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 646644",
+      "use": "Adjoining survey edge at command 246, check intrusion along north wall only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/237-8th-avenue-manhattan-1007460038",
+      "use": "Pigeon, 2026. Address range 237–247 Eighth Avenue and continued rental registration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chelseacrossing.com/301-west-22nd-street/",
+      "use": "Chelsea Crossing leasing page, undated. Confirms 301 West 22nd Street, six stories and retained exterior."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chelseacrossing.com/wp-content/uploads/2023/05/301-West-22nd-St-5.jpg",
+      "use": "Chelsea Crossing, uploaded 2023, capture date unknown. W 22 street sign and 237 on green corner florist canopy. Red brick, double and single sashes, pale keystones, three black iron escape stacks, shallow cream cornice and varied shops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c7/c73803595f09fc6c86e911bc364bdbc2e08be65b/301-west-22nd-street.jpg",
+      "use": "CityRealty, 301 West 22nd Street, year unknown. Looking up past the west wing shows barred ground windows, pale base, paired outer openings, stair flights and court return windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto level 20 columns 308748–308751 rows 394119–394122. Pale H roof, narrow deep court facing 22nd, short notch against taller north neighbor, dark raised corner roof and two banks near court head. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 310366",
+      "use": "West clearance check at command 243. Nearest projected edge about 3 m from west wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
