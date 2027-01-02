@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/32-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "32 Grove Street, Manhattan. NYC records agree on 1852. One two-family house with three levels above garden base. Local x toward 30 Grove at -156.72 degrees. Six survey points span 6.66 by 16.17 m including extension beyond PLUTO's nominal 38 ft main depth. Footprint roof 45.08 ft (13.74 m), tile planes 13.9 and 7.5 m with 4.74 m rear wing. Both levels correct CityGML's +0.25 x and +0.90 y offset back to survey. Planned 30 shares x +3.33 (temporary generated gap 0.25–0.27 m, roofs 14.3/7.3 m), planned 34 shares -3.33 (13.8 m generated wall within 0.02 m, tiny rear intrusion from quantization). Only target anchor at local origin masked. Neighbor anchors +6.47 and -6.60 m. No cuts. Stoop, colors, sashes, railings, parapets, roof lights and services, terrace and garden fenestration estimated. Older window AC units omitted as transient.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 255693, BIN 1010011",
+      "use": "BBL 1005880013. Constructed outline, placement, measured roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880013",
+      "use": "32 Grove Street, single B1 building, three floors and age. Lot dimensions used for cross-check only.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 255693",
+      "use": "Main and rear wing heights and depths from level 3 tile -2_-2 command 285, corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 33947, BIN 1010010",
+      "use": "30 Grove shared west wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 33947",
+      "use": "30 Grove generated offset and height check, -3_-2 command 203.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 343408, BIN 1010012",
+      "use": "34 Grove shared east wall and generated alignment check, -2_-2 command 286.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://observer.com/wp-content/uploads/sites/2/2015/02/20140711-32grovest-jrs_bldg2.jpg",
+      "terms": "reference-only",
+      "use": "Observer, Sotheby’s listing photo dated July 11 2014 in metadata. Visible 32 on right black paneled door, transom, pendant lantern, pale bracket tips, raised brown hoods and two long guarded parlor windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://observer.com/wp-content/uploads/sites/2/2015/05/32-grove-street-1.jpg",
+      "terms": "reference-only",
+      "use": "Observer, published May 2015, capture date unknown. Wider view shows flared foot of brown stoop, black open balusters, garden fence, three bays, red brick and shorter upper sashes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://observer.com/2015/05/grove-street-townhouse-sans-pesky-renovations-trades-for-11-25m/",
+      "terms": "reference-only",
+      "use": "Observer 2015 address and garden level in four-level house."
+    },
+    {
+      "kind": "reference",
+      "url": "https://buildings.mice.nyc/b/1005880013",
+      "terms": "reference-only",
+      "use": "Mice NYC building history, current address and continued historic townhouse identity on block 588 lot 13, consulted 2027."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI, NYC Orthos 2024, level 20 columns 308732–308734 rows 394167–394169. Center tile, pale narrow roof between busy roof to west and smoother gray roof to east. Long darker strip along west, small scattered fixtures, separate pale rear section facing garden. Function and exact configuration uncertain."
+    }
+  ]
+}
