@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/458-west-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "458 West 20th Street (458 W 20th St), Chelsea Historic District co-op. One numbered doorway, one PLUTO building. City records report 1845 and a 1979 alteration, dates not independently established. Five levels including the rusticated base. Projected footprint centroid -74.00515763, 40.745426, 172.20 square metres from vertices (ignore inconsistent shape_area), rotated -29 degrees. Width 7.77 m, depth 25.40 m with 5.82 m rear wing and 1.59 m notch, preferred to nominal PLUTO 25 by 80 ft. Footprint roof 17.60 m, used more detailed city mesh elevations 18.1 m main and 20.6 m high curb at both scales. Corrected local CityGML shift of approximately +0.56 x and -0.74 y back onto footprint, including east rooftop enclosure. No street line shift. West wall x about -3.51 coincides within centimetres with batch 460 mesh, which stops about 0.15 m short at front. Local cut inside west edge removes only the generated command 57 intrusion up to x -2.93, leaving custom mesh untouched. East command 61 begins at x 4.27 against x 4.26. One metre square replacement around target anchor (0.017,-0.011), also contains coarser anchor (-0.068,0.014), excludes both neighbors. Rear and light court windows, vent sizes, roof finishes, projecting trim, fence and floor intervals estimated. Blind center bays suggested with darker brick and shadow lines. No photographic measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 388820, BIN 1012606",
+      "use": "BBL 1007170073. Constructed polygon, placement, street axis and 57.75 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007170073",
+      "use": "Block 717 lot 73, address, D4, floor count, reported dates and dimensional cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 388820, BIN 1012606",
+      "use": "Tile 3/-3_1 command 59, stepped roof and raised enclosure after plan registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 939858, BIN 1012607",
+      "use": "West neighbor command 57 anchor and generalized wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 939858, BIN 1012607",
+      "use": "West neighbor command 57 generated wall intrusion limits at full detail.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315843, BIN 1012605",
+      "use": "East neighbor command 61 party wall and anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/458-west-20-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy building listing, co-op identity and continued residential use under 458 W 20th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/f772c77e4c53d8cdb1f00ceb616eeea4-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow, 458 West 20th #4D listing in 2026, capture year unknown. Current street view photo shows 458 on left broken pediment, paired lamps, dark jointed base, salmon brick, four center blind bays with sills and lintels, divided black outer windows over grilles and deep bracketed dark cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1004x/webp/1/13/13eb44237ed5f84ea279de21053a90b724847049/458-west-20th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty June 2022 comparison, right hand street photograph (capture year unspecified). Taller than east rowhouse, ironwork, two base windows right of door and tall lower sash pair. Older central vents and pale frames superseded by listing photo. Left NYC Municipal Archives 1940 street photo shows three original open upper bays and stepped height relative to neighbors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308731–308733 rows 394117–394120. Dark narrow roof immediately east of large terraced corner complex and west of lower pale roofs, prominent light-rimmed rectangle near east side, small projections and shadowed rear extension. Roof fittings uncertain."
+    }
+  ]
+}
