@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/101-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "101 West 23rd Street, 1958 elevator co-op. NYC footprint rotated -28.98 degrees gives 38.25 m on 23rd, 37.56 m on Sixth, 60.11 m through to 24th with a 17.69 m tail, rounded to centimetres. Tile 247 anchor (-0.01,-0.02) only inside 5 m mask. Matched street edges of CityGML to footprint by shifting -0.54,+0.75 m in block axes, regularizing wall jitter. West x=-16.895 meets planned 115 (temporary generated x=-16.34, 0.55 m intrusion) and batch 108 on 24th (x=-16.89 to -16.90, generated up to 0.58 m inside). North y=12.24 meets command 248 at y=12.244 to 12.264. No clipping. Survey roof faces govern 5.3 m garage deck, 5.9 and 6.4 courts, 20.2 main including coping in preference to footprint scalar 18.45, 22.8 and 24.3 heads. Fan housings estimated up to 24.85 overall. Estimated floor divisions, rear openings, plant, fire escapes, lobby, garage and unlettered shop divisions and colors. Photo dates differ, tenancy not asserted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 372851, BIN 1014954",
+      "use": "Placement, rotation, L footprint, replacement anchor check and roof height comparison for BBL 1007990035.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007990035",
+      "use": "Lot label, 1958 D4 co-op, six floors and single building check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 372851",
+      "use": "CityGML roof terraces, main roof and bulkheads from new-york/3/-1_0/247.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 51551, BIN 1014953",
+      "use": "Check common west boundary at 115 West 23rd.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 51551",
+      "use": "Check temporary planned neighbor intrusion at west wall, command 246.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 596647, BIN 1014955",
+      "use": "Check adjoining Sixth Avenue wall on north side of east wing, command 248.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 955993",
+      "use": "Check generated offset at rear west wall against batch mesh of 108 West 24th, tile -1_1 command 103.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:23rd_St_6th_Av_18_-_101_West_23rd_Street.jpg",
+      "terms": "reference-only",
+      "use": "Tdorante10, Wikimedia Commons, 15 March 2018. West 23rd and Sixth street signs, parking at left, two pairs of escape bays on long face and one stack on each avenue section, five rows of red brick apartments above storefronts. Intersection and lot checked independently of caption."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/d4/d41341d2f936b3bdaf25e2050ff547165751e517/101-west-23rd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior photograph, capture year unknown. Narrow pale coping, inset AC grilles below paired sash, black iron landings and blue wraparound bank fascia over glazed corner entry."
+    },
+    {
+      "kind": "reference",
+      "url": "https://pigeon.iuxta.app/buildings/101-west-23rd-street-manhattan-1007990035",
+      "terms": "reference-only",
+      "use": "Pigeon, HPD registration context December 2026. Existing 80-unit building with aliases 101–113 West 23rd, 715–723 Avenue of the Americas and 102–106 West 24th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/13071",
+      "terms": "reference-only",
+      "use": "StreetEasy co-op identity at Sixth and 23rd, garage and elevators. Used city year."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 NYC_Orthos_2024, level 20 columns 308765–308769 rows 394124–394128 north up. White roof with deep west notch and two east projections, paired central raised heads and darker equipment court toward Sixth. Low continuation toward 24th in shade. Qualitative only."
+    }
+  ]
+}
