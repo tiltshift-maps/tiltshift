@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/80-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single townhouse, 80 Washington Place (also 80 West Washington Place). NYC footprint projected in pack metres gives 6.907 x 17.767 m, idealized to within 2 mm, rotated 147.181 degrees. The 3 x 4 m center mask selects only command 387 (0,-0.01), nearest other anchor 386 at (-6.74,0.18). Local x increases toward 82, y toward garden. Generated CityGML roof edges about 0.60 m left and 0.69 m rearward corrected to the NYC outline in both meshes. Planned 78 meets x=-3.454 throughout (temporary generated gap 0.57-0.60 m), 82 meets x=3.454 from front to y=-1.35 and again from 8.01 to rear across a court interruption (generated intrusion up to 0.035 m). No clipping. Roof datum 16.08 m from footprint. Interpret generated 16.3 m rear and 19.1 m front tiers as low coping behind a setback roof access structure reaching about 19.16 m including glass, not a solid extra floor given the open roof photographs. Bulkhead extent, planters, railing, roof fixtures, window sizes, colors, floor spacing and rear glazing estimated. Existing conditions in the 2025 photographs, later alterations unconfirmed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 118017, BIN 1008871",
+      "use": "BBL 1005520013 at 80 Washington Place. Photogrammetric outline, placement, axes and 52.75 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520013",
+      "use": "80 WEST WASHINGTON PLCE, class A4, four stories, single residence, 1839 and 2009 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 118017",
+      "use": "Tile 3/-2_-2 command 387, roof break and elevation envelope, registration and mask check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257954, BIN 1008870",
+      "use": "82 Washington Place. Verify west party line segments and court opening only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 604376, BIN 1008872",
+      "use": "78 Washington Place. Check east common boundary only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 604376",
+      "use": "Command 386 generated east wall registration check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/05/12143405/250508_Draft-CB-2_80-Washington-Place.pdf#page=1",
+      "use": "Marmol Radziner via Village Preservation, May 2025 presentation, exposure dates unspecified. Full street portrait. Two long parlor lights next to short entry bay, two three-bay rows and joined top triplet below deep dark eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/05/12143405/250508_Draft-CB-2_80-Washington-Place.pdf#page=5",
+      "use": "Marmol Radziner via Village Preservation, May 2025 presentation, exposure dates unspecified. Right-hand present-day detail. Number 80 on dark door under stone pediment, paired lanterns and ornamental black gate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/05/12143405/250508_Draft-CB-2_80-Washington-Place.pdf#page=20",
+      "use": "Marmol Radziner via Village Preservation, May 2025 presentation, exposure dates unspecified. Opposite sidewalk and oblique views confirm brick front between salmon mansard and taller stone-trimmed neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/05/12143405/250508_Draft-CB-2_80-Washington-Place.pdf#page=12",
+      "use": "Marmol Radziner via Village Preservation, May 2025 presentation, exposure dates unspecified. Existing roof photos show paving, timber screens, glazed slope, grill and planters. Mock-up omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308746–308748 rows 394170–394172. Narrow dark terrace with a strip of glazing beside the gray roof and light roof of the larger courtyard building. Rear partly in shadow. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/80-west-washington-place-new_york/sale/1847649",
+      "use": "Douglas Elliman listing on StreetEasy, 2026. Confirms townhouse use and West Washington Place alias."
+    }
+  ]
+}
