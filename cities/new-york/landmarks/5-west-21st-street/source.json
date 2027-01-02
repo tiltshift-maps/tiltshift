@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/5-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "5 West 21st Street, 1851 William Mead dwelling with a later two-story shop front. Footprint projected at -28.88 degrees measures 7.81 by 29.52 m, PLUTO nominal 25 by 97 ft. Survey command 153 at (-0.02,-0.02) alone inside a 2 m square, no cuts. CityGML offset about +0.55 across and -0.76 m along the lot relative to the footprint. Restore street to y -14.76 and move roof breaks to +0.53 and +6.83. Roof planes 18.1, 10.2 and 7.5 m, interpreting 57.87 ft as main deck at 17.64 m with ladder head at 18.1. Both meshes join custom 7 West 21st at x -3.97 to -3.92 and y 14.74 (under 8 cm adjustments) and extend east to custom 162 Fifth at x 4.46 (+0.55 m) only to its return at y 11.16. Then x 3.90 on footprint including planned 4 West 22nd from y 13.62. Existing 156 lies clear. Deep shadows limit roof detail. Shop projection of 1.44 m, openings, present storefront finish, fire escape, cornice, rear sash, skylights, equipment and occupied rooms are estimates. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 220559, BIN 1015533",
+      "use": "Target footprint, orientation, 57.87 ft roof datum, 1851 construction and link to BBL 1008230035.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008230035",
+      "use": "5 West 21 Street, lot 35 on block 823, one five-story mixed-use dwelling with four apartments, year and lot dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 220559",
+      "use": "Tile 3/0_0 command 153, three stepped roof planes, offsets and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 430024, BIN 1015539",
+      "use": "Check only, planned 4 West 22nd Street corner beside last 1.14 m of east wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 430024",
+      "use": "Check only, command 156 offset beside rear extension.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 334365",
+      "use": "Command 154 registration cross-check for existing custom east party wall at 162 Fifth.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279565, BIN 1090231",
+      "use": "Check generated command 185 west and north outline against existing 7 West 21st mesh. No replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/63/6377ffc412509bef09d9db7ece1b08e12dab54ac/5-west-21st-street.jpg",
+      "use": "CityRealty street photo, undated, Greensquare Tavern period. Number 5 on left lobby and right canopy. Cream corbelled base, dark six-part second floor, three upper brownstone bays with short attic openings, zigzag escape and bracketed projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.sideways.nyc/4eDXvuyRH9dtUMT8tNX6sO/merakia-1.jpg?w=850",
+      "use": "Manhattan Sideways street detail of Merakia, capture year unknown. Dark fabric canopy beneath metal fascia and upper glazing, individual downlights on underside."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/1GDubvv8OiUdL8nqarOUbX/merakia",
+      "use": "Manhattan Sideways confirms former Merakia and Kat and Theo storefront at number 5."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/7w21st_05_full_width.jpg?w=980",
+      "use": "Morris Adjmi Architects, 7 West 21st street photo, year unknown. Only left edge of number 5 visible at far right. Confirms pale brick pier, checker corbelling and ironwork directly beside new neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.casacarmennyc.com/locations",
+      "use": "Casa Carmen Flatiron confirms current restaurant at 5 W 21st."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 781–782, block 823 lot 35. William Mead dwelling, 1919 extension, 1922 escape, historic three-bay upper and rear openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto L20 columns 308772–308774 rows 394135–394138. Narrow dark recessed roof between large white western terrace and east plant and tank, with lower shadowed rear beside courtyard. No tank assigned to this lot. No tracing or image measurements."
+    }
+  ]
+}
