@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/146-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Paradigm (Chelsea Paradigm), 146–148 West 22nd Street. BIN 1014780, DOITT 982396, BBL 1007977505 (base BBL 1007970068). Approx. 260 m² projected polygon, 12.98 by 20.03 m, rotated -29.13 degrees. Use coordinate ring over inconsistent shape_area and lot dimensions. PLUTO 2003 and 13 levels including base with 12 homes, despite architect describing 12 floors and 2005 completion. Footprints gives 41.51 m nominal roof. Used City's detailed 28.4 m front terrace, 40.2 m rear step, 43 m roof, 45.5 m service wing and 49.2 m high point. Shifted generated survey about -0.56 m along street and +0.73 m toward street, fitting simplified tiers to footprint. Local x -6.49 matches 150 custom silhouette within a centimetre, generated 229 temporarily reaches -5.91 (0.58 m intrusion). East +6.49 matches planned 140, generated 308 starts +7.07 (0.58 m gap). Full replacement expected on both sides. No cuts. 3 m square mask on 305 anchor within 1 cm of origin, adjacent anchors at x -15.90 and +15.86 m. Recessed street glazing and rear loggias inside outline. Estimated reveal depths, slab spacing, railings, rear openings and balconies, deck finishes, equipment and service enclosure details. No image measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "Target plan, bearing, center, 136.17 ft roof and MapPLUTO link to BBL 1007977505",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007977505",
+      "use": "146 West 22 Street, 2003, class RM, 13 floors and 12 residences",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "Roof levels, setbacks and east service core, tile -1_0 command 305",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 558439, BIN 1014779",
+      "use": "140 West 22nd planned party line check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 735054, BIN 1014781",
+      "use": "150 West 22nd west neighbor identification and custom boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 735054, BIN 1014781 (west) and DOITT 558439, BIN 1014779 (east)",
+      "use": "Generated wall and mask anchor comparisons only, commands 229 and 308 respectively",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.com/meltzermandl/project/the-paradigm",
+      "use": "Meltzer/Mandl Architects on Archinect, completion listed 2005. Address range, steel grey granite, mirrored side recesses, rooftop addition and retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/8d/8de3085c5654603c702f981e86fdd546.jpg?auto=compress&enlarge=true&fit=crop&format=&w=1200",
+      "use": "Meltzer/Mandl Architects gallery on Archinect, photo year unknown. 146 over left doorway beside pointed entrance of 150, twin shop bays, pier sconces and divided casements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.gumlet.io/uploads/74/74edfedfb7a54f88cf2ed92e29f75234.jpg?auto=compress&enlarge=true&fit=crop&format=&w=850",
+      "use": "Meltzer/Mandl Architects gallery on Archinect, photo year unknown. Full elevation with narrow reflective margins around five rows above the wide three-level base, glazed crown and three stacked projecting balconies on the setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/30/30a0569699fac90dbb594384b4c32e80930c4bcd/chelsea-paradigm-146-148-west-22nd-street.jpg",
+      "use": "CityRealty, photo year unknown. Street view up from 146 entrance confirms three paired bays and flush stone top band below reflective crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/chelsea-paradigm-146-148-west-22nd-street/30421",
+      "use": "CityRealty 2026 Chelsea Paradigm alias, 146–148 address and private outdoor spaces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-paradigm",
+      "use": "StreetEasy 2026 penthouse sale, name The Paradigm, 146 address, 13 stories, 12 homes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394127–394130 columns 308760–308762. Narrow inset between twin round tank roof to west and larger pale terraces east. Reddish deck edges, dark greenish central patch, pale raised box on east and rear fixtures. Qualitative only."
+    }
+  ]
+}
