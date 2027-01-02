@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/31-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1867 loft and store building, PLUTO 31 Mercer, doorway 31–33. NYC footprint centroid -74.00185736, 40.72116865, frontage 19.66 m at 57.1442° CCW from east. South depth 24.93 m and north 36.66 m with last 5.31 m at 3.1 m per CityGML tier and footprint break. Main roof plane 21.4 m, parapet 21.84 m (71.65 ft roof record). Tile 3/-2_-4 command 18 anchor within 2 cm of origin, isolated by 2 m square. In frontage/depth axes CityGML front is at -16.65 to -16.71 vs -16.075 m and sides -11.47 and 8.20 vs -10.76 and 8.90 m. Register both levels to footprint lines shared with planned 29 and 35. Temporary ~0.7 m gap at generated 29 and ~0.7 m intrusion from generated 35 including its raised roof, to resolve on replacement. No cuts. Low rear edge follows 95 Grand custom projection within a centimetre. Estimated floor divisions, sash and iron details, cornice and muted sandstone tones. Court openings, rooflights, plant and access structures interpreted, dimensions approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568645, BIN 1002998",
+      "use": "Target footprint, centroid, roof height, date and replacement anchor for BBL 1002300031",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 256573, BIN 1002999",
+      "use": "29 Mercer shared south edge check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 581, BIN 1002997",
+      "use": "35 Mercer shared north edge check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517881, BIN 1002996",
+      "use": "95 Grand rear adjacency check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002300031",
+      "use": "31 Mercer lot label, one building, five floors, 1867 and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568645",
+      "use": "Roof planes and registration check for tile 3/-2_-4",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 256573",
+      "use": "Roof planes and registration check for tile 3/-2_-4",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 581",
+      "use": "Roof planes and registration check for tile 3/-2_-4",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/9aa7e163f1bc63b31b98fbcc02bba4a5-full.webp",
+      "use": "StreetEasy / Zillow, 31 Mercer Street, year unknown. 31–33 transom, Feldman gallery glazing, round iron columns, pale escape with flights climbing to right, shallow window frames and progressively shorter upper sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjJKd2CBU0UM8t3ROqDDDCeLd650jLrw1MoSAES7PfZ7yKVTlC6xBjZsMzhGqVGSTyoGC-bDQ0xddx_SiB6aQxbk_GhRPZKYRYVOQ9omAZaSI7OEH6C9uF4gf74tq1J3Onoq-3JJ3_n0txCgRCXHaRMy-d6FTVkleYnL1gwhAC0oTacQ6R2JA8svLor=s1800",
+      "use": "Daytonian in Manhattan, published 2022, capture date unknown. Mercer face left of white corner base, seven upper openings per floor, rusticated strips, raised entries and steps, dark cornice with light brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2022/01/the-1867-dreyfus-kohn-co-building-35.html",
+      "use": "Daytonian in Manhattan 2022. Separate companion buildings 31–33 and 35 Mercer, sandstone above cast iron, built for Amos Eno."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394211–394213 columns 308740–308743. White roof between gray and reddish neighbors, stepped back around courtyard, dark rear area, large ribbed light and smaller grouped roof penetrations. Visual reference only."
+    }
+  ]
+}
