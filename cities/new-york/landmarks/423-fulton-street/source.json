@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/423-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-story corner office and shop building at 423 Fulton, including the 395 Pearl entrance and deli at Willoughby. PLUTO says 1920, footprint 1931, so exact construction date uncertain. Projected footprint with redundant collinear points omitted, 5.97 m on Fulton, 31.79 m on Pearl, 8.21 m on Willoughby. Roof 48.66 ft (14.83 m), parapet about 15.4 m and L-shaped service tier 19.4 m per tile 0_-11/266. Shifted CityGML outline about 0.13 m west and 0.90 m north to match footprint corners and fitted upper east edge to same line. Shared kink and both east segments retained for planned 425 at both scales. Its generated 8.4 m wall intrudes about 1–2 cm (roughly 0.4 m²) pending replacement. No cuts. Two metre square mask at origin captures local anchor (-0.025,0.027) and excludes 425 at (7.475,-2.723). No neighboring custom mask crosses site. Estimated sash and trim proportions, terracotta relief, shop partitions, blank sign panels, fire escape, antenna, equipment and unseen Willoughby bays. Photographs used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 732388, BIN 3000374",
+      "use": "Target coordinates, walls, mask, roof height and construction year check, BBL 3001500011.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 732388, BIN 3000374",
+      "use": "Roof tiers and headhouse plan from the matched city survey, tile 0_-11 command 266.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001500011",
+      "use": "Confirm address, commercial class, single structure and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 652083, BIN 3000373",
+      "use": "425 Fulton party line check only, command 265 and planned adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://lookingatbuildings.substack.com/p/ghost-hunting-in-downtown-brooklyn",
+      "use": "Looking at Buildings, 2025. Historical and modern comparison identifies 423 and former New York Times office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/0ace25f2-6f3f-44ca-bc7f-76e441b1e1c2_2302x2720.jpeg",
+      "use": "NYC tax photograph via Looking at Buildings, circa 1940. Block 150 lot 11 placard, 423 sign, single broad front bay, paired stepped crest and narrow corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/c4cb5723-59ac-4ccd-b8ac-40ee560d20cf_4032x3024.jpeg",
+      "use": "Looking at Buildings, November 2025. Six Pearl bays, black stairs in second from Fulton, 395 portal, green awning, warm brick, light tiled frieze, dark sash grids, brown restaurant cladding and distinct adjoining 425 storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/sams-pearl-street-deli/",
+      "use": "Downtown Brooklyn Partnership directory. Deli at 395 Pearl and Willoughby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.realestate.news/midwood-acquires-mixed-use-building-opposite-former-macy-s-in-downtown-brooklyn",
+      "use": "Real Estate News, 2026 acquisition. Confirms corner building remains in commercial use with Panda Express and Staywell Medical Group."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, Office of Technology and Innovation, 2024 orthophoto level 20 columns 308780–308783 rows 394322–394325. Dark roof narrowing toward Fulton, light rim, central stepped equipment mass toward pale neighboring roof, open streets on other three sides."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/115-willoughby-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "115 Willoughby Street (Brooklyn Deli corner, including the lower Duffield storefronts), one 1900 building altered in 2021 per PLUTO. Footprint in city metres rotated -2.46 degrees, rounded to centimetres with collinear points merged. Front 5.97 by 13.15 m, rear 14.45 m deep with 0.76 m east projection and 0.51 m west inset. CityGML tile 3/1_-11 #147 gives roofs 10.2 and 6.9 m (33 ft footprint height checks the taller roof). Corrected its roughly +0.17 east, -0.90 north local offset to the footprint. Set west contact x to -3.295 from -3.28 against the -3.30 wall of both 111 Willoughby meshes. The 1.685 square metre plan intersection is overhead, not at this height. Kept rear inset and about 0.52 m north clearance to #81. Two metre square mask around #147 anchor (0.03,-0.03), no cuts. Estimated bay spacing, floor heights, openings, shop divisions, blank fascia, roof lips, duct, chimney and service unit (highest point 11.73 m). OTI is in deep shadow with neighboring construction, so equipment and roof finishes are schematic. Use newer cream finish over older red, storefront tenancies and exact door assignments uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 143069, BIN 3058227",
+      "use": "Target BBL 3020580046, outline, placement, bearing and roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 143069, BIN 3058227",
+      "use": "Target BBL 3020580046, paired roof heights and step checked in command 147 of 3/1_-11",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3020580046",
+      "use": "115 Willoughby Street, age, frontage and floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 661748, BIN 3340441",
+      "use": "North clearance check only, command 81",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1305438, BIN 3427523",
+      "use": "West adjacency and mask check only, command 94 replaced by 111 Willoughby",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/brooklyn-deli/",
+      "use": "Downtown Brooklyn Partnership, directory confirms deli at 115 Willoughby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/wp-content/uploads/2023/03/brooklyn-deli.jpg",
+      "use": "Downtown Brooklyn Partnership, uploaded 2023, capture unknown. 115 on corner fascia, glazed shop wrapping onto Duffield with framed door and two sloping awnings. Older color scheme."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/67b4eeb2a3c8e368ac265dd6/5ade32be-552a-453a-aa2c-775df7a31497/111-willoughby-2025-%2B%285%29.jpg?format=1500w",
+      "use": "ZDG LLC 2025 series, view toward 111 Willoughby. Deli to its right, pale masonry, three tall south bays, uneven east openings, black signs and awnings, exposed exhaust and chimney, lower corniced salon wing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.cloudinary.com/marketsphere/image/upload/pg_1,w_1000/wmcwzfer7eogomdliszo.jpg",
+      "use": "JLL 192 Duffield Street brochure cover, circa 2020 publication, capture unknown. Small sash by residential door, four regular windows north of it, split retail and continuous dark cornice beside church."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://opengovny.com/appearance-enhancement-business/AEB-22-02197",
+      "use": "OpenGovNY business listing associates The Nail Story with 194 Duffield Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/downtown-brooklyn/115-willoughby-street/185455",
+      "use": "CityRealty 2025 listing, cross-check Duffield Street aliases 192–204, not taken as individual door numbers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394321–394324 columns 308791–308793. Shadowed narrow strip east of tower construction and south of church, light roof patches, scaffolding along street. Qualitative only."
+    }
+  ]
+}

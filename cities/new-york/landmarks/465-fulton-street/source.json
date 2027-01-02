@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/465-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "465 Fulton Street, Brooklyn, single four-storey retail building. NYC footprint projected in pack metres gives 5.931 m frontage at -27.186 degrees, depth 17.792 m, east return angled after 15.345 m to 4.79 m rear. Collinear vertices simplified under 1 mm. Footprint roof 43.455 ft (13.25 m). Used CityGML tile 0_-11/254 front 13.7 m and rear 11.2 m with break 10.91 m from street. Corrected generated outline about 0.53 m west along frontage and 0.76 m inward to survey. Both levels follow the common NYC lines with planned 463 and 469. Temporary 463 command 255 extends 0.52\u20130.55 m across west side (about 9.2 square metres projected) and forward of frontage. East 1_-11/121 matches within about 4 cm including bevel. No cuts. 2 m square mask encloses only 254 anchor within 2 cm of center. Storefront based on 2021 fabric without branding. Current tenant uncertain. Estimated floor breaks, recess, sash profiles, crown projection and retention of historic bracket details, rear openings, roof edging, vents and hatch. Highest vent 14.085 m in both meshes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578184, BIN 3000377",
+      "use": "465 Fulton Street plan, center, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 578184",
+      "use": "Front and rear roof planes and step from tile 0_-11 command 254.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001510003",
+      "use": "Brooklyn address, four floors, K4 classification and 1920 record.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 442753, BIN 3000378",
+      "use": "Check west shared wall with planned 463 Fulton.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 442753",
+      "use": "Check temporary generated west intrusion and roof steps on 463 Fulton.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 86806, BIN 3000376",
+      "use": "Check east shared line and rear chamfer with planned 469 Fulton.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ualny.com/properties/465-fulton-street",
+      "use": "United American Land portfolio identifies this retail property between Jay and Lawrence as 465 Fulton St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a457caa7973c9150f11a02_main.jpeg",
+      "use": "United American Land, October 2021, close street photo. Recessed center pair of doors between transomed displays, dark fascia and pale six-column panel grid. Number 463 visible immediately left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a457cb41077defc2973d8c_IMG_1792.jpeg",
+      "use": "United American Land, October 2021, wider street photo. White painted brick with three separated upper sashes over a wider grouped opening between red brick and taller infilled facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/downtown/fultonstreetmall/09465fultonst.jpg",
+      "use": "Bridge and Tunnel Club, March 2007. Number 465 on former Cellular Island awning, four rectangular bays below three round heads and dark curved bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gamestop.com/store/us/ny/brooklyn/3738/fulton-street-and-flatbush-gamestop",
+      "use": "GameStop directory ties photographed shop to 465 Fulton St and marks location closed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394325\u2013394327 columns 308785\u2013308787. Narrow pale front roof with scattered small penetrations and rectangular feature, shaded lower rear, adjoining roofs on both sides and taller corner building east. Qualitative only."
+    }
+  ]
+}

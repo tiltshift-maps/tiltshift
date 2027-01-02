@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/297-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "297 Livingston Street, Brooklyn. NYC BUILDING gives a 6.473 by 37.89 m plan in pack metres at -26.96452 degrees, straightened to millimetre half widths and averaged end lines (under 5 mm). PLUTO confirms one K4 building, 1920, two stories, not the generic three levels of the tile. The 27.83 ft roof gives 8.48 m, used as 8.49 m deck with a 9 m crown matching the front CityGML plane. Lower 5.2 m rear wing starts 24.61 m behind street. Tile 3/1_-11 command 3 anchor within 0.03 m of center alone in 1.5 m mask. Its roof faces are about 0.51 m right and 0.74 m streetward in lot axes so both levels return to the footprint. Planned 295 meets the full left side and 10 Nevins the first 25.9 m on right. Generated faces vary by about 2 cm at those walls including temporary intrusion, no cuts or custom overlaps. Facade proportions, five upper lights, awning projection, entrance division behind fence, rear service door, parapets and small plant are estimates. Estimated plant tops at 9.26 m on both meshes. One of five upper panes lit and storefront dark on both. Automatic 365 frame with 32 degree bearing targets the facade. Blank signs. No photo dimensions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 263540, BIN 3000476",
+      "use": "BBL 3001610058. Plan, position, registration, height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001610058, DOITT 263540, BIN 3000476",
+      "use": "Lot label, age, two floors and K4 class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 263540, BIN 3000476, BBL 3001610058",
+      "use": "Two roof planes and depth of step via tile 1 -11 command 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 347743, BIN 3000477",
+      "use": "295 Livingston common boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1288354, BIN 3426629",
+      "use": "10 Nevins common boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/04/image00211-scaled.jpeg",
+      "use": "New York YIMBY, Michael Young, 2022. Oblique view toward hotel shows end storefront of low row beside dark garage, ochre piers, raised cream crown, projecting blade, green awning and dark right entrance. Branches and fence obscure parts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/04/image00216-scaled.jpeg",
+      "use": "New York YIMBY, Michael Young, 2022. Wider frontal hotel view at right edge shows PS Family sign below tall black divided upper glazing, pale stepped jambs and dark shop transom below green canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.psfamilynyc.org/contact-us/",
+      "use": "PS Family NYC current office address matches storefront sign to 297 Livingston Street. Numeric lettering not clear in photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/ps-family-nyc/",
+      "use": "Downtown Brooklyn Partnership tenant and street number cross-check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308799\u2013308801 rows 394337\u2013394339. Narrow mottled roof just east of brighter neighboring strip, small central clutter, rear in shadow toward Grove Place, tower at right. No clear large tank. Equipment types uncertain."
+    }
+  ]
+}

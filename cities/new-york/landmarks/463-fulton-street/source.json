@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/463-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original four-story NuCastle Jewelers building at 463 Fulton Street, Brooklyn. NYC plan 5.486 by 17.79 m at -27.16 degrees takes precedence over nominal PLUTO 20 by 58 ft. Main roof 13.80 m from BUILDING (CityGML 13.7), lower roofs 7.9 and 4.8 m. Command 255 translated back about 0.54 m west along frontage and 0.75 m inward, retaining breaks 10.90 and 15.05 m from street. East x +2.743 meets planned 465 survey at both levels. Temporary generated 465 starts at +3.26 to +3.29, leaving a gap, no intrusion. West x -2.725 follows both decoded 461 meshes at -2.726 to -2.727 rather than -2.743. Local relief to -2.65 at 12.08–12.25 m clears its projecting cap. Only anchor 255 inside 2 m square mask. No cuts. Estimated facade depths, painted brick transitions, sash and infill proportions, flashing, vent and hatch sizes and positions, rear openings and occupancy. Blank green fascia, no graphics. Small roof fittings reach 14.25 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 442753, BIN 3000378",
+      "use": "Target footprint, orientation, 45.287 ft roof, mask and age",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001510004",
+      "use": "463 Fulton Street, K4, one four-story building, 1920 and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 442753, BIN 3000378",
+      "use": "Three surveyed roof levels and breaks in command 255",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578184, BIN 3000377",
+      "use": "465 Fulton shared boundary only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 578184, BIN 3000377",
+      "use": "Check temporary 465 Fulton displacement in command 254",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1299667, BIN 3429047",
+      "use": "461 Fulton west adjacency comparison in command 242",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/nucastle-jewelers/",
+      "use": "Downtown Brooklyn Partnership listing confirms NuCastle Jewelers at 463 Fulton Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/wp-content/uploads/2023/03/nucastle-jewelers.jpg",
+      "use": "Downtown Brooklyn Partnership, 2012 EXIF. Number 463 twice, green fascia over central transom, glazed displays on both sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61a457caa7973c9150f11a02_main.jpeg",
+      "use": "United American Land, 2021 EXIF, 465 leasing photograph. Number 463 immediately left of GameStop, recessed entry, three pale sash in burgundy brick below grey block infill."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/downtown/fultonstreetmall/09465fultonst.jpg",
+      "use": "Bridge and Tunnel Club, March 2007. Right portion of 463 beside numbered 465. Two upper rows of filled segmental openings, red brick, plain roof edge. Curved crown belongs to 465."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394325–394327 columns 308785–308787. Narrow pale roof east of the panel-equipped 461, few small penetrations, shadowed steps to rear, distinct seam with 465. Visual comparison only."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/48-willoughby-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "48 Willoughby Street, Brooklyn. Three commercial floors, including the blind upper gable. NYC footprint 6.01 by 26.68 m, bearing of depth 2.62 degrees east of north. Footprint height 36.85 ft (11.23 m). Used the two CityGML roof planes at 12 and 8.9 m, moving them roughly 0.17 m west and 0.90 m north in building axes to match the footprint. Step 13.33 m from front. Mask captures command 268 at local (0.005,-0.024) alone. West edge meets custom 44 Willoughby at x -2.995 to -3.013. Planned 387 Jay stops about 0.62 m short, its generated wing about 0.45 m short. Southwest return fitted inward 0.155 m for last 4.69 m to meet command 263 at x -2.85 below 4.8 m. East edge aligned to within about 2 cm of command 221. No cuts. Gable height, arch shape, window and door divisions, rear fenestration, parapets, roof plant and finish estimates from oblique and partial views. Blank sign faces. Shop fit may change.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 714745, BIN 3000390",
+      "use": "BBL 3001510024. Position, footprint, orientation, roof check and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001510024",
+      "use": "48 Willoughby Street, Brooklyn, 1920, K4, three floors on one building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 714745, BIN 3000390",
+      "use": "Roof tiers and depth of step, tile 3/0_-11 command 268.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 787859, BIN 3000386",
+      "use": "Command 263 rear west interface with low adjoining face.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1080223, BIN 3395594",
+      "use": "East wall clearance, command 221.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843355, BIN 3000387",
+      "use": "Check gap to pending 387 Jay, command 270.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843355, BIN 3000387",
+      "use": "Compare generated service wing with planned outline.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 787859, BIN 3000386",
+      "use": "Identification of southwest adjoining survey building for wall fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024. Level 20 rows 394323\u2013394325 columns 308784\u2013308786. Narrow light roof beside dark corner roof, change of surface midway, west patch and rectangular rear equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(lNoUSbtyAsdX6uYPQDqejz)_(mapboy)_2024-04-04_15H02M27S427.jpg",
+      "use": "mapboy via Wikimedia Commons, 2024-04-04. From Jay, first frontage east of brown four-story corner. Peaked cream front with dark red edge, tall divided glass over projecting white office sign and dark shop band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61d351784fb243e97f77f4c1_44.jpeg",
+      "use": "United American Land, capture year unknown. Oblique across 44 Willoughby. Deep soffit under pitched cap, blind arch trim above glass and exposed ribs under projecting office sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s1.localdatacdn.com/ny/brooklyn/3736832/original/eNE08AHw2S.jpg",
+      "use": "Yelp via Loc8NearMe, capture year unknown. G & I storefront at 48. Beige textured framing, shiny metal head, recessed glass entry between unequal displays with low tan bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://48vino.com/info",
+      "use": "G & I Wine & Spirits. Current shop address and business hours at 48 Willoughby Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://traded.co/deals/new-york/mixed-use/sale/48-willoughby-street/",
+      "use": "Traded. Sale grouping includes separate properties 385 and 387 Jay, excluded here."
+    }
+  ]
+}
