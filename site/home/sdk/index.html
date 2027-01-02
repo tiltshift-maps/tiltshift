@@ -24,7 +24,7 @@
   try{mode=localStorage.getItem('bk-theme')}catch{}
   if(mode?mode==='night':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('night')
 </script>
-<script type="importmap">{"imports":{"maplibre-gl":"/maplibre-gl.mjs","@tiltshift-maps/sdk":"/map.js"}}</script>
+<script type="importmap">{"imports":{"maplibre-gl":"/maplibre-webgpu/maplibre-gl.mjs","@tiltshift-maps/sdk":"/map.js"}}</script>
 <link rel="stylesheet" href="/maplibre-gl.css">
 <link rel="stylesheet" href="/home/home.css">
 <link rel="stylesheet" href="/home/sdk/guide.css">

@@ -1,12 +1,6 @@
-// Choose the MapLibre build before any module loads. The build inlines this
-// in each page. createMap makes the same choice, see src/backend.ts.
+// Both renderers share the bundled host. The SDK chooses the backend.
 {
-  const query=new URLSearchParams(location.search),asked=query.get('renderer')
-  // The map goes blank in Safari 27.2 with WebGPU.
-  const [,major=0,minor=0]=/Version\/(\d+)\.(\d+)/.exec(navigator.userAgent)??[]
-  const steady=!/^Apple/.test(navigator.vendor)||+major>27||+major===27&&+minor>=3
-  const gpu=asked&&asked!=='auto'?asked==='webgpu':!!navigator.gpu&&steady&&!/Firefox\//.test(navigator.userAgent)&&
-    matchMedia('(hover:hover) and (pointer:fine)').matches
+  const query=new URLSearchParams(location.search)
   // A retry needs a fresh module graph. WebKit may reuse the original
   // module even after its evaluation failed and the page was reloaded.
   const retry=query.has('retry3d'),version=retry?'?retry='+Date.now():''
@@ -15,7 +9,7 @@
     url.searchParams.delete('retry3d')
     history.replaceState(null,'',url)
   }
-  const imports={'@tiltshift-maps/sdk':'./map.js'+version,'maplibre-gl':(gpu?'./maplibre-webgpu/':'./')+'maplibre-gl.mjs'+version}
+  const imports={'@tiltshift-maps/sdk':'./map.js'+version,'maplibre-gl':'./maplibre-webgpu/maplibre-gl.mjs'+version}
   const map=document.createElement('script')
   map.type='importmap'
   map.textContent=JSON.stringify({imports})

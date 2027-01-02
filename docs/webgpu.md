@@ -49,7 +49,7 @@ setWorkerUrl(worker)
 
 The CSS still comes from the `maplibre-gl` package.
 
-The pages of this site choose the MapLibre build in `site/ui/host.js` before any module loads. Keep its rule the same as `src/backend.ts`. Add `?renderer=webgl2` or `?renderer=webgpu` to `/map`, `/world.html`, `/navigation.html` or `/speed.html` to compare. The explorer still shows its WebGL preview first and hands over to either renderer. The standalone scene (`TiltshiftMap`) has no WebGPU path.
+The site loads the bundled MapLibre fork for both renderers, including WebGL 2 on phones and tablets. The explorer, world, navigation and speed pages set their import map in `site/ui/host.js`. The SDK selects the renderer in `src/backend.ts`. Add `?renderer=webgl2` or `?renderer=webgpu` to `/map`, `/world.html`, `/navigation.html` or `/speed.html` to compare. The explorer still shows its WebGL preview first and hands over to either renderer. The standalone scene (`TiltshiftMap`) has no WebGPU path.
 
 ## Structure
 

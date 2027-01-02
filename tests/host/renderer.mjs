@@ -19,17 +19,22 @@ const cases=[
   ['the world','/world.html?'+place,'webgpu'],
   ['the drive','/navigation.html?local','webgpu'],
   ['the speed test','/speed.html','webgpu'],
-  ['a phone','/map?'+place,'webgl2',{screen:phone,build:'npm'}],
-  ['an explicit choice','/map?renderer=webgl2&'+place,'webgl2',{build:'npm'}],
+  ['a phone','/map?'+place,'webgl2',{screen:phone}],
+  ['a tablet','/map?'+place,'webgl2',{screen:{...phone,viewport:{width:1024,height:768},deviceScaleFactor:2}}],
+  ['an explicit choice','/map?renderer=webgl2&'+place,'webgl2'],
   ['an automatic choice by name','/map?renderer=auto&'+place,'webgpu'],
   ['a phone that asks','/map?renderer=webgpu&'+place,'webgpu',{screen:phone}],
-  ['Firefox','/map?'+place,'webgl2',{build:'npm',setup:()=>Object.defineProperty(navigator,'userAgent',{value:'Mozilla/5.0 Firefox/150.0'})}],
-  ['Safari 27.2','/map?'+place,'webgl2',{build:'npm',safari:'27.2'}],
+  ['Firefox','/map?'+place,'webgl2',{setup:()=>Object.defineProperty(navigator,'userAgent',{value:'Mozilla/5.0 Firefox/150.0'})}],
+  ['Safari 27.2','/map?'+place,'webgl2',{safari:'27.2'}],
   ['Safari 27.2 that asks','/map?renderer=webgpu&'+place,'webgpu',{safari:'27.2'}],
   ['Safari 27.3','/map?'+place,'webgpu',{safari:'27.3.1'}],
   ['Safari 28','/map?'+place,'webgpu',{safari:'28.0'}],
-  ['a web view','/map?'+place,'webgl2',{build:'npm',safari:''}],
-  ['no WebGPU','/map?'+place,'webgl2',{build:'npm',setup:()=>Object.defineProperty(navigator,'gpu',{value:undefined})}],
+  ['a web view','/map?'+place,'webgl2',{safari:''}],
+  ['no WebGPU','/map?'+place,'webgl2',{setup:()=>{
+    Object.defineProperty(navigator,'gpu',{value:undefined});
+    // WebGL-only browsers also lack WebGPU constructors and usage constants.
+    for(const key of Object.getOwnPropertyNames(window))if(key.startsWith('GPU'))Reflect.deleteProperty(window,key);
+  }}],
   ['no adapter','/map?'+place,'webgl2',{setup:()=>{GPU.prototype.requestAdapter=async()=>null;}}],
   ['a broken adapter','/map?'+place,'webgl2',{setup:()=>{GPU.prototype.requestAdapter=()=>Promise.reject(Error('simulated'));}}],
   ['a silent driver','/map?'+place,'webgl2',{setup:()=>{GPU.prototype.requestAdapter=()=>new Promise(()=>{});}}],
@@ -40,9 +45,9 @@ await session(async(browser,origin,family)=>{
     const create=browser.newPage.bind(browser);
     browser.newPage=async options=>{const page=await create(options);await page.addInitScript(safari,'27.3');return page;};
   }
-  const run=async([name,path,backend,{screen=desktop,build='fork',setup,lose,safari:version}={}])=>{
+  const run=async([name,path,backend,{screen=desktop,setup,lose,safari:version}={}])=>{
     const page=await browser.newPage(screen),errors=watch(page),hosts=[];
-    page.on('request',r=>{if(/maplibre-gl\.mjs/.test(r.url()))hosts.push(r.url().includes('maplibre-webgpu')?'fork':'npm');});
+    page.on('request',r=>{if(/maplibre-gl\.mjs/.test(r.url()))hosts.push(new URL(r.url()).pathname);});
     if(version!==undefined)await page.addInitScript(safari,version);
     if(setup)await page.addInitScript(setup);
     if(lose)await page.addInitScript(()=>{
@@ -57,7 +62,7 @@ await session(async(browser,origin,family)=>{
     await settle();
     const state=()=>page.evaluate(()=>[map.tiltshift.backend,map.tiltshift.getStats().errors]);
     assert.deepEqual(await state(),[backend,0],name);
-    assert.deepEqual([...new Set(hosts)],[build],name+' loads one MapLibre build');
+    assert.deepEqual([...new Set(hosts)],['/maplibre-webgpu/maplibre-gl.mjs'],name+' loads only the bundled MapLibre build');
     if(lose){
       await page.evaluate(()=>device.destroy());
       await page.waitForFunction(()=>map.tiltshift.backend==='webgl2');

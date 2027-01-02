@@ -2,10 +2,10 @@
 // include cache hits and are not proof of a second download.
 import assert from 'node:assert/strict';
 import {once} from 'node:events';
-import {session,watch,webgpu} from '../engine.mjs';
+import {session,watch} from '../engine.mjs';
 import {server} from '../../scripts/serve.mjs';
 
-const host=webgpu?'/maplibre-webgpu/maplibre-gl.mjs':'/maplibre-gl.mjs';
+const host='/maplibre-webgpu/maplibre-gl.mjs';
 await session(async(browser,_origin,family)=>{
   const paths=[];
   const app=server();
