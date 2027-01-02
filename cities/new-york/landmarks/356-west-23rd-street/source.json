@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/356-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "356 West 23rd Street (356 W 23rd St), Chelsea walk-up co-op. NYC footprint in pack metres is 7.661 by 22.968 at -28.304 degrees, rectangular to within 3 mm. Used that outline to centimetre precision over PLUTO's nominal 25 by 96 ft. Ground at local zero. Survey command 191 anchor (-0.03,0.01) alone in 2 m square replacement. CityGML faces displaced about +0.53 across and -0.75 along local Y relative to footprint. Registered front to +11.484 and corrected rear terrace break to -7.02, maintained 3.3 m extension, 17.7 m main roof (58.57 ft footprint attribute gives 17.85 m) and 4.2 by 2.4 m west bulkhead to 20.2 m. Both levels meet planned 358 at X -3.83 and 354 at +3.83, the latter shared to Y -9.86. No adjacent custom mesh yet. Tile -2_1 command 187 anchor (-7.47,-0.02), east edge -3.32 to -3.29. Cut only inside 356 along west boundary through Y 10.76, retaining 358's rear overrun outside parcel. Command 194 anchor (7.62,1.36), west edge +4.34 to +4.38 leaves temporary narrow gap until planned 354 aligns. No change to street line. Estimate storey divisions, stucco and stone tones, ironwork, shallow garden fence and planting, rear brick, terrace openings and rails, roof vents, skylight, plant and parapet details. No lettering or copied imagery.\n\nFinal wall check, 2027-01-02. The block includes 358 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96282, BIN 1013372, BBL 1007460072",
+      "use": "Photogrammetric perimeter, axis, center and 58.57 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460072",
+      "use": "356 West 23 Street, single C6 building, five floors, 14 residences and nominal frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96282, BIN 1013372",
+      "use": "Level 3 tile -2_1 command 191, three roof planes and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640677, BIN 1013371",
+      "use": "Shared boundary check against planned adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640677, BIN 1013371",
+      "use": "Generated party wall alignment and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592268, BIN 1013378",
+      "use": "Shared boundary check against planned adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 592268, BIN 1013378",
+      "use": "Generated party wall alignment and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/356-west-23rd-street/1216",
+      "use": "CityRealty building profile checked January 2027, extant five-story 14-unit Chelsea cooperative at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/10737/356-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark 2026–27 property report, abbreviated address alias and single walk-up identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/09/21231906/356-West-23rd-Street-Entrance.jpg",
+      "use": "Corcoran via 6sqft, published 2016. Number 356 over black grille at right, lanterns on squared stone jambs, barred garden windows and fenced hedge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/c/c9/c9a0cd3c875b9cb88b48de2aa1ad66b0591e7ea7/356-west-23rd-street-00.jpg",
+      "use": "CityRealty street elevation, capture year unknown, accessed 2027. Three pale bays above coursed base with segmental caps, short top sashes, dark consoles and roof railing. Lower red neighbor to viewer right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/9b/9bdb002f5f95578e795366b96f405415dc3043b5/356-west-23rd-street-03.jpg",
+      "use": "CityRealty terrace photograph, year unknown, accessed 2027. Timber-colored deck, brick parapet with pale coping and iron fence, glazed opening. Exact openings uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394115–394117 columns 308743–308746. South side of 23rd, east of narrower roof, pale flat surface with dark front rectangle, transverse raised western section, scattered rear fixtures and lower garden end. Qualitative only."
+    }
+  ]
+}
