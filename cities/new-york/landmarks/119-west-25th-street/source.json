@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/119-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "AFIAA markets 125 West 25th Street, tax address 119, one 1906 loft on block 801 lot 24. Map projection of photogrammetric vertices gives 30.74 x 27.75 m at -28.982 degrees with west 3.59 x 5.55 and east 3.13 x 4.47 m recesses. PLUTO depth describes a deeper lot. Simplified collinear points within 1 cm. Mask 3 m square over command 5 anchor (0.03,0), no cut. CityGML displaced about +0.56,-0.75 m in street axes, corrected to footprint for both meshes. Planned 127 shares x=-15.46 outside west recess to y=13.36. Its temporary generated faces at x=-14.91 to -14.87 intrude 0.55-0.59 m up to 48.6 and 52.2 m, pending full replacement. East generated 8 m neighbor starts around x=15.28 at front and recedes to 15.30, no adjustment. No neighboring masks. Survey main roof 45 m, side cores 48.2/48.6 and stepped upper roof 49.5 m, equipment envelope around footprint height 50.09 m. Simplified core jogs, estimated roof equipment, parapets, penthouse glazing, rear and side window distribution, storey spacing, ornament and lobby depth. Street photos inform appearance only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 439560, BIN 1015007",
+      "use": "Photogrammetric plan, orientation, placement, mask and 164.35 ft height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008010024",
+      "use": "One O6 building, 12 floors, 1906, tax address 119 West 25 Street.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439560",
+      "use": "Matched survey roof contours and elevations in 3/-1_1 command 5.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 246791, BIN 1015006",
+      "use": "Shared west boundary with planned 127 West 25th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 246791",
+      "use": "Check temporary generated overlap at west wall in 3/-1_1 command 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/125-west-25-street/",
+      "use": "PincusCo, 2026 financing entry connects 119 and 125 on same parcel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://afiaa-us.com/property/125-w-25-st/",
+      "use": "AFIAA property page, accessed 2027. Market name, 2015 renovation, glazed base over three levels, roof deck and canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://afiaa-us.com/wp-content/uploads/2024/03/125W25_02.webp",
+      "use": "AFIAA, uploaded 2024, capture unknown. Street view up east corner shows red brick, warehouse windows and low adjoining building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://afiaa-us.com/wp-content/uploads/2024/03/IMG_9859-1024x683.jpg",
+      "use": "AFIAA, 2024 upload, capture unknown. Upward street photograph shows steel grid lights, dark lintels, small rosettes between center bays and fixtures on base cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenbarnre.com/wp-content/uploads/2017/05/125-gallery-1.jpg",
+      "use": "GreenBarn Investment Group, 2017 upload path, capture unknown. Street oblique shows hanging canopy at right and broad center curtain wall, tall pale neighbor at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenbarnre.com/wp-content/uploads/2017/05/125-gallery-2.jpg",
+      "use": "GreenBarn Investment Group, 2017 upload path, capture unknown. Front elevation photograph shows five raised center arch heads, narrow end windows and dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenbarnre.com/wp-content/uploads/2017/05/125th-hero.jpg",
+      "use": "GreenBarn Investment Group, 2017 upload path, capture unknown. Detail photo shows seven ornaments per central spandrel and divided casements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394120-394122 columns 308767-308769. Pale roof with open front strip and equipment concentrated west, low east neighbor, circular tank roofs belong to neighbors. Qualitative only."
+    }
+  ]
+}
