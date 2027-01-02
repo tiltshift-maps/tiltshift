@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/102-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "102–106 Wooster Street, one 1891 condominium with 104 residential entrance and 102 retail address. The MapPLUTO lot (75 by 100 ft nominal, seven floors) and 94 ft footprint roof field do not describe the stepped section. Used all NYC footprint vertices in the pack plane, 22.99 m frontage at -122.426 degrees, 30.39 m north depth and 34.80 m maximum south depth. Five visible street stories with tall transomed base and setback penthouse, without assuming two extra street floors. CityGML suggests 8.8 m court roof, 26.3–26.6 m main terraces, 29.1 m dividing volume, 29.7 m mechanical rim and 31.3 m T-shaped addition. Simplified 25.9 m equipment bed to main deck, estimated plant top 32.18 m including fan caps at both levels. Corrected survey tiers by approximately -0.71 m along frontage and -0.60 m in depth to fit surveyed plan. Replacement isolates command 300 at local zero. Planned 100 Wooster meets south wall within tile rounding, 93 Greene beyond rear foot. Keep north wall on common line with pending 108 Wooster and clip only generated 302 intrusion inside that edge, near x -12.03 to -11.31. No adjoining custom mesh. Inferred court windows, skylights, roof fittings, terrace finishes, shop division, trim profiles, fire escape and story spacing. Photo colors and details interpreted qualitatively, no lettering.\n\nFinal wall check, 2027-01-02. The block includes 108 Wooster Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 941764, BIN 1007638",
+      "use": "Target footprint, position, facade line and height check, MapPLUTO BBL 1005007504. Shared boundaries checked against DOITT 702096, BIN 1007639 (108 Wooster), DOITT 651879, BIN 1007637 (100 Wooster) and DOITT 647841, BIN 1007673 (93 Greene).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005007504",
+      "use": "Lot identity, age, floor count and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 941764",
+      "use": "CityGML tiers via tile 3/-2_-4 command 300. Compare adjoining survey surfaces of DOITT 702096 and DOITT 647841 for registration and clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/soho/104-wooster-street/2801",
+      "terms": "reference-only",
+      "use": "CityRealty listing updated 2026, five stories, eight residences and 102 and 106 aliases for 104 Wooster."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/e7/e7a135bd4c41a62bff043617153bb860896ae87c/104-wooster-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior, capture year unknown. Oblique view of buff rusticated piers, flat light lintels, divided red sash, deep cornice, central repeated rounded escape platforms with diagonal stairs and narrow arched center entrance."
+    },
+    {
+      "kind": "reference",
+      "url": "https://judsonrealty.com/wp-content/uploads/2021/02/102WoosterLeased-1170x785.png",
+      "terms": "reference-only",
+      "use": "Judson Realty 102 Wooster retail photo, 2021 upload path, capture year unknown. Dark stairs, banded pale piers, maroon paired doors, tall transom grids, projecting beam and low escape landing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://judsonrealty.com/property/102-wooster-street/",
+      "terms": "reference-only",
+      "use": "Judson Realty, 102 Wooster storefront identity and rear skylight context."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/about/cpc/831928.pdf#page=22",
+      "terms": "reference-only",
+      "use": "NYC Planning Exhibit F, LPC correspondence on 102–106 Wooster and separate Greene frontage, historic five-story nine-bay elevation."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308744–308747 rows 394198–394200. Dark stepped central roof with lighter edges and small fixtures, split front terraces, strip lights at rear, low glazed court and framed plant at south. Separate tank visible on neighboring property."
+    }
+  ]
+}
