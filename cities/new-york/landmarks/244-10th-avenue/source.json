@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/244-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "244 Tenth Avenue (244 10 Avenue), a five-story 1910 walk-up with retail. NYC corners projected in pack metres give 7.548 by 15.908 m, frontage azimuth 208.98 degrees, about 120 m². The polygon agrees with PLUTO's nominal 25 by 50 ft building rather than the deeper 80 ft lot. NYC roof 60.43 ft (18.42 m), modeled to CityGML 15.6 m main and 18.5 m raised south-side tier, about 4.33 by 6.24 m. After undoing the generated shift of about 0.55 m toward the rear and 0.75 m toward W 24th, both meshes use the actual footprint. Only command 3 at local (-0.03,0) is replaced. Planned 246 meets the footprint on the left looking in. Clip the strip inside 244 from that line to x=-2.98 where generated 246 extends to about -3.02. South commands 26 and 27 meet within tile rounding at x=3.74 to 3.80 and stay. No adjoining custom mesh. Estimated story spacing, three-bay sash sizes, dark trim and cornice divisions, ironwork, awning color, parapets, rear openings and small rear plant. Shop arrangement follows 2024 evidence, current branding and any subsequent refit omitted. Original geometry only.\n\nFinal wall check, 2027-01-02. The block includes 246 Tenth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 695482, BIN 1012781",
+      "use": "BBL 1007220002. Photogrammetric corners, placement, 60.43 ft roof and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220002",
+      "use": "244 10 Avenue, one C7 building, five stories, 1910. Lot depth distinguished from building depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 695482, BIN 1012781",
+      "use": "BBL 1007220002. Matched generated roof tiers and replacement anchor in 3/-2_2/3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 713369, BIN 1012782",
+      "use": "BBL 1007220003. Shared north wall check with planned 246 Tenth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 713369, BIN 1012782",
+      "use": "BBL 1007220003. Generated south edge in 3/-2_2/4, for intrusion clip only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 462291, BIN 1076125",
+      "use": "BBL 1007220001. South party wall comparison, front section 3/-2_2/26.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1118327, BIN 1076863",
+      "use": "BBL 1007220001. South party wall comparison, rear section 3/-2_2/27.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whereueat.com/r_gallery_images/rgallery-28717/202406250941271811.jpg",
+      "use": "WhereYouEat, Paradise Market Place gallery 28717, 2024 upload. 244 on projecting ochre awning, left stone doorway, two display lights and recessed right shop entry. Red brick, three upper openings above and black fire escape landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/aedf9a2b678169d290722bea8cc3aa06-full.webp",
+      "use": "StreetEasy / Zillow, 246 Tenth Avenue #5R listing photograph, capture year unknown. Right edge shows 244 beside the mansard, same projecting market sign, four residential rows with dark stepped heads, stacked iron platforms and diagonal flights, heavy bracketed flat cornice with recessed panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/244-10-avenue-new_york/5e",
+      "use": "StreetEasy, unit 5E rented August 2026. Confirms residential address and continued fifth-floor use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.seamless.com/menu/10-ave-finest-deli-244-10th-ave-new-york/11170032",
+      "use": "Seamless, undated menu for 10 Ave Finest Deli corroborates current retail address at 244, formerly photographed as Paradise Market Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto, level 20 rows 394106–394108 columns 308736–308738. Second frontage north of W 24th, between blue-covered roof and corner pair. Light raised rectangular element and shadow, irregular equipment toward yard. Qualitative only."
+    }
+  ]
+}
