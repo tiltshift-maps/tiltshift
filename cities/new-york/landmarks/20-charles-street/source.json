@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/20-charles-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "20 Charles Street (20 Charles St), Manhattan. No alternate facade address found. PLUTO reports one 1846 dwelling altered in 2014, three floors over the visible garden level. Its nominal 20 by 60 ft building dimensions differ from the mapped exterior. The projected NYC polygon controls, 6.275 by 15.826 m at 10.977 degrees along Charles, rectangular within millimetres. The 42.68 ft roof converts to 13.01 m. Use this for the main deck with CityGML's 13.6 m line for the parapet, and its 7.4 m rear tier for the last 3.3 m. Shift the generated shell about 0.91 m streetward and 0.06 m east along the row back to the footprint. Both levels meet planned 22 on the footprint (generated neighbor falls short by about 0.03–0.07 m), and 16–18 within tile rounding on the east. No custom neighbor or material intrusion. Replace only the central anchor. Estimated floor spacing, ornamental profiles, stoop and rail dimensions, rear glazing, roof deck finish, access hatch and small services. No photographic measurements or copied imagery. Rail crest at 14.04 m estimated in both meshes. A 0.4 m point mask excludes the two overlapping tree symbols through the stair edge. Frame 320 keeps the phone camera clear of the opposite block.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 220339, BIN 1010845",
+      "use": "Photogrammetric plan, orientation, center and roof height for 20 Charles Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006110048",
+      "use": "Single A4 residence, address, age, alteration and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 220339",
+      "use": "Roof tiers and anchor from survey command 255 in tile 3/-2_-1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 159441, BIN 1010844",
+      "use": "Shared western wall check at planned 22 Charles Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 159441",
+      "use": "Check generated west wall offset at command 254.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 810121, BIN 1078135",
+      "use": "Eastern shared wall and front alignment check at command 266.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/713e06796d2661e509f4cadead36e582-full.webp",
+      "use": "StreetEasy / Modlin Group, 20 Charles Street house listing rented in 2026, exposure year unknown. Street photograph shows number 20, red brick, tall divided parlor pair, three middle windows, dark sash, brownstone portal, navy door with transom and high right stoop with patterned ironwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/d55c262b7e590a54bd567477a1ca87ab-se_extra_large_1500_800.webp",
+      "use": "StreetEasy, 16–18 Charles Street, capture year unknown. Separate frontal street photograph shows only the adjoining edge of 20 at far right behind the tree, confirming the transition from white brick to red, aligned facade and dark garden fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/20-charles-street-new_york/house",
+      "use": "StreetEasy 2026 rental record confirms house identity, continued use, terrace and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308742–308744 rows 394158–394159. Narrow dark roof with pale edge and lighter fittings between the stepped western roof and wide white eastern pair. Cluttered rear terrace band, individual equipment uncertain."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-trees",
+      "record": "Tile 3/-2_-1, tree points within 0.2 m of model-local (0.85, -10.75) at the 20 Charles stoop",
+      "use": "Two near-coincident generated trunk anchors intersect the left stair stringer. Suppress those points only with a 0.4 m square clear mask. No change to shared trees or buildings.",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
