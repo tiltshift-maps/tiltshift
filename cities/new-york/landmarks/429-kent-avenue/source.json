@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/429-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One full block, The Oosten (Oosten Condominium), 429 Kent Avenue including 60 South 8th Street. NYC polygon in pack metres is 7683 m², sides from SW 96.89, 72.49, 113.32 and 75.17 m, north edge bearing 8.72 degrees south of east. The 5 m square mask takes only command 26 (anchor within 0.02 m of centroid, nearest other generated anchor about 64 m, closest custom mask 35 m away). Freestanding, no boundary shifts or cuts. Use published 75 ft (22.86 m) as main roof over seven street levels and estimate a partial eighth to 26.32 m. PLUTO's nine floors and 2009 date disagree with exterior evidence, footprint year 2015 and 2016 completion photography. No CityGML tier in lookup. Interior court 64 by 32 m, landscaping, projecting fins, bay spacing, door positions, penthouse setbacks, guards and mechanical screens are original approximations. Small terrace furnishings and pool omitted. Photographs used only for visual understanding. Mechanical crown maximum 26.43 m at both levels. Close 9712 triangles and 6832 compressed bytes, overview 3268 triangles and 3241 bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1264364, BIN 3396741",
+      "use": "NYC building outline, centroid, mask and 75 ft roof. Checked against level 3 tile 4_-7 command 26.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021357508",
+      "use": "Brooklyn condo lot address, building and dwelling counts and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/oosten-condominium",
+      "use": "StreetEasy, current listings checked 2027. Oosten, 216 units, eight stories, both 429 Kent and 60 South 8th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.homes.com/building/the-oosten-brooklyn-ny/b-kfnmbcv7w9qr2/",
+      "use": "Homes.com building profile, undated. Kent lobby and South 8th secondary entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://northgatereg.com/properties/429-kent-avenue/",
+      "use": "Northgate 2023 property profile. Former lot 35 and four bounding streets including Wythe and South 9th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.fieldcondition.com/blog/2016/10/27/oosten",
+      "use": "Field Condition 2016 construction visit identifies corners, materials, address and two lobbies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413587916-18U3MQYV2LSPRYIT16D0/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. Kent and South 8th glass corner with projecting roof cap and glass guard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413648958-RE7VCDQ4H0DPWV7WP6W5/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. South 9th paired punched windows in reddish masonry alternating with four-storey divided glass projections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413625263-XIAVG8PMHMV6YN3X8ALX/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. SE six upper glass tiers, dark fascia over brick plinth, roof setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413675777-8JQXDBR8RDSU2G5U7KY9/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. Wythe end bronze vertical casing and thin glass parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413697609-ISI2QMT8HO60ZJ2WBLMM/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. Lobby dark portal with paired glazed doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413740751-E3NAFYQGB54R7WPNWK2E/image-asset.jpeg?format=1000w",
+      "use": "Field Condition, 2016. Court has pale masonry, repeated glass bays and planted center."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC Orthos, level 19 rows 197127–197129 columns 154419–154421. Tapered full block around open garden. Pale roof suites north, rows of transverse equipment screens north and south, open end decks and shorter screens on both avenue wings."
+    }
+  ]
+}
