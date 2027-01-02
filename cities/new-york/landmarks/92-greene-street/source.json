@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/92-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Mercer Greene, 92–94 Greene Street through to 109 Mercer Street. NYC 2005 year field, seven floors including two recessed levels. Projected footprint with collinear points simplified at centimetre precision, 15.18 m Greene and 7.17 m Mercer fronts by 61.22 m overall at -122.678 degrees. Use command 423 tiers in preference to single 104.17 ft (31.75 m) roof attribute. Greene 24.3/32.8/34.2 m and Mercer 25.6/32/36.8 m with 4.8 m dogleg court roof. Shift CityGML internal breaks approximately -0.70 local x and -0.60 y from paired edges, snap perimeter to footprint at both resolutions. Replace only anchor (0.008,-0.007). Cut inside lot along planned 96 Greene and 111 Mercer where generated walls intrude about 0.71 m. Retain true line opposite planned 109 Spring despite temporary 0.69 m survey gap. No extension to southern command 293. Original interpretation of pressed steel, end fluting, sash, storefront divisions, roof seams and terrace planters. Floor spacing, trim projections, court fenestration, service units and court lights estimated. Photos qualitative only.\n\nFinal wall check, 2027-01-02. The block includes 111 Mercer Street and 96 Greene Street. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996190, BIN 1087557",
+      "use": "Photogrammetric through-block outline, alignment, anchor, roof height cross-check and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004997505",
+      "use": "92 Greene Street condominium lot, seven floors, 2005 construction and nominal lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996190",
+      "use": "Tile 3/-2_-4 command 423 roof partitions and heights, court and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650305, BIN 1089337",
+      "use": "Check adjoining footprint edge against target on planned shared boundary for command 425.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650305",
+      "use": "Check generated wall and registration at command 425 for intrusion and separation.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 418263, BIN 1007601",
+      "use": "Check adjoining footprint edge against target on planned shared boundary for command 426.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 418263",
+      "use": "Check generated wall and registration at command 426 for intrusion and separation.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257052, BIN 1007622",
+      "use": "Check adjoining footprint edge against target on planned shared boundary for command 411.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 257052",
+      "use": "Check generated wall and registration at command 411 for intrusion and separation.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 349081",
+      "use": "Check clearance to southern survey wall at command 293.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/67b4eeb2a3c8e368ac265dd6/94a89927-0739-40d8-932a-cb91e2caddc1/92-Greene-Street.jpg?format=750w",
+      "use": "ZDG LLC, capture year unknown. Greene elevation with seven sash bays across four residential rows, rounded columns, paired broad displays around a central entry and a dentilled pale cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/67b4eeb2a3c8e368ac265dd6/a7f495dd-26ac-4595-94b7-72c0a37818ff/IMG_0234.JPG?format=750w",
+      "use": "ZDG LLC, capture year unknown. Mercer view between red and green neighbors, three openings, divided middle sash, fluted outer piers and narrow right entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.zdgllc.com/residential/9294-green-street",
+      "use": "ZDG project gallery grouping both street photographs under 92–94."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?page_id=58",
+      "use": "Joseph Pell Lombardi Architect, 92–94 Greene Street through-block design, court and enameled steel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/mercer-greene-92-greene-street/34421",
+      "use": "CityRealty current condominium identity, 109 Mercer entrance and sixth-floor setback. Completion dates vary, use municipal year field."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308746–49 rows 394199–203. Broad Greene terrace and pale irregular service roof beside darker ribbed field, shadowed gap above low link, narrower Mercer block with long raised strip. No image measurements."
+    }
+  ]
+}
