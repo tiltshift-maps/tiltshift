@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/44-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "44 West 22nd Street, historic block 823 lot 67, now condo lot 7504. NYC footprint 7.53 x 27.70 m at -28.853 degrees, rather than PLUTO lot frontage. 1851 building with 1893 metal front and 2005 alteration recorded. Five street stories plus recessed sixth. Use CityGML rear 7.5 m, center 21.2 m and front 18.2 m roof planes instead of the single footprint height of 65 ft (19.81 m). Correct tile offset about +0.54 across and -0.74 along local Y back to survey, breaks at -6.70 and +7.90. Mask only anchor (0,0.04). West wall x -3.766 matches pending 46 from y -13.85 to 12.19, ignoring its temporary generated intrusion of ~0.55 m. East generated face x 4.33 will give way to 40's custom projection (1.36 m² intersection). Fit x 3.73 with five shallow recesses to 3.59 around trim, retaining street line. No cuts. Estimated story spacing, cream metal relief, simplified balcony and cornice, wood shop, rear glazing, terrace and plant including 22.29 m maximum. Roof equipment and rear lights uncertain in shadow.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 494058, BIN 1087505, BBL 1008237504",
+      "use": "Site, plan, height check, original year and replacement anchor. Adjoining boundary check at 46 West 22nd (DOITT 627754, BIN 1015547).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008237504",
+      "use": "Address, six stories, class and alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 494058, BIN 1087505, BBL 1008237504",
+      "use": "CityGML roof levels and setbacks in 3/0_0 command 125. Offset checks against 46 West 22nd (DOITT 627754, BIN 1015547) and 40 West 22nd (DOITT 765839, BIN 1015545).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://besenpartners.com/wp-content/uploads/2022/12/44-west-22nd-street.png",
+      "use": "Besen Partners, 2022 upload, capture unknown. Cream bracketed frieze, second floor transoms and right shop door beside lower dormered neighbor.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/ea/eaf7cce536073f98511b0b8e9f08c25705b87a32/44-west-22nd-street.jpg",
+      "use": "CityRealty, undated. 44 on left lobby transom, wood doors and display base, rusticated edges and top columns.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/chelsea/44-west-22nd-street/37621",
+      "use": "CityRealty building identification and penthouse listing, checked 2027.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 854–855 (1989), historic lot, conversion, metal front, central balcony and grouped windows.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308768–308770 rows 394132–394134. Shadowed narrow roof west of twin tank building, front terrace, elongated east housing and small central caps. No large tank apparent on 44.",
+      "terms": "reference-only"
+    }
+  ]
+}
