@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/474-greenwich-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "474 Greenwich Street, six-story Tribeca loft co-op historically called The Ranch. Trust dates construction to 1893 vs city year 1900. NYC footprint projected with pack scale, collinear vertices simplified within 2 mm, 17.262 by 23.284 m at 82.353 degrees. Main roof 80.95 ft (24.67 m), tower 29.2 m, about 2.84 by 4.6 m from command 119. Corrected CityGML roughly +0.90 m along frontage and +0.26 m inward to real footprint, keeping tower flush. The 2 m square mask contains only anchor (0.02,-0.02). No cuts. South wall meets planned 472 for 22.76 m (temporary generated gap 0.89-0.92 m). North front meets command 135 within 2 cm for 10.4 m. At north rear 2.28 m shared with planned 506 Canal, generated command 121 intrudes up to 0.91 m below 7.8 m pending replacement. No adjacent custom surface. Original estimated floor spacing, trim, sash divisions, paired iron escapes and storefront. North openings approximate, rear inferred. Roof paving, skylights, condensers and parapets schematic, no photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194392, BIN 1010334",
+      "use": "Target outline, orientation, center and 80.95 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005950041",
+      "use": "Target address, D4 use and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194392",
+      "use": "Tile -3_-4 command 119 roof and headhouse planes, offset check and mask.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681981, BIN 1010335",
+      "use": "472 Greenwich common south edge check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681981",
+      "use": "Command 117 temporary south gap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 455290, BIN 1010332",
+      "use": "506 Canal shared back corner check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 455290",
+      "use": "Command 121 low roof intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1034213, BIN 1083534",
+      "use": "Command 135 north front party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/01/0115515ffc43f8e23a60af4c34f02e0e45c269e5/474-greenwich-street.jpg",
+      "use": "CityRealty, capture year unknown. Oblique street photograph shows buff brick above lower north neighbor, sparse side windows, raised central shaft, twin opposing black stairs and red brick south neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecatrust.org/wp-content/uploads/2014/07/North-Tribeca-Extension.7.6.pdf#page=78",
+      "use": "Tribeca Trust, 2014 report, image 81, capture date unknown. 474 Greenwich block 595 lot 41, 1893 warehouse. Frontal photo shows seven transomed wood bays, missing fifth opening on second story, four pairs of round heads and patterned parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/9681098-474-greenwich-street-4n",
+      "use": "StreetEasy listing history, former nickname The Ranch, loft co-op and rooftop deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://manhattancondohq.com/buildings/474-greenwich-street",
+      "use": "Manhattan Condo HQ, continued co-op identity and sales through 2026."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto level 20 rows 394198-394200 columns 308718-308720. Rectangular roof south of angular Canal lots, narrow gap west, street-edge bulkhead near center, divided dark decks, glazed-looking strips and groups of pale mechanical units toward southwest and north. Qualitative only."
+    }
+  ]
+}
