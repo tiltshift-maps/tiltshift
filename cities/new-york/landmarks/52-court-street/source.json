@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/52-court-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-storey commercial survivor of the Marble Buildings row, facing east-southeast. NYC photogrammetric plan simplified along collinear seams to 6.587 by 19.156 m, axis 70.12 degrees CCW along frontage. Roof 49.29 ft (15.02 m), estimated vent top 16.055 m. PLUTO confirms one building, four floors (1855 in city records vs circa 1852 LPC). Both meshes retain shared footprint lines at ±3.294 m. Tile 0/-11 anchor 23 within 0.03 m of origin, 2 m square replacement only. Planned 50 Court command 18 temporarily intrudes 0.80–0.85 m from north at both 49.7 and 53.3 m sections, hiding part of right trim. Planned 56 Court command 41 leaves 0.80–0.85 m south gap at 27.8 m. Generated fronts about 0.42 m streetward. Neither taller wall clipped. Estimates include 0.83 m upper recess, story breaks, parging tones, store fittings, rear openings, roof parapet, two small service boxes and stack. Store treatment evokes photographed configuration without claiming current tenant or signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592861, BIN 3002550, BBL 3002650049",
+      "use": "Court frontage, plan, ground-relative roof height, replacement and position, tile 0/-11 command 23.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002650049, Brooklyn block 265 lot 49",
+      "use": "Commercial use, address and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49529, BIN 3002549",
+      "use": "50 Court Street north common wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 12173, BIN 3397831",
+      "use": "56 Court Street south common wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49529 (50 Court Street) and DOITT 12173 (56 Court Street)",
+      "use": "Compare generated adjoining walls and roof levels in tile 0/-11 commands 18 and 41.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2013/03/52-Court-Street-1.jpg",
+      "use": "Brownstoner, published 2013. Full elevation between taller commercial buildings, broad capped cornice, two three-window tiers above projecting shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2013/03/52-Court-Street-2.jpg",
+      "use": "Brownstoner, published 2013. Number 52 on shutter housing beside narrow awning, two window coolers in center group, incised courses, gently crowned lintels and bracketed sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/6328d626d6fd2d25c7c1569c_52%20Court%20Street%20v2.pdf#page=1",
+      "use": "Kassin Sabbagh Realty, 2022 publication, photograph date unknown. Number 52, 56 to left, narrow right entry and matching second-floor openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2449.pdf#page=36",
+      "use": "NYC LPC Borough Hall Skyscraper Historic District, 2011, confirms lot 49, parged marble, replaced cornice, low extension and historical row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.photoreal52.com/",
+      "use": "PhotoReal business site, undated. Continued use of 52 Court Street as second floor address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308771–308773 rows 394322–394324. Narrow dark roof immediately south of large pale corner complex and north of bright roof at 56. Appears flat with small lighter patches, equipment indistinct in deep shadow."
+    }
+  ]
+}
