@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/31-east-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Parkwood, 31–33 East 28th Street. One 1913 building, 12 floors above grade plus set-back duplex level. Use the photogrammetric rectangle (13.874 by 25.946 m, -28.924 degrees in pack coordinates, squared within 2 mm) over PLUTO nominal 45.83 by 98.75 feet. Footprint roof 151.53 ft (46.19 m) taken as a check under the cornice. Use tile 3/1_1 command 3 CityGML levels 47.2 front, 47.4 rear, 51.0 penthouse, 51.3 west and 50.4/54.4 m east. Shift roof breaks about -0.55 local X and +0.75 Y from decoded registration, fitting sides and street to the footprint. Front and rear corners match both planned lots within 1 cm laterally. Temporary generated 29 intrudes 0.55–0.57 m to 17.5 m front and 12 m rear, 35 up to 0.04 m to 11.6 m. No cuts. Mask only around command 3 (+0.02,+0.01), nearest flank anchors -10.88 and +10.11. Rose Hill projection about 4 m behind before balconies. Floor spacing, relief, colors, glazing, rear openings, east balcony placement, terrace rails, mechanical fittings and dark roof array are estimates. Assume solid party walls above adjoining roofs. No lettering or textures taken from photographs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "BBL 1008587501. Center, orientation, four wall lines and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008587501",
+      "use": "BIN 1016902, DOITT 146402. Address, class, age, lot figures and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 146402, BIN 1016902",
+      "use": "BBL 1008587501. Six registered roof planes and replacement anchor in tile 3/1_1 command 3.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 760671, BIN 1016901",
+      "use": "Check west party wall against 29 East 28th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 760671, BIN 1016901",
+      "use": "Check temporary generated projection of 29 at tile 3/1_1 command 11.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 200670, BIN 1016903",
+      "use": "East party wall check against 35 East 28th Street and tile 3/1_1 command 4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-parkwood",
+      "use": "StreetEasy, current condo name, address and penthouse listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/45285687/31-E-28-St-New-York-NY-10016/",
+      "use": "PropertyShark, 31–33 address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/the-parkwood-31-east-28th-street/review/31364",
+      "use": "CityRealty review, three limestone levels, beige brick, east balconies and duplex terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/88051b95f3e139db12565f9d2bc5a53f-se_extra_large_1500_800.webp",
+      "use": "StreetEasy via Zillow, capture year unknown. Upward street photograph shows paired dark sashes in three bays, diamond relief, bracketed bands beneath top pair of floors and crown with four raised ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f0/f0948afeb396b138b3012851c3114d8dfc4e9a3c/the-parkwood-31-east-28th-street-00.jpg",
+      "use": "CityRealty, year unknown. Oblique full facade between lower neighbors, 31 left and 33 right with lanterns flanking a central glazed shop, light pilasters and transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4e/4e7992bb23c9769cf6cbc8bd981e521fa6b69c4b/the-parkwood-31-east-28th-street-01.jpg",
+      "use": "CityRealty, year unknown. Bedroom photograph shows narrow separate sash windows and balcony balusters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 columns 308790–308792 rows 394123–394126. Narrow roof between shadowed lower neighbors, separate front flank housings, higher transverse middle with dark segmented strip, reddish rear terrace. Qualitative only."
+    }
+  ]
+}
