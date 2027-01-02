@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/537-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "High Line 537, 537 West 27th Street. NYC photogrammetric plan rotated -29.03 degrees, 38.48 m wide and 21.84–22.67 deep, straight runs consolidated to centimetres. PLUTO 125 ft frontage agrees approximately; listed 55 ft building depth does not describe the low rear extension. Footprint roof 60.21 ft (18.35 m), modeled deck 18.27 with coping at CityGML 18.9. Level 3 -2_2/99 has rear planes 6.1, 12.2, 15.5 west and 15.4 east, cores 21.1 and 23.1 m. Simplified small jogs and squared core edges. Registered roof vertices shifted about -0.54 along street and +0.74 m inward to footprint. Shared west x -19.36 from y -11.13 to 7.35 then neighbor steps away 2.20 m. Planned 547 replaces temporary 22.6 m generated face x -18.82 to -18.78 (0.54–0.58 intrusion to y 6.61). East x 19.12 clears generated 533 at 19.65 by 0.53 m, 11 m high. No cuts. 4 m square mask only around 99 anchor (-0.03,0). Estimate twelve street bays by repeating visible portion, tall retail divisions, floor spacing, brick relief, colors, parapets, rear openings, ventilation, furnishings and plant positions. No photo dimensions. Final close 14,481 triangles / 11,320 compressed bytes, overview 3,420 / 3,247. Both retain the 23.1 m maximum and identical room choices; overview drops fine sash divisions, chairs and fan details. Tested frame 320, pitch 30 and bearing 47 to clear the opposite roof and show canopy and sidewalk in portrait.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1111726, BIN 1088520",
+      "use": "Photogrammetric perimeter, alignment, roof datum and replacement site.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006990009",
+      "use": "2011, five floors, single building, address and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1111726",
+      "use": "Tile -2_2 command 99 anchor, roof tiers, setback depths and bulkheads.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 317859, BIN 1012403",
+      "use": "547 West 27th shared edge and rear jog from planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 317859",
+      "use": "Command 95 west generated wall intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 816668, BIN 1012405",
+      "use": "Identify eastern footprint at command 94 for exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 816668",
+      "use": "Command 94 east wall clearance and height check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tavroscapital.com/our-portfolio/high-line-537/",
+      "use": "Tavros project page, undated. Name, 2011, retail and 28 residences."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/high-line-537",
+      "use": "StreetEasy, live listing history checked 2027-01-02. Address, rental identity and continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bers.nyc.gov/assets/buildings/pdf/ll88.pdf#page=49",
+      "use": "NYC DOB CY 2024 covered buildings, cross-check street names 547, 537 and 533 in lot order only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tavros.wpenginepowered.com/wp-content/uploads/2018/08/tavros-real-estate-highline-537-chelsea-image3.jpg",
+      "use": "Tavros street close-up, 2018 upload path, capture unknown. 537 on projecting dark canopy, narrow stepped brick bands, asymmetric mullions and solid black lower inserts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/95/954da5014e98c4f230abb24184e5b960b1fbbaf8/high-line-537-537-west-27th-street.jpg",
+      "use": "CityRealty street photograph, year unknown. Four tiers of deeply set square windows over tall glazed bays, narrow opening immediately right of 537 canopy then two wider shops, thin dark coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tavros.wpenginepowered.com/wp-content/uploads/2018/08/tavros-real-estate-537-highline-chelsea-gallery.jpg",
+      "use": "Tavros terrace view, 2018 upload path, capture unknown. Pale deck and cushions, low brick perimeter with black cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394095–394098 columns 308734–308736. Pale terrace along street east of white roof, cluster of two prominent enclosures toward rear edge, smaller end equipment, shadowed lower middle between raised rear ends."
+    }
+  ]
+}
