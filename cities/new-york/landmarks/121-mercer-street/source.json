@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/121-mercer-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "121 Mercer Street, 1879 five-story loft cooperative. NYC footprint projected in city metres gives 7.604 by 25.406 m, frontage angle 57.322 degrees, intermediate collinear points simplified. Use surveyed outline over PLUTO nominal 93 ft depth and city year over conflicting listing dates. Roof 79.04 ft (24.09 m), estimated maximum vent 24.95 m at both scales. No separate CityGML roof in 429. In local axes the 2 m square mask takes only anchor (0.009,0.025). No adjacent custom mesh. Both scales meet pending 119 Mercer and 104 Greene at the common footprint edges. Generated 427 at (-7.55,0.00) ends at x -4.53 to -4.49, leaving a temporary 0.69–0.72 m gap. Generated 431 at (10.14,21.97) reaches x 3.07–3.10, so a narrow shell cut inside our northeast edge trims only its intrusion. Both generated street ends project about 0.6 m farther out. Mercer frontage unchanged. Floor spacing, iron profiles, escape, colors, rear openings, roof lights and services are estimates. No signs or copied surfaces.\n\nFinal wall check, 2027-01-02. The block includes The SoHo Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 302121, BIN 1007615",
+      "use": "Photogrammetric perimeter, orientation, 79.04 ft roof, 1879 date and replacement of tile -2_-4 command 429.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990027",
+      "use": "121 Mercer Street, one five-story D0 building, age and residential use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 416620, BIN 1007616",
+      "use": "119 Mercer common southwest wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137991, BIN 1007605",
+      "use": "104 Greene common northeast wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 416620",
+      "use": "Check generated wall clearance at 119 Mercer, tile -2_-4 command 427.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 137991",
+      "use": "Check intrusion of generated 104 Greene in tile -2_-4 command 431.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/121-mercer-street",
+      "use": "Roebling Team building guide, undated. Confirms single 121 Mercer identity, Jardine cast iron loft co-op and five residences."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/31/3133760414361317c49c695253e2a479e035e4a5/121-mercer-street-00.jpg",
+      "use": "CityRealty 121 Mercer Street exterior, capture year unknown. Three openings across, left and middle paired doors, round shafts, narrow stacked central escape and heavy cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnq-H27wroC28gOtTfhjkyIpKGH4AyX24i3jIvU8_cK7McKbFfIWyjan7XGM7gHt7XHw_lKjtO47Yvr70_7wB9CKQnWZthtM-LjZvhW5Vtry24mkPD6ucXo-17cZRGAm5EPuMhM6f3DXA/s640/DSC_1912.JPG",
+      "use": "Daytonian in Manhattan, 2017 article on 117–119 Mercer, DSC_1912. At right the next building is 121, with rusticated base edge, recessed pilaster panels, pale warm iron, projecting sills and finely spaced dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNhrg2VjTr7mMA_2HW2UNLAUMKVSRxMA7F7qENhVODYM3lWvVhzjCmL6uOumyPeh8RMmsAFiJtgA1S2qU4L2Zp4GfQQsjkWRBngHQAGKeEyG686nV-rw6OhehIL9QDCbCawzAO17kS8Zs/s640/117-119+mercer.JPG",
+      "use": "Daytonian in Manhattan, 2017, 117–119 Mercer. Right edge shows the adjoining 121 loft windows and how its cornices step against the red brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirYsb-363oyeyC-Q1ohEycJMGiCYQbBROYTV1d7O66VCau5WiyaBT7F22Uwq_9XsH3baBw1VqntPgPQ7Po57jh5NMssUBnzBbb_qj_9zI5sSpaDG8-DIMc-6wqtEbMR2Evj8nNPsFzqo4/s640/DSC_1918.JPG",
+      "use": "Daytonian in Manhattan, 2017 Rouss Annex article, DSC_1918. Left margin shows right-hand display bay of 121 against the wider 123–125 frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394199–394201 columns 308748–308750. Footprint center in tile 308749/394200. Narrow pale roof between the taller complex and the tank side, three dark square features interpreted as roof lights, rear clutter and a gray street edge. Neighbor tank excluded."
+    }
+  ]
+}
