@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/125-remsen-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1857 two-family conversion in Brooklyn Heights per NYC records. Three stories over a raised basement. Footprint projected at pack scale gives 7.812 by 15.073 m, bearing along frontage 109.52 degrees, nominal PLUTO 25 by 50 ft on 25 by 100 ft. Roof 53.2135 ft (16.22 m), estimated chimney cap 17.32 m. Tile 3/-1_-10 #302 anchor within 0.02 m of center. Only that anchor masked. Both meshes retain all four corners. Planned 123 shares both west vertices exactly. Its temporary CityGML #338 projects about 0.43 m across the boundary (about 6.4 square metres), with front about 0.8 m streetward. East 127 footprint within 0.013 m but generated #305 starts about 0.40 m clear and extends about 0.8 m streetward. Keep small rendering seam rather than extend onto neighbor. No clipping or adjustment. Street trim and stoop project beyond main wall. Door and steps partly obscured, proportions, colors, rear openings, roof hardware, skylight interpretation and heights above membrane estimated. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843329, BIN 3002071",
+      "use": "Target BBL 3002490009, exact corners, roof height and command 302 anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490009",
+      "use": "125 Remsen Street, building count, residential class, floors and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 84518, BIN 3002072",
+      "use": "123 Remsen shared western line, BBL 3002490010.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 84518",
+      "use": "Generated western projection in command 338, temporary overlap check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 134231, BIN 3002070",
+      "use": "127 Remsen east boundary check, current BBL 3002490006.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 134231",
+      "use": "Generated eastern face in command 305, clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00249/0009.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photo labeled 125 Remsen Street, Brooklyn block 249 lot 9. Three straight-headed bays, dark projecting cornice with four brackets, tall dark opening with transom at right. Tree and caption obscure lower entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00249/0008.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s, looking toward 127. Left of the segmental windows of 127, the right side of 125 has short upper windows with supported sills and a broad projecting entrance hood."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://arielpa.nyc/assets/img/news/press-834.png",
+      "use": "Ariel Property Advisors, published April 2026 for 123 Remsen. Immediately right of its white quoins are the first two bays of 125, warm brownstone, flat stepped lintels, tall dark parlor sash and close-set dark cornice blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/5525/12705283643_16e33df3da_b.jpg",
+      "use": "Mateox on Flickr, February 2014, 123 Remsen. Right edge shows adjoining 125 with the dark corner console and brackets under the parlor lintel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bhsbrooklyn.org/our-history",
+      "use": "Brooklyn Heights Synagogue history distinguishes adjacent 127 from its main building. Address context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394315–394317 columns 308765–308767. Narrow light roof east of much deeper dark 123, west of green patches on 127. Pale front, grayer rear with small clusters, rectangular feature toward west and interrupted east edge. No photo measurements."
+    }
+  ]
+}
