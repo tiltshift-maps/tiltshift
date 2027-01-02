@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/79-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Knickerbocker Building, 79–83 Fifth Avenue / 2–4 East 16th Street. One office building completed 1906. Photogrammetric outline in local metres, collinear points combined and axes rounded to centimetres at -28.66 degrees. 32.49 m on Fifth by 48.61 m on Sixteenth (PLUTO lot 106.5 by 159 ft), with a 2.90 by 5.63 m east shaft and 0.99 m south step. Roof field 238.62 ft (72.73 m). Use 16 facade stories per PLUTO and LPC breakdown plus partial upper addition to reconcile LPC summary of 17. Tile 3/0_-1 anchor 175 within 0.02 m of origin, isolated by 4 m square. West and north CityGML edges about -23.4 and 15.39 vs -23.94 and 16.14, so shift roof breaks about -0.55,+0.75 m locally and snap exterior to NYC footprint at both levels. South wall at -16.35 meets planned 73 Fifth from x 6.51 to 14.26. Existing generated south walls near -17.1 leave temporary clearance. Keep surveyed gap to 7 East 15th (-15.73 vs -15.36) and preserve low eastern neighbor. No custom adjacency or cuts. Simplified CityGML terraces 52.9, 68.9–69, 72.5–73 m with raised service roofs 74.4, 76.3, 77.9 and tank envelope 78.3 m. Upper south slot follows survey. Equipment, tank profile, rooftop finishes, store glazing, floor spacing, side windows, colors, relief and shaft ties estimated. No signs or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "BBL 1008430045, photogrammetric perimeter, placement, roof height and target mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008430045",
+      "use": "79 5 Avenue, BIN 1016079, DOITT 758561. Check frontage, depth, age, use and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "BBL 1008430045. Roof planes and anchor from tile 3/0_-1 command 175, corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 360889, BIN 1016069",
+      "use": "73 Fifth Avenue planned common south edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 697038, BIN 1016071",
+      "use": "7 East 15th Street planned rear clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 457542, BIN 1016078",
+      "use": "Eastern neighbor clearance, tile 3/0_-1 command 180.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 489191, BIN 1016070",
+      "use": "Southwest neighbor check, tile 3/-1_-1 command 226.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 489191, BIN 1016070",
+      "use": "Southwest generated roof boundary at command 226.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 360889, BIN 1016069",
+      "use": "South party wall offset check, tile 3/-1_-1 command 135.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 697038, BIN 1016071",
+      "use": "Southeast clearance check, tile 3/0_-1 command 167.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 174–177 and East 16th cross-listing, block 843 lot 45. Name, addresses, 1904–06 construction, limestone, brick and terra cotta, five and eight bays, paired vs four-window tiers, removed cornice and east shaft. Historical description only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://79fifth.com/",
+      "use": "Building leasing site, current office identity at 79 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nmrk.com/properties/79-fifth-avenue-new-york-lease",
+      "use": "Newmark retail listing, 2025 brochure listing and change of corner retail occupancy on east side of Fifth. Storefronts generalized."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://79fifth.com/wp-content/uploads/2024/11/casual-collage-1.jpg",
+      "use": "79 Fifth leasing site, 2024 upload, capture date unknown. Corner street photograph shows pale piers, dark stacked loft glazing, coursed base and projecting belts on both fronts. Ignore marketing highlight on upper stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkbranding.com/wp-content/uploads/2014/03/79-Fifth-Avenue-The-Knickerbocker-Building-768x1024.jpg",
+      "use": "Landmark Branding, 2014 publication, capture date unknown. Street detail of numbered Fifth entry with dark double doors, tall transom and pendant relief within squared stone frame."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308767–308771 rows 394149–394153. Pale corner roof with recessed middle, lower strip toward Fifth, south tank and service heads, long plant along north, lower adjacent roofs east. Qualitative only."
+    }
+  ]
+}
