@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/258-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One building at 258–260 Fifth, displayed as 260 after the entrance and architect's project. PLUTO calls it 258 5 Avenue (1900, O6, twelve floors). Geographic basis is the NYC footprint 30.658 m deep by 14.661 m along Fifth at -29.304874 degrees, rounded to mm. Height_roof 162.6 ft (49.56 m) checks the CityGML main deck at 49.4 m. Command 176 front and sides are displaced about +0.55 X and -0.74 Y in local metres. Registered them to the footprint, carrying the 9.5 m rear step (main rear x -12.55) and 5.2 by 4.98 m south roof house to 56.4 m with them. A 3 m square mask selects only 176 near (0,0). No neighboring cuts. Low rear base alone terminates at the existing 173 wall around x -14.75 instead of -15.33, allowing its 59.2/63.2 m wall to remain continuous. Planned 256 and this footprint meet at the avenue, diverging to about 0.20 m at the back of 256. Keep y -7.33, including above the 25 m wall apart from a shallow inset for side glass. Generated 175 at y -8.07 to -8.29 and its two higher 27.5/28 m roofs are clear. Temporary wider seam until 256 integration. Custom 262 tower is separate with articulated face, nearest y 7.44 close and 7.48 overview across base, middle and roof height, so keep y 7.33 and leave its recesses open. Fifth Avenue Hotel clear of rear corner at map precision. Estimated floor spacing, ornament, entrance finish, lot-line and unseen rear openings, parapets, light roof panels, vents and occupancy. No assumption of a particular current tenant. Photos for qualitative comparison only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 718674, BIN 1015732",
+      "use": "Target outline, center, orientation and roof check on BBL 1008300042.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300042",
+      "use": "258 5 Avenue, one O6 building, twelve floors and recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 718674",
+      "use": "Three roof tiers and relative positions from command 176 in 3/0_1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 688131, BIN 1015731",
+      "use": "256 Fifth south boundary comparison only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 688131",
+      "use": "Check south clearance and roof projections of command 175.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 506581, BIN 1015735",
+      "use": "Identify rear neighbor at command 173.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 506581",
+      "use": "Rear wing contact with existing generated survey surface.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://landmarkbranding.com/wp-content/uploads/2015/03/260-Fifth-Avenue.jpg",
+      "use": "Landmark Branding, March 2015. Five sash axes above a large central show window, alternating outer hoods, bold bracket course, lighter upper brick and three arched attic openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2c/2ca081578c84b30923f25491444c0547ef1dede3/260-fifth-avenue-00.jpg",
+      "use": "CityRealty, date unknown. Oblique street photo looking up Fifth shows twin tall portals beside numbered 256, narrow south window groups separated by blind masonry and projecting roof house."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.zarolat.com/260fifthavenue",
+      "use": "Studio Zarolat, undated. Renovation and surviving right entrance identified as 260 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1008300042&taxyr=2024",
+      "use": "NYC Finance assessment, identity check only. Property 258 5 Avenue has owner and billing address using 260 Fifth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC Orthos, level 20 columns 308783–308785 rows 394118–394121. Narrow long deck immediately south of tower construction, elevated south block between light roof patches, darker rear equipment and open longitudinal roofing. Crane obscures portions."
+    }
+  ]
+}
