@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/397-bridge-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "397 Bridge Street, Brooklyn. Nine-story 1906 office loft, historical store address 399. Footprint in city metres 13.04 across Bridge by 28.21 deep, depth axis -2.95 degrees, roof 119.546 ft (36.44 m). Used polygon over nominal PLUTO dimensions. Tile 3/1_-11 command 143 has a local anchor (0.03,0.02), alone in 3 m square mask. CityGML 36.8/39.7 m planes sit about 0.17 east and 0.91 south in building axes. Aligned the L to the footprint, kept 39.70 m top and used footprint main height. Both custom neighbor meshes checked. Below 13 m follow Avalon garage north edge at local y 6.55 to 6.665 and Offerman y -6.515 with a 0.27 by 0.16 m relief around projecting southwest trim, leaving street line unchanged. No cuts. Upper walls use survey rectangle. Floor divisions, colors, ironwork, arch profiles, storefront recesses and side bay widths estimated. North and rear windows inferred. Two circular roof features interpreted as short capped cylinders on plinths, identity, heights and service details uncertain. No graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 165100, BIN 3000286, BBL 3001450006",
+      "use": "Photogrammetric outline, position, angle, roof height and replacement of command 143.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 165100, BIN 3000286, BBL 3001450006 (3/1_-11/143)",
+      "use": "Registered roof planes and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001450006, DOITT 165100, BIN 3000286",
+      "use": "Brooklyn block 145 lot 6, address, office class, construction year and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ualny.com/properties/397-bridge-street",
+      "use": "United American Land, undated. Owner confirms nine floors, offices and cross streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6120a0ee951598a3e0440967/61d34d16bef6157a139404d0_119850848_10158650996296100_7480391251436033853_n.jpeg",
+      "use": "United American Land, year unknown. Oblique street photo shows 397 on left glass canopy, broad side openings between pale piers, bracketed black crown and dark transomed base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2020/03/downtown-brooklyn-ghost-sign-hanover-drugs-397-bridge-street-sdv-2020-3.jpg",
+      "use": "Susan De Vries, Brownstoner, 2020. Frontal photograph shows two loft bays, rusticated center pier, belt cornice above fourth floor, two shallow arches and three large upper brackets beside garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2020/03/downtown-brooklyn-ghost-sign-hanover-drugs-397-bridge-street-sdv-2020-2.jpg",
+      "use": "Susan De Vries, Brownstoner, 2020. Storefront close view shows recessed double glass doors, dark framing and vertical pulls."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/history/ghost-sign-brooklyn-downtown-399-397-bridge-street-hanover-drug/",
+      "use": "Brownstoner, 2020. Historical 399 storefront alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bodyrok.com/studio/downtown-brooklyn/",
+      "use": "BODYROK studio listing confirms ongoing use of 397 Bridge Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/04/partiful-bodyrok-leases-397-bridge-street/",
+      "use": "Commercial Observer, 2025. Recent leases in renovated former factory."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/06/397-bridge-st-exterior.jpg",
+      "use": "Commercial Observer, 2018. Renovation illustration only, small side windows superseded by owner photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394325–394327 columns 308789–308792. Light roof east of Bridge between dark garage terrace and Offerman, raised northwest volume, paired tan round tops separated by white unit along north, clear southern strip. Visual only."
+    }
+  ]
+}
