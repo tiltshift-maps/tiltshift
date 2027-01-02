@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/13-old-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "No. 13 only, the four-story mixed-use middle house in the 11–15 Old Fulton Street row. NYC records give 1839 and a 2013 alteration. Footprint projected into city metres with collinear subdivisions collapsed, 228.91 m², 7.54 m frontage at −36.545 degrees, sides 32.58 and 28.15 m to an oblique rear line. PLUTO's 24.5 ft frontage and 91 ft building depth are checks only. Main roof 42.0818 ft (12.83 m). No separate roof planes in tile -1_-8 command 16. Estimated 14.61 m deep upper block, 4.05 m rear extension, rear windows, trim, iron stairs, vents and condenser bank (maximum height about 13.6 m). Only the anchor at local (0,-0.02) is replaced. Planned walls follow NYC outlines at both scales with 11 Old Fulton then 4 Water on the left, 15 Old Fulton on the right and 11 Front behind. No custom neighbor present. Generated CityGML walls are displaced approximately +0.65 across and −0.66 m along the lot in facade coordinates. Narrow inside cuts trim only the left and rear intrusions, retaining the correct facade and leaving the temporary gap at 15 for its planned replacement.\n\nFinal wall check, 2027-01-02. The block includes NYPD Brooklyn Property Office, 11 Old Fulton Street, and Fulton Ferry Landing Condominium. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 849969, BIN 3000075",
+      "use": "BBL 3000350008. Target position, party lines, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350008",
+      "use": "Address, age, floors and use. Cross-check frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 559903, BIN 3000076",
+      "use": "11 Old Fulton boundary and neighboring anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 559903",
+      "use": "11 Old Fulton generated wall offset and intrusion check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 588314, BIN 3000074",
+      "use": "15 Old Fulton boundary and neighboring anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 588314",
+      "use": "15 Old Fulton generated wall offset and intrusion check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190",
+      "use": "4 Water boundary and neighboring anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375",
+      "use": "4 Water generated wall offset and intrusion check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58291, BIN 3000080",
+      "use": "11 Front boundary and neighboring anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58291",
+      "use": "11 Front generated wall offset and intrusion check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/00c9e5b9c0e7aa765ca5547038f2101a-se_extra_large_1500_800.webp",
+      "terms": "reference-only",
+      "use": "The Agency via StreetEasy, 2025 listing for 3F (capture date unknown). Brooklyn Gifts between the displays, separate right-hand door marked 13 next to 15, green joinery, pale piers, divided cream sashes, black ironwork and pale projecting crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://2.bp.blogspot.com/_4vJbbbOAjRs/TJOKoomea1I/AAAAAAAAB18/KGiz_B1pEN8/s1600/IMG_1976.JPG",
+      "terms": "reference-only",
+      "use": "Preservator, Old Fulton Street, 2010 publication. Straight street view before restoration shows the middle house’s three-bay rhythm, shallower top windows and iron landings rising toward the right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://1.bp.blogspot.com/_4vJbbbOAjRs/TJOIBjLB8YI/AAAAAAAAB10/l0u2RIo8bW4/s1600/IMG_1974.JPG",
+      "terms": "reference-only",
+      "use": "Preservator, 2010 publication. Oblique view confirms a continuous brick street wall and slight upward cornice step at No. 15. Old hoarding and dark sashes superseded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/13-old-fulton-street-brooklyn",
+      "terms": "reference-only",
+      "use": "Four-story rental within 11–15 Old Fulton Street. Listing dates the complex to 2018, treated as modern redevelopment context."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brownstoner.com/brooklyn-life/starbucks-brooklyn-dumbo-13-old-fulton-street-opening/",
+      "terms": "reference-only",
+      "use": "2017 renovation of 13 and 15 beside the coffee shop at 11."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 rows 394281–394283 columns 308764–308767. Middle of three pale roofs, dark transverse service strip with small pale elements, long light rear reach beyond the end of No. 11 toward angled neighbor. Visual interpretation only."
+    }
+  ]
+}
