@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/120-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original through-block office loft at 120 East 23rd Street. NYC outline in city metres, -28.9 degrees, 30.14 m north and 22.55 m south fronts, 60.17 m depth, 3.09 m east recess. Collinear corners consolidated. Fit east wall to the two compiled 121 East 22nd meshes within centimetres (x 13.83 south to 13.87 north). No planned adjoining lots. Corrected generated roof registration about 0.54 m west and 0.75 m north in street axes. Replace only command 14 at local (0,-0.02). Narrow internal cuts on west edges remove intrusions up to 0.58 m from commands 11 and 2, whose anchors stay outside. Use joined CityGML 49.5 m deck, 24.1 m west shoulder and 52.1, 53 and 53.7 m housings over single footprint height 151 ft (46.02 m). PLUTO 12 stories. Estimated floor spacing, colors, relief, storefront glazing, side openings and especially 22nd Street elevation, school entrance and roof machinery. Three tanks interpreted from aerial with estimated tips 58.87 m. Illustrative room lighting. Flags, tenant graphics and lettering omitted.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 682475, BIN 1018032",
+      "use": "Constructed footprint, position, orientation and 151 ft roof cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008780065",
+      "use": "Address, single O3 office building, 1913, 12 floors, lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 682475, BIN 1018032",
+      "use": "Tile 3/1_0 command 14. Anchor, tiers and roof housings.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 778298, BIN 1018012",
+      "use": "Tile 3/1_0 command 2. Southwest party wall intrusion only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 202972, BIN 1080808",
+      "use": "Tile 3/1_0 command 11. Northwest party wall intrusion only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1290461, BIN 1018013",
+      "use": "East boundary check against the existing 121 East 22nd custom mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:23rd_St_Lex_Av_15_-_120_East_23rd_Street.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, March 2018 street photograph. Rightmost portal numbered 120, three-story light stone base, four dark multi-light groups per level, warm gray piers, isolated windows in exposed west brick wall. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://williamsequities.com/wp-content/uploads/2024/11/120East23rd.png",
+      "use": "Williams Equities, November 2024 upload, capture year unknown. Frontal photo shows seven shaft rows, pale relief spandrels, projecting belt above ten, four triplets of segmental arches and raised pier caps. Low canopy over second bay from left. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394140–394143 columns 308787–308790. Broad north roof with framed equipment, narrower south roof with long east housing, triangular cluster of three round tops, east court by white neighbor. Qualitative only, no tracing or pixel measurement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/120-east-23rd-street-manhattan",
+      "use": "LeaseMark address cross-check for 114–120 East 23rd and 115–119 East 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theecole.org/news/final-letter-from-jean-yves-laurence-philippe-big-news/",
+      "use": "The École announcement of dedicated 22nd Street school entrance and occupancy of second and third floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/01/convene-lease-120-east-23rd-street/",
+      "use": "Commercial Observer 2026 leasing report confirms continued identity at 120 East 23rd. The Aperture refers to a venue within it."
+    }
+  ]
+}
