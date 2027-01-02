@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/118-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Brooklyn Heights mixed-use brownstone, 1860 per PLUTO. Four upper rows above a low storefront level as photographed. NYC photogrammetric corners in pack metres give 7.358 by 16.904 at -20.056 degrees, centered on the building instead of the tax lot. Roof 58.345 ft (17.784 m), represented by 17.78 m crown over an estimated 17.32 m membrane. Intermediate points collinear to rounding. Shared NYC lines retained at both scales. Tile -1_-10 anchor 440 within 0.03 m of center, neighbors 437 and 438 over 7 m away. West generated wall comes about 0.40–0.42 m inside with front about 0.80 m back. Narrow shell cut inside 118 removes just that intrusion. East generated wall sits about 0.41–0.46 m outside and 0.83 m back. Leave that temporary seam for planned 120 to meet the footprint. No existing custom contact. Estimated floor divisions, projections, palette, rear openings and low roof curbs. No separate rear extension assigned.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 267491, BIN 3002064, BBL 3002480033",
+      "use": "Survey corners, placement, orientation, roof height and replacement of tile -1_-10 command 440.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480033, BIN 3002064, DOITT 267491",
+      "use": "Brooklyn address, 1860 year, four reported floors and mixed use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 742925, BIN 3002063",
+      "use": "West common wall with 116.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 612407, BIN 3002065",
+      "use": "East common wall with planned 120.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 742925",
+      "use": "Check west intrusion in generated command 437 for shell clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 612407",
+      "use": "Check generated command 438 offset at planned east party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mmimageservice.azurewebsites.net/api/image/property/3c2cc338-921f-4cf4-9dfa-91bfd22774fc/L",
+      "use": "Marcus & Millichap, 20 May 2025, frontal photo. Three brownstone bays, short attic between dark projecting cornices, two smaller balconies at left and a broad entrance hood at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mmimageservice.azurewebsites.net/api/image/property/3c482c19-c86f-4827-9c5f-e5b6b1ed61b3/L",
+      "use": "Marcus & Millichap, 20 May 2025, oblique street photo. Paired segmental bistro openings below gridded parlor windows, raised window hoods and console brackets. Number 116 visible on neighboring shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marcusmillichap.com/properties/183387/118120-montague-street",
+      "use": "118–120 Montague offering groups two distinct buildings. Only 118 here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses/saketumi-asian-bistro",
+      "use": "Montague Street BID identifies Saketumi Asian Bistro at 118."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://inhabit.corcoran.com/local-next-door-brooklyn-heights-with-vicki-negron/",
+      "use": "Corcoran uses Sake Tumi for the same address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394313/308762",
+      "use": "NYC OTI 2024 orthophoto, north up with surrounding tiles rows 394312–394314 and columns 308761–308763. Light flat roof south of Montague between deeper roofs, dark west-side feature and small secondary marks. Equipment types unclear. Visual comparison only."
+    }
+  ]
+}

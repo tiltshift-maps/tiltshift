@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/29-columbia-heights",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Panorama Brooklyn, former Watchtower complex, only the 25 Columbia Heights office building on Block 204 Lot 1 (tax address 29). Existing pre-conversion form. NYC footprint and PLUTO agree on 1924, one building with 12 reported floors. Municipal 143.37 ft (43.70 m) nominal roof. Plan in city metres about 101.69 by 27.05 including projecting cores, long axis -19.52 degrees. Collinear points condensed, orthogonal runs rounded to centimetres. CityGML displaced about +0.42 along and -0.84 across these local axes relative to footprint, corrected onto its lines. Roof faces guide 19 m Doughty terrace, 24.5–28.1 m east block, 29.3/29.4 m tower ledges, 32/35 m setbacks, 40.7–42.9 m upper plates, 46.8 m penthouse and 47.1 m core. Footprint takes precedence at grade. Small mask at command 270 (within 2 cm of origin), no adjoining party walls. Connector is separate survey geometry with its own anchor about 57 m west along the block, left in place including its generated underside. Invisible interface faces simplified. Estimated story divisions, recesses, white brick and concrete detailing, entrance and loading openings, parapets, fan housings and equipment. East and middle elevations and obscured lower bays inferred from survey tiers and visible rhythms. Night lights illustrative, not a claim of tenancy. No proposed addition, signs or murals. West shoulders share a simplified 29.3 m ledge. Recessed crown gallery, corner caps, louver panels and roof vents interpreted. Separate survey connector appears solid to street level in the renderer. Overview drops small trims, blades and mullions but retains the room choices and 47.1 m maximum. Close 13466 triangles / 7856 compressed bytes, overview 1544 triangles / 2527 bytes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 318201, BIN 3001479",
+      "use": "BBL 3002040001. Photogrammetric outline, location, roof height check and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002040001",
+      "use": "DOITT 318201, BIN 3001479. Lot address, single office structure, construction year and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 318201, BIN 3001479",
+      "use": "BBL 3002040001. Fourteen roof faces in New York 3/-1_-9 command 270, heights and stepped roof extents.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 191396, BIN 3335922",
+      "use": "Opposite building command 272, only to check span termination at the generated wall across Columbia Heights.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1264289, BIN 3795005",
+      "use": "Existing connector 3/-1_-8 command 33. Check interface on Columbia Heights, leave its separate mass and anchor untouched.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/panorama-brooklyn-25-30-columbia-heights-plans-residential-conversion-expansion-iconic-skybridge-come-down/71345",
+      "use": "CityRealty, February 2026. Identifies 12-story 25 and separate 30, historic use and proposed conversion, source of NYC Planning photographs below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/features/future-nyc/what-1m-can-buy-brooklyn-heights-5-projects-pipeline-including-repairs-bqe/73766",
+      "use": "CityRealty September 2026 follow-up describes conversion under review."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/160074673/25-columbia-heights/",
+      "use": "SKYDB 2026 address aliases only, 17–27 Columbia Heights, 16–46 Doughty Street, 2–10 McKenny Street and 1–35 Vine Street. Use NYC records for year and floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1004x/webp/9/96/965ff40528b828bfa00740ac05c8b5e107ea78b3/panorama-brooklyn-25-30-columbia-heights.jpg",
+      "use": "NYC Planning via CityRealty 2026, capture year unknown. Park side, light stepped parapet, slit openings along upper middle wing above wide dark industrial glazing, slender corner windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1004x/webp/9/91/91ab28fc3b79626651d538fb93b5672e1e525992/25-30-columbia-heights-skybridge.jpg",
+      "use": "NYC Planning via CityRealty 2026, capture year unknown. Doughty corner, white painted brick, black transoms and mullions, projecting second-story belt, dark storefronts, shutter and two-tier enclosed arched link."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1004x/webp/0/06/06fe947bb2d9d223796aa0d0059610c82c29eb69/25-30-columbia-heights-dumbo.jpg",
+      "use": "NYC Planning via CityRealty 2026, capture year unknown. From Fulton side, five broad bays between corner shafts, shallow arch heads, two upper ranks and recessed crown below rooftop volume."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, 2024 orthophoto L20 rows 394283–394288 columns 308762–308767. West high block with four corner caps and large rectangular roof house, narrow connection west, stepped long central roofs and pair of fans, divided lower east end. Visual checks only."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/11-front-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "NYPD Brooklyn Property Office, an E9 two-storey warehouse beneath the Brooklyn Bridge. The bridge is separate and stays intact. NYC footprint in pack coordinates covers 3659.6 m², Water frontage 74.77 m running 2.64 degrees south of east, Dock side 62.30 m and Front return 18.91 m. Roof field 36.54 ft (11.14 m), using CityGML levels 11.2, 7.0 and 5.4 m including coping. Removed collinear survey vertices. Shifted tier junctions approximately 0.12 m west and 0.92 m north from generated roof corners, extending to exact perimeter at both scales. Western slope meets planned 4 Water and 13, 15 and 17 Old Fulton along the city line. Commands 14 and 16 touch by less than 0.04 m² each at tile rounding, no substantial intrusion to cut. Command 21 also retained. Only command 13 anchor (+0.019,-0.013 m) inside 3 m square replacement. Existing bridge crossing triangles start above 27 m in both meshes. Original estimates include window spacing (14 main Water and 13 Dock bays), shutters and loading locations, sash grids, obscured sides, stair and finish details, parapet depth, gravel, service housings and vent sizes to 13.07 m. Deck obscures central roof. No signs reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58291, BIN 3000080, BBL 3000350021",
+      "use": "Photogrammetric perimeter, centroid, roof and status for the target",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350021, DOITT 58291, BIN 3000080",
+      "use": "Brooklyn block 35 lot 21, 11 Front Street, two floors, E9, 1938 and alteration in 2018",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58291, BIN 3000080, BBL 3000350021",
+      "use": "Roof levels and junctions and anchor check via new-york/3/-1_-8/13",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190 (4 Water) / DOITT 849969, BIN 3000075 (13 Old Fulton) / DOITT 588314, BIN 3000074 (15 Old Fulton) / DOITT 677148, BIN 3000073 (17 Old Fulton) / DOITT 846698, BIN 3329414 (command 21)",
+      "use": "Check western boundary and nearby generated anchors on tile -1_-8, commands 27, 16, 15, 14 and 21 respectively",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375, BIN 3391190 (4 Water) / DOITT 588314, BIN 3000074 (15 Old Fulton)",
+      "use": "Check neighboring roof planes for interference only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/site/nypd/services/vehicles-property/property-clerk-locations.page",
+      "terms": "reference-only",
+      "use": "NYPD lists Brooklyn Property Office at 11 Front under the bridge, across from the bus stop."
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/11-front-street-brooklyn",
+      "terms": "reference-only",
+      "use": "Address context only. Other lot addresses 11–19 Front, 22–40 Dock and 14–36 Water, Brooklyn Bridge designation."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_View_from_Brooklyn_side.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons street photograph, January 2024. Left along Water opposite St Ann’s at Old Dock, long dark red brick wall, roll-up corner opening, shuttered lower windows with pale sills, small projecting units and gridded upper openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://3.bp.blogspot.com/-GNlA3h-s_R8/V1eBY6Qu8fI/AAAAAAAACgY/xEJhchBGGGIqLFsruAbUyJW0LgJgwhDZwCLcB/s1600/Number-One-Front-Street-Grimaldis-One-Front-Street.jpg",
+      "terms": "reference-only",
+      "use": "Brooklyn Relics, No. 1 Front Street article published June 2016, capture year uncertain. Far right beyond 5–7 Front, raised blue entry, black side stair, green-grey multi-light window and brickwork with pale coping beneath bridge."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Br%C3%A9ck.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons street photograph November 1982, right of tavern. Historic red-brown stepped return, small divided openings and curved green roof hoods. Used only alongside more recent evidence."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI orthophoto 2024 level 20 rows 394279–394284 columns 308765–308769. Diagonal bridge over pale gravel, two green covers southwest, lower western strip, round vent and rectangular installation near northeast corner. Recess behind Front Street neighbors."
+    }
+  ]
+}

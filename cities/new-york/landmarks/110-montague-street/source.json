@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/110-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Brooklyn Heights Historic District walk-up with two levels of shops and three upper residential rows. No alternate building number established. NYC footprint at -73.99511465, 40.69479925 rotated -20 degrees gives 7.98 m frontage and 23.49 m overall depth including slight rear splay. PLUTO nominal 17.37 m depth agrees with the main block. CityGML main plane 17.3 m above grade (footprint height 17.46 m), 17.2 m deep, rear 6.29 m at 3.7 m. Corrected tile 442 displacement of about +0.44 m across and -0.82 m along local axes back to footprint vertices at both scales. Shared western edge to y -9.36 meets planned 108, generated wall within rounding. East shares the footprint with 112 but its generated model sits about 0.42 m east. Preserve the true line and leave the small survey seam. Only anchor (0.018, 0.034) falls in the 2 m square replacement, neighbors (-7.66,2.30) and (7.79,-2.13) retained, no cuts. Historical parapet, windows and ironwork assumed substantially retained. Estimated colors, floor splits, projections, stoop, retail fittings, rear fenestration, roof fixtures and stack maximum 18.39 m. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 302370, BIN 3002060, BBL 3002480029",
+      "use": "Photogrammetric perimeter, placement, orientation and 57.27077729 ft roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480029",
+      "use": "110 Montague Street, one five-floor C7 building, 1879 record, nominal 25 by 57 ft main body.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 302370, BIN 3002060, BBL 3002480029",
+      "use": "Tile 3/-1_-10 command 442, anchor and two roof levels, depth and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 400788, BIN 3002059, BBL 3002480028",
+      "use": "108 Montague common western line and command 445 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 301514, BIN 3002061, BBL 3002480030",
+      "use": "112 Montague shared eastern vertices and command 439 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 301514, BIN 3002061",
+      "use": "Check east wall registration and lower adjoining roofs against command 439.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_00248_0029.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1939–41 tax photo 248-29 BK. Three bays, stepped parapet, full top gallery over two shorter iron landings, raised door at right and barber above shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://huntershotandhipnyc.wordpress.com/wp-content/uploads/2016/04/img_3137.jpg?w=600",
+      "use": "Hunter’s Hot & Hip NYC, 2016 street photo. Number 110 on projecting canopy, right-side glazed shop door and higher barber entrance with dark iron rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/ChocolateWorks-420x277.jpg",
+      "use": "Brooklyn Heights Blog, 2020 street photo. Broad dark display left of door, brown coursed surround and fenced forecourt immediately beside brick 112."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/IMG_3513-420x315.jpeg",
+      "use": "Brooklyn Heights Blog, August 2026 photo of adjacent 112. At right edge 110 has a light striped canopy, brown wall and dark projecting ironwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thebha.org/civicrm/mailing/view/?id=1012&reset=1",
+      "use": "Brooklyn Heights Association November 2026 newsletter identifies The Brightwood at 110 Montague, confirming continued commercial use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.montaguebid.com/businesses/cutting-edge-barbers",
+      "use": "Montague Street BID directory, capture year unknown. Cutting Edge Barbers uses the same building address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI orthophoto 2024, level 20 rows 394312–394314 columns 308760–308762. Pale flat main roof with dark rectangular features, small equipment on lower rear roof, between darker 108 roof and long low 112. Fixture functions uncertain."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/98-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Hotel Bossert (Bossert Hotel), 98 Montague Street at Hicks through to Remsen, before conversion. NYC footprint in pack metres 23.55 by 58.88, -20.066 degrees with slight shear. Recentered CityGML approximately 0.42 m west and 0.82 m north in building axes to match footprint at both levels. Mask centered on command 211 (0.03,0), no cut. East edge x 11.75–11.80 meets generated Montague and Remsen walls at 11.77 and 11.80 within tile rounding. No adjacent custom mesh. PLUTO 12 floors interpreted as street wall, plus recessed floors for 14 overall. Footprint height 53.50 m compared with 54.1 m upper roof. Simplified CityGML tiers at 6.9, 46.9, 50.1, 54.1, 55, 55.7 and 58.9 m, omitting narrow seam strips. Tank placement on beveled house, cap, plant, finishes, cornice rhythm, floor intervals, inferred court and Remsen bays and canopy dimensions estimated. Historic canopy shown, omitting temporary sheds and unbuilt proposals. Overview keeps the iron surrounds and flat sill faces of all 216 principal shaft windows, with flat keystones on Montague. Fine sash bars and narrow service lights remain close details.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 555347, BIN 3002054",
+      "use": "City of New York photogrammetric footprint, center, street and party lines, height cross-check and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480015",
+      "use": "NYC Planning Brooklyn lot 15, block 248. Check address, hotel use, year and twelve main floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 555347, BIN 3002054",
+      "use": "NYC CityGML roof faces via new-york/3/-1_-10/211 for setbacks, light courts, height tiers and representative point.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 804041, BIN 3002053",
+      "use": "Check Remsen neighbor at command 436, eastern party line and mask clearance only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 470588, BIN 3002055",
+      "use": "Check Montague neighbor at command 447, eastern party line and mask clearance only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2026/07/brooklyn-heights-98-montague-street-hotel-bossert-june202025-sdevries-brownstoner-1.jpg",
+      "use": "Brownstoner, Susan De Vries, June 2025. Corner view shows narrow lights between large windows, patterned pale brick, projecting balconies, ornamented two-story crown and bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2018/08/hotel-bossert-brooklyn-heights-98-montague-street-awning-2017.jpg",
+      "use": "Brownstoner, awning photograph identified as 2017 by filename. Number 98, four round columns, radial fanlights, dark ironwork and rounded burgundy canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2026/07/brooklyn-heights-98-montague-street-hotel-bossert-july172026-sdevries-brownstoner-4.jpg",
+      "use": "Brownstoner, Susan De Vries, July 2026. Remsen and Hicks corner retains pale decorated upper base above temporary shed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2026/07/brooklyn-heights-98-montague-street-hotel-bossert-july172026-sdevries-brownstoner-2.jpg",
+      "use": "Brownstoner, Susan De Vries, July 2026. Montague construction signage confirms 98 and ongoing work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/interiors-renovation/hotel-bossert-98-montague-street-condo-conversion-plan/",
+      "use": "Brownstoner July 2026. Existing former hotel undergoing conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hotel_Bossert_Hicks_Montague_jeh.jpg",
+      "use": "Wikimedia Commons, Jim Henderson, 2010. Long Hicks elevation, arched lower bays and two levels of iron balconies, paired openings near ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/WSTM_Zefferus_0126.jpg",
+      "use": "Wikimedia Commons, WSTM Zefferus, 2008. Montague colonnade projects below central paired windows, simpler light east return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/bsa/downloads/pdf/decisions/189-12-BZ.pdf#page=2",
+      "use": "NYC BSA 189-12-BZ, block 248 lot 15 identity, full Hicks frontage and 14 story count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260623/98-Montague-Street.pdf#page=8",
+      "use": "NYC LPC, SLCE 2026. Bossert Hotel conversion identity and Montague/Hicks context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308757–308761 rows 394311–394315. Full Hicks block, recessed gray southern roof with eastward wings, lighter terraces to north, round tank near core and mechanical units at ends. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/09/brooklyn-hotel-bossert-ritz-carlton-condos-someraroad/",
+      "use": "Commercial Observer, September 2026. Confirms the existing 14-story Hotel Bossert at 98 Montague and announced Ritz-Carlton Residences conversion. Future design excluded."
+    }
+  ]
+}

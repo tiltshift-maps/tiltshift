@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/137-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "137 Montague Street, Brooklyn Heights Historic District. Both shop levels use 137. No separate building alias verified. One mixed-use building. PLUTO reports 1900, four floors and 20 by 58 ft, consistent with raised retail, three upper rows and an additional lower shop. Used the projected OTI polygon (6.077 by 17.399 m, -19.635 degrees, approximately 106 m² from vertices rather than the inconsistent shape_area field), retaining its slight skew and omitting collinear splits. Roof 57.5804 ft or 17.55 m, estimated stepped coping to 18.35 m. Local 2 m square mask catches only 398 at (0.014,-0.028), excluding 399 (-9.12,4.94) and 397 (6.00,3.83). Both levels meet pending 135 and 139 at footprint walls from street to rear. No custom adjacency. West generated wall within 3 cm, east CityGML shifted away about 0.43 m and forward 0.84 m, leaving a temporary gap. No cut or facade shift. Original detail estimates include the shop recess, compressed below-grade display (ground occludes descending steps), stair, floor divisions, brick relief, sash, AC, blind red side, inferred rear openings, dark membrane with an interpreted rooflight, flues and vents. No adjoining extension assumed. Two of nine front upper bays and one lower display lit plus seeded rear rooms in both meshes. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 654970, BIN 3001989",
+      "use": "Target BBL 3002430019. Placement, wall lines, roof and mask. Tile -1_-10 command 398.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002430019",
+      "use": "Brooklyn block 243 lot 19. Address, district, age, units and building dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 34363, BIN 3001990",
+      "use": "135 Montague west party line check, command 399.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 265896, BIN 3001988",
+      "use": "139 Montague east party line check, command 397.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 265896, BIN 3001988",
+      "use": "139 Montague only. Generated roof offset and clearance check, command 397.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.brooklyn-womens-exchange.org/",
+      "terms": "reference-only",
+      "use": "Brooklyn Women’s Exchange, current site with 2026 report. Confirms address and gift shop."
+    },
+    {
+      "kind": "reference",
+      "url": "https://locations.theupsstore.com/ny/brooklyn/137-montague-st",
+      "terms": "reference-only",
+      "use": "The UPS Store, current listing, undated. Same street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.prod.website-files.com/65fb48e5ea78f1e8215c5697/661ee97474d86c3205461cb3_UPS-Store---close-up-and-crop.jpg",
+      "terms": "reference-only",
+      "use": "Montague Street BID, The UPS Store photograph, undated after 2022 move. Number above left opening, four transoms, dark frames, black fascia, stacked shops, cream brick and connected sill."
+    },
+    {
+      "kind": "reference",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/BWE-Entrance.jpg",
+      "terms": "reference-only",
+      "use": "Claude Scales, Brooklyn Heights Blog, October 2022. Lower shop door left of recessed display, descending iron guard and black plinth."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2018/03/135-Montague-Street-1.jpg",
+      "terms": "reference-only",
+      "use": "New York YIMBY, 2018 publication, street photo looking at 135 with 137 at right. Exposed red side, three broader openings below narrower dark divided sashes, AC and pale facade. Older signage omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/848x/webp/d/d0/d0a7e5fb42046540f47c2b392fe9164e90f9fb1b/135-montague-street-034.jpg",
+      "terms": "reference-only",
+      "use": "Marin Architects via CityRealty, 2018 proposal illustration for 135, not a photograph. Secondary qualitative clue only for estimated steps on parapet and diamond belt on 137. No proposal geometry used."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308764–308766 rows 394312–394314. North-up. Short dark narrow flat roof just east of broad dark 135, pale rimmed rectangle and scattered small protrusions, longer rear runs to either side. Equipment identities uncertain."
+    }
+  ]
+}

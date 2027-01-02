@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/1-old-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Franklin House Hotel (1835), former Pete’s Downtown, now apartments over Shake Shack. One four-storey building at 1–5 Old Fulton, also 2 Water Street. The PLUTO lot and footprint identifiers agree. Used projected footprint vertices rather than inconsistent shape area field. Plan 18.69 by 20.02 m, Old Fulton running 36.54 degrees south of east. NYC roof 45.198 ft (13.78 m), consistent with the 14 m CityGML tier. Retained the L and 4.4 m low roof with approximately 12 by 4.32 m notch. In frontage coordinates the generated shell is displaced +0.66 m along and -0.66 m inward relative to the footprint. Shifted survey roof layout back to footprint at both levels. Command 19 anchor near (-0.03,0.01) alone inside 3 m square. No adjoining custom surface found. Planned 7 Old Fulton meets right edge at x=9.34 to 9.35 (temporary survey gap to x=10), 4 Water meets back from about x=-8.47 at y=10.01 (clip generated intrusion from y=9.32 inside parcel only). Estimated story divisions, metal trim, stair and door positions, Water Street and inner court bays, roof finish, chimney and vent details including 14.75 m maximum. No sign art.\n\nFinal wall check, 2027-01-02. The block includes Fulton Ferry Landing Condominium and 7 Old Fulton Street. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 752485, BIN 3000078",
+      "use": "Position, orientation, outer walls, mask and roof height for BBL 3000350012.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 752485, BIN 3000078",
+      "use": "Tile 3/-1_-8 command 19, upper L and low rear roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350012, BIN 3000078, DOITT 752485",
+      "use": "Address, year, building count and stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "7 Old Fulton Street shared side line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190",
+      "use": "4 Water Street shared back line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "Command 18 side offset check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375, BIN 3391190",
+      "use": "Command 27 rear intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/buildings/",
+      "use": "DUMBO neighborhood history, Franklin House Hotel identity, date and current restaurant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/120594/1-Old-Fulton-St-Brooklyn-NY-11201/",
+      "use": "Alias check only, Old Fulton address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/architecture/building-of-the-182/",
+      "use": "Brownstoner building history, Pete’s Downtown and Italianate cast metal details."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://shakeshack.com/location/dumbo-ny",
+      "use": "Shake Shack current DUMBO listing, 2 Water Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2025/04/image-4.png",
+      "use": "DUMBO NYC, 2025 publication, capture unknown. Weathered brick, nine top bays, mixed flat and triangular hoods, longer high iron landings and deep bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/06/shake-shack-opening-1-old-fulton-street-dumbo.jpg",
+      "use": "Brownstoner, June 2014 opening photo. Light piers separating muted grey-green door pairs, dark transoms, recessed corner and low ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2014/05/shake-shack-1-old-fulton-street-dumbo-52014.jpg",
+      "use": "Brownstoner, May 2014. Projecting display between paired leaves and stepped fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/generated/photo/2014/06/dumbo-shake-shack-1402678587.JPG/extralarge.jpg",
+      "use": "DNAinfo 2014, left two plain tall windows and narrow upper sash windows below the dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308763–308766 rows 394280–394282. Pale weathered roof returns along Water, dark recessed back by taller angular neighbor, scattered small projections and party line against narrower Old Fulton roof. Visual checks only."
+    }
+  ]
+}

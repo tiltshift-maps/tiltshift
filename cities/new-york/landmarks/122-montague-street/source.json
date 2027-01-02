@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/122-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "122 Montague Street, Brooklyn Heights Historic District. One 1849 mixed-use building on BBL 3002480035, five floors per PLUTO. NYC footprint reduced to its four corners (collinear splits omitted), 7.62 by 24.62 m, frontage facing N20E. PLUTO 25 by 81 ft corroborates. Footprint roof 52.855 ft (16.11 m) used as deck with 16.8 m CityGML street edge. Command 435 in frontage coordinates runs approximately x -3.39 to 4.23, y -13.11 to 11.50. Corrected by -0.42,+0.81 to footprint, preserving 14.36 m front block, 4.8 m low rear and 8 m partial east tier (3.74 by 4.30 m). Both meshes stop at x +/-3.81 for pending 120 and 124. Only central anchor near (0,-.03) replaced. Adjacent anchors (-7.81,2.25) and (7.36,-1.60) retained. West strip inside footprint clips generated 120 extending to x -3.37, including its shifted rear edge. East neighbor already aligned within tile precision. Sashes, rear openings, shop reveals, bands, blank signs, rail to 17.47 m, flues, roof lights and vents estimated by eye. No signage graphics or street furniture reproduced.\n\nFinal wall check, 2027-01-02. The block includes 120 Montague Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 319671, BIN 3002066",
+      "use": "BBL 3002480035. Placement, plan, frontage and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 319671, BIN 3002066",
+      "use": "BBL 3002480035. Roof tiers in tile 3/-1_-10 command 435.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480035, DOITT 319671, BIN 3002066",
+      "use": "122 Montague Street, BIN 3002066, DOITT 319671. Address, five floors, year and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 612407, BIN 3002065",
+      "use": "120 Montague shared west boundary and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 612407, BIN 3002065",
+      "use": "Command 438 survey intrusion along west wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 25645, BIN 3002067",
+      "use": "124 Montague shared east boundary and command 432 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/122-Montague-Street.pdf#page=5",
+      "use": "NYC LPC, November 2026 presentation, page 5. 1965 designation photograph shows the blank pale east return, three tiers of three upper windows, diminishing heights, lintels, string course and roof rail. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/122-Montague-Street.pdf#page=6",
+      "use": "NYC LPC, November 2026 presentation, page 6. Earlier Halstead photograph, capture year unknown. White brick, three broad second-floor openings with wide center and narrow flanks, separate right entry numbered 122 next to dark-painted 120. Obsolete awnings omitted. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/122-Montague-Street.pdf#page=7",
+      "use": "NYC LPC, November 2026 presentation, page 7. Bookshop photograph, capture year unspecified. Black shop entrance on left, raised picture window with colorful display and independent right entrance. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/122-Montague-Street.pdf#page=8",
+      "use": "NYC LPC, November 2026 presentation, page 8. Oblique photograph, capture year unspecified. Two projecting dark sign brackets on pier beside display. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261110/122-Montague-Street.pdf#page=9",
+      "use": "NYC LPC, November 2026 presentation, page 9. Door photograph, capture year unspecified. Divided dark door, brass kick plate, vented sidelight, broad undivided upper center glass and stepped molding. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://booksaremagic.net/about-us/about-us",
+      "use": "Books Are Magic, current Brooklyn Heights branch at 122 Montague Street near Henry, distinct from Smith Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394314/308763",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394313–394315 columns 308762–308764. Second roof west of Henry, gray between pale roofs, paired rectangular fixtures along west edge, small darker cluster east of center, lower service roofs at rear. Visual identification only, equipment types uncertain."
+    }
+  ]
+}

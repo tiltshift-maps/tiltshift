@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/35-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "29 Jay Street / 167 Plymouth Street, an eleven-story commercial building on the 35 Jay tax lot. PLUTO 2023, footprint marked constructed 2024. Projected the eight NYC vertices around the polygon center, rotated -2.70 degrees. Used the polygon over inconsistent shape_area and nominal frontage. Jay 30.65 m, Plymouth 45.67 m, north tongue 15.79 m wide, 6.10 m court step. Rounded shared north edges to the planned 25 Jay footprint at local y 11.85 and 24.08 and x -8.94. Shifted east edge about 0.02 m west to x 22.07 against existing 183 Plymouth custom wall. Both levels retain those lines. Tile 3 commands 114 and 145 agree within grid rounding, no CityGML correction or buildingCut. Center-only 5 m mask also separates level 2 command 223 from 192 and 197. Roof 148 ft (45.11 m), estimated pitch 3.94 m over retail. Fold depth, entrance divisions, secondary window layouts, court exposure, terrace finish, guards, small roof housing, cooling plant and stepped mechanical screen to 50.54 m are estimates. No artwork or text.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1302897, BIN 3430040, BBL 3000200001",
+      "use": "Target outline, surveyed roof height, placement and replacement of tile 3/1_-8 command 145.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000200001",
+      "use": "35 Jay Street lot label, office use, construction year and eleven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 615508, BIN 3000012",
+      "use": "25 Jay Street adjoining line and mask exclusion, command 114.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 282439, BIN 3000013",
+      "use": "Identification of east party wall with existing 183 Plymouth lot model. Exclude from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/37-jay-street/",
+      "use": "PincusCo parcel history through 2025 connects the 37, 35 and 29 Jay names to this BBL."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2020/08/rendering-revealed-for-167-plymouth-street-in-dumbo-brooklyn.html",
+      "use": "New York YIMBY 2020, cross-address 167 Plymouth at Jay. Identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/18dcp150k-eas.pdf#page=116",
+      "use": "NYC Planning 2018 project description identifies Block 20 Lot 1 with 29 Jay at Plymouth. Address check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marveldesigns.com/project/29-jay-street/",
+      "use": "Marvel project profile, eleven levels, faceted GFRC cladding and office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sciame.com/wp-content/uploads/2021/11/esto_2024DS20-002-756x1024.jpg",
+      "use": "Sciame Construction / Esto 2024. Jay oblique, flat upper return with a wide and narrow light above the old fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sciame.com/wp-content/uploads/2025/06/esto_2024DS20-015-615x1024.jpg",
+      "use": "Sciame Construction / Esto 2024. Jay frontal, three groups of four panes, diagonal pier and sill facets, slim shop canopies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sciame.com/wp-content/uploads/2025/06/esto_2024DS20-023-1024x742.jpg",
+      "use": "Sciame Construction / Esto 2024. Plymouth looking west, dark projecting lobby hood beside louvered service bay and divided retail glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marveldesigns.com/wp-content/uploads/2001_29-Jay_David-Sundberg_N8_medium-768x1076.jpg",
+      "use": "Marvel / David Sundberg, Esto 2024. East return above adjoining low building, narrow paired lights between larger banks and silver roof screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marveldesigns.com/wp-content/uploads/2001_29-Jay_David-Sundberg_N13_medium-768x522.jpg",
+      "use": "Marvel / David Sundberg, Esto 2024. Five bays on Plymouth, eastern stepped pale plant housing and lower terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308786–308789 rows 394276–394279. Stepped back against dark building north, court northeast, broad dark terrace west of brown-topped rectangle and light equipment zone with paired dark units on east. Construction visible. Qualitative only."
+    }
+  ]
+}

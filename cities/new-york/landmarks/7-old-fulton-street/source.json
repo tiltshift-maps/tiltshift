@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/7-old-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "7 Old Fulton Street, Brooklyn. PLUTO records one four-story mixed-use building dated 1839, with alteration in 1995. NYC footprint spans 6.647 by 20.018 m, bearing 36.545 degrees into the lot. Roof 44.47 ft (13.55 m), close to CityGML 13.7 m. Used the 15.725 m survey main depth over PLUTO nominal 54 ft and retained the low 3.9 m rear wing over remaining depth. Tile -1_-8 command 18 anchor at local (-0.014,0) alone removed. Corrected generated outline about 0.64 m left and 0.67 m back onto footprint, including split. Left and rear cuts inside perimeter trim generated intrusions from 1 Old Fulton and 4 Water until both planned walls meet here. Streetward projection outside lot untouched. Right neighbor command 30 clears by about 3 cm at tile precision. No adjoining custom mesh in local evidence. Original simplified trim, estimated bay spacing, floor divisions, rear sash, roof curb, vents and small raised roof cover. No signage or copied decoration. Both meshes peak at 14.91 m at estimated flue tips. Close 2839 triangles, 2823 compressed bytes. Overview 1610 triangles, 1961 compressed bytes. The 54 degree camera bearing keeps the doors visible between trees on phone. The generated left neighbor partly screens the left jamb and Water Street largely hides the rear in reverse.\n\nFinal wall check, 2027-01-02. The block includes Franklin House (1 Old Fulton Street) and Fulton Ferry Landing Condominium. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629925, BIN 3000077",
+      "use": "Target outline, orientation, center and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629925",
+      "use": "Tile 3/-1_-8 command 18. Main and rear wing heights and split, corrected to current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000350011",
+      "use": "Block 35 lot 11, address, four floors, mixed use, recorded age and depth comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 752485, BIN 3000078",
+      "use": "Shared left wall at planned 1 Old Fulton Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 752485",
+      "use": "Command 19, generated party wall intrusion and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194375, BIN 3391190",
+      "use": "Planned 4 Water Street rear boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194375",
+      "use": "Command 27, low rear overlap and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1282106, BIN 3425340",
+      "use": "Command 30, right neighbor wall clearance and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whereyoueat.com/r_gallery_images/rgallery-14742/0001-BG.jpg",
+      "use": "WhereYouEat, date unknown. Street entrance with a low step, dark wood double doors, paneled bases, two fluted columns with collars, transoms and projecting lamps under a pale fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/e2/4e/32/7-old-fulton.jpg?h=-1&s=1&w=500",
+      "use": "Tripadvisor visitor photograph, capture year unknown. Restaurant name on broad display glass, warm wood framing and cloth screening at sidewalk dining. Seasonal furnishings omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://1.bp.blogspot.com/_4vJbbbOAjRs/TJOIBjLB8YI/AAAAAAAAB10/l0u2RIo8bW4/s1600/IMG_1974.JPG",
+      "use": "Preservator, Old Fulton Street, published 2010. Immediately left of the then vacant site of number 9, red brick, pale flat lintels, divided light sash and a dark projecting cornice with light brackets. Tree obscures left bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.citylandnyc.org/townhouse-proposed-for-vacant-rowhouse-lot/",
+      "use": "CityLand, 2009. Identifies number 7 beside the gap at 9 and describes the storefront precedent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/120593/7-Old-Fulton-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark text only. Alias 7 Cadman Plaza West."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.restaurantji.com/ny/brooklyn/7-old-fulton-/",
+      "use": "Restaurantji listing for 7 Old Fulton at this street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, level 20 rows 394281–394283 columns 308764–308766. Narrow mottled dark roof between broad pale roofs and a reddish deck, light rectangular features toward rear and scattered small equipment, low shadowed rear connection toward Water Street. Visual check only."
+    }
+  ]
+}
