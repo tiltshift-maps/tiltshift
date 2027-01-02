@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/146-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "146 Fifth Avenue (146 5th Ave), west side between W 19th and W 20th. Both shop and apartments numbered 146. Single seven-storey D7, 1851 record with later changes, no separate building name established. Footprint projected in city metres 8.358 by 30.529, depth bearing -29.269 degrees counterclockwise from east, redundant collinear vertex omitted. 81.39 ft (24.81 m) roof agrees closely with 25.1 m CityGML front edge, taken as parapet above 24.79 m deck. Tile 3/0_0 command 72 gives 9.6 rear, 21.6 middle, 25.1 front and 27.5 m penthouse. Shifted local CityGML about -0.55 X and +0.74 Y to fit exact footprint and squared internal steps. Tiny replacement at local origin misses anchors 70,71,81. Planned 142 meets rear, 144 south and 148 north to X -10.84. Only in-footprint strips at rear and north clip offset generated 142 and 148, including their higher walls. Temporary gap to generated 144 at Y -4.9 left for planned wall at -4.179. No custom neighbors found. Estimated floor spacing, sash, trim, colors, AC positions, fire escape, stairs, rear openings and mechanical details. Shaded roof equipment uncertain. Blank shop fascia and projecting blade, no lettering or graphics.\n\nFinal wall check, 2027-01-02. The block includes Bradbury Building, 144 Fifth Avenue, and 150 Fifth Avenue. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008210040",
+      "use": "Seven floors, one mixed-use building, lot identity and alteration context.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 786980, BIN 1015477",
+      "use": "Target plan, placement and roof height and common footprint boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 786980",
+      "use": "Target plan, placement and roof height and four registered roof tiers from command 72.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640216, BIN 1015475",
+      "use": "142 rear wall and common footprint boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640216",
+      "use": "142 rear wall check of generated offsets and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135329, BIN 1015476",
+      "use": "144 south wall and common footprint boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135329",
+      "use": "144 south wall check of generated offsets and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 755487, BIN 1015478",
+      "use": "148 north wall and common footprint boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 755487",
+      "use": "148 north wall check of generated offsets and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/60dc8ed6a2617537e15c0ea5_146%20Fifth%20Ave.pdf#page=1",
+      "use": "KSR NY 2021 leasing brochure, cover photo only (capture date unknown). Both entrances numbered 146 beside 144, multitone brick, looped iron guards, dark sash, projecting ACs and divided shop base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.foxtv.com/static.fox5ny.com/www.fox5ny.com/content/uploads/2024/08/0/100/roma-pizza.jpg?tl=1&ve=1",
+      "use": "FOX 5 New York, August 2024 street photo. Black fascia over service door and shop, separate right apartment doorway, blade sign, gooseneck lamps and central stair sloping down to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ordering.slicelife.com/restaurants/ny/new-york/10011/roma-pizza-146-5th-ave-new-york/menu",
+      "use": "Slice listing confirms Roma Pizza at 146 5th Ave, Manhattan."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=250",
+      "use": "NYC LPC Ladies’ Mile designation report, printed p. 250, block 821 lot 40. Six residential rows of paired Chicago windows and center fire escape over retail, checked against street views for lower facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 columns 308770–308773 rows 394140–394143. Narrow shaded infill south of large terrace complex, lighter front roof, dark rear between taller returns. No clear separate tank on this roof. Visual comparison only."
+    }
+  ]
+}
