@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/9-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "9 East 17th Street, also 9 E 17th St, a four-story 1846 mixed-use house with commercial basement and raised first story. Survey rectangle 7.818 by 21.384 m at -28.9 degrees about its corner mean, versus nominal PLUTO 25 by 70 ft. Roof 54.8 ft (16.70 m) taken at crown, deck estimated 16.35 m, small estimated vents to 16.93 m. No target CityGML. Both meshes follow the planned common walls with Nos. 7 and 11, no side windows. Command 226 aligns within tile rounding, while 205 starts around x=4.44 to 4.47 rather than 3.91 and projects about 0.76 m streetward. Leave the temporary east gap for planned No. 11. No cuts or shift to the street line. Central 3 by 4 m mask includes 201 near (0,0), excludes 226 and 205 near (-8.55,14.48) and (7.68,3.95). Facade colors, opening heights, simplified stair and canopy projections, rear fenestration and roof fixtures are estimates. Basement glazing terminates at grade.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 316600, BIN 1016114",
+      "use": "Target BBL 1008460010, four surveyed corners, roof height and replacement of tile 0_-1 command 201.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460010",
+      "use": "Target BIN 1016114, DOITT 316600. Address, floor count, use, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 489038, BIN 1080748",
+      "use": "No. 7 west party line check, command 226.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 186749, BIN 1016115",
+      "use": "No. 11 east party line check, command 205.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 186749",
+      "use": "Check generated offset of No. 11 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 455–456, block 846 lot 10. Italianate altered dwelling, rear extension, three bays with changing sash types, upper notched corners, courses, bracketed cornice and iron stoop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edosushinyc.com/images/gallery/16.jpg",
+      "use": "Edo Japanese Restaurant gallery 16, year unknown. No. 9 raised storefront with three glazed panels, transoms, dark awning above another shop, banded red brick, corbels and stair at right. Earlier lower tenant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.licdn.com/dms/image/v2/C4E12AQHWObGh6U0eUQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1573926525693?e=2147483647&t=IvWg0PVvGkyDeNwGlGH5xPK5eAKoVzCmZoFKicoX5ds&v=beta",
+      "use": "Denise Mattia, Pasta Eater With Gena, LinkedIn 2019. Lower shop marked 9 East, brown canopy over broad glass, entry left of black areaway railing, light pier bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pasta-eater.com/",
+      "use": "Pasta Eater restaurant website, undated. Confirms 9 East 17th Street location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.edosushinyc.com/",
+      "use": "Edo Sushi website, undated. Same No. 9 address between Fifth and Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308771–308773 rows 394147–394149. Narrow shadowed roof between the taller tank-bearing building west and the longer eastern neighbor, yard behind. No distinct tower attributable to No. 9. Equipment uncertain."
+    }
+  ]
+}

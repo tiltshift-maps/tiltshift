@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/21-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "21 East 17th Street, eastern twin only. NYC polygon projected in pack coordinates gives 7.987 m front at -28.90036 degrees, straight party runs 18.86 m then angled tail to 25.49 m maximum perpendicular depth. Used vertices over nominal PLUTO frontage and depth. Roof 78.48 ft (23.92 m), estimated gable crest about 25.3 m. Tile 3/0_-1 command 220 anchor locally (0.002,0.034) alone in 3 by 4 m replacement. Kept both planned walls at the NYC lines including rear bends. No. 19 generated wall within 3 cm, No. 23 CityGML front west corner 0.55 m east and 0.76 m streetward relative to common corner, leaving temporary separation until its planned replacement. No clipping or shift. Nearby custom Broadway outlines clear. Estimated storey pitches, faded brick colors, trim, stair geometry, rear windows, roof curbs, vents and equipment. No artwork or signage. Both levels keep the roof landing, stair rails and same room seeds (3 of 16 upper street openings lit). Tested frame 320 to see past the opposite wall. Close 3319 triangles / 4389 bytes, overview 1163 triangles / 2916 bytes. Preview height 25.25 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468150, BIN 1016120",
+      "use": "Target BBL 1008460016, constructed status, seven plan points, bearing, center and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460016",
+      "use": "21 East 17 Street, one K4 building, five floors and 1882 year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 38189, BIN 1016119",
+      "use": "Check west party line with planned No. 19 and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121",
+      "use": "Check east party line with planned No. 23 and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315",
+      "use": "Check the temporary displacement of the generated east neighbor at the shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report, entries for 19 and 21 East 17th around pp. 465–466. Block 846 lot 16, Silliman & Farnsworth 1881–82 store, twin at 19 per description, shared pier, west doors and central pediment. Disregarded inconsistent street number in continuation history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/09/1-00846-0016.XJMMgucg.jpg",
+      "use": "PropertyShark published by Commercial Observer 2023, capture date unknown. Lighter right twin between dark brick twin and barber, pink brick and cream accents, central double sash, wide iron landings and diagonal flights rising left, triangular crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/2%2C325%20SF%20-%2021%20East%2017th%20Street%20%28Floors%202-5%29.pdf?hsLang=en#page=1",
+      "use": "NOAH Real Estate June 2025 flyer, cover street photograph, capture date unknown. Sweet Cats at No. 21, gray molded shop pilaster between pink display glass and dark-edged shop entrance to its right. Page 2 interior corroborates paired center sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.seamless.com/menu/sweet-cats-cafe--arcade-21-east-17th-street-new-york/8010400",
+      "use": "Sweet Cats Cafe & Arcade listing at 21 East 17th Street, current commercial address check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.restaurantji.com/ny/new-york/sweet-cats-union-square-/",
+      "use": "Sweet Cats Union Square, continued operation evidenced by November 2026 reviews."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up, level 20 columns 308773–308775 rows 394148–394150. Eastern dark roof of pair immediately west of white roof with multiple openings. Pale square near west front and elongated light feature near west rear, bent rear outline, open dark middle, no evident tank on this roof."
+    }
+  ]
+}

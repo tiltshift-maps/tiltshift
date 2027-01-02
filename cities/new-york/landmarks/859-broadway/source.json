@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/859-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "859 Broadway, also known as the Benjamin B. Edwards House. One three-storey mixed-use building. Both entries read 859 in the 2018 view. The adjacent 861 belongs to a different building. NYC footprint projected about -73.99053424, 40.73742058, 8.03 m along Broadway, 31.56 m south side, 29.13 m north side. The 48.12 ft (14.67 m) roof attribute is below the 15.4 m principal CityGML tier, used here with a 13.1 m dogleg toward the rear. Corrected command 223 roughly 0.12 m west and 0.94 m north to the footprint, snapping outer edges at both levels including the batch walls of 857 and 861 Broadway and planned 23 East 17th. Side discrepancies of order 2 cm are tile rounding. Replace only the anchor near (0.01,-0.02). Command 221 projects about 0.54 m into the rear. Cut a 0.63 m deep strip within our footprint there, preserving the adjoining wall beyond. No overlap with the nearby custom 863. Estimated floor divisions, recessed doors, show cases, colors, ironwork and moldings. Interpret the roof marks as a hatch, vents and small plant, with estimated placement, sizes and 16.40 m maximum at both levels. Party walls plain, rear connection treated as closed. No photo measurements or copied imagery.\n\nFinal wall check, 2027-01-02. The block includes 23 East 17th Street and 857 Broadway. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 224102, BIN 1016123",
+      "use": "Photogrammetric outline and placement, roof height and construction record, BBL 1008460020.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460020",
+      "use": "859 Broadway, single S2 building, three floors, 1841. Target BIN 1016123, DOITT 224102.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 224102",
+      "use": "CityGML tiers and representative point checked in 3/0_-1 command 223 for BIN 1016123, BBL 1008460020.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 39152, BIN 1016122",
+      "use": "857 Broadway south shared line and command 222 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805, BIN 1016124",
+      "use": "861 Broadway north shared line and command 225 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121",
+      "use": "Rear boundary with 23 East 17th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315",
+      "use": "Command 221 rear intrusion and anchor check to limit the cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 439490, BIN 1016125",
+      "use": "863 Broadway clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439490",
+      "use": "Command 224 low rear tier clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), printed pp. 53–54, block 846 lot 20. Brick dwelling, four-part show window, three lintels, iron cornice. Rear link to 23 East 17th recorded closed in 1953. Historical fire escape absent in newer photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2018/11/the-benjamin-b-edwards-house-859.html",
+      "use": "Daytonian in Manhattan, 2018, historical name Benjamin B. Edwards House and street address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZmCvdhmzvknwT45jX0dLrrghoNZpt2D8M84Y0tY2j8j0EnYbqfe46JDa4vZEB7IhFoAGXpumv4AsZtnJzD6Y6V9qAXbGymGcJHTpeiad-UA2Sh2Ji1GYuMLFnkIk_Qdmw-Kil_nKpKHc/s640/DSC_3635.JPG",
+      "use": "Daytonian in Manhattan, DSC_3635 published 2018, frontal street photograph. Red brick top floor with three black sashes, stepped projecting hoods and six large dark cornice consoles. Four tripartite second-floor bays with transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/property-listings/859-broadway-new-york-ny/",
+      "use": "RIPCO retail listing, checked 2027-01-01. Confirms standing retail premises on west side between 17th and 18th, Verizon tenancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2025/05/859Broadway_SlideImage_1200x800_20250529_V1_CP.jpg",
+      "use": "RIPCO, May 2025 listing image, oblique street view. Number 859 over inset entry between angled glass display cases, separate doorway at left, pale sign panel within charcoal frame, distinct 861 door at right. Photo capture dates unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 orthophoto, level 20 columns 308773–308776 rows 394148–394150. Dark narrow roof between broader-fronted 857 and the shorter wedge of 861, lighter small rectangular features and more equipment toward the back, ending against a transverse building. No clear tower or tank on this roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.verizon.com/business/locations/ny/new-york/859-broadway-2245555/",
+      "use": "Verizon Union Square directory checked January 2027, corroborates the 859 Broadway store address. Retail offering makes ongoing occupancy uncertain."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/65-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Five-story corner townhouse at 65 Irving Place, also indexed as 125 East 18th Street. PLUTO lists 23 by 85.5 ft and 1920, which is not taken as a reliable original date. Footprint projected in pack metres resolves to 26.078 by 7.182 at -29.062 degrees, straightened within millimetres. CityGML in tile 3/0_-1 shows 6.7, 9.7 and 15.5 m steps. Used 51.03 ft (15.55 m rounded down to cm) for main roof. Measured tile edges at x -12.46 and 13.57 and y -4.33 and 2.85 vs footprint ±13.039 and ±3.591. Re-registered to footprint with step breaks at -7 and -1.8. Only command 133 anchor (-.02,.02) replaced. No shell cuts. Command 98 (anchor -16.49,9.46) has a 17.8 m east face from (-12.47428,-4.32484) to (-12.45776,8.76931). The old 7.178 m cut removed about 4.08 square metres in plan and exposed 11.1 m above the low deck. Both meshes now meet that face at x -12.47335 south and -12.46429 north, 0.566 to 0.575 m inside the footprint. Shortened the west ends of the bands and low railing and moved only the outer shop jamb 0.32 m inward, retaining all four pane groups and lighting seeds. Command 134 (anchor .92,10.56) temporarily projects 0.74 to 0.76 m into the north edge including the low terrace in solo previews. Its 45.5 m wall must stay intact pending replacement by 67 Irving. Adjacent custom 67 Irving wall matches y 3.59 from about x -11.24, with isolated shallow projections to 3.39 treated as trim, no custom clipping. No other planned contact. Door numbers cross-checked by lot and corner records, not fully legible in photos. Later alteration filings leave current finishes uncertain. Estimated floor spacing, trim, colors, partly screened west openings, deck rails, two service boxes and glass stair canopy (17.815 m overall). No tenant graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 772943, BIN 1017868",
+      "use": "Target BBL 1008740016, footprint, center, bearing and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740016",
+      "use": "Target BIN 1017868, DOITT 772943. Address, story count and lot size check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 772943",
+      "use": "Tile 3/0_-1 command 133, anchor and three roof tiers.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 320203, BIN 1017867",
+      "use": "Identify west abutter at command 98.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 320203",
+      "use": "Command 98 east wall and anchor for rear intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 447480, BIN 1017869",
+      "use": "Identify north abutter at command 134.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 447480",
+      "use": "Command 134 south wall and anchor for party line intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/b369b5d44a454f1b29a267db47e859dfabcf9937.jpg",
+      "use": "Compass exterior, 2017 file metadata. Three Irving bays, four on upper 18th plus lower west extension, charcoal masonry, two stacked framed levels, short attic windows, brackets and horizontal deck rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.pursuitist.com/wp-content/uploads/2019/09/2_65-Irving-Place_Exterior-Detail_.jpg",
+      "use": "Pursuitist, 2017 file metadata, published 2019. Corner detail shows small divided panes, projecting lintels, dark panel trim and lighter reflected brick on 18th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pursuitist.com/daily-dream-home-65-irving-place/",
+      "use": "Pursuitist 2019 listing context, roof access pergola and three decks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:65_Irving_Place_(4100641754).jpg",
+      "use": "Wikimedia Commons 2008 historical photo. Same cornice, terraced profile and taller north neighbor. Earlier awnings and red finish omitted. East 18th and Irving Place signs confirm the intersection."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/125-east-18-street/",
+      "use": "PincusCo address cross-reference and 2023 alteration filing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_tent_2027&pin=1008740016&taxyr=2025",
+      "use": "NYC Finance 2026-27 assessment confirms northwest corner property still listed at 65 Irving Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.redfin.com/NY/New-York/65-Irving-Pl-10003/home/136908773",
+      "use": "Listing text only, two entrances and renovated five floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394151–394153 columns 308783–308785. Narrow corner terrace with gridded cover toward inner end, shaded stepped rear beside much taller light roof with tank and skylight belonging to neighbor. Rear equipment uncertain."
+    }
+  ]
+}

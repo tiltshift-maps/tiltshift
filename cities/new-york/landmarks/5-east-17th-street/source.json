@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/5-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "5 East 17th Street condominium, through to 6 East 18th Street. BIN 1016113, DOITT 828561, BBL 1008467501 (legacy footprint base BBL 1008460006). NYC footprint in city metres rotated -28.90027 degrees, 11.75 m front narrowing asymmetrically to 7.56 m, depth 55.86 m. PLUTO's nominal 37.5 by 184 feet refers to the lot. Eight stories, 1902, altered 2001. Roof datum 110 ft (33.53 m), CityGML upper roof 35.6 and 5.9 by 2.94 m lift house to 39.3 m. Corrected generated x about +0.56 and y -0.74 m back to the footprint, retaining both street lines and shared boundaries with batch meshes 3 and 7 East 17th at x -5.635 and 6.119. Their projected intersections are 0 and 0.03 m² per adjacent.json. Generated 187, 226 and 204 meet within tile rounding (at most 3.2 cm). Only anchor 195 at (0.001,-0.013) replaced. No buildingCut. At the western rear party wall command 193 extends 0.56–0.58 m into the survey polygon for 26.13 m (14.86 m² against the unrounded footprint). Its wall reaches 48 m and 50.4 m, up to 16.87 m above our deck datum. Both meshes follow the three registered edges at x -3.9100, -3.9261, -3.9058, -3.9125 from y 3.9676 to 30.0953, returning to survey x -4.485 at both ends. West parapet follows this jog, leaving the 18th Street front full width. PLUTO, LPC and seven window rows above retail support eight floors despite CityRealty’s seven. Elevation subdivisions, ornament, materials, projecting trim, side windows, secondary entrance and escape configuration estimated. Interpret 35.6 as crown and raised central roof with skylight, lower open decks, estimated pool and equipment, not a measured reconstruction of terraces. Street imagery takes precedence over historic account of missing front cornice.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 828561, BIN 1016113, BBL 1008467501",
+      "use": "Constructed footprint, plan axes, position, roof height and link to BBL 1008467501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008467501",
+      "use": "Lot address, eight floors, 1902 date, mixed condominium use and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 828561, BIN 1016113",
+      "use": "Tile 3/0_-1 command 195, roof levels, bulkhead extent and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 618732, BIN 1016112",
+      "use": "3 East 17th shared line and anchor 187.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 489038, BIN 1080748",
+      "use": "7 East 17th shared line and anchor 226.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 600848, BIN 1016143",
+      "use": "Command 204, lower neighbor beside narrow wing.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 776919, BIN 1016144",
+      "use": "Command 193, northwest abutter identification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 776919, BIN 1016144",
+      "use": "Registered command 193 wall vertices, roof heights and fit of rear west wall and parapet.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 451–452. Through address, paired bays, banding, Ionic center, brick side and three rear openings with western fire escape. Historical account, rear alterations uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/5-east-17th-street/2701",
+      "use": "CityRealty condominium identity and through loft conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/805743-5-east-17-street-5",
+      "use": "StreetEasy listing confirms secondary entry and roof deck with pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f6/f6794115cafb297aec7a633b48edd10dafc5dfd4/5-east-17th-street.jpg",
+      "use": "CityRealty, undated front photo. Pale piers, left pediment and side door, right display window, paired six-light rows and strong cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c8/c8492d71b4fea3de27655b26f02b3926009d7c07/7-east-17th-street.jpg",
+      "use": "CityRealty, undated adjoining street view. No. 5 on left, right bay visible with relief bands, sash divisions and dark vents. Escape on No. 7 belongs to neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308770–308773 rows 394146–394149. Broad southern roof with light square raised section and long rooflight, narrower northern deck beside taller west neighbor and dark setback east. Equipment and pool covering uncertain."
+    }
+  ]
+}

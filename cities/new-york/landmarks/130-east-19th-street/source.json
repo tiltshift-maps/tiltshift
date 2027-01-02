@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/130-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "130 East 19th Street (130 E 19th St), four-unit Gramercy Park walk-up on Block Beautiful. One address and one building on the lot. NYC records give 1877 and a 1988 alteration. Listing dates vary, so no precise construction date inferred. NYC BUILDING vertices in city metres resolve to 5.288 by 27.324 m with sub-mm collinearity differences simplified, angle -28.58672 degrees. Used these over PLUTO rounded dimensions. Nominal roof 47.34 ft (14.43 m), with decoded CityGML rear, front and recessed central roof planes at 14.9, 15.5 and 17.4 m. Shifted roof breaks about 0.54 m west and 0.74 m streetward in building axes to fit the actual footprint in both meshes. Front deck carried under the penthouse. Estimated service cap reaches 18.0 m. Command 30 anchor (0.03,0.01) alone inside 1 m mask. No adjacent custom mesh reported. Meet pending 128 and 132 on NYC lines. West clip only inside 130 across command 32 intrusion (east edge near -2.10, y -2.4 to 12.94). East command 29 follows +2.64 except its light well from -2.5 to 1.07, with a slight quantization intrusion near the street clipped inside the common line. Their anchors are well outside. Street photos show opposite edges and part of the elevation. Three-bay rhythm, central openings, lower floor layout, trim depths, paint hues, plantings, rear windows, terrace limits, rails and small roof fittings are estimates. Photos used only for qualitative checks.\n\nFinal wall check, 2027-01-02. The block includes Lincoln Kirstein Residence and 132 East 19th Street. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 741692, BIN 1017894",
+      "use": "Placement, outline, nominal height and party walls on BBL 1008740056.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740056",
+      "use": "Check address, age, residential class and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 741692",
+      "use": "Three roof planes in tile 3/1_-1 command 30, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 500553, BIN 1017895",
+      "use": "Check common west boundary with 128 East 19th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 500553",
+      "use": "Check generated west wall intrusion in command 32.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 590447, BIN 1017893",
+      "use": "Check east party wall and recess of 132 East 19th Street in command 29.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/847deab54208a403b5aa08c798e845c6-full.webp",
+      "use": "Sotheby’s International Realty via StreetEasy, listing for 128 #1, capture year unknown. At left the 130 plaque and lantern beside a pale projecting entrance cap, cream base and brown painted brick next to shorter red 128."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/fe0f9bce648b4b303db1e8b24fa62b58-full.webp",
+      "use": "StreetEasy, 132 East 19th Street #4F, capture year unknown. At right, 130 has tall dark sash with light reveals, stepped hoods in wall color and deep dark cornice below the taller studio building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2017/01/19thstreet132cityrealty.jpg",
+      "use": "CityRealty via Ephemeral New York, published 2017, capture year unknown. Oblique view past 132 shows multiple upper openings on the brown neighbor, bracketed crown and pale entrance trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/0/0d/0dfd04bd5d061c229d84400d520eb6b946186e36/132-east-19th-street-12.jpg",
+      "use": "CityRealty, 132 entrance photo, year unknown. Right edge shows the brown sill and pale base beyond the adjoining gateway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/130-east-19-street-new_york",
+      "use": "StreetEasy building directory, current co-op identity, four floors and four units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1174419-130-east-19-street-4",
+      "use": "StreetEasy apartment 4 listing, duplex penthouse with two terraces including one facing north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto level 20 columns 308786–308789 rows 394151–394154. Narrow dark roof between the shorter west house and wide east block with side recess. Pale front edge, transverse roof breaks, light fittings along west side and lighter rear patch in deep shadow. No pixel measurements."
+    }
+  ]
+}

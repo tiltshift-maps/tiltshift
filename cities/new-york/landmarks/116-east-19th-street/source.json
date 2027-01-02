@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/116-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "116 East 19th Street (116 E 19th St), remodeled Rev. Howard Crosby House, formerly 75 East 19th Street. Single numbered residential frontage. PLUTO's 1920 date is near the documented 1921 refacing, not the original house date. City projection of footprint corners gives center -73.98704379, 40.73707294, 7.936 by 19.314 m at -29.062 degrees, front at local +9.657. Use this over nominal PLUTO 25 by 68 ft. Roof 62.78 ft (19.14 m) agrees closely with 19.2 m CityGML high plane. Rectify tile 3/0_-1 command 238 by about -0.55 along street and +0.74 m toward street to the footprint, preserving 10.3, 16.7 and 19.2 m terraces with divisions at local y -1.36 and +0.43. Interpret 17.7 m front band as eave of slate slope to y 8.43. Both meshes peak at 19.2 m. Single 2 m square anchor mask at origin contains 238 near (-0.01,0.02), excludes 237 (-11.22,-4) and 236 (7.8,-0.01). No adjoining custom mesh present. Pending 112 shares x -3.968. Cut only inside our footprint from there to -3.338 to clear its temporary generated edge at -3.44 to -3.38. East footprint shares +3.968 but generated wall sits near +4.5, leaving a narrow registration seam. Do not extend across it. Casements, ironwork, trim, colors, window ACs and roof light estimated by eye. Obscured back windows, flashing, low service cover and vents illustrative. No photo dimensions, imagery, text or artwork incorporated.\n\nFinal wall check, 2027-01-02. The block includes Ruggles House. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273180, BIN 1017902",
+      "use": "Photogrammetric rectangle, center, bearing, primary roof check and party wall limits.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740068",
+      "use": "116 East 19 Street, class C5, five floors, seven units, one building and tax dates.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273180",
+      "use": "Tile 3/0_-1 command 238. Four roof bands, relative elevations and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 140801, BIN 1017903",
+      "use": "Shared west wall with planned 112 East 19th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 140801",
+      "use": "Command 237 generated west wall reach and anchor for intrusion cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 24688, BIN 1017901",
+      "use": "Shared east footprint endpoints.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 24688",
+      "use": "Command 236 east neighbor setback from common boundary in generated tile and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/116_East_19th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Number 116 on right entrance, central triple window and left single at grade, eight narrow studio casements under transoms, short middle iron balcony and long top gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjokoAKwdpzxQTG8iEersuKbG1Wa8cjs6mqWK0eFZU6LynQxCm-3WqjX5_k1I2mD_6WSNwen9JRMVq2bY81AbRlCe7YLjVADe9Jk42F_GIelMfD3GDln-aE7N30nxDWwP7i0b5aTHZ7kfBN5Sy-1sT-exQZI6XqvM_fo80qMN9JtZ4AnXl4kJhL7og9efw/w480-h640/IMG_3197.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2023, IMG_3197. More frontal view shows three separated upper bays on each of two levels, grouped attic glazing, greenish eaves with end brackets and inset roof light."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2023/07/the-remodeled-rev-howard-crosby-house.html",
+      "use": "Daytonian in Manhattan, 2023. Historic identity, renumbering, 1921 Arts and Crafts alteration, slate roof and studio skylight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/116-e-19th-st-manhattan-ny-10003/281889066788589125/",
+      "use": "Compass, undated, checked 2027. Current townhouse rental identity at abbreviated address with seven units and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/116-east-19-street-new_york",
+      "use": "StreetEasy, checked 2027. Continued residential listings under full address in Gramercy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394150–394152 columns 308784–308786. Target in tile 394151/308785 between tall tank-bearing roof to west and pale roof to east. Narrow shadowed dark front, crosswise roof break and lower rear into court. Shadow limits equipment reading. No distinct tank on target."
+    }
+  ]
+}

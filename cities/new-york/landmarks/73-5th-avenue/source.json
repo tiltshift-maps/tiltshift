@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "new-york/73-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Kensington (Kensington Building), 73 Fifth Avenue. LPC cross-references 5 East 15th and PropertyShark lists 1–3 East 15th. NYC footprint simplified only at collinear points and rounded to centimetres, 36.08 m along 15th by 11.83 on Fifth with a 7.75 m return to 30.68 m and a 0.91 m court jog. Used this plan over nominal PLUTO depth. Local grid turned -28.67 degrees. Command 135 anchor near (0.02,-0.01) isolated by 2 x 1.8 m mask. CityGML edges x -21.08/15.00 and y -10.56/1.27 registered by about -0.54,+0.74 m onto footprint. 46.7 m roof (footprint estimate 46.33), 38.1 m rear step, 49.0/49.1/49.9/50.2 m raised roofs. At the avenue wing the former cut removed about 19.48 m of command 226 edge (12.21 m² in plan), exposing up to 11.3 m above the deck. No cut there now. Both meshes follow the registered 52.1, 55.4 and 58.0 m walls from x -19.916 to -3.385, y 1.251–1.284 instead of 2.01 (0.73–0.76 m inset), including the short end returns and 49 m bulkhead. Fifth frontage and open court retained. Separate existing rear-tip cut retained for individual preview per batch scope: generated 175 starts at y 20.09–20.12 and can show a clipped wall above the 38.1 m step until replaced by the 79 Fifth batch mesh at y 20.87. East wall x 14.455 meets the 7 East 15th draft within a centimetre in projection with a temporary roughly 0.54 m gap to generated 167. Both levels estimate tank peak 52.4 m, curb, mechanical runs, skylights, colors, floor divisions, simplified molding, storefronts, entrance placement, balcony widths and rear openings. No lettering or sculptural copies.\n\nFinal wall check, 2027-01-02. The block includes SGI-USA New York Culture Center and Knickerbocker Building (79 Fifth Avenue). Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 360889, BIN 1016069, BBL 1008437501",
+      "use": "Constructed outline, alignment, 152 ft roof check and party walls. MapPLUTO BBL 1008437501, base BBL 1008430001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008437501",
+      "use": "One RM building, eleven floors, 1907, lot label and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 360889, BIN 1016069, BBL 1008437501",
+      "use": "Tile 3/-1_-1 command 135, six roof regions and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 697038, BIN 1016071",
+      "use": "Planned 7 East 15th party line",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 697038, BIN 1016071",
+      "use": "0_-1/167 gap on east side",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 489191, BIN 1016070",
+      "use": "North adjoining building identity",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 489191, BIN 1016070",
+      "use": "Tile 3/-1_-1 command 226, three registered wall segments and returns for deck and bulkhead fit at both levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "79 Fifth end wall check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 758561, BIN 1016079",
+      "use": "0_-1/175 intrusion at rear tip",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/c/cb/cbaa6c6bdfc1b2a30a42756623630b1644352201/the-kensington-73-fifth-avenue-00.jpg",
+      "use": "CityRealty, capture year unknown. Pale coursed masonry, green projecting cornice and awnings, dark shop spandrel, balcony stack on long side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=153",
+      "use": "NYC LPC Ladies’ Mile report (1989, exposure date unknown), right street photograph. Four windows on third, segmental head above triple sash recess, strong brackets, colossal upper pilasters and double storey shop piers. Text pp. 169–171 and 5 East 15th cross-reference for name, paired bays and balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-kensington/10b",
+      "use": "StreetEasy 2026 closing and building identity at 73 Fifth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12959/73-5-Ave-New-York-NY-10003/",
+      "use": "PropertyShark 2026–27 report for additional address aliases only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308767–308770 rows 394151–394154. L around dark court, machinery along avenue wing, light roof at inside turn, round capped tank in return, red pitched neighbor east. Qualitative comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mywalkinmanhattan.com/wp-content/uploads/2024/05/73-fifth-avenue-front.jpg",
+      "use": "MywalkinManhattan, May 2024 post. Green bracketed crown, paired arched recesses flanking the central section, staggered dark balconies on East 15th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2014/02/73FifthCol.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2014 upload path, capture year unknown. Visible 73 at Fifth entrance, tall dark glazing between pale piers, four third-floor openings on Fifth and narrower outer bays above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/the-kensington-73-fifth-avenue/4044",
+      "use": "CityRealty building profile, current name, eleven stories and northeast corner location."
+    }
+  ]
+}

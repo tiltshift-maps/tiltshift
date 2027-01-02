@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/132-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "132 East 19th Street (132 E 19th St), a single Gramercy co-op. Both municipal records give 1910, with differing historical dates in secondary accounts. Projected BUILDING polygon spans 9.25 by 28.23 m, angle -28.587 degrees, west court 1.65 by 3.58 m and east court 1.16 by 4.73 m. Millimetre rounding and collinear nodes simplified. Prefer that polygon over nominal PLUTO 30.08 by 89.67 ft. Roof 74.53 ft (22.72 m), estimated flues to 23.99 m at both scales. Level 3 tile 1_-1 command 29 anchored within 2 cm of origin, isolated by 2 m square. At 130 the generated east edge is around x -4.08 vs planned -4.625 and front y 12.84 vs 13.61. Two internal cuts remove the roughly 0.55 m intrusion only where solid, preserving the west court and intended party line. East neighbor x 4.60 to 4.62 agrees to tile precision. Neither facade shifted. Five casement floors above a low entry, then studio. Floor divisions, trims, colors, projecting fence, penthouse recess, rear and court openings, low roof housings and chimney distribution estimated. Shallow raised threshold approximates a descending entry at map grade. Photos used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 130 East 19th Street. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 590447, BIN 1017893",
+      "use": "BBL 1008740054. Placement, rotation, both courts, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740054",
+      "use": "132 East 19 Street, one D4 building, seven floors and 19 apartments. Cross-check dimensions and identity.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 741692, BIN 1017894",
+      "use": "130 East 19th, planned common west boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 741692, BIN 1017894",
+      "use": "Tile 3/1_-1 command 30. Identify and trim only generated intrusion inside 132.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 686555, BIN 1017892",
+      "use": "East wall alignment check with generated tile command 123 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/89/89b90a82eef3560cd4604d03afe02074beed138a/132-east-19th-street-00.jpg",
+      "use": "CityRealty, photograph undated, listing updated 2026. Street view of right-hand recessed entrance, masonry diamonds, iron fence with ball finials and dark divided lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2016/05/05201809/132-east-19th-street-facade.jpg",
+      "use": "6sqft, published 2016. Five broad five-part window groups in cream stucco with intermittent brick teeth, balcony and twin projecting eaves above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/c/c5/c5ec9c98d7da85e79ced2bdf1aaa1c76a0d25fa5/132-east-19th-street-02.jpg",
+      "use": "CityRealty, undated, page updated 2026. Interior looking out confirms inclined glazing over studio windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/132-east-19th-street/6392",
+      "use": "CityRealty December 2026, continuing co-op identity and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/132-east-19th-street/review/6392",
+      "use": "CityRealty review, undated. Seven stories, four fence pillars and descending entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/spectacular-floor-to-ceiling-windows-look-over-gramercy-park-at-this-2-5-million-co-op/",
+      "use": "6sqft 2016, PHF balcony and clerestory."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394151-394154 columns 308787-308789. Long charcoal roof between narrower west building and short eastern neighbor, opposed staggered recesses, street end glass, small central cover and scattered vents toward rear."
+    }
+  ]
+}

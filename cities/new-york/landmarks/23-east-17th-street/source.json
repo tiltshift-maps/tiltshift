@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/23-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Single 1902–03 store and loft, 23 East 17th Street. NYC footprint projected in city metres gives a 7.167 m front at -28.902 degrees, 22.82 m east wall and flared, oblique rear. PLUTO nominal 25 by 76 feet differs slightly. BUILDING 78.7 ft gives the 24 m deck. Tile 3/0_-1 command 221 has 25.1 and 27.3 m planes interpreted as parapet and bulkhead. Corrected its roughly +0.55 X, -0.76 Y local displacement to the footprint, retaining the roof step. Only 221 anchors in the central 2 m square. Interior shell cuts bound the 4.73 square metre rear intrusion of command 33 and millimetric rounding at 220. Batch projections for 21 East 17th (west), 857, 859 and 863 Broadway (east) and 865 Broadway (rear) agree at survey precision. Generated 223 falls about half a metre short of the shared line with 859 in isolation. Both levels retain the NYC footprint and 27.3 m maximum. The 320 px frame and 5 degree bearing target the storefront side to avoid the Broadway corner. No shared interiors or historical passage modeled. Bay heights, trim, glazing, stair runs, low roof spine, five skylight-like panels and vents are estimates. Party walls are simplified. Original geometry and colors, no image sampling or signage.\n\nFinal wall check, 2027-01-02. The block includes 21 East 17th Street, 863 Broadway, and 865 Broadway. Those models replace the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121",
+      "use": "Placement, full plan, frontage angle and roof datum for BBL 1008460017.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460017",
+      "use": "Address, single K4 building, 1903 and six floors for DOITT 135315, BIN 1016121.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315",
+      "use": "Roof tiers and bulkhead registration on BIN 1016121, BBL 1008460017.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468150, BIN 1016120",
+      "use": "Check shared west wall with 21 East 17th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 39152, BIN 1016122",
+      "use": "Check front east wall at 857 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 224102, BIN 1016123",
+      "use": "Check shared middle wall at 859 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 224102",
+      "use": "Check generated east wall offset.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439490",
+      "use": "Check generated eastern roof behind 859.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 817777",
+      "use": "Intersect registered rear survey roof with target to bound shell clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 467–468 and 859 Broadway alteration history. Lot 846/17, Birkmire, six floors, buff brick, keyed lintels, hood molds, top pilasters, lost cornice, west escape and former opening closed in 1953."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tompkinssquarebagels.com/location/union-square-bagel-shop-east-17th-st/",
+      "use": "Tompkins Square Bagels current Union Square location listing, undated. Confirms storefront at No. 23."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF0iW1a_F0m0-ezmt2p4u7tNQZOgQwK5VrBybqwGHykPjUWgn20Sg0x2BxZ2cbkAro03eGp0onqqwrZZTqL1UlnwxH28gNP-OYpVoYlcN1qF8EhEF_zJsHZoVwyZaDWBkMXVCF2qNJw2tI3F2Gu4Ii4CxYmim9fmWrotRiRyrF-RnwMz7EA98FdAw6/s610/tsp.png",
+      "use": "EV Grieve, March 2023 opening photo https://evgrieve.com/2023/03/tompkins-square-bagels-debuts-on-union.html showing dark framed glass doors right, sign panel and grille left and escape underside."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_Manhattan_August_2025_005.jpg",
+      "use": "Kidfly182 via Wikimedia Commons, 7 August 2025. At left of red corner building, pale three-bay facade with flat high parapet, dark sash, left stair flights, projecting sills and exposed brick flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Flatiron_District_September_2024_004.jpg",
+      "use": "Kidfly182 via Wikimedia Commons, 13 September 2024. Oblique upper stories between ornate red neighbor and red corner show small projecting keys and black platforms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:857_Broadway.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011. Left edge shows target rising over gold-trimmed corner with unfenestrated brick side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 north up level 20 rows 394148–394150 columns 308773–308775. Narrow white roof between dark roofs to west and lower Broadway returns east. Angled rear, rectangular gray panels in pairs and single, raised strip along streetward east side. Dark round tank behind belongs outside this plan."
+    }
+  ]
+}

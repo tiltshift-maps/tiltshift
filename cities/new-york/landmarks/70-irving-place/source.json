@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/70-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One six-storey apartment house on the east side of Irving Place. The entrance reads 70, with 68 also assigned to this lot. In city metres the photogrammetric ring projects to 364.49 m², 15.49 m across and 24.97 m deep at -118.585 degrees along the facade. Used the polygon centroid and projected vertices rounded to millimetres, including the paired angled returns. PLUTO dimensions are nominal. Roof deck 16.75 m from BUILDING, estimated stepped parapet and central service heads to 20.20 m. Floor spacing, window divisions, lintels, canopy, colors, cooling units, parapet relief, hidden rear and court openings, vents and roof plant are interpretations. No photographic measurements. Tile 0_-1 command 132 anchor within 3 cm of origin, isolated by a 2 m square. North 1_-1/33 follows the common line within tile rounding. South 0_-1/130 has CityGML faces about 0.74–0.78 m south and front about 0.54 m back from the shared survey vertices. Kept the common NYC footprint on both wings at both levels, leaving that generated gap rather than extending onto the tavern parcel. Rear 1_-1/28 meets only at a corner within rounding. No custom or planned adjoining meshes, no cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431023, BIN 1017872",
+      "use": "BBL 1008740021. Position, all plan vertices, party walls, 54.95 ft roof and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740021",
+      "use": "70 Irving Place, 1949 D1 rental, six floors and 35 units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 600099, BIN 1080800",
+      "use": "South shared edges and recess limits only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 441405, BIN 1017871",
+      "use": "North party wall and rear termination check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 80889, BIN 1080801",
+      "use": "Check single corner contact behind south neighbor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 600099",
+      "use": "Check registered south neighbor surfaces against common footprint line, tile 0_-1 command 130.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/70-irving-place-manhattan-1008740021",
+      "use": "Pigeon, 2026 HPD summary. Address range 68 to 70 Irving Place and continuing residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/70-irving-place-new_york",
+      "use": "StreetEasy building record, current rental identity and six stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/eeb8da571e57b2bcd03d40068f4bcc28-se_large_800_400.webp",
+      "use": "StreetEasy / Zillow, 70 Irving Place exterior, capture year unknown. Pale brick with three unequal banks of steel windows on five upper floors, horizontal relief flanking outer openings, scattered ACs and stepped crown with small teeth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/1eeab12f22b211df1a785d52d1fe5306-full.webp",
+      "use": "StreetEasy / Zillow, view south from 72 Irving Place, capture year unknown. Navy canopy marked 70, yellow stone portal with grooves and lanterns, grilled base windows and adjoining red masonry at Pete’s Tavern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308785–308787 rows 394151–394154. Between the corner tavern and narrow townhouse, light flat roof with two broad ends, opposing shallow courts, central cluster of raised volumes and small service fittings. Rear overlooks open yard."
+    }
+  ]
+}

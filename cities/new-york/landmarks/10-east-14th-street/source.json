@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/10-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Union Square Lofts and Flats (Flats Condominium), 10 East 14th and 5 East 13th. Two connected fronts in one NYC footprint and one PLUTO building, seven residences plus commercial space. The polygon in pack metres gives about 537 m², 9.985 m north frontage, 6.393 m south, depth 63.50 m, angle -28.88 degrees, with collinear points simplified to millimetre precision. Used coordinates over conflicting shape_area and nominal 33 x 206.5 ft lot. City records give 1930 but preservation history identifies the 1880 iron front and 1891 extension. Six PLUTO levels read differently at each end. North has shop, three tall loft rows, setback fifth and roof glass room. South has entrance plus five glazed floors. 76 ft roof (23.16 m) agrees broadly with 23.6 m north survey plane. Retain 7.3 m link and 18.7 m south roof. Corrected generated faces about 0.54 m west and 0.75 m north to footprint, including internal transitions near y=3.29 and -13.28. Target anchor (-0.014,-0.002) in local axes alone inside metre-square replacement. Planned 2 East 14th shares west walls x=-5.22 then -3.10 at y=-4.065. Two in-parcel strips trim its temporary generated intrusion (west anchor -26.31,-3.58). East command 120 starts near x=5.29 and 3.85, leaving about 0.54 m registration clearance, no alteration (anchor 14.77,1.02). No adjacent custom mesh reported. Estimates include 19.15 m cornice, 3.25 m front setback, roof greenhouse to 26.68 m, planters, small vents, plant, deck and skylight forms, courtyard openings, colors and facade relief. Blank fascia, no branding. Roof and street photographs used for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes The New School University Center. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970422, BIN 1080137, BBL 1005717503 (base BBL 1005710008)",
+      "use": "Target contour, center, bearing, height check and common west boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005717503",
+      "use": "Lot address, six floors, RM classification, one building and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 970422, BIN 1080137, BBL 1005717503",
+      "use": "Map command 3/-1_-1/136 anchor and three roof faces. Registration correction to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1249806, BIN 1088879",
+      "use": "West party line of planned 2 East 14th from adjacent survey evidence.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1249806, BIN 1088879",
+      "use": "Command 138 intrusion and west anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 667979, BIN 1009403",
+      "use": "Command 120 east clearance and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308765–308768 rows 394155–394159. Beside broad green-edged roof to west, pale L-shaped glazing over brown terrace, shaded low link with pale rectangular patch and narrow dark south roof with transverse glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/12/04150337/021-10-East-14th-Street-398-768x960.jpg",
+      "use": "Village Preservation, 2023. Three rows of four rounded rectangular loft windows, red-brown sash, cream engaged columns, layered dentils and deep end brackets against dark louvered neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2024/02/10-E-14th-Street_Retail-Condo-Ripco-Setup.pdf#page=6",
+      "use": "RIPCO 2024 brochure p.6, photo date unknown. Close storefront view shows double doors on left, silver transoms, dark blue fascia, right separate canopy and vent. Frontal view confirms no fire escape here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.urbanarchive.org/r/240/1bc8c8da-0f6c-4183-bb66-97d2cc81870b.webp",
+      "use": "Village Preservation via Urban Archive, 2020 catalog year, 5 East 13th. Three steps and small canopy left, broad ground opening right, five rows of modern glazing, brown slatted panels and pale perimeter. Opening shown boarded, finish estimated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://southofunionsq.villagepreservation.org/pr/southofunionsq/s/d7d4f1fa-7c13-4625-8166-12c2a1f872f5",
+      "use": "Village Preservation Architecture Tour, entries 9–10. 1880 facade, 1891 extension to 5 East 13th, added setback story. Used actual photographs to distinguish facades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/marketing-starting-union-square-lofts-flats/524",
+      "use": "CityRealty confirms both street addresses, condominium name and through-block conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/flats-condominium",
+      "use": "StreetEasy current Flats Condominium listings confirm continued residential identity at 10 East 14th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/flats-condominium/penthousea",
+      "use": "StreetEasy listing describes rooftop garden and glass conservatory."
+    }
+  ]
+}

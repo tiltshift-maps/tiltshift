@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/2-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The New School University Center including Kerrey Hall. 2 East 14 Street is PLUTO's label for one H8 building dated 2011, not the main entry. Use SOM's 16 occupied storeys (seven academic, nine residential) rather than extrapolate 17 occupied floors from PLUTO. Survey plan rotated -28.883 degrees, Fifth frontage 63.49 m, 14th 43.22 m, 13th 45.34 m. Tile 3/-1_-1 command 138 anchor (-0.006,0.032) in these axes alone inside 5 m square. Shift CityGML roof plan about -0.55,+0.75 m in block axes to undo common registration offset, straighten minor quantization and hold footprint to survey corners at both details. Planned 10 East 14th shares east edges x=21.079 and 23.2 with 2.12 m jog at y=-0.449. Command 136 anchor (26.285,3.613), west surfaces x=21.61–21.64 and 23.73–23.75 outside our footprint, leaving temporary clearance until aligned. No cut. Maintain 5.2 m low strip south of jog, step back above. Roof faces govern over nominal 209 ft (63.7 m): podium 26.5, skylight 30.8, court 31.2, service shoulder 40.1, dorm 54.1, screen 64.5 and plant peak 67.7 m. Simplified upper machinery within measured envelope. Estimated brass courses, teaching floor spacing, slot and stair runs, glazing divisions, entry and loading details, south/east finishes, parapets, planting and individual equipment. Photos used by eye for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1249806, BIN 1088879",
+      "use": "Outline, placement, rotation, replacement anchor and nominal roof height for BBL 1005710001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005710001",
+      "use": "Lot label, class, building count, vintage and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1249806",
+      "use": "Roof polygons and elevations in tile -1_-1 command 138, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970422, BIN 1080137",
+      "use": "Adjoining 10 East 14th Street common wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 970422",
+      "use": "Command 136 adjoining mass and alignment check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newschool.edu/about/campus-information/building-hours/",
+      "use": "The New School current operating directory, University Center at 63 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://adultba.newschool.edu/housing/on-campus-kerrey-hall/",
+      "use": "The New School housing, Kerrey Hall at 65 Fifth Avenue on levels 8–16."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.som.com/projects/university-center-the-new-school/",
+      "use": "SOM confirms sixteen stories, nine residential levels and brass shingles interwoven with glazed stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:New_School_University_Center.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, January 2016. Fifth and 14th corner wraps with a low glass belt, rising glazed stair and corner landing above slots. Visual only, disregard West address in caption."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.som.com/wp-content/uploads/fly-images/66164/205212_000_N333_large-1632822687-scaled-800x341-c.jpg",
+      "use": "SOM project photography, 2021 web asset, capture year unknown. Fifth Avenue entrance canopies, red interior behind glass, alternating stair directions and projecting sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.som.com/wp-content/uploads/fly-images/61940/205212_000_N143_large-1631923190-scaled-512x768-c.jpg",
+      "use": "SOM project photography, 2021 web asset, capture year unknown. Southwest street perspective shows high corner gallery turning down side, thin continuous dormitory windows and dark inset mechanical screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.som.com/wp-content/uploads/fly-images/61947/205212_000_N324_large-1631923237-scaled-800x533-c.jpg",
+      "use": "SOM project photography, 2021 web asset, capture year unknown. 14th frontage against number 10, folded glass borders, dark vertical divisions and pale stair stringers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308764–308768 rows 394155–394159. Fifth Avenue through block, white roof around east recess, green podium perimeter, elongated south skylight, three circular fans along west half of raised plant and smaller clustered equipment."
+    }
+  ]
+}

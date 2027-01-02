@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/865-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "865 Broadway, historically called the Waist House. One five-story converted dwelling, circa 1843, commercial iron front and later brick fifth floor. Historical interior links do not establish a combined exterior. NYC footprint projected with the city scale gives 250.71 square metres, Broadway frontage 8.01 m and sides 30.94 and 31.66 m. Use vertices over nominal PLUTO dimensions or shape_area. NYC height_roof 70.56 ft (21.51 m), tile roof 22 m with north bulkheads at 25.4 and 24.7 m, used at both levels. Roof blocks aligned to north footprint edge after correcting roughly 0.13 m east and 0.90 m south CityGML displacement. Command 33 anchor (0.01,0.009) alone replaced. No touching custom mesh. Narrow cut within north edge removes only generated 867 intrusion (~25.5 square metres). Retain full shared footprint lines with pending 867 north and 863 and 23 East 17th south, leaving temporary clearance to the shifted southern survey shells. Estimates include floor heights, arch profiles, finish, fire escape, rear openings, parapets, roof machinery and interpretation of round rear feature as a low capped drum. No texture or lettering copied. The storefront and red front share an estimated 4.65 m boundary. The panel above the shop is left blank. The camera faces the Broadway entrance.\n\nFinal wall check, 2027-01-02. The block includes Ditson Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 817777, BIN 1016137, BBL 1008460057",
+      "use": "Placement, plan vertices and roof-height check for 865 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460057",
+      "use": "Address, five floors, K4 class and approximate age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 817777, BIN 1016137, BBL 1008460057",
+      "use": "Roof planes, registration and replacement anchor from tile 3/0_-1 command 33.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 339942, BIN 1016138, BBL 1008460060",
+      "use": "Shared wall with 867 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 339942, BIN 1016138, BBL 1008460060",
+      "use": "Check generated shell at 867 Broadway against mask, tile 3/0_-1 command 218.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 439490, BIN 1016125, BBL 1008460022",
+      "use": "Shared wall with 863 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439490, BIN 1016125, BBL 1008460022",
+      "use": "Check generated shell at 863 Broadway against mask, tile 3/0_-1 command 224.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121, BBL 1008460017",
+      "use": "Shared wall with 23 East 17th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315, BIN 1016121, BBL 1008460017",
+      "use": "Check generated shell at 23 East 17th Street against mask, tile 3/0_-1 command 221.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 59–61, block 846 lot 57. Converted dwelling, 1869 commercial facade, 1874 fifth story, arches, ironwork and historical connections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stores.bluemercury.com/ny/new-york/172048/",
+      "use": "Bluemercury Union Square store locator confirms operating address 865 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2015/11/the-waist-house-no-865-broadway.html",
+      "use": "Daytonian in Manhattan, 2015. Historical Waist House name and context for both author photographs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo-Vjuu53xUJ_ixnLld-09B8YFgzDl4vP7INvS8jyTeGXc9tKoOP5yUXJqt3vk92AZWoKG089VAGo2p515ZeL3-7wOl5qtBRok1EB4u2lqjgN_2bPa7Sm97DZdBrxOB3L-O_0Yw2FAiy0/s640/DSC_0409.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2015. Full street elevation, dark shopfront with separate right doorway marked 865 and three elongated second-floor arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWjP46B5HnwHQG8lIrWBsYsJ-diVAEBA4I8aXvNz5_X1G31W7c2HXITlN5_mS8AzZqCQweyTb7tVm2LzDkjrR64jDxsUeoC2k6mCBWVsF9y-I-FQJf5BtxDRfOVXaHk5tGob6IwqkPVJM/s640/DSC_0410.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2015. Upward detail, weathered red piers, changing arch curvature, paired dark brackets, right-hand iron stair and high ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308773–308776 rows 394147–394150. Narrow pale roof south of broad dark corner building, dark raised areas on north edge, rear round form and equipment cluster. Visual comparison only."
+    }
+  ]
+}

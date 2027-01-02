@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/880-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Six-story W. & J. Sloane corner store, historical 880–886 Broadway (also called the Schwartz Building), now ABC Carpet & Home at 888 Broadway. Excludes the adjoining former warehouse and through wing of the connected complex. NYC polygon projected at pack scale gives 1208.36 m², 38.78 m on Broadway and 43.89 m on East 19th. Used vertices rather than inconsistent shape_area metadata. NYC roof 107 ft (32.61 m), generated main plane 33 m. Corrected CityGML displacement by about -0.12 m east and +0.92 m north from corresponding corners, fitting raised roofs just inside the outlines at 36.4 and 34.7 m. Same footprint and maximum 36.4 m at both levels. Pending 876 Broadway meets south to the intermediate vertex and 33 East 18th Street meets the east side. Both generated walls agree within centimetres. No clipping. Local 4 m square replaces only anchor (-0.03,0.01), clear of (-9.97,-22.36) and (23.97,-23.05). Ground glazing, column placement, tier heights, sash, abstract trim, colors, deck, new glazed lounge (estimated 36.32 m top), skylights, planting and fan assemblies are interpretive. No lettering or copied ornament.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 633685, BIN 1016154",
+      "use": "Corner footprint, placement, constructed status, 107 ft height and MapPLUTO join to BBL 1008477501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008477501",
+      "use": "880 Broadway lot label, 1882, six stories, district and frontage check for DOITT 633685, BIN 1016154.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 633685, BIN 1016154",
+      "use": "Tile 3/0_-1 command 9 anchor, main roof and two raised service roofs corrected to the current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410268, BIN 1016146",
+      "use": "876 Broadway shared south line and command 37 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 693442, BIN 1080755",
+      "use": "33 East 18th Street adjoining wing along east wall and command 38 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 74–77. Historical division and aliases, five Broadway bays including triple center, first six 19th Street bays with corner triple, cast iron and terra cotta."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://abchome.com/pages/contact",
+      "use": "ABC Carpet & Home lists the current Flatiron flagship at 888 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cannonhillcap.com/featuredproperty/888-broadway/",
+      "use": "Cannon Hill identifies the complex and 38 East 19th office access, rooftop terrace and penthouse renovation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/880-888_Broadway_%2852145937617%29.jpg",
+      "use": "Eden, Janine and Jim via Wikimedia Commons, 2022 street corner photograph. Clear tall shopfronts with transoms, pale piers and round column on 19th, dark paired upper sash, banded red shafts and projecting dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/880_Broadway_W._%26_J._Sloane_Store_Building.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011 Broadway photograph. Wider central portal with a single column between doorways, stone base, dark spandrels, squat top tier and capped pier extensions. Older south lobby treatment simplified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://plazaconstruction-live-4722ba4b72b94e2d-9190b8d.aldryn-media.io/filer_public_thumbnails/filer_public/17/a8/17a848c5-25e6-4356-934c-03d9f05f7146/888_broadway_project_2023_1-2.png__1530x765_q90_crop_subsampling-2.png",
+      "use": "Plaza Construction 888 Broadway project photo labeled 2023, capture date uncertain. Corner view confirms warm brick, projecting cornices, contrasting iron subdivisions and taller adjoining masses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.plazaconstruction.com/projects/details/888-broadway/",
+      "use": "Plaza Construction describes the conjoined buildings, replacement skylights and new steel penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308775–308778 rows 394145–394148. Acute Broadway and 19th corner with light perimeter, planted Broadway terrace, setback roof parallel to 19th, paired fans inland and separate adjoining tank roofs. Visual comparison only."
+    }
+  ]
+}

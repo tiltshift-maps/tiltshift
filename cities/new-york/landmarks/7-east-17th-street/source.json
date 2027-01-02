@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/7-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Through-block loft condominium. NYC footprint projected on city axes and rotated to a street frame (-28.8999 degrees), corners rounded to mm, redundant collinear vertices omitted. Depth 55.86 m, street widths 10.943 and 7.099 m, west shoulder at 32.85 m, east jog 0.658 m. Use mapped walls over nominal PLUTO dimensions. Roof datum 33.42 m, eight floors. Command 226 anchor (-0.03,-0.02) alone replaced. No custom neighbor present. Meet pending Nos. 5 and 9 at common footprint lines. No. 5 generated wall about 0.50–0.55 m east and front 0.77 m south of footprint, clip just inside our west strip through both tiers. No. 9 and command 204 match within tile rounding. Leave generated 208 offset east by about 0.55 m untouched. No frontage shifts. Both levels estimate floor divisions, colors, relief, twin escape flights and renewed cornices. Upper west returns inferred, east plain. Roof deck finish, mechanical boxes, glazed lights, north enclosure and supported south tank are interpretive, heights unsurveyed above roof. Both meshes rise to an estimated 40.23 m including the tank lid. Overview reduces masonry courses, stair treads, guard pickets and sash trim while retaining room positions.\n\nFinal wall check, 2027-01-02. The block includes 5 East 17th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 489038, BIN 1080748",
+      "use": "Target BBL 1008467502 (base BBL 1008460008). Photogrammetric footprint, orientation, placement and 109.64 ft roof, tile 3/0_-1 command 226.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008467502",
+      "use": "Target block 846, condo lot 7502. Single eight-story RM building, 1902, 14 residences, altered 2007.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 828561, BIN 1016113",
+      "use": "Planned 5 East 17th Street, west shared line comparison at command 195.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 828561",
+      "use": "Check command 195 west roof and bulkhead intrusion against common line for shell cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 316600, BIN 1016114",
+      "use": "Planned 9 East 17th Street, command 201 east wall alignment and exposed height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 600848, BIN 1016143",
+      "use": "Command 204 adjoining the shoulder and west face of the north wing, check clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 3604, BIN 1016142",
+      "use": "Command 208 east of north wing, adjacency check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 3604",
+      "use": "Command 208 generated roof separation at northeast.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 453–454, old lot 846/8. Through address, 1900–02 construction, stone and terra cotta on brick, two west return openings and plain east wall. Later photos supersede missing cornices and historic infill."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/10-east-18th-street-new_york",
+      "use": "StreetEasy current condominium identity and both street addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c8/c8492d71b4fea3de27655b26f02b3926009d7c07/7-east-17th-street.jpg",
+      "use": "CityRealty, year unknown. South street photograph with a central projecting shop window between double doors, pale rustication and wreath panels, paired lights under third-floor segmental heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ncm-media-library-daily.s3.amazonaws.com/7%20East%2017th%20Street/7_east_17th_street_building_view_0601cc2360.jpg",
+      "use": "New Construction Manhattan, year unknown. South upper elevation photograph shows six round heads, deep cornice with block brackets, carved capitals and buff escape over right half."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/smart/400x518/webp/fd/ff/10-East-18th-Street-fdff03e42a60fc91e4894e5e057d6f4fefd75d1e.jpg",
+      "use": "Compass via CityRealty, year unknown. North street photograph shows four arched openings below a bracketed crown, broad light metal escape climbing to viewer right and lower red neighbor on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/e5/e5900abe5c267dba72ed3ca2574dba81a2a6a745/10-east-18th-street.jpg",
+      "use": "CityRealty, year unknown. North oblique photograph shows narrow central rounded display between doors and louvers below lowest landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394146–394149 columns 308771–308774. North up. Wider southern terrace with round tan tank and glazed grids, narrowing beside low shaded roof to west, long pale strip and open deck toward 18th. Qualitative only."
+    }
+  ]
+}

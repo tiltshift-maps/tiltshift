@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/128-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Lincoln Kirstein Residence, 128 East 19th Street, single townhouse between 126 and 130. NYC footprint in pack metres, 7.066 by 15.292 plus 2.831 by 5.109 west rear wing, rotated -28.586 degrees. Collinear vertices collapsed. PLUTO frontage 23.5 ft is approximate. Main roof 10.66 m from footprint, lower wing 9.4 m from CityGML. Interpret CityGML 12.4 m upper level as maximum including estimated stack, cornice 11.28 m. Rear and return windows, roof hatch, vents, flue, green metal field, parapets, planting, front rail and architectural depths are estimates. Both details use the same walls and heights. In rotated coordinates CityGML front y 8.13 versus footprint 8.85 and east x 4.32 versus 3.783, so register both levels to the footprint. Pending 130 shares the east footprint line. Its generated survey currently leaves a temporary half-metre gap. Fit west masonry to the projected custom wall of 126, interpolating x from -3.273 at rear to -3.303 at front (within 2 cm of survey, limited by projection rounding). Keep street y unchanged. The two front rails retain end and center posts over the wall caps in overview and finer pickets in detail. Clip only the centimetre-scale generated 126 intrusion inside the west edge x -3.283 to -3.25. One metre square replacement at command 32 (-0.009,0.002) excludes 31 (-6.90,-2.90) and 30 (6.46,-4.80).\n\nFinal wall check, 2027-01-02. The block includes The Livingston · 126 East 19th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 500553, BIN 1017895",
+      "use": "OTI constructed outline, rotation, centroid, shared walls and 34.96 ft roof on BBL 1008740057.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740057",
+      "use": "DCP block 874 lot 57, 128 East 19 Street, A4 one dwelling, three floors, 1847 and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 500553, BIN 1017895",
+      "use": "OTI survey tile 3/1_-1 command 32, anchor and two roof levels.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 458120, BIN 1017896",
+      "use": "126 East 19th Street shared line and survey anchor check, command 31.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 741692, BIN 1017894",
+      "use": "130 East 19th Street shared line and survey anchor check, command 30.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 741692, BIN 1017894",
+      "use": "130 East 19th Street generated wall offset check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/site/lincoln-kirstein-residence/",
+      "use": "NYC LGBTQ Historic Sites Project, residence name and single address, header credit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/KirsteinResidence_002_Square-768x768-1.jpg",
+      "use": "Christopher D. Brazee, NYC LGBTQ Historic Sites Project, 2017. Oblique street view shows red brick between brown and pale neighbors, gray base, left entry with transom, paired tall lower sash and two shorter planted windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/128-east-19th-street/22372",
+      "use": "CityRealty building page updated December 2026, current townhouse and facade address confirmation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/75/751e53afacfcb2e57981f9d15c92a872327cf2b9/128-east-19th-street.jpg",
+      "use": "CityRealty listing photograph, capture year unspecified on 2026 page. Frontal view shows three six-over-six bays on each upper floor, shorter top windows, dark projecting bracketed cornice, paneled door, short stoop and split low front wall with ironwork."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394151–394153 columns 308786–308788. Narrow warm gray roof between white western and dark eastern roofs, greenish ribbing toward street, rear notch and darker return. Shadows obscure fixtures. Visual checks only."
+    }
+  ]
+}

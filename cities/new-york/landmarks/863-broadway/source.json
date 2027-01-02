@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/863-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "863 Broadway, west side between East 17th and 18th. Single former dwelling and shop, historically Huyler's, with two residences above retail today. The historic connection to 865 does not imply common massing. NYC footprint centroid, 168.63 m² projected polygon with 6.39 m Broadway edge and 27.58/25.63 m south/north walls, preserving the skewed rear. Collinear south vertices simplified. PLUTO's nominal frontage differs. Four street levels with the fifth inferred in the high central section. 57.36 ft = 17.48 m deck with cornice to 17.88 m against 17.9 m GML. Middle, back step and low tail at survey 20.2, 18.1 and 11.3 m. From Broadway corners and rear endpoints the detailed tile is approximately 0.12 m east and 0.92 m south of the footprint. Shifted section breaks back and projected onto the surveyed side lines in both meshes. Shared with planned 865 along north, 861 along front portion of south and 23 E 17th at rear. No adjoining custom mesh reported. A 2 m square picks only command 224's near-zero anchor (also coarse anchors). Narrow inside north strip clips generated 33's roughly 0.85 m intrusion only. Commands 221, 223 and 225 retained, with temporary offset gaps possible until adjoining replacements. Estimated story spacing, sash and bracket profiles, dark split-entry shopfront based on older photos, setback and rear glazing, coping, terrace objects, service units and finishes. No claim to current tenant fit-out. Photos used qualitatively only. The generated 865 front projects streetward beyond our surveyed edge and screens part of the right jamb until its planned replacement. This exterior sliver is intentionally outside the cut. Camera aimed at Broadway with a 360 portrait frame for the narrow frontage.\n\nFinal wall check, 2027-01-02. The block includes 23 East 17th Street and 865 Broadway. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 439490, BIN 1016125, BBL 1008460022",
+      "use": "Photogrammetric outline and placement, 57.36 ft roof datum, identity and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460022, BIN 1016125, DOITT 439490",
+      "use": "Block 846 lot 22 address, five floors, S2 use and 1842 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 439490, BIN 1016125, BBL 1008460022",
+      "use": "Roof planes and breaks from 3/0_-1 command 224. Registration against current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 817777, BIN 1016137",
+      "use": "865 Broadway planned common north line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 817777",
+      "use": "Check command 33 south edge intrusion and limit cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805, BIN 1016124",
+      "use": "861 Broadway shared south edge and command 225 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135315, BIN 1016121",
+      "use": "23 East 17th Street common rear boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135315",
+      "use": "Command 221 rear wall registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 224102",
+      "use": "Command 223 clearance at south rear.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies' Mile designation report (1989), pp. 57–58, block 846 lot 22. Former Huyler's, 1897 openings to 865, Italianate three-bay facade with elongated second story and bracketed cornice. Historical configuration only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gordonproperty.com/retail/",
+      "use": "Gordon Property Group, 863 Broadway listing, undated. Separate mixed-use property with duplex, triplex and street retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gordonproperty.com/wp-content/smush-webp/2025/07/imgi_4_863-Broadway-7.2015-web_ret.jpg.webp",
+      "use": "Gordon Property Group, July 2015 per filename. Street photo shows 863 over left residence door, adjacent shop door, paired display panes, dark fascia and tall black-framed parlor sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/dd/ddc49ca47711e914ab5273993eab9203c83d1183/863-broadway.jpg",
+      "use": "CityRealty 863 Broadway exterior, year unknown. Oblique photo shows three tiers of three upper windows in salmon brick, projecting lintels and dark paired cornice brackets, next to arched red frontage to north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.prnewswire.com/news-releases/heytea-opens-its-first-us-gelato-lab-in-new-york-302911630.html",
+      "use": "Heytea USA announcement, October 16 2026. Confirms current address and Gelato Lab+ opening, superseding older storefront tenants."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308773–308776 rows 394148–394150. West of Broadway between pale 865 roof and dark tapering 861. Pale front terrace with scattered blocks, large dark rectangular central roof, irregular equipment at rear before diagonal meeting with the light East 17th roof."
+    }
+  ]
+}

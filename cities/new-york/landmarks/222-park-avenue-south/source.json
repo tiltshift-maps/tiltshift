@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/222-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Belvidere Building, 222 Park Avenue South (formerly Fourth Avenue), northwest corner of E 18th. One 1910 twelve-storey loft co-op with ground retail. NYC footprint in local block axes rotated -29.164 degrees, collinear vertices consolidated to centimetre precision. 49.42 m along 18th by 16.25 m on Park, 5.88 m west return to depth 21.20 m. Roof field 148.58 ft (45.29 m), using CityGML 45.9 m roof edge and enclosures to 49, 49.2 and 53.8 m. Corrected generated faces by about -0.56 x and +0.74 y to the footprint. Anchor box around command 113 (0.02,0.00), excludes 41 (-26.85,2.11) and 42 (-2.95,30.98). Interior shell cuts remove only offset west survey wall to x -23.37 (8.8 and 13.3 m) and north intrusion to y 7.00 (52.4 and 55.4 m). Planned 230 meets y 7.75 from x -0.65 to Park. No adjacent custom mesh. Both scales retain the same roof profile and room seeds. Estimated nine by three paired bay rhythm, heights above two-level stone base, awnings, lobby, ornament and court openings. Roof fittings schematic including gridded coverings, fans and a tank on an enclosed support west of the high survey tier. Exact function of that tier uncertain. Temporary sidewalk sheds omitted. Tested frame 320 for the portrait corner view. Close 8772 triangles, 4949 compressed bytes. Overview 2478 triangles, 2518 compressed bytes.\n\nFinal wall check, 2027-01-02. The block includes 230 Park Avenue South. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut. It retains a separate cut at another wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 318767, BIN 1016151",
+      "use": "Site, complete stepped footprint, construction year and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470038",
+      "use": "Lot address, D0 class, building count, 12 floors and 1910 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 318767",
+      "use": "Tile 0_-1 command 113 anchor, surveyed roof tiers and bulkheads.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 453286, BIN 1016152",
+      "use": "Shared line with planned 230 Park Avenue South.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 453286",
+      "use": "Command 42 anchor and north intrusion bounds.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 211000",
+      "use": "Command 41 anchor and western roof and wall intrusion bounds.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/75/75a28133656c97f502cc56abf33c521d6da132ce/222-park-avenue-south.jpg",
+      "use": "CityRealty, undated street photo. Pale vertical piers, three broad avenue bays, dark horizontal sashes and lower cornice line beside taller arched neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bhs-content.ion3.io/2025/10/222_Park_Avenue_South_Building__32_-1-scaled.jpg",
+      "use": "Brown Harris Stevens, 2022 EXIF. Close street view showing green lattice band and triangular drops, paired attic lights, paneled spandrels, projecting AC units and contrasting lobby canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3BRSgZxIdLyHZlruSlrxyKm1OrqcPCBdY0pZq951PKupUQbvh0zBS7aF2Y6lEzYRyoYJv9pfH6SX-CmOBt7_C3CAOVR0aGNN3PcXXttqY1qHO_HxIF3YqSLMi7a-Dx59tomgcleRSAvU/s640/IMG_0128.jpg",
+      "use": "Daytonian in Manhattan, published 2020. Unscaffolded corner, dark individual sloping shop awnings wrapping 18th and pale entrance at far right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/03/the-1910-belvidere-building-222-park.html",
+      "use": "Daytonian in Manhattan 2020, historic Belvidere Building name and former 222 Fourth Avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/222-park-avenue-south/8167",
+      "use": "CityRealty co-op identity and 47–49 East 18th Street alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rothmansny.com/pages/union-square-nyc1",
+      "use": "Rothmans current Union Square shop address at 222 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308778–308781 rows 394148–394151. Long light cornice on both streets, roof return into rear court, tan round tank near middle beside mechanical cluster, rectangular divisions and dark gridded area toward 18th, taller neighbor along part of north edge. Qualitative only."
+    }
+  ]
+}

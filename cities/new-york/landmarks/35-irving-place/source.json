@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/35-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "109 East 16th Street (35 Irving Place), Manhattan. NYC footprint projected on city grid, approximately 69.81 m by 45.49 m overall, -29.06 degrees. 12 floors, 48.81 m nominal roof. From command 62 shift roof planes about -0.55 m along 16th and +0.75 m up Irving to register them to the outline. Retain street walls under the 12.3 m cornice projection, rear low roofs at about 5.8 m, upper terraces about 47.5 and 50.6 m, end towers 52.4–52.6, west headhouse 54.3 and central plant 54.8 m. Estimated fan caps reach 55.92 m. Straighten survey noise to centimetres, allowing a 10 cm return for 105 East 16th trim on the shared west wall. No planned adjoining lots. Central 4 m mask selects only this building across levels. Porticos, sash divisions, banding, floor spacing, long elevation bay count, rear windows, attic openings and small roof equipment are interpreted. No photo-derived measurements. Close mesh 11,145 triangles and 6,001 compressed bytes. Overview 2,503 triangles and 3,375 compressed bytes. Camera review confirmed separate loads and individually lit bays. The phone view shows both upper facades with partial obstruction at street level. North-up comparison confirms the long pale upper roof, three corner caps and central plant.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 712080, BIN 1017821",
+      "use": "Photogrammetric outline, centroid, block axes, 160.14 ft roof check and BBL 1008720013 link.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008720013",
+      "use": "Check 35 Irving Place lot identity, 1909 office use and twelve stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 712080",
+      "use": "Roof heights, steps and projections from matched faces in new-york/3/0_-1/62, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/109-east-16th-street-1017821",
+      "use": "BuildNYC listing links East 16th Street address and BIN, identity check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/site/hra/locations/job-locations-and-service-centers.page",
+      "use": "NYC HRA current Benefits Access Center listings confirm continued use of 109 East 16th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2017/04/human-resources-administration-109-east-16th-street-gould-investors-lease/",
+      "use": "Commercial Observer, 2017, corner location and HRA lease."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/04/109-east-16th-street.jpg",
+      "use": "CoStar Group via Commercial Observer, published 2017, capture year unknown. Corner street photograph shows pale buff brick, seven broad triplets between slender end bays on Irving, rust upper bands, marked corner parapets and a two-level stone base on both streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_Resources_Administration_(4113709802).jpg",
+      "use": "edenpictures via Wikimedia Commons, 2009. Street close-up shows round columns rising from reddish square plinths, ringed bases, stepped capitals and deep pale molding by the entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308779–308784 rows 394154–394158. Pale setback roof, dark central equipment bank, isolated vent stacks and stepped corner caps. Two round tan tanks west of party line belong to the neighbor."
+    }
+  ]
+}

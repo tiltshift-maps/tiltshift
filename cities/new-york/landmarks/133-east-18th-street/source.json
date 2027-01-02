@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/133-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One Gramercy Park row house, 133 E 18th St. Footprint projected in city metres and straight collinear edges consolidated to 6.516 by 17.538 m, street axis -28.587 degrees, roof 47.64 ft (14.52 m). PLUTO nominal 22 by 60 ft, three stories over a visible basement, A4, 1856 and alteration in 2005. Survey status constructed. No additional facade address identified. Level 3 tile 1_-1 has a flat footprint extrusion, no CityGML shift. Command 26 meets the east side to y=7.62, 28 meets the west to y=-1.15, within about 3 cm of the projected side lines after tile rounding. No custom or planned adjoining walls listed. Two metre square replacement catches only 27, other anchors at (5.59,-0.57) and (-6.86,-5.16). No cuts or wall shifts. Estimated raised stoop, garden grille, sash heights, door panels, colors, hood profiles, bracket spacing and rear openings. Rear deck, hatch enclosure to 16.41 m, flues, service units and glazed curb interpret indistinct roof features. Roof uses the same profile in both meshes. Historic full frontage and later partial view agree on three upper levels and contrasting window trim. Lower details may have changed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 378577, BIN 1017873",
+      "use": "BBL 1008740025. Photogrammetric perimeter, projected axes and center, roof height and tile 3/1_-1 command 27 anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740025",
+      "use": "Residential class, floor count, lot label, age and nominal dimensions for BIN 1017873, DOITT 378577.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 248282, BIN 1017874",
+      "use": "Check east contact and excluded anchor in tile 3/1_-1 command 26.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 80889, BIN 1080801",
+      "use": "Check west contact and excluded anchor in tile 3/1_-1 command 28.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00874/0025.jpg",
+      "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, Manhattan block 874 lot 25. Three aligned bays, tall parlor pair, raised right door, basement and heavy dark cornice just below adjoining cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/b9102fa8abdbe105201896dff872a125-full.webp",
+      "use": "StreetEasy / Zillow, 135 East 18th Street listing, capture year unknown. Right bay of 133 at left edge, red brick with pale segmental cap, divided dark sash, dark bracket and red stoop cheek beside lower grille. The two-bay facade at center belongs to 135."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00874/0026.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s photograph of adjoining lot 26. Confirms boundary at taller two-bay house with paired brackets beside the edge of 133."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 columns 308786–308788 rows 394152–394154. Survey center in tile 308787/394153. Dark roof immediately west of narrow pale one, lighter equipment toward street, cross division and apparent terrace toward trees behind, short adjoining mass to west. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://816newyork.com/b/manhattan/133-east-18-street",
+      "use": "2026 record cross-check of 133 East 18th Street, BIN, block and lot and single residence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13546/133-E-18-St-New-York-NY-10003/",
+      "use": "2026–27 property report confirms abbreviated address 133 E 18th St, single residence and lot. Retain city year over alternate 1899 listing."
+    }
+  ]
+}

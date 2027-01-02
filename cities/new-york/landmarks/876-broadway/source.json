@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/876-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Hess Building, historic 876–878 Broadway, now identified as 876 on the shop and co-op. One six-story 1884 structure. Projected photogrammetric polygon centered at its centroid, 324.93 m² with 13.74 m Broadway edge running south-southwest, north edge 22.99 m, rear 16.53 m and south return of 4.39, 1.42 and 19.43 m. Used coordinates over inconsistent footprint area attribute and nominal 41 ft PLUTO building front. Roof 98.75 ft (30.10 m), interpreted as mansard termination with deck at 29.95, estimated cornice at 25.45 and chimney peak 32.38 m in both versions. No matched CityGML for the target. Survey anchor 37 at (+0.03,+0.008) m alone inside 2 m square replacement. No existing custom neighbors. Both levels follow common NYC lines with pending 880 and 874 including the southern jog. Compared to planned lines the generated shells are about 0.13 m east and 0.92 m south. Clip only generated intrusions inside plan along north edge (19.73 m² at full detail) and at jog (0.33 m²), leaving legitimate roofs and the temporary gap to 874 until its replacement. No frontage shift. Floor divisions, relief, colors, stair, schematic uninscribed ornament, rear windows, roof deck, service housing, chimney and mechanical arrangement estimated. No photo dimensions or textures.\n\nFinal wall check, 2027-01-02. The block includes MacIntyre Building and W. & J. Sloane Store Building (888 Broadway). Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410268, BIN 1016146",
+      "use": "Hess Building placement, six-vertex plan and roof datum, tile 3/0_-1 command 37.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470022",
+      "use": "876 Broadway, block 847 lot 22, six floors, class D0, age and single building check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 633685, BIN 1016154",
+      "use": "Planned 880 Broadway northern party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 559449, BIN 1016147",
+      "use": "Planned 874 Broadway south wall and rear jog.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 633685",
+      "use": "880 Broadway registered shell, tile command 9, northern intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 559449",
+      "use": "874 Broadway registered shell, tile command 36, rear notch clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 70–72 via supplied text. Block 847 lot 22, Hess Building, 876–878 Broadway, Fernbach 1883–84, brick, brownstone and slate, cast iron and dormer types."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/876_Broadway.jpg/960px-876_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 14 March 2011. Full street view between 880 and 874. Red masonry, pale trim, three wide middle windows flanked by single bays, arcade, black stair, curved middle and peaked outer dormers. 876 over south entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcapny.com/wp-content/uploads/sites/37/2022/10/876-1024x768.jpg",
+      "use": "Madison Capital, 2022 upload, capture year unknown. Street closeup shows newer charcoal transoms and doors, 876 at display base, narrow relief panels on pale piers, entry to right of display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcapny.com/project/876-broadway/",
+      "use": "Madison Capital, undated, current retail identity at 876 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/876-broadway-new_york",
+      "use": "StreetEasy, undated, current co-op identity and loft conversion at 876 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up sheet, level 20 columns 308775–308778 rows 394146–394148. Narrow roof immediately south of large corner terrace, dark front inset and pale rim, scattered small central and rear units in shadow. Adjacent paired tanks outside target. Qualitative only."
+    }
+  ]
+}
