@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "new-york/230-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "230 Park Avenue South, former American Lithographic Company building. NYC photogrammetric outline centered at -73.98874565, 40.73772436 in pack projection, straight runs consolidated at -29.16 degrees, 61.907 by 40.621 m envelope and 2088 m² stepped plan. PLUTO O6, 13 levels, 1900 tax date (historical date uncertain). Footprint roof 182.06 ft or 55.49 m. Prefer individual CityGML 52.4 m main, 55.4 south and 57.3 west roofs. Re-register roof edges about -0.55 local X and +0.74 Y to surveyed footprint, simplifying small jogs. Replace command 42 only at local (0.004,-0.008). Command 40 intrudes about 0.55–0.59 m at 32 and 34.6 m high, clip only within west edge. Keep south return at Y -23.235 for planned 222 shared wall in both meshes. Its generated face near -23.98 temporarily leaves a narrow gap. No contact with batch 37 East 18th. Estimated six avenue groups including a narrow pair and nine on 19th, pier relief, 5.92 m second floor sill and 3.85 m spacing, entry position, rear fenestration and colors. Simplified mechanical decks, duct runs and tank with estimated peak 63.51 m in both levels. Overview retains individual room lights, removes fine transoms, bands and brackets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 453286, BIN 1016152",
+      "use": "Plan, center, orientation and height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470040",
+      "use": "Office class, year label and 13 floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 453286",
+      "use": "Roof levels and offsets in 3/0_-1 command 42",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 318767, BIN 1016151",
+      "use": "222 Park Avenue South shared south wall via projected adjoining footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470038",
+      "use": "Identify planned adjoining lot only",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 318767",
+      "use": "Command 113 south wall setback and roof contact check only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 371616, BIN 1016153",
+      "use": "Identify adjoining western footprint in tile lookup",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008470050",
+      "use": "Identify western parcel only",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371616",
+      "use": "Command 40 west wall intrusion and heights for clip",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/01/01-230-Park-Avenue-South-WEB.jpg",
+      "terms": "reference-only",
+      "use": "Vinata Ciputra via Commercial Observer, published 2023. Street corner view shows pale brick, rusticated lower piers, stone divisions between triplets, round attic heads and deep green bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2016/03/primaryphoto55-e1529069082518.jpg",
+      "terms": "reference-only",
+      "use": "CoStar Group via Commercial Observer, published 2018. Dusk corner photograph shows tall shop openings, narrow south end group, projecting portal along 19th and alternating lit offices."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cdn.tfc.com/marketing/files/commercial/Retail230ParkAvenueSouth_230parkavesouthexteriorretail01flatheaders.jpg",
+      "terms": "reference-only",
+      "use": "TF Cornerstone retail view, undated, accessed 2027. Dark transoms, cream plinths, banded piers and slender pale shafts between panes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tfc.com/retail/230-park-avenue-south",
+      "terms": "reference-only",
+      "use": "TF Cornerstone current property listing confirms retail use and address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/230-park-avenue-south-manhattan",
+      "terms": "reference-only",
+      "use": "Address aliases only, 44–56 East 19th Street and 224–230 Park Avenue South."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:230_Park_Avenue_South_delivery_entrance.jpg",
+      "terms": "reference-only",
+      "use": "Beyond My Ken, 2011 caption only, historical company identification and main entry on East 19th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2023/01/warner-brothers-discovery-park-avenue-south/",
+      "terms": "reference-only",
+      "use": "2023 Discovery office buildout, corner and storey count."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.lookingforspace.com/building/new-york/10003/230-park-avenue-south/147",
+      "terms": "reference-only",
+      "use": "Gramercy Court marketing alias checked for duplicates only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto level 20 columns 308778–308781 rows 394146–394150. North-up corner roof with pale membrane, reentrant southern court, three large fans west of a round tank and smaller equipment rows toward Park. Continuous party wall along the south arm. Qualitative only."
+    }
+  ]
+}
