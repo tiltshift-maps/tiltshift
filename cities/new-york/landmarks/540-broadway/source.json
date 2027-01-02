@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/540-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "540 Broadway through to 78 Crosby Street, one five-story loft. The LPC dates the Broadway building to 1867 and the joining to 1872. The 1910 city table year is not used for styling. NYC BUILDING projected in pack metres gives 7.88 by 61.11 m (PLUTO nominal 25 by 200 ft), local X at -122.50233 degrees, roof 75.25 ft or 22.94 m above grade. Both meshes keep the eight survey vertices. Command 251 has local anchor (-0.03,0.01), alone in the 1 m replacement square. No custom wall intersects. Command 253 meets the northwest end within tile rounding. Across the northeast wall planned 546 Broadway meets x about -3.94 from y 3.65 to Crosby. Its generated 252 is shifted about +0.71 across and +0.60 along the lot. Clip only the intrusion x -3.938 to -3.15 from y 4.23 to 30.55 inside 540. Keep the street edge and adjoining roof beyond it. On the other side 249 and 247 start near x 4.61 to 4.67, leaving about 0.7 m of survey gap. Do not widen across it. Planned 81 Spring meets x 3.94 beyond y 18.11. Floor spacing, colors, relief, storefront depths, rear steps and sash subdivisions are estimates. Omit temporary scaffolding. Shadow obscures roof details. The skylight is reported, its placement and pitch, small service housings, parapets and 23.84 m skylight ridge are estimated. The taller service housing sets the 24.17 m peak in both meshes. The 320 px frame keeps the full Broadway facade visible in portrait. Room lighting is illustrative.\n\nFinal wall check, 2027-01-02. The block includes 546–548 Broadway. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 189989, BIN 1007562",
+      "use": "BBL 1004970006. NYC photogrammetric outline, placement and 75.25 ft roof. Tile -1_-4 command 251.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004970006",
+      "use": "540 Broadway, one five-story office building and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 793557",
+      "use": "Check intrusion at 546 Broadway in generated command 252 for the in-parcel cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 945846",
+      "use": "Check clearance at planned 81 Spring Street against generated command 247.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 790976",
+      "use": "Check south wall clearance against generated command 249.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 477178, BIN 1007563",
+      "use": "Broadway-side shared wall check against command 253.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 793557, BIN 1007564",
+      "use": "546 Broadway planned wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 945846, BIN 1007568",
+      "use": "81 Spring Street planned wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/540_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Three Broadway bays, successively flatter arches with prominent keys, rusticated margins and dark bracket cornice rising in a central arc. Side doors flank a broad display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2023/05/Schutz540BroadwaySoHo-768x1024.jpg",
+      "use": "SoHo Broadway Initiative, 2023. Address confirmation, large raised display behind temporary sidewalk shed, dark warm gray molded surround and black upper panel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/pictures/OtherListingFiles/25047CL_other223917768.pdf#page=2",
+      "use": "OLR, 78 Crosby brochure dated 2023, page 2 photos. Gray brown brick between red neighbors, three rectangular gridded sashes per floor, slim stone heads and sills, fluted shop piers, center steps and right entry. Page 3 reports fifth floor skylight. Photo capture date unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=56",
+      "use": "NYC Landmarks Preservation Commission 1973, Broadway listing. Jardine building, historic date and connection to Crosby, distinct from 536–538 and 542–544."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/540-broadway-new_york",
+      "use": "StreetEasy completed commercial building listing, five stories and 78 Crosby alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.judsoncre.com/properties/78crosbystreet",
+      "use": "Judson CRE office listing confirms continued use of Crosby address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394202–394206 columns 308751–308754. Narrow shadowed through strip between pale roofs, open notch along north side near middle. No clearly attributable tank. Qualitative check only."
+    }
+  ]
+}
