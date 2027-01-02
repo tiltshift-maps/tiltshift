@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/69-washington-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "69 Washington Place (PLUTO 69 West Washington Plce), 1842 C6 co-op. Four main levels over a partially exposed basement account for the five levels described by the architect. Projected NYC ring 6.49 x 26.79 m at -32.84 degrees, preferred to nominal PLUTO 22 x 98 ft building dimensions. Full tile -2_-2 command 389 anchor at local (0.04,-0.01) alone masked. CityGML displaced +0.59 transversely and -0.70 along the depth. Restore street and shared west line to footprint in both meshes. Pending 71 command 391 temporarily intrudes about 0.61 m along that side, including its high front wall, until replacement. No cuts. Meet custom 31 Washington Square West at x 3.83 with a 0.585 m return only up to its 5 m rear wall between y -0.68 and 7.73. 110 Waverly clears by 2.84 m. Roof breaks corrected to y 0 and 4.73, heights 17.4, 14 and 5.9 m. Treat first as maximum over access enclosure with main deck at 51.98 ft (15.84 m). Rear openings, cornice sections, rail spacing, exact colors, floor divisions, roof access, stack, skylights and mechanical placements estimated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 425441, BIN 1008895",
+      "use": "Photogrammetric outline, orientation, ground position and roof datum for BBL 1005520063",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520063",
+      "use": "Lot address, four floors, co-op class, six dwellings and 1842 date for BIN 1008895",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 425441, BIN 1008895",
+      "use": "Three roof levels and breaks, command 389 in -2_-2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 229858, BIN 1008896",
+      "use": "Shared boundary check with planned 71 Washington Place",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 229858, BIN 1008896",
+      "use": "Temporary generated intrusion of command 391",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 428076, BIN 1008893",
+      "use": "Check five metre rear connection of command 388 against custom 31 Washington Square West",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.melonearchitects.com/portfolio/69-washington-place/",
+      "use": "Melone Architects restoration account, 1842 Greek Revival, brick exposed and sash replaced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.melonearchitects.com/wp-content/uploads/2020/06/washington_1-1024x775.jpg",
+      "use": "Melone Architects, 2020 upload, capture date unknown. Upward street view showing three bays of white divided sash, layered dark hoods, paired sill corbels and pale neighbor at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/6c/6ccc10c00180331f70abd823a45f4c5c5e22a4c8/69-washington-place.jpg",
+      "use": "Sotheby’s International Realty via CityRealty, undated. Full street view with 69 on left panel door, short window above, two tall guarded parlor openings, stone base, areaway fence, light cornice and gated passage on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/69-washington-place/6217",
+      "use": "CityRealty co-op identity and six units between Sixth Avenue and Washington Square West. Prefer architect and city record for construction date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308748–308750 rows 394169–394171. Narrow run northeast from Washington Place just west of the large corner roof, lighter street end, dark transition to lower rear against the projecting cross wing. Deep shadow precludes confident equipment identification. Visual comparison only."
+    }
+  ]
+}
