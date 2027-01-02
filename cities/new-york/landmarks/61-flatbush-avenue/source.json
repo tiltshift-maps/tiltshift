@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/61-flatbush-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "BIN 3059158 on BBL 3021060005. Three-story through store, 61 Flatbush Avenue to 100 Rockwell Place. The shop appears visually continuous with Meyers at 63. Only the portion on lot 5 is represented, with no claim about internal connections or current tenancy. NYC footprint projected into city metres, omitting collinear vertices, gives 5.97 m on Flatbush, 5.85 m on Rockwell and 19.53 to 21.85 m along the party walls. PLUTO nominal 20 by 73 ft. Used generated CityGML levels 14.4 and 18.2 m (both meshes) over the simpler 45 ft footprint height. Registered the roof back approximately 0.11 m west and 0.90 m north from tile geometry, fitting the raised northeast section to the footprint. Both details meet planned 59 and 63 on the common NYC lines. No existing custom neighbor. Anchor mask around (-0.003,0.019) excludes 59 (-1.816,5.644) and 63 (1.809,-5.731). Clip only the strip inside the north edge where generated 59 projects about 0.9 m in. South edge matches 63 within tile rounding. Estimated sash proportions, sage finish, shop divisions and fascia depth from qualitative observations. Rear service doors, window arrangement, roof vents, low housing, headhouse door, coping and floor elevations are illustrative. No photographic material incorporated.\n\nFinal wall check, 2027-01-02. The block includes 98 Rockwell Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 511205, BIN 3059158",
+      "use": "Target footprint, position, shared walls, constructed status and 45 ft roof check for BBL 3021060005.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021060005",
+      "use": "61 Flatbush Avenue, one 1930 K4 building, three floors, nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 511205, BIN 3059158, BBL 3021060005",
+      "use": "Tile 3/2_-12 command 201. Roof heights and raised Rockwell corner, survey anchor and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 155469, BIN 3059159",
+      "use": "59 Flatbush common north boundary only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 155469, BIN 3059159",
+      "use": "Tile 3/2_-12 command 202. Check anchor and generated intrusion along the north wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 699974, BIN 3059157",
+      "use": "63 Flatbush common south boundary and command 200 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/181663/61-Flatbush-Ave-Brooklyn-NY-11217/",
+      "use": "PropertyShark property report, 2026–27 tax year. Alias 100 Rockwell Pl and block/lot identity. Flatbush Avenue Extension is a different location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/listing/meyers-uniforms/",
+      "use": "Downtown Brooklyn Partnership directory identifies the uniform shop address as 63 Flatbush Avenue next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02106/0005.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph, exact year unknown. Frontal view labeled 61 Flatbush shows two pairs of tall rectangular sash windows with horizontal divisions and a plain high parapet above a narrow shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02106/0004.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph, exact year unknown. Oblique street view includes 61 on left, confirming its higher roofline and separate two-bay facade beside the lower uniform shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img-us.didaudo.net/us-locations/US/000/000/353/meyers-uniforms.jpg?fit=cover&h=600&output=webp&w=800",
+      "use": "Didaudo US locations, Meyers Uniforms street photo, year unknown. Looking up Flatbush toward Brooklyn Tower. Sage exterior with deep reveals, larger openings toward the dental sign, projecting pale fascia with red trim continuing across both stores, narrow grille and dark display glass with blue accent. Omit lettering."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394342–394344 columns 308806–308808, north up. Middle light roof between dark 59 and the shorter pale roof at 63 beside the garden. Rectangular raised portion tight to the northeast corner, small features along south edge and largely open white membrane."
+    }
+  ]
+}
