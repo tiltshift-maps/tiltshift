@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/901-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original model of the former Lord & Taylor corner building, excluding the separately altered L-shaped 895–99 Broadway. NYC BUILDING vertices projected in the city frame give 235.3 m², party edges 31.607 and 7.995 m, East 20th run 25.35 m, diagonal 6.38 m and Broadway return 4.21 m. Collinear breaks merged to millimetre precision. The polygon takes precedence over inconsistent area metadata and nominal PLUTO dimensions. Rotation −28.8234°. Roof field 94.37 ft (28.76 m) agrees with the 29 m CityGML terrace. Used the latter with 23.5 m cornice, 31.7 m west L housing and 37.6 m tower cap plus estimated crest to 38.33 m at both levels. Estimated floor divisions, cast iron relief, railings, fire escape, shop openings, dormers, roof slopes and two low roof boxes. Current shop fit-out and equipment functions uncertain. One small replacement centered on command 14 at local east/north −0.016,−0.024 m. Command 10 at −9.02,−12.15 m remains. Generated survey shifted roughly +0.10 east, −0.90 north from footprint. Registered roof back to footprint and held both walls to planned 895 Broadway lines. The generated neighbor temporarily stops ~0.74 m short along the south and intrudes ~0.53 m at west. A 0.58 m wide in-parcel shell cut at west clips that intrusion only. No adjoining custom surface present. Photos for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes Equinox Building · 895–899 Broadway. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 565246, BIN 1016185",
+      "use": "Photogrammetric plan, centroid, orientation, constructed status and nominal roof height for BBL 1008480068.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480068",
+      "use": "Lot address and single five-floor building, landmark, class and 1870 date for BIN 1016185, DOITT 565246.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 565246, BIN 1016185",
+      "use": "3/0_0 command 14 anchor, roof planes, eaves, west bulkhead and pavilion cap, registered to the footprint of BBL 1008480068.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 199095, BIN 1080760",
+      "use": "Two shared edges of planned 895 Broadway at BBL 1008480015, comparison only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 199095, BIN 1080760",
+      "use": "3/0_0 command 10 anchor and generated wall displacement for limiting the cut to the west intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480015",
+      "use": "Distinguish the adjoining 895 Broadway lot in the command 10 lookup.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf#page=109",
+      "use": "NYC LPC Ladies’ Mile report pp. 109–111, block 848 lot 68. Former Lord & Taylor, 1869–70, separated from 895–99 in 1914. Four principal floors plus attic, single Broadway bay, oblique pavilion and three dormers facing East 20th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/93779577%40N00/51517299590/",
+      "use": "Flickr 93779577@N00, September 2021, photo 7750. Long cream front with single end bays, grouped middle windows, escape near tower, three hooded dormers and deep shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/jfciesla/54430710476/",
+      "use": "JFCiesla on Flickr, April 2025. Building still standing against darker Broadway neighbor, narrow return and projecting portal under corner glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/edenpictures/54455877510",
+      "use": "Eden, Janine and Jim on Flickr, April 2025. Curved projecting bay, dark low ironwork, banded piers and slender paired shafts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://randpc.com/wp-content/uploads/2025/10/901_Broadway_1.jpg",
+      "use": "RAND Engineering & Architecture, 2025 upload path, capture year unknown. Modern left view only, glazed corner entrance and stepped balcony profiles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://randpc.com/wp-content/uploads/2025/10/901_Broadway_2.jpg",
+      "use": "RAND Engineering & Architecture, 2025 upload path, capture year unknown. Five narrow openings under arches, pale roof ribs, dark blue-grey slates and crest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://randpc.com/wp-content/uploads/2025/10/901_Broadway_3.jpg",
+      "use": "RAND Engineering & Architecture, 2025 upload path, capture year unknown. Dark finials on pale plinths and contrasting balusters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://randpc.com/wp-content/uploads/2025/10/901_Broadway_4.jpg",
+      "use": "RAND Engineering & Architecture, 2025 upload path, capture year unknown. Curved balcony and deep window moldings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308775–308777 rows 394141–394144. Narrow pale terrace with two dark rectangular features, raised west end, dormers on street edge and small diagonal cap at Broadway. Separate larger dark roof wraps behind and west."
+    }
+  ]
+}
