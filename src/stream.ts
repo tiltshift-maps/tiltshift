@@ -645,7 +645,7 @@ export class Stream {
         if(cold>=3)this.add({key,priority:-110,cell});
       }
       for(const sub of cell.children) this.request(sub,c,forecast,edge);
-      return;
+      if(!cell.retainParent)return;
     }
     const far=forecast&&!center&&priority>1;
     if(far&&(!edge||this.transit)||forecast&&!center&&this.transit&&cell.level<=1)return;

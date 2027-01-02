@@ -28,7 +28,7 @@ export function selectResidents(roots:Cell[],previous:Cell[],has:(key:string)=>b
       }
       return false;
     }
-    let covered=true;
+    let covered=!cell.retainParent;
     for(const child of cell.children)if(!select(child))covered=false;
     if(covered)return true;
     if(!has(cell.key))return false;

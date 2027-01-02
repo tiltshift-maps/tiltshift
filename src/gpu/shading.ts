@@ -1,9 +1,10 @@
 // Generated from src/gl by scripts/wgsl.mjs. Edit the GLSL and run it again.
 export interface Shading {uniforms:Record<string,string>;code:string}
 
-export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","surveyPaving":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
+export const surface:Shading={uniforms:{"tinted":"bool","transform":"mat4x4f","groundBiasLimit":"f32","instanced":"bool","groundOnly":"bool","treeDraw":"bool","viewRight":"vec3f","viewUp":"vec3f","offset":"vec3f","eye":"vec3f","sun":"vec3f","night":"f32","detail":"f32","haze":"vec2f","farEnd":"f32","horizon":"vec3f","pageLevel":"i32","bounds":"vec4f","reflectance":"f32","plane":"vec3f","resolution":"vec2f","hasCover":"bool","surveyPaving":"bool","mpp":"f32","cssFocal":"f32","shadows":"bool","light":"mat4x4f","span":"f32","soft":"i32","texel":"f32","time":"f32","waterRegion":"vec4f"},code:`
 var<private> tinted:bool;
 var<private> transform:mat4x4f;
+var<private> groundBiasLimit:f32;
 var<private> instanced:bool;
 var<private> groundOnly:bool;
 var<private> treeDraw:bool;
@@ -230,7 +231,9 @@ fn vertex_main(){
   }
   clipPosition=transform * vec4f(P,1.);
   if(M.x < .5){
-    clipPosition.z+=.0000017 * clipPosition.w;
+    var w:f32=clipPosition.w;
+    var requested:f32=mix(.0000017,.000045,smoothstep(400.,2400.,w)) * w;
+    clipPosition.z+=max(.0000017 * w,min(requested,groundBiasLimit));
   }
   if(M.x == 1. || M.x == 2. || M.x == 13. || M.x == 31. || M.x == 68.){
     M.x= - M.x;

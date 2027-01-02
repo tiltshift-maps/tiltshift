@@ -104,6 +104,7 @@ export class Camera {
   readonly distance: number;
   readonly near: number;
   readonly far: number;
+  readonly groundBiasLimit: number;
   readonly haze:Point;
   readonly matrix: Float32Array;
   readonly planes: number[][];
@@ -164,6 +165,11 @@ export class Camera {
     this.eye = this.target.map((n,i)=>n-this.forward[i]*this.distance) as Vec3;
     this.near = shot?clamp(this.distance*.002,.115,30):Math.max(.35,this.distance*clamp(this.mpp*.062,.018,.23));
     this.far = shot?.visibility?Math.max(this.distance*1.2,shot.visibility*1.18):this.distance*7.5+1800;
+    // For perspective z = a*w + b, a clip-space shift q moves a surface
+    // q/(abs(b)-q) times its distance along the view ray. Limit the extra
+    // separation to 1/12 of a pixel's footprint there. Explicit shots keep
+    // their original depth, including long lenses with very small near planes.
+    this.groundBiasLimit=shot?0:2*this.near/(12*this.focal+1);
     this.haze=shot?.visibility?[Math.min(this.distance*.97,this.far*.15),this.far*.602]:
       [this.distance*1.06,this.distance*2.37+55];
     const sx = 2*this.focal/width, sy = 2*this.focal/height;

@@ -6,6 +6,8 @@ import {SIZES} from './grid';
 export interface Cell {
   key:string; level:number;
   children:Cell[];
+  /** Only some districts refine this cell. Keep the parent everywhere else. */
+  retainParent?:boolean;
   x:number; y:number; size:number;
   priority:number;
 }
@@ -68,10 +70,38 @@ export function crowded(city:CityManifest,i:number,j:number) {
   return result;
 }
 
+// The manifest has no drape flag. Use wide, low, stationary landmarks
+// as a conservative proxy for surfaces like runway paint.
+// The 256 m overview can cut across them even though both meshes are
+// correct individually. Keep the native terrain under visible surfaces.
+// A height test alone would also promote tiny furniture across the city.
+const surfaceCache=new WeakMap<CityManifest,Landmark[]>();
+function surfaceTerrain(c:Camera){
+  const {city}=c;
+  if(!city.relief||city.relief.step>=256||city.relief.plots)return;
+  let candidates=surfaceCache.get(city);
+  if(!candidates){
+    candidates=city.landmarks.filter(m=>m.radius>=256&&m.height<=1&&!m.motion);
+    surfaceCache.set(city,candidates);
+  }
+  // Avoid extra requests once the whole site spans less than 32 pixels.
+  if(!candidates.length)return;
+  return candidates.filter(({position:[x,y,z],radius,height})=>{
+    const top=z+height+groundAt(city.relief,x,y);
+    return c.intersects(x,y,radius,top)&&radius*c.focal>=16*c.depth(x,y,top);
+  });
+}
+
+function overlaps(models:Landmark[],x:number,y:number,r:number){
+  return models.some(({position:[a,b],radius})=>
+    Math.hypot(Math.max(0,Math.abs(x-a)-r),Math.max(0,Math.abs(y-b)-r))<=radius);
+}
+
 export function visibleCells(c:Camera,budget=limits):Cell[] {
   const extent=coverage(c.city);
   const bounds=c.city.bounds;
   const cells:Cell[]=[];
+  const surfaces=surfaceTerrain(c);
   const visit=(list:Cell[],d:number,i:number,j:number)=>{
     const size=SIZES[d],r=size/2,x=(i+.5)*size,y=(j+.5)*size;
     if (x-r>=bounds[2]||x+r<=bounds[0]||y-r>=bounds[3]||y+r<=bounds[1]) return;
@@ -81,11 +111,20 @@ export function visibleCells(c:Camera,budget=limits):Cell[] {
     const priority=Math.hypot(c.target[0]-x,c.target[1]-y)/size;
     const cell:Cell={level:d,key:d+'/'+i+'_'+j,children:[],x,y,size,priority};
     const reach=d===1&&budget===mobile&&crowded(c.city,i,j)?crowdedReach:budget[d];
-    if (d<3 && distance<reach) {
-      const width=SIZES[d+1];
-      const n=size/width;
-      for(let k=0;k<n;k++) for(let l=0;l<n;l++) visit(cell.children,d+1,n*i+k,n*j+l);
-      if (!cell.children.length) return;
+    // Only refine the intersecting districts. The page mask clips their
+    // parent as each arrives, without opening the entire 8 km tile.
+    const regional=d===0&&distance>=reach?surfaces:undefined;
+    if (d<3 && (distance<reach||regional&&overlaps(regional,x,y,r))) {
+      const width=SIZES[d+1],n=size/width;
+      for(let k=0;k<n;k++) for(let l=0;l<n;l++){
+        const u=n*i+k,v=n*j+l;
+        if(regional&&!overlaps(regional,(u+.5)*width,(v+.5)*width,width/2)){
+          cell.retainParent=true;
+          continue;
+        }
+        visit(cell.children,d+1,u,v);
+      }
+      if (!cell.children.length&&!cell.retainParent) return;
     }
     list.push(cell);
   };
@@ -95,12 +134,20 @@ export function visibleCells(c:Camera,budget=limits):Cell[] {
   return cells;
 }
 
+/** More specific tiles come first when a point belongs to both levels. */
+export function visitRequests(cells:Cell[],visit:(cell:Cell)=>void){
+  for(const cell of cells){
+    if(cell.children.length)visitRequests(cell.children,visit);
+    if(!cell.children.length||cell.retainParent)visit(cell);
+  }
+}
+
 /** Rank blocks by how much of the opening screen lands on them. A street
  * corner can fill more of the screen than a nearer block behind the camera.
  * Limit this to the first frame. The moving camera has its own predictor. */
 export function openingCells(c:Camera,budget=mobile) {
-  const leaves=(cells:Cell[]):Cell[]=>cells.flatMap(cell=>cell.children.length?leaves(cell.children):[cell]);
-  const cells=leaves(visibleCells(c,budget));
+  const cells:Cell[]=[];
+  visitRequests(visibleCells(c,budget),cell=>cells.push(cell));
   const weight=new Map<Cell,number>();
   for(let i=0;i<5;i++)for(let j=0;j<7;j++){
     const [x,y]=c.ground([(i+.5)*c.width/5,(j+.5)*c.height/7]);

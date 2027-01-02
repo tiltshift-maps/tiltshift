@@ -21,6 +21,7 @@ layout(location=7) in vec4 accent;
 uniform bool tinted;
 flat out vec4 highlight;
 uniform mat4 transform;
+uniform float groundBiasLimit;
 uniform bool instanced;
 uniform bool groundOnly;
 uniform bool treeDraw;
@@ -202,8 +203,13 @@ void main(){
     UV.y=p.z;
   }
   gl_Position=transform*vec4(P,1.);
-  // Leave a few depth units behind water at very high altitude.
-  if(M.x<.5)gl_Position.z+=.0000017*gl_Position.w;
+  // Thin, distant terrain triangles can win against water or paving due
+  // to raster depth interpolation. Cap the offset before depth-based AO.
+  if(M.x<.5){
+    float w=gl_Position.w;
+    float requested=mix(.0000017,.000045,smoothstep(400.,2400.,w))*w;
+    gl_Position.z+=max(.0000017*w,min(requested,groundBiasLimit));
+  }
   // Mark water in the sign of the flat material ID. This keeps five
   // comparisons out of every fragment, including those over land.
   if(M.x==1.||M.x==2.||M.x==13.||M.x==31.||M.x==68.)M.x=-M.x;

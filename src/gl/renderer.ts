@@ -622,6 +622,7 @@ export class Renderer implements Scene.Engine {
     const uniforms=(program:Program)=>{
       const l=program.use();
       gl.uniformMatrix4fv(l.transform,false,c.matrix);
+      gl.uniform1f(l.groundBiasLimit,c.groundBiasLimit);
       gl.uniform1i(l.groundOnly,+!!frame.groundOnly);
       gl.uniformMatrix4fv(l.light,false,this.light);
       gl.uniform3fv(l.eye,c.eye);

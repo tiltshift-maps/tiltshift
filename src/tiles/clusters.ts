@@ -92,3 +92,40 @@ export function narrow(mesh:Geometry){
   }
   if(mesh.vertices.byteLength<=65535*stride*4)mesh.indices=new Uint16Array(indices);
 }
+
+/** Clipping repeats vertices along elevation grid lines. Index compact
+ * terrain in first-use order so nearby draws also read nearby vertices.
+ * Never re-order faces: cluster ranges and depth ties depend on them. */
+export function shareTerrain(mesh:Geometry){
+  if(!mesh.compact||mesh.groundIndices!==undefined||mesh.field?.spans)return;
+  const src=new Uint32Array(mesh.vertices),count=src.length/4;
+  if(count<4096)return;
+  const mask=(1<<Math.ceil(Math.log2(count*2)))-1;
+  const table=new Uint32Array(mask+1),remap=new Uint32Array(count);
+  const out=new Uint32Array(src.length),indices=mesh.indices;
+  let n=0;
+  for(let i=0;i<indices.length;i++){
+    const id=indices[i];
+    if(remap[id])continue;
+    const at=id*4,x=src[at],y=src[at+1],z=src[at+2],m=src[at+3];
+    let h=Math.imul(x,0x9e3779b1)^Math.imul(y,0x85ebca77)^Math.imul(z,0xc2b2ae3d)^m;
+    h=Math.imul(h^(h>>>16),0x7feb352d);
+    let slot=(h^(h>>>16))&mask;
+    // A collision may miss a match, never alias different corners.
+    for(let probe=0;probe<8&&table[slot];probe++){
+      const k=(table[slot]-1)*4;
+      if(out[k]===x&&out[k+1]===y&&out[k+2]===z&&out[k+3]===m){
+        remap[id]=table[slot];break;
+      }
+      slot=(slot+1)&mask;
+    }
+    if(remap[id])continue;
+    const k=n*4;
+    out[k]=x;out[k+1]=y;out[k+2]=z;out[k+3]=m;
+    remap[id]=table[slot]=++n;
+  }
+  if(n===count)return;
+  mesh.vertices=out.buffer.slice(0,n*16);
+  if(n<=65535&&indices.BYTES_PER_ELEMENT===4)mesh.indices=new Uint16Array(indices.length);
+  for(let i=0;i<indices.length;i++)mesh.indices[i]=remap[indices[i]]-1;
+}

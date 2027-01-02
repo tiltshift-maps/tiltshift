@@ -321,7 +321,7 @@ export class Renderer implements Engine {
                     .99-.754*night+.055*dusk-.187*low];
     // On small screens use the sky and ripple model directly.
     const mirror=!frame.groundOnly&&!compactView(quality,c.width,c.height)&&reflection(c,batches,quality==='high');
-    const shared={light:this.light,sun:this.sun,night,groundOnly:!!frame.groundOnly,time:frame.time,
+    const shared={light:this.light,sun:this.sun,night,groundBiasLimit:c.groundBiasLimit,groundOnly:!!frame.groundOnly,time:frame.time,
       waterRegion:waterRegion(c.city),bounds:c.city.bounds,mpp:c.mpp,cssFocal:c.focal,
       detail:clamp(1.4-c.mpp*.94,0,1),horizon:sky,haze:c.haze,farEnd:c.shot?.visibility?c.far:0,
       texel:1/this.resolution,shadows:useShadow,span:this.shadowSpan,hasCover:!!this.land,
@@ -370,7 +370,7 @@ export class Renderer implements Engine {
     if(!this.shadowClock.due([angle,width,...pivot,+(c.mpp>.55)].join(':')+pose,batches,c))return;
     const m=this.light=lightMatrix(pivot,this.sun,width,this.resolution),k=width*.5;
     this.shadowSpan=width;
-    view.surface.set({transform:m,bounds:c.city.bounds,viewRight:[k*m[0],k*m[4],k*m[8]],viewUp:[k*m[1],k*m[5],k*m[9]]});
+    view.surface.set({transform:m,groundBiasLimit:0,bounds:c.city.bounds,viewRight:[k*m[0],k*m[4],k*m[8]],viewUp:[k*m[1],k*m[5],k*m[9]]});
     const shadow:Shadow={pivot,radius:width*.87};
     const added=this.shadowClock.added;
     if(added)batches=added.map(i=>batches[i]);

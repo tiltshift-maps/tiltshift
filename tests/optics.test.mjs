@@ -82,3 +82,15 @@ test('the modeled basin wins over a coarser, lower water polygon',()=>{
   assert.equal(reflection(new Camera(city,{...view,pitch:0},600,368),pooled),undefined);
   assert.equal(reflection(c,[{water:new Float32Array([75000,0,0,21,240])}]),undefined);
 });
+
+test('map ground separation is bounded by the pixel footprint and disabled for shots',()=>{
+  for(const [w,h] of [[390,844],[900,620],[1920,1080]]){
+    for(const zoom of [11,14,16,19]){
+      const camera=new Camera(city,{...view,zoom},w,h);
+      const {near,far,focal,groundBiasLimit:q}=camera;
+      const b=2*near*far/(far-near);
+      assert.ok(q>0 && q/(b-q)*focal<=1/12);
+    }
+    assert.equal(Camera.fromShot(slope,lens,w,h).groundBiasLimit,0);
+  }
+});
