@@ -1,0 +1,2915 @@
+diff --git a/native/z12/.gitignore b/native/z12/.gitignore
+new file mode 100644
+index 000000000..ae7271bfd
+--- /dev/null
++++ b/native/z12/.gitignore
+@@ -0,0 +1 @@
++/culling.wasm
+diff --git a/native/z12/README.md b/native/z12/README.md
+new file mode 100644
+index 000000000..3dace35a5
+--- /dev/null
++++ b/native/z12/README.md
+@@ -0,0 +1,36 @@
++# Experimental globe tile bounds and model culling
++
++Build with the FTLC 0.4.26 wasm32-wasi compiler from revision 1f1750fd631ca694f7b655a78a16da50b08518c6, following the project's [cross compiler instructions](https://github.com/rysana-os/ftlc/blob/0.4.26/docs/build.md#other-targets). Set FTLC_WASM to its absolute path. From the fork root run
++
++```sh
++native/z12/build.sh
++npm run test-unit -- src/geo/culling_wasm.test.ts src/geo/projection
++npm run build-prod
++```
++
++The module is experimental. The differential test only runs when the Wasm file has been built. The production bundle defaults to the existing implementation.
++
++Serve the generated file with your app and initialize before creating a map. Use the trusted compiler output only. In the Tiltshift experiment the separate adapter accepts the same exports to filter landmarks for streaming and labels.
++
++```ts
++const module = await WebAssembly.compile(await (await fetch('/culling.wasm')).arrayBuffer());
++const exports = setCullingModule(module);
++```
++
++The selection is shared by maps on this thread. Pass null to restore the original calculation for new cache entries. Existing cache entries do not need invalidation. Globe bounds keep the original JS spherical coordinate conversion and use C++ for the six planes, corner intersections, and axis-aligned box. Zoom levels 0 and 1 retain MapLibre's simple bounds. A degenerate intersection falls back to the TypeScript path.
++
++Model visibility uses a separate 16,384-entry static buffer of six doubles per landmark. The adapter must refresh the buffer when the catalog or terrain changes and use the existing implementation if capacity is exceeded. No geometry is uploaded and no network requests are issued by the module.
++
++## Painter experiment
++
++The separate map option `prewarmGlobe: true` requests at most one additional WebGPU globe pipeline per zoom-out render within 1.4 zoom levels of a projection change. It reuses active layouts without issuing extra draws. The pipeline can still be created on demand. Early preparation increases the amount of work done before the transition and can prepare variants that never get used.
++
++For the optional C++ tile mesh generator, build the updated module with build.sh and pass its exports to setTileMeshKernel. To test mesh creation independently of bounds, use
++
++```ts
++const exports = setCullingModule(module);
++setCullingModule(null);
++setTileMeshKernel(exports);
++```
++
++Call setTileMeshKernel() to restore the default. The generator supports integer grids from 1 through 128, using the standard 16-bit index and signed vertex layouts. Other meshes use the existing path. Run the dedicated test after building with `npm run test-unit -- src/util/tile_mesh_wasm.test.ts`.
+diff --git a/native/z12/build.sh b/native/z12/build.sh
+new file mode 100755
+index 000000000..31d8fc2fd
+--- /dev/null
++++ b/native/z12/build.sh
+@@ -0,0 +1,8 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")"
++set -- -O2 -mexec-model=reactor
++for name in geometry bounds catalog camera indices capacity visible mesh_vertices mesh_triangles mesh; do
++    set -- "$@" "-Wl,--export=$name"
++done
++"${FTLC_WASM:-ftlc-wasm32-wasi}" "$@" culling.cpp mesh.cpp -o culling.wasm
+diff --git a/native/z12/culling.cpp b/native/z12/culling.cpp
+new file mode 100644
+index 000000000..7faab70fc
+--- /dev/null
++++ b/native/z12/culling.cpp
+@@ -0,0 +1,99 @@
++// Globe volume geometry follows GlobeCoveringTilesDetailsProvider (MapLibre, BSD-3-Clause).
++#include <math.h>
++namespace {
++struct V { double x,y,z; };
++struct Plane { V n; double d; };
++struct Volume {
++    V samples[6]; // NW, NE, SE, SW, center, equator-facing edge midpoint
++    V low, high;
++    Plane planes[6];
++    V points[8];
++};
++static_assert(sizeof(Volume)==72*sizeof(double));
++Volume out;
++
++V mul(V v,double s){return {v.x*s,v.y*s,v.z*s};}
++double dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;}
++V cross(V a,V b){return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};}
++V unit(V a){double q=dot(a,a);return mul(a,q>0?1/sqrt(q):0);}
++double lo(double a,double b){return a<b?a:b;}
++double hi(double a,double b){return a>b?a:b;}
++void enclose(V a){
++    V &l=out.low,&h=out.high;
++    l={lo(l.x,a.x),lo(l.y,a.y),lo(l.z,a.z)};
++    h={hi(h.x,a.x),hi(h.y,a.y),hi(h.z,a.z)};
++}
++void slab(Plane* p,V axis,const V* pts,int count){
++    double a=dot(axis,pts[0]),b=a;
++    for(int i=1;i<count;++i){
++        double s=dot(axis,pts[i]);
++        a=lo(a,s);b=hi(b,s);
++    }
++    p[0]={mul(axis,-1),b};p[1]={axis,-a};
++}
++bool corner(Plane a,Plane b,Plane c,V& dst){
++    V x=cross(b.n,c.n),y=cross(c.n,a.n),z=cross(a.n,b.n);
++    double det=dot(a.n,x);
++    if(det==0)return false;
++    dst=mul({-a.d*x.x-b.d*y.x-c.d*z.x,-a.d*x.y-b.d*y.y-c.d*z.y,-a.d*x.z-b.d*y.z-c.d*z.z},1/det);
++    return true;
++}
++}
++extern "C" Volume* geometry(){return &out;}
++
++// Polar tiles close at the intersection of their west and east planes.
++extern "C" int bounds(double lower,double upper,int pole){
++    V pts[11];int n=0;
++    V* s=out.samples;
++    out.low={1,1,1};out.high={-1,-1,-1};
++    for(int i=0;i<4;++i)pts[n++]=mul(s[i],upper);
++    if(lower!=upper)for(int i=0;i<4;++i)pts[n++]=mul(s[i],lower);
++    if(pole)pts[n++]={0,double(pole),0};
++    for(int i=0;i<n;++i)enclose(pts[i]);
++    pts[n++]=mul(s[4],upper);
++    pts[n++]=mul(s[5],upper);
++    Plane* p=out.planes;
++    slab(p,s[4],pts,n);
++    slab(p+2,unit(cross(s[4],unit(cross({0,1,0},s[4])))),pts,n);
++    p[4]={unit(cross(s[2],s[1])),0};
++    p[5]={unit(cross(s[0],s[3])),0};
++    int m=0;
++    for(int side=2;side<=3;++side){
++        bool cap=(side==2?pole==1:pole==-1);
++        for(int edge=4;edge<=(cap?4:5);++edge)
++            for(int face=0;face<2;++face)
++                if(!corner(p[cap?5:side],p[edge],p[face],out.points[m++]))return 0;
++    }
++    return m;
++}
++
++namespace {
++constexpr int limit=16384;
++struct Model {double x,y,top,radius,extent,train;};
++Model models[limit];
++int selected[limit];
++struct View { Plane clip[6];V eye,forward;double focal,zoom; };
++View view;
++}
++extern "C" Model* catalog(){return models;}
++extern "C" View* camera(){return &view;}
++extern "C" int* indices(){return selected;}
++extern "C" int capacity(){return limit;}
++extern "C" int visible(int count){
++    if(count<0||count>limit)return -1;
++    int n=0;
++    for(int i=0;i<count;++i){
++        const Model& m=models[i];
++        if(m.train&&view.zoom<15.5)continue;
++        bool inside=true;
++        for(const Plane& p:view.clip){
++            if(p.n.x*m.x+p.n.y*m.y+p.d+m.radius*(fabs(p.n.x)+fabs(p.n.y))+hi(p.n.z*m.top,0)<0){
++                inside=false;break;
++            }
++        }
++        if(!inside)continue;
++        double depth=dot(view.forward,{m.x-view.eye.x,m.y-view.eye.y,m.top*.55-view.eye.z});
++        if(m.extent/hi(.001,depth/view.focal)>.7)selected[n++]=i;
++    }
++    return n;
++}
+diff --git a/native/z12/mesh.cpp b/native/z12/mesh.cpp
+new file mode 100644
+index 000000000..5f0ead3a3
+--- /dev/null
++++ b/native/z12/mesh.cpp
+@@ -0,0 +1,43 @@
++// Tile layout and winding follow MapLibre's createTileMesh (BSD-3-Clause).
++namespace {
++constexpr int extent = 8192;
++constexpr int border = extent / 128;
++constexpr int maxGrid = 128;
++short vertices[(maxGrid+3)*(maxGrid+3)*2];
++unsigned short triangles[(maxGrid+2)*(maxGrid+2)*6];
++
++int coordinate(int i, int n, bool north, bool south) {
++    if (i < 0) return north ? -32768 : -border;
++    if (i > n) return south ? 32767 : extent + border;
++    return i*extent/n;
++}
++}
++
++extern "C" short* mesh_vertices() {return vertices;}
++extern "C" unsigned short* mesh_triangles() {return triangles;}
++
++// Return the vertex count. The host owns the copied buffers after each call.
++extern "C" int mesh(int n, int edges, int north, int south) {
++    if (n < 1 || n > maxGrid) return 0;
++    const int left = edges ? 1 : 0;
++    const int top = edges || north ? 1 : 0;
++    const int cols = n + 1 + 2*left;
++    const int rows = n + 1 + top + (edges || south ? 1 : 0);
++    int v = 0, t = 0;
++    for (int y = 0; y < rows; y++) {
++        int vy = coordinate(y-top,n,north,south);
++        for (int x = 0; x < cols; x++) {
++            vertices[v++] = coordinate(x-left,n,false,false);
++            vertices[v++] = vy;
++            if (x+1 == cols || y+1 == rows) continue;
++            int start = x + cols*y;
++            triangles[t++] = start;
++            triangles[t++] = start + cols;
++            triangles[t++] = start + 1;
++            triangles[t++] = start + 1;
++            triangles[t++] = start + cols;
++            triangles[t++] = start + cols + 1;
++        }
++    }
++    return cols*rows;
++}
+diff --git a/src/geo/culling_wasm.test.ts b/src/geo/culling_wasm.test.ts
+new file mode 100644
+index 000000000..6572bbcc8
+--- /dev/null
++++ b/src/geo/culling_wasm.test.ts
+@@ -0,0 +1,33 @@
++import {existsSync, readFileSync} from 'node:fs';
++import {expect, test} from 'vitest';
++import {GlobeCoveringTilesDetailsProvider} from './projection/globe_covering_tiles_details_provider.ts';
++import {setCullingModule, wasmBounds} from './projection/culling_wasm.ts';
++import {earthRadius} from './lng_lat.ts';
++
++test.skipIf(!existsSync('native/z12/culling.wasm'))('globe bounds match on both hemispheres, at poles and across the date line', () => {
++    const module = new WebAssembly.Module(readFileSync('native/z12/culling.wasm'));
++    const provider = new GlobeCoveringTilesDetailsProvider();
++    const cases = [];
++    for (let z = 2; z <= 22; z++) {
++        const n = 1 << z;
++        for (const x of [0, Math.floor(n * .294), n - 1]) {
++            for (const y of [0, Math.floor(n * .37), n / 2, n - 1]) {
++                for (const [low, high] of [[0, 0], [-100, 1200]]) {
++                    const tile = {x, y, z};
++                    const volume = provider.getTileBoundingVolume(tile, 0, low, {maxCullingElevation: high} as any);
++                    cases.push({tile, low, high, volume});
++                }
++            }
++        }
++    }
++    setCullingModule(module);
++    try {
++        for (const {tile, low, high, volume} of cases) {
++            const actual = wasmBounds(tile, 1 + low / earthRadius, 1 + high / earthRadius);
++            expect(actual).toBeDefined();
++            expect(JSON.stringify(actual)).toBe(JSON.stringify(volume));
++        }
++    } finally {
++        setCullingModule(null);
++    }
++});
+diff --git a/src/geo/projection/culling_wasm.ts b/src/geo/projection/culling_wasm.ts
+new file mode 100644
+index 000000000..82f1cd8ca
+--- /dev/null
++++ b/src/geo/projection/culling_wasm.ts
+@@ -0,0 +1,87 @@
++import {EXTENT} from '../../data/extent.ts';
++import {ConvexVolume} from '../../util/primitives/convex_volume.ts';
++import {projectTileCoordinatesToSphere} from './globe_utils.ts';
++
++import type {vec3, vec4} from 'gl-matrix';
++
++export type CullingExports = {
++    memory: WebAssembly.Memory;
++    _initialize: () => void;
++    catalog: () => bigint | number;
++    capacity: () => number;
++    camera: () => bigint | number;
++    indices: () => bigint | number;
++    visible: (count: number) => number;
++    mesh_vertices: () => bigint | number;
++    mesh_triangles: () => bigint | number;
++    mesh: (grid: number, border: number, north: number, south: number) => number;
++    geometry: () => bigint | number;
++    bounds: (min: number, max: number, pole: number) => number;
++};
++
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): CullingExports {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Culling module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected culling module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as CullingExports;
++    api._initialize?.();
++    return api;
++}
++
++let state: {api: CullingExports; data: Float64Array} | undefined;
++
++/**
++ * Opts into the FTLC globe volume kernel for new cache entries on this thread.
++ * The trusted module in native/z12 also exposes independent model selection buffers.
++ * @experimental
++ */
++export function setCullingModule(module: WebAssembly.Module | null): CullingExports | undefined {
++    if (!module) {
++        state = undefined;
++        return;
++    }
++    const api = instantiate(module);
++    const data = new Float64Array(api.memory.buffer, Number(api.geometry()), 72);
++    state = {api, data};
++    return api;
++}
++
++/** Copies each computed volume out of scratch memory before MapLibre caches it. */
++export function wasmBounds(tile: {x: number; y: number; z: number}, min: number, max: number): ConvexVolume | undefined {
++    if (!state) return;
++    const {data, api} = state;
++    const {x, y, z} = tile;
++    const size = 1 << z;
++    const half = EXTENT / 2;
++    data.set(projectTileCoordinatesToSphere(0, 0, x, y, z), 0);
++    data.set(projectTileCoordinatesToSphere(EXTENT, 0, x, y, z), 3);
++    data.set(projectTileCoordinatesToSphere(EXTENT, EXTENT, x, y, z), 6);
++    data.set(projectTileCoordinatesToSphere(0, EXTENT, x, y, z), 9);
++    data.set(projectTileCoordinatesToSphere(half, half, x, y, z), 12);
++    data.set(projectTileCoordinatesToSphere(half, y >= size / 2 ? 0 : EXTENT, x, y, z), 15);
++    const count = api.bounds(min, max, y === 0 ? 1 : y === size - 1 ? -1 : 0);
++    if (count !== 6 && count !== 8) return;
++    const planes: vec4[] = [];
++    const points: vec3[] = [];
++    for (let k = 24; k < 48; k += 4) planes.push([data[k], data[k + 1], data[k + 2], data[k + 3]]);
++    for (let k = 48; k < 48 + count * 3; k += 3) points.push([data[k], data[k + 1], data[k + 2]]);
++    return new ConvexVolume(points, planes, [data[18], data[19], data[20]], [data[21], data[22], data[23]]);
++}
+diff --git a/src/geo/projection/globe_covering_tiles_details_provider.ts b/src/geo/projection/globe_covering_tiles_details_provider.ts
+index a051cd8e5..e8fa0526b 100644
+--- a/src/geo/projection/globe_covering_tiles_details_provider.ts
++++ b/src/geo/projection/globe_covering_tiles_details_provider.ts
+@@ -1,3 +1,4 @@
++import {wasmBounds} from './culling_wasm.ts';
+ import {EXTENT} from '../../data/extent.ts';
+ import {projectTileCoordinatesToSphere} from './globe_utils.ts';
+ import {BoundingVolumeCache} from '../../util/primitives/bounding_volume_cache.ts';
+@@ -146,6 +147,8 @@ export class GlobeCoveringTilesDetailsProvider implements CoveringTilesDetailsPr
+                 [tileID.x === 0 ? 0 : maxElevation, tileID.y === 0 ? maxElevation : 0, maxElevation]
+             );
+         } else {
++            const volume = wasmBounds(tileID, minElevation, maxElevation);
++            if (volume) return volume;
+             const corners = [
+                 projectTileCoordinatesToSphere(0, 0, tileID.x, tileID.y, tileID.z),
+                 projectTileCoordinatesToSphere(EXTENT, 0, tileID.x, tileID.y, tileID.z),
+diff --git a/src/index.ts b/src/index.ts
+index d4ae34ad3..3f37e0a2b 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -457,3 +457,5 @@ export {
+     getGlobalDispatcher,
+     EXTENT
+ };
++export {setCullingModule} from './geo/projection/culling_wasm.ts';
++export {setTileMeshKernel} from './util/create_tile_mesh.ts';
+diff --git a/src/ui/map.ts b/src/ui/map.ts
+index fd623dd57..80573481b 100644
+--- a/src/ui/map.ts
++++ b/src/ui/map.ts
+@@ -172,6 +172,8 @@ export type MapOptions = {
+      * continues with WebGL on a new canvas and fires `webglcontextlost` and `webglcontextrestored`.
+      */
+     webgpuDevice?: GPUDevice | null;
++    /** Prepare one WebGPU pipeline per zoom-out frame when approaching the globe. @experimental */
++    prewarmGlobe?: boolean;
+     /**
+      * If `false`, the map won't attempt to re-request tiles once they expire per their HTTP `cacheControl`/`expires` headers.
+      * @defaultValue true
+@@ -682,6 +684,8 @@ export class Map extends Evented<MapEventType> {
+     _resizeObserver: ResizeObserver;
+     _canvasContextAttributes: WebGLContextAttributesWithType;
+     _webgpuDevice: GPUDevice | null;
++    private _prewarmGlobe: boolean;
++    private _previousPaintZoom = -Infinity;
+     _refreshExpiredTiles: boolean;
+     _hash: Hash;
+     _delegatedListeners: Record<keyof MapEventType, DelegatedListener[]>;
+@@ -843,6 +847,7 @@ export class Map extends Evented<MapEventType> {
+         this._maxTileCacheZoomLevels = resolvedOptions.maxTileCacheZoomLevels;
+         this._canvasContextAttributes = {...resolvedOptions.canvasContextAttributes};
+         this._webgpuDevice = resolvedOptions.webgpuDevice ?? null;
++        this._prewarmGlobe = !!resolvedOptions.prewarmGlobe;
+         this._trackResize = resolvedOptions.trackResize === true;
+         this._terrainSkirtLength = resolvedOptions.terrainSkirtLength;
+         this._refreshExpiredTiles = resolvedOptions.refreshExpiredTiles === true;
+@@ -4682,6 +4687,14 @@ export class Map extends Evented<MapEventType> {
+         const projection = this.style.projection;
+         const projectionTransition = projection?.transitionState ?? 0;
+
++        const gpu = this._prewarmGlobe && this.painter.context instanceof WebGPUContext ? this.painter.context : undefined;
++        const zoom = gpu ? this.getZoom() : -Infinity;
++        if (gpu && zoom < this._previousPaintZoom && !projectionTransition && projection?.getTransitionStateForZoom(zoom - 1.4) > 0) {
++            gpu.globeWarmup = this.painter.programCache;
++            gpu.globeWarmup.beginGlobeWarmup();
++        }
++        this._previousPaintZoom = zoom;
++
+         // Actually draw
+         this.painter.render(this.style, this._camera.projectedCamera, this._camera.context.worldCoordinateHelper, {
+             showTileBoundaries: this.showTileBoundaries,
+@@ -4703,6 +4716,10 @@ export class Map extends Evented<MapEventType> {
+             sky: this.style.sky?.getEvaluated(),
+         });
+
++        if (gpu?.globeWarmup) {
++            gpu.globeWarmup.endGlobeWarmup();
++            gpu.globeWarmup = undefined;
++        }
+         this.fire(new MapLibreEvent('render'));
+
+         if (this.loaded() && !this._loaded) {
+diff --git a/src/util/create_tile_mesh.ts b/src/util/create_tile_mesh.ts
+index 6e2d68413..6037759b0 100644
+--- a/src/util/create_tile_mesh.ts
++++ b/src/util/create_tile_mesh.ts
+@@ -5,6 +5,7 @@ import {NORTH_POLE_Y, SOUTH_POLE_Y} from '../render/subdivision.ts';
+ import {EXTENT} from '../data/extent.ts';
+ import posAttributes from '../data/pos_attributes.ts';
+
++import type {CullingExports} from '../geo/projection/culling_wasm.ts';
+ import type {Context} from '../webgl/context.ts';
+
+ /**
+@@ -66,6 +67,33 @@ export type TileMesh = {
+  */
+ export type IndicesType = '32bit' | '16bit' | undefined;
+
++let kernel: CullingExports | undefined;
++
++/** Opts into the tile grid generator from the same trusted module as globe culling. */
++export function setTileMeshKernel(exports?: CullingExports): void {
++    kernel = exports;
++}
++
++/** Copy the compact grid out of shared scratch space before the next mesh reuses it. */
++export function wasmTileMesh(options: CreateTileMeshOptions): TileMesh | undefined {
++    const grid = options.granularity ?? 1;
++    if (!kernel?.mesh || !Number.isInteger(grid) || grid < 1 || grid > 128) return;
++    const edges = Number(!!options.generateBorders);
++    const north = Number(!!options.extendToNorthPole);
++    const south = Number(!!options.extendToSouthPole);
++    const count = kernel.mesh(grid, edges, north, south);
++    if (!count) return;
++    const quads = (grid + 2 * edges) * (grid + (edges || north) + (edges || south));
++    const start = Number(kernel.mesh_vertices());
++    const index = Number(kernel.mesh_triangles());
++    const buffer = kernel.memory.buffer;
++    return {
++        vertices: buffer.slice(start, start + 4 * count),
++        indices: buffer.slice(index, index + 12 * quads),
++        uses32bitIndices: false
++    };
++}
++
+ /**
+  * @internal
+  * Creates a mesh of a quad that covers the entire tile (covering positions in range 0..EXTENT),
+@@ -78,7 +106,7 @@ export type IndicesType = '32bit' | '16bit' | undefined;
+  * @returns The mesh vertices and indices, already allocated and uploaded into WebGL buffers.
+  */
+ export function createTileMeshWithBuffers(context: Context, options: CreateTileMeshOptions): Mesh {
+-    const tileMesh = createTileMesh(options, '16bit');
++    const tileMesh = wasmTileMesh(options) ?? createTileMesh(options, '16bit');
+     const vertices = PosArray.deserialize({
+         arrayBuffer: tileMesh.vertices,
+         length: tileMesh.vertices.byteLength / 2 / 2, // Two values per vertex, 16 bit
+diff --git a/src/util/tile_mesh_wasm.test.ts b/src/util/tile_mesh_wasm.test.ts
+new file mode 100644
+index 000000000..e8baf8302
+--- /dev/null
++++ b/src/util/tile_mesh_wasm.test.ts
+@@ -0,0 +1,27 @@
++import {existsSync, readFileSync} from 'node:fs';
++import {expect, test} from 'vitest';
++import {setCullingModule} from '../geo/projection/culling_wasm.ts';
++import {createTileMesh, setTileMeshKernel, wasmTileMesh} from './create_tile_mesh.ts';
++
++const path = 'native/z12/culling.wasm';
++
++test.skipIf(!existsSync(path))('FTLC globe grids have the same vertices and triangle order as the original', () => {
++    const api = setCullingModule(new WebAssembly.Module(readFileSync(path)));
++    setCullingModule(null);
++    setTileMeshKernel(api);
++    try {
++        for (const granularity of [1, 2, 3, 4, 7, 8, 16, 32, 64, 128]) {
++            for (let flags = 0; flags < 8; flags++) {
++                const options = {granularity, generateBorders: !!(flags & 1), extendToNorthPole: !!(flags & 2), extendToSouthPole: !!(flags & 4)};
++                const original = createTileMesh(options, '16bit');
++                const result = wasmTileMesh(options);
++                expect(Buffer.from(result.vertices).equals(Buffer.from(original.vertices))).toBe(true);
++                expect(Buffer.from(result.indices).equals(Buffer.from(original.indices))).toBe(true);
++            }
++        }
++        expect(wasmTileMesh({granularity: 129})).toBeUndefined();
++    } finally {
++        setTileMeshKernel();
++    }
++    expect(wasmTileMesh({granularity: 32})).toBeUndefined();
++});
+diff --git a/src/webgl/program_cache.test.ts b/src/webgl/program_cache.test.ts
+index 24f54d7f5..36f5cfb8c 100644
+--- a/src/webgl/program_cache.test.ts
++++ b/src/webgl/program_cache.test.ts
+@@ -21,6 +21,25 @@ describe('ProgramCache', () => {
+         cache = new ProgramCache(new Context(gl));
+     });
+
++    test('prepares at most one projection variant per frame and skips prepared pipelines', () => {
++        const first = {} as GPURenderPipeline;
++        const second = {} as GPURenderPipeline;
++        cache.beginGlobeWarmup();
++        const program = cache.getProgram(clippingMaskVariant);
++        const globe = cache.takeGlobeProgram(program, first);
++        expect(globe).toBeDefined();
++        expect(globe).not.toBe(program);
++        expect(cache.takeGlobeProgram(program, second)).toBeUndefined();
++        cache.beginGlobeWarmup();
++        cache.getProgram(clippingMaskVariant);
++        expect(cache.takeGlobeProgram(program, first)).toBeUndefined();
++        expect(cache.takeGlobeProgram(program, second)).toBe(globe);
++        cache.beginGlobeWarmup();
++        cache.getProgram(clippingMaskVariant);
++        cache.endGlobeWarmup();
++        expect(cache.takeGlobeProgram(program, {} as GPURenderPipeline)).toBeUndefined();
++    });
++
+     test('returns the same program for the same variant without compiling again', () => {
+         const program = cache.getProgram(clippingMaskVariant);
+
+diff --git a/src/webgl/program_cache.ts b/src/webgl/program_cache.ts
+index ee657dd23..d03d5f79c 100644
+--- a/src/webgl/program_cache.ts
++++ b/src/webgl/program_cache.ts
+@@ -23,6 +23,26 @@ type ProgramVariant = {
+  */
+ export class ProgramCache {
+     private readonly context: Context;
++    private readonly warmed = new WeakSet<GPURenderPipeline>();
++    private candidates?: WeakMap<object, ProgramVariant>;
++
++    /** Limit speculative work to one visible pipeline per frame, without retaining tiles. */
++    beginGlobeWarmup(): void {
++        this.candidates = new WeakMap();
++    }
++
++    endGlobeWarmup(): void {
++        this.candidates = undefined;
++    }
++
++    /** WebGPU variants share the draw configuration and differ only in projection. */
++    takeGlobeProgram(program: object, pipeline: GPURenderPipeline): Program<UniformBindings> | undefined {
++        const variant = this.candidates?.get(program);
++        if (!variant || this.warmed.has(pipeline)) return;
++        this.endGlobeWarmup();
++        this.warmed.add(pipeline);
++        return this.getProgram({...variant, projectionShaderVariant: {...variant.projectionShaderVariant, name: VerticalPerspectiveShaderVariantKey}});
++    }
+     /** Every compiled program, in the order they were compiled. */
+     private compiled: Array<Program<UniformBindings>> = [];
+     /** The compiled programs by shader name and defines, then by configuration key, then by projection variant, then by {@link variantFlags}. */
+@@ -75,6 +95,9 @@ export class ProgramCache {
+             byFlags[flags] = program;
+             this.compiled.push(program);
+         }
++        if (this.candidates && variant.projectionShaderVariant.name !== VerticalPerspectiveShaderVariantKey) {
++            this.candidates.set(program, variant);
++        }
+         return program;
+     }
+
+diff --git a/src/webgpu/webgpu_context.ts b/src/webgpu/webgpu_context.ts
+index 483d9a18b..169a79835 100644
+--- a/src/webgpu/webgpu_context.ts
++++ b/src/webgpu/webgpu_context.ts
+@@ -9,6 +9,7 @@ import {WebGPUProgram} from './webgpu_program.ts';
+ import {WebGPUTexture} from './webgpu_texture.ts';
+ import {updateProjectionUniformBuffer} from '../webgl/projection_uniform_buffer.ts';
+
++import type {ProgramCache} from '../webgl/program_cache.ts';
+ import type {TerrainData} from '../render/terrain.ts';
+ import type {WebGPUCustomLayerFrame} from './custom_layer_frame.ts';
+ import type {ProgramConfiguration} from '../data/program_configuration.ts';
+@@ -49,6 +50,7 @@ type ClearArgs = Parameters<Context['clear']>[0];
+  * goes into pipelines. A frame is one command encoder with, where nothing interrupts it, one render pass on the canvas.
+  */
+ export class WebGPUContext extends Context {
++    globeWarmup?: ProgramCache;
+     readonly device: GPUDevice;
+     readonly format: GPUTextureFormat;
+     readonly depthFormat: GPUTextureFormat = DEPTH_FORMAT;
+diff --git a/src/webgpu/webgpu_program.ts b/src/webgpu/webgpu_program.ts
+index cbd9de0b4..3c89864c0 100644
+--- a/src/webgpu/webgpu_program.ts
++++ b/src/webgpu/webgpu_program.ts
+@@ -122,7 +122,16 @@ export class WebGPUProgram {
+             return;
+         }
+         const encoder = gpu.getEncoderForDraw();
+-        encoder.setPipeline(this.getPipeline(layout, drawMode, depthMode, stencilMode, colorMode, cullFaceMode));
++        const pipeline = this.getPipeline(layout, drawMode, depthMode, stencilMode, colorMode, cullFaceMode);
++        encoder.setPipeline(pipeline);
++        if (gpu.globeWarmup && !this.globe) {
++            const globe = gpu.globeWarmup.takeGlobeProgram(this, pipeline) as unknown as WebGPUProgram | undefined;
++            if (globe) {
++                gpu.globeWarmup = undefined;
++                const next = globe.getLayout(vertexBuffers);
++                if (next.buffers.length <= maxVertexBuffers) globe.getPipeline(next, drawMode, depthMode, stencilMode, colorMode, cullFaceMode);
++            }
++        }
+         encoder.setUniforms(gpu.pushProjection(projectionData), gpu.pushUniforms(this.uniforms.data));
+         encoder.setTextures(gpu.getTextureBindGroup(source.textures, uniformValues, terrain, this.name.startsWith('symbol') || this.name === 'circle'));
+         encoder.setStencilReference(stencilMode.ref);
+@@ -142,12 +151,12 @@ export class WebGPUProgram {
+         if (buffer) this.vertexBuffers.push(buffer as unknown as WebGPUVertexBuffer);
+     }
+
+-    private getLayout(): Layout {
++    private getLayout(buffersForLayout = this.vertexBuffers): Layout {
+         let key = 0;
+-        for (const {layoutId} of this.vertexBuffers) key = key * MAX_LAYOUTS + layoutId + 1;
++        for (const {layoutId} of buffersForLayout) key = key * MAX_LAYOUTS + layoutId + 1;
+         let layout = this.layouts.get(key);
+         if (!layout) {
+-            const {code, buffers, sources} = assembleShaderModule(this.source, this.uniforms, this.constantPaint, this.vertexBuffers, this.globe);
++            const {code, buffers, sources} = assembleShaderModule(this.source, this.uniforms, this.constantPaint, buffersForLayout, this.globe);
+             const module = this.context.device.createShaderModule({label: this.name, code});
+             layout = {module, buffers, sources, pipelines: new Map()};
+             this.layouts.set(key, layout);
+diff --git a/native/basemap/build.sh b/native/basemap/build.sh
+new file mode 100644
+index 000000000..9d14fd2c5
+--- /dev/null
++++ b/native/basemap/build.sh
+@@ -0,0 +1,9 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")"
++set -- -O3 -mexec-model=reactor
++for name in compilePass records ranges uniforms output; do
++ set -- "$@" "-Wl,--export=$name"
++done
++"${FTLC_WASM:-ftlc-wasm32-wasi}" "$@" encoder.cpp -o raw.wasm
++"${WASM_OPT:-wasm-opt}" -O3 --enable-tail-call --enable-multivalue --enable-bulk-memory --enable-sign-ext --enable-nontrapping-float-to-int --enable-mutable-globals raw.wasm -o encoder.wasm
+diff --git a/native/basemap/encoder.cpp b/native/basemap/encoder.cpp
+new file mode 100644
+index 000000000..97b9660bc
+--- /dev/null
++++ b/native/basemap/encoder.cpp
+@@ -0,0 +1,76 @@
++using Word=unsigned;
++namespace {
++constexpr int capacity=1024,segmentLimit=8192,wordLimit=128;
++struct Segment {Word count,first,base;};
++struct Row {
++    Word pipeline,texture,projection,stencil,index,slots,words,mode,first,length;
++    Word changed,offset,vertices[16];
++    double low,high;
++};
++static_assert(sizeof(Row)==128&&sizeof(Segment)==12);
++struct Entry {int row;Word generation;};
++Word generation;
++Row rows[capacity];
++Segment segments[segmentLimit];
++Word input[capacity][wordLimit],packed[capacity*wordLimit];
++Entry table[capacity*2];
++
++bool same(const Word* a,const Word* b,int length){
++    for(int i=0;i<length;i++)if(a[i]!=b[i])return false;
++    return true;
++}
++int intern(int i,int& used){
++    const Word n=rows[i].words;
++    if(i && n==rows[i-1].words && same(input[i-1],input[i],n))return rows[i-1].offset;
++    Word hash=n;
++    for(Word j=0;j<n;j++)hash=(hash^input[i][j])*16777619u;
++    int slot=hash&(capacity*2-1);
++    while(table[slot].generation==generation){
++        int other=table[slot].row;
++        if(rows[other].words==n&&same(input[other],input[i],n))return rows[other].offset;
++        slot=(slot+1)&(capacity*2-1);
++    }
++    table[slot]={i,generation};
++    int start=used;
++    for(Word j=0;j<n;j++)packed[start+j]=input[i][j];
++    used+=(n+63)&~63u;
++    return start*4;
++}
++}
++extern "C" Row* records(){return rows;}
++extern "C" Segment* ranges(){return segments;}
++extern "C" Word* uniforms(){return input[0];}
++extern "C" Word* output(){return packed;}
++extern "C" int compilePass(int count,int total){
++    if(count<0||count>capacity||total<0||total>segmentLimit)return -1;
++    if(++generation==0){
++        for(auto& e:table)e.generation=0;
++        generation=1;
++    }
++    Word vertices[16]={};
++    int used=0;
++    for(int i=0;i<count;i++){
++        Row& r=rows[i];
++        if(!r.words||r.words>wordLimit||r.slots>16||r.first>Word(total)||r.length>Word(total)-r.first)return -1;
++        r.offset=intern(i,used);
++        const Row& prev=rows[i?i-1:0];
++        Word bits=0;
++        if(!i||prev.pipeline!=r.pipeline)bits|=1;
++        if(!i||prev.projection!=r.projection||prev.offset!=r.offset)bits|=2;
++        if(!i||prev.texture!=r.texture)bits|=4;
++        if(!i||prev.stencil!=r.stencil)bits|=8;
++        if(!i||prev.low!=r.low||prev.high!=r.high)bits|=16;
++        if(!i||prev.index!=r.index)bits|=32;
++        for(Word j=0;j<r.slots;j++){
++            if(vertices[j]!=r.vertices[j])bits|=64u<<j;
++            vertices[j]=r.vertices[j];
++        }
++        r.changed=bits;
++        Word size=r.mode==4?3:r.mode==1?2:1;
++        for(Word j=r.first;j<r.first+r.length;j++){
++            segments[j].count*=size;
++            segments[j].first*=size;
++        }
++    }
++    return used;
++}
+diff --git a/native/lifecycle/build.sh b/native/lifecycle/build.sh
+new file mode 100644
+index 000000000..d787a2311
+--- /dev/null
++++ b/native/lifecycle/build.sh
+@@ -0,0 +1,9 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")"
++set -- -O3 -mexec-model=reactor
++for name in blocks storage ranges garbage reserve rewrite retire flushRanges acquireImage retireImage submitted staging expand resetPool; do
++ set -- "$@" "-Wl,--export=$name"
++done
++"${FTLC_WASM:-ftlc-wasm32-wasi}" "$@" life.cpp -o raw.wasm
++"${WASM_OPT:-wasm-opt}" -O3 --enable-tail-call --enable-multivalue --enable-bulk-memory --enable-sign-ext --enable-nontrapping-float-to-int --enable-mutable-globals raw.wasm -o life.wasm
+diff --git a/native/lifecycle/life.cpp b/native/lifecycle/life.cpp
+new file mode 100644
+index 000000000..21a8e94c9
+--- /dev/null
++++ b/native/lifecycle/life.cpp
+@@ -0,0 +1,148 @@
++#include <stdint.h>
++namespace {
++constexpr int pages=512,slots=65536,unit=262144,budget=128<<20;
++struct Block{int page,offset,bytes,prev,next,used,dirty;};
++struct Page{int size,first,available,group,dirty;};
++struct Span{int page,start,bytes;};
++Block b[slots];
++Page p[pages];
++Span writes[slots+pages];
++int stale[slots],retired,head,nextId=1,memoryUsed;
++int take(){
++ if(!head)return nextId<slots?nextId++:0;
++ int id=head;head=b[id].next;return id;
++}
++void drop(int i){b[i].next=head;head=i;}
++void join(int i){
++ int j=b[i].next;
++ if(!j||b[j].used)return;
++ b[i].bytes+=b[j].bytes;
++ b[i].next=b[j].next;
++ if(b[i].next)b[b[i].next].prev=i;
++ drop(j);
++}
++void releaseRange(int i){
++ auto& a=b[i];
++ p[a.page].available+=a.bytes;
++ a.used=a.dirty=0;
++ join(i);
++ if(a.prev&&!b[a.prev].used)join(a.prev);
++}
++int claim(int i,int bytes){
++ auto& r=b[i];auto& page=p[r.page];
++ if(r.bytes>bytes){
++  int j=take();if(!j)return 0;
++  b[j]={r.page,r.offset+bytes,r.bytes-bytes,i,r.next,0,0};
++  if(r.next)b[r.next].prev=j;
++  r.next=j;r.bytes=bytes;
++ }
++ r.used=r.dirty=page.dirty=1;page.available-=bytes;
++ return i;
++}
++struct Atlas {int w,h,channels,state,bytes;};
++Atlas atlas[1024];
++int released[pages+1024];
++}
++extern "C" Block* blocks(){return b;}
++extern "C" Page* storage(){return p;}
++extern "C" Span* ranges(){return writes;}
++extern "C" int* garbage(){return released;}
++extern "C" int reserve(int bytes,int group){
++ if(bytes<4||bytes>(8<<20)||(bytes&3))return 0;
++ int unused=-1;
++ for(int j=0;j<pages;j++){
++  auto& page=p[j];
++  if(!page.size){if(unused<0)unused=j;continue;}
++  if(page.available<bytes||page.group!=group)continue;
++  for(int i=page.first;i;i=b[i].next)
++   if(!b[i].used&&b[i].bytes>=bytes)return claim(i,bytes);
++ }
++ int size=bytes>unit?bytes:unit;
++ if(unused<0||memoryUsed+size>budget)return 0;
++ int i=take();if(!i)return 0;
++ memoryUsed+=size;
++ p[unused]={size,i,size,group,0};
++ b[i]={unused,0,size,0,0,0,0};
++ return claim(i,bytes);
++}
++extern "C" int rewrite(int id,int bytes,int drawn){
++ if(id<=0||id>=nextId||b[id].used!=1||drawn||bytes!=b[id].bytes)return 0;
++ b[id].dirty=p[b[id].page].dirty=1;return 1;
++}
++extern "C" void retire(int i){
++ if(i<=0||i>=nextId||b[i].used!=1)return;
++ b[i].used=2;stale[retired++]=i;
++}
++// Temporary staging only contains this frame's writes. Merge adjacent
++// dirty blocks, never include even one clean word between dirty ranges.
++extern "C" int flushRanges(){
++ int n=0;
++ for(int j=0;j<pages;j++){
++  auto& page=p[j];if(!page.dirty)continue;
++  page.dirty=0;
++  for(int i=page.first;i;i=b[i].next){
++   auto& r=b[i];if(!r.dirty)continue;
++   r.dirty=0;
++   if(n&&writes[n-1].page==j&&r.offset<=writes[n-1].start+writes[n-1].bytes)
++     writes[n-1].bytes=r.offset+r.bytes-writes[n-1].start;
++   else writes[n++]={j,r.offset,r.bytes};
++  }
++ }
++ return n;
++}
++extern "C" int acquireImage(int w,int h,int channels){
++ if(w<1||h<1||w>8192||h>8192||(channels!=1&&channels!=4))return 0;
++ int empty=0;
++ for(int i=1;i<1024;i++){
++  auto& a=atlas[i];
++  if(!a.state&&!empty)empty=i;
++  if(a.state==3&&a.w==w&&a.h==h&&a.channels==channels){a.state=1;return i;}
++ }
++ if(empty)atlas[empty]={w,h,channels,1,w*h*channels};
++ return empty;
++}
++extern "C" void retireImage(int i){
++ if(i>0&&i<1024&&atlas[i].state==1)atlas[i].state=2;
++}
++// GPUQueue preserves ordering of subsequent writes relative to submitted commands.
++extern "C" int submitted(){
++ for(int i=0;i<retired;i++)releaseRange(stale[i]);
++ retired=0;
++ int n=0,keep[2]={},imageBytes=0;
++ for(int j=0;j<pages;j++){
++  auto& a=p[j];if(!a.size||a.available!=a.size)continue;
++  if(a.size==unit&&keep[a.group&1]++<2)continue;
++  memoryUsed-=a.size;drop(a.first);a={};released[n++]=j;
++ }
++ for(int i=1;i<1024;i++){
++  auto& a=atlas[i];if(a.state<2)continue;
++  if(imageBytes+a.bytes<=(8<<20)){imageBytes+=a.bytes;a.state=3;}
++  else {a={};released[n++]=-i;}
++ }
++ return n;
++}
++
++namespace {
++uint8_t scratch[262144];
++}
++extern "C" uint8_t* staging(){return scratch;}
++// Expand backwards in shared scratch space. Each output word is fully
++// initialized even if this range held a different attribute on the last pass.
++extern "C" int expand(int count,int width,int stride){
++ if(count<=0||width<=0||stride<=width||stride>256||stride%4||count>int(sizeof(scratch))/stride)return 0;
++ for(int i=count-1;i>=0;i--){
++  for(int j=stride-1;j>=width;j--)scratch[i*stride+j]=0;
++  for(int j=width-1;j>=0;j--)scratch[i*stride+j]=scratch[i*width+j];
++ }
++ return count*stride;
++}
++
++// Reset per-map state after the last command buffer and GPU handle retire.
++// Unreachable ranges and the free list are never read until freshly written.
++extern "C" void resetPool(){
++    for(auto& page:p)page={};
++    for(auto& image:atlas)image={};
++    for(auto& byte:scratch)byte=0;
++    retired=head=memoryUsed=0;
++    nextId=1;
++}
+diff --git a/native/lines/.gitignore b/native/lines/.gitignore
+new file mode 100644
+index 000000000..0d570ce8c
+--- /dev/null
++++ b/native/lines/.gitignore
+@@ -0,0 +1 @@
++/upload.wasm
+diff --git a/native/lines/README.md b/native/lines/README.md
+new file mode 100644
+index 000000000..a1759924f
+--- /dev/null
++++ b/native/lines/README.md
+@@ -0,0 +1,35 @@
++# WebGPU line upload experiment
++
++A line vertex has five packed 16-bit words. WebGPU requires a stride divisible by four bytes. The C++ routine copies the five words and writes a zero word. It runs on the render thread in batches of up to 8,192 vertices. The browser bridge copies each batch into Wasm and copies its result to the mapped GPU buffer. Those two copies count toward the packing time.
++
++The module applies to the main line layout only. Extra line attributes, index and paint buffers, WebGL2, worker tessellation, GPU buffer allocation and rendering retain their original paths. This experiment has no scheduler changes.
++
++## Build and check
++
++Use the wasm32-wasi compiler built from FTLC 0.4.26 at commit 1f1750fd631ca694f7b655a78a16da50b08518c6. Follow the [cross compiler instructions](https://github.com/rysana-os/ftlc/blob/0.4.26/docs/build.md#other-targets) for wasm32-wasi. The macOS compiler alone targets native Apple silicon.
++
++From the project root, with FTLC_WASM set to the absolute path of the cross compiler or ftlc-wasm32-wasi on PATH, run
++
++```sh
++native/lines/build.sh
++node --experimental-strip-types native/lines/verify.mjs
++npm run build-prod
++```
++
++The native boundary test can also be compiled with the host compiler using `ftlc -O3 native/lines/test.cpp -o .cache/test-lines && .cache/test-lines`.
++
++## Browser use
++
++Serve the generated upload.wasm alongside the application. Pass only a trusted module. The adapter supplies the FTLC reactor with an empty environment and no filesystem access. The Wasm memory starts at 8.75 MiB on the tested build. Keep the default TypeScript path if initialization fails.
++
++```ts
++import {setLineUploadModule} from 'maplibre-gl';
++
++const response = await fetch('/upload.wasm');
++if (response.ok) {
++    const module = await WebAssembly.compile(await response.arrayBuffer());
++    setLineUploadModule(module);
++}
++```
++
++Initialize once before creating the map. The setting is shared by maps using this module on the same thread. Calling `setLineUploadModule(null)` restores the default.
+diff --git a/native/lines/build.sh b/native/lines/build.sh
+new file mode 100755
+index 000000000..90c341af3
+--- /dev/null
++++ b/native/lines/build.sh
+@@ -0,0 +1,7 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")"
++"${FTLC_WASM:-ftlc-wasm32-wasi}" -O2 -mexec-model=reactor \
++    -Wl,--export=line_input -Wl,--export=line_output \
++    -Wl,--export=line_capacity -Wl,--export=pack_lines \
++    upload.cpp -o upload.wasm
+diff --git a/native/lines/test.cpp b/native/lines/test.cpp
+new file mode 100644
+index 000000000..9e6b671cd
+--- /dev/null
++++ b/native/lines/test.cpp
+@@ -0,0 +1,16 @@
++#include "upload.cpp"
++
++int main() {
++    for (unsigned i = 0; i < line_capacity() * 5; ++i)
++        line_input()[i] = static_cast<Word>(i * 7919u + 65535u);
++    if (pack_lines(line_capacity() + 1) || pack_lines(0)) return 1;
++    for (unsigned n = 1; n <= line_capacity(); n *= 2) {
++        if (pack_lines(n) != n * 12) return 2;
++        for (unsigned i = 0; i < n; ++i) {
++            for (unsigned k = 0; k < 5; ++k)
++                if (line_output()[6 * i + k] != line_input()[5 * i + k]) return 3;
++            if (line_output()[6 * i + 5]) return 4;
++        }
++    }
++    return 0;
++}
+diff --git a/native/lines/upload.cpp b/native/lines/upload.cpp
+new file mode 100644
+index 000000000..1c29d875f
+--- /dev/null
++++ b/native/lines/upload.cpp
+@@ -0,0 +1,28 @@
++// The worker supplies five packed 16-bit words per line vertex. WebGPU
++// requires a four-byte-aligned stride, so the last word is zero padding.
++namespace {
++using Word = unsigned short;
++static_assert(sizeof(Word) == 2);
++constexpr unsigned capacity = 8192;
++alignas(16) Word input[capacity * 5];
++alignas(16) Word output[capacity * 6];
++}
++
++extern "C" unsigned line_capacity() { return capacity; }
++extern "C" Word* line_input() { return input; }
++extern "C" Word* line_output() { return output; }
++
++extern "C" unsigned pack_lines(unsigned count) {
++    if (count > capacity) return 0;
++    for (unsigned i = 0; i < count; ++i) {
++        const Word* src = input + 5 * i;
++        Word* dst = output + 6 * i;
++        dst[0] = src[0];
++        dst[1] = src[1];
++        dst[2] = src[2];
++        dst[3] = src[3];
++        dst[4] = src[4];
++        dst[5] = 0;
++    }
++    return count * 12;
++}
+diff --git a/native/lines/verify.mjs b/native/lines/verify.mjs
+new file mode 100644
+index 000000000..2a1ed9036
+--- /dev/null
++++ b/native/lines/verify.mjs
+@@ -0,0 +1,23 @@
++import assert from 'node:assert/strict';
++import {readFileSync} from 'node:fs';
++import {packLineVertices, setLineUploadModule} from '../../src/webgpu/line_upload.ts';
++
++const file = process.argv[2] || new URL('./upload.wasm', import.meta.url);
++const module = new WebAssembly.Module(readFileSync(file));
++setLineUploadModule(module);
++const max = 8192;
++for (const count of [0, 1, 2, 3, 127, max - 1, max, max + 1, 3 * max + 37]) {
++    const source = new Uint8Array(count * 10 + 11);
++    const expected = new Uint8Array(count * 12 + 7);
++    const actual = new Uint8Array(expected.length);
++    for (let j = 0; j < source.length; ++j) source[j] = (j * 53 + (j >> 6)) & 255;
++    for (let i = 0; i < count; ++i) {
++        expected.set(source.subarray(i * 10, i * 10 + 10), i * 12);
++    }
++    actual.fill(255, 0, count * 12);
++    assert.equal(packLineVertices(source.buffer, actual.buffer, count), true);
++    assert.deepEqual(actual, expected);
++}
++setLineUploadModule(null);
++assert.equal(packLineVertices(new ArrayBuffer(0), new ArrayBuffer(0), 0), false);
++console.log('Verified nine line batches and the TypeScript fallback.');
+diff --git a/native/passes/build.sh b/native/passes/build.sh
+new file mode 100644
+index 000000000..a54b3c574
+--- /dev/null
++++ b/native/passes/build.sh
+@@ -0,0 +1,8 @@
++#!/bin/sh
++set -eu
++cd "$(dirname "$0")"
++set -- -O2 -mexec-model=reactor
++for name in inputRows outputIds capacity sortRows paint collides callCount retain; do
++    set -- "$@" "-Wl,--export=$name"
++done
++"${FTLC_WASM:-ftlc-wasm32-wasi}" "$@" passes.cpp -o passes.wasm
+diff --git a/native/passes/passes.cpp b/native/passes/passes.cpp
+new file mode 100644
+index 000000000..0e232e5a7
+--- /dev/null
++++ b/native/passes/passes.cpp
+@@ -0,0 +1,96 @@
++#include <math.h>
++namespace {
++constexpr int limit=8192;
++struct Row {double x,y,z,w,a,b,r,text;};
++Row rows[limit];
++int order[limit],tmp[limit];
++int calls[6];
++bool first(int i,int j,int mode){
++    const Row& a=rows[i];const Row& b=rows[j];
++    if(mode==3) {
++        if(a.x!=b.x)return a.x>b.x;
++        if(a.y!=b.y)return a.y>b.y;
++    }else{
++        if(a.z!=b.z)return mode==2?a.z>b.z:a.z<b.z;
++        if(mode==2){
++            if(a.w!=b.w)return a.w<b.w;
++            if(a.x!=b.x)return a.x<b.x;
++            if(a.y!=b.y)return a.y<b.y;
++        }else{
++            if(mode==0&&a.w!=b.w)return a.w>b.w;
++            if(a.y!=b.y)return a.y>b.y;
++            if(a.x!=b.x)return a.x>b.x;
++        }
++    }
++    return i<j;
++}
++void merge(int lo,int end,int mode){
++    if(end-lo<2)return;
++    int mid=(lo+end)/2;
++    merge(lo,mid,mode);merge(mid,end,mode);
++    if(first(order[mid-1],order[mid],mode))return;
++    int i=lo,j=mid;
++    for(int k=lo;k<end;k++)
++        tmp[k]=(j==end||(i<mid&&first(order[i],order[j],mode)))?order[i++]:order[j++];
++    for(int k=lo;k<end;k++)order[k]=tmp[k];
++}
++bool conflict(const Row& p,const Row& q){
++    const double x=q.x-p.x,y=q.y-p.y,r=p.w+p.z+q.w+q.z;
++    if(fabs(x)<=r&&fabs(y)<=r){
++        const double c=fabs(p.a*q.a+p.b*q.b),s=fabs(p.a*q.b-p.b*q.a);
++        if(fabs(x*p.a+y*p.b)-p.w-c*q.w-s*q.z<0&&
++           fabs(y*p.a-x*p.b)-p.z-s*q.w-c*q.z<0&&
++           fabs(x*q.a+y*q.b)-q.w-c*p.w-s*p.z<0&&
++           fabs(y*q.a-x*q.b)-q.z-s*p.w-c*p.z<0)return true;
++    }
++    return p.text==q.text&&hypot(x,y)<fmax(p.r,q.r);
++}
++}
++extern "C" Row* inputRows(){return rows;}
++extern "C" int* outputIds(){return order;}
++extern "C" int callCount(int i){return i>=0&&i<6?calls[i]:-1;}
++extern "C" int capacity(){return limit;}
++extern "C" int sortRows(int n,int mode,double c,double s){
++    if(n<0||n>limit||mode<0||mode>3)return -1;
++    ++calls[mode];
++    for(int i=0;i<n;i++){
++        Row& row=rows[i];order[i]=i;
++        if(mode==0)row.w=fabs(row.w*2)-(row.w<0?1:0);
++        if(mode==1){
++            double x=row.x,y=row.y;
++            row.x=c*x-s*y;row.y=s*x+c*y;
++        }
++    }
++    merge(0,n,mode);return n;
++}
++extern "C" int paint(int n,double zoom){
++    if(n<0||n>limit)return -1;
++    ++calls[4];
++    for(int i=0;i<n;i++){
++        const Row& l=rows[i];
++        order[i]=!(l.z||(l.x&&zoom<l.x)||(l.y&&zoom>=l.y));
++    }
++    return n;
++}
++extern "C" int collides(int n){
++    if(n<1||n>limit)return -1;
++    ++calls[5];
++    for(int i=1;i<n;i++)if(conflict(rows[0],rows[i]))return 1;
++    return 0;
++}
++extern "C" int retain(int n){
++    if(n<0||n>limit)return -1;
++    ++calls[5];
++    int count=0;
++    for(int i=0;i<n;i++){
++        bool keep=true;
++        for(int j=0;j<count;j++){
++            if(conflict(rows[i],rows[order[j]])){
++                keep=false;
++                break;
++            }
++        }
++        if(keep)order[count++]=i;
++    }
++    return count;
++}
+diff --git a/src/data/bucket/line_bucket.ts b/src/data/bucket/line_bucket.ts
+index a0d8e903b..0044429d6 100644
+--- a/src/data/bucket/line_bucket.ts
++++ b/src/data/bucket/line_bucket.ts
+@@ -54,6 +54,7 @@ export class LineBucket implements Bucket {
+     stateDependentLayerIds: string[];
+     lineClipsArray: LineClips[];
+
++    preparedRoads?: ArrayBuffer;
+     layoutVertexArray: LineLayoutArray;
+     layoutVertexBuffer: VertexBuffer;
+     layoutVertexArray2: LineExtLayoutArray;
+@@ -122,7 +123,9 @@ export class LineBucket implements Bucket {
+             if (this.offsetDistanceArray?.length) {
+                 this.offsetDistanceBuffer = context.createVertexBuffer(this.offsetDistanceArray, layoutAttributesOffset);
+             }
++            this.layoutVertexArray.preparedRoads = this.preparedRoads;
+             this.layoutVertexBuffer = context.createVertexBuffer(this.layoutVertexArray, layoutAttributes);
++            this.preparedRoads = this.layoutVertexArray.preparedRoads = undefined;
+             this.indexBuffer = context.createIndexBuffer(this.indexArray);
+         }
+         this.programConfigurations.upload(context);
+@@ -132,6 +135,7 @@ export class LineBucket implements Bucket {
+     destroy(): void {
+         if (!this.layoutVertexBuffer) return;
+         this.layoutVertexBuffer.destroy();
++        this.layoutVertexBuffer2?.destroy();
+         this.offsetDistanceBuffer?.destroy();
+         this.indexBuffer.destroy();
+         this.programConfigurations.destroy();
+diff --git a/src/index.ts b/src/index.ts
+index 3f37e0a2b..568bb892c 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -459,3 +459,7 @@ export {
+ };
+ export {setCullingModule} from './geo/projection/culling_wasm.ts';
+ export {setTileMeshKernel} from './util/create_tile_mesh.ts';
++export {setBasemapModule} from './webgpu/basemap_encoder.ts';
++export {setPassKernel} from './render/pass_kernel.ts';
++export {setResourceModule} from './webgpu/lifecycle.ts';
++export {setLineUploadModule} from './webgpu/line_upload.ts';
+diff --git a/src/render/painter.ts b/src/render/painter.ts
+index 86b25ba74..c1db9d082 100644
+--- a/src/render/painter.ts
++++ b/src/render/painter.ts
+@@ -1,3 +1,4 @@
++import {visibleLayers} from './pass_kernel.ts';
+ import {now} from '../util/time_control.ts';
+ import {mat4} from 'gl-matrix';
+ import {EXTENT} from '../data/extent.ts';
+@@ -310,9 +311,10 @@ export class Painter {
+         // later: in doing this we avoid doing expensive framebuffer restores.
+         frameRenderContext.currentPass = 'offscreen';
+
+-        for (const layerId of layerIds) {
+-            const layer = style._layers[layerId];
+-            if (!layer.hasOffscreenPass() || layer.isHidden(projectedCamera.zoom)) continue;
++        const visible = visibleLayers(style, projectedCamera.zoom);
++        for (let i = 0; i < layerIds.length; i++) {
++            const layer = style._layers[layerIds[i]];
++            if (!layer.hasOffscreenPass() || (visible ? !visible[i] : layer.isHidden(projectedCamera.zoom))) continue;
+
+             const coords = coordsDescending[layer.source];
+             if (layer.type !== 'custom' && !coords.length) continue;
+@@ -340,7 +342,7 @@ export class Painter {
+
+             for (frameRenderContext.currentLayer = layerIds.length - 1; frameRenderContext.currentLayer >= 0; frameRenderContext.currentLayer--) {
+                 const layer = style._layers[layerIds[frameRenderContext.currentLayer]];
+-                if (layer.isHidden(projectedCamera.zoom)) continue;
++                if (visible ? !visible[frameRenderContext.currentLayer] : layer.isHidden(projectedCamera.zoom)) continue;
+                 const tileManager = tileManagers[layer.source];
+                 const coords = coordsAscending[layer.source];
+
+@@ -360,7 +362,7 @@ export class Painter {
+
+         for (frameRenderContext.currentLayer = 0; frameRenderContext.currentLayer < layerIds.length; frameRenderContext.currentLayer++) {
+             const layer = style._layers[layerIds[frameRenderContext.currentLayer]];
+-            if (layer.isHidden(projectedCamera.zoom)) continue;
++            if (visible ? !visible[frameRenderContext.currentLayer] : layer.isHidden(projectedCamera.zoom)) continue;
+             const tileManager = tileManagers[layer.source];
+
+             if (this.renderToTexture?.renderLayer(layer, style, frameRenderContext)) continue;
+diff --git a/src/render/pass_kernel.ts b/src/render/pass_kernel.ts
+new file mode 100644
+index 000000000..c44eb5649
+--- /dev/null
++++ b/src/render/pass_kernel.ts
+@@ -0,0 +1,59 @@
++import type {Tile} from '../tile/tile.ts';
++import type {Style} from '../style/style.ts';
++
++type Reactor = {
++    memory: WebAssembly.Memory;
++    inputRows(): bigint | number;
++    outputIds(): bigint | number;
++    capacity(): number;
++    paint(n: number, zoom: number): number;
++    sortRows(n: number, mode: number, cos: number, sin: number): number;
++};
++
++let state: {api: Reactor; data: Float64Array; ids: Int32Array; verify: boolean} | undefined;
++
++/** Attach a trusted, initialized FTLC reactor with fixed memory for synchronous frame operations. */
++export function setPassKernel(api?: Reactor, verify = false): void {
++    state = api ? {
++        api, verify,
++        data: new Float64Array(api.memory.buffer, Number(api.inputRows()), api.capacity() * 8),
++        ids: new Int32Array(api.memory.buffer, Number(api.outputIds()), api.capacity())
++    } : undefined;
++}
++
++/** Snapshot zoom and evaluated visibility for the three passes. Nested draws may overwrite scratch memory. */
++export function visibleLayers(style: Style, zoom: number): Int32Array | undefined {
++    const n = style._order.length;
++    if (!state || n > state.ids.length) return;
++    const {api, data, ids, verify} = state;
++    for (let i = 0; i < n; i++) {
++        const layer = style._layers[style._order[i]];
++        data[i * 8] = layer.minzoom || 0;
++        data[i * 8 + 1] = layer.maxzoom || 0;
++        data[i * 8 + 2] = Number(layer.visibilityHidden());
++    }
++    if (api.paint(n, zoom) !== n) return;
++    if (verify) {
++        for (let i = 0; i < n; i++) {
++            if (!!ids[i] === style._layers[style._order[i]].isHidden(zoom)) throw new Error('Paint visibility mismatch');
++        }
++    }
++    return ids.slice(0, n);
++}
++
++/** Modes are ordinary paint order, bearing-relative symbol paint order and cross-tile placement order. */
++export function orderedTiles(tiles: Tile[], mode: 0 | 1 | 2, bearing: number, fallback: () => Tile[]): Tile[] {
++    if (!state || tiles.length < 2 || tiles.length > state.ids.length) return fallback();
++    const {api, data, ids, verify} = state;
++    for (let i = 0; i < tiles.length; i++) {
++        const id = tiles[i].tileID;
++        data[i * 8] = id.canonical.x;
++        data[i * 8 + 1] = id.canonical.y;
++        data[i * 8 + 2] = id.overscaledZ;
++        data[i * 8 + 3] = id.wrap;
++    }
++    if (api.sortRows(tiles.length, mode, Math.cos(-bearing), Math.sin(-bearing)) !== tiles.length) return fallback();
++    const sorted = tiles.map((_, i) => tiles[ids[i]]);
++    if (verify && fallback().some((tile, i) => sorted[i] !== tile)) throw new Error('Tile ordering mismatch');
++    return sorted;
++}
+diff --git a/src/source/vector_tile_source.test.ts b/src/source/vector_tile_source.test.ts
+index 4c3e5e9eb..7942d26a8 100644
+--- a/src/source/vector_tile_source.test.ts
++++ b/src/source/vector_tile_source.test.ts
+@@ -6,6 +6,7 @@ import {VectorTileSource} from './vector_tile_source.ts';
+ import {AJAXError} from '../util/ajax.ts';
+ import {AbortError} from '../util/abort_error.ts';
+ import {OverscaledTileID} from '../tile/tile_id.ts';
++import {VectorUploadQueue} from '../tile/vector_upload_queue.ts';
+ import {Tile} from '../tile/tile.ts';
+ import {Evented} from '../util/evented.ts';
+ import {RequestManager} from '../util/request_manager.ts';
+@@ -20,7 +21,7 @@ import type {MapSourceDataEvent} from '../ui/events.ts';
+
+ class StubbedEvented extends Evented {}
+
+-function createSource(options, transformCallback?, clearTiles = () => {}) {
++function createSource(options, transformCallback?, clearTiles = () => {}, mapOverrides = {}) {
+     const source = new VectorTileSource('id', options, getMockDispatcher(), options.eventedParent);
+     source.onAdd({
+         transform: {showCollisionBoxes: false},
+@@ -32,6 +33,7 @@ function createSource(options, transformCallback?, clearTiles = () => {}) {
+         },
+         getGlobalState: () => ({}),
+         getPixelRatio() { return 1; },
++        ...mapOverrides,
+     } as any as Map);
+
+     source.on('error', () => { }); // to prevent console log of errors
+@@ -266,6 +268,30 @@ describe('VectorTileSource', () => {
+         expect((receivedMessage.data as WorkerTileParameters).request.headers.Authorization).toBe('Bearer token');
+     });
+
++    test.each([false, true])('holds a vector tile until upload or cancellation (abort=%s)', async (abort) => {
++        const queue = new VectorUploadQueue(3);
++        const triggerRepaint = vi.fn();
++        const source = createSource({tiles: ['http://example.com/{z}/{x}/{y}.pbf']}, undefined, undefined, {
++            _vectorUploads: queue, triggerRepaint, painter: {context: {}}
++        });
++        const upload = vi.fn();
++        const bucket = {layerIds: ['road'], uploadPending: () => true, upload};
++        source.dispatcher = getWrapDispatcher()({sendAsync: vi.fn().mockResolvedValue({buckets: [bucket]})});
++        await waitForMetadataEvent(source);
++        source.map.style.getLayer = vi.fn().mockReturnValue({id: 'road', queryRadius: () => 0});
++        const tile = new Tile(new OverscaledTileID(10, 0, 10, 5, 5), 512);
++        const loading = source.loadTile(tile);
++        await vi.waitFor(() => expect(queue.pending).toBe(1));
++        expect(triggerRepaint).toHaveBeenCalled();
++        expect(tile.hasData()).toBe(false);
++        if (abort) await source.abortTile(tile);
++        queue.drain();
++        await loading;
++        expect(upload).toHaveBeenCalledTimes(abort ? 0 : 1);
++        expect(tile.hasData()).toBe(!abort);
++        expect(queue.pending).toBe(0);
++    });
++
+     test('loads a tile even in case of 404', async () => {
+         server.respondWith('/source.json', JSON.stringify(fixturesSource));
+
+diff --git a/src/source/vector_tile_source.ts b/src/source/vector_tile_source.ts
+index 755d4c2ab..49bf81b32 100644
+--- a/src/source/vector_tile_source.ts
++++ b/src/source/vector_tile_source.ts
+@@ -255,6 +255,8 @@ export class VectorTileSource extends Evented<SourceEventType> implements Source
+             overzoomParameters: await this._getOverzoomParameters(tile),
+             etag: tile.etag
+         };
++        const gpu = this.map.painter?.context as unknown as {resources?: {packer?: WebAssembly.Module}};
++        if (gpu?.resources?.packer) params.linePacker = gpu.resources.packer;
+         this._setAcceptHeader(params.request);
+         params.request.collectResourceTiming = this._collectResourceTiming;
+         await this.dispatcher.waitForInitComplete();
+@@ -300,7 +302,21 @@ export class VectorTileSource extends Evented<SourceEventType> implements Source
+                 return;
+             }
+         }
+-        this._afterTileLoadWorkerResponse(tile, data);
++        const queue = this.map._vectorUploads;
++        if (queue && tile.state === 'loading' && data && 'buckets' in data && data.buckets.length) {
++            const pending = queue.enqueue(tile, () => {
++                this._afterTileLoadWorkerResponse(tile, data);
++                tile.upload(this.map.painter.context, true);
++            });
++            this.map.triggerRepaint();
++            if (!await pending || tile.aborted) {
++                tile.reloadPromise?.resolve();
++                tile.reloadPromise = null;
++                return;
++            }
++        } else {
++            this._afterTileLoadWorkerResponse(tile, data);
++        }
+         if (data?.etagUnmodified) result.unmodified = true;
+         this._reloadIfRequestedWhileLoading(tile);
+         return result;
+@@ -396,6 +412,7 @@ export class VectorTileSource extends Evented<SourceEventType> implements Source
+     }
+
+     async abortTile(tile: Tile): Promise<void> {
++        this.map._vectorUploads?.cancel(tile);
+         if (tile.abortController) {
+             tile.abortController.abort();
+             delete tile.abortController;
+@@ -412,6 +429,7 @@ export class VectorTileSource extends Evented<SourceEventType> implements Source
+      * Removes the tile from every worker, since an expired tile may be reloaded on a different worker.
+      */
+     async unloadTile(tile: Tile): Promise<void> {
++        this.map._vectorUploads?.cancel(tile);
+         tile.unloadVectorData();
+         if (tile.actor) {
+             await this.dispatcher.broadcast(MessageType.removeTile, {uid: tile.uid, type: this.type, source: this.id});
+diff --git a/src/source/worker_source.ts b/src/source/worker_source.ts
+index a052b3778..e328e43a7 100644
+--- a/src/source/worker_source.ts
++++ b/src/source/worker_source.ts
+@@ -31,6 +31,7 @@ export type TileParameters = {
+  * Parameters that are send when requesting to load a tile to the worker
+  */
+ export type WorkerTileParameters = TileParameters & {
++    linePacker?: WebAssembly.Module;
+     tileID: OverscaledTileID;
+     request?: RequestParameters;
+     zoom: number;
+diff --git a/src/source/worker_tile.ts b/src/source/worker_tile.ts
+index 98f85c1a2..38bf52f7f 100644
+--- a/src/source/worker_tile.ts
++++ b/src/source/worker_tile.ts
+@@ -1,3 +1,5 @@
++import {setLineUploadModule, packLineVertices} from '../webgpu/line_upload.ts';
++import {LineBucket} from '../data/bucket/line_bucket.ts';
+ import {FeatureIndex} from '../data/feature_index.ts';
+ import {CollisionBoxArray} from '../data/array_types.g.ts';
+ import {DictionaryCoder} from '../util/dictionary_coder.ts';
+@@ -21,7 +23,9 @@ import type {
+ import type {PromoteIdSpecification} from '@maplibre/maplibre-gl-style-spec';
+ import type {VectorTileLike} from '@maplibre/vt-pbf';
+ import type {SubdivisionGranularitySetting} from '../render/subdivision_granularity_settings.ts';
++let initialized = false;
+ export class WorkerTile {
++    private readonly packRoads: boolean;
+     tileID: OverscaledTileID;
+     uid: string | number;
+     zoom: number;
+@@ -48,6 +52,11 @@ export class WorkerTile {
+
+     constructor(params: WorkerTileParameters) {
+         this.tileID = new OverscaledTileID(params.tileID.overscaledZ, params.tileID.wrap, params.tileID.canonical.z, params.tileID.canonical.x, params.tileID.canonical.y);
++        this.packRoads = !!params.linePacker;
++        if (this.packRoads && !initialized) {
++            setLineUploadModule(params.linePacker);
++            initialized = true;
++        }
+         this.uid = params.uid;
+         this.zoom = params.zoom;
+         this.pixelRatio = params.pixelRatio;
+@@ -195,6 +204,15 @@ export class WorkerTile {
+             buckets[index] = builder.build(dependencies);
+         }
+
++        if (this.packRoads) {
++            for (const bucket of buckets) {
++                if (!(bucket instanceof LineBucket)) continue;
++                const a = bucket.layoutVertexArray;
++                if (!a.length || a.bytesPerElement !== 10) continue;
++                const packed = new ArrayBuffer(a.length * 12);
++                if (packLineVertices(a.arrayBuffer, packed, a.length)) bucket.preparedRoads = packed;
++            }
++        }
+         featureIndex.bucketLayerIDs = buckets.map(bucket => bucket.layerIds);
+         return {
+             buckets: buckets.filter(bucket => !bucket.isEmpty()),
+diff --git a/src/style/style.ts b/src/style/style.ts
+index 1aa6b3a57..f05c8dee3 100644
+--- a/src/style/style.ts
++++ b/src/style/style.ts
+@@ -1,3 +1,4 @@
++import {orderedTiles} from '../render/pass_kernel.ts';
+ import {mat4} from 'gl-matrix';
+ import {throwIfAborted} from '../util/abort_error.ts';
+ import {ErrorEvent, Evented} from '../util/evented.ts';
+@@ -2010,9 +2011,9 @@ export class Style extends Evented<MapEventType> {
+
+             if (!layerTiles[styleLayer.source]) {
+                 const tileManager = this.tileManagers[styleLayer.source];
+-                layerTiles[styleLayer.source] = tileManager.getRenderableIds(true)
+-                    .map((id) => tileManager.getTileByID(id))
+-                    .sort((a, b) => (b.tileID.overscaledZ - a.tileID.overscaledZ) || (a.tileID.isLessThan(b.tileID) ? -1 : 1));
++                const tiles = tileManager.getRenderableIds(true)
++                    .map((id) => tileManager.getTileByID(id));
++                layerTiles[styleLayer.source] = orderedTiles(tiles, 2, 0, () => tiles.sort((a, b) => (b.tileID.overscaledZ - a.tileID.overscaledZ) || (a.tileID.isLessThan(b.tileID) ? -1 : 1)));
+             }
+
+             const layerBucketsChanged = this.crossTileSymbolIndex.addLayer(styleLayer, layerTiles[styleLayer.source], worldCoordinateHelper.wraps ? projectedCamera.center.lng : 0);
+diff --git a/src/style/style_layer.ts b/src/style/style_layer.ts
+index 848d32ab1..4ff284d95 100644
+--- a/src/style/style_layer.ts
++++ b/src/style/style_layer.ts
+@@ -338,6 +338,11 @@ export abstract class StyleLayer extends Evented<ErrorEventType> {
+         return this._evaluatedVisibility === 'none';
+     }
+
++    /** Evaluated visibility independent of the zoom range. */
++    visibilityHidden(): boolean {
++        return this._evaluatedVisibility === 'none';
++    }
++
+     updateTransitions(parameters: TransitionParameters): void {
+         this._transitioningPaint = this._transitionablePaint.transitioned(parameters, this._transitioningPaint);
+     }
+diff --git a/src/tile/tile.test.ts b/src/tile/tile.test.ts
+index a2a63d826..17f75cd50 100644
+--- a/src/tile/tile.test.ts
++++ b/src/tile/tile.test.ts
+@@ -358,6 +358,17 @@ describe('expiring tiles', () => {
+
+ });
+
++test('leaves symbol buffers for the upload after placement', () => {
++    const tile = new Tile(new OverscaledTileID(1, 0, 1, 1, 1), 512);
++    const symbol = createSymbolBucket('test', 'Test', 'test', new CollisionBoxArray());
++    tile.buckets = {test: symbol};
++    const upload = vi.spyOn(symbol, 'upload').mockImplementation(() => {});
++    tile.upload(undefined, true);
++    expect(upload).not.toHaveBeenCalled();
++    tile.upload(undefined);
++    expect(upload).toHaveBeenCalledTimes(1);
++});
++
+ describe('rtl text detection', () => {
+     test('Tile.hasRTLText is true when a tile loads a symbol bucket with rtl text', () => {
+         const tile = new Tile(new OverscaledTileID(1, 0, 1, 1, 1), undefined);
+diff --git a/src/tile/tile.ts b/src/tile/tile.ts
+index 95f1d42db..72ccc75ac 100644
+--- a/src/tile/tile.ts
++++ b/src/tile/tile.ts
+@@ -371,21 +371,23 @@ export class Tile {
+         return this.buckets[layer.id];
+     }
+
+-    upload(context: Context): void {
++    /** Symbol opacity buffers acquire their length during placement. */
++    upload(context: Context, beforePlacement = false): void {
+         for (const id in this.buckets) {
+             const bucket = this.buckets[id];
++            if (beforePlacement && bucket instanceof SymbolBucket) continue;
+             if (bucket.uploadPending()) {
+                 bucket.upload(context);
+             }
+         }
+
+         if (this.imageAtlas && !this.imageAtlas.uploaded) {
+-            this.imageAtlasTexture = context.createTexture(this.imageAtlas.image, 'rgba');
++            this.imageAtlasTexture = context.createTexture(this.imageAtlas.image, 'rgba', {tileAtlas: true});
+             this.imageAtlas.uploaded = true;
+         }
+
+         if (this.glyphAtlasImage) {
+-            this.glyphAtlasTexture = context.createTexture(this.glyphAtlasImage, 'alpha');
++            this.glyphAtlasTexture = context.createTexture(this.glyphAtlasImage, 'alpha', {tileAtlas: true});
+             this.glyphAtlasImage = null;
+         }
+     }
+diff --git a/src/tile/tile_manager_in_view_tiles.ts b/src/tile/tile_manager_in_view_tiles.ts
+index 4d8b6a7fa..9f203b268 100644
+--- a/src/tile/tile_manager_in_view_tiles.ts
++++ b/src/tile/tile_manager_in_view_tiles.ts
+@@ -1,3 +1,4 @@
++import {orderedTiles} from '../render/pass_kernel.ts';
+ import Point from '@mapbox/point-geometry';
+ import {compareTileId, type OverscaledTileID} from './tile_id.ts';
+ import {getNeighboringTiles} from './tile_manager_raster_dem.ts';
+@@ -75,14 +76,14 @@ export class InViewTiles {
+             }
+         }
+         if (symbolLayer) {
+-            return renderables.sort((a_: Tile, b_: Tile) => {
++            return orderedTiles(renderables, 1, bearingInRadians, () => renderables.sort((a_: Tile, b_: Tile) => {
+                 const a = a_.tileID;
+                 const b = b_.tileID;
+                 const rotatedA = (new Point(a.canonical.x, a.canonical.y))._rotate(-bearingInRadians);
+                 const rotatedB = (new Point(b.canonical.x, b.canonical.y))._rotate(-bearingInRadians);
+                 return a.overscaledZ - b.overscaledZ || rotatedB.y - rotatedA.y || rotatedB.x - rotatedA.x;
+-            }).map(tile => tile.tileID.key);
++            })).map(tile => tile.tileID.key);
+         }
+-        return renderables.map(tile => tile.tileID).sort(compareTileId).map(id => id.key);
++        return orderedTiles(renderables, 0, 0, () => renderables.sort((a, b) => compareTileId(a.tileID, b.tileID))).map(tile => tile.tileID.key);
+     }
+ }
+\ No newline at end of file
+diff --git a/src/tile/vector_upload_queue.test.ts b/src/tile/vector_upload_queue.test.ts
+new file mode 100644
+index 000000000..43797995a
+--- /dev/null
++++ b/src/tile/vector_upload_queue.test.ts
+@@ -0,0 +1,42 @@
++import {afterEach, expect, test, vi} from 'vitest';
++import {VectorUploadQueue} from './vector_upload_queue.ts';
++
++afterEach(() => { vi.restoreAllMocks(); });
++
++test('shares a deadline across tiles and publishes only complete uploads', async () => {
++    const queue = new VectorUploadQueue(3);
++    let now = 0;
++    vi.spyOn(performance, 'now').mockImplementation(() => now);
++    const upload = vi.fn(() => { now += 2; });
++    const jobs = [{}, {}, {}].map(tile => queue.enqueue(tile, upload));
++    queue.drain();
++    expect(upload).toHaveBeenCalledTimes(2);
++    expect(queue.pending).toBe(1);
++    queue.drain();
++    await expect(Promise.all(jobs)).resolves.toEqual([true, true, true]);
++    expect(queue.pending).toBe(0);
++});
++
++test('discarding or replacing a tile releases the waiting load', async () => {
++    const queue = new VectorUploadQueue(3);
++    const tile = {};
++    const upload = vi.fn();
++    const old = queue.enqueue(tile, upload);
++    const next = queue.enqueue(tile, upload);
++    queue.cancel(tile);
++    const other = queue.enqueue({}, upload);
++    queue.clear();
++    queue.drain();
++    await expect(Promise.all([old, next, other])).resolves.toEqual([false, false, false]);
++    expect(upload).not.toHaveBeenCalled();
++});
++
++test('one failed upload does not block later tiles', async () => {
++    const queue = new VectorUploadQueue(3);
++    const failure = queue.enqueue({}, () => { throw new Error('upload error'); });
++    const success = queue.enqueue({}, vi.fn());
++    queue.drain();
++    queue.drain();
++    await expect(failure).rejects.toThrow('upload error');
++    await expect(success).resolves.toBe(true);
++});
+diff --git a/src/tile/vector_upload_queue.ts b/src/tile/vector_upload_queue.ts
+new file mode 100644
+index 000000000..fe2f3901d
+--- /dev/null
++++ b/src/tile/vector_upload_queue.ts
+@@ -0,0 +1,53 @@
++type Job = {
++    upload: () => void;
++    finish: (ok: boolean) => void;
++    fail: (error: unknown) => void;
++};
++
++/**
++ * One budget per map, shared by all vector sources. Each job publishes a
++ * complete tile, so the last tile can take the frame over its soft limit.
++ */
++export class VectorUploadQueue {
++    private jobs = new Map<object, Job>();
++    private budget: number;
++
++    constructor(milliseconds: number) {
++        this.budget = milliseconds;
++    }
++
++    get pending(): number { return this.jobs.size; }
++
++    enqueue(tile: object, upload: () => void): Promise<boolean> {
++        this.cancel(tile);
++        return new Promise((finish, fail) => {
++            this.jobs.set(tile, {upload, finish, fail});
++        });
++    }
++
++    cancel(tile: object): void {
++        const job = this.jobs.get(tile);
++        this.jobs.delete(tile);
++        job?.finish(false);
++    }
++
++    clear(): void {
++        for (const job of this.jobs.values()) job.finish(false);
++        this.jobs.clear();
++    }
++
++    /** Always make progress, even if a single tile exhausts the budget. */
++    drain(): void {
++        const end = performance.now() + this.budget;
++        for (const [tile, job] of this.jobs) {
++            this.jobs.delete(tile);
++            try {
++                job.upload();
++                job.finish(true);
++            } catch (err) {
++                job.fail(err);
++            }
++            if (performance.now() >= end) break;
++        }
++    }
++}
+diff --git a/src/ui/map.ts b/src/ui/map.ts
+index 80573481b..8e31d758b 100644
+--- a/src/ui/map.ts
++++ b/src/ui/map.ts
+@@ -29,6 +29,7 @@ import {LogoControl} from './control/logo_control.ts';
+ import {RGBAImage} from '../util/image.ts';
+ import {type Event, ErrorEvent, type Listener, Evented} from '../util/evented.ts';
+ import {type MapEventType, type MapLayerEventType, MapSourceDataEvent, MapStyleDataEvent, MapLibreEvent, MapMovementEvent, MapTerrainEvent, MapProjectionEvent, MapContextEvent} from './events.ts';
++import {VectorUploadQueue} from '../tile/vector_upload_queue.ts';
+ import {TaskQueue} from '../util/task_queue.ts';
+ import {throttle} from '../util/throttle.ts';
+ import {Terrain} from '../render/terrain.ts';
+@@ -172,6 +173,12 @@ export type MapOptions = {
+      * continues with WebGL on a new canvas and fires `webglcontextlost` and `webglcontextrestored`.
+      */
+     webgpuDevice?: GPUDevice | null;
++    /**
++     * Soft millisecond limit per frame for initial vector tile uploads.
++     * Omit or set to zero for immediate loading.
++     * @experimental
++     */
++    vectorTileUploadBudget?: number;
+     /** Prepare one WebGPU pipeline per zoom-out frame when approaching the globe. @experimental */
+     prewarmGlobe?: boolean;
+     /**
+@@ -693,6 +700,7 @@ export class Map extends Evented<MapEventType> {
+     _crossSourceCollisions: boolean;
+     _crossFadingFactor = 1;
+     _collectResourceTiming: boolean;
++    _vectorUploads?: VectorUploadQueue;
+     _renderTaskQueue: TaskQueue = new TaskQueue();
+     _controls: IControl[] = [];
+     _mapId: number = uniqueId();
+@@ -846,6 +854,8 @@ export class Map extends Evented<MapEventType> {
+         this._maxTileCacheSize = resolvedOptions.maxTileCacheSize;
+         this._maxTileCacheZoomLevels = resolvedOptions.maxTileCacheZoomLevels;
+         this._canvasContextAttributes = {...resolvedOptions.canvasContextAttributes};
++        const budget = resolvedOptions.vectorTileUploadBudget;
++        if (budget > 0 && Number.isFinite(budget)) this._vectorUploads = new VectorUploadQueue(budget);
+         this._webgpuDevice = resolvedOptions.webgpuDevice ?? null;
+         this._prewarmGlobe = !!resolvedOptions.prewarmGlobe;
+         this._trackResize = resolvedOptions.trackResize === true;
+@@ -4738,6 +4748,13 @@ export class Map extends Evented<MapEventType> {
+             this.style._releaseSymbolFadeTiles();
+         }
+
++        // Publish after drawing so the load continuation can initialize feature
++        // state before the next frame selects replacements and releases fallbacks.
++        if (this._vectorUploads?.pending) {
++            this._vectorUploads.drain();
++            this._sourcesDirty = true;
++        }
++
+         // Schedule another render frame if it's needed.
+         //
+         // Even though `_styleDirty` and `_sourcesDirty` are reset in this
+@@ -4796,6 +4813,7 @@ export class Map extends Evented<MapEventType> {
+             this._frameRequest = null;
+         }
+         this._renderTaskQueue.clear();
++        this._vectorUploads?.clear();
+         this._diffStyleRequest?.abort();
+         this.painter.destroy();
+         this._handlerManager.destroy();
+diff --git a/src/util/struct_array.ts b/src/util/struct_array.ts
+index 0dd8f6199..8090e6a53 100644
+--- a/src/util/struct_array.ts
++++ b/src/util/struct_array.ts
+@@ -110,6 +110,7 @@ abstract class StructArray {
+     // The following properties are defined on the prototype.
+     members: StructArrayMember[];
+     bytesPerElement: number;
++    preparedRoads?: ArrayBuffer;
+     abstract emplaceBack(...v: number[]): number;
+     abstract emplace(i: number, ...v: number[]): number;
+
+diff --git a/src/util/web_worker_transfer.ts b/src/util/web_worker_transfer.ts
+index 5cf2d31cc..efcb56bb5 100644
+--- a/src/util/web_worker_transfer.ts
++++ b/src/util/web_worker_transfer.ts
+@@ -14,7 +14,7 @@ type SerializedObject<S extends Serialized = any> = {
+ /**
+  * All the possible values that can be serialized and sent to and from the worker
+  */
+-export type Serialized = null | void | boolean | number | string | Boolean | Number | String | Date | RegExp | ArrayBuffer | ArrayBufferView | ImageData | ImageBitmap | Blob | Serialized[] | SerializedObject;
++export type Serialized = null | void | boolean | number | string | Boolean | Number | String | Date | RegExp | ArrayBuffer | ArrayBufferView | ImageData | ImageBitmap | Blob | WebAssembly.Module | Serialized[] | SerializedObject;
+
+ type Registry = {
+     [_: string]: {
+@@ -118,6 +118,7 @@ function isSerializeHandledByBuiltin(input: unknown) {
+         input instanceof String ||
+         input instanceof Date ||
+         input instanceof RegExp ||
++        (typeof WebAssembly !== 'undefined' && input instanceof WebAssembly.Module) ||
+         input instanceof Blob ||
+         input instanceof Error ||
+         isArrayBuffer(input) ||
+diff --git a/src/webgl/texture.ts b/src/webgl/texture.ts
+index 071ea883f..cb1be2277 100644
+--- a/src/webgl/texture.ts
++++ b/src/webgl/texture.ts
+@@ -11,6 +11,7 @@ type DataTextureImage = Size & {
+ export type TextureImage = TexImageSource | DataTextureImage;
+
+ export type TextureOptions = {
++    tileAtlas?: boolean;
+     premultiply?: boolean;
+     useMipmap?: boolean;
+ };
+diff --git a/src/webgpu/basemap_encoder.ts b/src/webgpu/basemap_encoder.ts
+new file mode 100644
+index 000000000..fa870ef35
+--- /dev/null
++++ b/src/webgpu/basemap_encoder.ts
+@@ -0,0 +1,200 @@
++import type {Binding} from './lifecycle.ts';
++import type {UniformArena, WebGPUIndexBuffer, WebGPUVertexBuffer} from './buffers.ts';
++import type {DrawEncoder} from './draw_encoder.ts';
++import type {Segment} from '../data/segment.ts';
++
++type Kernel = {
++    memory: WebAssembly.Memory;
++    _initialize(): void;
++    records(): number | bigint;
++    ranges(): number | bigint;
++    uniforms(): number | bigint;
++    output(): number | bigint;
++    compilePass(count: number, segments: number): number;
++};
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): Kernel {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Basemap module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected basemap module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    api._initialize?.();
++    return api;
++}
++
++/** Command scratch has no persistent GPU objects. Only a retired encoder may return its reactor. */
++const idle = new WeakMap<WebAssembly.Module, Kernel>();
++let moduleForNewContexts: WebAssembly.Module | null = null;
++
++/** Opt into batched basemap encoding for subsequently created WebGPU contexts. */
++export function setBasemapModule(module: WebAssembly.Module | null): void {
++    moduleForNewContexts = module;
++}
++
++/** Every map has its own pending commands, including during a nested custom layer. */
++export function createBasemapEncoder(arena: UniformArena): BasemapEncoder | undefined {
++    const module = moduleForNewContexts;
++    if (!module) return;
++    const api = idle.get(module);
++    idle.delete(module);
++    try {
++        return new BasemapEncoder(api ?? instantiate(module), arena, module);
++    } catch (error) {
++        if (error instanceof RangeError) return;
++        throw error;
++    }
++}
++
++type Resource = Binding | GPURenderPipeline | GPUBindGroup;
++
++/** Collects immutable draw inputs until a pass boundary. Resource references stay on the host. */
++export class BasemapEncoder {
++    private readonly rows: Uint32Array;
++    private readonly depth: Float64Array;
++    private readonly segments: Uint32Array;
++    private readonly input: Float32Array;
++    private readonly packed: Float32Array;
++    private readonly slots = new Uint32Array(19);
++    private readonly objects: Resource[] = [];
++    private readonly offsets = new Uint32Array(3);
++    private count = 0;
++    private closed = false;
++    private total = 0;
++    readonly stats = {batches: 0, records: 0, draws: 0, originalBytes: 0, packedBytes: 0, fallback: 0};
++
++    constructor(private readonly api: Kernel, private readonly arena: UniformArena, private module?: WebAssembly.Module) {
++        const b = api.memory.buffer;
++        this.rows = new Uint32Array(b, Number(api.records()), 1024 * 32);
++        this.depth = new Float64Array(b, Number(api.records()), 1024 * 16);
++        this.segments = new Uint32Array(b, Number(api.ranges()), 8192 * 3);
++        this.input = new Float32Array(b, Number(api.uniforms()), 1024 * 128);
++        this.packed = new Float32Array(b, Number(api.output()), 1024 * 128);
++    }
++
++    /**
++     * A binding only depends on the last value at its own slot. The native
++     * encoder compares these handles across intervening draws, including
++     * ones that use fewer vertex slots. A resource that returns later gets
++     * a fresh handle when its slot was rebound in the meantime.
++     */
++    private id(slot: number, object: Resource): number {
++        const current = this.slots[slot];
++        if (current && this.objects[current - 1] === object) return current;
++        return this.slots[slot] = this.objects.push(object);
++    }
++
++    /** A buffer's identity and contents may change before the pass ends. Capture its current version here. */
++    record(encoder: DrawEncoder, pipeline: GPURenderPipeline, texture: GPUBindGroup, projection: number, data: Float32Array,
++        stencil: number, range: readonly number[], buffers: WebGPUVertexBuffer[], sources: number[], index: WebGPUIndexBuffer,
++        mode: number, parts: Segment[]): boolean {
++        if (this.closed) return false;
++        if (this.count === 1024 || this.total + parts.length > 8192) this.flush(encoder);
++        if (!data.length || data.length > 128 || sources.length > 16 || parts.length > 8192 || (mode !== 4 && mode !== 1 && mode !== 3)) {
++            this.flush(encoder);
++            this.stats.fallback++;
++            return false;
++        }
++        const {rows, segments, depth} = this;
++        const k = this.count * 32;
++        rows[k] = this.id(0, pipeline);
++        rows[k + 1] = this.id(1, texture);
++        rows[k + 2] = projection;
++        rows[k + 3] = stencil;
++        rows[k + 5] = sources.length;
++        rows[k + 6] = data.length;
++        rows[k + 7] = mode;
++        rows[k + 8] = this.total;
++        rows[k + 9] = parts.length;
++        depth[k / 2 + 14] = range[0];
++        depth[k / 2 + 15] = range[1];
++        for (let i = 0; i < sources.length; i++) rows[k + 12 + i] = this.id(3 + i, buffers[sources[i]].bindForDraw());
++        rows[k + 4] = this.id(2, index.bindForDraw());
++        this.input.set(data, this.count * 128);
++        this.stats.originalBytes += Math.ceil(data.length / 64) * 256;
++        for (const part of parts) {
++            const j = this.total++ * 3;
++            segments[j] = part.primitiveLength;
++            segments[j + 1] = part.primitiveOffset;
++            segments[j + 2] = part.vertexOffset;
++        }
++        this.count++;
++        return true;
++    }
++
++    destroy(): void {
++        if (this.closed) return;
++        this.closed = true;
++        this.discard();
++        if (this.module && !idle.has(this.module)) idle.set(this.module, this.api);
++    }
++
++    discard(): void {
++        this.count = this.total = this.objects.length = 0;
++        this.slots.fill(0);
++    }
++
++    /** Emit in original order before raw GPU access, a custom layer, a stencil clear or the end of a pass. */
++    flush(encoder: DrawEncoder): void {
++        if (!this.count) return;
++        const words = this.api.compilePass(this.count, this.total);
++        if (words < 0) throw new Error('Invalid basemap draw batch');
++        const {rows, depth, offsets, segments, objects, arena, stats} = this;
++        const {pass, width, height, frameOffset} = encoder;
++        const base = arena.pushPacked(this.packed.subarray(0, words));
++        offsets[1] = frameOffset;
++        stats.batches++;
++        stats.records += this.count;
++        stats.packedBytes += words * 4;
++        for (let i = 0; i < this.count; i++) {
++            const k = i * 32;
++            const mask = rows[k + 10];
++            if (mask & 1) pass.setPipeline(objects[rows[k] - 1] as GPURenderPipeline);
++            if (mask & 2) {
++                offsets[0] = rows[k + 2];
++                offsets[2] = base + rows[k + 11];
++                pass.setBindGroup(0, arena.bindGroup, offsets, 0, 3);
++            }
++            if (mask & 4) pass.setBindGroup(1, objects[rows[k + 1] - 1] as GPUBindGroup);
++            if (mask & 8) pass.setStencilReference(rows[k + 3]);
++            if (mask & 16) pass.setViewport(0, 0, width, height, depth[i * 16 + 14], depth[i * 16 + 15]);
++            for (let j = 0; j < rows[k + 5]; j++) {
++                if (mask & (64 << j)) {
++                    const v = objects[rows[k + 12 + j] - 1] as Binding;
++                    if ('gpu' in v) pass.setVertexBuffer(j, v.gpu, v.offset, v.bytes);
++                    else pass.setVertexBuffer(j, v);
++                }
++            }
++            if (mask & 32) {
++                const v = objects[rows[k + 4] - 1] as Binding;
++                if ('gpu' in v) pass.setIndexBuffer(v.gpu, 'uint16', v.offset, v.bytes);
++                else pass.setIndexBuffer(v, 'uint16');
++            }
++            const start = rows[k + 8] * 3;
++            const end = start + rows[k + 9] * 3;
++            for (let j = start; j < end; j += 3) {
++                if (!segments[j]) continue;
++                pass.drawIndexed(segments[j], 1, segments[j + 1], segments[j + 2]);
++                stats.draws++;
++            }
++        }
++        encoder.reset();
++        this.discard();
++    }
++}
+diff --git a/src/webgpu/buffers.ts b/src/webgpu/buffers.ts
+index 5c2cf0d6e..47426190f 100644
+--- a/src/webgpu/buffers.ts
++++ b/src/webgpu/buffers.ts
+@@ -1,3 +1,5 @@
++import type {Binding, Slice} from './lifecycle.ts';
++import {packLineVertices} from './line_upload.ts';
+ import {BufferUsage} from './constants.ts';
+
+ import type {WebGPUContext} from './webgpu_context.ts';
+@@ -72,6 +74,7 @@ export class WebGPUVertexBuffer {
+     buffer: GPUBuffer | undefined;
+     private readonly context: WebGPUContext;
+     private readonly hasByteVertices: boolean;
++    private slice?: Slice;
+     private lastDrawnFrame: number = -1;
+
+     constructor(context: WebGPUContext, array: StructArray, attributes: readonly StructArrayMember[], dynamicDraw?: boolean) {
+@@ -84,10 +87,41 @@ export class WebGPUVertexBuffer {
+         this.stride = this.hasByteVertices ? 4 : Math.ceil(array.bytesPerElement / 4) * 4;
+         this.layoutId = getLayoutId(this.attributes, this.stride);
+         this.dynamicDraw = Boolean(dynamicDraw);
+-        this.buffer = createFilledBuffer(context.device, countVertices(array, this.hasByteVertices) * this.stride, BufferUsage.VERTEX, target => this.writeVertices(array, target));
++        const size = countVertices(array, this.hasByteVertices) * this.stride;
++        this.slice = context.resources?.allocate(size, this.dynamicDraw);
++        if (this.slice) {
++            const pool = context.resources;
++            this.buffer = this.slice.gpu;
++            let bytes: Uint8Array;
++            if (array.preparedRoads && size === array.preparedRoads.byteLength && this.stride === 12 && array.bytesPerElement === 10) {
++                bytes = new Uint8Array(array.preparedRoads);
++                pool.stats.worker++;
++            } else if (size && !this.hasByteVertices && this.stride === array.bytesPerElement) {
++                bytes = new Uint8Array(array.arrayBuffer, 0, size);
++            } else {
++                bytes = this.expanded(array, this.slice.bytes);
++            }
++            if (pool.verify) {
++                const reference = new ArrayBuffer(this.slice.bytes);
++                this.writeVertices(array, reference);
++                const expected = new Uint8Array(reference);
++                if (bytes.some((byte, i) => byte !== expected[i])) throw new Error('Packed vertex mismatch');
++            }
++            pool.write(this.slice, bytes);
++        } else {
++            this.buffer = createFilledBuffer(context.device, size, BufferUsage.VERTEX, target => this.writeVertices(array, target));
++        }
+         if (!this.dynamicDraw) array.freeBufferAfterUpload();
+     }
+
++    private expanded(array: StructArray, size: number): Uint8Array<ArrayBuffer> {
++        const data = this.context.resources?.expand(array.arrayBuffer, countVertices(array, this.hasByteVertices), this.hasByteVertices ? 1 : array.bytesPerElement, this.stride);
++        if (data) return data;
++        const fallback = new ArrayBuffer(size);
++        this.writeVertices(array, fallback);
++        return new Uint8Array(fallback);
++    }
++
+     private writeVertices(array: StructArray, target: ArrayBuffer): void {
+         const {length, bytesPerElement, arrayBuffer} = array;
+         if (this.hasByteVertices) {
+@@ -95,34 +129,49 @@ export class WebGPUVertexBuffer {
+         } else if (bytesPerElement === this.stride) {
+             new Uint8Array(target).set(new Uint8Array(arrayBuffer, 0, length * bytesPerElement));
+         } else {
++            if (bytesPerElement === 10 && this.stride === 12 && this.attributes[2]?.name === 'a_offset_normal' &&
++                packLineVertices(arrayBuffer, target, length)) return;
+             padVertices(arrayBuffer, target, length, bytesPerElement, this.stride);
+         }
+     }
+
+     bind(): void {}
+
+-    bindForDraw(): GPUBuffer {
++    bindForDraw(): Binding {
+         this.lastDrawnFrame = this.context.frame;
+-        return this.buffer;
++        return this.slice ?? this.buffer;
+     }
+
+     updateData(array: StructArray): void {
+         if (array.length !== this.length) throw new Error(`Length of new data is ${array.length}, which doesn't match current length of ${this.length}`);
+         if (!this.buffer || !array.length) return;
+-        this.buffer = this.context.getWritableBuffer(this.buffer, this.lastDrawnFrame);
+         let data: Uint8Array | ArrayBuffer;
+         if (!this.hasByteVertices && array.bytesPerElement === this.stride) {
+             data = wholeWords(array);
+         } else {
+-            data = new ArrayBuffer(countVertices(array, this.hasByteVertices) * this.stride);
+-            this.writeVertices(array, data);
++            const size = countVertices(array, this.hasByteVertices) * this.stride;
++            if (this.slice) data = this.expanded(array, size);
++            else {
++                data = new ArrayBuffer(size);
++                this.writeVertices(array, data);
++            }
++        }
++        if (this.slice) {
++            const bytes = data instanceof Uint8Array ? data : new Uint8Array(data);
++            this.slice = this.context.resources.update(this.slice, bytes, this.lastDrawnFrame === this.context.frame);
++            this.buffer = this.slice?.gpu ?? createFilledBuffer(this.context.device, bytes.length, BufferUsage.VERTEX, dst => new Uint8Array(dst).set(bytes));
++            this.lastDrawnFrame = -1;
++            return;
+         }
++        this.buffer = this.context.getWritableBuffer(this.buffer, this.lastDrawnFrame);
+         this.context.device.queue.writeBuffer(this.buffer, 0, data);
+     }
+
+     destroy(): void {
+         if (!this.buffer) return;
+-        this.context.release(this.buffer);
++        if (this.slice) this.context.resources.release(this.slice);
++        else this.context.release(this.buffer);
++        this.slice = undefined;
+         this.buffer = undefined;
+     }
+ }
+@@ -132,34 +181,50 @@ export class WebGPUIndexBuffer {
+     readonly dynamicDraw: boolean;
+     buffer: GPUBuffer | undefined;
+     private readonly context: WebGPUContext;
++    private slice?: Slice;
+     private lastDrawnFrame: number = -1;
+
+     constructor(context: WebGPUContext, array: StructArray, dynamicDraw?: boolean) {
+         this.context = context;
+         this.dynamicDraw = Boolean(dynamicDraw);
+         const data = wholeWords(array);
+-        this.buffer = createFilledBuffer(context.device, data.byteLength, BufferUsage.INDEX, target => new Uint8Array(target).set(data));
++        this.slice = context.resources?.allocate(data.byteLength, this.dynamicDraw);
++        if (this.slice) {
++            this.buffer = this.slice.gpu;
++            context.resources.write(this.slice, data.length ? data : new Uint8Array(4));
++        } else {
++            this.buffer = createFilledBuffer(context.device, data.byteLength, BufferUsage.INDEX, target => new Uint8Array(target).set(data));
++        }
+         if (!this.dynamicDraw) array.freeBufferAfterUpload();
+     }
+
+     bind(): void {}
+
+-    bindForDraw(): GPUBuffer {
++    bindForDraw(): Binding {
+         this.lastDrawnFrame = this.context.frame;
+-        return this.buffer;
++        return this.slice ?? this.buffer;
+     }
+
+     updateData(array: StructArray): void {
+         if (!this.dynamicDraw) throw new Error('Attempted to update data while not in dynamic mode.');
+         const data = wholeWords(array);
+         if (!this.buffer || !data.byteLength) return;
++        if (this.slice) {
++            const bytes = data;
++            this.slice = this.context.resources.update(this.slice, bytes, this.lastDrawnFrame === this.context.frame);
++            this.buffer = this.slice?.gpu ?? createFilledBuffer(this.context.device, bytes.length, BufferUsage.INDEX, dst => new Uint8Array(dst).set(bytes));
++            this.lastDrawnFrame = -1;
++            return;
++        }
+         this.buffer = this.context.getWritableBuffer(this.buffer, this.lastDrawnFrame);
+         this.context.device.queue.writeBuffer(this.buffer, 0, data);
+     }
+
+     destroy(): void {
+         if (!this.buffer) return;
+-        this.context.release(this.buffer);
++        if (this.slice) this.context.resources.release(this.slice);
++        else this.context.release(this.buffer);
++        this.slice = undefined;
+         this.buffer = undefined;
+     }
+ }
+@@ -194,6 +259,16 @@ export class UniformArena {
+         this.bindGroup = this.createBindGroup(this.buffer);
+     }
+
++    /** Each packed offset needs the full binding window, including the final aligned block. */
++    pushPacked(block: Float32Array): number {
++        const required = this.used + block.byteLength + UniformArena.WINDOW - UniformArena.ALIGNMENT;
++        if (required > this.bytes.length) {
++            this.outgrown.push(this.buffer);
++            this.allocate(Math.max(required, this.bytes.length * 2));
++        }
++        return this.push(block);
++    }
++
+     /** Copies one block in and returns its offset in bytes. */
+     push(block: Float32Array): number {
+         const offset = this.used;
+diff --git a/src/webgpu/draw_encoder.ts b/src/webgpu/draw_encoder.ts
+index bfa1cd0ad..514e25189 100644
+--- a/src/webgpu/draw_encoder.ts
++++ b/src/webgpu/draw_encoder.ts
+@@ -1,3 +1,5 @@
++import type {Binding} from './lifecycle.ts';
++
+ /**
+  * @internal
+  * Records the draws of one render pass and leaves out the state that is already set.
+@@ -10,15 +12,15 @@ export class DrawEncoder {
+     private stencilReference: number = 0;
+     private minDepth: number = 0;
+     private maxDepth: number = 1;
+-    private readonly vertexBuffers: GPUBuffer[] = [];
+-    private indexBuffer: GPUBuffer | null = null;
++    private readonly vertexBuffers: Binding[] = [];
++    private indexBuffer: Binding | null = null;
+
+     constructor(
+         readonly pass: GPURenderPassEncoder,
+-        private readonly width: number,
+-        private readonly height: number,
++        readonly width: number,
++        readonly height: number,
+         private readonly getUniformBindGroup: () => GPUBindGroup,
+-        private frameOffset: number
++        public frameOffset: number
+     ) {}
+
+     /** Forgets the state, after a custom layer has recorded into the same pass. */
+@@ -74,16 +76,18 @@ export class DrawEncoder {
+         this.pass.setViewport(0, 0, this.width, this.height, minDepth, maxDepth);
+     }
+
+-    setVertexBuffer(slot: number, buffer: GPUBuffer): void {
++    setVertexBuffer(slot: number, buffer: Binding): void {
+         if (this.vertexBuffers[slot] === buffer) return;
+         this.vertexBuffers[slot] = buffer;
+-        this.pass.setVertexBuffer(slot, buffer);
++        if ('gpu' in buffer) this.pass.setVertexBuffer(slot, buffer.gpu, buffer.offset, buffer.bytes);
++        else this.pass.setVertexBuffer(slot, buffer);
+     }
+
+-    setIndexBuffer(buffer: GPUBuffer): void {
++    setIndexBuffer(buffer: Binding): void {
+         if (this.indexBuffer === buffer) return;
+         this.indexBuffer = buffer;
+-        this.pass.setIndexBuffer(buffer, 'uint16');
++        if ('gpu' in buffer) this.pass.setIndexBuffer(buffer.gpu, 'uint16', buffer.offset, buffer.bytes);
++        else this.pass.setIndexBuffer(buffer, 'uint16');
+     }
+
+     drawIndexed(indexCount: number, firstIndex: number, baseVertex: number): void {
+diff --git a/src/webgpu/lifecycle.test.ts b/src/webgpu/lifecycle.test.ts
+new file mode 100644
+index 000000000..76578cea1
+--- /dev/null
++++ b/src/webgpu/lifecycle.test.ts
+@@ -0,0 +1,120 @@
++import {readFileSync} from 'node:fs';
++import {describe, expect, test} from 'vitest';
++import {createResources, setResourceModule} from './lifecycle.ts';
++
++const code = new WebAssembly.Module(readFileSync('native/lifecycle/life.wasm'));
++
++function fixture() {
++    const writes: number[] = [];
++    let destroyed = 0;
++    const device = {
++        createBuffer: ({size}) => {
++            const mapped = new ArrayBuffer(size);
++            return {size, getMappedRange: () => mapped, unmap() {
++                writes.push(...new Uint8Array(mapped, 0, 12));
++            }, destroy() {destroyed++;}};
++        },
++        createTexture: () => ({destroy() {destroyed++;}}),
++        queue: {writeBuffer(_gpu, offset, bytes, start, size) {
++            expect(start).toBe(offset);
++            expect(start + size).toBeLessThanOrEqual(bytes.length);
++            writes.push(...bytes.slice(start, start + size));
++        }}
++    } as unknown as GPUDevice;
++    setResourceModule(code, undefined, true);
++    const pool = createResources(device);
++    setResourceModule();
++    return {pool, writes, destroyed: () => destroyed};
++}
++
++describe('WebGPU vector resource lifecycle', () => {
++    test('coalesces contiguous writes, preserves drawn versions and retires after submission', () => {
++        const {pool, writes, destroyed} = fixture();
++        const a = pool.allocate(4, true), b = pool.allocate(4, true);
++        expect(a.gpu).toBe(b.gpu);
++        pool.write(a, new Uint8Array([1, 2, 3, 4]));
++        pool.write(b, new Uint8Array([5, 6, 7, 8]));
++        const c = pool.update(a, new Uint8Array([9, 10, 11, 12]), true);
++        expect(c.offset).not.toBe(a.offset);
++        expect(pool.update(b, new Uint8Array([5, 6, 7, 8]), false)).toBe(b);
++        pool.flush();
++        expect(writes).toEqual([1,2,3,4,5,6,7,8,9,10,11,12]);
++        expect(pool.stats.mapped).toBe(1);
++        expect(pool.stats.writes).toBe(0);
++        pool.submitted();
++        const d = pool.allocate(4, true);
++        expect(d.offset).toBe(a.offset);
++        pool.write(d, new Uint8Array([3, 3, 3, 3]));
++        pool.update(c, new Uint8Array([4, 4, 4, 4]), false);
++        pool.flush();
++        expect(writes.slice(12)).toEqual([3, 3, 3, 3, 4, 4, 4, 4]);
++        expect(pool.stats.writes).toBe(2);
++        expect(pool.stats.staged).toBe(0);
++        pool.update(c, new Uint8Array(4), false);
++        pool.update(b, new Uint8Array(4), false);
++        pool.flush();
++        expect(pool.stats.writes).toBe(3);
++        expect(pool.allocate(9 << 20, false)).toBeUndefined();
++        pool.destroy();
++        pool.destroy();
++        expect(destroyed()).toBe(1);
++    });
++    test('expands opacity and unaligned records without leaking previous padding', () => {
++        const {pool} = fixture();
++        expect([...pool.expand(new Uint8Array([5,6,7,8,9,10]).buffer, 2, 3, 4)]).toEqual([5,6,7,0,8,9,10,0]);
++        expect([...pool.expand(new Uint8Array([21,22]).buffer, 2, 1, 4)]).toEqual([21,0,0,0,22,0,0,0]);
++        pool.destroy();
++    });
++    test('recycles only matching texture descriptors after submission', () => {
++        const {pool, destroyed} = fixture();
++        const desc = {} as GPUTextureDescriptor;
++        const a = pool.acquire(16, 10, 1, desc);
++        pool.releaseImage(a.id);
++        expect(pool.acquire(16, 10, 1, desc).texture).not.toBe(a.texture);
++        pool.submitted();
++        expect(pool.acquire(16, 10, 4, desc).texture).not.toBe(a.texture);
++        expect(pool.acquire(16, 10, 1, desc).texture).toBe(a.texture);
++        pool.destroy();
++        expect(destroyed()).toBe(3);
++    });
++    test('coalesces fragmented storage, isolates contexts and trims idle pages', () => {
++        const {pool, destroyed} = fixture();
++        const peer = fixture().pool;
++        const list = Array.from({length: 12}, () => pool.allocate(65536, false));
++        expect(pool.stats.pages).toBe(3);
++        expect(peer.allocate(4, false).gpu).not.toBe(list[0].gpu);
++        for (const i of [7, 9, 3, 1, 4, 5, 11, 8, 6, 2, 0, 10]) pool.release(list[i]);
++        pool.submitted();
++        expect(destroyed()).toBe(1);
++        expect(pool.allocate(262144, false).gpu).toBe(list[0].gpu);
++        pool.destroy();
++        peer.destroy();
++    });
++});
++
++test('a retired map cannot dirty a new map or share the live map allocator', () => {
++    const first = fixture(), active = fixture();
++    const a = first.pool.allocate(4, false);
++    const b = active.pool.allocate(4, false);
++    first.pool.write(a, new Uint8Array([9,8,7,6]));
++    first.pool.release(a);
++    first.pool.destroy();
++    const next = fixture();
++    const c = next.pool.allocate(4, false);
++    expect(c.id).toBe(1);
++    expect(c.offset).toBe(0);
++    expect(c.gpu).not.toBe(a.gpu);
++    expect(c.gpu).not.toBe(b.gpu);
++    first.pool.destroy();
++    expect(first.pool.update(a, new Uint8Array([1,1,1,1]), false)).toBeUndefined();
++    first.pool.release(a);
++    first.pool.submitted();
++    active.pool.write(b, new Uint8Array([2,2,2,2]));
++    next.pool.write(c, new Uint8Array([3,3,3,3]));
++    active.pool.flush();
++    next.pool.flush();
++    expect(active.writes.slice(0,4)).toEqual([2,2,2,2]);
++    expect(next.writes.slice(0,4)).toEqual([3,3,3,3]);
++    active.pool.destroy();
++    next.pool.destroy();
++});
+diff --git a/src/webgpu/lifecycle.ts b/src/webgpu/lifecycle.ts
+new file mode 100644
+index 000000000..f6f9a90e7
+--- /dev/null
++++ b/src/webgpu/lifecycle.ts
+@@ -0,0 +1,248 @@
++import {BufferUsage} from './constants.ts';
++
++type Ptr = () => number | bigint;
++type Kernel = {
++    memory: WebAssembly.Memory;
++    _initialize(): void;
++    resetPool?(): void;
++    storage: Ptr;
++    blocks: Ptr;
++    ranges: Ptr;
++    garbage: Ptr;
++    staging: Ptr;
++    expand(count: number, width: number, stride: number): number;
++    reserve(bytes: number, group: number): number;
++    rewrite(id: number, bytes: number, drawn: number): number;
++    retire(id: number): void;
++    flushRanges(): number;
++    acquireImage(w: number, h: number, channels: number): number;
++    retireImage(id: number): void;
++    submitted(): number;
++};
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): Kernel {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Resource module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected resource module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as Kernel;
++    api._initialize?.();
++    return api;
++}
++
++export type Slice = {gpu: GPUBuffer; id: number; page: number; offset: number; bytes: number};
++export type Binding = GPUBuffer | Slice;
++type Page = {gpu: GPUBuffer; size: number; mapped: boolean; mirror?: Uint8Array<ArrayBuffer>};
++/** Keep at most one idle reactor for each installed module. Active maps never share memory. */
++const idle = new WeakMap<WebAssembly.Module, Kernel>();
++let factory: WebAssembly.Module | undefined;
++let lines: WebAssembly.Module | undefined;
++let checking = false;
++
++/** Enable the experiment only for new contexts. Each context owns its own reactor. */
++export function setResourceModule(module?: WebAssembly.Module, packer?: WebAssembly.Module, verify: boolean = false): void {
++    factory = module;
++    lines = packer;
++    checking = verify;
++}
++
++export function createResources(device: GPUDevice): VectorResources | undefined {
++    if (!factory) return;
++    const module = factory;
++    let api = idle.get(module);
++    idle.delete(module);
++    if (!api) {
++        try {
++            api = instantiate(module);
++        } catch (error) {
++            if (error instanceof RangeError) return;
++            throw error;
++        }
++    }
++    return new VectorResources(device, api, lines, checking, module);
++}
++
++/** The browser owns GPU handles. Native handles are valid until the frame retires. */
++export class VectorResources {
++    private pages: Page[] = [];
++    private spare: Uint8Array<ArrayBuffer>[] = [];
++    private images: GPUTexture[] = [];
++    private blocks: Int32Array;
++    private storage: Int32Array;
++    private ranges: Int32Array;
++    private garbage: Int32Array;
++    private scratch: Uint8Array<ArrayBuffer>;
++    private closed = false;
++    readonly stats = {allocated: 0, mapped: 0, staged: 0, peakStage: 0, pages: 0, reserved: 0, high: 0, writes: 0, bytes: 0, retired: 0, updates: 0, forks: 0, fallback: 0, images: 0, reused: 0, worker: 0, checked: 0};
++
++    constructor(private device: GPUDevice, private api: Kernel, readonly packer?: WebAssembly.Module, readonly verify = false, private module?: WebAssembly.Module) {
++        const mem = api.memory.buffer;
++        this.scratch = new Uint8Array(mem, Number(api.staging()), 262144);
++        this.blocks = new Int32Array(mem, Number(api.blocks()), 65536 * 7);
++        this.storage = new Int32Array(mem, Number(api.storage()), 512 * 5);
++        this.ranges = new Int32Array(mem, Number(api.ranges()), (65536 + 512) * 3);
++        this.garbage = new Int32Array(mem, Number(api.garbage()), 1536);
++    }
++
++    /** Consume the returned scratch view synchronously before any other pack. */
++    expand(source: ArrayBuffer, count: number, width: number, stride: number): Uint8Array<ArrayBuffer> | undefined {
++        if (this.closed) return;
++        if (!count || width >= stride || count * stride > this.scratch.length) return;
++        this.scratch.set(new Uint8Array(source, 0, count * width));
++        const size = this.api.expand(count, width, stride);
++        return size ? this.scratch.subarray(0, size) : undefined;
++    }
++
++    allocate(size: number, dynamic: boolean): Slice | undefined {
++        const bytes = Math.max(4, size);
++        if (this.closed || bytes > 8388608) {
++            this.stats.fallback++;
++            return;
++        }
++        const id = this.api.reserve(bytes, +dynamic);
++        if (!id) {
++            this.stats.fallback++;
++            return;
++        }
++        const page = this.blocks[id * 7];
++        const offset = this.blocks[id * 7 + 1];
++        if (!this.pages[page]) {
++            const size = this.storage[page * 5];
++            const gpu = this.device.createBuffer({size, mappedAtCreation: true, usage: BufferUsage.COPY_DST | BufferUsage.VERTEX | BufferUsage.INDEX});
++            this.pages[page] = {gpu, size, mapped: true, mirror: new Uint8Array(gpu.getMappedRange())};
++            this.stats.pages++;
++            this.stats.reserved += size;
++            this.stats.high = Math.max(this.stats.high, this.stats.reserved);
++        }
++        this.stats.allocated++;
++        return {gpu: this.pages[page].gpu, id, page, offset, bytes};
++    }
++
++    write(slice: Slice, src: Uint8Array): void {
++        if (this.closed) return;
++        const page = this.pages[slice.page];
++        if (src.byteLength !== slice.bytes) throw new Error('Invalid resource write');
++        if (!page.mirror) {
++            page.mirror = (page.size === 262144 && this.spare.pop()) || new Uint8Array(page.size);
++            this.stats.staged += page.size;
++            this.stats.peakStage = Math.max(this.stats.staged, this.stats.peakStage);
++        }
++        page.mirror.set(src, slice.offset);
++        if (this.verify) {
++            const at = slice.id * 7;
++            if (this.blocks[at] !== slice.page || this.blocks[at + 1] !== slice.offset || this.blocks[at + 2] !== slice.bytes ||
++                this.blocks[at + 5] !== 1 || src.some((v, i) => page.mirror[slice.offset + i] !== v)) throw new Error('Resource mismatch');
++            this.stats.checked++;
++        }
++    }
++
++    update(slice: Slice, data: Uint8Array, drawn: boolean): Slice | undefined {
++        if (this.closed) return;
++        this.stats.updates++;
++        if (this.api.rewrite(slice.id, data.byteLength, +drawn)) {
++            this.write(slice, data);
++            return slice;
++        }
++        this.stats.forks++;
++        const next = this.allocate(data.byteLength, true);
++        if (next) this.write(next, data);
++        this.release(slice);
++        return next;
++    }
++
++    release(slice: Slice): void {
++        if (this.closed) return;
++        this.api.retire(slice.id);
++        this.stats.retired++;
++    }
++
++    acquire(width: number, height: number, channels: number, desc: GPUTextureDescriptor): {id: number; texture: GPUTexture} | undefined {
++        if (this.closed) return;
++        const id = this.api.acquireImage(width, height, channels);
++        if (!id) return;
++        this.stats.images++;
++        if (this.images[id]) this.stats.reused++;
++        const texture = this.images[id] ??= this.device.createTexture(desc);
++        return {id, texture};
++    }
++
++    releaseImage(id: number): void {
++        if (!this.closed) this.api.retireImage(id);
++    }
++
++    /** Queue all dirty spans before submitting any commands referencing their contents. */
++    flush(): void {
++        if (this.closed) return;
++        const count = this.api.flushRanges();
++        for (let i = 0; i < count * 3; i += 3) {
++            const page = this.pages[this.ranges[i]];
++            const start = this.ranges[i + 1], bytes = this.ranges[i + 2];
++            const last = i + 3 === count * 3 || this.ranges[i + 3] !== this.ranges[i];
++            if (page.mapped) {
++                if (last) {
++                    page.gpu.unmap();
++                    page.mapped = false;
++                    this.stats.mapped++;
++                }
++            } else {
++                this.device.queue.writeBuffer(page.gpu, start, page.mirror, start, bytes);
++                this.stats.writes++;
++                if (last) this.recycle(page);
++            }
++            if (last) page.mirror = undefined;
++            this.stats.bytes += bytes;
++        }
++    }
++
++    /** writeBuffer snapshots its source before returning. Keep at most 2 MiB idle. */
++    private recycle(page: Page): void {
++        this.stats.staged -= page.size;
++        if (page.size === 262144 && this.spare.length < 8) this.spare.push(page.mirror);
++    }
++
++    submitted(): void {
++        if (this.closed) return;
++        const count = this.api.submitted();
++        for (let i = 0; i < count; i++) {
++            const id = this.garbage[i];
++            if (id < 0) {
++                this.images[-id].destroy();
++                this.images[-id] = undefined;
++            } else {
++                const page = this.pages[id];
++                if (page.mirror && !page.mapped) this.recycle(page);
++                this.stats.reserved -= page.size;
++                page.gpu.destroy();
++                this.pages[id] = undefined;
++            }
++        }
++    }
++
++    destroy(): void {
++        if (this.closed) return;
++        this.closed = true;
++        for (const page of this.pages) page?.gpu.destroy();
++        for (const image of this.images) image?.destroy();
++        this.spare.length = this.images.length = this.pages.length = 0;
++        if (this.module && this.api.resetPool && !idle.has(this.module)) {
++            this.api.resetPool();
++            idle.set(this.module, this.api);
++        }
++    }
++}
+diff --git a/src/webgpu/line_upload.ts b/src/webgpu/line_upload.ts
+new file mode 100644
+index 000000000..42aa19a60
+--- /dev/null
++++ b/src/webgpu/line_upload.ts
+@@ -0,0 +1,75 @@
++type LineExports = {
++    memory: WebAssembly.Memory;
++    _initialize?: () => void;
++    line_capacity: () => number;
++    line_input: () => number | bigint;
++    line_output: () => number | bigint;
++    pack_lines: (count: number) => number;
++};
++
++type PackLines = (source: ArrayBuffer, target: ArrayBuffer, count: number) => void;
++
++let pack: PackLines | undefined;
++
++/** FTLC's reactor starts with no arguments, environment, or filesystem. */
++function instantiate(module: WebAssembly.Module): LineExports {
++    const empty = (count: number, bytes: number) => {
++        const view = new DataView(api.memory.buffer);
++        view.setUint32(count, 0, true);
++        view.setUint32(bytes, 0, true);
++        return 0;
++    };
++    const wasi: Record<string, WebAssembly.ImportValue> = {
++        fd_prestat_get: () => 8,
++        args_sizes_get: empty,
++        environ_sizes_get: empty,
++        random_get: (address: number, size: number) => {
++            crypto.getRandomValues(new Uint8Array(api.memory.buffer, address, size));
++            return 0;
++        },
++        proc_exit: (code: number) => { throw new Error(`Line module exited with code ${code}`); }
++    };
++    for (const entry of WebAssembly.Module.imports(module)) {
++        if (entry.module !== 'wasi_snapshot_preview1' || entry.kind !== 'function') throw new Error('Unexpected line module import');
++        wasi[entry.name] ??= () => 52;
++    }
++    const api = new WebAssembly.Instance(module, {wasi_snapshot_preview1: wasi}).exports as unknown as LineExports;
++    api._initialize?.();
++    return api;
++}
++
++/**
++ * Enables C++ vertex packing for WebGPU line buffers on this thread.
++ * Pass null to return to the normal TypeScript path. The module must be
++ * compiled from the trusted native/lines/upload.cpp source.
++ * @experimental
++ */
++export function setLineUploadModule(module: WebAssembly.Module | null): void {
++    if (!module) {
++        pack = undefined;
++        return;
++    }
++    const api = instantiate(module);
++    const capacity = api.line_capacity();
++    if (capacity <= 0) throw new Error('Invalid line upload capacity');
++    const input = new Uint8Array(api.memory.buffer, Number(api.line_input()), capacity * 10);
++    const output = new Uint8Array(api.memory.buffer, Number(api.line_output()), capacity * 12);
++    pack = (source, target, count) => {
++        const src = new Uint8Array(source, 0, count * 10);
++        const dst = new Uint8Array(target, 0, count * 12);
++        for (let first = 0; first < count; first += capacity) {
++            const n = Math.min(count - first, capacity);
++            input.set(src.subarray(first * 10, (first + n) * 10));
++            const bytes = api.pack_lines(n);
++            if (bytes !== n * 12) throw new Error('Invalid line upload length');
++            dst.set(output.subarray(0, bytes), first * 12);
++        }
++    };
++}
++
++/** Returns false when the caller should use the built-in packing loop. */
++export function packLineVertices(source: ArrayBuffer, target: ArrayBuffer, count: number): boolean {
++    if (!pack) return false;
++    pack(source, target, count);
++    return true;
++}
+diff --git a/src/webgpu/webgpu_context.ts b/src/webgpu/webgpu_context.ts
+index 169a79835..09a1f7f30 100644
+--- a/src/webgpu/webgpu_context.ts
++++ b/src/webgpu/webgpu_context.ts
+@@ -1,3 +1,5 @@
++import {createResources, type VectorResources} from './lifecycle.ts';
++import {createBasemapEncoder, type BasemapEncoder} from './basemap_encoder.ts';
+ import {Context} from '../webgl/context.ts';
+ import {warnOnce} from '../util/util.ts';
+ import {UniformArena, WebGPUIndexBuffer, WebGPUVertexBuffer} from './buffers.ts';
+@@ -62,6 +64,8 @@ export class WebGPUContext extends Context {
+     private readonly state: GLState;
+     private readonly canvas: HTMLCanvasElement;
+     private readonly canvasContext: GPUCanvasContext;
++    readonly resources: VectorResources | undefined;
++    readonly basemap: BasemapEncoder | undefined;
+     private readonly arena: UniformArena;
+     private readonly textureLayout: GPUBindGroupLayout;
+     private readonly textureBindGroups: Map<string, GPUBindGroup> = new Map();
+@@ -99,6 +103,7 @@ export class WebGPUContext extends Context {
+         this.state = state;
+         this.canvas = canvas;
+         this.device = device;
++        this.resources = createResources(device);
+         this.format = navigator.gpu.getPreferredCanvasFormat();
+         this.canvasContext = canvas.getContext('webgpu') as GPUCanvasContext | null;
+         if (!this.canvasContext) throw new Error('The canvas cannot be used with WebGPU.');
+@@ -126,6 +131,7 @@ export class WebGPUContext extends Context {
+             layout: uniformLayout,
+             entries: [0, 1, 2].map(binding => ({binding, resource: {buffer, size: UniformArena.WINDOW}}))
+         }));
++        this.basemap = createBasemapEncoder(this.arena);
+         this.terrainMipmaps = new MipmapGenerator(device, () => this.getFrameEncoder());
+         this.mipmaps = new MipmapGenerator(device, () => this.prepareEncoder ??= device.createCommandEncoder({label: 'prepare'}));
+
+@@ -196,6 +202,7 @@ export class WebGPUContext extends Context {
+         const format = this.targetFormat;
+         if (!this.stencilClears.has(format)) this.stencilClears.set(format, this.createStencilClearPipeline());
+         const encoder = this.drawEncoder;
++        this.basemap?.flush(encoder);
+         encoder.setPipeline(this.stencilClears.get(format));
+         encoder.setStencilReference(stencil);
+         encoder.pass.draw(3);
+@@ -262,6 +269,7 @@ export class WebGPUContext extends Context {
+     }
+
+     private endPass(): void {
++        if (this.drawEncoder) this.basemap?.flush(this.drawEncoder);
+         this.drawEncoder?.pass.end();
+         this.drawEncoder = null;
+     }
+@@ -386,7 +394,11 @@ export class WebGPUContext extends Context {
+                     context.endPass();
+                     return context.getFrameEncoder();
+                 },
+-                get pass() { return context.getEncoderForDraw().pass; },
++                get pass() {
++                    const encoder = context.getEncoderForDraw();
++                    context.basemap?.flush(encoder);
++                    return encoder.pass;
++                },
+                 keepDepth() { context.depthKept = true; },
+                 redirect: texture => this.redirect(texture),
+                 release: resource => this.release(resource)
+@@ -407,6 +419,7 @@ export class WebGPUContext extends Context {
+
+     /** Runs a custom layer's `render`, which may record into the map's pass. */
+     override drawCustomLayer(render: () => void): void {
++        if (this.drawEncoder) this.basemap?.flush(this.drawEncoder);
+         this.drawEncoder?.prepareForCustomLayer();
+         try {
+             render();
+@@ -431,12 +444,15 @@ export class WebGPUContext extends Context {
+         const commands: GPUCommandBuffer[] = [];
+         if (this.prepareEncoder) commands.push(this.prepareEncoder.finish());
+         if (this.frameEncoder) commands.push(this.frameEncoder.finish());
++        this.resources?.flush();
+         if (commands.length) this.device.queue.submit(commands);
+         for (const resource of outgrown) resource.destroy();
+         this.resetFrame();
+     }
+
+     private resetFrame(): void {
++        this.basemap?.discard();
++        this.resources?.submitted();
+         for (const resource of this.released) resource.destroy();
+         this.released = [];
+         this.drawEncoder = null;
+@@ -456,6 +472,8 @@ export class WebGPUContext extends Context {
+         this.frameEncoder = this.prepareEncoder = null;
+         for (const resource of this.released) resource.destroy();
+         this.released = [];
++        this.basemap?.destroy();
++        this.resources?.destroy();
+         this.arena.destroy();
+         this.depthTexture?.destroy();
+         this.depthTexture = null;
+diff --git a/src/webgpu/webgpu_program.ts b/src/webgpu/webgpu_program.ts
+index 3c89864c0..89b8d3313 100644
+--- a/src/webgpu/webgpu_program.ts
++++ b/src/webgpu/webgpu_program.ts
+@@ -123,7 +123,6 @@ export class WebGPUProgram {
+         }
+         const encoder = gpu.getEncoderForDraw();
+         const pipeline = this.getPipeline(layout, drawMode, depthMode, stencilMode, colorMode, cullFaceMode);
+-        encoder.setPipeline(pipeline);
+         if (gpu.globeWarmup && !this.globe) {
+             const globe = gpu.globeWarmup.takeGlobeProgram(this, pipeline) as unknown as WebGPUProgram | undefined;
+             if (globe) {
+@@ -132,8 +131,13 @@ export class WebGPUProgram {
+                 if (next.buffers.length <= maxVertexBuffers) globe.getPipeline(next, drawMode, depthMode, stencilMode, colorMode, cullFaceMode);
+             }
+         }
+-        encoder.setUniforms(gpu.pushProjection(projectionData), gpu.pushUniforms(this.uniforms.data));
+-        encoder.setTextures(gpu.getTextureBindGroup(source.textures, uniformValues, terrain, this.name.startsWith('symbol') || this.name === 'circle'));
++        const projection = gpu.pushProjection(projectionData);
++        const textures = gpu.getTextureBindGroup(source.textures, uniformValues, terrain, this.name.startsWith('symbol') || this.name === 'circle');
++        if (gpu.basemap?.record(encoder, pipeline, textures, projection, this.uniforms.data, stencilMode.ref, depthMode.range,
++            vertexBuffers, layout.sources, indexBuffer as unknown as WebGPUIndexBuffer, drawMode, segments.get())) return;
++        encoder.setPipeline(pipeline);
++        encoder.setUniforms(projection, gpu.pushUniforms(this.uniforms.data));
++        encoder.setTextures(textures);
+         encoder.setStencilReference(stencilMode.ref);
+         encoder.setDepthRange(depthMode.range[0], depthMode.range[1]);
+         for (let i = 0; i < layout.sources.length; i++) {
+diff --git a/src/webgpu/webgpu_texture.ts b/src/webgpu/webgpu_texture.ts
+index 4507b8a62..c826b6ecd 100644
+--- a/src/webgpu/webgpu_texture.ts
++++ b/src/webgpu/webgpu_texture.ts
+@@ -23,10 +23,13 @@ export class WebGPUTexture {
+     /** Changes with the texture behind this object, which bind groups refer to. */
+     id: number = -1;
+     useMipmap: boolean = false;
++    private atlasId = 0;
++    private tileAtlas = false;
+     private anisotropic: boolean = false;
+
+     constructor(context: WebGPUContext, image: TextureImage, format: TextureFormat, options?: TextureOptions | null) {
+         this.context = context;
++        this.tileAtlas = !!options?.tileAtlas;
+         this.format = format === 'rgba' ? 'rgba8unorm' : 'r8unorm';
+         this.update(image, options);
+     }
+@@ -55,12 +58,15 @@ export class WebGPUTexture {
+         this.releaseTexture();
+         this.size = [width, height];
+         if (!width || !height) return;
+-        this.texture = this.context.device.createTexture({
++        const desc: GPUTextureDescriptor = {
+             size: [width, height],
+             format: this.format,
+             mipLevelCount: this.useMipmap ? Math.floor(Math.log2(Math.max(width, height))) + 1 : 1,
+             usage: TextureUsage.TEXTURE_BINDING | TextureUsage.COPY_DST | TextureUsage.RENDER_ATTACHMENT
+-        });
++        };
++        const atlas = this.tileAtlas && !this.useMipmap ? this.context.resources?.acquire(width, height, this.format === 'rgba8unorm' ? 4 : 1, desc) : undefined;
++        this.atlasId = atlas?.id ?? 0;
++        this.texture = atlas?.texture ?? this.context.device.createTexture(desc);
+         this.view = this.texture.createView();
+         this.id = nextId++;
+     }
+@@ -80,7 +86,9 @@ export class WebGPUTexture {
+     }
+
+     private releaseTexture(): void {
+-        if (this.texture) this.context.release(this.texture);
++        if (this.atlasId) this.context.resources.releaseImage(this.atlasId);
++        else if (this.texture) this.context.release(this.texture);
++        this.atlasId = 0;
+         this.context.forgetTexture(this.id);
+         this.texture = null;
+         this.view = null;

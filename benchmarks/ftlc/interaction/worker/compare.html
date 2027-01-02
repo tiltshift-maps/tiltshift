@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiltshift · Compare renderers</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#141719;color:white;font:14px system-ui;display:flex;flex-direction:column;height:100dvh}
+header,nav{display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+header{border-bottom:1px solid #424548}span{color:#b3bdc2;font-size:13px}
+button,select{color:inherit;font:inherit;background:#292e31;border:1px solid #495053;border-radius:6px;padding:6px 10px;cursor:pointer}
+main{display:grid;grid-template-columns:1fr 1fr;flex:1;gap:2px;background:#424548}
+section{display:flex;flex-direction:column;background:#191d20}iframe{flex:1;border:0;width:100%}
+a{color:#85e3ca;margin-left:auto;text-decoration:none}a:hover{text-decoration:underline}
+@media(max-width:750px){main{grid-template-columns:1fr;grid-template-rows:1fr 1fr}span{display:none}}
+</style>
+<header><b>Tiltshift</b><select aria-label="City"><option value="-75.1636,39.9526">Philadelphia</option><option value="-73.9855,40.754">Midtown Manhattan</option></select>
+<select aria-label="Lighting"><option value="night">Night</option><option value="day">Day</option></select>
+<button>Reset both</button><span>Drag each map independently. Open separately to judge frame pacing.</span></header>
+<main><section><nav>Live<a target="_blank" rel="noopener">Open live ↗</a></nav><iframe title="Live"></iframe></section>
+<section><nav>Preview <output>Loading…</output><a target="_blank" rel="noopener">Open preview ↗</a></nav><iframe title="Preview"></iframe></section></main>
+<script>
+const [city,theme]=document.querySelectorAll('select');
+const frames=document.querySelectorAll('iframe');
+function reset(){
+  const path='/map?theme='+theme.value+'&view='+city.value+',15.5,45,25,0';
+  frames.forEach((frame,i)=>frame.src=document.querySelectorAll('a')[i].href=(i?'':'https://tiltshiftmaps.com')+path);
+}
+city.onchange=theme.onchange=document.querySelector('button').onclick=reset;
+reset();
+setInterval(()=>{
+  const map=frames[1].contentWindow.map;
+  document.querySelector('output').value=map?.tiltshift?(map.command?'Worker + FTLC':'Standard renderer'):'Loading…';
+},800);
+</script>
+</html>

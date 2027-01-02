@@ -1,0 +1,340 @@
+diff --git a/native/passes/build.sh b/native/passes/build.sh
+index a54b3c574..69b11549b 100644
+--- a/native/passes/build.sh
++++ b/native/passes/build.sh
+@@ -2,7 +2,7 @@
+ set -eu
+ cd "$(dirname "$0")"
+ set -- -O2 -mexec-model=reactor
+-for name in inputRows outputIds capacity sortRows paint collides callCount retain; do
++for name in inputRows outputIds capacity sortRows planFrame commandBuffer paint collides callCount retain; do
+     set -- "$@" "-Wl,--export=$name"
+ done
+ "${FTLC_WASM:-ftlc-wasm32-wasi}" "$@" passes.cpp -o passes.wasm
+diff --git a/native/passes/passes.cpp b/native/passes/passes.cpp
+index 0e232e5a7..da73e986b 100644
+--- a/native/passes/passes.cpp
++++ b/native/passes/passes.cpp
+@@ -3,7 +3,7 @@ namespace {
+ constexpr int limit=8192;
+ struct Row {double x,y,z,w,a,b,r,text;};
+ Row rows[limit];
+-int order[limit],tmp[limit];
++int order[limit],tmp[limit],commands[3*limit+3];
+ int calls[6];
+ bool first(int i,int j,int mode){
+     const Row& a=rows[i];const Row& b=rows[j];
+@@ -94,3 +94,25 @@ extern "C" int retain(int n){
+     }
+     return count;
+ }
++
++extern "C" int* commandBuffer(){return commands;}
++
++// Three end offsets followed by layer indices in draw order. Offscreen
++// passes preserve style order. Terrain handles opaque layers in its own pass.
++extern "C" int planFrame(int n,double zoom,int terrain){
++    if(n<0||n>limit)return -1;
++    ++calls[4];
++    int out=3,count=0;
++    for(int i=0;i<n;++i){
++        const Row& l=rows[i];
++        if(l.z||(l.x&&zoom<l.x)||(l.y&&zoom>=l.y))continue;
++        order[count++]=i;
++        if(l.w)commands[out++]=i;
++    }
++    commands[0]=out;
++    if(!terrain)for(int i=count;i>0;--i)commands[out++]=order[i-1];
++    commands[1]=out;
++    for(int i=0;i<count;++i)commands[out++]=order[i];
++    commands[2]=out;
++    return out;
++}
+diff --git a/src/render/painter.ts b/src/render/painter.ts
+index 1236fcf5a..eec82273e 100644
+--- a/src/render/painter.ts
++++ b/src/render/painter.ts
+@@ -1,4 +1,4 @@
+-import {visibleLayers} from './pass_kernel.ts';
++import {planLayers} from './pass_kernel.ts';
+ import {now} from '../util/time_control.ts';
+ import {mat4} from 'gl-matrix';
+ import {EXTENT} from '../data/extent.ts';
+@@ -317,10 +317,10 @@ export class Painter {
+         // later: in doing this we avoid doing expensive framebuffer restores.
+         frameRenderContext.currentPass = 'offscreen';
+
+-        const visible = visibleLayers(style, projectedCamera.zoom);
+-        for (let i = 0; i < layerIds.length; i++) {
+-            const layer = style._layers[layerIds[i]];
+-            if (!layer.hasOffscreenPass() || (visible ? !visible[i] : layer.isHidden(projectedCamera.zoom))) continue;
++        const plan = planLayers(style, projectedCamera.zoom, !!this.renderToTexture);
++        for (let cursor = plan ? 3 : 0; cursor < (plan ? plan[0] : layerIds.length); cursor++) {
++            const layer = style._layers[layerIds[plan ? plan[cursor] : cursor]];
++            if (!plan && (!layer.hasOffscreenPass() || layer.isHidden(projectedCamera.zoom))) continue;
+
+             const coords = coordsDescending[layer.source];
+             if (layer.type !== 'custom' && !coords.length) continue;
+@@ -346,9 +346,10 @@ export class Painter {
+         if (!this.renderToTexture) {
+             frameRenderContext.currentPass = 'opaque';
+
+-            for (frameRenderContext.currentLayer = layerIds.length - 1; frameRenderContext.currentLayer >= 0; frameRenderContext.currentLayer--) {
++            for (let cursor = plan ? plan[0] : 0; cursor < (plan ? plan[1] : layerIds.length); cursor++) {
++                frameRenderContext.currentLayer = plan ? plan[cursor] : layerIds.length - 1 - cursor;
+                 const layer = style._layers[layerIds[frameRenderContext.currentLayer]];
+-                if (visible ? !visible[frameRenderContext.currentLayer] : layer.isHidden(projectedCamera.zoom)) continue;
++                if (!plan && layer.isHidden(projectedCamera.zoom)) continue;
+                 const tileManager = tileManagers[layer.source];
+                 const coords = coordsAscending[layer.source];
+
+@@ -366,9 +367,10 @@ export class Painter {
+         let fogDrawn = false;
+         let globeDepthRendered = false;
+
+-        for (frameRenderContext.currentLayer = 0; frameRenderContext.currentLayer < layerIds.length; frameRenderContext.currentLayer++) {
++        for (let cursor = plan ? plan[1] : 0; cursor < (plan ? plan[2] : layerIds.length); cursor++) {
++            frameRenderContext.currentLayer = plan ? plan[cursor] : cursor;
+             const layer = style._layers[layerIds[frameRenderContext.currentLayer]];
+-            if (visible ? !visible[frameRenderContext.currentLayer] : layer.isHidden(projectedCamera.zoom)) continue;
++            if (!plan && layer.isHidden(projectedCamera.zoom)) continue;
+             const tileManager = tileManagers[layer.source];
+
+             if (this.renderToTexture?.renderLayer(layer, style, frameRenderContext)) continue;
+@@ -396,6 +398,7 @@ export class Painter {
+             this.renderLayer(this, tileManager, layer, coords, frameRenderContext);
+         }
+
++        frameRenderContext.currentLayer = layerIds.length;
+         if (fogLayerIndex >= 0 && !fogDrawn) {
+             this.drawFunctions.fog(this.skyMesh, fogOpacity, frameRenderContext);
+         }
+diff --git a/src/render/pass_kernel.ts b/src/render/pass_kernel.ts
+index c44eb5649..09ab21f56 100644
+--- a/src/render/pass_kernel.ts
++++ b/src/render/pass_kernel.ts
+@@ -6,7 +6,8 @@ type Reactor = {
+     inputRows(): bigint | number;
+     outputIds(): bigint | number;
+     capacity(): number;
+-    paint(n: number, zoom: number): number;
++    commandBuffer?(): bigint | number;
++    planFrame?(n: number, zoom: number, terrain: number): number;
+     sortRows(n: number, mode: number, cos: number, sin: number): number;
+ };
+
+@@ -14,6 +15,7 @@ let state: {api: Reactor; data: Float64Array; ids: Int32Array; verify: boolean}
+
+ /** Attach a trusted, initialized FTLC reactor with fixed memory for synchronous frame operations. */
+ export function setPassKernel(api?: Reactor, verify = false): void {
++    plans = new WeakMap();
+     state = api ? {
+         api, verify,
+         data: new Float64Array(api.memory.buffer, Number(api.inputRows()), api.capacity() * 8),
+@@ -21,24 +23,48 @@ export function setPassKernel(api?: Reactor, verify = false): void {
+     } : undefined;
+ }
+
+-/** Snapshot zoom and evaluated visibility for the three passes. Nested draws may overwrite scratch memory. */
+-export function visibleLayers(style: Style, zoom: number): Int32Array | undefined {
++type Plan = {input: Float64Array; output: Int32Array; zoom: number; terrain: boolean};
++let plans = new WeakMap<Style, Plan>();
++
++/** Keep a separate immutable command list for each style. Rebuild on evaluated input changes,
++ * including offscreen transitions. Nested draws and tile sorting share the reactor scratch space. */
++export function planLayers(style: Style, zoom: number, terrain: boolean): Int32Array | undefined {
+     const n = style._order.length;
+     if (!state || n > state.ids.length) return;
+-    const {api, data, ids, verify} = state;
++    const {api, data, verify} = state;
++    if (!api.commandBuffer || !api.planFrame) return;
++    const prior = plans.get(style);
++    let dirty = !prior || prior.input.length !== n * 4 || prior.terrain !== terrain || prior.zoom !== zoom;
+     for (let i = 0; i < n; i++) {
+         const layer = style._layers[style._order[i]];
+-        data[i * 8] = layer.minzoom || 0;
+-        data[i * 8 + 1] = layer.maxzoom || 0;
+-        data[i * 8 + 2] = Number(layer.visibilityHidden());
++        const a = i * 8;
++        data[a] = layer.minzoom || 0;
++        data[a+1] = layer.maxzoom || 0;
++        data[a+2] = Number(layer.visibilityHidden());
++        data[a+3] = Number(layer.hasOffscreenPass());
++        if (!dirty && prior) {
++            const b = i * 4;
++            dirty = prior.input[b] !== data[a] || prior.input[b+1] !== data[a+1] ||
++                prior.input[b+2] !== data[a+2] || prior.input[b+3] !== data[a+3];
++        }
+     }
+-    if (api.paint(n, zoom) !== n) return;
++    if (!dirty && prior) return prior.output;
++    const count = api.planFrame(n, zoom, Number(terrain));
++    if (count < 3 || count > 3*n+3) return;
++    const output = new Int32Array(api.memory.buffer, Number(api.commandBuffer()), count).slice();
+     if (verify) {
+-        for (let i = 0; i < n; i++) {
+-            if (!!ids[i] === style._layers[style._order[i]].isHidden(zoom)) throw new Error('Paint visibility mismatch');
+-        }
++        const active = style._order.map((_,i) => i).filter(i => !style._layers[style._order[i]].isHidden(zoom));
++        const off = active.filter(i => style._layers[style._order[i]].hasOffscreenPass());
++        const opaque = terrain ? [] : active.slice().reverse();
++        const expected = [3+off.length, 3+off.length+opaque.length, 3+off.length+opaque.length+active.length, ...off, ...opaque, ...active];
++        if (expected.length !== count || expected.some((v,i) => v !== output[i])) throw new Error('Paint pass mismatch');
++    }
++    const input = prior?.input.length === n * 4 ? prior.input : new Float64Array(n * 4);
++    for (let i = 0; i < n; i++) {
++        for (let j = 0; j < 4; j++) input[4*i+j] = data[8*i+j];
+     }
+-    return ids.slice(0, n);
++    plans.set(style, {input,output,zoom,terrain});
++    return output;
+ }
+
+ /** Modes are ordinary paint order, bearing-relative symbol paint order and cross-tile placement order. */
+diff --git a/src/tile/vector_upload_queue.test.ts b/src/tile/vector_upload_queue.test.ts
+index 43797995a..f735bf53b 100644
+--- a/src/tile/vector_upload_queue.test.ts
++++ b/src/tile/vector_upload_queue.test.ts
+@@ -40,3 +40,51 @@ test('one failed upload does not block later tiles', async () => {
+     await expect(failure).rejects.toThrow('upload error');
+     await expect(success).resolves.toBe(true);
+ });
++
++test('a city upload consumes the shared allowance and queued work resumes at rest', async () => {
++    const queue = new VectorUploadQueue(3);
++    const now = vi.spyOn(performance, 'now').mockReturnValue(101);
++    queue.beginFrame(100, true);
++    expect(queue.allowUpload(0)).toBe(true);
++    queue.chargeUpload(0, 1.5);
++    const run = vi.fn();
++    const work = queue.enqueue({}, run);
++    queue.drain();
++    expect(run).not.toHaveBeenCalled();
++    expect(queue.pending).toBe(1);
++    now.mockReturnValue(139);
++    queue.beginFrame(116, false);
++    queue.drain();
++    await expect(work).resolves.toBe(true);
++    expect(run).toHaveBeenCalledTimes(1);
++});
++
++test('an expired frame defers whole tiles without starving either queue', async () => {
++    const queue = new VectorUploadQueue(3);
++    vi.spyOn(performance, 'now').mockReturnValue(300);
++    const run = vi.fn();
++    const work = queue.enqueue({}, run);
++    for (let i = 0; i < 6; i++) {
++        queue.beginFrame(100+i*16, true);
++        expect(queue.allowUpload(0)).toBe(false);
++        queue.drain();
++        queue.drain();
++    }
++    expect(run).not.toHaveBeenCalled();
++    queue.beginFrame(196, true);
++    expect(queue.allowUpload(0)).toBe(true);
++    queue.chargeUpload(0, 1);
++    queue.drain();
++    await expect(work).resolves.toBe(true);
++    expect(queue.stats.forced).toBe(2);
++});
++
++test('a 120 Hz interval shortens the admission window', () => {
++    const queue = new VectorUploadQueue(3);
++    const now = vi.spyOn(performance, 'now').mockReturnValue(108);
++    queue.beginFrame(100, true);
++    expect(queue.allowUpload(1)).toBe(true);
++    now.mockReturnValue(116);
++    queue.beginFrame(108, true);
++    expect(queue.allowUpload(1)).toBe(false);
++});
+diff --git a/src/tile/vector_upload_queue.ts b/src/tile/vector_upload_queue.ts
+index fe2f3901d..fdbe13bb3 100644
+--- a/src/tile/vector_upload_queue.ts
++++ b/src/tile/vector_upload_queue.ts
+@@ -12,6 +12,54 @@ export class VectorUploadQueue {
+     private jobs = new Map<object, Job>();
+     private budget: number;
+
++    private previous = 0;
++    private interval = 1000 / 60;
++    private deadline = Infinity;
++    private remaining = Infinity;
++    private moving = false;
++    private frame = 0;
++    private skipped = [0, 0];
++    private denied = [-1, -1];
++    private expected = [0.35, 0.35];
++    readonly stats = {city: 0, vector: 0, deferred: 0, forced: 0};
++
++    /** Share spare time with the city renderer, reserving the remainder for paint and presentation. */
++    beginFrame(stamp: number, moving: boolean): void {
++        this.frame++;
++        const delta = stamp - this.previous;
++        if (this.previous && delta >= 4 && delta < 19) {
++            this.interval = Math.min(delta, this.interval + 0.15);
++        }
++        this.previous = stamp;
++        this.moving = moving && stamp > 0;
++        this.deadline = stamp + 0.78 * this.interval;
++        this.remaining = Math.min(this.budget, this.interval * 0.09);
++    }
++
++    /** Each queue can make progress after six consecutive deferrals. Jobs are indivisible. */
++    allowUpload(kind: 0 | 1): boolean {
++        if (!this.moving) return true;
++        if (this.denied[kind] === this.frame) return false;
++        const room = this.deadline - performance.now() - (kind === 0 ? 0.24 * this.interval : 0);
++        if (Math.min(room, this.remaining) >= this.expected[kind]) return true;
++        if (this.skipped[kind] >= 6) {
++            this.stats.forced++;
++            return true;
++        }
++        this.skipped[kind]++;
++        this.denied[kind] = this.frame;
++        this.stats.deferred++;
++        return false;
++    }
++
++    chargeUpload(kind: 0 | 1, ms: number): void {
++        this.skipped[kind] = 0;
++        this.remaining -= ms;
++        this.expected[kind] = Math.max(0.1, Math.min(1, this.expected[kind] * 0.75 + ms * 0.25));
++        if (kind === 0) this.stats.city++;
++        else this.stats.vector++;
++    }
++
+     constructor(milliseconds: number) {
+         this.budget = milliseconds;
+     }
+@@ -40,6 +88,8 @@ export class VectorUploadQueue {
+     drain(): void {
+         const end = performance.now() + this.budget;
+         for (const [tile, job] of this.jobs) {
++            if (!this.allowUpload(1)) break;
++            const start = performance.now();
+             this.jobs.delete(tile);
+             try {
+                 job.upload();
+@@ -47,7 +97,9 @@ export class VectorUploadQueue {
+             } catch (err) {
+                 job.fail(err);
+             }
+-            if (performance.now() >= end) break;
++            const finish = performance.now();
++            this.chargeUpload(1, finish - start);
++            if (finish >= end) break;
+         }
+     }
+ }
+diff --git a/src/ui/map.ts b/src/ui/map.ts
+index 8e31d758b..bbd6e3889 100644
+--- a/src/ui/map.ts
++++ b/src/ui/map.ts
+@@ -4643,6 +4643,7 @@ export class Map extends Evented<MapEventType> {
+         // A task queue callback may have fired a user event which may have removed the map
+         if (this._removed) return;
+
++        this._vectorUploads?.beginFrame(paintStartTimeStamp, this.isMoving());
+         let crossFading = false;
+
+         // If the style has changed, the map is being zoomed, or a transition or fade is in progress:
