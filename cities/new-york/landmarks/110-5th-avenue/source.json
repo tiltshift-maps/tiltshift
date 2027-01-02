@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/110-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Judge Building, 110–112 Fifth Avenue / 1 West 16th Street, Manhattan. Entire single 11-story O6 footprint, circa 1890 with later upper stories. NYC Open Data polygon in city metres rotated -29.1 degrees, collinear points merged to centimetre accuracy. 1222.36 m², 27.70 m avenue by 47.46 m overall, with 1.54 m loading inset and 5.16 m wide rear notch. Rounded street arris approximated within the surveyed corner. BUILDING nominal 151.9 ft (46.3 m), using matched CityGML exposed roof at 48.6 m and 53.2 west, 51.2 and 53.3 m north housings. Corrected local CityGML shift by about -0.55 x, +0.74 y to fit footprint. Tile 3/-1_-1 target 223 anchor (-0.02,-0.024) alone replaced. West planned 3 West 16th meets x -24.70. Generated 278 reaches -24.14 there and north 225 reaches y 13.62 against 14.40. Interior shell cuts only at these two intrusions, retaining both adjoining buildings and no custom overlap. No exterior bridge inferred from historical internal connection. Floor divisions, fanlights, bronze frames, portals, buff brick, granite, cornice profiles and rear court sash estimated. Plain party walls. Tank to 56.55 m, fan deck, walkway and skylight estimated from qualitative roof evidence. Original stylized forms, abstract trim without figures, lettering or textures.\n\nFinal wall check, 2027-01-02. The block includes 114 Fifth Avenue (Merchants’ Exchange Building) and 3 West 16th Street. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 561436, BIN 1015393",
+      "use": "BBL 1008180041. Photogrammetric outline, orientation, placement, status, year and nominal roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180041",
+      "use": "BIN 1015393, DOITT 561436. Address, O6 class, 11 stories, lot dimensions and vintage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 561436",
+      "use": "Roof tiers and registration from tile 3/-1_-1 command 223.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 9535, BIN 1015392",
+      "use": "Planned 3 West 16th Street shared west line, BBL 1008180039.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 9535",
+      "use": "West generated intrusion at command 278.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 105730",
+      "use": "North generated intrusion at command 225, 114-116 Fifth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 105730, BIN 1015394",
+      "use": "North adjoining building identification, BBL 1008180051.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 198–201 and district boundary. Block 818 lot 41, 1 West 16th alias, two versus three large lunettes, additional service bay, granite, brick and terra cotta, later three floors and connection to 114–116.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nmrk.com/properties/110-fifth-avenue-new-york-lease",
+      "use": "Newmark retail listing checked 2027, continued commercial identity at 110 Fifth Avenue.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/110_5th_Av_cloudy_jeh.jpg",
+      "use": "Wikimedia Commons, Jim Henderson, February 2017. Corner photograph shows buff rounded rustication below green-grey crown, narrow vertical lights alternating with four-pane loft groups, three big side arches, taller north neighbor.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/110_5th_Av_entry_jeh.jpg",
+      "use": "Wikimedia Commons, Jim Henderson, February 2017. Number 110 Fifth visible on northern portal. Paired warm doors, black grille, pale oculus surrounds and reddish radial spokes with inner semicircle.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394147–394150 columns 308766–308769. Pale broad corner deck, dark rectangular skylight toward Fifth, silver conical tank near north indentation, western paired fans and service headhouse, shared northern edge and distinct lower western roof. Qualitative inspection only.",
+      "terms": "reference-only"
+    }
+  ]
+}
