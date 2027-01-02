@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/52-north-1st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "50 North 1st Street (50 North First, 50 N 1st), PLUTO label 52 North 1 Street. One 46-unit seven-story building. NYC records give 2008, CityRealty reports later completion. Survey centroid and outline in street axes rotated -32.95 degrees, about 31 by 36.5 m with open west court. 82.55 ft nominal roof (25.16 m). Tile 3/4_-5 anchor within 0.04 m of origin, isolated by 4 m square. CityGML corrected about -0.63 x and +0.71 y from rear corners to NYC footprint. Front and garden wings have 18.75/18.85 m terraces (simplifying 17.7–19 m faces), 22/22.2 m seventh floors and 24.9/25.1/25.8 m cores, connected at 3.7 m. Minor squaring of jogs, upper returns and balcony recesses estimated. West generated 105 face from (-15.57,3.52) to (-14.77,15.96) intrudes about 0.66 m. Fit lower west flank at x -15.46 to -14.70 up to 13.55 m above the 13.2 m neighbor, retain full upper outline and street line. No cuts or adjoining pending/custom meshes. Fenestration away from street, equipment locations and counts, rails, colors and opening depths estimated. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+      "use": "Outline, placement, nominal height and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+      "use": "CityGML tiers, connector and anchor in 3/4_-5 command 38.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+      "use": "Lot label, story count, unit count and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 829865, BIN 3335757",
+      "use": "Check west wall contact against command 105.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.livingny.com/api/media/50-north-1st-0.jpg",
+      "terms": "reference-only",
+      "use": "Living New York, 50 North 1st project exterior, capture year unknown. Number 50 beside glazed lobby, dark garage to viewer right, broad central brick spine, paired balcony stacks with flush second floor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5d/5d8794b0cca91a012f14524f3d73cde65d39958f/50-north-1st-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 50 North 1st Street, page updated 2026, photo year unknown. Oblique street view shows staggered tall end windows, dark spandrels, brick balcony edges, glass guards and cut-back top floor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/50-north-1-street-brooklyn/5m",
+      "terms": "reference-only",
+      "use": "StreetEasy 2026 rental history confirms current street address, seven floors and 46 units."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308848–308851 rows 394228–394231. Paired transverse roofs, central open court, light terraces, raised cores and equipment clusters toward ends. No imagery traced, measured or reproduced."
+    }
+  ]
+}
