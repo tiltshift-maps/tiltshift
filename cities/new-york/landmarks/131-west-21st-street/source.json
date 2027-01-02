@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/131-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "131 West 21st Street, Chelsea. The single 1925 mixed-use building (2008 alteration per PLUTO) contains Joe Coffee's Pro Shop at street level. NYC footprint projected through city scale gives 7.076 x 26.062 m at -29.118 degrees, area about 184.4 m². Use polygon over rounded PLUTO frontage and depth. Roof 43.23 ft (13.18 m). No matched roof planes in lookup. Both meshes retain this shell, with estimated 14.55 m pediment apex, 3.18 m upper pitch, stepped brick relief, six-light bands and offset AC units. Three of 18 upper front lights occupied. Rear sash rhythm, vents, low access cover, condensers, exact finish and profiling are conjectural. Deep aerial shade limits roof interpretation. Ground-level benches and lettering omitted.\nTile 3/-1_0 command 310 anchor (-0.01,-0.01) in facade axes alone falls in 2 x 4 m replacement. No nearby published mask. West custom 133 wall x about -3.54 matches x -3.538. Its all-height projection includes a short ~0.14 m projection near y -9.54 to -8.02 (0.204 m² overall intersection), not treated as wall. Temporary generated 306 reaches x -2.96 (0.58 m incursion), to be replaced by that custom neighbor. East generated 312 stops at x 5.01 leaving at least 1.47 m clearance despite apparent adjacency in photographs. No cuts, footprint shifts or expansion. Both versions use identical lot lines.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 615780, BIN 1014772",
+      "use": "Photogrammetric plan, center, alignment, height and mask for BBL 1007970023.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007970023",
+      "use": "131 West 21 Street, S3, 1925, four floors, three residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503848, BIN 1014771",
+      "use": "Identify west neighbor for mask check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503848",
+      "use": "Check generated west wall clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107345, BIN 1087608",
+      "use": "Identify east neighbor for mask check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107345",
+      "use": "Check generated east wall clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/131_West_21st_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2012. Visible 131 over left door, recessed dark transoms, projecting air conditioners, buff brick with staggered russet relief and shallow gable. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/95/951d06f0d2e190020ab9ddc6aaf2aeba2e00c80d/131-west-21st-street.jpg",
+      "use": "CityRealty, building 78338, capture year unknown. Frontal view confirms three six-light bands with wider central pair, triplets of open diamonds, seven filled motifs and glazed shop between stone and silver neighbors. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://joecoffeecompany.com/pages/pro-shop-w-21st-street",
+      "use": "Joe Coffee Company, undated, checked 2027. Current shop identity and 131 W 21st St address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/131-west-21st-street/78338",
+      "use": "CityRealty, undated. Address and three apartments cross-check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308761–308763 rows 394129–394132. Narrow shadowed strip between broader high roofs, pale front and dark run to rear, no clear tower or tank on target. Qualitative only, no image measurement or tracing."
+    }
+  ]
+}
