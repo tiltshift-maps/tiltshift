@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/130-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "130 Montague Street, Brooklyn Heights. DOITT 690670, BIN 3002078, BBL 3002490026. Footprint corner mean -73.99416453, 40.69456088 in the city projection, 7.715 by 18.616 m, -19.970 degrees. Roof 53.444 ft (16.29 m), above the raised commercial floor and three residential rows. A lower shop partly below grade explains the fifth visible level. PLUTO counts four. Original split shopfront with an east stoop, arched ironwork, pale ashlar and dark crown. Opening sizes, projection, railings, floor spacing, colors, rear brick and window layout inferred. Lower shop compressed to grade. Rooflight, vents and east hood (estimated top 17.78 m) interpret indistinct aerial features. No claim to current tenant finishes. Tile -1_-10 command 390 anchor local (0.025,0.005) alone in 1.6 by 2 m replacement. Nearest 389 and 391 anchors (7.61,-4.02) and (-8.14,-0.04). Both planned party walls kept on NYC lines at both levels. Temporary 132 generated high wall falls 0.41–0.43 m east and its front about 0.85 m behind, lower extension starts beyond our rear. Temporary 128 wall runs from 0.02 m outside to 0.015 m inside at rear (0.061 m² projection). Neither neighbor clipped.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 690670, BIN 3002078",
+      "use": "BBL 3002490026. Photogrammetric corners, bearing, center, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490026",
+      "use": "130 Montague Street, one C7 building, four counted floors, nine homes, eleven total units, 1860 and nominal 25 by 60 ft building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 281090, BIN 3002079",
+      "use": "132 Montague shared east boundary and longer rear plan check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 331861, BIN 3002077",
+      "use": "128 Montague shared west boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 281090",
+      "use": "Compare generated command 389 roof edges to shared boundary only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2016/08/130_montague-1cropped.jpg",
+      "use": "Commercial Observer, published 2016, capture date unknown. 130 visible at the light door, 128 to the right. Iron stair at left, glazed return and swags, twin arched windows above a separate lower shop, bracketed sills and a window air conditioner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f0/f0618c861feb7fc38a2140b1b69b8a8ce829c11c/130-montague-street.jpg",
+      "use": "CityRealty, year unknown. Frontal photo shows three rows of three dark sashes diminishing upward, plain paneled cornice and raised projecting display beside a recessed arch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.poshnailsny.com/poshnailmontague",
+      "use": "Posh Nails, undated Montague location page. Current shop address matches 130 Montague Street, formerly signed Dashing Diva in photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crexi.com/properties/2596770/new-york-130-montague-street",
+      "use": "Crexi, Marcus & Millichap offering, 2026. Continuing mixed use and two commercial tenancies at 130."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up, level 20 columns 308763–308765 rows 394313–394315. Second pale roof east of Henry, beside dark longer 132. Small dark square toward street, light raised form along east side near middle, scattered pipe-like marks, rear trees. Qualitative only."
+    }
+  ]
+}
