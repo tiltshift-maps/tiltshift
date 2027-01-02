@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/144-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "144 Fifth Avenue (144 5th Avenue), five levels including commercialized basement. NYC polygon center -73.99156802, 40.73939993. Map projection gives 8.084 by 30.529 m at 60.731 degrees along Fifth. CityGML front, middle and back heights 18.4, 14.2 and 9.3 m. Set street cornice at footprint height 18.52 m. Estimated low equipment tops at 19.005 m in both meshes. Corrected survey displacement about +0.74 m uptown and +0.54 m inward to match NYC edges, with roof breaks 14.69 and 20.91 m from street. Only command 71 anchor within 2 m square. Pending 142 meets south and back, 146 meets north. Cut generated intrusion only inside north 0.78 m and rear 0.60 m strips. Temporary south gap to generated 142 retained for planned wall. Floor splits, painted finishes, metalwork, shop recess relief and escape proportions estimated visually. Rear openings, small vents and rooflights illustrative due to deep shadow. No lettering or copied decoration.\n\nFinal wall check, 2027-01-02. The block includes Bradbury Building and 146 Fifth Avenue. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135329, BIN 1015476",
+      "use": "BBL 1008210039. Placement, four walls, orientation and 60.75 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008210039",
+      "use": "144 5 Avenue, block 821 lot 39. Five floors and 1851 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135329",
+      "use": "Tile 3/0_0 command 71, anchor, roof steps and heights registered back to the plan.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640216, BIN 1015475",
+      "use": "142 Fifth Avenue shared south and rear boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640216",
+      "use": "Command 70 generated wall intrusion and anchor check for 142 Fifth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 786980, BIN 1015477",
+      "use": "146 Fifth Avenue shared north boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 786980",
+      "use": "Command 72 generated wall intrusion and anchor check for 146 Fifth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile pp. 248–249, block 821 lot 39. Altered 1851 Italianate dwelling, painted brownstone and metal commercial levels. Later photographs show the escape extending higher."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/04/wharton-properties-foreclosure-rialto-144-fifth-avenue/",
+      "use": "Commercial Observer, April 2025. Five-story property between West 19th and West 20th, Mejuri retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/04/Jeff-Sutton-144-Fifth-Avenue-credit-CO.jpg?quality=80&crop=0px%2C82px%2C2000px%2C1051px&resize=1200%2C630&strip",
+      "use": "Commercial Observer file photo published 2025, capture date unknown. Black shop with two displays flanking double doors and separate right-hand 144 entrance, four bays above and narrow lower landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTzeir7SRSG4YRjtJhuB8jX4NdlDcdYhuvnlOP-yzHgR2eDBXkMZ04q4F8O2FiY3ccOREeY7JszHIGazwohWLBN3xv2lvbucaDiRI-9EBMuPG8YMjuDKI4eEtKuYRhxSiCji2yv7z9xguf/s640/east+19th+010.JPG",
+      "use": "Daytonian in Manhattan, published 2012, capture date unknown. Three upper bays, lighter shortened attic with projecting sills, seven brackets and four escape platforms between tall neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIbM_MWaZJqhqohuWLmADvmdA2YnIdNDvV97xNw_TVUBcG5Y23GmMC83RaF-Ksq9a5JbYU9y6FbQ48PxpkUUcBupyL8-rjNnQuo4CPlYb3lTeDt7o_EcrtBVTuS1Hd_L1GzqCsMvISIRfY/s640/east+19th+012.JPG",
+      "use": "Daytonian in Manhattan, published 2012, capture date unknown. Oblique detail of ribbed surrounds, deep cornice bands and metal escape braces. Ornament reduced to blank relief panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394141–394143 columns 308770–308773. Narrow shadowed roof immediately north of the tall corner property, enclosed behind by its return. Scattered pale details indistinct. Prominent round tanks on adjoining roof excluded."
+    }
+  ]
+}
