@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/154-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Presbyterian Building, NW corner of Fifth and W 20th. NYC footprint in pack metres rotated -28.93 degrees, simplified only at collinear points and rounded to cm, 58.65 by 28.37 m overall with two north wells. PLUTO gives 92 by 192 ft, 1895 and 13.5 floors. LPC and street evidence favor 12 visible levels including dormers. Footprint height 202.85 ft (61.83 m). Tile 3/0_0 command 85 roof planes at 55, 56.1, 57.4, 59.5 and 62.5 m guide stepped rear decks, main crest and high service block. CityGML edges x=28.60 vs 28.03 and y=-12.57 vs -11.82: correct about -0.55 and +0.75 m in building axes to the footprint at both levels. Replace around local anchor (0.03,-0.01) only. West command 84 at (-35.05,2.88) clears wall by about 1-2 cm. North command 86 at (7.47,31.38) starts at y=15.77 vs 16.55, so clip only the inside strip along the shared wall. No adjoining custom projection or planned wall listed. Eave 52 m, hip slopes, exact dormer shapes, limestone relief, shallow central recess expressed by projecting outer bays, rear fenestration, stack, skylights, tank and plant details estimated. Simplified storefronts and carving. No graphics reproduced. Final near 11,108 triangles / 8,505 compressed bytes, overview 3,297 / 4,980. Both peak at 62.5 m. The smaller items on the west deck are illustrative. The -26 degree view preserves the Fifth Avenue entrance on the phone, with partial foreground occlusion along West 20th.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 226745, BIN 1015499",
+      "use": "Photogrammetric street lines, light courts, placement and roof-height check for BBL 1008220031.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008220031",
+      "use": "O6 office use, age, address and storey count comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 226745, BIN 1015499",
+      "use": "Roof tiers and registration from tile 3/0_0 command 85.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 265185, BIN 1015498",
+      "use": "West wall clearance and mask exclusion, command 84.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 218210, BIN 1015500",
+      "use": "Identify the northern adjoining building for mask exclusion, command 86.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 218210, BIN 1015500",
+      "use": "Check generated south wall intrusion at the north boundary for a parcel-interior cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 271–274 and W 20th index. Block 822 lot 31, 154–158 Fifth and 1–3 West 20th. Limestone, three and six arcades, lower side entrance, brick courts and corner chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261215/156-Fifth-Avenue.pdf",
+      "use": "NYC LPC December 2026 presentation confirms current 156 Fifth Avenue project identity and historic corner context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/156_Fifth_Avenue_Presbyterian_Building.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Corner view shows pale piers, triplets of divided sash under broad round arches, tight colonnade, dentils and pointed dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/156_Fifth_Avenue_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Fifth Avenue portal numbered 156, clustered jambs and concentric archivolts around dark vestibule, three inner arches and projecting square cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394138–394141 columns 308771–308774. Pale L of pitched metal facing both streets, darker western deck, open notches north, round feature on north terrace interpreted as tank, dark stack at west end and rooflights on avenue wing. Qualitative only."
+    }
+  ]
+}
