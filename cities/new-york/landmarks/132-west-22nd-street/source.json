@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/132-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Stanwick Building, 132–134 West 22nd Street, including the Irish Repertory Theatre at 132. Single 1913 building, twelve floors. Projected NYC polygon 12.078 by 26.678 m at -29.1156 degrees, rectangular to about 1 mm (extra collinear rear vertex). PLUTO frontage 39.58 ft, depth 98.75 ft describes lot. Footprint height 166 ft (50.60 m) checked against generated survey, using detailed 46 m deck and 48.8/49.8 m raised groups. Corrected CityGML about -0.55 m along and +0.72 m toward street in local axes, simplifying minor jogs. Both levels meet pending 136 and 126 on the NYC lines x = ±6.039. Temporary west command 309 intrudes 0.52–0.57 m (14 m²) below 36.2 m, east 314 leaves 0.54–0.56 m. Rear batch mesh 133 West 21st meets y = -13.339 to x = 3.86 within projection rounding (0.014 m² apparent overlap), generated 306 still about 0.72 m back. No cuts. Mask 4 by 6 m around 313 anchor (-0.03,-0.01), other anchors at least 12.6 m away. Estimates include buff masonry and metal colors, floor intervals, sash variation, exposed west openings above stepped roof, blank party walls, cornice relief, canopy, small plant, two cisterns and supporting rear platform. Highest estimated cap 54.47 m in both meshes. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 235595, BIN 1014777, BBL 1007977503",
+      "use": "Placement, orientation, party lines, construction year and reported roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007977503",
+      "use": "132 West 22 Street, RM, one building, 12 floors, 1913 and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 235595, BIN 1014777, BBL 1007977503",
+      "use": "Tile 3/-1_0 command 313, mask anchor, main roof and three raised footprints with elevations.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 917602, BIN 1014778",
+      "use": "136 West 22nd Street common west line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 966321, BIN 1014776",
+      "use": "126 West 22nd Street common east line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503848, BIN 1014771",
+      "use": "Rear boundary check against 133 West 21st Street in batch projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 917602",
+      "use": "Command 309, temporary west overlap and stepped roof clearances.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 966321",
+      "use": "Command 314, temporary east gap and roof comparison.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503848",
+      "use": "Command 306, rear survey wall comparison.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/47/47358f448e4dbdc6ba032e8b6ab005a6b8656c0e/the-stanwick-132-west-22nd-street.jpg",
+      "use": "CityRealty, capture year unknown. Street view up the Stanwick facade shows paired triples above a dark three-storey base, broad stone band, buff piers and projecting crown blocks. Lower western neighbor and taller eastern loft distinguish the site."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://stageandstreetnyc.com/wp-content/uploads/2026/05/irish-repertory-theatre-seating-guide.jpg",
+      "use": "Stage and Street NYC, May 2026 publication path, capture date unknown. Oblique street photo shows 132 on the slim entrance canopy and deep green theatre banner, glazed frontage, dark metal relief spandrels and stone surround."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-stanwick-132-west-22nd-street/review/12642",
+      "use": "Condominium identity, year, floor count, beige brick, three-floor base and occasional AC units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11871/132-W-22-St-New-York-NY-10011/",
+      "use": "Stanwick alternate address range 132–134 West 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-stanwick/ph",
+      "use": "Twelfth floor and west exposure check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophotography, level 20 rows 394128–394130 columns 308761–308763. Narrow roof between lower western steps and wider eastern terrace. Two round tan caps toward rear, pale east bulkhead, dark central strip, small light equipment clusters and open street edge. Qualitative only."
+    }
+  ]
+}
