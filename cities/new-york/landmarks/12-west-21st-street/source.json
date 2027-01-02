@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/12-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "12–14 West 21st Street, marketed as 12. NYC 1907 office loft, 12 floors. The projected footprint at -28.95 degrees measures 15.14 by 25.44 m (edges rounded to cm), taking precedence over the coarser PLUTO building dimensions. Roof 150.68 ft = 45.93 m, with parapet to 46.9 per tile 3/0_0/119 and L-shaped 50.7 m bulkhead. Shift the generated roof back about -0.54,+0.74 m in street axes to follow the footprint. The 3 m square mask catches only 119 at local (0.012,0.007). East face adjusted 3–4 cm to x=7.60 rear and 7.61 front to meet the existing 4 West 21st mesh. West face stays at -7.57, versus -7.77 for planned 16, leaving the surveyed 20 cm separation. Its temporary generated 126 reaches -7.20, intruding up to 37 cm for part of the depth. No cut or adjoining mask. Original facade proportions, relief, colors, rear sash and side openings estimated. Pale membrane, framed roof light, two elevated tank forms (estimated maximum 53.6 m) and mechanical cap interpreted by eye. Smaller tank attribution near east boundary uncertain. No photo measurements or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 632670, BIN 1015502",
+      "use": "Outline, orientation, anchor and roof height for BBL 1008220049.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008220049",
+      "use": "One 12-story office building, lot identity and construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 632670",
+      "use": "Roof planes and registration at command 119.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1223536, BIN 1088616",
+      "use": "Check separation at planned No. 16 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1223536",
+      "use": "Check temporary neighbor projection at command 126 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hmprop.com/wp-content/uploads/2022/08/12W21-675x1024.jpg",
+      "use": "Himmel + Meringoff street photo, uploaded 2022, capture unknown. Left door numbered 12, broad central glazing and right service grille, four linked middle sashes between singles, top pediments and plain coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/21/216263901119aab0be0d258fe51d2bfe4d34f4cc/4-west-21st-street-00.jpg",
+      "use": "CityRealty street photograph of No. 4, year unknown. Right margin shows No. 12 east pier against the taller grid facade, single dark divided sash, paired sill blocks and upper console detail. Partial view only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hmprop.com/portfolio/12-west-21-street/",
+      "use": "Owner confirms office building name and story count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.remedyplace.com/clubs/flatiron",
+      "use": "Current Flatiron club address confirms continued use at No. 12."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile pp. 801–802, 12–14 West 21st, Buchman & Fox. Buff brick, two stone stories, grille levels and five-bay crown cross-checked against owner photo. Red west elevation with windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394136–394139 columns 308770–308772. Bright roof between narrower dark roof and broad stepped neighbor. Raised eastern section, large round cap and smaller one toward east edge, oblong rear feature. Qualitative reference only."
+    }
+  ]
+}
