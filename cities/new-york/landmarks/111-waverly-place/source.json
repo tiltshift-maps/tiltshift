@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/111-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Henry Dwight House, single residence at 111 Waverly Place, distinct from twin 109. PLUTO 1840, four floors (street has garden base, tall parlor, two upper rows and short attic), nominal 25 x 62 ft. NYC vertices projected in pack coordinates give 7.725 m frontage at -32.779 degrees, depth 17.91 to 19.07 m including the canted garden bay. Millimetre rounding and straightened collinear points. Main parapet at footprint 58.4 ft (17.80 m). Tile 3/-2_-2 command 409 has 20.3 and 12 m faces. Retain 12 m wing and represent high envelope with a rear service block rather than raising the whole street elevation. Roof clutter, skylight, core extent, rear glazing, floor spacing, colors, stoop and iron details estimated. In facade axes the generated east wall is x 4.49 to 4.50 vs 3.910 and west about -3.23 vs -3.815, front -9.95 vs -9.265. Register both levels to footprint, shifting roof break from 4.92 to 5.61. Anchor near (0.00,0.015) alone in 2 m square, 408 and 410 at x 7.50 and -7.59. No custom neighbor in adjacent evidence. Planned 109 meets right wall through y 8.645, 113 meets left to y 6.005. Clip only generated 410's intruding strip inside footprint to y 5.32. Leave its forward projection and temporary east gap for adjoining replacements.\n\nFinal wall check, 2027-01-02. The block includes 113 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 814011, BIN 1008945",
+      "use": "Photogrammetric outline, shared walls, street alignment and 58.4 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530035",
+      "use": "Address, A4 one residence, 1840, four floors and nominal lot and building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 814011",
+      "use": "Tile 3/-2_-2 command 409, anchor, upper envelope and rear roof break.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 130811, BIN 1008944",
+      "use": "109 Waverly Place common east wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578222, BIN 1008946",
+      "use": "113 Waverly Place common west wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 130811",
+      "use": "Command 408, east wall offset and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 578222",
+      "use": "Command 410, west intrusion bounds and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2015/05/the-henry-dwight-house-no-111-waverly.html",
+      "use": "Daytonian in Manhattan, 2015. Henry Dwight House identification, twin with 109 and Asaph Stone row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnTmKf4xB35inWje69S_1kcvzFEhA0dZEDYdjPR_GL330TSbL5kGh4uhN3aMnvQaiQkokVsHpQqoMHuhTnLFDY875LRrXP71JTCBvTeycQkrvFVHXiA55uPhhV78ZLr0kjrbcdvMfkH0I/s1600/111+Waverly+pl.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, 2015. Front portrait, three brick bays, right brownstone portal with double door and twin tall parlor windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuE9OWiP-ZyyMIe0SB2FoZo15Gm4A_ZUAHaNB0Tqx41Lo4lN9eohqDvr4XBghPD3oNrNaxljE3ZtJ66bsY14_RJsIKG8mfdTDfRuH0iDetbVzUgZ79xWik4n51Wem2VFxaH13akSbUQlI/s1600/111+waverly+pl+detail.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, 2015. Stoop detail, iron grilles, low fence with double top rail and projecting nosings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8M-e09_86GSLaRbOOKqzcrJSRtwB_ORJjG1xYoaeBuRvnrWAYqHheoHjPKWwwtpl3cLNt40LnrvWXjNkI9yrHZWk1xNClmINuUsaIM2W_A_AnykYDoQiVr6ImD6bGwzWGpiDE1SXFRjo/s1600/111+waverly+place.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, 2015. Looking up, dark louvered shutters, pale stepped lintels, divided sash and dentils above unshuttered attic."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240130/121-Waverly-Place.pdf#page=9",
+      "use": "NYC LPC 2024 presentation, north side context lists 111 separately as Greek Revival with six-over-six sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mad-nyc.com/projects/waverly-place-townhouse",
+      "use": "Matiz Architecture and Design, undated. Single-family renovation at 111, dates house to 1839."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2022/01/25-East-11th-Street_Small.pdf",
+      "use": "Manhattan CB2 2022 presentation, bay window precedents for 111, garden bay confirmation only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394167–394169 columns 308749–308751. Light roof west of darker 109, clear street end, equipment concentrated toward garden with dark rectangular feature on eastern half and shadowed rear bay. Visual only."
+    }
+  ]
+}
