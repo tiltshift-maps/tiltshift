@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/25-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-story former dwelling at No. 25, now mixed storefront and upper floors. NYC footprint projected in pack metres gives 7.78 by 29.07 m, street edge at local y -14.537, rotation -28.936 degrees. Roof field 55.33 ft (16.86 m), PLUTO 1862 and 2013 alteration. Used CityGML 17.1 m main and 6.7 m rear roof, correcting its approximately +0.56 x and -0.74 y shift to place the drop at y 5.44. Estimated skylight assembly to 17.59 m. East x 3.889 follows the actual No. 23 footprint for 27.73 m in both meshes. Temporary generated No. 23 lies 0.54–0.58 m east leaving a gap until replacement. West wall follows taller generated neighbor x -3.31 to -3.35 instead of -3.89 until y 8.833, then returns to surveyed width. No cuts. Two metre central replacement square contains only command 189 anchor (0.04,-0.01). Existing custom rear projections clear. Floor divisions, colors, arch profiles, trim, shop recess, rear windows and equipment are estimates. Shadow obscures rear roof, so skylight forms and service details are indicative. No image geometry or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 841924, BIN 1015581",
+      "use": "Target outline, location, orientation and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008250028",
+      "use": "Address, four stories, age and building class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 841924",
+      "use": "Two roof levels and step from tile 3/0_0 command 189",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273032, BIN 1015582",
+      "use": "East party line with 23 West 23rd Street from supplied adjoining footprint",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273032",
+      "use": "Temporary generated east wall check, command 190",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 459502",
+      "use": "Fit to taller generated west wall, command 187",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:23_%26_25_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, 2011, Wikimedia Commons. Number 25 at left entrance, single and double arched bays on left building against four rectangular windows per row on No. 23. Earlier pale finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:25_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, 2014, Wikimedia Commons. Red masonry with alternating quoins, cream roundel panels, dark scalloped cornice with paired center brackets and five transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dishcoverypassport.com/wp-content/uploads/2026/09/tenjou-japanese-restaurant-flatiron-nyc-storefront-576x1024.jpg",
+      "use": "Dishcovery Passport, 2026. Tenjou dark metal fascia, angled glass reveals, inset double entry and divided upper glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dishcoverypassport.com/tenjou-nyc-review-flatiron/",
+      "use": "Dishcovery Passport, 2026. Tenant and street address confirmation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report p. 881, 1989. Block 825 lot 28, Ambler dwelling, Venetian Revival upper floors and two-story commercial alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 rows 394130–394132 columns 308774–308776. Narrow light roof beside much broader west roof, scattered dark fittings and transverse seam, rear in shadow beside adjoining narrow roof. No large tower on target."
+    }
+  ]
+}
