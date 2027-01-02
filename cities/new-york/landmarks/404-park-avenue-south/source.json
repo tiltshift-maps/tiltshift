@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/404-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Huys at 404 Park Avenue South, also 47 East 28th Street. One 1917 loft conversion. NYC footprint projected at -28.92 degrees gives a 28.07 m avenue front, 23.29 m cross street front and 3.60 by 16.43 m rear notch. Orthogonalized to centimetres. Local north edge y=14.605 meets Royalton's custom south face within a centimetre. The planned 45 East 28th meets x=-12.624 for 11.63 m. Its temporary tile wall reaches x=-12.05 (0.57 m inside to height 20 m), retained pending replacement. No cuts. A 4 m square covers only command 50 at (-0.035,0.001), clear of 49 at (-16.28,-0.19). Applied approximately -0.57,+0.74 m to CityGML in block axes to restore footprint edges. Used 62.8 m main roof (footprint height 204.31 ft or 62.27 m), 66.6 m west wing and smaller north headhouse and 71.1 m high core in both meshes. PLUTO's 16 street floors interpreted as three base, one belted, nine shaft and three crown, with additional roof construction. Estimated bay spacing, projections, balcony depths, lobby, simplified bosses, court openings, deck and equipment. Rear visibility limited. The unlettered lobby is at the north end of the avenue front. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 334342, BIN 1016907, BBL 1008587502",
+      "use": "Photogrammetric outline, anchor, alignment and roof height check for Huys.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008587502",
+      "use": "404 Park Avenue South lot identity, 1917 date, class RM and 16 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 334342",
+      "use": "Tile 3/1_1 command 50 roof polygons and tiers, registered to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 34608, BIN 1016906",
+      "use": "Check shared west boundary with planned 45 East 28th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 34608",
+      "use": "Check temporary generated intrusion and anchor for command 49.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008580034",
+      "use": "Adjoining lot identity check for 45 East 28th Street only.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pietboon.com/wp-content/uploads/legacy/Sections/design-project-real-estate-development-us-huys-nyc-penthouses-condominiums-park-avenue-rp-a-001-tall-768x1024.jpg",
+      "use": "Studio Piet Boon, 2015 photograph (EXIF). Completed five-bay Park frontage opposite Prism, alternating projecting steel windows, three central retail openings and suspended canopy at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/80/808e36125130da9d8752385e5ede5ee41789185c/huys-404-park-avenue-south-00.jpg",
+      "use": "CityRealty, capture year unknown. Street view up the corner shows pale brick returns, top three storeys with recessed central balconies on 28th, ornamented end spandrels and oval cornice bosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2014/03/404pas1.jpg",
+      "use": "New York YIMBY, 2014 conversion photograph. Oblique view at 28th shows projecting dark sill boxes and stone belt with inset panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2014/03/404pas2.jpg",
+      "use": "New York YIMBY, 2014 conversion photograph. Avenue view shows gridded panes, continuous base piers with capitals and repeated projecting bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pietboon.com/corporate-projects/luxury-condominiums-huys-nyc/",
+      "use": "Studio Piet Boon project account confirms Huys, 404 Park Avenue South, residential conversion with retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/137846866/404-Park-Ave-S-New-York-NY-10016/",
+      "use": "PropertyShark address cross-check only, 47 E 28th Street alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/finance/downloads/pdf/rolling_sales/rollingsales_manhattan.pdf#page=118",
+      "use": "NYC Finance rolling sales through October 2026, block 858 unit 10E at 404 Park Avenue South confirms continued residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 north-up orthophoto L20 columns 308792–308794 rows 394124–394127. Corner south of Royalton, pale open roof area toward avenue, long dark equipment enclosure toward 28th, crowded western equipment and rear court. Qualitative only."
+    }
+  ]
+}
