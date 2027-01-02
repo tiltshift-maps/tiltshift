@@ -697,8 +697,10 @@ export class Stream {
     const small=compactView(this.renderer.quality,c.width,c.height);
     const budget=small?mobile:limits;
     this.budget=(small?44:this.renderer.quality==='high'?310:112)*MiB;
-    const retain=this.renderer.quality==='auto'&&this.desktop?.matches&&this.memory>=8;
-    this.reserve=retain?(this.memory>=16&&!small?112:48)*MiB:0;
+    const desktop=this.desktop?.matches&&this.memory>=8;
+    const large=desktop&&this.memory>=16&&!small;
+    if(this.renderer.quality==='auto'&&desktop)this.reserve=(large?160:48)*MiB;
+    else this.reserve=this.renderer.quality==='high'&&large?24*MiB:0;
     const fast=moving&&this.predictor.speed>.52;
     const overview=this.resident.has('overview');
     // Hold work back during a gesture only if the link can't carry it.
@@ -706,7 +708,9 @@ export class Stream {
     this.parallel=!moving?undefined:roomy?this.pace.window:fast?3:6;
     this.sweeping=roomy&&moving&&!destination;
     this.prioritize(small&&overview&&lead&&!roomy?c:undefined,now);
-    this.cache.limit=(small?3:12)*1024*1024;
+    // Reusing compressed responses costs far less than retaining decoded
+    // geometry on a compact map. Leave explicit low quality unchanged.
+    this.cache.limit=(small?(this.renderer.quality==='low'?3:6):12)*MiB;
     this.wander(moving?undefined:c,budget);
     const {grounds}=this.city;
     this.cells=grounds?[]:visibleCells(c,budget);
