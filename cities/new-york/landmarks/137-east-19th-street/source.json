@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/137-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "137 East 19th Street (137 E 19th St), C0 row house on Block Beautiful. PLUTO gives 1842, 4 floors, 23 by 58 ft. Projected BUILDING corners govern the 7.11 by 16.94 m plan at -28.55 degrees. Tile 1_-1 command 77 has anchor (0,-0.015) locally, between commands 78 (-6.93,1.48) and 76 (7.02,0.03). Replace only 77. Its roof runs from y -9.23 to 7.72 centered at x +0.54. Return it about 0.54 m west and 0.75 m inward in block axes to meet planned 135 and 139 on both NYC lines. Cut only inside the west edge where generated 135 intrudes to x -3.02. Leave temporary east gap until 139 aligns. CityGML 17.3 m main roof and 1.37 m rear strip at 14.8 m (48.56 ft in BUILDING). Interpret as three brick rows over a low garden entry plus a shadowed upper level. Upper openings obscured, courtyard recess, roof garden, vent and skylight (maximum 17.865 m), rear sash layout, trim, guards and planting are estimates. No photo dimensions or imagery used.\n\nFinal wall check, 2027-01-02. The block includes Joseph B. Thomas House. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 386030, BIN 1017921",
+      "use": "Target BBL 1008750033. Project photogrammetric corners, street line, party walls and check roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750033",
+      "use": "BIN 1017921, DOITT 386030. Address, four floors, frontage, depth and C0 class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 386030, BIN 1017921, BBL 1008750033",
+      "use": "Two roof elevations, rear step and anchor from tile 1_-1 command 77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 454843, BIN 1017920",
+      "use": "135 East 19th Street. Shared wall verification via adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 454843, BIN 1017920",
+      "use": "135 East 19th Street. Command 78 offset and shell clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260918, BIN 1017922",
+      "use": "139 East 19th Street. Shared wall verification via adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260918, BIN 1017922",
+      "use": "139 East 19th Street. Command 76 offset and shell clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/137-east-19th-street-manhattan",
+      "use": "Linecity building record for 137 between Irving and Third, links to OLR exterior 11417."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/11417.jpg",
+      "use": "OLR via Linecity, undated. Three bays, red brick above pale base, entry at right, dark projecting crown, progressively shorter upper windows and planted low wall. Green shutters next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/10/12092130/135-East-19th-street-11-1040x1560.jpg",
+      "use": "Russ Ross Photography, Inc. via 6sqft, 2023. Right edge shows west bay of 137 beside gabled 135. Divided black sashes, two projecting iron guards, light stepped lintels, pipe and fenced planter."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/gothic-gramercy-park-townhouse-of-late-fashion-designer-oleg-cassini-asks-13-95m/",
+      "use": "2023 context for 135 and adjoining orange brick facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.6sqft.com/a-20-foot-wall-of-windows-stuns-in-this-romantic-gramercy-park-townhouse-asking-15m/",
+      "use": "Identifies shuttered stucco house at 139 as Frederick Sterner’s alteration on Block Beautiful."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13596/137-E-19-St-New-York-NY-10003/",
+      "use": "Address alias and continued residential identity at block 875 lot 33. Use municipal records for year and measurements."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up, level 20 rows 394151–394152 columns 308788–308790. Between the pale roof of 135 and tile brow of 139, dark front roof, central green patch between long edges and lighter rear with small dark features."
+    }
+  ]
+}
