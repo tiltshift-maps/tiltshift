@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/21-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "No. 21, Greek Revival townhouse, three full stories over raised basement. NYC footprint in pack metres 7.60 x 21.18 at -29.08 degrees (collinear points simplified within 0.01 m), roof 55.62 ft or 16.95 m. PLUTO 25 x 68 ft is nominal. CityGML 17.1 / 11.4 m levels, rear drop after 15.84 m. Corrected generated shell by about -0.55 m along frontage and +0.74 m inland. West x=-3.80 meets planned No. 23, whose interim generated wall intrudes 0.53-0.57 m. East x=3.80 meets No. 19 batch wall within 1 cm, leaving about 0.55 m temporary gap to generated No. 19. Mask 2 m square around command 261 anchor (-0.01,-0.02), adjacent anchors over 7.5 m away, no cuts. Facade proportions, 2.65 m landing, ironwork, rear windows, chimney tops to 18.31 m, roof lights and low hood are interpretations. Window replacement approved in 2025, exact current sash details uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568840, BIN 1015386, BBL 1008180023",
+      "use": "Photogrammetric perimeter, siting, roof height and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180023, BIN 1015386, DOITT 568840",
+      "use": "Address, 1846 date, 3.5 floors and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 568840, BIN 1015386, BBL 1008180023",
+      "use": "Two roof levels and break from tile 3/-1_-1 command 261",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 631790, BIN 1015385, BBL 1008180022",
+      "use": "Check shared west edge with planned No. 23",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 631790, BIN 1015385, BBL 1008180022",
+      "use": "Check temporary intrusion of command 259",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 322249, BIN 1015387, BBL 1008180024",
+      "use": "Compare generated east wall command 263 to batch surface",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/emilio_guerra/5764647555",
+      "use": "Emilio Guerra, 2011, https://live.staticflickr.com/2445/5764647555_169732803b_b.jpg — red brick, pale divided sash without historic shutters, brown double door on right, dark modillions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1586.pdf#page=10",
+      "use": "NYC LPC LP-1586, 1990 report, Kevin McHugh photograph p.10 (capture year unspecified). Three bays, narrower upper openings, raised stoop and continuous balcony over stone basement. Designation confirms site and identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1586.pdf#page=11",
+      "use": "Kevin McHugh for NYC LPC, 1990 report, photograph date unspecified. Brackets, tall newels, double rails and street fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/01_07_25.pdf#page=2",
+      "use": "NYC LPC 2025 item 5 confirms No. 21 on block 818 lot 23 and window work."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, z20 rows 394145–394147 columns 308763–308765. Western of two bright white adjoining roofs east of cream No. 23. Long pale front feature, darker rectangular openings, side stacks and shadowed lower rear by gardens. Qualitative only."
+    }
+  ]
+}

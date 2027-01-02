@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/9-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Individual 1846 landmark, western survivor of the 5–9 row. Local rotation -29.09179 degrees from the NYC front edge. Nominal 10.354 by 18.246 m plus west 3.49 by 5.94 m ell. PLUTO counts four floors. Model reads as raised basement and three brick tiers plus setback dwelling. Footprint roof 56.91 ft (17.35 m) is a cross-check against the finer CityGML steps of 15.8 m front, 18.9 m main, 12.8 and 14.7 m rear, 7.9 m ell. Packed tile 3/-1_-1 command 272 anchor (.022,.003) inside 2 m square mask. GML east x 6.05–6.08 vs 5.516 and rear y 7.15–7.2 vs 7.928, hence roof breaks shifted about -0.55,+0.74 m. East x 5.516 matches batch No. 7 x 5.517–5.519 within rounding (temporary ~0.55 m gap to generated 273). Fit only west x -4.838 to generated 269 edge x -4.284 to -4.265 then -4.278, narrowing by 0.55–0.57 m along the 13.4/15 m neighbor. Both levels preserve y -10.318 facade chord and full rear depth. No cuts. Estimated bow projection 1.33 m beyond straight survey chord, opening sizes, ironwork, paint, rear fenestration, terrace and roof details including lights and plant to 19.54 m. No photo-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 54210, BIN 1015389",
+      "use": "BBL 1008180033. Photogrammetric L plan, orientation, anchor and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180033",
+      "use": "Address, 1846 date, class and four recorded floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 54210",
+      "use": "Survey roof heights and breaks in tile 3/-1_-1 command 272.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 527882",
+      "use": "West abutment against command 269 in tile 3/-1_-1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 586857",
+      "use": "Check generated east face and anchor at command 273 before batch replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0StYOlg7zP1SR3Lfy4fTUXVNCJasL4uh5C7iwnAKPkrGlMDRPK7tCyYLcvKkImn_kL_vswtk8BMWrKb1WgyCZYGMHfSvHqttwRBjTxoZY-oPFA1YVnlhjzTY28ggIImO_jCez_FLkblim/s1600/P2200135.JPG",
+      "use": "Alice Lum, Daytonian in Manhattan, published 2013, P2200135. Red bow with two tall parlor openings, dark stone base and flat right shutter bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitO4g_nreDSsTHKu7QuFSHhGLy0eaBqKMavUu-UqxujRjZHwKYYKl2nTd8Q1Ulyv1K1_hniLX4AoVhLMSAYcHx_HGyD-ljpnnRPgws2JxDTLRzZrp4ahK7lr51HHpHjNJdaMyr1KD1eD0b/s1600/P2200122.JPG",
+      "use": "Alice Lum, Daytonian in Manhattan, published 2013, P2200122. Oval number 9 below lantern, curved iron balcony, black lintels and white divided sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a6/a64387f4a96847424abc6fe6897884e0e0aa1981/9-west-16th-street-00.jpg",
+      "use": "CityRealty, undated exterior. Bracketed cornice, three lower openings, lighter trim in this view than Lum's. Used dark finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2013/09/the-1840-robt-kelly-house-no-9-west.html",
+      "use": "Daytonian in Manhattan, 2013. Robert Kelly House alias and photo context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/9-west-16th-street/4989",
+      "use": "CityRealty co-op and upper apartment listing, checked 2027. Current address and continued residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/buildings/5-west-16th-street-building-7-west-16th-street-building-9-west-16th-street-building/",
+      "use": "Historic Districts Council. Row identity and separate house numbers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394146–394148 columns 308765–308767. Western pale roof beside dark No. 7, bowed street edge, transverse terrace and small dark roof fixtures, rear extension in shadow. Equipment types uncertain."
+    }
+  ]
+}

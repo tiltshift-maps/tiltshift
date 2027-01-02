@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/9-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "9–11 East 16th Street, one 1896 building on lot 844/8. NYC photogrammetric outline in city metres, collinear points consolidated within 4 mm to 15.65 × 24.112 at -28.91 degrees. PLUTO nominal 50 by 88 ft building dimensions differ, so used footprint vertices. NYC roof 85.8 ft (26.15 m), CityGML main 25.8 plus modeled 0.35 coping/deck, stepped west and rectangular east tiers 28.4 and 28 m. Local roof offset about +0.55 x and -0.75 y corrected to footprint at both levels. Shared walls x ±7.825 match west batch mesh (-7.83 to y 10.91) and east planned footprint (+7.82 to rear). Temporary generated west intrudes 0.52–0.56 m, east leaves 0.52–0.57 m gap. No cuts. Rear custom projections start beyond y 15.2, escape ends y 13.18. 3 m square mask isolates anchor (-0.02,0.02), adjoining anchors x -15.52 and 11.55. Floor divisions, reveals, colors, simplified ornament, glazing, rear escape and equipment are estimates. Light front cover and ribbed central strip interpreted as low roof structures. Round feature near west rear interpreted as tank on plinth, ownership and height less certain, estimated peak 31.28 m. No imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135780, BIN 1016082",
+      "use": "NYC BUILDING polygon, orientation, centroid, year and roof height for BBL 1008440008.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440008",
+      "use": "9 East 16 Street, block 844 lot 8. Seven floors, use, age and lot cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135780, BIN 1016082",
+      "use": "CityGML via 3/0_-1/186, roof tiers and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 666129, BIN 1016083",
+      "use": "13 East 16th Street shared east boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 666129, BIN 1016083",
+      "use": "Generated east adjoining wall 3/0_-1/188, gap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 316731, BIN 1016096",
+      "use": "Generated west adjoining wall 3/0_-1/183, intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:9-11_East_16th_St_upper_floors.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 18 November 2010. Four large arches with dark paired sashes, eight attic arches, tan shafts against pale brick and dark roundel cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:9-11_East_16th_St_ground_floors.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 18 November 2010. Two broad framed second-story bays and center pier with dark capital. Right service entrance marked 11. Superseded restaurant fit-out omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:9-11_East_16th_Street_HDR_2021_jeh.jpg",
+      "use": "Wikimedia Commons, jeh, 2021. New dark gym glazing with louvered heads, pale fluted shafts and contrasting capitals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gritbxng.com/contact",
+      "use": "Gym address 9 East 16th Street matches the updated storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/9-east-16th-street/4780",
+      "use": "Current residential identity under number 9, seven floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 421–422, 9–11 East 16th Street, block 844 lot 8. Materials, paired rear windows, western fire escape and facade grouping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394149–394151 columns 308770–308772. Dark roof between light western roof and narrow shaded east neighbor, pale front rectangle, transverse ribs, equipment and round form near back. Qualitative only."
+    }
+  ]
+}

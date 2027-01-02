@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/108-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "108 East 16th Street, former G. Schirmer Publishing Building. Tile 0_-1 command 56 matches the single six-story office footprint. In the city frame the frontage is 10.425 m, depth 26.579 m and southeast jog 0.437 by 2.52 m, rotated -28.45 degrees. Use projected BUILDING vertices over nominal PLUTO dimensions. Roof 77.51 ft (23.63 m). PLUTO's 1920 date conflicts with historical reporting and is not used to date the architecture. West line coincides with the 32 Union Square custom wall within rounding. East line matches the garage footprint, whose generated CityGML wall is about 0.52–0.58 m farther east and front about 0.76 m back from its own footprint. Leave that narrow rendering gap, no extension or cut. No pending adjoining lots listed. Two metre square replacement around the verified anchor only. Estimated floor divisions, stone profiles, escape and storefront projections, rear openings, parapet, raised skylight, vent forms and west access bulkhead (estimated maximum 25.73 m). Sculptural details simplified into plain trim without lettering or artwork. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 277362, BIN 1017817",
+      "use": "Photogrammetric footprint including rear jog, mask position and 77.51 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710078",
+      "use": "Office class, six stories, address and lot cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 606934, BIN 1080796",
+      "use": "Verify shared west wall at 32 Union Square East.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 277420, BIN 1017816",
+      "use": "Verify east common line with garage.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277420, BIN 1017816",
+      "use": "Check garage survey offset in tile 0_-1 command 58 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2010/12/108east16thstreet.jpg",
+      "use": "Ephemeral New York, 2010. 108 on burgundy fascia, four arched fourth-floor bays, two groups of three fifth-floor windows, dark iron flights rising to viewer right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2020/11/P1080213.jpg",
+      "use": "Forgotten New York, 2020. Full facade between garage and taller light building, outer entries and divided transoms, two large second-story arches and twin crests."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/108-2/P1080214.jpg",
+      "use": "Forgotten New York, 2020. Paired arches and sloping shoulders below shallow curved pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/108-2/P1080212.jpg",
+      "use": "Forgotten New York, 2020. Pale projecting stone cap above entrance pier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/108-2/P1080215.jpg",
+      "use": "Forgotten New York, 2020. Layered stone border at arch spandrel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2012/06/1892-g-schirmer-publishing-bldg-no-108.html",
+      "use": "Daytonian in Manhattan, 2012. Historic publishing building name and 1892 attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/6j9ejfkQ1PXq5E9Dr1orqo/italian-wine-merchants",
+      "use": "Manhattan Sideways, undated. Street-level wine shop address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lumenarch.com/projects/washington",
+      "use": "Lumen Architecture, undated. Confirms current sixth-floor office address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 orthophoto level 20 columns 308778–308781 rows 394156–394158. Narrow pale roof beside open garage, central dark longitudinal skylight, raised west strip near front and small edge equipment toward rear. No obvious tank."
+    }
+  ]
+}

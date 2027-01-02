@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/116-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of the 1910 office building. NYC footprint centroid -73.98847126, 40.73533413, 481.55 m², street axis -28.451 degrees. Width 17.10 m, depth 27.45 m with a 1.83 m advance on the eastern 6.62 m. Twelve stories. Use CityGML 44.9 m deck (footprint roof 147.91 ft or 45.08 m) and 48.8 m west bulkhead, registering the latter about 0.54 m west and 0.75 m forward to the footprint. A 2 m square mask isolates the anchor at local (0.02,-0.01). East x=8.42 meets planned 21 Irving Place along 26.4 m. Its current generated face starts at 8.95–8.97 leaving a temporary gap. West command 58 projects 0.54–0.56 m inside the footprint to x=-8.14 to -8.12. Fit lower wall to -8.12 until 23 m above its 22.6 m roof and retain full upper outline. No clipping. Rear custom silhouette clear. Street planes preserved. Ground doors and lower glazing below photo coverage, unseen rear and flank windows, ornament, colors, parapets, twin tank heights and plant layouts are estimates. West neighbor appears open in 2024 imagery but generated mass retained. Photos inform visual details only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 95163, BIN 1017815",
+      "use": "Footprint, centroid, orientation, height and year on BBL 1008710070",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710070",
+      "use": "Address, office class, 12 floors and 1910 date for DOITT 95163, BIN 1017815",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 95163",
+      "use": "Roof tiers, alignment and replacement anchor, 3/0_-1 command 61",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 252763, BIN 1017814",
+      "use": "Shared east wall with 21 Irving Place",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 252763",
+      "use": "Generated east clearance check, command 63",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 277420",
+      "use": "West adjoining face and height fit, command 58",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.samcoproperties.net/116e16office",
+      "use": "Samco Properties, undated. Owner identifies the office building on the south side between Union Square East and Irving Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/0dda15_4aa361df44b34998bd522f77d36d65e9~mv2.jpg",
+      "use": "Samco Properties, undated street photograph. Dark brick piers separate four projecting bays from six recessed bays with separate green cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/08/Brandon-Charnas-116-E-16th-St-credit-CO.jpg",
+      "use": "Commercial Observer, published 2025, building at right. Horizontal sash divisions, recessed medallion spandrels, banded brick and pale lintel above tall ground glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/08/web3-firm-takes-6k-sf-gramercy-park/",
+      "use": "Commercial Observer 2025, address and continuing office tenancy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://f.tlcollect.com/fr2/725/63643/116_East_16th_Street_July_2025-compressed.pdf?cbcachex=299735",
+      "use": "Newmark July 2025 cover photo. Single narrow window on the short return at each upper story, contrasting with pale neighbor east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/116-east-16th-street-manhattan",
+      "use": "LeaseMark, undated. Alternate address range 114–116 East 16th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 columns 308779–308782 rows 394156–394159. Stepped street parapet beside pale Irving Place roof, long dark west housing, paired round tan caps toward rear east, light rear membrane and clusters of units."
+    }
+  ]
+}

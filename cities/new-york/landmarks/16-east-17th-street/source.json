@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/16-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "16 East 17th Street, former store and loft, now co-op over retail. NYC footprint in pack metres 7.678 by 25.879 rotated -28.905 degrees, collinear east vertex 0.667 m from rear, simplified to straight wall within 1 mm. Roof 113.43 ft (34.57 m). PLUTO 25 by 92 ft building dimensions used for comparison only. Both levels follow footprint lines at x ±3.839. Planned No. 14 shares west side, generated 34.5/36.4 m faces intrude 0.55–0.58 m and sit 0.75 m back. Planned No. 18 shares east side except last 0.67 m and generated 34.9 m wall intrudes 0.02–0.03 m. Temporary overlaps retained for replacement. No cuts. Only command 198 at local (-0.019,-0.019) in central 2 by 3 m mask. Rear court gap about 4 m. Estimated story divisions, relief, colors, rear windows and service volumes. Abstract swag and capital details. Gray round roof feature interpreted as ventilation and tan rear circle as a tank with estimated top at 40.85 m in both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 570502, BIN 1016092",
+      "use": "Target BBL 1008440033, survey outline, orientation, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008440033",
+      "use": "BIN 1016092, DOITT 570502. Address, eight floors, co-op class, 1899 year and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 125810, BIN 1016093",
+      "use": "14 East 17th Street, west party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 125810",
+      "use": "West generated wall offset check only, tile 3/0_-1 command 197.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 82264, BIN 1016091",
+      "use": "18 East 17th Street, east party line and shorter rear extent check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 472–473 via local text. No. 16 block 844 lot 33, Dilthey 1898–99, buff brick, canted second floor, projecting metal sash, arcaded band above sixth and arched eighth."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-cloud.corcoranlabs.com/PropertyAPI/NewTaxi/3518/mediarouting.vestahub.com/Media/1918447",
+      "use": "Corcoran building 303, 2005 EXIF. Oblique street photo shows dark continuous three-part oriel, paired middle glazing, festooned spandrels, pale flanking piers and three arches below a plain parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://beadsofparadisenyc.com/cdn/shop/files/sidewalk2026.jpg?v=1775240138&width=1225",
+      "use": "Beads of Paradise NYC, 2026 sidewalk photograph. Recess at left, display and short hood at right, oxblood fascia, diamond frieze and canted divided glazing above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://beadsofparadisenyc.com/",
+      "use": "Store address 16 E. 17th St corroborates storefront identity and continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 columns 308771–308773 rows 394149–394151. Second narrow roof from west edge of row beside bright roof. Dark deck, east-side boxes, small transverse marks and two circular rear features. Visual observations only."
+    }
+  ]
+}

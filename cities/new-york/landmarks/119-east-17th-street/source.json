@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/119-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "119 East 17th Street townhouse. City of New York OTI and DCP data. Constructed, 1900 per both records. PLUTO C7 and six stories, 25 by 79 ft building on 25 by 92 ft lot. Used actual projected footprint vertices (7.477 by 23.778 m, about 178 m², angle -28.963°), not inconsistent shape_area. Five levels face the street. Used CityGML three planes in preference to the single 56.9 ft roof value. Cornice 18.9 m, recessed sixth floor with roof plant to 22.2 m in both meshes, two-level back extension 8.8 m. Tile 3/0_-1 command 75 offset about +0.55 along street and -0.74 in depth. Restore footprint front and back y ±11.889, tier changes y -7.31 and 6.80. Keep full frontage then narrow west edge from x -3.738 to -3.165 behind the facade to meet the existing Guardian Life Annex at y -10.448 in both meshes, clearing its entrance. East edge stays on footprint at x 3.738 beside command 82 (x 3.75–3.76), avoiding about 0.53 m of generated overlap. Behind 82 fit to command 89 at x 4.31 to 4.27 through y 11.17. No cuts. Only 75 anchor (-0.026,0.002) in the 1.5 m square mask. Estimated floor divisions, French window guards, stone profiles, door leaves, bare flagstaffs, side finishes, rear openings, terrace furnishings, mechanical sizes and roof lights. No lettering or insignia.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 345845, BIN 1017841, BBL 1008730014",
+      "use": "Photogrammetric corners, placement, roof and year check, tile 3/0_-1 command 75 mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008730014",
+      "use": "Lot 14 block 873, address, age, class and story check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 345845, BIN 1017841, BBL 1008730014",
+      "use": "Roof tiers and wall registration on full-detail tile 3/0_-1, command 75.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 567718, BIN 1082518",
+      "use": "Check low eastern neighbor footprint at command 82, tile 3/0_-1.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 22517, BIN 1078732",
+      "use": "Check adjoining east court surfaces, tile 3/0_-1 command 89.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 459035, BIN 1080798",
+      "use": "West annex line at tile 3/0_-1 command 92 compared with finished custom wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.milocorp.com/town-house-119-e-17th-str",
+      "terms": "reference-only",
+      "use": "MILO Consulting, project identified as six-story private residence at 119 East 17th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/52797dbce4b0d2489b3a5f62/1433989503326-TEPZKKG309T24YNIJC4K/IMG_2306.JPG",
+      "terms": "reference-only",
+      "use": "MILO Consulting IMG_2306, uploaded 2015, capture date unknown. Three dark wood-framed openings in a horizontally jointed tan base, four red brick tiers of paired full-height windows, thin projecting lintels, clear guards, four angled flag mounts and pale cornice beside The House."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/22/223fbf73c88b5f0600897db51dca243455ded120/119-east-17th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior, date unknown, listing updated 2025. Construction view with 119 address on sidewalk shed, silver ribbon-window annex at left, pale side return, recessed cream frames and individual glass guards above stone sills."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/119-east-17th-street/2610",
+      "terms": "reference-only",
+      "use": "CityRealty 2025, address and five visible stories cross-check."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/119-east-17-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy, undated, current address and six-story record."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI NYC Orthos 2024 level 20 columns 308782–308784 rows 394153–394155. North up. Narrow roof beside broad gray annex, pale front terrace, dark raised rectangle and equipment to west on warmer deck, row of small units toward back and shaded rear. Qualitative only."
+    }
+  ]
+}

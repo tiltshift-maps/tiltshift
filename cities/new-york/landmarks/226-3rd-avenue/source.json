@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/226-3rd-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1912 D7 corner apartment house, 20 residences. OTI polygon rotated into block axes at -28.5674 degrees, 14.82 m on East 19th by 13.75 m on Third with a stepped north court. PLUTO nominal 46 by 56 ft differs, so use surveyed outline. Footprint nominal roof 64.73 ft (19.73 m), prefer matched CityGML 21.8 m upper edge and 25 m core with estimated membrane 21.12 m. Correct tile drift of about +0.55 m along 19th and -0.75 m along Third by fitting perimeter and 4.4 by 4.9 m core to footprint and court. Both levels meet the 230 Third survey boundary at local y 7.415 over 7.18 m. Its generated 37.4 and 46.2 m walls at y 6.64–6.66 temporarily intrude 0.75–0.77 m. Batch 230 projection clears the survey by about 2 cm. No cut. West gap about 1.9 m to generated and 2.27 m to batch 147. Only command 122 at local (0.008,-0.010) within 2 m square mask. Estimated floor spacing, finishes, secondary openings, escape flights, vents and roof coping. Interpret historic residential portal at west end within footprint, present extent in gap uncertain. Omit temporary dining structures and signage. Estimated solid ivory awning return on both meshes spans 9.03 m at 3.31–3.40 m, from 2 cm inside masonry to 24 cm outside, engaging the canopy at 21 cm. Glass ends at 3.07 m and jambs at 3.23 m. Mounting hardware concealed and not surveyed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 139040, BIN 1017927",
+      "use": "OTI constructed outline, bearing, position, nominal roof and mask verification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750040",
+      "use": "DCP lot 40 on block 875, address, class, date and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 139040",
+      "use": "OTI roof levels, core and replacement anchor in 3/1_-1/122.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503411, BIN 1017928",
+      "use": "OTI common boundary with 230 Third Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503411",
+      "use": "Check generated northern party wall of command 72.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 762405",
+      "use": "Check western clearance to command 126.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/d/d5/d57b491b00827131be58c5d9967f622937c6e11e/151-east-19th-street.jpg",
+      "use": "CityRealty, 151 East 19th Street, undated corner photograph. Six Third Avenue window axes alternating widths, top arches and light frieze, banded second floor, paired projecting end bays on 19th, two dark escapes. Older storefront."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hellenicdailynews.com/images/11_2026/el1112_elenis_exo_gallery.jpg",
+      "use": "Hellenic Daily News, published November 2026, capture unknown. Eleni’s entrance numbered 226, ivory framed glass door, warm lanterns and blue-edged cream awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/Vechten-2.jpeg",
+      "use": "Carl Van Vechten via Museum of the City of New York and NYC LGBT Historic Sites Project, X2010.8.469, date unknown, posted 2021. Historic narrow entry with stepped pediment, dark doors and flanking lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/site/carl-van-vechten-residence/",
+      "use": "NYC LGBT Historic Sites Project identifies the historical 151 East 19th Street address in the photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/9051404-226-3-avenue-201",
+      "use": "StreetEasy cross-lists the apartment address 151 East 19th Street under 226 Third Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hellenicdailynewsny.com/ev-zin/gastronomia/elenis-gramercy-park-elliniko-estiatorio-vareli",
+      "use": "Hellenic Daily News 2026 confirms restaurant at Third and East 19th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308789–308791 rows 394151–394153. Pale flat corner roof, central smaller raised enclosure with dark equipment, scattered vents, separation west and much taller tank-bearing neighbor north. Visual observations only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.elenisnyc.com/contact/",
+      "use": "Eleni’s current address confirms the Third Avenue restaurant entrance at 226."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/119-university-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "119–121 University Place, also 35–37 East 13th Street. One K4 lot, three stories, 1950 in PLUTO (possibly alteration date). Projecting the four photogrammetric vertices using city scale gives 16.29 m along University and 11.27 m on 13th, rotated -29.776 degrees from east on 13th. Prefer those edges to the nominal PLUTO 55 by 39 feet. NYC height 40.01 ft (12.20 m). CityGML command 3 shows 12.3 m main surface with 11.1 and 14.4 m rear sections. Interpreted as a recessed terrace behind parapet and split service zone with upper bulkhead. Adjusted the low service surface above the continuous deck for equipment. Screen lengths, deck level, plant, vent cap peak 14.64 m, window spacing, colors and shop trim estimated. Historic shop glazing and awnings simplified without tenant branding, current tenant finishes uncertain. Both levels use the footprint, correcting the tile roof displacement of about +0.56,-0.74 m in block axes. Small center mask selects only command 3. Planned 39 East 13th meets east x=5.64 (temporary survey edge x=6.17 to 6.23, no fill). Planned 44 East 14th meets north y=8.15, its generated edge at y=7.42 is clipped only inside this footprint. No intersecting custom masks.\n\nFinal wall check, 2027-01-02. The block includes 39 East 13th Street and 4 Union Square South. Those models replace the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 797619, BIN 1009214",
+      "use": "Survey corners, position, roof and party lines of target BBL 1005650005",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005650005",
+      "use": "Lot address, commercial class, floors and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 797619",
+      "use": "Roof levels and registration of tile 0_-1 command 3",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 173231, BIN 1009216",
+      "use": "North shared edge with planned 44 East 14th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173231",
+      "use": "Northern intrusion at command 1",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 46259, BIN 1009213",
+      "use": "East shared edge with planned 39 East 13th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 46259",
+      "use": "Check offset of command 2 along eastern wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.urbanarchive.org/r/1200/111b8432-1cdd-4f0e-87d8-f4b4c3356d01.jpg",
+      "use": "Village Preservation via Urban Archive, 2014 Film Tour, 37 East 13th. Corner with both street blades, dark hood labelled 35, red brick, eight by six sash bays, lintels along University, pale and red roof screens."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://southofunionsq.villagepreservation.org/pr/southofunionsq/s/b0ddab25-097b-46bb-8eb7-6b6d10c40ef1/i/1ee736f9-80c9-49a0-b68a-0d5b284845bf",
+      "use": "Village Preservation, South of Union Square film tour. Address link to 119–121 University Place and historic New Line Cinema offices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hyperallergic.com/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2016/06/basics-plus-university-place.jpg",
+      "use": "Hyperallergic, Following Sophie Calle, published 2016, capture date uncertain. University Place Basics Plus storefront matches corner photograph by glazing divisions, banner and lamps. Dark metal posts, horizontal transom, pale fascia and projecting shades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/7342/119-University-Pl-New-York-NY-10003/",
+      "use": "PropertyShark 2026–27 text only. Confirms address aliases for block 565 lot 5."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.cityfeet.com/d2/8e2tFAcNJ2FaJWd4ZmOoMyw9v2wubZ3BWsuGkGYUtuU/document.pdf#page=3",
+      "use": "HQC sale offering, undated, indexed 2026. Text confirms continued commercial building at corner and upstairs club use at listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308769–308771 rows 394159–394161. Red open roof, darker rear structures and small pale units, higher neighbors north and east. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/13-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 1901 store and loft condominium at number 13, north side of East 16th. No separate alias established. In city metres the near-rectangular footprint simplifies to 7.453 by 26.14 m at -28.9053 degrees (sub-2 mm residuals). Use footprint rather than nominal PLUTO 25 by 92 ft lot. Both meshes follow x +/-3.7265 with front y -13.07. West shared from y -11.04 to rear, east from front to +11.56. Tile 188 anchor within 1 cm of center, 1.6 m square mask. Next anchors 11.6 and 11.3 m away. CityGML local x -3.17 to 4.28 and y -13.84 to 12.34 corrected by about -0.54,+0.75 m. Pending 9 temporarily intrudes 0.51-0.56 m and pending 15 leaves about 0.54 m gap. Preserve their shared footprint lines without cuts. Rear custom silhouettes clear. Adopt CityGML 28.9 m deck (94 ft footprint height gives 28.65 m), 31.6 m west L and 31.2 m central room. Estimate rear tank at 3.18 m diameter and 35.44 m overall including frame and lid. Dark roof makes exact arrangement uncertain. Deck, skylight, tank placement, rear windows, floor spacing, colors and relief estimated. Simplify curved glazing to rectilinear panes and model ornament in abstract relief. Blue base reflects 2023 leasing photo, current paint uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 666129, BIN 1016083",
+      "use": "Constructed outline, orientation, anchor and 94 ft roof check. Base BBL 1008440010 maps to condo BBL 1008447503.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008447503",
+      "use": "Block 844 lot 7503, single eight-story RX building, completion year 1901 and street address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 666129, BIN 1016083",
+      "use": "Roof levels and rooftop outlines from tile 0_-1 command 188, aligned to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135780, BIN 1016082 (west) and DOITT 39487, BIN 1016084 (east)",
+      "use": "Check adjoining survey boundaries and generated wall offsets for planned replacements 9 and 15 East 16th Street, commands 186 and 196. No adjoining geometry included.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135780, BIN 1016082 (west) and DOITT 39487, BIN 1016084 (east)",
+      "use": "Check adjoining survey boundaries and generated wall offsets for planned replacements 9 and 15 East 16th Street, commands 186 and 196. No adjoining geometry included.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC, Ladies’ Mile designation report, p. 423. Block 844 historic lot 10. Eight stories, 1900-01, buff brick, stone base, arches through fifth, tripartite sixth and three openings above.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/9/98/98548c7199f151788622170686efe18c4d9242ac/13-east-16th-street.jpg",
+      "use": "CityRealty, exterior photograph, undated. Paired full-height arcades with green ornamental spandrels, green framed second story, projecting upper cornice and taller neighbor to right.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://aspire-associates.com/?jet_download=1bdf7d57e6c54d8eebb41c5d9b0086ed6472f735#page=1",
+      "use": "Aspire Associates, leasing sheet dated 2023, photograph p. 1, capture year unknown. 13 visible above left lobby. Navy shop surround, central display, right door and pale rustication beneath mint second story.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2021/04/21160117/13-East-16th-Street-8PHR-12.jpg",
+      "use": "Brown Harris Stevens via 6sqft, published 2021. Rear penthouse terrace has board decking, curved glazing and weathered banded tank on steelwork beside higher brick wall.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024. Level 20 columns 308770–308773 rows 394149–394152. Shadowed narrow roof between broad white skylight to west and higher tank roof east. Light front edge, small bright west roof elements, gridded skylight and dark rear terrace toward 17th Street. Adjacent large sunlit tanks excluded.",
+      "terms": "reference-only"
+    }
+  ]
+}

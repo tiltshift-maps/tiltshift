@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/27-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "True North Flatiron 27, 27 West 16th Street. One NYC footprint and one map anchor for the seven-story apartment building including the low connection to the historically distinct 38 West 17th Street wing. PLUTO counts one building and 63 residences. The 1851 tax date is consistent with the older north end, while management dates the south building to 1907. Survey axes rotated -29.09 degrees. Plan in map metres spans 14.93 by 28.02 narrowing to 7.57 over the remaining 26.92. PLUTO lot 50 by 184 ft. Footprints height 83.76 ft (25.53 m), superseded by tile -1_-1 command 256 roof planes 27.2 and 27.4 m with 24.3 terrace, 28.8 core and 32.2 angled headhouse, 8.8 connector, 21.7 north wing and 24.2 bulkhead. Both meshes keep these heights. Registered roof plan shifted back about 0.55 m west and 0.74 north to the NYC footprint. Keep 25 West 16th at x 8.67 from y -20.90 to -5.68 (temporary 258 intrusion up to 0.03 m). Fit only west contact with 308 at x -5.68 to -5.71 rather than -6.26 and 257 at -5.65 to -5.73 along north section from y 7.42. East of north wing follow 260 at 1.29 vs 1.31. Preserve street lines. No cuts. 3 m square mask encloses only anchor (0.02,0.02). Estimates include simplified roof junctions, vents and terrace finish, parapets, story spacing, court openings, entrance and ornament depth and north facade condition. No separate model for the connected north wing. Original geometry, no lettering or photo assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 722852, BIN 1015383",
+      "use": "Through-lot position, outline, height check and replacement anchor on BBL 1008180019.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180019",
+      "use": "Lot address, use and floor count for BIN 1015383, DOITT 722852.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 722852, BIN 1015383",
+      "use": "Eight roof planes and offsets for the connected wings on BBL 1008180019.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 793536, BIN 1015403",
+      "use": "Check shared edge and exclude tile -1_-1 command 257 from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 793536, BIN 1015403",
+      "use": "Fit west wall to registered neighboring faces in command 257.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 211326, BIN 1015384",
+      "use": "Check shared edge and exclude tile -1_-1 command 258 from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 653889, BIN 1015402",
+      "use": "Check shared edge and exclude tile -1_-1 command 260 from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 811602, BIN 1015382",
+      "use": "Check shared edge and exclude tile -1_-1 command 308 from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 811602, BIN 1015382",
+      "use": "Fit west wall to registered neighboring faces in command 308.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.panamequities.com/flatiron-27/",
+      "use": "Pan Am Equities property description, undated. Current name and address, red brick, seven levels, remodeling and residence count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/ed/eda339846cdf7c007f2e649118977e2d13752f17/27-west-16th-street.jpg",
+      "use": "CityRealty exterior photograph, year unknown. Number 27 on canopy over raised left door, two central window stacks flanked by single stacks, greenish bracket cornice and upper brick parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/smart/400x514/webp/7d/34/27-West-16th-Street-7d34a7f7a2b5a612a0933bf151a4600a94cfcd21.jpg",
+      "use": "CityRealty rental photograph credited on image to Mirador, year unknown. Closer upward view with dark flat canopy, horizontal iron rails, contrasting pale bands, round feature over central windows and dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report, 1989, pp. 511–512, 38 West 17th, block 818 lot 19 in part. Shared lot, six-story altered dwelling, brick and stucco, three openings reducing to two, steel escape and roof rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308762–308765 rows 394144–394147. White roof sections either side of a recessed terrace with a green patch and angled raised volume, shadowed low connection and narrow darker roof at north. Large tank to west on neighboring roof."
+    }
+  ]
+}

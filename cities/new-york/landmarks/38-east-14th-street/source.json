@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/38-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Two-story K2 store on the southeast corner of University Place, formerly Bolton’s. NYC polygon centroid and four straight sides (redundant points omitted), 294.38 m², 8.64 m along 14th, widening to 10.77 m behind, sides 30.36 and 30.39 m. PLUTO nominal 26.25 by 100 ft, 1910 with 2006 alteration. Used polygon over inconsistent shape_area. Roof 28.28 ft (8.62 m), estimated coping 8.80 and equipment peak 9.82 m. Command 5 at local (-0.004,0.004) alone inside 1.6 m square mask. Both meshes meet planned 44 East 14th on the surveyed east and back lines. Generated command 1 anchor (17.93,-26.81), matching corners shifted about +0.14 east and -0.90 north, leaves temporary gaps about 0.57 m east and 0.72 m rear with zero footprint intrusion. No cuts. Cream cladding, reveals, blank fascia, steps, canopy depths, divisions and colors interpreted from photographs. Five of 33 display panes lit consistently. Roof shadow makes service pad, possible skylight and plant identification and sizes uncertain. Current tenant and small storefront changes unconfirmed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 725992, BIN 1009215, BBL 1005650008",
+      "use": "Photogrammetric polygon, centroid, wall bearings, roof and replacement position.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005650008, BIN 1009215, DOITT 725992",
+      "use": "Lot 8, block 565. Address, class, floor count and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 173231, BIN 1009216",
+      "use": "Confirm common east and rear edges with planned 44 East 14th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173231, BIN 1009216",
+      "use": "Check generated adjoining wall setbacks on tile 3/0_-1 command 1 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2024/08/38_E14thStreet_EF_20240801_V1_CP.pdf#page=1",
+      "use": "RIPCO 2024 brochure, capture date unknown. Corner photograph shows street signs, pale scored piers, three stepped bands, five unequal upper side windows and dark canopy boxes. Page 2 confirms 38 and former Bolton’s. Ignore marketing sign."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/de2f06996278835f72c712add1a12bf43df1fabe%2B%2B600%2B0/rusq_22kcjp_4unionsq_sephora_retail_170_edit_1758002569.jpg",
+      "use": "Vornado Realty Trust, January 2022 (EXIF). Straight across 14th, immediately right of DSW lobby, one broad upper display with dark rim, centered sign panel, flanking displays and central entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vno.com/img/b3599a994c49dd48c9275356329de3faf6e88ef0%2B%2B600%2B0/rusq_4unionsquaresouth_exterior_3_1486363021.jpg",
+      "use": "Vornado Realty Trust, July 2014 (EXIF). Dusk view confirms small independent two-tier frontage at west end of taller retail row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1005650008",
+      "use": "MICE NYC December 2026 building history confirms active 38 East 14 Street record and BIN identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, City of New York, 2024 orthophoto z20 columns 308770–308772 rows 394158–394160. Shadowed corner roof beside higher wrapping white roof, elongated unit near University Place, dark rear grid with small bright rectangle. Visual facts only."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/120-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Manhattan block 872 lot 66, former No. 73. Three-story 1843–44 Greek Revival house over raised basement. NYC footprint on city grid 6.138 by 18.555 m at -29.06 degrees about -73.98783285, 40.73588597. Use photogrammetric outline over nominal PLUTO 20 by 53 ft building. Roof 37.53 ft (11.44 m), estimated cornice 11.61 and stack caps 12.37 m in both meshes. Tile 3/0_-1 command 73 has no CityGML tiers or offset. Straighten collinear vertices and round rear inwards about 4 mm to meet 35 Irving Place return (5.8 m low roof) along eastern rear 3.53 m. Full west party line at planned 118, front 5.49 m of east at planned 49 Irving. Preserve east court facing 47 Irving. Tile rounding differences up to about 2 cm along party walls. Central 2 m square selects only 73, no cuts. Estimated floor divisions, 1.72 m stoop, rail spacing, trim and colors. Rear and court windows conjectural. Flat roof with estimated low west curb, hatch glazing, flues and vents in shadow. No texture or photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 29017, BIN 1017831",
+      "use": "BBL 1008720066. Photogrammetric perimeter, placement, roof height, age and replacement anchor for command 73.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008720066",
+      "use": "BIN 1017831, DOITT 29017. Verify address, C3 residential use, three stories, year and nominal frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 819321, BIN 1017832",
+      "use": "118 East 17th, west party wall and mask exclusion check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 433716, BIN 1017830",
+      "use": "49 Irving Place, east front party wall and mask exclusion check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135940, BIN 1017829",
+      "use": "Check separation across east court at 47 Irving Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 712080, BIN 1017821",
+      "use": "Check southeast contact with 35 Irving Place against existing mesh, no replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1976.pdf#page=58",
+      "use": "NYC LPC designation report LP-1976 (1998), No. 120 formerly 73, date, style, stoop gate, parlor panels, distinguish The Irving at 118 and 122 aka 49 Irving Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/120_East_17th_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2011. Left pilastered doorway with transom, brass kickplate, gated stair, basement grilles and two deep parlor boxes beside entrance to 118."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/47/4789a0eada583f7ad1b78437938198f713a44f46/120-east-17th-street.jpg",
+      "use": "CityRealty exterior for 120 East 17th Street, capture year unknown. Three aligned bays with dark sash, shallow brown molded lintels, red brick, drainpipe on right and plain layered dark cornice below taller Irving. Use visual facts only, age from city records."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308781–308783 rows 394154–394156. Narrow continuous dark roof immediately west of corner, pale front edge, low rectangular forms toward west, open slot beside east flank, deep shadow behind. No clear large tank."
+    }
+  ]
+}

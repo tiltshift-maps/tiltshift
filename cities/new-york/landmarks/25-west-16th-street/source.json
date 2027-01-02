@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/25-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "25 West 16th Street (25 W 16 St), Manhattan. NYC polygon in city metres gives 8.060 by 15.221 m at -29.091765 degrees, centered on -73.99432285, 40.73823482. Use coordinate ring rather than anomalous shape_area or rounded PLUTO 25 by 48 ft building fields. Roof 57.43 ft rounded to 17.50 m, thin parapet to 17.72 and estimated vents to 18.19 in both meshes. PLUTO 1920, C5, ten units, four stories interpreted as four window rows above garden level. Floor spacing, sash sizes, AC units, gate and hood projections estimated by eye. Rear openings conjectural. Interpret dark roof patch as roof light, smaller objects as curb and flues, all estimates. No side glazing. Local x +/-4.03 m matches both planned adjoining footprints within 4 mm. Street face y -7.6105 stays about 0.40 m behind 23 and 2.09 behind 27. Generated 3/-1_-1 command 256 temporarily intrudes 0.55–0.58 m from west (24.3 and 27.2 m faces), 259 leaves roughly 0.53–0.56 m east gap (17.2 and 11.8 m). Their fronts are about 0.74 m forward of footprint lines. Retain shared surveyed walls pending both replacements. No cuts. 2 by 3 m center mask includes only 258 at local (0.024,0.005).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 211326, BIN 1015384",
+      "use": "Target outline, centroid, bearing and 57.43 ft roof, base BBL 1008180021",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180021",
+      "use": "Target lot address, C5, four floors, ten units and year for BIN 1015384, DOITT 211326",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 631790, BIN 1015385",
+      "use": "23 West 16th shared east line only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 722852, BIN 1015383",
+      "use": "27 West 16th shared west line only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 631790, BIN 1015385",
+      "use": "Check generated east neighbor offset only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 722852, BIN 1015383",
+      "use": "Check generated west neighbor offset only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/chelsea/25-west-16th-street/26864",
+      "terms": "reference-only",
+      "use": "CityRealty building profile, undated. Address, current rental identity, four floors, ten apartments and rear garden."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/0c/0cca5af1701ed0eb46e1270d31cd87aef4a221ce/25-west-16th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty full exterior photo, capture year unknown. Terracotta-colored smooth front, paired central sashes with projecting ACs, tall lower windows, walled and gated forecourt and pale hood at right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinJPzqKpZtR6SD-ccNdlsq2bh4EcRSsDpsOUhBN5defqHDpgqkZI6Mcg3RAWFQejx-v1CqLiRme98AOnRH4xRmReeLkB1Ebv5dEDr2iKNPvJHGNVkua10tbzo2pt8wbOG_0uike7jqyw0/s1600/IMG_0299.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, Tom Miller, 2019 article on 23 West 16th, IMG_0299. Left side shows 25 rising above the black cornice of 23, recessed dark frames, narrow sill lips, low guards and segmental hood beside the raised stoop."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.flickr.com/photos/emilio_guerra/5764658299",
+      "terms": "reference-only",
+      "use": "Emilio Guerra, Flickr, 23 West 16th Street. Number 23 on dark door and attic frieze establish eastern adjacency. Only a sliver of 25 is visible, color differs in this older view."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394145–394147 columns 308762–308764. Narrow light flat roof between taller broad building and longer row house, shaded yard behind, dark rectangular feature and small projections. Visual context only."
+    }
+  ]
+}

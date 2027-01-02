@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/7-west-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "7 West 16th Street Building, landmark LP-1582 between Fifth and Sixth. NYC footprint centered at -73.99345993, 40.73788370, rounded to 10.35 by 18.246 m at -29.1 degrees in city scale (collinear points merged within 3 mm). PLUTO 33 by 63 ft, 3.5 floors, 1846. Three red brick floors above raised basement plus recessed attic. Footprint height 54.88 ft gives 16.73 m main roof. Tile 3/-1_-1 command 273 gives 12.1 m rear strip about 2.63 m deep and 18.5 m high section. Interpret high value as maximum on estimated roof housing, not uniform parapet. Bow relief beyond straight survey chord, stoop, trim, ironwork, floor divisions, colors, penthouse recess, dark roof curbs, vents, service housing and unseen rear openings are estimates. No art or lettering. Anchor at (0.017,-0.009) inside 2 m square mask. GML shifted locally about +0.55 x and -0.75 y. Both levels follow real shared lines x +/-5.175 to y +/-9.123. Planned No. 9 command 272 temporarily intrudes 0.54-0.56 m from west, No. 5 command 276 leaves 0.52-0.56 m east gap until replacement. Anchors (-10.67,1.20) and (10.25,2.04) excluded. No cuts or nearby custom masks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 586857, BIN 1015390",
+      "use": "Photogrammetric perimeter, position, roof height, year and mask for BBL 1008180035",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008180035",
+      "use": "Lot, frontage, address, construction year and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 586857",
+      "use": "Roof split and heights, registered to footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 54210",
+      "use": "West generated party wall check at No. 9",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 400952",
+      "use": "East generated party wall check at No. 5",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 54210, BIN 1015389",
+      "use": "No. 9 shared west boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 400952, BIN 1015391",
+      "use": "No. 5 shared east boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/24/2456e423d491e628b4e0a6173c63e5ab7b71e9a4/7-west-16th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, capture year unknown, listing updated 2026. Door marked 7, pale broad stair and surround, dark sash, bricked side panels, warm attic and gray basement."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1582.pdf#page=11",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-1582 (1990), Kevin McHugh photograph, exposure year unspecified. Two sash axes on curved west front, straight entry bay, modillions and iron rails. Report pp. 1 and 5 confirms designation, lot, sidelight and tripartite attic."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/7-west-16th-street/73232",
+      "terms": "reference-only",
+      "use": "CityRealty 2026 address and four-story listing check only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308765–308767 rows 394147–394149. Dark roof between pale roofs, bowed street edge, long dark raised rectangle right of center and scattered small penetrations. Qualitative only."
+    }
+  ]
+}

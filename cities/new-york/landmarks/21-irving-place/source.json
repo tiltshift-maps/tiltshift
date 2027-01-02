@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/21-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Mercantile Building at 33 Irving Place, also 120 East 16th Street. NYC calls this single 12-story office property 21 Irving Place and dates it to 1910, while GFP gives 1909. The footprint in local metres rotated -28.45 degrees has a 44.874 m Irving front, 29.960 m cross street front, 6.23 by 18.48 m southwest recess and 1229.3 square metres of plan. Collinear points merged within 2 mm. NYC roof 147.53 ft (44.97 m), main tile plane 44.8 m. Translated CityGML approximately -0.53 x and +0.75 y to fit, using both street and party lines. Preserve south y -23.673 including short return at x -9.861 against planned 17 Irving (generated y -24.42 to -24.46 leaves temporary gap, return approaches corner), west x -16.091 against planned 116 East 16th (generated x -15.55 to -15.53 temporarily intrudes 0.54 to 0.56 m up to 44.9 m). No cut. Only anchor 63 at local (0.01,0.02) within 3 m square. Roof tiers interpreted as west stair/service wing 48.6 m, raised central tank platform 49.3 m and south pair 47.9/53.7 m. Keep the 43.6 m clipped low patch in the rear return. Tank profiles, smaller plant and skylights, story intervals, sash and relief, entrance positions, retail finishes and concealed/rear openings are estimates. Photographs used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 252763, BIN 1017814",
+      "use": "Photogrammetric plan, street lines, center, roof height and replacement check for BBL 1008710068.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710068",
+      "use": "21 Irving Place lot label, single office building, age and twelve floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 252763",
+      "use": "Registered roof tiers and anchor in 3/0_-1 command 63.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260431, BIN 1017793",
+      "use": "17 Irving Place shared south wall and return only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 95163, BIN 1017815",
+      "use": "116 East 16th Street shared west wall only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260431 (command 60) and DOITT 95163 (command 61)",
+      "use": "Check temporary adjoining generated wall offsets and separation of anchors in tile 3/0_-1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/33-irving-place",
+      "use": "GFP Real Estate property listing, accessed 2027. Current name, former Crown Building, corner, aliases and story count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/120-east-16-street/",
+      "use": "PincusCo, 2026 alteration listing. Cross-check 120 East 16th and 21 Irving identity and continuing commercial use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/1582.../1582df242247a9fe7f33b31c4c3c17a0fb419268a16c96dda99b42a424c2e8b8-medium.jpg",
+      "use": "GFP Real Estate street photo, capture year unknown, viewed 2027. 120 marked at west end under shallow canopy, six groups, louvres at right, pale rustication, paired sash, tall top order and deep green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/68a7.../68a79f88f6db82e320a2d68462c1c032188e5ed17051d3eac07a2ed325b1c781-medium.jpg",
+      "use": "GFP Real Estate street photo, capture year unknown, viewed 2027. 33 entrance, black rounded vestibule with brass ribs, inset stone pilasters, divided transom and relief band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/751e.../751e0364d0c1c143c87bd042c4050a025c367be51abcb8d0315e4b29ae83a67b-medium.jpg",
+      "use": "GFP Real Estate street photo, capture year unknown, viewed 2027. Irving storefronts beside 33 have dark projecting awnings, granite feet and repeated brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Building%20Photos/33%20Irving%20Place.png",
+      "use": "Noah & Co corner photograph, year unknown, viewed 2027. Longer Irving elevation with repeated paired bays, both belt courses and verdigris eaves turning corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308780\u2013308783 rows 394156\u2013394159. White notched roof beside darker 116, central round tank and shadow, smaller round feature south, dark parallel roof lights, stepped western service area and southern edge plant above lower neighbor."
+    }
+  ]
+}

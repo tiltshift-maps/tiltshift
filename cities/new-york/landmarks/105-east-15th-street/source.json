@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/105-east-15th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Swannanoa, 105–107 East 15th Street, entrance at 105. PLUTO lists 1900 and 71 units, historic accounts date the building to 1898. NYC footprint at -28.46 degrees gives 15.25 m front by 28.26 m deep, roof 103.75 ft (31.62 m). Use matched tile 0_-1 command 54 main roof 32 m, east court floor 9.4 m, central L at 34.9 m beside 3 x 5.9 m headhouse at 38.1 m. Shift CityGML approximately -0.55 across and +0.74 m into lot in local axes from corner comparison. Keep footprint street line y=-14.07 and both west courts. Fit west end walls to Daryl Roth Theatre mesh at x=-7.89 front and -7.94 rear instead of -8.46 and -8.23. East x=6.80 meets Century Association masonry, retaining projecting roof trim. Same fit at both scales. No pending lots. 2 m square mask on verified central anchor only. Floor divisions, bow and portico projections, palette, simplified moldings, courtyard and rear fenestration, coping and roof fixtures estimated. No photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 115587, BIN 1017789",
+      "use": "Photogrammetric outline, placement, alignment, height and replacement mask for BBL 1008710007.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710007",
+      "use": "Confirm address, single D4 building, age field, ten floors and frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 115587, BIN 1017789",
+      "use": "CityGML roof levels, light court and bulkhead plans in new-york/3/0_-1/54.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bhsusa.com/development/105-east-15th-street",
+      "use": "Brown Harris Stevens building profile, current co-op name, address, ten floors and 71 units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2025/11/the-1898-swannanoa-105-107-east-15th.html?m=0",
+      "use": "Daytonian in Manhattan, November 2025. Historic address pair, 1898 date and granite portico. Photographs by the author, publication year used below, capture dates uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgdI3SSv83Z7cQXn5OP5I-VJInr17PHfRqWx2ngE4DDamSMEn3e41qWZx8b0arO64XLVJj5MWnGzMbbK4mzLJ9crzskAC-tODd21hb2Kr0gAt7jdsGsYerBohcRhjXwUWG9xiNjO7Y0R6nTSm4shoMuRVKPNeQbrUWGQIwV56M-dXG3YihnmnpKDqorDg/s5592/IMG_5852.jpg",
+      "use": "Daytonian in Manhattan (2025), IMG_5852. Oblique street photograph between DR2 and mansard-roofed TBN. Four polished columns on paired plinths, iron fences, exposed brick side and top floor return window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoV458z9oP4NJ-9AD9cFEbejjoTpNwY-osu4SuNLsSmP4QrBseweuFs9mc8hTb5RXvihFG-GqYaLnhFIIXouk4xT9yfCbuPICfFr7adjnaW3xh0p50bHi5sPpydW-CRkOq-yStc9i9PNXURXtu6S8OYCKpYbSy3qqXUk6Lf3DdPZwA0DdDgsNkjVfnQGA/s5677/IMG_5853.jpg",
+      "use": "Daytonian in Manhattan (2025), IMG_5853. Number 105 visible above doorway. Twin rounded bays with pale relief belts, striped lowest bay tier, arched upper windows and straight railed balcony above them."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394157–394159 columns 308778–308780. North up. Pale front roof behind projecting balcony, shadowed central raised core, indented sides and pale rear strip between lower roofs. Qualitative only."
+    }
+  ]
+}

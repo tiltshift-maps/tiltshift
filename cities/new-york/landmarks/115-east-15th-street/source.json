@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/115-east-15th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "115 East 15th Street (115 Lee Strasberg Way), Manhattan. The footprint name misspells Strasberg. PLUTO gives 1930, alteration 1988, four stories and one building. Survey corner projection into city metres gives 15.08 by 31.04 m, rotated -28.4516 degrees, rounded to centimetres. Used this over nominal PLUTO 50 by 98 ft building on a 50 by 103.25 ft lot. Roof 50.61 ft (15.43 m) above grade. Tile 3/0_-1 command 57 falls within 1 cm of origin. Only a 2 m square anchor mask. At 111 the actual west contact is x=-7.542 in both meshes, with minor roof trim overhang, retained. Planned 117 shares x=7.54 on the rear 18.56 m. Its generated CityGML west edge is x=8.06 to 8.11 and rear extends about 0.77 m farther north. Kept surveyed lines at both levels without clipping or bridging the temporary gap. No survey of roof tiers for 115. Coping, low duct runs, plant, flagstaff (peak 16.63 m), door recesses, floor splits, trim, colors and lighting estimated. Rear and party walls simplified as plain masonry where obscured. Original geometry, no imagery or lettering reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 852198, BIN 1017791",
+      "use": "Target 115 East 15th Street, BBL 1008710012. Placement, four corners, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710012",
+      "use": "Target BIN 1017791, DOITT 852198. Address, four stories, W4 class, age and lot dimensions for cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 304214, BIN 1017792",
+      "use": "117 East 15th Street. Check planned east party line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 304214",
+      "use": "Compare generated neighbor 59 at 117 with common survey boundary. No neighbor geometry adopted.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 207294, BIN 1017790",
+      "use": "111 East 15th Street. Confirm west neighbor and exclusion of anchor 55.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://strasberg.edu/contact/",
+      "use": "Institute contact page, checked January 2027. Confirms both New York street names and number 115."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://strasberg.edu/new-york/",
+      "use": "Institute New York campus, winter 2027 program and continuing address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lee_Strasberg_Institute_115_East_15th_Street.jpg",
+      "use": "Wikimedia Commons, May 2011 street photo. Number 115 over right door, three nested brick arches with white fanlights, panelled spandrels and short top story."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lee_Strasberg_Theatre_%26_Film_Institute.jpg",
+      "use": "Wikimedia Commons, November 2010 opposite oblique. Deep red door recesses, three pale surrounds alternating with two casements and AC boxes, mansard neighbor east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lee_Strasberg_Theatre_and_Film_Institute_%2854574251158%29.jpg",
+      "use": "Wikimedia Commons, June 2025 street photograph. Same red brick frontage and 115 entry, blank flagpole, base courses, red plinth and light condensers above east end."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308778–308781 rows 394157–394159. Dark rectangular roof between pale stepped west plant and pitched eastern neighbor, twin pale longitudinal runs with cross connections, western unit and angled group near southeast corner. Visual comparison only."
+    }
+  ]
+}
