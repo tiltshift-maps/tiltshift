@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/515-west-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Two-story townhouse over a low exposed basement, now a gallery. NYC footprint corners in metres at -29.1 degrees from east are (-2.94,-13.63), (3.11,-13.63), (2.79,13.88), (-2.96,13.84). About 6.05 m frontage and 27.5 m depth versus nominal PLUTO 5.72 by 28.04 m. Use footprint center and frontage. Tile -3_1 command 15 has its anchor within 1 cm of center but CityGML front starts 0.72 m streetward and west edge about 0.55 m east. Re-register tier breaks to y 0.25 and 6.98, retaining 8.4 / 5.2 / 9.3 m roof levels. Front crown 8.89 m versus footprint roof 8.94 m. Both meshes follow generated 519 west face contact within 2 cm and High Line custom 505 wall on east, widening rear by 0.26 m. Rear y 13.86–13.88 meets planned 512 W 20 line within rounding. Current command 91 projects about 0.19 m into it below 5.1 m pending replacement. NW corner inset 0.58 by 0.18 m to stop short of taller command 4. Only target anchor in 1.4 by 2 m mask. No cuts. Original simplified masonry, cornice, doors, projecting steps and hardware. Sills, colors, 1.35 m landing, inward sash, skylights, parapets and HVAC configuration estimated, including peak 10.025 m. Party walls plain. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 363780, BIN 1083567",
+      "use": "Photogrammetric corners, center, orientation, constructed status and 29.32 ft roof check for BBL 1006910024.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006910024",
+      "use": "515 West 19 Street, one S2 building, two floors, 1920 with 2013 alteration, 18.75 by 92 ft lot check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 363780",
+      "use": "Three roof tiers and mask anchor from new-york/3/-3_1/15, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 389098, BIN 1012289",
+      "use": "Shared rear boundary of planned 512 West 20th Street in local survey comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 389098",
+      "use": "Check temporary generated rear intrusion at command 91.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 287093",
+      "use": "Fit northwest return to generated command 4 at rear corner.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 441618, BIN 1012286",
+      "use": "West adjoining face and anchor check against command 86.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1272398, BIN 1090162",
+      "use": "East adjacency and mask check for command 74, replaced by High Line group.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mywalkinmanhattan.com/wp-content/uploads/2025/07/img_9880.jpg",
+      "use": "Mywalkinmanhattan, July 2025. Number 515 over lower left door beside 519, raised right gallery door, stair, sidelight, dark painted brick and projecting sign box."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:515_West_19th_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2017. Earlier Timothy Taylor frontage at 515. Three upper six-over-six sashes, four star ties, paired transoms and projecting crown over corbel courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ahugfromtheartworld.com/",
+      "use": "A Hug From The Art World, 2026 exhibition listings confirm continued use of 515 West 19th Street, distinct from 112 Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation 2024 orthophoto, level 20 rows 394116–394118 columns 308726–308729. Narrow deep roof between wider sawtooth gallery complex and tall tower west of the High Line. Light front edge, small bright fittings and darker rectangular patches in shadow, rear abuts next roof. Qualitative only."
+    }
+  ]
+}
