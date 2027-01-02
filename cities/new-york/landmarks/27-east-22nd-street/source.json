@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/27-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "L’Elysée, also listed as 27 E 22nd St. PLUTO links ten stories and a 1982 alteration to the 1902 structure. 10.079 by 26.055 m envelope at -28.93 degrees in pack metres, collinear vertices combined to millimetre precision. West court recessed 1.586 m with splayed ends. NYC roof 137 ft (41.76 m), using more detailed tile 216 planes at 36.1 front, 36.6 rear, 39.4 and 42.3 m, including a 3.59 m front setback. Corrected tile offset of about +0.55 x and -0.74 y by registering outer walls to footprint and rounding internal step lines. Planned 25 meets x -5.229 either side of court and 29 meets x 4.850 along full depth at both levels. No adjoining custom surface supplied. Cut two west slivers only inside outline to x -4.60 through y 12.31 where 215 intrudes up to 0.565 m. Leave temporary east survey gap of about 0.55 m for planned 29. Replace only anchor (0.028,-0.016), excluding (-10.340,0.395) and (12.866,-0.632). Estimated tank with shallow cap to 46.94 m in both meshes, plant, terrace and parapets. Shadow limits rear roof interpretation. Floor spacing, materials, relief and glazing estimated, especially inferred commercial entrance layout below photo crop, exposed flank, court and rear windows. Original simplified ornament.\n\nFinal wall check, 2027-01-02. The block includes 25 East 22nd Street. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 263029, BIN 1016730",
+      "use": "Target polygon including west court, position, orientation and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008517502",
+      "use": "Target tax lot, 27 East 22 Street, one 1902 mixed use condominium building, ten floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 263029, BIN 1016730",
+      "use": "Roof levels and upper outlines in tile 3/0_0 command 216, anchor and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 662458, BIN 1016282",
+      "use": "25 East 22nd Street shared west boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 31780, BIN 1016283",
+      "use": "29 East 22nd Street shared east boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 662458, BIN 1016282",
+      "use": "Command 215 generated west neighbor anchor and intrusion limits.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 31780, BIN 1016283",
+      "use": "Command 218 generated east neighbor anchor and clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://buildnyc.ai/building/27-east-22nd-street-manhattan-1016730",
+      "terms": "reference-only",
+      "use": "BuildNYC 2026 filings identify L’Elysee Condominium at 27 and commercial first floor work."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/27-east-22nd-street/1143",
+      "terms": "reference-only",
+      "use": "CityRealty current loft condominium profile, 1982 conversion and duplex penthouse terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/e0/e0cb0fc04d772803ab290edf799f361ec1a26c31/27-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photograph of 27, capture year unknown. Buff masonry, broad lower glazing with sculpted pier ends, rustication, two groups of three separated by round piers, four wider bays across each attic row. Brick flank rises above lower west neighbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/1/1f/1f462a6e315e171831c6d4cbbfd7dca5e227694d/29-east-22nd-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty street photograph centered on 29, year unknown. At left the east half of 27 has projecting dentil courses, a dark ledge below two attic tiers and a pale end pier. White stair and green bay belong to 29 beyond the step forward."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308781–308783 rows 394137–394140. Narrow roof between lower west plant and wider eastern terrace, pale front strip, round tank toward east side of raised center, dark rear and west recess. Visual check only."
+    }
+  ]
+}
