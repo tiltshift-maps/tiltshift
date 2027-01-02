@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/481-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "City of New York survey. Four effective corners after removing collinear points, 8.08 by 60.80 m at 57.07 degrees, consistent with PLUTO 26 by 200 ft. Footprints height 55.08 ft (16.79 m) matches Mercer. CityGML Broadway, link and Mercer heights 17.7, 8.2 and 16.8 m over depths 27.4, 21.1 and 12.3 m. Shifted roof boundaries about +0.71 across and +0.60 m inward to register both levels. Planned 479 and 483 share x=-4.04 and +4.04. Generated 479 wall at -4.73 to -4.77 leaves a temporary gap, 483 at +3.33 to +3.34 intrudes about 0.71 m. Both stand higher (23 and 21.8 m). No cuts. Mask covers only local anchor (-0.006,0.019), adjoining anchors about 12 m away. PLUTO gives 1868 and five floors, historic account dates earlier and describes four Broadway stories. Interpreted as four on Broadway and five on Mercer. Window heads, Mercer upper spacing, fire stair runs, court openings, entrance depths, parapets and roof plant and skylights are estimates. Signage omitted. Both levels reach 18.78 m with fan caps. Broadway opening chosen for sidewalk visibility as the opposite Mercer roof obscures the lower brick facade.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 684626, BIN 1007049, BBL 1004740032",
+      "use": "Placement, plan, party lines, height check and construction record",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004740032",
+      "use": "481 Broadway address, lot dimensions, building class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 684626",
+      "use": "Tier heights, depths and replacement anchor in tile 3/-2_-4 command 44",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 841918, BIN 1007048",
+      "use": "Check shared survey boundary with planned neighbor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 841918",
+      "use": "Compare generated adjoining face, height and anchor for clearance only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 373164, BIN 1007050",
+      "use": "Check shared survey boundary with planned neighbor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 373164",
+      "use": "Compare generated adjoining face, height and anchor for clearance only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2024/05/Photo-Apr-30-2024-12-48-44-PM-scaled-e1714580103230-1024x1024.jpg",
+      "use": "SoHo Broadway Initiative, April 2024, 481 Broadway. Black iron pilasters with round bosses, divided display glass and inset entry between display bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2024/12/the-flowery-storefront.png",
+      "use": "SoHo Broadway Initiative, December 2024 publication image. Same store after rebranding, second doorway at far right, deep dark fascia, brown stone and projecting open iron landing above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/retail-roundup-january-2025/",
+      "use": "SoHo Broadway Initiative, 2025. Confirms both storefront identities at 481."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5644ecdae4b06a6c5187158e/1768284332076-LJV40UV8NY1VEJW8AG1S/IMG_8167.jpeg?format=750w",
+      "use": "The Local Artisan Guide, SoHo 2026, capture date unknown. Bibliothèque at 54 Mercer has weathered brick, heavy pale lintels, dark frames and projecting wine-red vestibule."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/welcome-to-soho-bibliotheque/",
+      "use": "SoHo Broadway Initiative, 2023. Bookshop address on Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.avisonyoung.us/properties/481-broadway-aka-54-mercer-street",
+      "use": "Avison Young sale listing, undated. Active commercial through building with both addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/soho-noho/appendi-feis.pdf#page=482",
+      "use": "NYC Planning FEIS public comments, 2021, designation description and facade descriptions on pp. 628–629. Three bays, stone with cornice removed and remaining ironwork, dark escape over Broadway, brick on Mercer. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/11/288999/481broadway0103202221-jQ1-885.pdf#page=1",
+      "use": "Newmark 2022 leasing brochure. Conceptual storefront illustration used only as a cross-check on the three upper openings, diagonal escape, right ladder and adjoining 477. Listing mentions skylight and HVAC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394208–394211 columns 308744–308747. Narrow dark strip between larger higher roofs, pale equipment shapes near inner end of Broadway wing and shadow over connection. Exact roof contents obscured."
+    }
+  ]
+}
