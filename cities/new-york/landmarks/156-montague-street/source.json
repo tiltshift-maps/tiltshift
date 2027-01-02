@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/156-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Brooklyn Heights, south side of Montague. One mixed-use building, four visible tiers including the shop and broad office bay despite PLUTO 4.5. Projected NYC footprint 7.97 by 28.16 m at -20 degrees, corners retained to millimetre rounding, collinear vertices omitted. CityGML command 379 sits about +0.41 m east and -0.81 m rearward in facade axes relative to the footprint. Recentered both tiers, keeping 16.79 m main depth at 17.0 m and 11.37 m rear at 8.1 m. Parapet to 17.33 m consistent with footprint roof figure, estimated vents to 17.82 m at both scales. West planned 154 command 381 at x -3.98 to -4.00 meets within 2 cm. East planned 158 command 311 starts at x 4.37 to 4.43, leaving a temporary 0.40-0.45 m gap, no generated intrusion there. The old 379 itself projects into 158 by about 0.42 m. Kept shared survey edges throughout for both planned replacements. Updated batch projections show custom 154 and 158 following the same lines within about 1 cm (rounded survey intersections 0.022 and 0.000 square metres respectively). Temporary generated conditions apply only in isolation. No cuts. Two metre square mask contains only 379 anchor (0.007,0.018), nearest others over 7.5 m away. Estimated brownstone tones, hood profiles, brackets, glazing, interior occupancy, rear brick openings, terrace, ribbed cover, light roof curbs and plant from qualitative cues. No assumption of completed future retail fit-out.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 246232, BIN 3002089",
+      "use": "Photogrammetric corners, orientation, party lines, mask and 56.84 ft roof check for BBL 3002490039.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002490039",
+      "use": "156 Montague Street, block 249 lot 39. One S5 building, 1879, 4.5 recorded floors. Cross-check against visible stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 246232",
+      "use": "Tile 3/-1_-10 command 379, anchor and heights of main and rear roofs and break in depth.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 849912, BIN 3002090",
+      "use": "158 Montague shared eastern line in adjoining lot survey.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 849912",
+      "use": "Adjacent command 311, check generated east wall offset and heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 582631, BIN 3002088",
+      "use": "154 Montague shared western line and adjoining command 381.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2026/11/Matthew-Lesser-156-Montague-St-BK-credit-Michael-Alley.jpg",
+      "use": "Commercial Observer (caption credits Courtesy Leslie Garfield and Anastazia at Allyson Lubow Photography), published November 2026, street photograph at right. Door marked 156 beside pale quoins of 158. Brown rustication, display left and private doors right, lanterns, three office panes with wider middle, projecting sills and dark sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/11/leslie-garfield-office-lease-brooklyn-156-montague-street/",
+      "use": "Commercial Observer, November 2026. Continued use at 156, Leslie Garfield second floor and UPPAbaby lease at base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00249/0039.jpg",
+      "use": "NYC Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. Board identifies 156 Montague Street and Brooklyn block 249 lot 39. Three hooded third-floor windows above wide commercial openings, three shorter fourth-floor sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00249/0040.jpg",
+      "use": "NYC Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. To right of 158 the full 156 facade has closely spaced projecting cornice brackets, flat upper caps and bowed lower hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00249/0038.jpg",
+      "use": "NYC Department of Finance 1980s via 80s.nyc, exact year unknown. Confirms ornamented facade immediately left of the simpler 154."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1308508-156-montague-street-3r",
+      "use": "StreetEasy 3R listing, undated. South-facing rear terrace check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkmag.com/2014/07/09/montague-street-the-shopping-street-of-historic-brooklyn-heights/",
+      "use": "Brooklyn Magazine 2014. Former Douglas Elliman office address check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, L20 columns 308766–308768 rows 394314–394316. Pale roof between darker roofs, raised light oblong near street and smaller scattered equipment, lower rear area with dark patch and parallel light ribs. Fixture types and exact arrangement uncertain."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 582631",
+      "use": "Check generated western party wall and roof at command 381.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jll.com/en-us/newsroom/jll-arranges-new-brooklyn-retail-location-for-uppababy",
+      "use": "JLL September 2026 announcement identifies the retail address as 156 Montague St. and describes a prospective 2027 opening."
+    }
+  ]
+}
