@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/398-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-storey 398 Fulton Street lot, traded as 400 Fulton at Gallatin Place. Plan 29.64 by 30.82 m, local X at -27.69 degrees. Collinear intermediate points simplified within a centimetre. NYC height field 73.10 ft (22.28 m) compares with 22.7 m rear deck. Used actual CityGML levels of 18.5 main, 21.9 rear east, 22.7 L and 25.4 m high enclosure. Re-registered tile roof breaks about -0.55 X and +0.76 Y in building axes, fitting outside edges to footprint and insetting upper boxes a few cm. Both levels meet planned 17 Smith on west and south. Temporary generated west face x -14.31 to -14.27 intrudes about 0.5–0.56 m and rear y -16.19 to -16.16 leaves about 0.76 m until replacement. No cuts. Target anchor (0.009,-0.027) inside 2 m square mask, neighbor anchors (-7.91,-39.55) and (-26.38,-8.65) outside. Estimated storefront divisions, door location, opaque panel seams, ribbon and stair light spacing, service openings, finish colours, guard, vents, equipment and skylight details. Blank sign. Party elevations plain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 281429, BIN 3000440",
+      "use": "Photogrammetric outline, placement, height check and mask for BBL 3001550014.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001550014",
+      "use": "398 Fulton lot label, four floors, K4, 1949 and 2013 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 281429, BIN 3000440",
+      "use": "Registered roof steps from tile 3/0_-11 command 247.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 377391, BIN 3335898",
+      "use": "Shared west and south lines with planned 17 Smith Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 377391, BIN 3335898",
+      "use": "Check existing generated wall overlap at command 238.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gapfactory.com/stores/ny/brooklyn/gap-7059.html",
+      "use": "Gap Factory current Fulton Street Mall directory, store 7059 at 400 Fulton Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.solil.com/wp-content/uploads/2016/08/398-Fulton-Street.-Copy.pdf",
+      "use": "Solil Management 398 Fulton leasing sheet p. 1, created 2022, revised 2024, photo date unknown. Corner view shows navy wrap, long returning window band, paired small openings at west, tan brick service side and thin roof guard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fulton_St_Lawrence_St_Gallatin_Pl_td_%282022-12-02%29_04_-_Gap_Factory_Store_%28400_Fulton_Street%29.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2 December 2022, view along Fulton to Gallatin. White framed displays with transoms, broad light panel fields divided by projecting navy trim and dark corner fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/wp-content/uploads/2012_02_gap-outlet-400-fulton.jpg",
+      "use": "Brooklyn Heights Blog, published February 2012, capture unknown. Earlier corner treatment with square pier and wraparound upper glazing before store refit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://brooklynheightsblog.com/archives/36022",
+      "use": "Brooklyn Heights Blog, 2012 opening report links 400 Fulton to Gallatin Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308784–308786 rows 394326–394329. Open dark main roof, small plant toward west edge, raised rear L beside pale adjoining roof and separate narrow southeast enclosure. Visual checks only."
+    }
+  ]
+}
