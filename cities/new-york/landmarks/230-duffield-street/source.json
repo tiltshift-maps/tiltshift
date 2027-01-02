@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "new-york/230-duffield-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Five-storey 230 Duffield Street, Brooklyn, east frontage between Sheraton and Offerman. NYC plan transformed at city scale then rotated into local axes (street normal 2.212 degrees south of east), 13.23 m surveyed frontage and 30.05 m overall depth. PLUTO 1920 with 1990 alteration. NYC roof attribute 54.11 ft (16.49 m), tile 3/1_-11 command 142 has decks at 16.8 and 19.9 m. Used those planes with the L rise shifted about -0.17 m longitudinally and +0.92 m across to register to the footprint, restoring both bows omitted by CityGML. Local anchor (-0.03,0.03) inside 4 m square mask, nearest adjacent hotel anchor (-1.96,20.65). Command 90 temporarily reaches y=5.54 to 5.55 vs common line 6.44 at front, about 0.9 m intrusion until replacement by 222 Duffield. Rear court remains open (rear north edge 4.96 vs planned 6.22 to 6.44). West command 143 about 3 m clear. The municipal front wing adjoins Offerman. The 0.39–0.45 m slot was a registration discrepancy against the finished mesh. Batch wall sections give (1.914,-7.185) to (13.318,-7.244) over 11.404 m. In both meshes extend only the front wing from y=-6.791 to (1.915,-7.180) through (13.320,-7.240), with the L rise and low coping meeting at (8.650,-7.215). This leaves about 4–5 mm clearance on the 5 mm grid. Front span now 13.68 m. Bows, rear light court and hotel contact unchanged. Finished Sheraton meets y=6.44 at the base and steps back above it. No cuts or clipping. Estimated 3.17 m floor spacing, sash and pier widths, finishes, bracket and checker details, service doors, rear and court openings, vent count and positions. Entrance hood simplified from historic appearance, present finish uncertain. Temporary scaffolds, signs and lettering omitted. Building name uses HPD registration address, no assumption of current operator.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 307442, BIN 3000298",
+      "use": "Plan, placement, curves and roof check for BBL 3001450033.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1109803, BIN 3424452",
+      "use": "Common north boundary at 222 Duffield.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 165100, BIN 3000286",
+      "use": "Check rear clearance at command 143 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 307442, BIN 3000298",
+      "use": "Tile 1_-11 command 142 roof planes and anchor. Correct registration to city footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1109803, BIN 3424452",
+      "use": "Check temporary overlap at command 90.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 165100, BIN 3000286",
+      "use": "Check rear clearance at command 143 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001450033, BIN 3000298, DOITT 307442",
+      "use": "Block 145 lot 33, street address, year, class and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1260325, BIN 3413889",
+      "use": "Check municipal front wing adjacency against finished Offerman wall sections.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/00145/0033.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photograph, Brooklyn block 145 lot 33. Two bows with paired sash around single middle stack, central arched hood, darker base and fourth-storey belt below. Partial caption appears to end in 32, possibly historic 232. No lettering reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2169.pdf#page=16",
+      "use": "NYC LPC, Offerman designation report, 2005, lower street photo. Red masonry, darker ground floor, tall divided sash and deep projecting cornice immediately north of the Offerman arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Downtown_Brooklyn_Jul_2024_58.jpg",
+      "use": "Wikimedia Commons, July 2024, right edge beside Offerman. South bow red brick with checkerwork beneath top sash, brown lintels and sills, deep dark brackets and small dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Downtown_Brooklyn_Jul_2024_82.jpg",
+      "use": "Wikimedia Commons, July 2024, oblique northward view. Bracketed cornice turns outward over curved brick beside stepped glass hotel base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flintlockllc.com/wp-content/uploads/2015/07/222DuffieldStreet_1.jpg",
+      "use": "Flintlock Construction Services, 2015 upload, capture date unknown. North end of cornice and plain exposed side beside Sheraton, tall blank Offerman wall behind."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308790–308793 rows 394325–394328. Narrow flat grey roof in shadow with scattered vent caps, darker south rise, setbacks around rear, between hotel mechanical roof and Offerman terrace. Qualitative checks only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/resource/tesw-yqqr.json?bin=3000298",
+      "use": "NYC HPD registration 371948 (2025) identifies both ends of registered street number range as 230, confirming PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/community/community-portal/fac_sites/bk02_fac_sites.pdf#page=16",
+      "use": "NYC DCP Brooklyn District 2 facilities, 2015, identifies Majestic SRO at 230 Duffield, block 145 lot 33."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://npgallery.nps.gov/GetAsset/c4641704-fbb6-4bdf-b54a-147795d7acbb#page=6",
+      "use": "National Register Offerman Building description locates 228 and 230 Duffield north of its blank wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2645.pdf#page=16",
+      "use": "NYC LPC 2021 report on 227 Duffield, note 2. Identifies the apartment building at 230 and places construction in 1880–87. PLUTO 1920 is the recorded assessment year of construction, not a confirmed historic date."
+    }
+  ]
+}
