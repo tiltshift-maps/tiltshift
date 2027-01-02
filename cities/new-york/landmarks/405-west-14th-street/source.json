@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/405-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Four-story 405 West 14th Street on the north side between the 407 row and the broad corner building. Survey outline 8.708 by 35.384 m rotated -29.1477 degrees in pack coordinates, retaining the footprint over PLUTO nominal 25 by 116 ft. CityGML front corners displaced about +0.55 m across and -0.74 m along in local XY, intruding east onto planned 47 Ninth and leaving a west gap. Shifted back to the actual footprint on both levels, with roof breaks at -0.08 and 12.96 m and heights 16.2 (15.77 m footprint roof plus crown), 9.2 and 5.4 m. West meets planned 407 full depth, east meets 47 Ninth for 33.09 m. Generated neighbors at x -4.35 and +4.35 to +4.37 agree within about 2 cm. Only command 101 at local (0,0.02) masked, neighbors at (-7.86,0) and (23.01,-0.96) retained without cuts. At the blind rear the 41.2 m generated walls meet at x 3.68. Command 105 reaches y 17.673 to 17.686 across our width and 116 reaches 17.534 to 17.564. Fitted only the back edge of the low tier to 17.67–17.68 and 17.53–17.56 respectively (up to 0.16 m inset). Estimated sash and trim proportions, painted metalwork, cloth shades, rear openings, parapets and rooftop plant. Former retail fit-out interpreted without signage. Current tenant, shades and hidden rear details uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 213395, BIN 1012534, BBL 1007120027",
+      "use": "Photogrammetric footprint, registration, constructed status and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007120027",
+      "use": "405 West 14 Street, one 1878 building, four floors, retail class and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 213395, BIN 1012534, BBL 1007120027",
+      "use": "Roof tiers and breaks from matched faces on tile 3/-3_0 command 101.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 338278, BIN 1012535, BBL 1007120029",
+      "use": "East party line check at 47 Ninth Avenue, command 100.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 116462, BIN 1012533, BBL 1007120026",
+      "use": "West party line check at 407 West 14th Street, command 102.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/4urspace_location_images/location_1962/images/3025648b56d0359bd8267492d9185cae_xl.JPG",
+      "use": "4URSPACE, Hugo Boss 401 W 14th location 1962, date unknown. Across-street photograph shows 405 on left white pier between tan row and diamond-trimmed corner building. Four bays on three brick upper floors, three dark awnings over two pairs and wider right display, pale columns and side lanterns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:14th_St_9th_Av_Hudson_St_td_(2019-01-03)_24_-_407-411_West_14th_Street.jpg",
+      "use": "Tdorante10, Wikimedia Commons, 2019-01-03. Right side of 407–411 streetscape includes numbered 405 pier, dark bracketed cornice with relief panels, grid sash, projecting dark rectangular lintels and sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crexi.com/lease/properties/812373/new-york-405-west-14th-street",
+      "use": "RTL Partners retail listing via Crexi, reviewed 2027. Confirms 405 as the former Ugg shop and continued retail premises."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261117/401-West-14th-Street.pdf#page=6",
+      "use": "NYC LPC hearing materials for neighboring 401, 2026. Historic Lass & Cohen storefront identification, 405 on block 712 lot 27."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308729–308731 rows 394133–394135. Narrow pale front roof with transverse ridge near back and small dark west feature. Lower shaded service roof with equipment cluster then lighter rear section. West neighbor carries a separate strip of machinery, east has a broad dark roof and skylights."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1296264, BIN 1012537, BBL 1007120038",
+      "use": "Rear abutment against generated command 105.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279549, BIN 1090217, BBL 1007120036",
+      "use": "Short return against generated command 116 at northeast corner.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
