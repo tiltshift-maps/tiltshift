@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/124-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "124 Hudson Street condominium at Ericsson Place, one 2000 RM building per PLUTO. Eight-edge L, 33.12 m along Ericsson, 43.66 m along Hudson, rotated -7.48 degrees. NYC footprint corners rounded to centimetres in facade axes. Level 3 command 217 anchor (0.01,-0.02) alone in 3 m square. Registered roof faces fall about 0.24 m east and 0.89 m south in those axes. Moved tiers back to footprint, simplifying small jogs. Main roof planes 22.4, 26.1, 29.4, 33.6 and 36.8 m (119 ft footprint field is 36.27 m). Merged 26.0 return with 26.1, retained east 22.8 and 31.1 m steps. South meets custom 122 Hudson near y -25.60 to -25.615, within about 2 cm of projected face. East x 20.725 meets planned 39 North Moore along 8.35 m. Its temporary generated wall starts near x 20.95 to 21, leaving a 0.23-0.28 m gap, no intrusion or cut. Estimated window sizes, pitches, shop doors, dark ornamental panels, tie rods, cornice profiles, chimney details, terrace parapets, glazing and mechanical arrays. Garden bays and recessed elevations inferred. Photos used by eye only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 954128, BIN 1002166, BBL 1001907506",
+      "use": "Target location, outline, 119 ft roof field and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001907506",
+      "use": "Address, class, year and nine floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 954128, BIN 1002166, BBL 1001907506",
+      "use": "Level 3 tile -3_-5 command 217 anchor, roof polygons and heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 287021, BIN 1002163",
+      "use": "Check shared edge at 39 North Moore.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 287021, BIN 1002163",
+      "use": "Check generated party wall at command 222 against planned adjoining lot.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bksk.wpenginepowered.com/wp-content/uploads/2014/11/124Hud_NrthFacade-1024x820.jpg",
+      "use": "BKSK Architects, 2014 upload path, capture undated. Eight Ericsson bays with dark interstory panels, pale capitals, strong belts above retail and fifth floor, receding upper levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bksk.wpenginepowered.com/wp-content/uploads/2014/11/Front-971x1024.jpg",
+      "use": "BKSK Architects, 2014 upload path, capture undated. Corner detail with suspended canopies, tripartite sash, exposed tie plates and chimney pipes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marxrealty.com/wp-content/uploads/2024/12/124-hudson-street-15-523x523-1.webp",
+      "use": "Marx Realty, 2024 upload path, capture undated. Long Hudson elevation changes after two loft bays to punched brick openings and paired upper lights. Banded stone storefront supports."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marxrealty.com/portfolio/124-hudson-street/",
+      "use": "Retail owner confirms corner and nine stories at 124 Hudson Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacommunityschool.com/contact",
+      "use": "Current tenant lists 124 Hudson Street and separately 22 Ericsson Place as two locations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/124-hudson-street-new_york",
+      "use": "Current residential identity, 27 units and nine floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/oec/downloads/pdf/e-deg_materials/manhattan/97DCP068M_Determination_of_Significance.PDF",
+      "use": "1998 City Planning Commission project name ties 124 Hudson to historical block 190 lot 19."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394213–394216 columns 308721–308724. Inside corner garden, stepped east return, perimeter terraces, parallel plant rows along Hudson wing, pale glazed-looking strips across north arm and continuous joint with grey roof to south."
+    }
+  ]
+}

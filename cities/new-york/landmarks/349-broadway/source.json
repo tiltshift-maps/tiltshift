@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/349-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "349 Broadway (93 Leonard Street), single nine-storey corner loft. NYC footprint centered at -74.00431953, 40.71714883, Leonard edge 46.36 m at -30.88 degrees, Broadway edge 8.67 m, west return flares to 10.8 m. PLUTO 29.58 by 159 ft lot and 1915 date are administrative figures. Footprint roof 146.09 ft (44.53 m). Packed CityGML main deck 41.2 m, center 45.4 m, east 43.8 m and rear 43.3 m. Its Leonard edge is about 0.70 m streetward, Broadway end about 0.56 m eastward in local axes and long north edge about 1.38 m inward. Reset perimeter to footprint and adjust raised planes about -0.5,+0.7 m locally to fit. Both levels meet 91 Leonard's custom surfaces at west and along rear and east parts of north wall (up to 0.04 m correction, north y 6.116 to 6.15 and 4.066 to 4.134), leaving central court. No cuts. 3 m square mask around command 37 anchor (0.02,0.02), next anchor about 18 m away. Estimated Leonard rhythm, floor spacing, entrance locations, plain shop fascias, finishes, escape, courtyard openings and mechanical details. Rear tank estimated to 47.25 m. No photo measurements or image assets. Final compressed meshes: 9,749 triangles / 4,763 bytes close and 2,835 triangles / 2,433 bytes overview. Frame 332, pitch 43 and bearing -36 keep the Broadway corner and sidewalk visible past the tower across Leonard.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 849573, BIN 1001910",
+      "use": "Survey center, wall outline, orientation, roof height and replacement extent.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740037",
+      "use": "Address, single building and nine floors, lot dimensions as cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 849573, BIN 1001910",
+      "use": "Roof planes and heights in tile 3/-2_-5 command 37, anchor and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWACQTpFi1PKu0GAlj0PEKXA6AO0b6iNPlLfd2K9gWW735vmyefuyPuKeLbj93QmjVI7ejXv6wtJ27ZZRWUcsZm2a3WMFeNWbm7VemtIxStIONx8Bdu_sbjevQECzXDfYIZzTc/s1600/743642-Large.jpg",
+      "use": "Emporis, 2009 Nikon photograph 743642 via New York Geschichte. Three Broadway bays, tall divided glazed base, buff masonry and keyed lintels, long grouped Leonard elevation with central iron escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2017/06/91-Leonard-adjacent-wall.jpg",
+      "use": "Tribeca Citizen, 2017, north side of 349 during adjoining construction. Matching three round-headed attic windows, dark sash, stepped party wall with patched brick and courtyard windows, rear wood tank and front antennas."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/93-leonard-street-new_york",
+      "use": "StreetEasy building record accessed 2027. Confirms alias 349 Broadway, nine floors and separate entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/1001740037/",
+      "use": "PincusCo 2026 financing at 349 Broadway confirms continued lot identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 Orthos, level 20 columns 308733–308736 rows 394226–394229. Narrow roof on northwest corner, light Broadway equipment area beside larger neighboring fan plant, tan central raised rectangle with vents, darker rear service area and circular tank at widened end."
+    }
+  ]
+}

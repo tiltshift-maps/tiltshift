@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/131-watts-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "131 Watts Street / 466 Greenwich Street, Samuel Wilde’s Sons & Co. Building. PLUTO and BUILDING agree on 1900, used over secondary dates. Six floors. City scale projection gives 18.682 m along Watts at -7.717 degrees, 7.905 m on Greenwich, southwest notch 2.068 by 1.761 m. Rounded west edge to x -9.548 against Fleming Smith Warehouse (projected survey conflict 0.012 square metres, within a centimetre of common face). Kept south survey edge at y -4.030 against planned 464 Greenwich. Generated commands 109 and 111 share endpoints within 3 cm of that line, with about 1 cm temporary intrusion at west and 3 cm gap east. Neither lookup uses CityGML. Two metre square mask encloses only 111 at origin, 109 anchor 7.81 m south. No cuts. Interpreted 86 ft (26.21 m) as upper parapet/guard height, with estimated roof terrace at 25.24 and setback enclosure to 27.58 m. Storefront, floor spacing, sash, arches, bands, service units, roof openings and terrace geometry estimated by visual comparison. Rear party faces simplified.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 30538, BIN 1002922",
+      "use": "Corner outline, origin, angle, mask and 86 ft roof. Base BBL 1002240026, MapPLUTO BBL 1002247501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002247501",
+      "use": "131 Watts Street, six floors, 1900, class RM.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 435402, BIN 1002923",
+      "use": "464 Greenwich Street shared south boundary and mask exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2024/01/the-samuel-wildes-sons-co-building-466.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2024. Historical building name, Baylies attribution and 466 Greenwich corner identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWnrLAc_lHHyv9QpB6OrtbzA7hFrhMp0IbueXj7SAp4HpGiKZ1t-zv4cQdNmf0reVelkyDEjRuqg3TVaZAuB-gUw7Qjp5WhMPIgPFDTWq9Oca1rAz57m3cydlc8slZeCEExjzQDter8J7Fi87zJVkxwOf9sKjzPsD4SHYlLp97tOBhvLU6MV5BoAKrMr8/s1100/IMG_3728.jpg",
+      "terms": "reference-only",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2024, capture date unknown. 131 visible over western portal. Three barred windows, stone banding, two shop bays on Watts and 2-3-2 arched crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtrYqq6Es9eV4CtfURgMNHEZ1eDhEyOnyiBzb52LQ8S7bqygQkTUChpdgddmJ40BAwMv3u9t_Qkcf4mzBpC-i6qM6GQrjlHDHZSWE_KJ9xwEkdnH_GfYl1liWzDrPB3CtwdPm24GOekCc0sWxFZl3WK4gmMbVVy3-XIDISrTv4QtCNoUBLJmM9-n-aG24/s1100/IMG_3727.jpg",
+      "terms": "reference-only",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2024, capture date unknown. Three Greenwich bays above raised corner retail with railing. Higher cornice than contiguous brick row to south, pale gabled warehouse west."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/87/87b3e142f21ce1b3f8456e737871c9eb1721b0e1/131-watts-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, undated older photograph. Corner pier and arched windows above earlier dark awnings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/tribeca/131-watts-street/5527",
+      "terms": "reference-only",
+      "use": "CityRealty, updated 2025. Condo and roof terrace, lists 133 Watts as alternate address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/homedetails/466-Greenwich-Street-Unit-Corner-Retail-Space-Manhattan-NY-10013/20ZA32_pid/",
+      "terms": "reference-only",
+      "use": "Compass retail listing confirms 466 Greenwich / 131 Watts dual frontage."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394200–394202 columns 308718–308720. South of Watts and west of Greenwich, dark elongated inset roof, pale strip and eastern patch, clustered service shapes west, adjoining lighter roof south. Visual check only."
+    }
+  ]
+}

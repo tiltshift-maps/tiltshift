@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/25-north-moore-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Atalanta, 25 North Moore Street. Single 1924 warehouse converted to lofts. 33.304 by 22.850 m footprint rotated -7.474 degrees, collinear survey points merged. Command 239 anchor within 0.02 m of origin, 3 m square replacement only. CityGML outer edges locally displaced +0.24 east and -0.89 north, corrected to footprint including simplified upper steps at 57.2, 60.1, 61.1 and 64.3 m (211 ft check). West x=-16.652 meets pending 27 North Moore along full depth. Its temporary command 228 extends to -16.45 through -16.38 (0.20–0.27 m intrusion, roofs 39.8–50 m), no cut. North y=11.425 matches First Precinct wall within rounding, keep small projecting corner trim. No other structures replaced. Estimated storey division, canopy and entry proportions, pier profiles, palette, terrace surfaces, planting and equipment. West exposure above adjoining roof inferred. Blank surfaces replace graphics. No photo measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 283809, BIN 1002160",
+      "use": "Outline, alignment, 211 ft height check, construction date and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001907505",
+      "use": "25 North Moore Street, one building, 17 floors and conversion history.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 283809",
+      "use": "Tile -3 -5 command 239 roof levels, setbacks and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 166925, BIN 1002167",
+      "use": "27 North Moore shared west boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 166925",
+      "use": "Command 228 temporary overlap and roof heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 265947, BIN 1002168",
+      "use": "Check rear party line at First Precinct against local custom mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f9/f9f291aa3ab3ffaf410057e838fdb10d57296a65/the-atalanta-25-north-moore-street-00.jpg",
+      "use": "CityRealty, year unknown. Varick view beside station house, four bays on short face, five across long face, arch heads below two square-headed rows, stepped crown and small pediment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/50/508a898c2bef25cd24ab8ae562a17ba8f0aefe9f/the-atalanta-25-north-moore-street-02.jpg",
+      "use": "CityRealty, year unknown. North Moore entrance elevation, five individual suspended glass canopies, centered lobby, raised flanking platforms, two levels of industrial grids and tripartite loft windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5d/5d095bce7c210df02005b858b903897ec15fd596/the-atalanta-25-north-moore-street-03.jpg",
+      "use": "CityRealty, year unknown. Terrace with timber platform, dark open slatted pergola, light parapet and dense planter borders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/the-atalanta-25-north-moore-street/review/5438",
+      "use": "CityRealty identifies the former Merchants Refrigerating Company warehouse, conversion and arched floor 14."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/atalanta-condominium",
+      "use": "StreetEasy confirms current condominium identity and address aliases 17–25 N Moore and 15–17 Varick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 Orthos L20 columns 308725–308727 rows 394215–394217. Corner tower immediately south of shadowed precinct, central dark terrace and pergola between pale side roofs, irregular north service volumes, distinct from west loft."
+    }
+  ]
+}

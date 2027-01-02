@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/16-desbrosses-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original six-storey through loft. Footprint projected at -7.47 degrees measures 10.27 by 53.83 m, consistent with PLUTO 33.83 by 175.58 ft. Simplify millimetre deviations to straight edges. CityGML command 139 anchor (-0.01,0.02) in local metres alone in 2 m mask. Shift roof boundaries roughly -0.23 x and +0.88 y to register to NYC footprint. Eight heights 21.2 to 28.6 m in preference to single 88 ft roof attribute. Keep east line x 5.135 despite 0.22 m clearance to offset generated command 101. West x -5.12 to y 0.59 fits 465 Greenwich custom face (-5.127 to -5.120 in both meshes, 25.2 and 8.1 m tiers) within 7 mm. Continue x -5.13 matching planned 123 Watts from y 3.66 to 26.915. Generated 106 temporarily extends here to x -4.87 and y 2.79, up to 0.26 m intrusion, no clipping. Roof garden, skylights, equipment, terrace guards and penthouse openings estimated. Window proportions, floor spacing, color, vents and grille details interpreted by eye. Watts opening pattern approximate. No lettering or photo content reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 301756, BIN 1088434",
+      "use": "Through-block footprint, center, bearing, roof check and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002257502",
+      "use": "Six floors, 1940, RM, address and dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 301756, BIN 1088434",
+      "use": "Eight survey roof planes and replacement anchor, tile -3_-4 command 139",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102722, BIN 1002930",
+      "use": "123 Watts shared wall only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102722, BIN 1002930",
+      "use": "Temporary generated intrusion check, command 106",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579729, BIN 1002932",
+      "use": "East wall separation check, command 101",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5e/5ef4fdc5ee40163c9eb5183e36409509cd159c0c/16-desbrosses-street.jpg",
+      "use": "CityRealty exterior photograph, year unknown. 16 over right door, pale brick, two dark entrances, central frosted bay, vents and shallow sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/b42599ab-deac-4661-93e0-949b67b912cc",
+      "use": "Michael Bhagwandin, Just Sold at 16 Desbrosses, photo year unknown. Red fire escape neighbor west, low white neighbor east. Six panes per regular row and offset mullions across three upper registers, louver over center bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394200–394204 columns 308719–308722. Green L on Watts side with light roof and skylight, eastern equipment, dark transverse rise behind south terrace, long dark roof next door east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/56354925/16-Desbrosses-St-New-York-NY-10013/",
+      "use": "PropertyShark address cross-check, 119–121 Watts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/7794450-16-desbrosses-street-1n",
+      "use": "StreetEasy 1N confirms 121 Watts and translucent garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecatrust.org/wp-content/uploads/2014/07/North-Tribeca-Extension.7.6.pdf#page=104",
+      "use": "Tribeca Trust 2014, image 111 description for paired loading doors at 121 Watts. Adjacent 14 Desbrosses is separate."
+    }
+  ]
+}

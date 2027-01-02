@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/71-leonard-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "71 Leonard Street, Tribeca East. NYC footprint 7.595 by 29.276 m at -30.87 degrees, roof 78.91 ft (24.05 m). PLUTO lists 24 by 95 ft, one five-story building. Survey anchor (-0.013,0.011) within 2 by 3 m mask, nearest adjacent anchors x=-11.26 and +7.50 outside. Tile 118 CityGML has main and rear roofs 24.9 and 8.8 m, rear step about 2.94 m deep. Corrected its roughly +0.56 x, -0.73 y offset into footprint coordinates, using the footprint roof for the flat main deck. Both meshes keep Leonard at y=-14.638 and the common 69 line x=-3.794 to -3.799 through y=6.012. Generated 117 runs from -3.789 to -3.830 there (temporary intrusion about 5 mm at front and clearance about 3 cm at back). No cuts. East edge extended about 0.56 m from surveyed x=3.80 to meet existing 73 Leonard mesh in both levels (x=4.345 by front trim, 4.355 to 4.370 on wall and rear wing). Retain full surveyed rear depth. Estimated floor breaks, recessed sash and arch profiles, pilasters, cast iron details, escape and colors. Rear windows and extension glazing schematic. Skylight, vent, chimney, parapet, roof enclosure dimensions and placement estimated, highest cap 26.49 m. No tank on this roof. No lettering. Public photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 31891, BIN 1001890",
+      "use": "Placement, outline, frontage and roof datum for 71 Leonard Street, BBL 1001740010.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740010",
+      "use": "71 Leonard Street, BIN 1001890, DOITT 31891. One five-story C7 building, 1866, altered 1978.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 31891, BIN 1001890",
+      "use": "3/-3_-5/118 roof divisions, comparison of registration and heights against footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 677173, BIN 1001891",
+      "use": "69 Leonard Street common boundary and generated anchor check, 3/-3_-5/117.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.avisonyoung.us/properties/71-leonard-street",
+      "use": "Avison Young listing, accessed 2027. Confirms 71 Leonard, five stories, mixed use, cast iron, 1866 and 1978 alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/cf/cf6c57e202570aa4075b122a572b296309522d8e/71-leonard-street.jpg",
+      "use": "CityRealty, 71 Leonard Street, undated photograph on page updated 2025. Frontal upward view shows three bays, four upper tiers with low curved heads, central fire balconies, two round shop columns and dark bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.sharplaunch.com/v2/client-10/371e76d9a3c0367/1920w/20260416_71LeonardSt_4166_EDIT.png",
+      "use": "Avison Young via SharpLaunch, April 2026 by filename. Oblique street photograph confirms pale pilasters, teal ironwork and grille entry, right-hand drop ladder, air conditioners on left, exposed brick over lower 69 and distinct adjacent pedimented 73."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.sharplaunch.com/v2/client-10/e539cae6b804e46/1920w/20260416_71LeonardSt_4260.jpg",
+      "use": "Avison Young via SharpLaunch, April 2026 by filename. Roof view shows light membrane, low pitched glazed hatches, brick stack, side railing, vents and pale bulkhead. Tall tank beyond party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.sharplaunch.com/v2/client-10/99acb6de04d6468/1920w/20260416_71LeonardSt_4283.jpg",
+      "use": "Avison Young via SharpLaunch, April 2026 by filename. Inside looking out, grille and tall transom over entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.sharplaunch.com/v2/client-10/b8527ad560e35bb/1920w/20260416_71LeonardSt_4293___EDIT_2.png",
+      "use": "Avison Young via SharpLaunch, April 2026 by filename. Deep commercial space with rear overhead glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20, columns 308730–308733 rows 394224–394226. Narrow white roof between lower irregular corner property and dark roof of 73. Front and eastern raised blocks, scattered dark skylights and light rear strip. Qualitative only."
+    }
+  ]
+}

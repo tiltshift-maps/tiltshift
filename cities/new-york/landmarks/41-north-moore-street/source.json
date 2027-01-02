@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/41-north-moore-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1903 six-storey store and loft, now condominium. Footprint projected at city scale gives 6.088 x 21.38 m, -7.47 degrees, front y -10.69. PLUTO lot 19.75 x 75.42 feet is not the building outline. 78 ft taken as 23.77 m parapet with estimated 23.18 deck, 23.49 projecting cornice and 24.53 m maximum fittings. Both meshes follow x 3.043 to pending 39. Tile -3/-5 command 222 has a temporary gap, not intrusion (x 3.27 to 3.31, front 0.86 m too far south). West follows both compiled 122 Hudson walls at -3.065 over y -10.14 to -0.76, 2 cm beyond nominal line, returning to -3.045 at front pier with trim inset around neighbor relief. Command 220 anchor (0.026,-0.005) alone inside 2 x 4 m replacement. No clipping. Floor divisions, colors, metalwork, sash, shop and platform, rear and exposed west opening distribution, roof fittings and heights above deck estimated. Stylized rail loops and stairs. No signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 966439, BIN 1002164",
+      "use": "Target plan, orientation, center, replacement anchor check, 78 ft roof and construction date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001907507",
+      "use": "Target address, six floors, condominium class, lot dimensions and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 287021, BIN 1002163",
+      "use": "Check east party line with planned 39 North Moore.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 287021",
+      "use": "Check generated east neighbor roof offsets only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 784176, BIN 1002165",
+      "use": "West adjacency check via 122 Hudson existing mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=319",
+      "use": "NYC LPC Tribeca West report pp. 312–313. Block 190 former lot 13, Kastner for Bearns, historical internal link to 43–47 North Moore (122 Hudson), rectangular fifth-floor triple, brick and iron, rear and side windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/41-north-moore-street/53131",
+      "use": "Current condominium identity and six floors. Prefer LPC and NYC records to listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a9/a9aebde01dd6513c8193ba22a1a6d991bf3b280f/41-north-moore-street-00.jpg",
+      "use": "CityRealty 41 North Moore exterior, capture year unknown. Wood framed storefront, west doorway, three dark awnings and platform rails under suspended canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://6tocelebrate.org/wp-content/uploads/2014/01/6-122-Hudson-Street.jpg",
+      "use": "Historic Districts Council Six to Celebrate, 2013. Oblique corner view shows the narrow adjoining escape bay with its own dark projecting crown between the arched corner loft and taller eastern loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tribeca_Manhattan_July_2022_110.jpg",
+      "use": "Wikimedia Commons, Tribeca Manhattan July 2022 110. Pale scrolling fire galleries with short lowest landing, sloped stairs, straight iron lintels and buff brick immediately right of the plugged central sash of 122 Hudson."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394215–394217 columns 308722–308724. Narrow deep strip just east of broad gray corner roof, dark rear, lighter longitudinal feature and small clustered boxes toward street interpreted as raised cover and mechanical units. Exact equipment and division in shadows uncertain."
+    }
+  ]
+}

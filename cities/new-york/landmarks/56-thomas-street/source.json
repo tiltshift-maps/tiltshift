@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/56-thomas-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "56 Thomas Street, also listed as Thomas Street Condominiums. BIN 1001618, DOITT 170337, BBL 1001477503 (base BBL 1001470025). The short side of the projected NYC outline is 8.13 m and depth 30.84 m at -30.86 degrees, versus nominal PLUTO lot dimensions 25 by 100.58 feet. At both scales retain the footprint street and rear lines at local y +/-15.42 m. Command 31 is displaced about +0.58 x and -0.74 y in local axes. Fit across the block to x 4.662 on the actual 129 Duane / 54 Thomas wall in both meshes and x -3.455 to -3.506 along command 50 at 58 Thomas, shifting the raw sides about +0.60 m along the street. No planned adjoining lots. The 2 by 3 m mask takes only 31 at (0.032,-0.015), clear of 50 and 28. No cuts. Use CityGML 3.9 m rear extension, 23.4 m main deck and 26.7 m curved roof instead of uniform 86 ft (26.21 m). Register roof breaks to the frontage. Highest roof lights reach 26.97 m. Estimated floor spacing, three-bay divisions, ironwork and ornament, stairs, rear glazing, roof lights, terrace finishes, HVAC, colors and occupancy. No image measurements or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 170337, BIN 1001618",
+      "use": "Subject outline, center, orientation and 86 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 170337, BIN 1001618",
+      "use": "Subject roof tiers, rear step, curved penthouse and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962168, BIN 1066414",
+      "use": "Identify west neighbor at 58 Thomas",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962168, BIN 1066414",
+      "use": "West interface to generated command 50",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 535989, BIN 1001605",
+      "use": "Identify 54 Thomas through lot at 129 Duane",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 535989, BIN 1001605",
+      "use": "East registration check against command 28 and its custom replacement",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001477503",
+      "use": "56 Thomas Street, 1898, six floors, six residential units, lot dimension check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2b/2babd72eaee2d144cdb2f9e6294101845bd6e272/56-thomas-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, 56 Thomas Street street photograph, capture year unknown. Buff side piers, dark swag spandrels, pronounced light belt above second floor, central double doors with frosted glass and transom, deep bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/3b/3bd550e8d3730275e5138f29ccaa4d35dcb2265f/58-thomas-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, view along the row from 58 Thomas, capture year unknown. Immediately left of numbered 58 is the matching narrow three-bay facade with five rounded iron platforms above the right-hand opening, shallow steps and handrails."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308725–308727 rows 394228–394231. Pale hooked roof and curved front to the addition, dark rectangular roof light, open terraces fore and aft, paired features toward rear and small equipment near street between darker roofs. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1712.pdf#page=141",
+      "terms": "reference-only",
+      "use": "NYC LPC Tribeca South report, 56 Thomas entry. Quinby & Broome, six-story Renaissance Revival loft, buff brick, cast iron and terra cotta, three openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://archinect.com/aastudio/project/56-thomas",
+      "terms": "reference-only",
+      "use": "AA Studio description confirms small penthouse addition with terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/56-thomas-street-new_york",
+      "terms": "reference-only",
+      "use": "Current residential identity, full-floor lofts and north-facing windows at 56 Thomas."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.zillow.com/b/thomas-street-condominiums-new-york-ny-97QtmF/",
+      "terms": "reference-only",
+      "use": "Building listing alias Thomas Street Condominiums at 56 Thomas St."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 67413, BIN 1001622",
+      "use": "Camera clearance against the opposite wall of command 32 at local y about 26.14 m",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

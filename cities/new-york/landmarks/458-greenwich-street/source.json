@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/458-greenwich-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "458 Greenwich Street, block 224 lot 30. LPC dates this Dixon store and loft to 1883 versus NYC tables' 1920. PLUTO S4, one five-story mixed-use building, four apartments. The Greek and later North Bar occupied its storefront, distinct from Estancia at 460 and Fouquet's at 456. No tenant branding assumed. Projected footprint 7.743 by 22.579 m at -7.717 degrees, ignoring redundant collinear vertices and inconsistent tabular area. Roof 62.37 ft gives 19.01 m maximum including coping, estimated deck 18.53. Both meshes fit hotel wall y=-3.870 to -3.762 from front to rear, moving rear south corner inward 0.109 m. East frontage stays at x=11.29. North remains on common y=3.872 footprint with pending 460. Generated 105 varies from 0.025 m intrusion at front to 0.006 m gap behind due to tile rounding. No CityGML join or buildingCut. Tile -3/-4 command 104 local anchor (-0.019,-0.022) alone in 2 m square, 105 and 103 well clear. Floor levels, relief, door and sash divisions, rear fenestration and shadowed roof fixtures are estimates. Only 458's half of common landings represented, leaving stair runs beyond party line to 460. Frame 320 and 39 degree pitch clear the opposite warehouse. Detail 4335 triangles / 2800 compressed bytes, overview 2094 / 1793. Two of twelve Greenwich upper bays lit in both.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 424524, BIN 1002926, BBL 1002240030",
+      "use": "458 Greenwich outline, orientation, placement, roof datum and command 104 mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002240030, DOITT 424524, BIN 1002926",
+      "use": "458 Greenwich lot label, class, five floors and building count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 261288, BIN 1002925, BBL 1002240029",
+      "use": "460 Greenwich shared north edge and command 105 clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1296736, BIN 1002927, BBL 1002240032",
+      "use": "Hotel on 454–456 Greenwich, command 103 and common south wall checked against both existing custom surfaces.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.storyblok.com/f/287000/2000x1333/9271a60b69/new-york-fouquet-s-facade-galerie.jpg",
+      "use": "Barrière Hotels, street photo, year unknown. Immediately north of hotel, three tall windows per floor, pale continuous lintels and sills, recessed panels, projecting dark-edged bracket cornice, cream base and black shared landings with flights to north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2022/04/North-Bar-Katie-Al-and-Stacey.jpg",
+      "use": "Tribeca Citizen, April 2022 street portrait outside North Bar. Wood surround and deep sill at display glass, ivory fluted iron jambs with raised bands, grille below window."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/2026/07/31/north-bar-is-closing-for-the-summer-and-will-reopen-as-something-new/",
+      "use": "Tribeca Citizen 2026 locates former North Bar and The Greek at 458 beside Estancia 460 and reports closure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=70",
+      "use": "NYC LPC Tribeca North report p.65 identifies 458, lot 30, Dixon and New York Mills history, paneled piers, terra cotta and shared escape at northern openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 rows 394201–394203 columns 308717–308720. North-up. Narrow flat roof in shadow immediately north of L-shaped hotel, darker rectangles along roof and raised-looking patch toward Greenwich. Distinct from brighter 460 roof and its large skylight."
+    }
+  ]
+}

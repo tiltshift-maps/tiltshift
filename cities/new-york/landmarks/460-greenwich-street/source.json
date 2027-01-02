@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/460-greenwich-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "460 Greenwich Street, 1897 Baylies loft between 458 and 462. NYC photogrammetric corners projected in pack metres give 7.578 m frontage by 22.579 m deep, long axis -7.717 degrees, roof 64.57 ft (19.68 m). Used the polygon over PLUTO's nominal 25 by 79 ft building dimensions and inconsistent shape_area attribute. No CityGML offset indicated. Both meshes meet both planned lots at footprint lines. Tile -3_-4 commands 104 and 107 temporarily intrude by about 0.006 m at the back (about 0.012 square metres each) from grid rounding. No cuts. 1.6 m square mask contains only command 105 at local east/north +0.013,+0.014 m. Custom 454 wraps behind with clearance. Model shows the documented Estancia frontage and just the 460 portion of the joint escape. Estimated floor spacing, sash, ironwork including stair runs, molded cornice, colors and unseen rear openings. Pale roof with inferred rear stair house (estimated maximum 21.99 m), low deck, rooflight and mechanical boxes. Deck extent and post-renovation details uncertain. Photos used for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 261288, BIN 1002925",
+      "use": "BBL 1002240029, target polygon, center, rotation, mask and 64.57 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002240029",
+      "use": "460 Greenwich Street, five floors, 1897, S4, frontage and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 424524, BIN 1002926",
+      "use": "458 Greenwich shared south line and tile anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 11588, BIN 1002924",
+      "use": "462 Greenwich shared north line and tile anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2016/10/Estancia-460-exterior-by-Claudine-WIlliams.jpg",
+      "use": "Tribeca Citizen, Claudine Williams, published 2016. Number 460 over paired glazed doors, pale banded piers, transoms and raised planter boxes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.getbento.com/accounts/4d03d0b7c18bdd6e3db079623ded5f3a/media/JBPnwu49RoKaqyytq7hv_estancia.mainpage.jpg?auto=compress%2Cformat&cs=origin&fit=max&h=1800&w=1800",
+      "use": "Estancia 460 gallery, capture year unknown. Both 460 addresses visible, narrow separate right door, three restaurant bays, red brick, four dark upper openings and escape landing at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_North.pdf#page=71",
+      "use": "NYC Landmarks Preservation Commission, Tribeca North district report, entry 460. Baylies store and loft, flat arches, stone keys and imposts, ornamental brick bands, terra cotta cornice and shared escape with 458."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/460-greenwich-street-new_york",
+      "use": "StreetEasy address and renovated loft use behind preserved masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.renthop.com/listings/460-greenwich-street/5/76628131",
+      "use": "RentHop penthouse description reports a private roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308718–308720 rows 394201–394203. Second narrow roof north of the large corner hotel, bright flat surface between shadowed 458 and tan 462. Rectangular feature forward of center, raised rear south element and small northern equipment. No photo measurements."
+    }
+  ]
+}
