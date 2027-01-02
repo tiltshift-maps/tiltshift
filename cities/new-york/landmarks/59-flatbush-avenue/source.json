@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/59-flatbush-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Seven-storey 1920 through-block offices at 59 Flatbush Avenue with entrance at 98 Rockwell Place. NYC polygon vertices give 138.82 m² despite inconsistent shape_area, street widths 6.21 m Flatbush and 6.09 m Rockwell, sides 21.85 and 24.28 m. Generated corners lie roughly 0.11 m east and 0.92 m south. Keep the surveyed street lines and southern vertices shared with batch model 61 Flatbush. Its projected 0.396 m² intersection includes trim, and the blank sign starts above its 18.2 m peak. Individual preview still has shifted command 201 (1.79,-5.61) across a temporary gap. Replace only 202 (-0.028,0.013) with a 1 m square anchor mask. Leave 96 Rockwell command 203 (-2.84,8.95) intact. Fit north wall to its five rendered south segments with 1 cm clearance before mesh rounding. This registration compromise reduces both frontages by about 0.96 m to 5.25 and 5.12 m respectively and plan to 116.54 m². Both levels redistribute bays and narrow the southeast raised roof. Deck 26.21 m from 86 ft versus generated 26.8 m, raised roof including seams 30.90 m per CityGML. Parapets, segmented cover, HVAC, blank sign, colors, floor spacing, patched brick, door and sash dimensions estimated. Both photos show Rockwell. Flatbush glazing and shopfront are inferred.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 155469, BIN 3059159, BBL 3021060006",
+      "use": "Target BBL 3021060006, plan, placement, roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 155469, BIN 3059159, BBL 3021060006",
+      "use": "BBL 3021060006, command 202 in 3/2_-12, roof tiers and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021060006, DOITT 155469, BIN 3059159",
+      "use": "Target BIN 3059159, DOITT 155469, lot identity, use, age and storeys.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 511205, BIN 3059158",
+      "use": "Shared southern edge with 61 Flatbush.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 511205, BIN 3059158",
+      "use": "Check offset and clearance of command 201.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 113777, BIN 3059160",
+      "use": "Verify full northern party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021067501",
+      "use": "Confirm 96 Rockwell Place next door.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 113777, BIN 3059160",
+      "use": "Command 203 south wall vertices and anchor in tile 3/2_-12 for clearance on the north side of 98 Rockwell.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcobrien.site/wp-content/uploads/2025/04/Rockwell-Pl-Facade-Highlight-E5-Available-1.jpg",
+      "use": "M.C. O’Brien, 2014 camera metadata, published 2025. Six unequal sash pairs, blank left bay in reddish brick, dark stone entry with overhead grille, sign on exposed side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4f/4fc64804eccd2167ff5af771412d263848b49165/rockwell-place-96-rockwell-place.jpg",
+      "use": "CityRealty 96 Rockwell exterior, capture year unknown. At left, 98 has contrasting door leaves, pale sills, dark upper louvers and aligned cornice beside buff factory frontage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/CfNTGy4CWjtU8UtFYA-u5OHJvet7VCHwmeGSwDkL_dA/document.pdf#page=1",
+      "use": "M.C. O’Brien 2025 office offering associates both street addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/59-flatbush-avenue-3059159",
+      "use": "BuildNYC permit history reviewed through 2026, ongoing use, roof HVAC replacement and signage context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/181664/59-Flatbush-Ave-Brooklyn-NY-11217/",
+      "use": "PropertyShark 2026 office listing history and alternate Rockwell address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 rows 394341–394343 columns 308806–308808. Dark narrow through roof between taller complex and two light roofs, dark divisions toward Rockwell, light equipment near middle. Visual observations only."
+    }
+  ]
+}
