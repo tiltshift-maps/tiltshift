@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/23-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "23 West 23rd Street, the former Stephen A. Main dwelling, a separate four-story commercial building next to 200 Fifth Avenue. NYC projected corners give 7.647 by 27.73 m at -28.92046 degrees, centered on their mean. PLUTO 1862, altered 2014. Footprint roof 61.13 ft (18.63 m). Tile 3/0_0 command 190 gives 18.8 m over the front 19.97 m and 6.7 m behind. Moved surveyed tiers about -0.55,+0.74 m in facade coordinates to match footprint on both levels. Pale deck at 18.57, crown 18.80, extension deck 6.70 plus low coping. Rounded walls x -3.824 and +3.822 to meet planned 25 and custom 200 Fifth respectively. Both eastern meshes have wall x 3.822 and trim to 3.787 at the frontage, kept our trim inside 3.78. Western command 189 temporarily projects 0.54–0.58 m inward and 0.73 m streetward, to be replaced separately. No cut. A 2 m square catches only 190 at (-0.009,-0.027), nearest other anchor 189 at (-7.674,0.665). Estimated story divisions, relief, finishes after restoration, shop sidelights, hidden rear windows, seams, parapets and small service caps in roof shadow. Original simplified ornament. Occupied bow bay three and third-floor bay two of twelve front upper lights, two of nine rear. Same selections at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273032, BIN 1015582",
+      "use": "Target footprint, rotation, placement, roof check, mask and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008250029",
+      "use": "Parcel identity, class, floors and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273032",
+      "use": "Two survey roof levels and depth of front range, command 190.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 841924, BIN 1015581",
+      "use": "Check common western boundary with 25 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 841924",
+      "use": "Check temporary generated overlap at west, command 189.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 879–880, block 825 lot 29. Main dwelling, commercial alterations, bowed second floor, upper sash and bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:23_%26_25_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 15 June 2011. Right-hand building beside numbered 25. Four bowed lights, four sash per upper row, twelve panel apron, five consoles and grouped arches. Old shuttered shop superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:25_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, January 2014. Partial view of 23 behind scaffolding at right showing darker trim and contrasting spandrel beside arched-window neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.prismic.io/eataly-us/aL7-pmGNHVfTOyjP_Gelateria_06.jpg?auto=format%2Ccompress&w=950",
+      "use": "Eataly US, La Gelateria Flatiron opening photo, 2025 publication context, capture year unknown. Left photo shows central bronze glazed pair, narrow sidelights, dark awning and pale fascia. No graphics reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://appetitomagazine.com/news/la-gelateria-di-eataly-by-patrizia-pasqualetti-opens-in-nyc-flatiron",
+      "use": "Appetito, 2025. Confirms La Gelateria di Eataly at 23 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308774–308776 rows 394130–394132. Narrow pale front roof east of 25 with transverse division toward dark rear, deep shadow from larger Fifth Avenue block. Equipment indistinct."
+    }
+  ]
+}
