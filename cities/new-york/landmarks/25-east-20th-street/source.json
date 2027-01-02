@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/25-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "No. 25, the four-storey altered dwelling now listed by Devoción Flatiron. NYC footprint vertices give 6.110 by 21.931 m at -28.933 degrees around the bounds midpoint, area 134.0 m². Used the polygon rather than the inconsistent area attribute. PLUTO gives 20 ft frontage, S3 and 1844. Footprint roof 51.41 ft (15.67 m). Used the more detailed CityGML tiers of 16.4 and 5.2 m, translating their local registration about -0.55 m across and +0.74 m back to the plan, yielding the step at y=5.20. Both levels meet planned 23 and 27 on the footprint sides at ±3.055 m. Temporary generated 23 projects about 0.54–0.57 m inside the west side, generated 27 leaves about 0.55 m east. No cuts. Rear custom 24 East 21st clears by 1.13 m. A 1.4 m square mask contains only command 0 near (-0.02,-0.02). Estimated floor divisions, sash proportions, bow projections, brick and joinery colours, rear bays, flue, roof light and vent fittings (maximum 17.94 m). Earlier photos show parts of the facade under different tenants. Current paint and any recent alteration details are uncertain. Two of nine upper rear windows and one of six upper street windows lit plus one shop door at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "target footprint and shared boundary verification",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "target roof sections and registration check in tile 3/0_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 44549, BIN 1016202",
+      "use": "west footprint and shared boundary verification",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 44549, BIN 1016202",
+      "use": "west roof sections and registration check in tile 3/0_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 828695, BIN 1016204",
+      "use": "east footprint and shared boundary verification",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 828695, BIN 1016204",
+      "use": "east roof sections and registration check in tile 3/0_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490021",
+      "use": "No. 25 address, age, class, frontage and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2014/04/27-east-20th-street-1.jpg",
+      "use": "Commercial Observer, published April 2014. No. 25 at left of numbered 27. Salmon brick, stepped cornice, pale lintels over two upper tiers and pale angular projecting shop bay. Partial view, capture date unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.sideways.nyc/4ewUNhMaD7pw8ij1APeEiK/global-home-1.jpg",
+      "use": "Manhattan Sideways, Global Home, June 2015 visit, exact capture date unknown. Street closeup of 25 with dark moulded display frame, broad glass, recessed left entry and tall transom under dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sideways.nyc/discover/4TcpUaHXoijgFfhtljeVPM/global-home",
+      "use": "Manhattan Sideways identifies the former Global Home storefront at No. 25."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.devocion.com/pages/devocion-cafe-flatiron-district-new-york-ny",
+      "use": "Devoción Flatiron current cafe address and opening hours at No. 25."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/25-east-20-street/",
+      "use": "PincusCo confirms parcel identity, 2025 sale and 2026 alteration filings. Completion unconfirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 668–669, block 849 lot 21. Early 1840s Rowe dwelling, 1889 shop alteration, paired entrances, canted casements, three sashes per upper floor, east chimney."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394142–394144 columns 308778–308780. Pale rectangular roof with clear street end, darker features around middle and west edge, shadowed lower rear behind. Taller west roof and separate similar light roof east. Visual comparison only."
+    }
+  ]
+}
