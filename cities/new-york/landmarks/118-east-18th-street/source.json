@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/118-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "118 East 18th Street, Henry T. Ingalls House (also Ingals, Sarah Feldman House), eight-unit brownstone. Historical accounts date it to 1868 despite 1900 in NYC records. Five levels including garden. NYC footprint polygon in city metres at -28.98 degrees gives 7.79 by 20.39 m with 2.28 by 4.81 m SE recess, about 148 m\u00b2 (ignored inconsistent area field). PLUTO gives 25 by 64 ft building on 25 by 92 ft lot. Relative to that polygon, tile 131 sits roughly +0.56 X and -0.74 Y. Keep front Y 9.615 and rear -10.78/-5.97. Fit both meshes to custom Annex east wall X -3.11 (through Y 8.36, height 16.2) instead of -3.69, and to command 129 west face X 4.615/4.635/4.65 instead of 4.10, moving notch return from 1.82 to 2.37. No cuts. Only command 131 anchor (0.008,0.014) inside 1.5 m replacement. Deck uses 61.57 ft (18.77 m) footprint roof. CityGML 20.6 and 22.8 m irregular diagonal split uncertain against shadowed aerial, use 20.6 as peak on estimated narrow enclosure both levels. Roof vents, lights, enclosure, rear openings, floor spacing, colors, ironwork, AC units and depths of trim approximate. City of New York geographic data. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 622183, BIN 1017859, BBL 1008730061",
+      "use": "NYC photogrammetric footprint, frontage, rear notch, orientation, location and roof elevation above grade.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008730061",
+      "use": "NYC DCP address, five floors, residential class and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 622183, BIN 1017859, BBL 1008730061 (3/0_-1/131). East contact DOITT 830455, BIN 1017858 (129). West contact DOITT 459035, BIN 1080798 (92).",
+      "use": "NYC CityGML roof comparison and party lines, checked against the shipped Guardian Life Annex mesh on the west.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:118_East_18th_St.jpg",
+      "use": "Beyond My Ken, 2010 street photo. Tall tripartite parlor sashes, right-hand arched former door and balcony over lower entry, barred garden windows, projecting AC boxes. Ingals spelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/fc/fcaf8bece4755ce84e9f9ca30bd7f0b004987b8f/118-east-18th-street.jpg",
+      "use": "CityRealty building 1075, 118 East 18th Street, photo year unknown. Three bays, reddish brownstone, stepped hoods and sill brackets, dark paired cornice consoles, pale neighbor left and silver Annex right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/118-east-18th-street/1075",
+      "use": "Address for CityRealty facade photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2021/08/the-1868-henry-t-ingalls-house-118-east.html",
+      "use": "Daytonian in Manhattan, 2021. Henry T. Ingalls House, brownstone, 1868."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/118-east-18-street-new_york",
+      "use": "StreetEasy address and Sarah Feldman House alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/118-east-18-street-new_york/1",
+      "use": "August 2026 garden apartment rental confirms continuing residential use at 118."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308782\u2013308784 rows 394152\u2013394154. Narrow gray roof between broad Annex with fan banks and deeper shadow of tall east block. Long dark strip west of center, cross seams, small roof interruptions and open yard behind the narrower tail. Equipment indistinct."
+    }
+  ]
+}
