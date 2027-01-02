@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/358-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "358 West 23rd Street (The West 23rd Street Condominiums), Chelsea. NYC footprint vertices project to 7.240 by 22.969 m at -28.305 degrees, centered on -74.00089001, 40.7460411. Straight edges including the collinear west break rounded within 2 mm. MapPLUTO BBL 1007467501 supersedes base BBL 1007460073 for this join. Six residences and one commercial unit. Three PLUTO floors interpreted as three residential rows over the visible restaurant. Footprint roof 47 ft (14.33 m) near cornice base. Used CityGML 15.7 and 5.5 m tiers for upper envelope and rear wing. Tile 3/-2_1/187 runs from local x -3.11 to 4.16 and y -12.25 to 10.73. Corrected both tiers about -0.53 x, +0.76 y to the footprint, putting the tier break at -7.02. Only anchor (-0.015,-0.021) inside 2 m replacement square. West neighbor 183 anchor (-7.95,-1.24), generated edge drifts to -3.58 at front so a narrow internal shell cut trims only that sliver. Batch 360 wall matches -3.62 to y -2 then steps away. East anchor 191 (7.42,0.01), generated wall at 4.13 to 4.16 leaves temporary clearance for planned 356 at common x 3.62. No extension into that lot. Original interpretation of photographed frontage, estimated floor heights, colors, sash, air conditioners, ironwork and blank signage. Rear openings, roof curbs, skylight and vent forms conjectural. No claim of current tenant finishes.\n\nFinal wall check, 2027-01-02. The block includes 360 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592268, BIN 1013378",
+      "use": "Constructed record 513780, outline, centroid, orientation, roof height and MapPLUTO join.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007467501",
+      "use": "Lot address, mixed condominium class, 1910 date, 1981 alteration and floor count cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 592268",
+      "use": "Registered roof tiers and anchor check in tile -2_1 command 187.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96282, BIN 1013372",
+      "use": "356 West 23rd Street shared east wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96282",
+      "use": "Check generated eastern clearance, command 191.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 521339, BIN 1013373",
+      "use": "360 West 23rd Street west boundary and tile anchor check, command 183.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c0/c08656955f916124885bd6ba58e2e9b0c5ee358a/358-west-23rd-street.jpg",
+      "use": "CityRealty, undated oblique exterior. Berry painted brick, six dark cornice brackets, stepped crown, paired outer guards and projecting blade above yellow restaurant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/665ca785e3ad10f2250a4acb0a628baf-cc_ft_960.jpg",
+      "use": "Zillow, undated frontal photograph. Number 358 at shop, dark separate right portal, three rows of pale double hung sash with especially tall lowest row, center air conditioners and tiled shop hood."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.zillow.com/b/the-west-23rd-street-condominiums-new-york-ny-26sx/",
+      "use": "Zillow building name and address alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/358-west-23-street-new_york",
+      "use": "StreetEasy address and six apartment walk-up identity, ground floor listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://slam.beta.nyc/address/?id=1013378",
+      "use": "BetaNYC SLAM, 2026 activity check for the restaurant address at 358 W 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024. Level 20 columns 308743\u2013308745 rows 394115\u2013394117. Narrow pale roof beside dark roof to west, rectangular dark feature toward western edge, small projections and a light rear section toward yards. Shadow obscures tier boundary. Visual observations only."
+    }
+  ]
+}
