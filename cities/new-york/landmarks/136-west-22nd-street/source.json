@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/136-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "136 West 22nd Street (136–138), Chelsea condominium. NYC constructed footprint centroid, 13.215 x 26.679 m rotated -29.1153 degrees in pack coordinates. Used actual polygon over nominal PLUTO frontage/depth. City records give 1908 and alteration in 2001. Anbau dates original to 1907 and labels project eight stories but describes three added floors. Interpreted seven visible street levels plus three recessed as PLUTO ten. NYC 116 ft (35.36 m) roof used for main deck, 36.2 m CityGML high edge, stepped down to 28.1 and 25.4 streetward and 24.8 rearward. Registered command 309 to footprint by removing measured approximately +0.55 along street and -0.73 m toward back offset, retaining front steps at 4.13 and 6.90 m and rear terrace depth 6.13 m. Local 2 m square mask catches only anchor (0.03,-0.01), nearest other anchor 12.62 m east. No cuts. Pending 132 and 133 meet at x=6.607 and y=-13.339 respectively, temporary generated gaps about 0.54 and 0.73 m. Generated 140 intrudes 0.52–0.58 m from west pending replacement. Batch custom 140 meets x=-6.607 except projecting strips, allowed 0.187 m relief over y=8.52–9.94 and 10.59–12.02 in both meshes from supplied silhouette, conservative as heights unknown. Taller neighbors enclose lower party walls. Estimated bay spacing, palette, trim, setback glazing, awnings (dated appearance), guardrails and low service equipment. Shadow obscures roof detail. No neighboring tanks attributed to this roof.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 917602, BIN 1014778",
+      "use": "Target outline, position, 116 ft roof and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007977504",
+      "use": "Target lot, alteration, class and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 917602",
+      "use": "Target command 309 roof planes, setbacks and mask anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 235595, BIN 1014777",
+      "use": "East neighbor boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 235595",
+      "use": "Check temporary generated wall and anchor against target",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 558439, BIN 1014779",
+      "use": "West neighbor boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 558439",
+      "use": "Check temporary generated wall and anchor against target",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503848, BIN 1014771",
+      "use": "Rear neighbor boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503848",
+      "use": "Check temporary generated wall and anchor against target",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/23/239dc7463d2d45ef376b60d4927c00d73bbbc078/136-west-22nd-street-00.jpg",
+      "use": "CityRealty, photo date unknown. Street oblique shows pale buff brick, grouped four central sashes between singles, grilles, deep dark bracketed cornice and right entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anbaunyc.com/wp-content/uploads/200423-Project-Overview-WEBSITE.pdf#page=15",
+      "use": "Anbau project overview 2020 p.15, photo year unknown. Winter street view at 136 shows jointed base, shutter left, wide shop awning and smaller entrance hood right. Conversion and penthouse history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11872/136-W-22-St-New-York-NY-10011/",
+      "use": "Address alias 136–138 W 22nd only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/136-west-22-street-new_york/3",
+      "use": "2025 loft listing confirms continuing residential identity at 136."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20, columns 308761–308763 rows 394128–394130. Deep shadow between larger pale roof to west and paired tank roof east. Dark front recesses and lighter service clutter toward back, rear meets cross-block building. Visual context only."
+    }
+  ]
+}
