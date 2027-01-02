@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/322-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Colonnade, 322–324 West 23rd Street. BIN 1013363, DOITT 541150, condominium BBL 1007467505 (base BBL 1007460055). NYC footprint projected to local metres, 13.284 by 26.49 m at -28.30 degrees, collinear vertices consolidated. Street edge y=13.245. The 98 ft roof informs the 29.87 m parapet. Eight PLUTO floors interpreted with tall paired bank window registers and four upper street rows. Corrected command 291 CityGML about -0.55 m local X and +0.75 m Y to match footprint boundaries, squared minor quantization. Both meshes meet planned 326 and 312 at x=-6.642 and +6.642. Generated 312 temporarily stands about 0.55 m east, 326 within centimetres. No cuts. Only the central survey anchor is replaced. Rear 7.9 m extension, 25.6 and 28.9 m tiers, 31.7 m setback and west 40.1 m head from survey. Interpreted 28.4 m front plane with raised terrace and parapet and 37 m pocket as screened tank. Estimated tank pedestal, equipment, glazing, rear fenestration, colors, doorway and balcony proportions, column ornament, floor divisions and pediment. Omitted projecting sidewalk canopy, artwork and lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 541150, BIN 1013363",
+      "use": "Plan, orientation, anchor, 98 ft roof and 1911 construction.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007467505",
+      "use": "322 West 23 Street, eight floors, age and residential-commercial condominium class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 541150, BIN 1013363",
+      "use": "Roof levels and setbacks from tile -2_1 command 291.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 496689, BIN 1013364",
+      "use": "326 West 23rd shared west wall check, command 290.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 719163, BIN 1087067",
+      "use": "312 West 23rd shared east wall check, command 294.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 719163, BIN 1087067",
+      "use": "Generated east neighbor offset and wall height check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:322_West_23rd_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Opposite doors marked 322 and 324, three storefront panes, paired pale shafts with gold capitals and dark recessed glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:23rd_St_8th_Av_td_(2017-10-31)_10_-_322_West_23rd_Street.jpg",
+      "use": "Tdorante10, Wikimedia Commons, 2017. Blue bank fascia, lower brick neighbors, four paired windows above bank cornice, three levels of corner loggias and peaked parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308747–308749 rows 394117–394120. Light street terrace, reddish inset deck east of pale service roof with round feature to rear, dark glazed-looking rear strip beside broad dark roof of 312. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-colonnade-324-west-23rd-street/4973",
+      "use": "CityRealty 2026 listing verifies The Colonnade at 324, aliases 322 and 322–24, 1911 bank conversion and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bankbranchlocator.com/citibank-chelsea-new-york-city-branch.html",
+      "use": "Bank Branch Locator, undated. Chelsea branch at 322 West 23rd Street."
+    }
+  ]
+}

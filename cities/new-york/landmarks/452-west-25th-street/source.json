@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/452-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 452 West 25th Street house. NYC BUILDING projected with pack scale gives 6.012 x 21.516 m, -28.98 degrees. PLUTO lists 1910, altered 2017 and 19.5 x 44 ft, so the shorter tax depth is not used for the rear wing. Footprint height 41.31 ft (12.59 m), tile 3/-2_2/21 has 12.9 m main and 7.2 m rear decks. Corrected CityGML about -0.55 m along street and +0.74 m toward street to meet both actual footprint edges, including east return to y=-5.62 at x=1.06 and main back at -3.34. West 454 wall x=-3.01 from -3.34 to 10.73. Planned 450 meets x=3.006 from -7.79 to 10.76. Its temporary generated wall x=3.53 to 3.59 thus leaves a roughly 0.55 m gap, no intrusion. Both meshes keep those footprint lines. Only command 21 anchor (0.01,-0.02) in 2 x 3 m mask. No cuts. Street photographs bracket the facade between 450 and 454. Estimate center bay, garden level door location, fence, trim profiles, color, sash spacing and rear glazing. Pale roof in partial shadow beside taller 450. Small vents and hatch are illustrative, not identifiable individually.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 742537, BIN 1012815",
+      "use": "Position, bearing, exterior walls, roof height and replacement anchor for BBL 1007220068.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220068",
+      "use": "452 West 25 Street, one A4 residence, four levels, recorded year and alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 742537",
+      "use": "Tile -2_2 command 21, main roof, L return and garden wing heights and step positions after registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 417518, BIN 1012814",
+      "use": "450 West 25th Street shared east boundary and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 417518",
+      "use": "Command 23 registration and adjoining roof clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 663509, BIN 1012816",
+      "use": "454 West 25th Street command 20, west party wall and mask clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJPvqIa9eUXtG1vIm8ub7YKIbg39hVFHB7jZtodYnivZ5u9Xaskf7bmf8mOe9W-5Az0NBaxJi4NXI8EkflBhiaPsJlW1Q9wvqAHJyBxUdM5ftCcoZrFsBgFqXgt3hwOKuhznxphhwJ_jjEZ2pNgxzni3EGsWnF5Bmht3vqUZn-WuldVKB8KN5FOznd/s3133/IMG_1828.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, August 2022. Beside numbered 454, west bay of 452 shows red brick, green bracketed and paneled cornice, pale hood moldings and corbelled sills.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5ntcdaum-3Ys8qvMUjtpfDdbYqPDS4P1Gai-lboqxGNPMHpz_5fcgeCV9VdZfPItLgVrfdWtVdtEJgLPO_W-On9-PVopcngZ14tMN0ErNslqXgz2BeHX8jJmuAJAvburCIZGVpfAKKanu6locQxDvgnbgFngwLxbgMYg0tKHhH9Tqzw1jH5Hn0t4D/s2214/454_-_460_West_25th_Street.jpg",
+      "use": "Beyond My Ken, April 2012, via Daytonian in Manhattan. Oblique row photograph shows 452 at left with wood French casement above cream belt, green spear fence and barred lower opening.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1000x/webp/7/7c/7c431f9ba42179c7d791a790bea6f49fa0258fd8/450-west-25th-street.jpg",
+      "use": "CityRealty, 450 West 25th Street exterior, year unknown. Right of numbered taller dark 450, 452 has matching green end bracket and eastern stack of two dark gridded sash over long wood casements.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/10275/452-W-25-St-New-York-NY-10001/",
+      "use": "PropertyShark 2026-27 report confirms 452 W 25th St alias and single-family identity.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308738-308740 rows 394106-394108. Narrow pale roof partly shadowed between white 454 and taller equipped 450, yard behind, continuous front. Visual comparison only.",
+      "terms": "reference-only"
+    }
+  ]
+}

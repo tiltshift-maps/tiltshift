@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/530-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gladstone Gallery at 530 West 21st Street. City of New York footprint about 15.34 by 27.88 m, rotated -28.88 degrees. PLUTO lists 1945 and a 2007 alteration, four floors treated as a tall gallery base, two window levels and partial upper volume. Footprint roof field 27.62 ft (8.42 m) corresponds closely to the low hall. CityGML tiers 8.6, 15.2 and 18.2 m, vents estimated to 18.53 m. Registered command 87 roughly +0.55 east along frontage and -0.72 back from street in building axes. Restored NYC street line and shifted transverse break to y=4.04. West generated command 10 encroaches about 15 square metres, x=-7.145 to -7.097 up to y=13.205. Fit that return just inside its face with centimetre rounding allowance through both meshes, continuing full width from y=13.25. East neighbor starts x=7.876 or farther, the all-height silhouette of 529 Arts does not locate the rear contact. Its compiled wall slices at z=1.8173 and 4.7361 run from (-10.575,-14.710) to (10.565,-14.715). At both detail levels extend only the low hall and coping from survey y=-13.94 to -14.71, closing the reported 0.771 m slot across the nominal 15.5 m boundary (14.80 m of hall after west fit). Residual clearance about 1–4 mm against simplified slices, subject to mesh rounding. Keep the gallery light, front and upper volumes fixed. Two metre square replacement catches only local anchor (-0.016,-0.020), no cuts. Estimates include reveals, colors, rear fenestration, plant, parapets, upper enclosure width and skylight extent and pitch, especially in deep rear shadow. One of six street office panes lit, deterministic occupancy elsewhere. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 145278, BIN 1012301",
+      "use": "NYC plan, placement, roof field and mask check for the gallery.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006920051",
+      "use": "NYC address, alteration, class and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 145278, BIN 1012301",
+      "use": "Three roof tiers and registration via tile -3_1 command 87.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 499112, BIN 1012302",
+      "use": "West adjacency identification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 499112, BIN 1012302",
+      "use": "West wall fit against command 10.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 245186, BIN 1012300",
+      "use": "East clearance at command 90.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/01_Gladstone-Gallery-21st-Street2.jpg",
+      "use": "Selldorf Architects, 2015 upload path, capture year unknown. 530 transom, paired loading and entry recess, unequal ribbon openings with aligned heavy mullions and thin coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/wp-content/uploads/2015/07/DSC1867-Copy-1300x960-corrected.jpg",
+      "use": "Selldorf Architects, 2015 upload path, capture year unknown. Oblique view down street shows blank high east flank above low neighbor, stepped rooftop room with side windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.selldorf.com/projects/gladstone-gallery-21st-street",
+      "use": "Architect identifies dark Roman brick, offices and single sloping gallery skylight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://gladstonegallery.com/about/",
+      "use": "Gallery location listing confirms current 530 West 21st Street branch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9762/530-W-21-St-New-York-NY-10011/",
+      "use": "Address alias check only, 530–532 West 21st Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308726–308728 rows 394112–394114. Tall west rooftop rectangle, pale plant near street and divided glazing east of enclosure. Shadowed rear between six square lights to west and broad parallel strips east. Visual observations only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 8706, BIN 1012294",
+      "use": "Rear adjacency identification at 529 West 20th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 8706, BIN 1012294",
+      "use": "Command 7 registration check against the installed 529 Arts wall. Contact uses internal compiled wall slices only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

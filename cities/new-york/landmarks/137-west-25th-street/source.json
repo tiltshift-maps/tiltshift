@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/137-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "137–139 West 25th Street. Single 1910 loft building, PLUTO label 137. Footprint projected in pack metres gives 20.53 by 27.23 at -28.982 degrees, squared within 1 cm. At 29 degrees clockwise the generated 191 street edge is y -14.34 versus -13.61 and sides -9.70/+10.81 versus ±10.265. Shift CityGML tiers about -0.55 along and +0.74 inward, simplify steps. Use its 48.5 m deck and 51.2/51.5/51.8/51.9 m houses over the 46.02 m footprint height for consistency with roof survey. 3 m square mask catches local anchor (0.02,-0.02) only. West 147 batch wall runs from (-15.84,-7.40) to (-2.38,16.88) east/north on our line within rounding (0.036 m² projected intersection). Generated 194 projects about 0.56 m into west edge temporarily. Planned 133 shares east from street for 25.13 m, generated 1 leaves 0.55 m gap. Keep both common footprint lines and no cuts. No side openings assumed. Estimated bay dimensions, rear sash, floor spacing, simplified shop divisions, relief, parapet, central skylight, vents and west tank on steel legs (estimated peak 56.81 m). No lettering or temporary scaffolds.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 506194, BIN 1068241",
+      "use": "Target plan and registration, 151 ft roof cross-check, construction date and MapPLUTO BBL 1008017501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008017501",
+      "use": "Single 1910 commercial condominium, 12 floors, lot label 137 West 25 Street.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 506194",
+      "use": "Tile 3/-1_1 command 191, five roof facets and anchor. Compare adjoining commands 1 (DOITT 411435) and 194 (DOITT 694381) only for registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 411435, BIN 1015005",
+      "use": "Check common line only at 133 West 25th using local planned adjoining polygon.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/w-25-st/137//137-139-west-25th-street-1-1.jpg",
+      "use": "Prime Manhattan Realty street photograph, 2015. Dark loft base below white brick, grouped 2/3/2 central sash with single flanking openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/w-25-st/137/137-139-west-25th-street-3-4.jpg",
+      "use": "Prime Manhattan Realty street photograph, 2015. Shallow clipped pediment, eight top lights, paired tiers of ornamental blocks and dark caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/w-25-st/137/137-139-west-25th-street-1.jpg",
+      "use": "Prime Manhattan Realty street photograph, 2016. Entrance transom reads 137-139."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/w-25-st/137/137-139-west-25th-street-12.jpg",
+      "use": "Prime Manhattan Realty street photograph, 2016. East lobby with double dark doors, stone surround, polished lower plinth and shops to west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2016-08-24/w-25-st/137/137-139-west-25th-street-10-2.jpg",
+      "use": "Prime Manhattan Realty street photograph, 2015. Separate service entrance at west, tall shop glazing and transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/137-west-25th-street-manhattan",
+      "use": "LeaseMark 2026/27 lot summary confirms active commercial condominium and address alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marketplace.vts.com/building/137-west-25th-street-new-york-ny",
+      "use": "VTS commercial listing for 137 and sixth floor, continued office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 NYC Orthos, z20 columns 308765–308767 rows 394119–394121. Pale flat roof with central glazed square, tank west of centre, raised structures at sides, mechanical cluster at rear. Narrow darker neighboring roofs distinct. Qualitative only."
+    }
+  ]
+}

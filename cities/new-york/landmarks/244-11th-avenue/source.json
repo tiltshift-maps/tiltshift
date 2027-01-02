@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/244-11th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Former Otis Elevator Company office and factory, 260 Eleventh Avenue (244–260), 557–559 W 26th and 558 W 27th. Original seven-story fabric, excluding redevelopment proposals. NYC footprint in city metres rotated -28.675°, 60.095 m avenue frontage, 37.45 m south and 29.98 m north with a 7.47 m east jog. Rectified millimetric survey noise. Moved GML tiers approximately -0.54 m along local X and +0.74 m along Y to match footprint. East edge 20.534 meets generated 5.4 m neighbor at 20.536–20.547 within 14 mm. No planned or custom contact. Four metre square mask captures only command 36 at (0.02,0). No cuts. Main deck 33.3 m, court 5.6/10.3/19 m, upper masses 37.5/38.1/38.9/39.9/42.5 m per tile, preferring differentiated heights over footprint 137.66 ft (41.96 m). Estimated tank, fan, parapets, ductwork, simplified bulkhead outlines, floor intervals, trim, rear openings, door treatments and colors. Photographs used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 181184, BIN 1012389",
+      "use": "Photogrammetric perimeter, center, rotation and height check for BBL 1006980001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980001",
+      "use": "Tax address, 1912 office and seven floors for BIN 1012389.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 181184",
+      "use": "CityGML roof tiers, court and bulkheads in full tile -3_2 command 36.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 450560, BIN 1080317",
+      "use": "Check east adjoining face and exclusion of tile command 35 from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980006",
+      "use": "Adjoining lot identity check for command 35.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/d55a242fd86cc0fc466c0321ae4e19dcfe7bccce++600+0/n260_15kcjp_260eleventh_bldg_03_large_1486362948.jpg",
+      "use": "Vornado Realty Trust. 2015 metadata, oblique exterior. Nine bays, tawny piers, projecting green cornice and pale accents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn-vno.reol.com/vno/img/73d6008d896b48e62ead7c8ed9f45578b6f00568++600+0/n260_n260eleventh_bldg05_1486362948.jpg",
+      "use": "Vornado Realty Trust. Capture year unknown, 2017 asset timestamp. Front view shows 260 center portal, tall grilles and dark sash pairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:260_Eleventh_Avenue.jpg",
+      "use": "Beyond My Ken, 2011. West 26th corner, six side bays, triplet attic, projecting brackets and tank visible above eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vno.com/office/property/260-eleventh-avenue/3312422/landing",
+      "use": "Vornado property listing, undated. Current name, address and former Otis use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=81",
+      "use": "NYC LPC West Chelsea designation, 2008, pp. 76–77. Address range, facade bays, entrances, stone courses and copper cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 ortho, level 20 columns 308730–308734 rows 394095–394099. C roof opens east toward parking, southeast tank, central fan and several raised housings, light roof adjoining south wing to east."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/146-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Mihl Building, 146–150 West 26th Street. NYC footprint simplified only at collinear points, 21.22 by 26.96 m at -28.98 degrees. PLUTO gives nine stories and a 69 ft frontage. The 117 ft footprint height falls between the detailed 32.9 m roof and 37.8 m penthouse. Used CityGML tiers including the 35.4 m east service room, translating local X by -0.56 m and Y by +0.74 m to register the walls. East line +10.61 matches pending 142 (generated x 11.16–11.19 leaves a temporary gap). West line -10.61 meets 152 batch mesh at x -10.61 to -10.65 up to y 4.82. Generated 152 temporarily intrudes about 0.55 m to x -10.05. No cuts, 4 m square mask on anchor (0.005,0.011), neighbors at x 17.16 and -26.51. Estimated floor divisions, retail glazing and trim, west return, rear fenestration, roof finishes, parapets, skylights, plant and tank with estimated 41.08 m peak. No lettering. Capture years unknown for street views.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 945929, BIN 1015027",
+      "use": "Target outline, center, orientation and 117 ft height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008017502",
+      "use": "146 West 26 Street, 1922 mixed-use condominium, nine floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 945929",
+      "use": "Roof tiers and penthouse outline in tile 3/-1_1 command 200.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 548591, BIN 1015026",
+      "use": "Shared east boundary at 142 West 26th.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 548591",
+      "use": "Command 0 adjoining east generated wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 749164",
+      "use": "Command 201 adjoining west generated wall check at 152.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/146-west-26th-street",
+      "use": "Roebling Team ties the 146–150 range and Mihl name to this BIN and BBL."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-mihl-building-150-west-26th-street/954",
+      "use": "CityRealty residential address 150, name and 2026 sales."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.rockstarcrystals.com/",
+      "use": "Retailer confirms 146 West 26th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/150-west-26-street-new_york",
+      "use": "StreetEasy nine floors plus added penthouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/0a/0afd1e48637f8a365d06e3bd42f56cb1bf6efdbf/the-mihl-building-150-west-26th-street-00.jpg",
+      "use": "CityRealty, undated street photograph. Banded exposed west wall, central portal, projecting cornice, smaller attic windows, tank beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/8435.jpg",
+      "use": "On-Line Residential via Linecity, undated street photograph. Three groups of four pale sashes, brick spandrels, paired ornamental accents and ribbed light base above shop shutters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394117–394120 columns 308765–308767. Setback light roof, three skylights on west, clustered equipment and round tank toward east, open frontage beside taller west mass."
+    }
+  ]
+}

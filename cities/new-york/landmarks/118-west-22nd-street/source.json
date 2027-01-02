@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/118-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1911 O6 loft office, one 12-storey building, 118–124 West 22nd. NYC photogrammetric footprint projected in the city frame gives 22.654 by 26.678 m at -29.11554 degrees (collinear vertices consolidated, mm rounding), used over nominal PLUTO 75 by 94 ft. Roof 150.36 ft (45.83 m), tile 3/-1_0 command 315 roof 46.0 and 49.1 m. Corrected CityGML approximately -0.56 m along frontage and +0.74 m toward street to match footprint. East stepped housing inset for parapet. Local x=-11.327 matches planned 126 throughout. Temporary generated 314 extends to x=-10.82 to -10.74 (0.51–0.59 m intrusion), to be replaced, no clip. Generated east 319 starts x=11.84–11.90, 0.51–0.57 m clear, retain surveyed edge. Anchors (0.01,-0.01), (-19.88,0), (15.20,-1.21) respectively, 4 m square mask only at origin. Estimated floor intervals, masonry relief, glazing, storefront divisions, AC boxes, simplified blank party walls and conjectural rear sash grid. Four pitched lights, services and paired timber tanks with estimated 52.97 m peaks. Original shapes and colors, qualitative photos only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 388091, BIN 1014775",
+      "use": "Position, footprint, roof height and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007970054",
+      "use": "Address, office use, age, lot and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 388091, BIN 1014775",
+      "use": "CityGML roof heights and stepped bulkhead plan, registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 966321, BIN 1014776",
+      "use": "Check common west line with planned 126 West 22nd.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 966321, BIN 1014776",
+      "use": "Check temporary generated west wall intrusion only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 999548, BIN 1087534",
+      "use": "Check generated east wall clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/files/118-west-22nd-street-v6-faa88fe0.pdf#page=1",
+      "use": "GFP Real Estate, June 2024 brochure, cover photo (capture undated). Upward view of deep boxed cornice with repeated brackets, framed piers and pale friezes between the top two sash rows.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.gfpre.com/files/118-west-22nd-street-v6-faa88fe0.pdf#page=2",
+      "use": "GFP Real Estate, June 2024 brochure, full street elevation photo (capture undated). 118 at left, 122 and 124 at right, bronze-black spandrels, two-storey glazed base, four triplets per upper floor, buff masonry and projecting courses.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.noahre.com/properties/118-west-22nd-street-19577755026",
+      "use": "Noah & Co office leasing listing, accessed 2027, continued use and address check only.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto, level 20 columns 308762–308764 rows 394129–394131. Dark flat roof immediately east of terraced 126, two west rear tanks, two pairs of skylights, rear equipment and stepped eastern enclosure.",
+      "terms": "reference-only"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/527-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Flemister House at 527 West 22nd Street (527–531 lot range). One converted 1926 five-storey building. NYC footprint projected at city scale gives 23.04 m frontage, 29.98 m east depth and 32.61 m west depth including 6.39 by 2.63 m rear extension. Axis -28.94 degrees. PLUTO gives nominal 75 by 99 ft. Tile -3_1 anchor 78 at local (-0.026,0.020) alone inside 2 m mask. Translated CityGML roof edges about -0.55 m along street and +0.74 m inward to fit footprint, regularizing internal edges by centimetres. Main roof 19.6 m, west court 8.5 m, rear 5.5 m, upper roofs 22.9 and 24.1 m. Estimated hip peak 24.84 m from footprint height 81.5 ft. Both levels meet 525 and rear 524 custom walls to rounding, keeping projections above shared walls. Planned 533 meets west survey line. Shell clip inside west edge only for existing displaced command 80 (up to about 0.59 m intrusion), leaving its streetward projection outside the lot alone. Estimated ten upper bays per row, sash spacing, cornice, base divisions, hidden rear windows, roof pitches, hip covers, glazed link and equipment from partial views. No textures, signage or artwork.\n\nFinal wall check, 2027-01-02. The block includes 535 West 22nd Street · Dia Chelsea. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 673596, BIN 1012327",
+      "use": "Photogrammetric outline, orientation, position and roof height for BBL 1006940017.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940017",
+      "use": "Address, five floors, age, residential conversion and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 673596",
+      "use": "Five CityGML roof regions and heights, registered to the building footprint using tile -3_1 command 78.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 624273",
+      "use": "Check intrusion at planned 533 West 22nd Street from command 80 for the west shell cut only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 624273, BIN 1012326",
+      "use": "Check shared party line with planned 533 West 22nd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/56e96b262fe131bddbd3a88a/t/6887c640a814e06f25ec2847/1753728576798/FH%2BBrochure.pdf#page=1",
+      "use": "Flemister House 2025 brochure, photo dates unknown. Page 1 image object 31, sidewalk view looking along red brick, green painted base, canopy ties, lamps and raised windows above basement lights. Object 32, separate frontal entrance photograph, 527 on curved green hood and transom, single glazed door with sidelights close to left party wall."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/56e96b262fe131bddbd3a88a/t/6887c640a814e06f25ec2847/1753728576798/FH%2BBrochure.pdf#page=2",
+      "use": "Flemister House 2025 brochure, page 2 image object 35, date unknown. Upper brick segmental hoods with spring blocks, projecting sills, paired sashes then wider pier, scattered air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/resources/permanent-supportive-housing/",
+      "use": "Manhattan Community Board 4 directory confirms current name and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9793/527-W-22-St-New-York-NY-10011/",
+      "use": "Alternate address range 527–531 and primary number 527, identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394108–394111 columns 308728–308731. Pale roofs between taller blocks, shadowed west recess, greenish ridge and cross strip, two small hipped forms and scattered plant. Qualitative only."
+    }
+  ]
+}

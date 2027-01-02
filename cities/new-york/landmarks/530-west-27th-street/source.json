@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/530-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Only the six-floor 1920 J5 building at 530, formerly part of the McKittrick Hotel / Sleep No More complex including Gallow Green. The street address is retained because the venue spanned multiple buildings. The two paired bays between the dark 520 building and narrow ribbon-window 534 agree with parcel sequence and widths. No legible street numerals assumed. NYC footprint in city metres simplified to 12.254 by 29.952 at -28.67 degrees. PLUTO 38.84 by 80 ft describes approximately the tall portion. Roof field 85.39 ft (26.03 m) agrees closely with upper CityGML 26.3 m. From tile 3/-2_2 command 90 the front y=14.20 to 14.23 vs footprint 14.976 and west x=-5.61 to -5.54 vs -6.127. Registered tiers about -0.55 x and +0.76 y locally and squared perimeter to footprint in both meshes. Main 22.4 m, stepped 26.3 m top and 9.5, 5.5 and 8.8 m rear roofs. Front parapet and eastern rooftop screen, equipment including grille bars to 27.50 m (fan rims 27.45 m), hatches, finishes, awning projections, sash dimensions and rear openings estimated. Side walls blind. 534 pending shares west line, temporary generated command 91 intrusion 0.51–0.58 m. Pending 520 footprint starts essentially flush east at front and diverges up to 0.27 m behind, generated 100 starts at x=6.66 or farther. Rear 88 meets near y=-15 and 87 stands back near -18. No custom masks within 10 m. 3 m square around anchor (0.017,0.029) removes only 90, leaving all adjoining generated masses and no cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 241804, BIN 1012398",
+      "use": "Target BBL 1006980054, orientation, outline and roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980054",
+      "use": "530 West 27 Street, six floors, age and class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 241804, BIN 1012398",
+      "use": "BBL 1006980054, five roof areas in command -2_2/90",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 373902, BIN 1012399",
+      "use": "534 shared western wall",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996633, BIN 1012397",
+      "use": "520 eastern separation",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 373902, BIN 1012399",
+      "use": "Generated western intrusion check 91",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996633, BIN 1012397",
+      "use": "Generated east clearance check 100",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 225670, BIN 1012391",
+      "use": "Rear clearance check 88",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 678033, BIN 1080322",
+      "use": "Rear clearance check 87",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 678033, BIN 1080322",
+      "use": "Rear generated clearance 87",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:The_McKittrick_Hotel_1.jpg",
+      "use": "Ahare63 via Wikimedia Commons, December 2024 street photograph. Banded red base, rounded dark eastern awning and broad straight awning continuing toward adjacent narrower facade. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:The_McKittrick_Hotel_2.jpg",
+      "use": "Wikimedia Commons, December 2024 street photograph. Two pairs of sash windows per upper floor, continuous pale lintels per pair, dentil belts, gray and cream roof screens and plain eastern brick flank. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394097–394100 columns 308734–308737. Narrow stepped pale roof with mechanical cluster next to framed roof on west, darker east strip and mixed pale and dark low rear roofs. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thekagency.com/venues/nyc/530w27th",
+      "use": "The Kagency venue listing confirms 530 West 27th continues as an event space and former Sleep No More address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://news.pollstar.com/2025/10/30/how-indie-promoters-meanred-cxs-tell-no-one-became-one-of-nycs-hottest-halloween-parties/",
+      "use": "Pollstar 2025 confirms former McKittrick venue included three warehouses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/McKittrick_Hotel",
+      "use": "Former venue names and Gallow Green roof association only."
+    }
+  ]
+}

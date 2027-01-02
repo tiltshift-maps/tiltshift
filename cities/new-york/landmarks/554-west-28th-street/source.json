@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/554-west-28th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Eagle NYC at 554 West 28th Street, John Brandt's 1885 stable. NYC footprint in pack metres 7.38 × 30.666, rounded to a rectangle within 6 mm at -29.0594 degrees. PLUTO nominal 25 × 98.75 ft is a cross-check. Roof 31.81 ft (9.70 m), two enclosed levels. Estimated screen, hedge, rear stair head and service canopy rise to a maximum 12.47 m. The terrace layout, tables, back wall, colors, courses, gate relief, sash sizes and lighting (one central room of three) are illustrative. Street emblem omitted. The 2 m square mask surrounds only command 96 at local (0.005,0.026). East wall x=3.69 shares y=-3.02 to 15.33 with planned 547 West 27th. Command 95 currently stops at x=4.21–4.25 and y=14.59, a temporary gap of 0.52–0.56 m and street setback of 0.74 m, no intrusion. Kept common footprint line. West generated walls x=-4.56 to -4.58 leave a narrow passage of about 0.87 m. No cuts or neighboring masks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 98082, BIN 1012417, BBL 1006990063",
+      "use": "Photogrammetric outline, orientation, center and roof height. Tile 3/-2_2 command 96 anchor for replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006990063",
+      "use": "Address, two floors, 1885 construction and lot dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 317859, BIN 1012403",
+      "use": "Planned adjoining 547 West 27th Street shared eastern boundary via local projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 317859 (3/-2_2/95), DOITT 1117425 (3/-2_2/97), DOITT 501878 (3/-3_2/37)",
+      "use": "Check generated eastern setback discrepancy and existing clearance west and southwest only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1117425, BIN 1080326",
+      "use": "Identify adjacent generated mass for clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 501878, BIN 1080325",
+      "use": "Identify adjacent generated mass for clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=123",
+      "use": "NYC LPC West Chelsea report (2008), Christopher D. Brazee, figure 24, capture date unknown. Frontal view of 554 with wide central shutter, unequal side gates, three dark sashes, raised corner piers and tooth courses. Pages 69–70 identify block 699 lot 63 and architect."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/starrett-lehigh/02-feis.pdf#page=12",
+      "use": "VHB October 6, 2020, NYC DCP Starrett-Lehigh FEIS photo 2-7. Oblique view of 554 beside tall arched factory, narrow passage on right, projecting black shutter hoods and planting above metal terrace screen."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://eagle-ny.com/location/",
+      "use": "The Eagle NYC operator confirms current name, 554 West 28th Street and third level as roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://eagle-ny.com/calendarofevents/james-anthony_dj-james-andersen/",
+      "use": "Operator lists active venue at 554 on January 2, 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308733–308735 rows 394094–394096. Narrow shadowed roof slot between parking roof west and white factory east, with tank behind on neighboring white roof. Deck fixtures obscured. Qualitative inspection only."
+    }
+  ]
+}

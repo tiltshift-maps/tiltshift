@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/140-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Clement Clarke, 140 West 22nd Street. Photogrammetric exterior 18.718 x 26.68 m at -29.12 degrees, centred on the bounding rectangle. Prefer these corners to PLUTO nominal 63 x 89 ft. Building height 150.97 ft (46.02 m) guides cornice. Interpret CityGML 48.1 and 51.2 m as parapet and upper maximum with estimated 47.4 m terrace and 50.53 m service roof. Stepped core squared and translated approximately -0.55 m across and +0.74 m toward street in local axes to remove measured offset of generated outer faces. Both levels use footprint boundaries. Pending 146 touches west x=-9.359 from y=-7.58 to 12.44, generated x=-8.82 to -8.77 intrudes temporarily up to 0.59 m. Pending 136 touches east x=9.359 along full depth, generated gap 0.52–0.59 m. Pending 133 West 21 touches rear y=-13.34 from x=2.09 eastward, generated gap about 0.71 m. Preserve all three without cuts. Central 4 m square selects only 308 at local (0.015,0.033). Estimated floor spacing, masonry decoration, glazing, canopy, side corner and rear openings, skylight-like caps, planting and equipment. Rear glazing limited to exposed section. Qualitative photographs only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 558439, BIN 1014779",
+      "use": "Target corners, street line, 1911 date and 150.97 ft height cross-check. Base BBL 1007970065 maps to condo BBL 1007977507.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007977507",
+      "use": "140 West 22 Street, RM, one building, 12 floors, 51 residences, built 1911. Check nominal dimensions against photogrammetric plan.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 558439, BIN 1014779",
+      "use": "Roof heights and stepped mechanical outline from command 308, level 3 tile -1_0, registered back to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "Check shared survey line with planned 146-W22.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 982396, BIN 1014780",
+      "use": "Compare adjoining generated faces at 146-W22 in tile -1_0 command 305 with shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 917602, BIN 1014778",
+      "use": "Check shared survey line with planned 136-W22.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 917602, BIN 1014778",
+      "use": "Compare adjoining generated faces at 136-W22 in tile -1_0 command 309 with shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 503848, BIN 1014771",
+      "use": "Check shared survey line with planned 133-W21.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 503848, BIN 1014771",
+      "use": "Compare adjoining generated faces at 133-W21 in tile -1_0 command 306 with shared wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.140west22nd.com/",
+      "use": "Highline Residential, undated, checked 2027. Current Clement Clarke condominium and alternate addresses 140, 142 and 144 West 22 Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/49efe3b805e9d9cae8c8f7424e1da856b0277e5d.jpg",
+      "use": "Compass, August 2019 per EXIF. Oblique street photograph shows buff brown brick, dark double-hung sash, pale diamonds and long pier ornaments above a light stone base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-cloud.corcoranlabs.com/PropertyAPI/NewTaxi/3441/mediarouting.vestahub.com/Media/45295328",
+      "use": "Corcoran, capture year unknown, reviewed 2027. Full front photograph shows three triplets across eight middle rows and paired crown floors, top arches and heavy dark brackets. Lobby at left and 146 next door on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.crexi.com/assets/1525513/d9cb9b7c8c5c490f9e585d95ded493e3_1306x734.jpg",
+      "use": "Crexi retail offering, capture year unknown, reviewed 2027. Street close-up shows 22nd Street canopy at left, two central glazed retail doors and asymmetrical pale and dark infill to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394128–394130 columns 308760–308762. Pale open decks around irregular dark central and east structures with several crossed rectangular caps, perimeter clusters and no obvious cylindrical tank. Between terracotta deck on west and lower roofs to east."
+    }
+  ]
+}

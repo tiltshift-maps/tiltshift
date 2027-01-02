@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/541-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Frame Building, 541–545 West 21st. One eight-story 1915 warehouse converted to offices. Projecting NYC vertices at city scale yields 23.172 × 29.148 m at −29° (corners rounded within 0.005 m). PLUTO gives 75 × 95 ft building. Footprint height 98.98 ft (30.17 m), modeled CityGML deck 30.6 m with west/east front heads 35.2/35.0 and 35.4 m central core. Recentered older roof faces about 0.55 m west and 0.74 m back from street to footprint. Both meshes meet planned 531 at x=11.586, temporary generated west face x=12.11 leaves ~0.52 m. 532 touches corner only. Rear gap to 542 ~0.56 m. Batch 548 meets NW corner without overlap, its temporary 22.6 m high generated corner intrudes about 0.56 × 0.76 m below our roof. Keep actual boundaries for replacement, no cuts. West alley open. Only anchor near local (−0.005,−0.013) masked. Estimated facade depths, spacing, trim, crown steps and 1.18 m recess behind the street crest within the front roof tiers, side and rear openings, HVAC, supports and tank including 41.5 m peak. Original geometry, no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 562216, BIN 1012308, BBL 1006930010",
+      "use": "Photogrammetric outline, orientation, datum position, year and roof height comparison.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006930010",
+      "use": "Office class, address, alteration, lot dimensions and story count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 562216, BIN 1012308, BBL 1006930010",
+      "use": "Tile 3/-3_1 command 11, roof tiers and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 538645, BIN 1012309",
+      "use": "531 West 21st common east boundary check against planned footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 538645, BIN 1012309",
+      "use": "Temporary generated east wall clearance at command 88.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 659477, BIN 1012318",
+      "use": "Temporary generated northwest corner intersection at command 12.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cauldwellwingate.com/541west21ststreet",
+      "terms": "reference-only",
+      "use": "Cauldwell Wingate, undated. Identifies both construction photographs at 541 West 21st."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/658802_0ac42249080a472089568b2d0fbee604~mv2.jpg",
+      "terms": "reference-only",
+      "use": "Cauldwell Wingate, conversion period, capture year unpublished. West oblique shows silver brick, dark alley side windows, raised copper surrounds, left utility bay, vented heads and paired doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://static.wixstatic.com/media/658802_447b058eddd64b3484b0ffddc511693d~mv2.jpg",
+      "terms": "reference-only",
+      "use": "Cauldwell Wingate, conversion period, capture year unpublished. East oblique shows four bays of four lights, stepped outer crown with pale squared corner ornament, taller neighbor across alley and adjoining red brick."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.manciniduffy.com/project/541-west-21st-street-building-repositioning/",
+      "terms": "reference-only",
+      "use": "Mancini Duffy, warehouse history, enlarged openings and Frame Building identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2022/01/the-frame-buildings-office-conversion-wraps-up-at-541-west-21st-street-in-chelsea-manhattan.html",
+      "terms": "reference-only",
+      "use": "New York YIMBY, 2022 conversion, eight stories and south facade finish."
+    },
+    {
+      "kind": "reference",
+      "url": "https://leasemark.co/nyc/buildings/541-west-21st-street-manhattan",
+      "terms": "reference-only",
+      "use": "LeaseMark 2026/27 assessment summary, address range and continued office use."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024, L20 rows 394110–394112 columns 308726–308728. Pale open rear roof, twin square heads at street edge with two fan units between, wood-toned round tank on offset core, equipment down east side, west alley and continuous east party line. Qualitative only."
+    }
+  ]
+}

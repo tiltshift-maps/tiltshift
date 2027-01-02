@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/213-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Mixed-use 213 on the east side of Seventh, second lot north of W 22nd. NYC footprint 5.492 by 18.177 m, local X downtown at -118.98 degrees, roof attribute 56.376 ft (17.18 m). PLUTO 17.25 by 60 ft lot and 42 ft building depth consistent with shorter upper mass. Six glazed levels including recessed duplex top per PLUTO and photos despite five-story listing. CityGML 17.3, 13.9 and 5.2 m planes with depths about 12.51, 2.22 and 3.45 m. Registered back to footprint by shifting 0.74 m uptown and 0.56 m avenueward. Retain north party line x=-2.746 and rear y=9.089 at both levels for planned 215. Temporary 20.6 m generated wall reaches x=-2.00 to -2.02 and 6.2 m rear wing starts y=9.62. South 10.9 / 3.3 m faces x=3.50 leave about 0.75 m registration gap. No cuts. Local 2 by 3 m mask takes only anchor (-0.03,0.02), adjacent anchors (5.40,0.02) and (-21.57,19.16) outside. Estimated 1.81 m front terrace, 14.48 m deck, rear openings and rails, brick shades, sills, glazing divisions, mechanical details and maximum 18.03 m including vent.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 249747, BIN 1014790",
+      "use": "Target outline, orientation, center, height and identity.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980003",
+      "use": "Target address, S9 class, six floors, 2009 alteration and dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 249747",
+      "use": "Roof tiers and setbacks from NYC survey tile 3/-1_0 command 239.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431948, BIN 1068238",
+      "use": "215 Seventh Avenue shared north and rear lines from adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 431948",
+      "use": "Check temporary north and rear neighbor projection at 3/-1_1 command 109.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 228158",
+      "use": "Check south generated neighbor faces at 3/-1_0 command 238.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/166802e0ac77a82904ceae69d3ca3a3b-uncropped_scaled_within_1536_1152.webp",
+      "use": "StreetEasy via Zillow, 213 7th Avenue building photo, year unknown. Looking up at rose brick piers, five black framed lights with low operable sections, right ACs, projecting blue screens and top glazing behind.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/e0a1ecb60067b3d6cb577d7db7b70506-uncropped_scaled_within_1536_1152.webp",
+      "use": "StreetEasy via Zillow, 211 7th Avenue building photo, year unknown. Left side shows adjoining 213 above salon door and separate right entry, dark second floor, red bands and taller upper glazing alongside 211 fire escape.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/213-7-avenue-new_york",
+      "use": "StreetEasy building listing, east side and mixed use, five-story description.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/213-7-avenue-new_york/5b",
+      "use": "StreetEasy 2025 listing confirms duplex and outdoor terraces.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.qqnailspa.com/book-now",
+      "use": "QQ Nails operator confirms active salon address 213 7th Ave near 22nd.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394125–394127 columns 308758–308760. Narrow pale roof immediately south of broad roof, front recess, small dark features along south edge and toward rear, stepped terraces before cross wing.",
+      "terms": "reference-only"
+    }
+  ]
+}

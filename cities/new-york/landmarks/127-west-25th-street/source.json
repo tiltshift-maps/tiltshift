@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/127-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "127 West 25th Street, Chelsea office condominium (127–131). Single 1912 building with 12 floors per PLUTO. Local rectangle 22.56 by 27.224 m at -28.9815 degrees from the photogrammetric corners, straight edges within 3 mm. Prefer this to nominal PLUTO 75 by 95 ft. CityGML deck 48.6 m with 50.9 and 52.2 m stepped side housings used instead of footprint roof attribute 153.08 ft (46.66 m). Rectified planes by about -0.56 m along street and +0.74 m inward from generated limits x -10.76 to 11.87, y -14.37 to 12.91. At x -11.28 the 133 custom wall runs from y -14.36 to 11.52 (within 1 cm). Temporary generated 133 intrudes up to 0.57 m below 33.7 m. East x 11.28 meets planned 119 on both stretches flanking its y -1.94 to 3.62 recess. Temporary generated eastern edge starts at 11.81 to 11.87. No cuts. Only command 3 anchor (-0.01,-0.02) within central 3 m mask. Estimated floor spacing above tall base, relief, sash and lobby divisions, unseen rear fenestration, parapets, fans and two tank assemblies up to 57.19 m. Original forms and colors, no lettering or image assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 246791, BIN 1015006, BBL 1008017503 (base BBL 1008010021)",
+      "use": "Photogrammetric perimeter, placement, orientation and roof height check. Shared line check at 119 West 25th Street (DOITT 439560, BIN 1015007).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008017503, BIN 1015006, DOITT 246791",
+      "use": "Address, commercial condominium class, 1912 date, floor count and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 246791, BIN 1015006, BBL 1008017503",
+      "use": "Roof planes in tile 3/-1_1 command 3. Adjacency checks only at 133 (DOITT 411435, BIN 1015005) and 119 (DOITT 439560, BIN 1015007).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.meyerequities.com/127-west-25th-street",
+      "use": "Meyer Equities office identity and block between Sixth and Seventh."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/131-west-25-street/",
+      "use": "PincusCo commercial condo listing links 131 and 127 and reports 2025 alteration activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/e007d1_ae7f4d11808a469d95881d997209b4f0.jpg",
+      "use": "Evan Joseph Images via Meyer Equities, 31 October 2013. Glass right-hand lobby marked 127, west service grille, pale industrial front between dark brick and red brick, four crown arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2019/10/buildingphoto-7.jpg",
+      "use": "Commercial Observer, 3 July 2018 photo published 2019. Roundels above base, projecting ornamental band, black triplets changing to four lights with lower transoms and back to triples at crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308766–308768 rows 394119–394122. Brown tank caps diagonally opposed, larger toward street right, central fan and side runs on a dark roof. Qualitative only."
+    }
+  ]
+}

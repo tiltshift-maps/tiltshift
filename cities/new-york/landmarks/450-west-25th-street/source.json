@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/450-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "450 W 25th St, the West 25th Street townhouse. Five full street floors plus recessed penthouse. Footprint in city metres is 5.593 by 18.55 at -28.98 degrees, straightened to millimetre precision. PLUTO's 44 ft depth appears shorter than the extended building. CityGML command 23 has four planes at 8.4, 18.5, 21.7 and 18.9 m from garden to street. Use the stepped survey rather than the single 21.18 m BUILDING height. Translate registered faces about -0.55 m along the street and +0.74 m toward it to fit both footprint ends, retaining about 1.67 m of low garden projection, 2.24 m rear terrace and 4.72 m front terrace. Local west wall -2.797 m meets planned 452 on the shared outline. Its temporary generated wall at -2.27 to -2.21 intrudes 0.53 to 0.59 m up to 12.9 m and 7.2 m at rear, pending replacement. East neighbor starts at +2.82 m, about 2 cm clear of +2.797. Two metre square mask contains only anchor 23 at (0.02,0), excluding 21 at (-5.79,-1.51) and 48 at (5.74,2.96). No cuts. Estimates include floor spacing, trim, stoop and rails, stair glazing side, terrace parapets, finishes and low roof equipment, whose exact type is uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 417518, BIN 1012814",
+      "use": "Photogrammetric outline, angle, center, roof comparison and replacement anchor for BBL 1007220067.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220067",
+      "use": "Address, 1910 construction, 2013 alteration, single dwelling and five full floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 417518",
+      "use": "Roof tiers and relative setbacks from tile -2_2 command 23.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 742537, BIN 1012815",
+      "use": "Shared west boundary of 452 West 25th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 742537",
+      "use": "Check temporary party wall intrusion at command 21.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 134743, BIN 1012813",
+      "use": "Check eastern party wall clearance against command 48.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://design-milk.com/images/2014/06/NYC-Townhouse-Turett-Architects-10.jpg",
+      "use": "Design Milk, 2014 feature, photos credited to Evan Joseph and Travis Dubreuil. Dusk street photograph, capture year unknown. 450 on transom over left wood entry, grilles on the other two openings, iron fence, tall second floor and slim dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/848x/webp/7/7c/7c431f9ba42179c7d791a790bea6f49fa0258fd8/450-west-25th-street.jpg",
+      "use": "CityRealty, undated street photograph. Daylight view confirms cool charcoal brick, three vertical axes, lintels and thin sills, light rectangular sconces and the lower green cornice next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ssl.cdn-redfin.com/photo/211/bigphoto/132/RLS20107132_14_0.jpg",
+      "use": "Compass via Redfin, RLS20107132, photo year unknown. Garden-level view of light cladding, double height black frame with staggered divisions, two high rows of three windows above terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://archinect.com/turett/project/west-25th-street-townhouse2",
+      "use": "The Turett Collaborative via Archinect, undated. Project name, stair hall strip windows at upper three levels, penthouse between terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bhsusa.com/for-sale/manhattan/new-york-city/chelsea/450-west-25th-street-new-york-city-ny-10001/RLS20107132-6206054",
+      "use": "Brown Harris Stevens, RLS20107132, 2026 listing. Current single residence at 450, gray brick, glazed garden side and two penthouse terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto. Level 20 columns 308738–308740 rows 394106–394108. Narrow pale equipment-dotted central roof between darker terrace areas, rear steps toward wooded garden. Longer adjoining west roof and shorter east neighbor. Visual comparison only."
+    }
+  ]
+}

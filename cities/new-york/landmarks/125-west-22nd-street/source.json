@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/125-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Verde Chelsea, 125 West 22nd Street. Footprint coordinates in the pack frame rotated 29 degrees give x -9.993 to 9.977 and y -10.453 to 10.460 m, about 19.95 by 20.91 m. Use this polygon over PLUTO's lot-like depth. Construction year 2006 in city data. PLUTO lists 17 floors but street rows and roof breaks support 13 stories including the base, with a taller service core. Footprint height 161 ft (49.07 m), matched CityGML peak 50.1 m used for core, plus estimated 0.12 m hatch. Keep 29.3 and 38.7 m street steps, 29.1 m garden terrace, 41.9 m roof and 44.8 m secondary bulkhead. Estimated deck guards, mechanical details, facade divisions, inset doors, plantings, rear and exposed side windows. CityGML street edge y -11.18 to -11.21 and east x 10.49 to 10.53 imply correction about -0.54,+0.74 m to footprint. Both meshes use y -10.45 street and x 9.98 east to meet 119's adjacent.json custom edge x 9.987 to 9.975 over y -10.86 to 17.75, within 1 cm. Old 318 projects about 0.54 m into 119 and is fully removed by 4 m square mask at anchor (0.002,0.013). 323 remains displaced until batch integration. West 316 projects about 0.56 m into footprint, so fit west to -9.39 along its -9.43 to -9.39 wall including 48 m section, leaving up to 4 cm clearance. Nearest anchors x -16.13 and 15.99 excluded. No cuts. Roof offsets and orthogonal simplification estimated within survey registration differences.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107081, BIN 1087724, BBL 1007987505",
+      "use": "Constructed footprint, centroid, axes, street and east walls, 161 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007987505",
+      "use": "125 West 22 Street, block 798 lot 7505, R4, 33 units, year and floor cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107081, BIN 1087724, BBL 1007987505",
+      "use": "Level 3 tile -1_0 command 318, anchor and seven roof faces, terrace breaks and core.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 521010, BIN 1014800",
+      "use": "Command 316, measure west contact against 44.4 and 48 m adjoining faces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 290089, BIN 1014813",
+      "use": "Command 323, check old generated east party line and separate mask anchor at 119.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.125west22nd.com/",
+      "terms": "reference-only",
+      "use": "Verde Chelsea building listing, accessed 2027, principal 125 West 22nd Street and alternate 123 and 127, 33 residences."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/chelsea/verde-chelsea-125-west-22nd-street/33821",
+      "terms": "reference-only",
+      "use": "CityRealty, accessed 2027. Current identity, 2026 sales, 13 stories and roof terrace."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7d/7d612ee2dd44103a9e5b3aeec204e18305040788/verde-chelsea-125-west-22nd-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior, capture year unknown. Narrow taller west shoulder, contrasting pale cap bands and projecting sills between taller tan and lower white neighbors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ncm-media-library-daily.s3.amazonaws.com/Verde%20Chelsea/verde_building_1c08649439.jpg",
+      "terms": "reference-only",
+      "use": "New Construction Manhattan, undated street photograph. Six red brick window groups, varied mullion counts and transoms, square accents, split openings in coursed pale second story."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m3/43507a77ae4436610d3d4a4b74b7c1f76d9a2bd3/640x480.jpg",
+      "terms": "reference-only",
+      "use": "Compass entrance photograph, year unknown. 125 on both piers, broad flat metal canopy, dark plinth, recessed glass with right hand revolving entry, pots and vented service door."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308763–308765 rows 394127–394130. Dark central roof with small light patch, pale west block, linear east equipment, tan street and garden decks. East neighbor has long skylight, west neighbor has round rooftop features. Qualitative comparison only."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "new-york/553-west-25th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "555 West 25th Street (551–555, PLUTO 553), 1891 brick factory. Footprint vertices in map metres give 22.99 by 27.17 m, turned -28.90 degrees. PLUTO 75 by 90 ft building and six stories agree approximately. Footprint roof 82.85 ft (25.25 m), using CityGML 25.4 m deck and 27.4 m east headhouse maximum in both meshes. Corrected generated plan centre from (+0.56,-0.73) to footprint centre, including roof features. The 22 m inset nested in the 25.4 m roof is interpreted as a covered well, not an open court. East neighbor 9.1 m high runs from x 11.516 to 11.474 along our depth, so taper the east edge from 11.491 to 11.473 (at most 25 mm inset). No west contact, rear clear by about 3 m before fire escape, no contact with 536 West 26th. Only command 30 anchor (-0.005,0.032) inside 2 m replacement square. No cuts. Estimated story divisions, window and entrance sizes, colors, tie plates, simplified fire escape, altered or blank side openings, low L-shaped roof cover, fans, ducting and coping. No signage or art.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 487836, BIN 1012379",
+      "use": "Target plan, placement, roof height, age and replacement anchor for BBL 1006970005.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006970005",
+      "use": "Target lot label, six floors, 1891 date and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 487836, BIN 1012379",
+      "use": "Roof levels and registration check in 3/-3_2 command 30.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1116162, BIN 1012380",
+      "use": "East adjacency only, generated party face in 3/-3_2 command 29.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf",
+      "use": "NYC LPC West Chelsea designation report (2008), pp. 37–38. Block 697 Lot 5, 551–555, historic date, pier and arch counts, west and east openings, north fire escape and alterations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/09/MG_3910.jpg?quality=80&w=900",
+      "use": "Current Real Estate Advisors via Commercial Observer, published 2023. 555 above right stair, three dark gallery entrances, outer doors, 12 round heads and stepped brick crest."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/2%2C569%20SF%20-%20555%20West%2025th%20Street%20%28Partial%20Suite%203A%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co 2025 leasing flyer cover, capture date unknown. Leafless straight-on street view shows shallow brick heads, paired sashes with crossbars, projecting pale sills and dentils above gallery arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/07/storefront-lease-555-west-25th-street/",
+      "use": "Commercial Observer, July 2026. Continued commercial use at 555."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308730–308733 rows 394099–394102. Dark roof with pale L along west and front, central inset, bright ducts and mechanical clusters east. Open west site, lower skylit eastern neighbor and separate rear block."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/559-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Chelsea Waterside Residences at 559 West 23rd Street. NYC polygon projected on city axes measures 7.755 by 29.741 m, simplified to a rectangle at -28.91 degrees (sub-centimetre rounding). PLUTO lists one 25 by 98.75 ft building, 2014 and 12 floors. Footprint reports 2017 and 145 ft (44.20 m) roof. Model uses the photographed eight plus four glazed levels above the portico, consistent with the 13-story listing. Tile 3/-3_2 command 33 anchor about (-0.01,-0.03) locally inside 3 by 4 m replacement. Decoded nearby commands 18 west, 17 east and 31 behind leave roughly 0.69, 0.52 and 0.23 m minimum plan gaps. No CityGML input for 33, no wall shifts or cuts. Full footprint at base with recessed doors, estimated 4.25 m gallery, 3.2 m residential pitch, 4.27 m front setback at 30.65 m, rear terrace depth about 8 m. Balcony proportions, rear openings, unobserved east wall, cladding, skylights and plant including 47.74 m access cap are interpretive. MIT covers original geometry only. References used visually or for facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1282695, BIN 1090389",
+      "use": "Placement, outline, mask and roof height for BBL 1006957510.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006957510",
+      "use": "Address, lot dimensions, floor and building counts for DOITT 1282695, BIN 1090389.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/chelsea-waterside-residences",
+      "use": "StreetEasy, accessed 2027. Current name, 559 address, six units and 13 stories, reports 2016."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/61b303ca0a4029b96ff43814284a5fc2-full.webp",
+      "use": "StreetEasy / Zillow, capture year unknown. Finished street view of 559 showing gray panel frame, alternating narrow vent lights, one then three west window bays, upper glass balcony with warm soffit and rear slab ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2014/10/559-West-23rd-Street.jpg",
+      "use": "Tectonic via New York YIMBY, 2014. Street construction photo shows open duplex frames, setback and continuous narrow frontage between pale low rise and taller red brick neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkyimby.com/2014/10/construction-update-559-west-23rd-street-2.html",
+      "use": "New York YIMBY, October 2014. Identifies Tectonic construction view as 559 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mystatemls.com/property/559-west-23rd-street-comm-new-york-ny-10011/10552370/",
+      "use": "MyStateMLS 10552370, commercial gallery at 559 with deep portico, separate entry and skylight. Entry split estimated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/16dcp188m-eas.pdf",
+      "use": "NYC Planning 16DCP188M EAS, 2016. Identifies former lot 6 as 559 and neighboring 555 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394104–394106 columns 308727–308730. Narrow roof east of broad pale corner roof, west of long vented roof. Small street terrace, raised central forms, pale equipment cluster toward rear and shadowed rear court. Qualitative only."
+    }
+  ]
+}

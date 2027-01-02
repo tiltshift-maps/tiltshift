@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/134-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Chelsea Arts Building, 134–140 West 26th Street. One 1911 commercial loft, 12 floors. NYC footprint projected through city scale, 24.76 x 26.38 m at -28.981 degrees, collinear vertices simplified within millimetres. PLUTO depth is larger, so use the actual roof outline. Roof 154.17 ft (46.99 m), tile main plane 48.7 interpreted as parapet and three raised faces 51.9–52 m. In street coordinates (+x toward Sixth, +y toward street), command 2 extends to x -11.81/+12.95 and y -13.94/+12.42. Correct roof houses by about -0.56,+0.76 m to footprint, rounding and insetting edges slightly. Command 0 at planned 142 reaches x -11.81 instead of shared -12.38, temporary intrusion about 0.57 m to 48 and locally 51.5 m. Retain surveyed common line in both meshes. East command 4 at 43.9 m runs x 12.361 to 12.426, taper last 8.8 m of east side inward up to 2 cm at front to meet it. Rear court remains open. Only command 2 anchor (+0.02,-0.02) inside 3 m square mask, no cuts. Interpretive five triplet groups, pane divisions, cornice, pier relief, store proportions, floor intervals, AC units and rear composition estimated. Historic photograph is oblique and dark. Two tank sizes, frames and 57.55 m peak estimated, as are central roof lights. Reference photos used for appearance only, no lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 126349, BIN 1015025",
+      "use": "Target outline, position, orientation, height and 1911 date on BBL 1008010061.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008010061",
+      "use": "Target lot label, single O6 building, 12 floors, 1911.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 126349, BIN 1015025",
+      "use": "Roof levels and service houses from registered faces via tile 3/-1_1 command 2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 548591, BIN 1015026",
+      "use": "West shared line with pending 142 on BBL 1008010065.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1295538, BIN 1015024",
+      "use": "Check east party line against generated command 4 on BBL 1008010060.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 548591, BIN 1015026",
+      "use": "West generated intrusion and height check, command 0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11976/134-W-26-St-New-York-NY-10001/",
+      "use": "PropertyShark, undated, checked 2027. Chelsea Arts Building name, 134–140 range and 1911 date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.starbrightnyc.com/contact-us",
+      "use": "Starbright Floral Design, checked 2027. Confirms ground floor 140."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fitnessshowrooms.com/new-york-showrooms/",
+      "use": "Fitness Showrooms, checked 2027. Flagship shop at 134."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://fitnessshowrooms.com/wp-content/uploads/2025/08/New-York-City.png",
+      "use": "Fitness Showrooms street photograph, 2025 upload, capture undated. Sloping blue and white striped canopy over dark display base and centered double glass doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mro.primemanhattan.net/images/content/buildings/original/2024-09-27/w-26-st/134/134-west-26th-street.jpg",
+      "use": "Prime Manhattan Realty via New York Loft, 2024 directory, capture undated. Street detail of wood entrance pair under shallow arched transom with pale keyed surround, upper divided glass and layered dentil courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00801/0061.jpg",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph of block 801 lot 61. Oblique view, 140 end of address range, pronounced tall light piers separating darker banks of loft sashes and projecting upper trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308766–308768 rows 394118–394120. Broad pale roof immediately east of narrower 142, tanks near west rear and east front, raised edge houses and light rectangular features in middle, alley behind."
+    }
+  ]
+}

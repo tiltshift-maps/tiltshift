@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/695-avenue-of-the-americas",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Ehrich Brothers Department Store (Kesner Building), 695–709 Sixth Avenue, block 798 lot 41. Five floors. Survey frontages about 52.03 m on Sixth, 62.96 on W 22nd and 26.75 on W 23rd. Local grid rotated -29 degrees. Footprint roof 82.39 ft (25.11 m), using matched CityGML 25.9 m principal plane, 5.7 and 17.2 m court tiers and 27.3–29.4 m service roofs. Corrected tile -1_0 command 326 roughly -0.55 m across and +0.74 m up the local grid to NYC edges, rounding to centimetres. Its anchor (-0.03,-0.01) alone lies in a 5 m square mask. Shared lines retained at both levels with planned 711 Sixth and 118 W 23rd. Generated 330 temporarily reaches about 0.75 m south into the notch, 327 about 0.56 m east and 0.76 m south. West wall fitted within 1 cm to batch 119 W 22nd at x about -34.21, generated 323 temporarily projects up to 0.58 m inside. No cuts. Estimated floor divisions, bay spacing, paint, glazing, simplified ornament and entrances, canopy, dark roof patches, mechanical details, skylight and tank including estimated 33.68 m peak. Existing building only, excluding proposed expansions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 384463, BIN 1014802",
+      "use": "Target position, street and shared edges, height check and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980041",
+      "use": "One K4 building, five floors, address and 1889 origin",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 384463",
+      "use": "Roof tiers, courts, headhouses and command 326 anchor on tile -1_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1118257, BIN 1014803",
+      "use": "Check common notch with 711 Sixth Avenue",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 648014, BIN 1075632",
+      "use": "Check common return with 118 West 23rd",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 290089, BIN 1014813",
+      "use": "Check west party line at 119 West 22nd",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1118257",
+      "use": "Check temporary generated 711 Sixth Avenue intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 648014",
+      "use": "Check temporary generated 118 West 23rd intrusion",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 290089",
+      "use": "Check generated face at west party line",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report, pp. 394–398, block 798 lot 41. Historic identity, address range, construction phases, seven avenue bays, nine on 22nd and three iron plus four masonry bays on 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2015/04/ehrich.jpg",
+      "use": "Forgotten New York, published 2015. Corner street photograph shows pale paired arches, tight attic arcade, red west section and projecting cornice. Earlier blue awnings omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261117/695-6th-Avenue.pdf#page=2",
+      "use": "NYC LPC hearing, Highland Associates and Li-Saltzman, 2026 cover photograph, capture date unknown. Warm cream pilasters, brown transom grid, red blade, narrow triple windows on 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261117/695-6th-Avenue.pdf#page=12",
+      "use": "Highland Associates via NYC LPC, 2026 existing conditions street photo lower right. Still five stories, cream corner against red brick, no blue fabric shades."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261117/695-6th-Avenue.pdf#page=14",
+      "use": "Highland Associates via NYC LPC, 2026 existing storefront photos. Dark canopy over delivery bays, large bronze transoms on Sixth and dark infill on 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tilesinnewyork.blogspot.com/2017/11/bits-and-pieces-updates-for-lever-house.html",
+      "use": "Architectural Tiles, Glass and Ornamentation in New York, 2017. Kesner alias and 105 W 22nd association. Pier detail has contrasting teal and ochre, no lettering or artwork reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308764–308768 rows 394127–394131. Pale roof wrapping dark sunken court, long northern ductwork, darker southeast roof with angular ducts and round tank near 22nd. Qualitative only."
+    }
+  ]
+}

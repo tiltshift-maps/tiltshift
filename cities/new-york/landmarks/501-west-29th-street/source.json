@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/501-west-29th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC five-storey C7 walk-up, recorded 1900, with shops. The 21.59 by 7.18 m photogrammetric outline at -29.01 degrees takes precedence over nominal 70 by 25 ft PLUTO dimensions. Tile 3/-2_2 command 53 has a roughly +0.55, -0.74 m local registration shift. Restored street lines and carried its 1.2 m west step back to the footprint, with a 4 m extension and 17.34 m deck under the 17.7 m crown. The unplanned 19.7 m podium of command 68 occupies 0.71–0.77 m of the north edge from local x -10.265 eastward. Fit both meshes to its two segments at y 2.825–2.878, keeping the small west return. No cut. A 2 m square mask takes only the 53 anchor at (0.01,0.02), clear of 68 at (-12.33,36.20). Estimated 3.12 m residential spacing, sash sizes, three-bay end walls, green trim profiles, retail finishes after renovation, metalwork, roof curb and vent locations and stair bulkhead with skylight to 19.90 m. The blank east end of the long brick elevation omits advertising. No photographic material incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 69024, BIN 1012447, BBL 1007010035",
+      "use": "Position, orientation, footprint, mask and 56.89 ft roof reference.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007010035, DOITT 69024, BIN 1012447",
+      "use": "Lot address, age, five floors, mixed use and nominal frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 69024, BIN 1012447, BBL 1007010035. Adjoining DOITT 1263429, BIN 1089862, BBL 1007017502",
+      "use": "CityGML roof levels and short rear extension in 3/-2_2 command 53, shared edge with taller podium in command 68.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.trulia.com/pictures/thumbs_6/zillowstatic/fp/f6f3ed9c7e0560423c1b6bbf9fa4d247-full.jpg",
+      "use": "Trulia / Zillow listing photo, capture year unknown. West 29th red brick, four sash rows with close central pair, blind section toward avenue, green modillion cornice, left fire escape, two broad retail areas and central light entry surround. Temporary blue covering omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:501_West_29th_Street_storefront.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Western shop under iron escape with ladder, low end parapet, paneled green fascia and pale sash surrounds. Historic appearance only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.zillow.com/homedetails/501-W-29th-St-New-York-NY-10001/2054394639_zpid/",
+      "use": "Zillow listing, 2024, ties 501 West 29th to 329 Tenth Avenue at block 701 lot 35 and describes two shop spaces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/329-10th-avenue-1012447",
+      "use": "BuildNYC, 2026 filings. Avenue identity and continuing work on existing walk-up."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.grubhub.com/restaurant/prestige-marketplace-329-10th-ave-new-york/11581376",
+      "use": "Grubhub listing, undated. Checks retail use and 329 avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394094–394096 columns 308741–308743. Pale narrow roof across corner beside landscaped terrace, dark raised square toward west against party side, several small paired light roof features and darker perimeter projections. Interpreted as bulkhead, roof lights and vents."
+    }
+  ]
+}

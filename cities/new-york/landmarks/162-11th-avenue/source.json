@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "new-york/162-11th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "559 West 22nd Street (162 Eleventh Avenue), four-story corner walk-up, permanent exterior without temporary advertising or sidewalk shed. Tile -3_2 command 0 has the same four corners within tile quantization and its anchor falls in the 2 m center mask. NYC footprint projected at city scale gives 24.145 by 8.273 m, angle -28.934 degrees, roof 50 ft (15.24 m). Use the actual ring rounded to a rectangle within a millimetre instead of smaller nominal PLUTO 75 by 24.67 ft figures. Published area field inconsistent with vertices. No matched CityGML or offset applied. Both Cortland mesh levels meet long north and short east party lines within rounding (local y 4.14 and x 12.07), no cut or trim on those walls. No pending adjoining lots. PLUTO 1930 and manual footprint 2020 year disagree with earlier documentary evidence, neither treated as construction date. Three by nine upper openings with varied spacing, divided sash, peaked pale heads and modillion cornice. Second floor repeats upper rhythm by inference. Dark commercial glazing, entries, mullions, floor heights, patina and trim are interpretive, particularly behind scaffolding. Pale roof with low paired curbs interpreted as skylights, cover rising to estimated 16.78 m, flashings and vents estimated. Night rooms illustrative, no actual tenancy implied. Both levels sample room_window at the glazing sill. The Cortland hides the reverse view from inside the block.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1296253, BIN 1012320",
+      "use": "Site, orientation, perimeter, mask and 50 ft roof on BBL 1006940001",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940001",
+      "use": "162 11 Avenue, class K9, one four-story building, lot dimension cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.matthews.com/wp-content/uploads/2024/07/559-W-22nd-Street-OM-v2-1.pdf#page=1",
+      "use": "Matthews 2024 offering memorandum, street photograph p. 1 (capture year unspecified). Corner beneath the taller buff Cortland, red walls with nine heads along 22nd, green projecting cornice and scaffold concealing the base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.matthews.com/wp-content/uploads/2024/07/559-W-22nd-Street-OM-v2-1.pdf#page=2",
+      "use": "Matthews 2024 offering memorandum, street photograph p. 2 (capture year unspecified). Lower street perspective looking down 22nd, three sash openings across Eleventh, horizontal sash divisions, light projecting sills and dark storefront shutters under shed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.matthews.com/wp-content/uploads/2024/07/559-W-22nd-Street-OM-v2-1.pdf#page=3",
+      "use": "Matthews 2024 offering memorandum, street photograph p. 3 (capture year unspecified). Sunlit detail shows peaked lintels, weathered pale stone, narrow brown sash, green frieze with bosses and close bracket spacing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, z20 columns 308725–308727 rows 394107–394109. Narrow flat light roof at intersection with paired rectangles west of center, darker raised feature beside them and taller development wrapping two sides."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb4/downloads/pdf/22_clu_letter_to_dob_re_559_west_22nd_street_final.pdf",
+      "use": "Manhattan CB4, 2016. Confirms both street addresses for block 694 lot 1 and earlier four-story structure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/162-11-avenue/",
+      "use": "PincusCo, 2026 transfer and parcel summary still reporting a single four-story building."
+    }
+  ]
+}

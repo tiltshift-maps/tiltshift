@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/124-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Citizen (also The Citizen or Citizen Condominium), 124 West 23rd Street. One RM building, 29 residences. No separate storefront number assumed. NYC footprint in city metres rotated -29 degrees gives 15.41 m frontage by 31.26\u201331.68 m, rear edge skewed 0.42 m. Collinear survey vertices consolidated to centimetre precision. 50 by 98.75 ft PLUTO lot dimensions are checks only. CityGML shifted approximately -0.55 along local x and +0.74 along local y to register with the footprint. Rear deck 4.6 m, rear steps 33.4/35.6/36.4/43.6, front 34.9/37.4 with central 41.7 oriel and 2.8 m setback, roof 52.9 vs footprint 52.27, mechanical crown 56.6 m. PLUTO 16 floors, 2011. Published story counts differ, so street rhythm follows ten lower and four upper visible rows over retail, without inferring internal levels. Sills, shading blades, materials, shop divisions, rear windows, parapets and plant estimated. East shared x 7.72 to planned 118, temporary generated x 8.26\u20138.28 leaves a gap, no intrusion. West generated wall x -7.17 to -7.14 instead of -7.69, fitted within about 3 cm below 0.8, 11.5 and 14.4 m on respective portions, returning to survey above and at street. Rear batch silhouette at y -16.09 or farther clears rear edge. Only anchor 325 near local (0.02,-0.01) masked by 4 m square, no cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1249901, BIN 1088888",
+      "use": "Citizen position, corner coordinates, orientation, mask and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007987507",
+      "use": "Citizen lot label, class RM, 2011 year, 16 floors and 50 ft frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1249901",
+      "use": "Roof heights, penthouse, setbacks and rear tiers via tile -1_0 command 325.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 648014, BIN 1075632",
+      "use": "Check common east footprint line with 118 West 23rd.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 648014",
+      "use": "East generated clearance check, command 327.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 223045",
+      "use": "West party wall fit to command 324, BIN 1082271.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anbaunyc.com/wp-content/uploads/anbau-projects-124-a1@2x.jpg",
+      "use": "Anbau NYC, capture year unknown. Front view, ten stacked lower rows, pale channelled base, left entrance canopy, 128 next door on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anbaunyc.com/wp-content/uploads/anbau-projects-124-a2@2x.jpg",
+      "use": "Anbau NYC, capture year unknown. Looking up, six central panes with transoms, brackets and stacked metal shades aligned with masonry courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anbaunyc.com/wp-content/uploads/anbau-projects-124-a3@2x.jpg",
+      "use": "Anbau NYC, capture year unknown. Oblique view, pale west return with sparse slot windows and a narrow dark reveal, distinct from gabled neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/68/68615db8195c597a25c5fe8512a212b36a7ad5ed/citizen-124-west-23rd-street-00.jpg",
+      "use": "CityRealty, year unknown. Offset projecting glass box, paired side windows and setback crown, mixed warm brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/citizen-124-west-23rd-street/49159",
+      "use": "CityRealty December 2026 listing and sales check, Citizen at 124. Narrative says 17 stories versus 16 in data."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://anbaunyc.com/project/124-west-23rd-street/",
+      "use": "Anbau project identity and address, undated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/the-citizen-manhattan-ny/281904830761422453/",
+      "use": "Compass building name variant The Citizen, undated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/citizen-condominium/c",
+      "use": "StreetEasy Citizen Condominium address and alias, undated."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394126\u2013394129 columns 308763\u2013308766. Narrow stepped roof beside broad gabled building, light equipment concentrated toward east and open darker roof strips, lower rear terrace. Qualitative only."
+    }
+  ]
+}

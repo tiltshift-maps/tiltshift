@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "new-york/156-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single mixed-use loft, 156 on the separate metal door. Four visible levels including shop as in the photos and StreetEasy despite PLUTO reporting three floors. NYC footprint in pack metres gives 6.58 m frontage at -29.115 degrees, 18.00 m west and 17.87 m east, skew rear, roof 43.22 ft (13.175 m). Used polygon over nominal PLUTO 20 by 56 ft. Millimetre rounding for corners. Survey anchor (-0.038,0.005) alone in 2 m square mask. Existing 22 Chelsea west party wall at local x about -3.289 both meshes meets within rounding. Its projecting upper trim is above 31 m. Pending 150 shares x 3.295. Its current CityGML wall sits 0.53–0.58 m east and front about 0.73 m back. Kept common NYC line at both levels without cuts or filling this temporary gap. Three five-sash loft openings, soldier courses, steel shop base and unlettered canopy interpreted by eye. Tenant and present awning uncertain. Floor spacing, cooler, trim and rear openings estimated. OTI roof heavily shaded, assumed flat with low flashing to 13.355 m and no identifiable major equipment. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1039176, BIN 1014782, BBL 1007970073",
+      "use": "Photogrammetric corners, orientation, center, mask and roof elevation above grade for tile 3/-1_0 command 227.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007970073",
+      "use": "Check 156 West 22 Street, S2, 1910, 1986 alteration and three reported floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 735054, BIN 1014781",
+      "use": "Check planned 150 West 22nd Street common wall on the east.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 735054, BIN 1014781",
+      "use": "Check offset of the generated east wall in command 229 against the common line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x1100/webp/2/2d/2d0433a16b0fa55ee4ff16754da49b8af5af3b05/156-west-22nd-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty 156 West 22nd Street exterior 00, capture year unknown. Number 156 left on metal door, glazed shop with red awning to right, three broad five-part windows, brick headers and cooler."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x850/webp/c/c3/c362949f5571098168f2831b47587a506122dded/22-chelsea-160-west-22nd-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty 22 Chelsea exterior 00, capture year unknown. At left, narrow brick loft abuts tall red apartment block with stepped roof. Confirms divided dark sashes, slim parapet cap and red canopy from a second angle."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/156-west-22-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy, completed mixed-use building at 156 West 22nd Street, four stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto, level 20 columns 308759–308761 rows 394127–394129. Narrow shadowed strip between taller masses, shorter than east neighbor. Round tanks on adjoining roofs excluded."
+    }
+  ]
+}

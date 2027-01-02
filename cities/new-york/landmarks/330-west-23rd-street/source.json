@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/330-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Leo House, 330 West 23rd Street only, between the John Ward House and the tall hotel with entrance numbered 332 on the 334 lot. Seven footprint corners in city metres around the assigned centroid. Frontage 7.413 m at -28.306 degrees, sides 16.66 and 16.91 m with faceted rear to 17.90 m. Five levels. Used 57 ft (17.38 m) deck with 18.4 m cornice and 22.5 m rooftop mass from the two tile planes. Corrected CityGML about -0.54 m along the frontage and +0.74 m toward the street, preserving the footprint at both levels. Narrow shell cut inside west edge for the 8.7 and 28.1 m generated intrusion from planned 334. Planned 328 shares the east edge within tile quantization (about 3 cm). No custom mesh contact. Only command 295 anchor inside replacement. Estimated colors, reveals, ornament, sash and grille proportions, rear fenestration, parapets, dark roof panel interpretation and mechanical details. No adjacent hotel canopy, tank or lettering included.\n\nFinal wall check, 2027-01-02. The block includes The Leo House. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1057246, BIN 1088450",
+      "use": "BBL 1007460059. Seven-sided outline, orientation, local origin and 57 ft roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460059",
+      "use": "330 West 23 Street, one M9 building, five levels and nominal frontage/depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1057246, BIN 1088450",
+      "use": "Tile 3/-2_1 command 295. Anchor, parapet and high roof planes registered back to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 716703, BIN 1076131",
+      "use": "328 West 23rd Street east party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 917674, BIN 1084978",
+      "use": "334 West 23rd Street west party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 917674, BIN 1084978",
+      "use": "Command 293 east edge encroachment and extent of parcel-side cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1007460059",
+      "use": "Ownership and identity check for the Leo House religious facility."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theleohouse.com/",
+      "use": "Hotel identifies main entrance as 332 West 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2021/02/the-john-ward-house-328-west-23rd-street.html",
+      "use": "Daytonian in Manhattan, 2021. Historical association of numbers 328, 330 and 332. Distinguishes the remodeled 328."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-MZjXeI1ZQoGylrutshyN_THYAJmHP-HtcioBTyx4Ho0SpMP7A98FApmm0LuH2fZjDNxScPKyo-QG8aATNrdxNk7UnwtZLrptCK1s4ucJSYxWv_37vVquT8Mpn3lAYWEJwTbAi7OdaKU/s981/328+w+23.jpg",
+      "use": "CityRealty via Daytonian in Manhattan, dated 2016 in file metadata, capture date unknown. Right three bays of paired brown houses. Ground grilles and dark right door under round-headed window, short attic sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0vB-KjgcuFf68QOi5-oDMt6sdhqSA_R35raL6-UAiKmc7QtT6cCZxuY-FHs3V4rTi2osC2qtVmZ23fsM8lc4oFAso7NXhB1TJnWPsr1mg_SOgVK1Qc8Fu2LkmQ3eRJYT60SVYwrBJVJQ/s580/328+w+23.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2021, capture year unknown. Right of restored white 328, muted rose finish on 330, projecting cream sills and paired cornice brackets, pale louvered roof box."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/28084249.jpg?k=d5bf79323b5078dd3619de4e042927b4cba9802b38f688c4b2857a564e09ad43&o=",
+      "use": "Leo House via Booking.com, year unknown. Brown front immediately left of 332 canopy, pale sash and arch surround, central decorated cornice panel and dark stepped cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394117–394119 columns 308747–308748. Narrow brown roof east of larger tank roof, pale raised return and dark rectangular center, light equipment toward angled rear. Visual comparison only."
+    }
+  ]
+}

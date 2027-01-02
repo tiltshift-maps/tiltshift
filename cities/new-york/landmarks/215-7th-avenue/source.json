@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/215-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Chelsea Seventh, 170 West 23rd Street, 215–223 Seventh Avenue. One 1973 RM building, 120 residential units. Survey ring projected on pack axes then rotated into the street grid, collinear breaks removed and coordinates squared to about 2 cm. Plan area about 2648 m² by vertices (shape_area field inconsistent), 53.56 m along 23rd, 44.75 m along Seventh. CityGML L shifted back by about -0.55,+0.74 m in local axes to meet the two street fronts and custom 213 Seventh, 158 W 23rd and 161/163 W 22nd within rounding. Generated stand-ins 239 and 241 temporarily intrude about 0.55 m at low wings, 240 stands off and 91 touches within 2 cm. No cuts. At unplanned 238 fit x=-9.53 to -9.50 over y=-25.03 to -30.39 instead of -10.07 to clear 3.3 m roof. Only target anchor (0.01,0.03) in 3 m mask. Used 20.6 m CityGML parapet vs 20.12 m footprint roof, 25.2 m bulkhead, 5.7/6.2/7.7/7.9 m stepped service roofs. Estimated story spacing, fenestration, balcony projections, shop divisions, rear windows, service doors on 22nd, vents, antennae and roof finishes. Retail colors approximate, tenancy may change. Photos for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431948, BIN 1068238",
+      "use": "Plan, position, 66 ft roof and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007987502",
+      "use": "Lot identity, RM class, six floors, age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 431948",
+      "use": "CityGML roof elevations and partitions in tile 3/-1_1 command 109.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 228158",
+      "use": "Adjoining 3.3 m rear wall fit only, tile 3/-1_0 command 238.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://yoreevo.com/yoreevo-building-docs/170-west-23rd-street-25-26-eoi.pdf#page=1",
+      "use": "2025–26 insurance evidence via Yoreevo links condo name and both street addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/chelsea-seventh-170-west-23rd-street/2721",
+      "use": "CityRealty 2026 sales, condominium identity and garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/03/03a1b6aeb35cd57824487bd278ce0832ec37ce47/chelsea-seventh-170-west-23rd-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Dusk view on 23rd shows brown brick, paired light sash with individual AC grilles and projecting pale balcony slabs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/f8238e199f3e153dfcda6a356d134b319f6de232.jpg",
+      "use": "Compass 2019 (EXIF). 170 above glazed doors, polished dark stone, large adjacent window and broad flat canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/e4e4324eddf3573f57cb4c7c4f5bdc8e-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow photo, year unknown. Corner view with four chamfered balcony stacks on 23rd, three on Seventh, narrow singles near corner, dark retail plinth, red fascia south and rooftop antennas."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308758–308762 rows 394123–394128. Silver Seventh wing meets dark 23rd roof at square raised core, scattered vent caps, lighter low returns toward 22nd around separate narrow houses."
+    }
+  ]
+}

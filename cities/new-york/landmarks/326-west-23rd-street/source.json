@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/326-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC BUILDING polygon in city metres, collinear breakpoints merged and rounded to millimetres. Front 6.645 m, depth 19.899 m, local rotation 151.69 degrees, roof 54.7 ft (16.67 m). PLUTO's rounded 52 ft depth is shorter, so use the mapped plan. Four recorded floors interpreted as street level and three sash tiers with additional dormer openings in the mansard. Estimated eave 13.78 m, roof slope, openings, relief, historic shop colors, rear paired windows, escape layout and roof fittings including a conjectural 1.04 m rear hatch. No lettering. Same shell and occupancy at both scales. Tile -2_1 anchor 290 within 4 cm of origin, inset 4 by 12 m replacement only. Meet planned 328 on west for first 16.91 m and 322 on east starting 0.50 m behind frontage. Keep NYC lines at both scales despite 291 sitting 0.52–0.56 m east and its front about 0.77 m behind planned 322. 289 agrees within tile rounding. No custom overlap or cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 496689, BIN 1013364, BBL 1007460057",
+      "use": "Target plan, location, party lines, replacement anchor and height_roof 54.7 ft.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460057",
+      "use": "326 West 23 Street, C7, 1900, four recorded floors and eight apartments.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 541150, BIN 1013363",
+      "use": "322 adjoining footprint line only, via local planned lot.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 716703, BIN 1076131",
+      "use": "328 adjoining footprint line and rear turn only, via local planned lot.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 541150",
+      "use": "Check generated east neighbor offset in tile -2_1 command 291 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/05/05976e3e887a904e9772e80828196d27e7573377/326-west-23rd-street-00.jpg",
+      "use": "CityRealty, 326 West 23rd Street, photo 00, capture year unknown. Next to numbered 324. Pale three-bay front with two burgundy shop signs, separate right entrance, tall lower sash tier, two hooded dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfmDfRl3AN7K95cYQ7Ay8Ih_OL5FuqNn-5_wneF7aRzhNBIKvLRBSnHtC3jWPe7Xt6VX01fcV3LjaQtHUGN2Jfi-hTPhXhh0H5vk0VowcRvuIZbUHCN0xiLqtKw3YcOfVOGYs7UpATgIw/s594/IMG_0359.jpg",
+      "use": "Tom Miller, Daytonian in Manhattan, John Ward House article published 2021, IMG_0359, capture year unknown. Left of 328, matching right portion of 326 shows arched heads, outer dark grilles, projecting sills, dormer surround and dark threshold above residential door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2021/02/the-john-ward-house-328-west-23rd-street.html",
+      "use": "Daytonian in Manhattan 2021, adjacent 328 identification and photograph context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/326-west-23-street-new_york",
+      "use": "StreetEasy, 2026 rental history and current address, corroborates apartment use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308747–308749 rows 394117–394119. Narrow pale roof with dark patches near front and rear and scattered small fixtures between terraced 328 and broader stepped 322. Tank belongs next door."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "new-york/162-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Henry, 166 West 22nd Street (162 in PLUTO), one six-story 1950 cooperative. NYC plan in city metres about 23.06 by 20.92 at maximum, street axis -29.118 degrees. Retained stepped court outline. Rounded vertices to mm and met 22 Chelsea at local east x=11.332 (+3 mm). Its projecting high trim clears this roof. West generated wall x about -11.75 to -11.74 against -11.736. No cuts. Small central mask catches command 236 at (-0.023,-0.007) only. Its 21.6 and 25 m CityGML planes show approximately +0.56 along frontage and -0.74 in depth relative to the footprint. Reversed that translation for roof details. Preferred these tiers to the single 62.62 ft (19.09 m) footprint attribute, interpreting 21.6 as central parapet with estimated 20.18 deck, 22.08 fin and 25 m service head. Floor spacing, sash, grilles, fire escapes, canopy, parapet relief, colors, court and rear openings, roof seams and mechanical fittings are illustrative. Original geometry, no photo measurements or image assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 326555, BIN 1014783",
+      "use": "Plan, party walls, placement, replacement and roof height comparison",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007970076",
+      "use": "Address, age, floor count and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 326555, BIN 1014783",
+      "use": "Roof elevations and bulkhead plan via command 236 in 3/-1_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/162-west-22nd-street",
+      "use": "Roebling Team building guide, checked 2027. Confirms the tax address and entrance refer to one co-op, The Henry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m3/12f04d30b6d5e795c2eecd06bb5acdc98ce85813.jpg",
+      "use": "Compass, The Henry building gallery, 2020 file date. Front photograph with 166 canopy between 160 and 170. Pale brick, paired outer windows, narrow off-center stack, stepped crown with center fin and horizontal grooves. Dark metalwork used here."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/b/b0/b00809ca8423daf85859491b40aa4d0898d548aa/the-henry-166-west-22nd-street-00.jpg",
+      "use": "CityRealty, The Henry, photo 00, year unknown. Oblique street view shows projecting fire escape landings with alternating stairs, outward-bowed lower guards, raised brick dots and vertically divided spandrels. Blue finish differs from Compass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394126–394129 columns 308758–308760. Flat seamed roof with stepped west courts and narrower rear. Irregular crosswise service head, scattered vents. Circular tank belongs to the taller east neighbor."
+    }
+  ]
+}

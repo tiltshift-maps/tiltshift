@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/148-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Chelsea Mews (The Chelsea Mews), lobby 148 West 23rd Street, one 1910 loft co-op. NYC footprint projected at pack scale and squared within 1 cm, 31.38 by 26.44 m rotated -28.975 degrees, east recess 1.65 by 2.98 m. PLUTO lot depth 98.75 ft and nominal building depth 99 ft exceed the mapped structure so the rear stops at the actual polygon. Footprint roof 162.34 ft (49.48 m), CityGML 47.9 m deck with 50.6 and 51.6 m tiers used in preference to a uniform height, merging a small 47.6 m patch into deck. Corrected tile faces by about -0.55 x and +0.74 y in facade axes and snapped to survey. East shared x 15.78 except notch, pending 142 generated face x 16.30–16.34 leaves temporary half metre clearance, west x -15.60 pending 158 generated edge -15.61 to -15.59 within 2 cm. No cuts. Only command 244 at local origin inside 3 m square replacement. Estimated 8.75 m base, ten 3.65 m upper intervals, mullions, portal and relief depths, blind party walls, rear openings, mechanical boxes, skylight and timber tanks (estimated summit 56.36 m). No sign text or temporary scaffolding.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 656093, BIN 1014811",
+      "use": "BBL 1007980071. Survey footprint, notch, orientation, anchor and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980071",
+      "use": "148 West 23 Street, lot 71, 1910, 12 floors, D4, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 656093",
+      "use": "Registered tier outlines and heights from 3/-1_0/244.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 532897, BIN 1014810",
+      "use": "East party line with planned 142 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 532897",
+      "use": "Check temporary east clearance at 3/-1_0/245.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 625563, BIN 1014812",
+      "use": "West shared wall with planned 158 West 23rd Street, 3/-1_1/91.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.compass.com/m3/7a7af880a9ffc65eda541c86ce70eac864a8c585.jpg",
+      "use": "Compass 2020 (EXIF), restoration view. Paired ends flanking three triple bays, projecting air conditioners, tall piers and upper belt.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/3df768f888dbe20cdbc246488df86706-full.webp",
+      "use": "StreetEasy / Zillow 2HJ photo, year unknown. 148 on glass lobby at left, matching arched opening opposite, central screened bays, pale decorated spandrels and stepped parapet.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/e765bb25b831582174b79a6d1da6513f-se_large_800_400.webp",
+      "use": "StreetEasy / Zillow 7B, year unknown. Restored five-bay front between darker recessed balcony block and lower ornamented loft.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/chelsea-mews",
+      "use": "StreetEasy current building page checked 2027. Identity, 107 units, 12 stories, restored terra cotta and roof deck.",
+      "terms": "reference-only"
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308761–308763 rows 394125–394127. Light long raised rear volume, unequal central tank pair, stepped eastern headhouse, open western front deck and equipment along back. Visual observations only.",
+      "terms": "reference-only"
+    }
+  ]
+}

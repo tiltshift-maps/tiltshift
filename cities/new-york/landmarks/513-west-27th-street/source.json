@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/513-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "513 West 27th Street, Ovest Pizzoteca by Luzzo’s and separate office entry. NYC building ring spans 7.12 m at street, 7.23 m at back, 29.82–29.87 m deep in the city plane, rotated -28.4 degrees. PLUTO nominal 25 x 99 ft. Footprint roof 8.15 m, CityGML 8.3 and 4.6 m. Kept 8.15 m front deck and 4.6 m rear with step 14.49 m from street. Registered command 108 is shifted approximately +0.56 m across and -0.75 m along the lot, corrected to the street line. Straightened tiny collinear jogs. At both levels west and east edges meet generated 109 and 107 within 4 cm of footprint. Existing 520 West 28th Street base runs to 5.15 m at local y=14.64-0.0253x in both meshes, so shortened rear by 0.15–0.36 m to meet it (1.76 square metres projected overlap). No cuts. One metre square mask at command 108 only. Estimated brick tones, parapet to 8.58 m, opening proportions, seasonal enclosure, blind step wall, hatch, vents and plant types and sizes. One upper bay and one of four sectional storefront columns lit in both meshes. Maximum 8.66 m including vent. Tested pitch 34 degrees, bearing 39 and frame 320 to clear the opposite building. Close 5100 triangles and 4813 compressed bytes, overview 1281 and 2420. No street furniture, graphics or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 109916, BIN 1012408",
+      "use": "NYC footprint, orientation, 26.74 ft roof, placement and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006990024",
+      "use": "NYC lot address, 1940 construction, 2004 alteration, two floors and commercial use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 109916",
+      "use": "Matched NYC CityGML front and back roof levels and step, command 108 of 3/-2_2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 677742, BIN 1012407",
+      "use": "West party wall fit to NYC generated footprint, command 109.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1289762, BIN 1090271",
+      "use": "East party wall fit to NYC generated footprint, command 107.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279324, BIN 1089968",
+      "use": "Rear adjoining NYC footprint identification for checking the existing 520 West 28th Street mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2020/06/Exterior-Front.jpg?w=900",
+      "use": "Commercial Observer, June 2020 publication, capture year unknown. Full 513 frontage right of 515, four high windows with small AC units, pale brick, divided overhead glazing under rust trim, black 513 vestibule and green door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.adsttc.com/media/images/5c78/b43f/284d/d14b/1100/00b1/large_jpg/feature-RH2655-0007.jpg",
+      "use": "ArchDaily, studioMDA Kasmin Gallery, RH2655-0007, 2018 image metadata. Left edge shows 513 on recessed green office door, separate Colin office plaque, brick soldier bands and dark sash beside lower white gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tagvenue.com/resize/05/8e/widen-1680-noupsize;78651-whole-venue-room-enhanced-v1-3489525.jpg",
+      "use": "Tagvenue Ovest Pizzoteca, year unknown. Interior view back out confirms separate pedestrian door next to sectional glazing and dark hood."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/archives/2025-resolutions/",
+      "use": "Manhattan Community Board 4, 2025. Ovest Pizzoteca sidewalk and roadway applications at 513."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ovestpizzotecanyc.com/",
+      "use": "Ovest Pizzoteca listing at 513 W 27th Street, checked January 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildingcheck.jataniarahul99.workers.dev/building/nyc/1012408",
+      "use": "December 2026 inspection listing confirms continued presence of brick second floor and parapet for this BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up photography, level 20 rows 394097–394099 columns 308737–308739. Narrow dark roof between long glazed strip and planted skylight roof, reddish parapet, pale hatch near step, grouped equipment on rear wing and rear contact with 520. Visual observations only."
+    }
+  ]
+}

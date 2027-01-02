@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/163-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "163 West 22nd Street (163 W 22nd St), Manhattan. The 5zhs-2jue outline projected in pack metres gives 7.089 by 25.74 m at -28.984 degrees, retaining the straight sides to millimetre rounding. PLUTO 22 by 84 ft is nominal. Roof 42.82 ft (13.05 m) agrees with the packed CityGML main plane at 13.1 m. Step 18.72 m behind front to 7.02 m deep 3.4 m rear roof. CityGML measured about +0.54 X and -0.74 Y in local axes, corrected to footprint on both tiers. Anchor (-0.022,-0.019) alone replaced. Planned 161 east and 215 Seventh west share the long walls. Tile -1_0/241 starts at X 4.08 pending east alignment, -1_1/109 reaches X -3.00, so clip only inside our west edge to -2.91. Neither adjacent anchor in mask. No adjacent custom mesh here. Estimated store and sash proportions, relief, masonry colors, rear openings, gray seams, small vent boxes, dark terrace surface and parapets with rail piers to 14.05 m. Tenant fit-out may differ. No lettering or photo-derived dimensions.\n\nFinal wall check, 2027-01-02. The block includes Chelsea Seventh. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 175245, BIN 1014791",
+      "use": "Target BBL 1007980010. Photogrammetric plan and shared edges, roof check, location and orientation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007980010",
+      "use": "163 West 22 Street, one S3 building, four floors, 1920 and alteration in 2008.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 175245, BIN 1014791",
+      "use": "Tile -1_0 command 240 roof heights and step. Check adjoining survey faces west (DOITT 431948, BIN 1068238) and east (DOITT 97580, BIN 1014792).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 431948, BIN 1068238",
+      "use": "215 Seventh Avenue west party line check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 97580, BIN 1014792",
+      "use": "161 West 22nd Street east party line check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/a/a3/a3dd9673040c500714287c93ac5715253554fac4/163-west-22nd-street.jpg",
+      "use": "CityRealty, 163 West 22nd Street, building 7262, undated. Salmon brick beside dark 161, five columns of black sash, two then three lights high, two left AC sleeves and one right, inset cross panels, rooftop rails, shop canopy stopping before separate right door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00798/0010.jpg",
+      "use": "NYC Department of Finance tax photo via 80s.nyc, 1980s, Manhattan block 798 lot 10. Oblique shows exposed plain flank above lower west building, three stacked broad industrial window rows and taller end piers. Caption reads 163 with inconsistent avenue text, identified by BBL and adjoining lot photo, not street caption."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00798/0011.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s. West 22nd lot 11 confirms the stepped-up peaked neighbor directly against the lower parapet at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11876/163-W-22-St-New-York-NY-10011/",
+      "use": "PropertyShark 2026-27 property report text, address alias and continued mixed residential and commercial identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 north-up orthophoto level 20 rows 394125–394127 columns 308759–308761. Narrow transverse-seamed gray roof with small fixtures near right rear and darker low rear area, between wraparound gray complex to west and longer white roof east. Visual review only."
+    }
+  ]
+}
