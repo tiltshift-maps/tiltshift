@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/11-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "11 East 17th Street, a seven-story 1904 loft building with residential and restaurant use. The footprint projects to 219.07 m², 7.483 m street edge at -28.901 degrees and 29.59 m depth, with a 0.55 m west recess in the last 4.25 m. PLUTO nominal 25 ft frontage and 105 ft depth are checks only. Use the ring rather than the inconsistent shape_area attribute. Roof field 76.23 ft (23.23 m), tile 3/0_-1 command 205 gives 23.5 m main and 26 m front high portion about 5.8 by 4.3 m. Correct the CityGML shift of roughly +0.55 m across and -0.75 m along local depth to the surveyed street and party lines at both levels. Raised mass split into shoulder and high cap to suggest the crown. Replacement box captures only 205 at (-0.01,-0.02). Planned No. 9 meets the west wall for 21.38 m and No. 13 the east for 25.66 m. Generated 201 differs by rounding at the west wall (under .005 m² intersection), 207 starts about .55 m clear on the east pending replacement. No shell cuts or custom neighbors. Front story divisions, ornament, glass tones, window ACs and awning are interpretations of historic street views. Current tenant fit-out uncertain. Rear windows, roof subdivisions, curb, skylight and minor equipment estimated in deep shadow. No signage or artwork reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 186749, BIN 1016115, BBL 1008460011",
+      "use": "Photogrammetric ring, center, party walls, year and roof check for No. 11.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460011, BIN 1016115, DOITT 186749",
+      "use": "Block 846 lot 11, address, class, year, story count and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 186749, BIN 1016115, BBL 1008460011",
+      "use": "Tile 3/0_-1 command 205, two roof levels and registration against the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 316600, BIN 1016114, BBL 1008460010",
+      "use": "No. 9 shared west boundary and exclusion of anchor 201.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 563850, BIN 1016116, BBL 1008460012",
+      "use": "No. 13 shared east boundary and exclusion of anchor 207.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 563850, BIN 1016116, BBL 1008460012",
+      "use": "Check generated east neighbor roof offset and clearance at command 207.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:11_East_17th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Five dark framed lights per upper floor, exposed west brick, fanlight with radial divisions, AC units and three tiers of pale swags."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNZodER0AD_5wUg7VHCj9D0N0ijPTygnOx-0Hzt3IhEK4LyzZ15_-zP2VT7Tji7aJCsRwhNzWVmIlmr-yewfarLU4wk6jy9rLaa9yCfFqADq6K3wlKbbF35ZW16PUrDny6A5dMeMA_gD3G/s640/P1880374.JPG",
+      "use": "Alice Lum, Daytonian in Manhattan, published 2013. Straight street view shows glass shop, right entry, dark awning, divided second story and stone surround with clipped corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyVRNgmiLMZG0UMVVyJTn2La8xvP0IPPM7dv33h_3DBFJYZZMJ3YcMpS-0ALlmzR_9XzZLRDtHAmknsG2wdJZv4ehqbriDw4kDcc0mfXqIs1uy49Ktn1JA7FTddmPIpYtvoVR3eYkufnNw/s640/P1880381.JPG",
+      "use": "Alice Lum, Daytonian in Manhattan, published 2013. Lower red neighbor at left and alternating light edge ornaments above base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimEGT0y1PG6wkSmCiwQ3tIvKLsH5HoaOR25aNWX2IaLyj3El9XMHzABA1XZRaChyU7aTBxJxVdghzMtPRMhXdA9fP6z6HkHUwXMvsVtedS36WP1Qb-70zublZbw20I4_EQ3w6Jljd86V_v/s640/P1880388.JPG",
+      "use": "Alice Lum, Daytonian in Manhattan, published 2013. Upper detail shows paired volutes, inset center arch, projecting dark plates and blankable central cartouche."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2013/06/the-1904-houghton-mifflin-bldg-no-11.html",
+      "use": "Daytonian in Manhattan, 2013. Photo attribution and historical Houghton, Mifflin name association. Use street address for current building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 457–458. Block 846 lot 11, 1903–04 store and loft, seven stories, red brick, stone and terra cotta, Art Nouveau iron frames. Older second floor glass block description superseded by photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ladongnyc.com/",
+      "use": "La Dong restaurant lists 11 E 17th St, New York as current location."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/11-e-17th-st-manhattan-ny-10003/281888883858214277/",
+      "use": "Residential address and seven-story identity check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, L20 rows 394147–394149 columns 308771–308774. Narrow shadowed roof between shorter west and tall light east roofs. Pale raised street end and apparent gridded midroof feature. Round tank to east belongs to neighbor. Visual reference only."
+    }
+  ]
+}
