@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/22-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "22 West 21st Street, historically 22–28, one 1908 twelve-story office loft. NYC footprint projected in pack metres gives a 30.876 by 25.434 rectangle at -28.93 degrees, collinear edge vertices simplified to centimetre precision. Use measured footprint over PLUTO nominal 100 by 92 ft. Footprint roof field 151.23 ft (46.09 m), use CityGML 47.8 m principal plane for consistency with its 50.5 east, 50.7 west and 51.3 m central raised roofs. Register GML about 0.55 m west and 0.76 m forward in street axes, simplifying near-parallel edges. Preserve street line y=12.717. West batch custom 30 West 21st edge x=-15.445 to -15.47 clears x=-15.438 by 1–3 cm. Temporary generated 105 extends in by up to 0.57 m (about 13.5 m²), left intact pending replacement. East planned 18 shares x=15.438 both ends, temporary 115 begins 0.53–0.56 m farther east. No cuts. Four metre square mask covers only 107 at (0.035,-0.014), nearest lateral anchors -22.77 and +23.09. Floor spacing, trim, colors, shop divisions beyond the numbered lobby, rear window count, five low roof lights, vents and western tank on steel (55.9 m estimated peak) interpret photographs. Plain party walls. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58036, BIN 1015505",
+      "use": "Target BBL 1008220054. Photogrammetric polygon, placement, angle, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008220054",
+      "use": "Target DOITT 58036, BIN 1015505. Office use, lot label, floor count and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58036, BIN 1015505",
+      "use": "BBL 1008220054. Tile 3/0_0 command 107 anchor, roof planes and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 591564, BIN 1015504",
+      "use": "Shared footprint edge with planned 18 West 21st.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 591564, BIN 1015504",
+      "use": "Command 115 east wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 355751, BIN 1015506",
+      "use": "Command 105 west wall and temporary intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 806–807, 822/54. Address range, Maynicke & Franke, 1908, buff brick and terra cotta, arched ninth floor, red rear brick with grouped sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bernsteinre.com/properties",
+      "use": "Bernstein Real Estate current listing confirms 22 West 21st Street, twelve-story commercial co-op."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/769eaa_1b24c30ed7134b4cb28a8597f5eaa134~mv2.webp",
+      "use": "Bernstein Real Estate, undated. Oblique shop view with pale rusticated piers, stone plinths and dark iron spandrels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2021-12-16/w-21-st/0022/img_3154-hdr.jpg",
+      "use": "Prime Manhattan Realty, 2021 directory, capture date unknown. 22 W 21 over double doors at east end, glass sidelights and deep granite bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2021-12-16/w-21-st/0022/img_3166-hdr.jpg",
+      "use": "Prime Manhattan Realty, 2021 directory, capture date unknown. Five tripartite bays, shallow arched heads, projecting dark cornice with paired supports and western vent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2021-12-16/w-21-st/0022/img_3169-hdr.jpg",
+      "use": "Prime Manhattan Realty, 2021 directory, capture date unknown. Three-level base with iron panels, raised sill courses and bracketed bands between adjacent lofts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308769–308771 rows 394135–394138. White roof between narrower roofs, round tank west of center, flanking housings, transverse east block and scattered dark rectangular roof lights. Qualitative only."
+    }
+  ]
+}
