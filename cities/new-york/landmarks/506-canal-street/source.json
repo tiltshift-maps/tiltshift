@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/506-canal-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "John G. Rohr House, formerly 239 Canal, now 506 Canal Street. NYC BUILDING plan rotated 135.975 degrees along its 5.57 m street edge. Main body 12.57 m deep with east jog and 3.15 m rear ell terminating on the angled lot line at up to 22.24 m total depth. Projected vertices govern over nominal PLUTO 19 by 38 ft building figures. CityGML command 121 shifts the front about 0.72 m toward 504 and 0.60 m inward. Restore NYC outline at both levels except for party fits to generated walls. East meets 504 at local x -2.134 to -2.16 and y 2.14 return (within 4 cm). At west keep frontage to about 2 cm precision then return 0.73 m at y -8.66 behind the cornice to meet taller 508 at x 2.685 to 2.72. No cuts. The batch silhouette of 474 Greenwich has repeated 0.15 m projections along the rear boundary. One crosses 0.122 square metres of the survey ell. Retain the shared line to the projection, recess just the final corner about 0.16 m at both levels to clear its full envelope and keep rear glazing on the open end. Projection elevation unavailable. The 459 Washington mesh stands clear. Neither generated rear building crosses the wing. One metre square mask on 121 anchor only (0.012 m east, 0.023 m north), nearest other anchor over 6 m away. No tree clearing. Keep CityGML 7.8 m rear roof and interpret 14.7 m upper envelope as chimney maximum with 44.39 ft (13.53 m) footprint height at ridge. Estimated 10.03 m eaves, symmetrical slope, stack and hatch sizes, court openings, arcade profiles, trim and colors. Rear not visible from street. Visual sources used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 455290, BIN 1010332",
+      "use": "NYC BUILDING object 1050577, BBL 1005950038. Placement, perimeter, roof height, age and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005950038",
+      "use": "506 Canal Street, three floors, 1826, individual landmark, one building on this lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 455290",
+      "use": "Tile 3/-3_-4 command 121, height split and rear wing, registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 833153, BIN 1010333",
+      "use": "504 Canal, tile command 124. Match east party wall and back corner.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1033837, BIN 1010331",
+      "use": "508 Canal, tile command 123. Check adjoining house.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1033837",
+      "use": "Fit west party wall to generated 508 Canal.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194392, BIN 1010334",
+      "use": "474 Greenwich planned rear lot corner check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 945913, BIN 1010328",
+      "use": "459 Washington planned lot clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 194392",
+      "use": "Generated rear clearance check command 119.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 945913",
+      "use": "Generated rear clearance check command 118.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1991.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC LP-1991, pp. 1, 3–4. Name, former number, separate eastern entry, iron arcade, rear extension, pitched asphalt roof with two hatches and unequal chimneys."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tribeca_Manhattan_Aug_2025_129.jpg",
+      "terms": "reference-only",
+      "use": "Epicgenius via Wikimedia Commons, 19 August 2025. Number 506 on center shop door, cream divided sash and paneled doors, dark arch moldings and lintels, red star ties and pale cornice beside white 508."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Tribeca_Manhattan_Aug_2025_131.jpg",
+      "terms": "reference-only",
+      "use": "Epicgenius via Wikimedia Commons, 19 August 2025. Row looking toward 502, with taller 504 beside the separate fanlight door at left of 506. Dark radial glazing and stepped pilaster cap."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308718–308720 rows 394197–394199. Midblock pitched roof in the shadowed row southwest of Canal between Greenwich and Washington. Rear detail obscured, no large rooftop plant discernible."
+    }
+  ]
+}
