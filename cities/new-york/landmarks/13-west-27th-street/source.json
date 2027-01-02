@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/13-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "15 West 27th Street, also 13–15 and PLUTO 13. The 15 lobby immediately east of 17 and the five-bay facade between low red and pale buildings identify the single 11-story office loft. City footprint in map metres 14.882 × 28.296 at −29.03°, 149.61 ft roof (45.60 m). Tile 0_1/129 main plane 45.8 m and 2.12 × 4.28 m raised west part 48.3 m, translated about −0.55 m along the street and +0.74 m into the block to undo CityGML displacement. Both meshes use the footprint roof datum, raised part kept at 48.3. At street y −14.15 the face stays aligned. West wall follows command 153 x −7.425 to −7.412 (up to 3 cm inward), east follows both 234 Fifth meshes x 7.440 to 7.429 back to y 6.54 (up to 1.5 cm inward), then resumes the footprint. Center mask only at anchor (0.024, −0.012), no cuts. Estimated floor spacing, sash, relief, storefront, yard and side openings, rear penthouse, plant and tank to 55.42 m. Lighting illustrative. No signage copied.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 368155, BIN 1015685",
+      "use": "BBL 1008290032. Photogrammetric outline, center, angle, roof datum and anchor mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290032",
+      "use": "One office building at lot label 13 West 27 Street, eleven floors, 1909.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 368155, BIN 1015685",
+      "use": "Tile 0_1 command 129 roof and raised west housing, realigned to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1040714, BIN 1080701",
+      "use": "West boundary fit against generated command 153.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 105594, BIN 1015686",
+      "use": "East party wall check against 234 Fifth Avenue custom surfaces and command 132.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/03/15-W-27th-St_HDR_Building_Hero-credit-courtesy-The-Kaufman-Organization-WEB.jpg",
+      "use": "Kaufman Organization via Commercial Observer, published 2023, capture date unknown. 15W lobby left of restaurant, dark right service opening, divided loft glazing, buff brick with recessed middle three bays, light consoles and dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2016/04/1-00829-0032-uujoqqi3.jpg",
+      "use": "Commercial Observer, published 2016, capture date unknown. Oblique street photograph with 15 over door, rusticated piers, deep eaves and exposed west masonry above low red neighbor. Article identifies 13–15."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.14to42.net/images/stevenson.jpg",
+      "use": "14 to 42, 2006, 13–15 West 27th. Weathered common brick flank and narrow pale corner stripe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kaufmanorganization.com/map-locations/13-15-west-27th-street/",
+      "use": "Kaufman Organization portfolio address range, 13–15 West 27th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/13-west-27th-street-51219568182",
+      "use": "Noah & Co commercial listing under 13 West 27th, office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20, rows 394121–394123 columns 308780–308782. North up. Single tan tank rear west, pale rear east enclosure, scattered square plant, shadow across street end and much lower neighboring roofs. Qualitative only."
+    }
+  ]
+}
