@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/130-east-18th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gramercy Plaza, 130 East 18th Street at Irving Place. One 1962 co-op on BBL 1008730019. Footprint centroid, about 1398 m², grid angle -29.106°, overall 58.37 by 31.85 m. Rounded survey vertices to centimetres, combining collinear runs. Tile 3/0_-1 command 127 anchor (-0.03,0.01) in local grid, isolated by 2 m square. CityGML edges register about +0.56 x and -0.74 y relative to footprint. Restored footprint edges and translated internal roof steps back correspondingly. Southwest generated neighbor 128 rises 13.7 m and ends 0.76 m short of the surveyed rear line. No intrusion, cuts or adjacent custom masks. Used CityGML 37.2/37.4 m terraces and 45.1 m west roof in preference to single footprint field 138.89 ft (42.33 m), link 47.5, core 50.2 and screen 54.6 m. Estimated 13 plus 3 floors at 2.8 m pitch, balcony recess within southwest envelope, bay and canopy proportions, rear openings, terrace paving, vents, twin fans, tank and screen details. Photos consulted qualitatively only, no image content reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 144731, BIN 1017843",
+      "use": "Gramercy Plaza plan, centroid, street alignment, construction year and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008730019",
+      "use": "Target lot address, single D4 building, 1962 and 16 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 144731, BIN 1017843",
+      "use": "Tile 3/0_-1 command 127 roof steps, mechanical core, elevations and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 261081, BIN 1017844",
+      "use": "Neighbor command 128 clearance check only, no replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gramercyplaza18th.com/",
+      "use": "Highline Residential building page, undated. Current co-op listings and aliases 126–132 E 18th, 58–64 Irving Place and 127 E 17th. Main entrance on 18th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/40/40409fa5c43bdb83ca9a2e2f77110ea3b80b010b/gramercy-plaza-130-east-18th-street-00.jpg",
+      "use": "CityRealty, capture year unknown. White brick returns, tall thin sash beside picture bays and dark lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/bf9ce4c82e668b411ac3e6f0333ed43c-full.webp",
+      "use": "StreetEasy via Zillow, capture year unknown. Main entry aligned to middle of four broad window stacks, upper setback and slot vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/4caaeef6b56b9a4febe6b001daa6522b-full.webp",
+      "use": "StreetEasy via Zillow, year unknown. Canopy reads Gramercy Plaza 130, brass colored posts, glazed double doors and low planted beds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/e7b39fb0d84c4011da77b5f65a0e3314-full.webp",
+      "use": "StreetEasy via Zillow, year unknown. Irving Place corner shows double and triple lights, narrow north bays, metal roof guards and balcony stacks on both streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394153–394156 columns 308784–308787. Dark western L, twin fan unit west of circular tank inside pale screen, narrow rear terrace, vent clusters and lighter eastern deck wrapping northeast corner."
+    }
+  ]
+}
