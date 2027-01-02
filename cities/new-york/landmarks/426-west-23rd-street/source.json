@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/426-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "426 West 23rd Street, ten-unit Chelsea co-op. NYC records give 1856 (StreetEasy lists 1860), five floors and one building. The 25 ft PLUTO frontage and 64 ft depth describe the main block approximately. Footprint vertices in pack metres give 7.79 by 19.59 m plus a 2.04 m deep shoulder and a 5.30 by 7.23 m garden wing, overall 28.86 m deep. Local X follows W 23rd at -29.07 degrees. Rectified centimetre rounding and omitted collinear points. Footprint roof 73 ft (22.25 m). CityGML via decoded full tile gives 10.8 rear, 20.4 rear upper, 21.3 street and 22.9 m L-shaped upper roof. Corrected survey registration roughly -0.55 X and +0.74 Y onto footprint, keeping front at Y 13.49. Replacement selects only anchor (0.02,0.025). No adjacent custom meshes. Pending 428 and 420 meet at X -4.125 and 3.665 respectively. Clip generated 428 only inside west edge to X -3.51 (wall varies -3.61 to -3.55). Its anchor is -6.67,2.67. Generated 420 wall at X 4.19 to 4.25 leaves a temporary gap, anchor 15.29,0.86. No extension across party line. Roof lights, mechanical boxes, 23.78 m stack tip, rear openings, finishes, floor spacing, grille details and garden are estimates. Camera frame 320 keeps the entrance and cornice visible in portrait across from London Terrace. Original geometry. Photos for qualitative facts only.\n\nFinal wall check, 2027-01-02. The block includes 428 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1116501, BIN 1086502",
+      "use": "426 West 23rd Street, BBL 1007200060. Placement, wall lines, rear jog, year and 73 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200060, BIN 1086502, DOITT 1116501",
+      "use": "426 West 23 Street, BIN 1086502, DOITT 1116501. Co-op class, five floors, age and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1116501, BIN 1086502",
+      "use": "BBL 1007200060. Roof divisions and heights via tile 3/-2_1 command 421.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962166, BIN 1012700",
+      "use": "428 West 23rd Street, BBL 1007200061. West party line and survey intrusion, command 405.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 687277, BIN 1012691",
+      "use": "420 West 23rd Street, BBL 1007207501. East party line and podium registration, command 404.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962166, BIN 1012700",
+      "use": "428 West 23rd Street, BBL 1007200061. West party line and survey intrusion, command 405.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 687277, BIN 1012691",
+      "use": "420 West 23rd Street, BBL 1007207501. East party line and podium registration, command 404.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/426-west-23-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy building history and co-op identity at 426, five floors and ten apartments."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.theroeblingteam.com/buildings/426-west-23rd-street",
+      "terms": "reference-only",
+      "use": "Roebling Team, 2026 co-op information and recent sales. William Menzies association, altered brownstone and cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/afdd50bd4141634ba3b00bf55dca61a7-cc_ft_960.jpg",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow, 420 W 23rd #4B, capture year unknown. Immediately right of brick 420, pale warm three-bay house with dark paired cornice brackets, shallow arched heads, divided sashes and outer vents. Taller than 428."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/10e0e3d03009391bd2bdeebb41532150-cc_ft_960.jpg",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow, 420 W 23rd #6B, capture year unknown. Beyond brick podium, flat projecting door hood at left of 426, iron garden enclosure and shrubs, arched lower openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/26c28d31895694827c5e131eb2190bbd-cc_ft_1536.jpg",
+      "terms": "reference-only",
+      "use": "Zillow 420 W 23rd winter view, year unknown. Right edge shows smooth exposed return on 426, layered cornice and rectangular vent below divided window."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308738–308741 rows 394112–394115. Narrow house west of broad tank building, continuous row frontage, partly shadowed roof, stepped narrower rear flanking courtyard. Small fixtures unclear."
+    }
+  ]
+}
