@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/120-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "120 Montague Street, Brooklyn Heights Historic District. Single 1849 building per NYC records, distinct from the adjoining brownstone at 118 despite joint marketing. Photo shows shop plus four window rows including short attic above the railing, modeled as seen despite PLUTO reporting four floors. NYC footprint center in pack projection, 7.93 by 20.148 m with slight wall skew, street edge at local north, rotation -20.06 degrees. 53.27 ft roof gives 16.24 m. Command 438 has 16.2 and 13.7 m roofs. Corrected CityGML approximately 0.43 m west and 0.82 m toward street to fit footprint, retaining estimated rear step at local y -4.43. Both levels follow shared lines with planned 118 west and 122 east. Generated 118 aligns within rounding, 122 currently stands about 0.43 m east of its intended wall. No intrusion or adjoining custom mesh. Central 2 m mask catches only 438 at (-0.034,0.011), adjoining anchors at (-7.67,1.61) and (7.78,-2.26). Estimated trim, floor divisions, roof fittings and rail heights (maximum 16.98 m), inferred rear windows and finishes. Street views used qualitatively only. No lettering or branded decor.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 612407, BIN 3002065",
+      "use": "Center, wall polygon and orientation, roof height and BBL 3002480034.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480034",
+      "use": "Lot address, building count, district, reported floors and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 612407, BIN 3002065",
+      "use": "Tile 3/-1_-10 command 438 roof tiers and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 267491, BIN 3002064",
+      "use": "118 Montague shared wall check, tile command 440.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 319671, BIN 3002066",
+      "use": "122 Montague shared wall check, tile command 435.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 319671, BIN 3002066",
+      "use": "Check offset of generated 122 wall and anchor only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thenowakgroupre.com/wp-content/uploads/2025/06/PHOTO-2025-05-29-08-51-07.jpg",
+      "use": "The Nowak Group, 2025 filename and upload. Street photograph of 118–120. Blue-gray painted brick between white storefront building and brownstone. Triple projecting lights and single above shop, three bays across two tall rows and attic, white lintels and railed cornice, thin skyline rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.us-east-2.amazonaws.com/media.myelisting.com/listings/9/284143/120-montague-streetleasebrochure-Xo2-0Xj.pdf#page=1",
+      "use": "Tri State Commercial via MyEListing, 2021 brochure cover photograph, capture date unknown. Number 120 at black door to right of ice cream shop, shallow canopy with paired brackets and lamps, iron guard and white transomed windows above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.icecream.com/us/en/brands/haagen-dazs/shops/all-shops/montague-street",
+      "use": "Häagen-Dazs shop directory, undated. Active Montague shop address 120."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crexi.com/properties/1958869/new-york-118-120-montague-street",
+      "use": "Marcus & Millichap via Crexi, undated. Joint listing name 118–120 Montague Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394313–394314 columns 308761–308763. Pale narrow roof immediately east of shorter gray roof with central projection and west of longer white roof toward corner. Light rear section with transverse lines, small dark features along edges, no prominent tank. Visual context only."
+    }
+  ]
+}
