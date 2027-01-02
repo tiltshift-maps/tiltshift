@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/225-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "American Woolen Building, 225 Park Avenue South at East 18th. One 19-story office building with low return to East 19th. Connected 233 remains separate. NYC records give 1910, 102 by 218 ft nominal and 278.35 ft (84.84 m) roof. Rotating footprint 29.06 degrees into street coordinates gives 32.05 by 66.57 m street walls and a 15.32 m wide return. Command 103 anchor within .02 m of origin, isolated 3 m mask, no cuts. CityGML lies about +.55 x and -.75 y from the footprint in this frame. Registered its roof features back to the street lines. Kept 85.6 m perimeter, 78.3 and 82.6 m recessed decks, 86.1, 90.4 and 90.8 m service roofs, 9.1 m return. Follow current footprint at rear instead of old low roof extending into 233. Fit east x 30.41 to 30.92–30.97 at 102, step y 8.71 to 7.96 and wing x 25.27 to 25.82–25.83 at 109 (3.38 square metres generated overlap before fit). Follow 111 at y 11.84–12.48 and wing west x 9.37 to 9.96 (original 9.59 to 9.96). Street alignments unchanged. Estimated floor divisions, eleven long elevation groups, colors, molding profiles, fan housings, less visible service windows and loading doors. No copied imagery, signs or sculpture. Estimated roof ribs take both meshes to 90.94 m. Frame 368 and 36 degree pitch expose the avenue sidewalk.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 305676, BIN 1017861",
+      "use": "Placement, outline and roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740001",
+      "use": "Office use, floor count, frontage and depth checks",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 305676",
+      "use": "Roof tiers, equipment and wing heights at 3/0_-1/103",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 726890, BIN 1017863",
+      "use": "East party edge check at command 102",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 726890",
+      "use": "Fit against east generated wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 54190, BIN 1017905",
+      "use": "Wing boundary check at command 109",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 54190",
+      "use": "Fit against rear step at 109",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 33161, BIN 1017862",
+      "use": "233 party wall check at command 111",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "District 0_-1, tile 0_-1",
+      "use": "Check height steps at adjoining 233 in generated command 111 only",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "url": "https://studios.imgix.net/img/hero-images/assets/uploads/225_223_Park_Avenue_South_STUDIOS_Architecture_Hero_Mobile_Image.jpg?q=80&w=1400",
+      "terms": "reference-only",
+      "use": "STUDIOS Architecture, Bilyana Dimitrova, project completed 2017, photo year unknown. Number 225, double-height arch, black transoms, diamond relief and pale piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/08/225-park-avenue-south.jpg",
+      "terms": "reference-only",
+      "use": "Commercial Observer, August 2017 publication path, capture date unknown. Five avenue groups, pairs flanking three triplets, bracket course and green faceted bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.noahre.com/hubfs/Building%20Photos/225%20Park%20Avenue%20South.jpg",
+      "terms": "reference-only",
+      "use": "Noah & Co, undated. Separate red facade at 233 beside pale 225 and divided shop glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:225_Park_Avenue_South_-_American_Woolen_Building_(55635087553).jpg",
+      "terms": "reference-only",
+      "use": "Ajay Suresh via Wikimedia Commons, 4 November 2026, CC BY 4.0 photo consulted only. Standing corner, repeating groups along East 18th, projecting green crown and small attic lights."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/2025/05/orda-225-park-avenue-south-sagehall-tpg-recap/",
+      "terms": "reference-only",
+      "use": "Commercial Observer 2025, identity and distinction between 225 and connected 233."
+    },
+    {
+      "kind": "reference",
+      "url": "https://studios.com/225-233-park-ave-south.html",
+      "terms": "reference-only",
+      "use": "STUDIOS Architecture, 2017 project, lobby renovation and courtyard connection context."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394148–394152 columns 308780–308784. Dark perimeter with west inward projection, red recessed area, paired fans toward east, far end service house and shaded lower rear roofs. Visual checks only."
+    }
+  ]
+}
