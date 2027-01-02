@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/36-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "36 Grove Street, Manhattan. Single 1852 row house, four PLUTO levels including exposed basement, alteration year 2017. Footprint projected in city metres and reduced at sub-centimetre precision to a 6.435 by 16.170 m rectangle, frontage axis 23.294 degrees. Roof datum 44.87 ft (13.68 m). Both planned neighbors share the full surveyed party lines. Tile 3/-2_-2 has single planes at 13.8, 13.7 and 14.1 m for 34, 36 and 38 respectively. Its rounded edges intrude temporarily by up to about 2 cm at 34 and 4 cm at 38. No CityGML correction or cuts. The 2 m square mask includes only the target anchor within 3 cm of center, with adjoining anchors over 6 m away. Original interpretation of photographed architecture. Stoop projection 3.31 m, opening sizes, ornament, colors and roof details estimated. The gray rear roof is interpreted as a setback addition in light of the rooftop application and aerial, estimated 5.65 by 5.36 m plus cap to 16.45 m and seams to 16.48 m total. The height, glazing, dark terrace surface and pale central skylight or mechanical curb are uncertain. Rear and front finishes approximate the 2017 photographs. The generated 7.2 m tree at local (2.13, -10.87) falls inside the stoop, unlike the tree in front of the window in the 2017 photo. A 0.7 m square tree/furniture mask suppresses this conflicting point only. Camera frame 350, pitch 36 and bearing 184 clear the Lyceum.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 382713, BIN 1010013",
+      "use": "36 Grove Street, BBL 1005880015. Position, plan, party walls, roof height and replacement anchor (3/-2_-2/287).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880015",
+      "use": "36 Grove Street address and lot check, residential class, construction and alteration years, floors and frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 343408, BIN 1010012",
+      "use": "34 Grove Street shared west side and mask exclusion (3/-2_-2/286).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 48156, BIN 1010014",
+      "use": "38 Grove Street shared east side and mask exclusion (3/-2_-2/288).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/2%20February%202017/36%20Grove%20St%20CB2%2001.23.17%20.pdf#page=1",
+      "use": "Mullman Seidman Architects via NYC Manhattan CB2, 2017 submission, capture date unknown. Straight street photograph (PDF image object 277). Number 36 above the paneled right door, triangular pediment, tall guarded parlor glazing, brown lintels and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/2%20February%202017/36%20Grove%20St%20CB2%2001.23.17%20.pdf#page=1",
+      "use": "Mullman Seidman Architects via NYC Manhattan CB2, 2017 submission, capture date unknown. Oblique street photograph (PDF image object 276). Continuous row, three main brick tiers, repeated high stoops with slender railings, exposed stone-colored bases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/2%20February%202017/36%20Grove%20St%20CB2%2001.23.17%20.pdf#page=1",
+      "use": "Mullman Seidman Architects via NYC Manhattan CB2, 2017 submission, capture date unknown. Garden photograph (PDF image object 278). Two broad glazed arches under three rows of pale sash. Packet identifies a proposed rooftop addition, not proof of completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308733\u2013308734 rows 394167\u2013394169. Continuous row south of Grove. Dark forward roof, light square near center and gray rectangular rear section between gray and pale adjoining roofs. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-trees",
+      "record": "Forestry Tree Points, tile 3/-2_-2, tree anchor at city metres (-1017.9375, -694.625)",
+      "use": "Check the single generated trunk intersecting the entrance steps and exclude it from the flight.",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
