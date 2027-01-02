@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/20-east-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "20 East 14th Street, between Fifth Avenue and University Place. One 1910 C5 building, five apartments and ground commercial space. PLUTO counts four stories, consistent with the full street wall. The photo also shows glazing above a setback. Center and -28.88751 degree angle from the footprint polygon, 8.264 by 43.501 map metres rounded to 43.50 depth, preferred to inconsistent shape_area and nominal 25 by 148 ft PLUTO dimensions. Tile 3/-1_-1 #123 anchor (-0.026,-0.004) alone in 2 m square mask. In building axes the older planes run approximately x -3.57 to 4.68, y -22.50 to 21.01. Registered about -0.55 x and +0.75 y to current walls at +/-4.132 and front 21.75 in both meshes. Front terrace 20 m, setback at y 17.19, back step at 5.42 down to 12.7 m with notched 17.1 m rear rise. Interpret high 26 m plane as equipment peak above 80.56 ft (24.56 m) roof. West line matches planned 18. Its generated #121 anchor (-7.85,-2.90) remains outside, east edge to x -3.55 clipped inside our parcel only. East wall matches custom 22 at x 4.13, preserving projecting trim at the street corner. Floor spacing, cream panel joints, shop entrance layout and red canopy, sash sizes, rear openings, party wall finishes, railings, vents and plant are estimates. Photography for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes 18 East 14th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 109825, BIN 1009393",
+      "use": "BBL 1005710013. Four survey corners, center and axis, constructed status, year and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005710013, BIN 1009393, DOITT 109825",
+      "use": "Address, 1910 date, building class, floor and unit counts and frontage comparison.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 109825, BIN 1009393, BBL 1005710013",
+      "use": "Tile 3/-1_-1 command 123. Replacement point and four roof planes registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49616, BIN 1009392",
+      "use": "Shared west boundary with planned 18 East 14th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49616, BIN 1009392",
+      "use": "Command 121. Check east edge and anchor for intrusion cut only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 798121, BIN 1009394",
+      "use": "Check east party line against existing 22 East 14th Street in the pack.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f8/f874a3576ace07bc654d5989ae20e4b78e899ba4/20-east-14th-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, listing updated 2025, exposure year unknown. Cream gridded panels, three rows of three black sash pairs, projecting air conditioners, thin ledges and two rail lines around a dark setback with five lights."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2013/12/15110919/bauman-bros.jpg",
+      "terms": "reference-only",
+      "use": "Village Preservation, 2013 upload, capture year unknown. Partial view at extreme right of Baumann Brothers street photo. Pale planar wall and recessed dark upper glazing immediately west of the taller ornate cast iron building. Confirms junction and height contrast only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/20-east-14th-street/7982",
+      "terms": "reference-only",
+      "use": "CityRealty 2025 apartment building identification and block between Fifth and University."
+    },
+    {
+      "kind": "reference",
+      "url": "https://locations.wendys.com/united-states/ny/new-york/20-e-14th-street",
+      "terms": "reference-only",
+      "use": "Wendy’s location listing, undated, checked 2027. Restaurant frontage also uses 20 E 14th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024. Level 20 columns 308767–308769 rows 394156–394159. Narrow pale weathered front roof with dark street recess and darker rectangular equipment beside broad white roof of 22. Lower rear largely in shadow between taller neighbors."
+    }
+  ]
+}
