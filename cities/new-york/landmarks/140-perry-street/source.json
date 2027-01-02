@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/140-perry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "140 Perry Street, former stable and warehouse converted to condominium lofts. City records give 1909, while Tamarkin gives 1920. Single entry modeled at the 140 address on the 140–144 frontage. NYC footprint in city metres, 19.63 m street width narrowing by 1.57 m on west after 11 m, 27.96 m deep, 10.36 degrees CCW. Registered command 48 roof breaks about +0.05 m along and +0.93 m toward Perry to match that perimeter. Use 18.1 m deck, express 18.4 m front tier at cornice, fifth floor at 21.8 m with raised west end. Estimated monitor peak 22.56 m consistent with 74 ft roof field. Small replacement centered on anchor (0.02,-0.02). No custom contact or shared wall with batch model at 695 Washington. East footprint x=9.352–9.357. Command 50 west face x=9.299→9.314→9.286→9.279→9.315 at y=-16.015, -6.551, -0.447, 3.684 and 11.874 with respective roofs 8.5, 39.1, 43.0 and 13.7 m. Former cut affected about 1.50 m² and exposed up to 20.99 m above the 22.01 m coping. Removed the cut entirely. Both meshes follow those faces on the inward 5 mm grid (about 4–8 cm west of the draft), including parapets and penthouse. Return to original east edge beyond y=11.875, keeping full Perry frontage. Bay spacing, limestone relief, window divisions, west openings and hidden rear fenestration interpreted. Blank east party wall. Estimate terrace planting, skylights and mechanical shapes and locations, no confident tank identification. Adjacent gate excluded. Same room choices and maximum height at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 521319, BIN 1011842",
+      "use": "Survey perimeter, rotation, centroid and 74 ft height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006327502",
+      "use": "Lot label, one R1 building, five floors and 1909 record.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 521319",
+      "use": "Roof tiers and penthouse returns from command 48, tile 3/-3_-1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 284928, BIN 1011841",
+      "use": "Check planned 695 Washington clearance at southwest.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 946573, BIN 1080231",
+      "use": "Identify eastern adjoining survey building for boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 946573",
+      "use": "Fit east wall, parapets and penthouse to command 50 in tile 3/-3_-1 without clipping any tier.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006327503",
+      "use": "Distinguish adjoining lot of command 50 from the 140 Perry condominium.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tamarkinco.com/140-perry-street",
+      "use": "Tamarkin Co. conversion history, four street floors and penthouse setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9386/140-Perry-St-New-York-NY-10014/",
+      "use": "Address alias 140–144 Perry Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/140-perry-street/4598",
+      "use": "Residential identity and rusticated limestone finish."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4b/4b7df9939a260bac6787ae72d6349b61e64035f4/140-perry-street.jpg",
+      "use": "CityRealty, capture year unknown, reviewed 2027. Oblique street photograph shows two broad factory grids between narrow bays, quoins, bracketed crown, offset entry and high west corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vparchive.gvshp.org/_gvshp/pdf/140%20Perry%20West%20Scope%20lpc.pdf#page=17",
+      "use": "MC-A via Village Preservation, 2016 filing, sheet A-310.00 view 5 from opposite sidewalk. Small paired high windows behind red gate and isolated upper casements on pale west return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://vparchive.gvshp.org/_gvshp/pdf/140%20Perry%20West%20Scope%20lpc.pdf#page=15",
+      "use": "MC-A via Village Preservation, 2016 filing, sheet A-308.00 existing views 2 and 7. Infilled lower openings and deep reveals. Later changes uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394159–394161 columns 308723–308725. West notch by yard, central stepped pale roof between terraces, square front caps, long glazed-looking strip and pale equipment east, small units along rear edge."
+    }
+  ]
+}
