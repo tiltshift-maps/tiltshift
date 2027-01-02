@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/551-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Silas Seandel Studio, 551 West 22nd Street (551–553), Manhattan. One three-story mixed-use building. NYC footprint at -29 degrees gives a 15.45 m front and 24.06 m depth versus PLUTO 50 by 79.5 ft. Footprint roof 46.08 ft (14.05 m). Used the more detailed tile -3_2 #12 roof tiers at 10.7 and 14.4 m including copings. Corrected CityGML approximately -0.54 m along the street and +0.75 m toward the rear, retaining its stepped east return. Base follows surveyed street line. At both scales meet The Cortland's compiled wall on west (0.005 to 0.18 m westward adjustment) and rear (0.39 to 0.54 m beyond footprint with short diagonal back to NE corner). East follows tile -3_1 #83 for front 12.37 m (under 2 cm correction), then preserves the light gap. No pending adjoining lots. 1.6 m square replacement at tile anchor (+0.003,+0.015 local), no cuts. Arch rise, frame sizes, steelwork including stair, shutter, roof seams, hatch or skylight interpretation, utilities and return windows are original estimates. No lettering or sculpture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 721698, BIN 1012323, BBL 1006940007",
+      "use": "Target photogrammetric perimeter, placement, street line, orientation, height check and replacement. Adjoining west and rear DOITT 1296254, BIN 1012322 (The Cortland), east DOITT 200418, BIN 1012324. Checked shared edges in map coordinates.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006940007, BIN 1012323, DOITT 721698",
+      "use": "Single 1918 S2 building at 551 West 22 Street, three floors, frontage and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 721698, BIN 1012323, BBL 1006940007",
+      "use": "Roof levels and stepped upper plan from matched CityGML in tile -3_2 command 12.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.silasseandelstudio.com/",
+      "use": "Silas Seandel Studio, current contact address 551 West 22nd Street checked in 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9789/551-W-22-St-New-York-NY-10011/",
+      "use": "PropertyShark 2026–27 property listing, alternate address 551–553 on block 694 lot 7."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/77/77f986ca4443e1fc2b713c07a008602874637679/551-west-22nd-street.jpg",
+      "use": "CityRealty photograph, capture year unknown. Numbered stone door surround at right below glass blocks, center display with two vents, reddish arched brickwork, white four-light frames and black steel landing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/420-jpg/dof_1_00694_0007.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1980s tax photograph. Oblique view shows side-by-side flat arch infill and dark steel platforms beneath broad paired upper windows. Center display since changed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/420-jpg/nynyma_rec0040_1_00694_0007.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 street photograph with 694-7 marker. Three large round arches, west vehicle opening and small projecting pier caps, historic glazing superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 columns 308726–308728 rows 394107–394109. Pale front roof, transverse divisions, narrow east raised strip broadening behind, paired square rear features and reddish object. Abuts courtyard complex to west, distinct from repeating pyramidal skylights east. Visual observations only."
+    }
+  ]
+}
