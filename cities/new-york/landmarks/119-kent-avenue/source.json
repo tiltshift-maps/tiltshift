@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/119-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "119 Kent Avenue at North 7th, Brooklyn, the corner member only of the 119–123 renovation. PLUTO reports one four-story mixed-use building from 1910. NYC footprint projected in pack metres at -73.96163074, 40.72011915 gives 7.262 by 23.057 m at -129.24406 degrees, collinear subdivisions consolidated. Main depth 12.30 m from CityGML versus PLUTO nominal 40 ft, leaving 10.76 m low wing. Roof 44.17 ft (13.46 m) to cornice versus tile 13.6 m, rear 5.3 m. Local +X toward 121 and +Y inland. Tile 5_-5 command 26 has front left near (-3.03,-10.85) and right (4.25,-10.88), displaced about +0.63,+0.66 m. Restore both tiers to footprint, moving break to y=0.77. Meet pending 121 at x=3.631 for about 17 m and rear neighbor at y=11.528, within tile rounding. No custom conflict or significant intrusion. Only anchor (-0.03,-0.01) inside 2 m square, neighbors (7.45,-3.34) and (3.59,15.31) untouched. Estimated colors, sash and opening spacing, stair and fire escape details, low wing treatment, rear fenestration, rooftop equipment count and positions and 15.23 m stair cap. Both levels share mass and room selection. No lettering, logos or photographic material.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 587317, BIN 3062029",
+      "use": "BBL 3023250008. Photogrammetric corners, center, orientation, roof height and party lines.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 587317, BIN 3062029",
+      "use": "Two roof tiers and break from command 26 in 3/5_-5.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023250008",
+      "use": "Lot 8 address, 1910 year, mixed use, floor count, depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 763583, BIN 3062028",
+      "use": "121 Kent shared wall and anchor check only, command 25.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 762016, BIN 3062030",
+      "use": "Rear abutment and anchor check only, command 27.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cwrealty.net/119-kent",
+      "use": "CW Realty groups 119 through 123 Kent Avenue. The black corner bay and trio of arches distinguish the 119 section from the buildings with shutters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b29245a2714e595994fc88c/1539799388772-M5S7CQB8O592L0XZPLKV/119+kent+after.jpg?format=750w",
+      "use": "CW Realty after photograph posted 2018, capture date unknown. Broad black gridded corner bay, red brick, three narrow arches per upper floor, projecting metal cornice and side fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b29245a2714e595994fc88c/1539711694016-JCWRTPQGF6GFNQRYXHO4/119-123-kent-avenue.jpg?format=750w",
+      "use": "CW Realty before photograph posted 2018, exposure year unknown. The corner section has a different cornice and separate arched base from its two adjoining storefronts. Historical check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tvrzccmtmsdqzzqfbhqt.supabase.co/storage/v1/object/public/guide-delivery-images/v1/d0/d0e76c6f2d37fa567119d261e052d7d5f6af93dd7e33b9ca62c3864587e8f11d/jajaja-williamsburg.jpg",
+      "use": "Above Guide, Jajaja Williamsburg article updated 2026, photo year unknown. 119 on corner entry, white over pink base with gold line, pale frames, lanterns between round arches, ladder and return windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jajajamexicana.com/williamsburg-brooklyn-ny",
+      "use": "Jajaja Mexicana lists active Williamsburg location at 119 Kent Ave."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/119-kent-avenue/81191",
+      "use": "Corner of North 7th and renovation identity only. Group unit count excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.derekziemer.com/jajaja-williamsburg",
+      "use": "Derek Ziemer Architecture confirms the restaurant renovation at 119 Kent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308858–308860 rows 394215–394217. Pale rectangular corner roof with raised housing toward shared edge, equipment across back and dark low continuation abutting pale roof inland. Dark roofs along Kent belong to neighbors."
+    }
+  ]
+}
