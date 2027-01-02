@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/100-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Franklin-Hudson Building, 100 Hudson Street. 1910 ten-story co-op on block 179 lot 56. NYC footprint projected through pack scale gives 563.08 m², Franklin 26.41 m, Hudson 16.96 m and Leonard 26.04 m. Both meshes retain the full notched perimeter. Footprint roof 141.66 ft (43.18 m) is close to the raised roofs. Used command 288 CityGML planes at 40.7, 43.4 and 43.7 m, shifting registration about 0.13 m west and 0.91 m north by corresponding outline corners. Slightly inset and regularized southeast upper volume to leave the cornice clear. Estimated rooflights bring both peaks to 44.04 m. Target anchor (-0.03,-0.02) alone in 4 m square. East neighbor 286 anchor (21.97,-4.83) and both 23.9 and 27.8 m roof projections outside plan. Registration leaves a narrow seam against generated east walls. No custom or pending abutter, no cut or extension across the survey boundary. Original simplified design estimates floor spacing, sash, finish, projecting green cornice, service doors, exposed east windows, deck, vents and skylights. Pediment follows restoration photograph. No artwork or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 522379, BIN 1002012",
+      "use": "Photogrammetric footprint, name, roof height and year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001790056",
+      "use": "Address, D4 use, ten floors and age",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 522379",
+      "use": "Roof levels, core and raised Leonard end, tile 3/-3_-5 command 288",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 598210",
+      "use": "Adjoining generated wall and mask clearance only, command 286",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=107",
+      "use": "NYC LPC Tribeca West report pp. 100–101. Identity, 96–100 Hudson, 161–163 Franklin and 1–5 Leonard, five bays along both side streets, Hudson columns versus side pilasters and 2/6/2 composition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wbmelvin.com/wp-content/uploads/2024/10/100-hudson-street.jpg",
+      "use": "Walter B. Melvin Architects, 2024 upload, capture year unknown. Hudson and Franklin corner with central pediment, two-story stone piers, tripled sash and arched crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://wbmelvin.com/wp-content/uploads/2024/10/100-hudson-street-detail.jpg",
+      "use": "Walter B. Melvin Architects, 2024 upload, capture year unknown. Looking up beneath the green bracketed cornice, dark spandrels, pale keys and pilasters, buff brick and wider center sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/f/f6/f6c48a2219b93412c09cc5ee425fb4d0972a8f4a/100-hudson-street-00.jpg",
+      "use": "CityRealty, undated street photograph. Three Hudson bays, central doors between storefronts, distinct pale third story. Door surround appears plainer in this view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/100-hudson-street/7817",
+      "use": "CityRealty co-op listing, continued use of 100 Hudson address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308721–308724 rows 394219–394221. Three-sided pale cornice, inset central equipment, light terrace, rectangular southeast roof at Leonard and reentrant east edge facing lower roofs. Visual comparison only."
+    }
+  ]
+}
