@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/101-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "101–103 Wooster Street, BIN 1007714, DOITT 629578, BBL 1005010028. 1894 per PLUTO. Six survey vertices in city metres give 15.08 m frontage by 26.11 m, local X rotated 56.91 degrees. Seven stories. Use CityGML main plane 28.5 m over footprint roof attribute 86.66 ft (26.41 m) to preserve the stepped profile with 32.1 m L and 32.8 m rear bar. Shift generated tiers about +0.71 m along frontage and +0.59 m inward to match footprint. Replace only anchor near (-0.02,0.01). Pending 99 Wooster (276) wall currently near -8.25 leaves temporary gap to -7.54. Pending 105 (458) intrudes to +6.81, clip inside lot to +7.54. Both levels meet planned shared lines. Floor spacing, relief, colors, rear sash, roof finishes, deck, gray housing, vents and coping are estimates. No separate tank clearly identified on this lot.\n\nFinal wall check, 2027-01-02. The block includes 105–113 Wooster Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629578, BIN 1007714",
+      "use": "Position, wall lines and roof height cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005010028",
+      "use": "Seven floors, lot label and co-op class",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629578, BIN 1007714",
+      "use": "Roof planes and anchor in -2_-4 command 278",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221218, BIN 1007715",
+      "use": "Adjoining footprint line only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005010030",
+      "use": "Adjoining parcel identification",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221218, BIN 1007715",
+      "use": "Generated party wall and mask clearance only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 950495, BIN 1007713",
+      "use": "Adjoining footprint line only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005017501",
+      "use": "Adjoining parcel identification",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 950495, BIN 1007713",
+      "use": "Generated party wall and mask clearance only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/101-103-wooster-st-new-york-ny-10012/42374882/",
+      "use": "Showcase lease listing, checked 2027, confirms continued retail use offering and 101–103 street range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/42/424caedf9e777c26a0652e9420548db3d5d0df42/101-wooster-street.jpg",
+      "use": "CityRealty, undated older Patagonia-era exterior. Pale paired brick frames with toothed edges around four rows of triplets, dark sash, short attic row and projecting bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2024/09/Revised-99-Wooster-St-M_CB-LPC-Presentation-091124.pdf#page=6",
+      "use": "Manhattan Community Board 2, Thuma presentation September 2024, top left street photo labeled 101 Wooster Street, capture year unknown. Banded base piers, pale double doors under transom, deep fascia and dark second-floor mullions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308743–308745 rows 394197–394199. Pale open street-end roof with dark edge strip, irregular raised southern service group, dark terrace, gray square and long light crosswise rear form between lower 99 and larger white roof of 105. Qualitative only."
+    }
+  ]
+}
