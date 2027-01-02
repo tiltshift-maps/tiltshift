@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/285-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "285–287 Tenth Avenue, one two-storey commercial building. NYC footprint in pack metres gives 12.507 m frontage by 16.874 m depth (straight runs consolidated within 2 mm), -29.370219 degrees and roof 26.89 ft = 8.20 m. PLUTO nominal 39.5 by 55 ft building on an 80 ft deep lot. Use projected ring, not attribute area or whole lot. Tile 3/-2_2 command 40 anchor within 2 cm of centre, 2 m replacement square. Planned 289 shares y=6.2535 for full depth. Its command 42 anchor is 15 m away but CityGML front is x=9.00 vs 8.437 and side y=5.52–5.55. Shell clip inside our edge only from y=5.51 to 6.253, retaining both neighbor tiers beyond the boundary and streetward projection. No custom neighbor cut. Model uses the documented 287 Gallery-era frontage, without inferring present tenancy from conflicting listings. Southern shop and upper subdivisions extrapolated from northern portion, side brickwork, rear openings, trim, colours, 4.28 m division, roof patching, parapets and mechanical details estimated. Highest fan 9.345 m in both meshes. Four of twenty street bays lit in each. No artwork or signage.\n\nFinal wall check, 2027-01-02. The block includes Marquee New York. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 703790, BIN 1012392",
+      "use": "Target polygon, street and party lines, placement, roof elevation above grade and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980035",
+      "use": "Target 285 10 Avenue, one commercial K4 building, two floors, 1930 with 1987 alteration. Check dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 328308, BIN 1012393",
+      "use": "Check the planned 289 Tenth Avenue common boundary only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 328308",
+      "use": "Check generated 289 wall intrusion on the 285 side for a limited shell cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006980037",
+      "use": "Confirm adjoining 289 parcel identity from survey lookup.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/923496/285-287-10-Ave-New-York-NY-10001/",
+      "use": "PropertyShark 2026–27 report links 285–287 alternate address to 698/35 and a single retail building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/285-287-tenth-ave-new-york-ny-10001/28851628/",
+      "use": "REQCE on Showcase, undated listing checked 2027. Combined address and glazed retail space next to Marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://taogroup.com/venues/287-gallery-new-york/",
+      "use": "Tao Group, undated, checked 2027. Venue identity 287 Gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.verizon.com/business/locations/ny/new-york/287-10th-ave-a00000359329/",
+      "use": "Verizon, undated directory checked 2027. Also lists Your Wireless at 287, so label by address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2020/02/05-BLP-Letter-to-SLA-re-287-10th-Avenue-287-Venue-Holdings-LLC.pdf#page=13",
+      "use": "Manhattan CB4, 287 Venue Holdings 2019 filing, p.13 street photograph. Tall dark-framed glazing with paired doors and separate right entrance under pale horizontal band, blinds in broad upper windows against Marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/photo/2016/12/1483035998-286765/extralarge.jpg",
+      "use": "DNAinfo, December 2016 street photograph. At left of black club frontage the target has warm red brick, flat coping, dark wide upper frame with narrow outer sash, light belt and dark shop head."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/1%2c100%20SF%20-%20287%20Tenth%20Avenue%20(Ground%20Floor)%20(1).jpg",
+      "use": "Noah & Co, 287 Tenth Avenue listing, year unknown. Rear folding glazed doors with shallow transom."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/1%2c100%20SF%20-%20287%20Tenth%20Avenue%20(Ground%20Floor)%20(2).jpg",
+      "use": "Noah & Co, 287 Tenth Avenue listing, year unknown. Avenue side from inside has deep transom glazing and dark door rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 rows 394100–394102 columns 308738–308740. Two longitudinal fields, pale north and patchier south, equipment near back, longer dark 289 alongside, parking south and yard west."
+    }
+  ]
+}
