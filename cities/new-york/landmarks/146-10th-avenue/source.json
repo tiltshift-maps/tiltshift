@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/146-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One five-story C7 corner building, 146 Tenth Avenue (residential address 463 West 19th Street), former Moran’s site, now Gotham Chelsea at grade. Excludes 148 and 150 despite joint retail frontage. NYC geographic footprint projected with city scale is 21.59 by 8.304 m, axis -28.987 degrees, with collinear vertices simplified to millimetre precision. Used coordinates over inconsistent shape_area and nominal PLUTO 25 by 66 ft dimensions. Roof 52.83 ft = 16.10 m. Tile -3_1 command 50 center near local (-0.003,0.012) alone inside 4 by 3 m replace. Planned 148 meets the full +Y edge at 4.152 m in both meshes. Generated 52 anchor (0.025,7.958), common tile edge y 4.171 to 4.133, within 2 cm rounding of NYC line. No CityGML displacement or custom neighbor, no cut. Storey spacing, colors, escape, AC units and ornament estimated. Long side beyond visible openings, entry placement, rear windows and roof fittings inferred. Central dark feature interpreted as raised roof light, edge blocks as stacks. No imagery sampled or lettering reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 568559, BIN 1012568",
+      "use": "Target photogrammetric plan, center, orientation and roof height. Tile 3/-3_1 command 50 and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007170001",
+      "use": "Target address, class, five floors and nominal frontage and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 635498, BIN 1012569",
+      "use": "148 Tenth Avenue shared wall and anchor exclusion, tile 3/-3_1 command 52.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://visit-gotham.com/wp-content/uploads/2026/11/Chelsea-Storefront-1024x779.jpg",
+      "use": "Gotham Chelsea, April 2025 photo (EXIF), posted 2026. Black wraparound fascia, right-hand glazed double entrance, narrow return glass, dark painted brick side with spaced openings and rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://showcase.newyorkmultifamily.com/wp-content/uploads/2023/10/146-150-10th-ave-6-min-1024x684.jpg",
+      "use": "New York Multifamily, published 2023, capture date unknown. Rightmost of three fronts, pale brick with four bays of dark sash on four upper tiers, lintels and sills, offset bottom ladder and deep reddish bracketed cornice. Earlier boarded entrance superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/146-10-avenue-new_york/12",
+      "use": "StreetEasy 2023 rental listing links 463 West 19th Street to 146 Tenth Avenue and former Moran’s."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://visit-gotham.com/",
+      "use": "Gotham 2026 Chelsea location and current avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394118–394120 columns 308729–308732. Southern end of pale connected row at intersection. Flat light roof with dark central cap, small edge projections, parallel full-depth seam with 148 and narrow back strip. Visual comparison only."
+    }
+  ]
+}
