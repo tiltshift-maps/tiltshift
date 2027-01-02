@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/73-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Through-block converted garage, 73 Wooster / 387–389 West Broadway. NYC plan in pack metres 16.938 × 61.151, long axis NW, collinear points simplified and corners squared within 3 mm. Four street floors plus partial fifth consistent with PLUTO. Adopt CityGML 21.0 and 20.8 m wings, 12 m court, 24.5 and 24.7 m rooftop volumes and 25.6 m connector. Estimate cap to 26.21 m from footprint height. Shift roof layout +0.70 m across and +0.60 m toward West Broadway in local axes back to surveyed walls at ±8.469 and fronts ±30.575. Planned 383 touches south except short Wooster end, 391 shares north. Generated south face x -9.19 to -9.16 leaves temporary gap ~0.71 m, north x 7.74 to 7.79 intrudes ~0.70 m beneath 26.6–30.6 m roofs until replacement. No cuts. Only anchor (0.01,-0.02) inside 2 m square, nearest others x -16.48 and 16.38. No adjacent custom masks found. Floor spacing, parapet steps, brick shades, glazing, interior court elevations, planting, decking, grilles, mechanical and skylight details estimated. Storefront layout represents photographed configuration without tenant branding.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 917590, BIN 1007311, BBL 1004877501",
+      "use": "Survey corners, orientation, 86 ft roof height and site center. Party lines checked against DOITT 521615, BIN 1007310 (south) and DOITT 481739, BIN 1007312 (north).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004877501",
+      "use": "Confirm 73 Wooster, one 1929 building, 55 by 200 ft nominal, five floors and 2003 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 917590",
+      "use": "Six roof levels and internal breaks from tile 3/-2_-4 command 258. Compare generated adjacency at 254 (DOITT 521615) and 260 (DOITT 481739).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://costar-brightspot.s3.us-east-1.amazonaws.com/57/37/52d8acea445d948af5adaa8325e2/73-wooster-st-73-wooster.jpg",
+      "use": "CoStar, capture year unknown. 73 marked over far left entrance, five steel casement bays on each upper story, high right brick panel with inset rectangle and stepped coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a.mpcdn.io/sinvin/2019/05/DSC0432MoschinoSiteImage.jpg",
+      "use": "Sinvin, 2019 upload, exposure date unknown. Wooster retail close view shows recessed black frame, paired glazed doors and two rows of transom lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/79/7955e4877c2ae585f96a446f393a88ba6c5dc9e6/73-wooster-street-00.jpg",
+      "use": "CityRealty, date unknown. West Broadway shop with three unequal openings, buff brick, two double casements flanked by single bays and centered raised attic."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.reiss.com/US/EN/store-locator",
+      "use": "Retailer identifies 387 West Broadway storefront in CityRealty view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/73-wooster-street/review/48271",
+      "use": "Alias 387–389 West Broadway, four-storey former garage with penthouses and terraces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.slcearch.com/project/73-wooster-street/",
+      "use": "Architect confirms conversion and planted interior court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://acadiarealty.com/properties/73-wooster-street/",
+      "use": "Current retail property listing at 73 Wooster."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394200–394203 columns 308740–308743. Dark open middle with cross connection, mixed terrace surfaces, vegetation, roof machinery and dark panel strip toward Wooster. Round tank on adjacent pale roof excluded. Qualitative only."
+    }
+  ]
+}
