@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/312-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of The Louis Philippe (also listed as Louis Phillipe), 312–320 West 23rd Street. NYC Open Data, City of New York. Five stories including shops, PLUTO 1948 and 1987 alteration, dates differ in listings. Footprint corners in city metres give 33.55 by 30.032 m at -28.31 degrees, rounded to a rectangle within a centimetre. Used coordinates over inconsistent shape_area. Footprint 57 ft (17.37 m) is a nominal height. Used CityGML 19.1 m for high parapets, estimated upper deck at 18.25, 21.6 stair head, 7.2 rear podium with 10 and 10.1 m returns. Straightened short edges. Corrected survey roof registration in block axes by about -0.55 m X and +0.74 m Y back to footprint including street front. Command 294 anchor (-0.041,0.012) alone within 2 m square. No adjoining custom geometry found. Planned 322 West 23rd wall at X -16.775 from Y -11.47 forward. Clip only inside our lot where generated 291 extends to X -16.21 (including rearward shift to Y -12.2). Planned 249 Eighth wall at X 16.775 from Y -6.80 forward. Generated 246 currently begins near 17.3, leaving a temporary seam. No extension into either neighbor. Estimated outer four bays per side, storefront divisions and colors, brick relief, parapet grille spacing, AC distribution, rear fenestration and roof fixtures. Central transom simplified, lettering omitted. No photographic geometry or textures.\n\nFinal wall check, 2027-01-02. The block includes The Colonnade. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 719163, BIN 1087067",
+      "use": "Target outline, orientation, ground and roof check, construction year and link to BBL 1007467506.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007467506",
+      "use": "312 West 23 Street, class RM, five floors, lot dimensions and year check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 719163, BIN 1087067",
+      "use": "Tile -2_1 command 294, survey anchor, six roof faces and bulkhead, corrected to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 541150, BIN 1013363",
+      "use": "322 West 23rd Street planned west party wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 646644, BIN 1013429",
+      "use": "249 Eighth Avenue planned east party wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 541150, BIN 1013363",
+      "use": "Command 291 west wall intrusion and clip extent.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 646644, BIN 1013429",
+      "use": "Command 246 east wall clearance check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eastpointeny.com/wp-content/uploads/2020/10/312W23-4N-FACADE-WEB.jpg",
+      "use": "Eastpointe Properties, image dated 2011, posted under 2020. Both entry numbers, orange three-bay center with patterned middle spandrels, four rows of paired dark sash, pale wings, crenellated roof edge and burgundy awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/8cec77c0eb22586940096718891c2f7c-full.webp",
+      "use": "StreetEasy via Zillow, capture year unknown, viewed 2027. Louis Philippe name and 312 and 320, inset paired glass doors under a fan grille, brick surround, twin sconces and planters."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/4cd66e93ca0243e9dc741e957e67a650-full.webp",
+      "use": "StreetEasy via Zillow, undated, viewed 2027. Oblique entry confirms deep brick reveal, dark restaurant woodwork and projecting dark canopy to viewer right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/11824",
+      "use": "StreetEasy, checked 2027. Condominium identity, 312–320 frontage, five floors and recent listings. Historical dates inconsistent with PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/louis-philippe-condo-312-west-23rd-street/32383",
+      "use": "CityRealty, checked 2027. Condo name, 1987 conversion and 2026 activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.realtyhop.com/building/312-west-23rd-street-new-york-ny-10011",
+      "use": "RealtyHop listing title, checked 2027 for alternate Phillipe spelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308748–308750 rows 394118–394120. Dark broad roof flanked by lighter terraces west and a tall shadow east. Pale paired roof fittings near street, repeated darker vent groups and two uneven central housings. Lower rear roofs partly obscured."
+    }
+  ]
+}
