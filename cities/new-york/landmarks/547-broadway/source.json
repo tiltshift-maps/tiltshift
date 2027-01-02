@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/547-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1888 SoHo through loft, one constructed footprint and one PLUTO building with two street addresses. The surveyed city-plane outline measures 8.00 by 62.06 m including a 2.13 by 9.25 m recess towards 549, versus nominal PLUTO frontage 25 ft and building depth 198 ft. Local x follows Broadway at 56.69 degrees from east. Preserved survey lines to rounding, dropping collinear vertices. Tile 3/-2_-4/412 has local anchor (-0.02,-0.01) inside the 2 m square replacement, versus adjoining x -7.64 and 18.90. Generated CityGML is about 0.70 m towards 545 and 0.60 m towards Broadway relative to the footprint. Both levels return to shared planned 545 and 549 lines with no adjoining custom surfaces present. Clip generated 549 intrusion inside the two shared runs only, preserving the recess, and a centimetre-scale rounding intrusion of generated 545 along the southern edge. Retain 24.4 m Broadway and 22.1 m Mercer roof planes with corrected transition near local y -3.95 m. Footprint roof figure 78.32 ft (23.87 m) is a cross-check. Estimated floor intervals, brick and stone dressings, iron curves, ladders, glazing, shallow shop recess, Mercer openings and finish, parapets, deck and service equipment. Mercer elevation is interpretive, with simplified common grade. Deep roof shadow prevents reliable equipment identification. No signage or copied artwork.\n\nFinal wall check, 2027-01-02. The block includes 545 Broadway / 116 Mercer Street and Charles Broadway Rouss Building. Those models replace the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 362418, BIN 1007577",
+      "use": "Target BBL 1004980015. Photogrammetric outline, north recess, placement, roof and construction status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980015",
+      "use": "Target BIN 1007577, DOITT 362418. Address, single building, six floors, D0, year and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 362418",
+      "use": "Target BIN 1007577, BBL 1004980015. Heights and roof break from 3/-2_-4/412.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 24622, BIN 1007578",
+      "use": "545 Broadway south party line and command 410 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 480359, BIN 1007576",
+      "use": "549 Broadway north party line and command 255 anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 480359",
+      "use": "549 Broadway generated intrusion check from 3/-1_-4/255.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/547_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Three upper sashes per floor, five bowed black escapes, banded red piers, dark second-floor columns and projecting dark cornice beside 545."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://absre.com/wp-content/uploads/2020/05/547-broadway.jpg",
+      "use": "ABS Partners, 2020 upload, capture unknown. Older shop view shows cream bases, slender horizontal bands and separate right door. Shop graphics may be illustrative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2026/10/IMG_6699-1-768x1024.jpeg",
+      "use": "SoHo Broadway Initiative, 2026. Navy paneled surrounds, recessed retail entry between displays, transoms, separate right entrance, open iron grating and curved rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/welcome-to-soho-oct-2026/",
+      "use": "SoHo Broadway Initiative October 2026, recent store opening and street number confirm continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/6072/118-Mercer-St-New-York-NY-10012/",
+      "use": "PropertyShark 2026–27 property listing, alternate street identity 118 Mercer Street for 547 Broadway."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/547-broadway/2158",
+      "use": "CityRealty 2026, through-block co-op and shared roof deck. Used city data for age and building count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/monthly_cb2_resolutions/july2012/07july2012_landuse.pdf#page=3",
+      "use": "Manhattan Community Board 2, 2012, retail use and differing grades on the two streets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308749–308752 rows 394200–394203. Narrow shadowed NW–SE run between large bright terrace roof and neighboring roof with paired round tanks. Pale projection near Broadway. Keep those tanks and large terrace off this model. Qualitative only."
+    }
+  ]
+}
