@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/117-east-15th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "117 East 15th Street, former Belmont Lounge premises. Existing masonry envelope without temporary construction sheds or proposed redevelopment. Four upper tiers above a low commercial level explain the PLUTO four vs five in sale and DOB records. The address and photo sequence place it directly east of lot 12 and west of the pale annex on the Irving Place lot. Street number not clearly legible in the photographs. NYC footprint projected on pack axes gives 6.604 by 18.554 m, -28.49 degrees, with two collinear side vertices reduced. Footprint roof 49.34 ft (15.04 m). Tile 3/0_-1 command 59 gives 15.4 m main roof and 10 m over rear 4.2 m. Corrected GML roughly 0.56 m west along block and 0.74 m inward from street to footprint. Both meshes meet planned 17 Irving at x +3.30 (its temporary command 60 starts at +3.84 to +3.87, leaving a gap, no intrusion). West x -3.30 meets batch 115 silhouette within 2 cm, generated 57 ranges -3.28 to -3.34. No cuts. Two metre square mask at local origin contains 59 (-0.01,0.03), excludes 57 and 60 at x -10.85 and +18.90. Estimated trim, roof lights, flues (maximum 16.42 m), rear openings, stair, canopy and colors. Canopy reflects photographed pre-work condition.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 304214, BIN 1017792, BBL 1008710014",
+      "use": "Target position, six survey vertices, facade orientation and 49.34 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008710014, BIN 1017792, DOITT 304214",
+      "use": "Single C7 building, lot address and four reported floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 304214, BIN 1017792, BBL 1008710014",
+      "use": "Tile 0_-1 command 59 roof levels and setbacks corrected to footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260431, BIN 1017793",
+      "use": "17 Irving Place shared east wall check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260431, BIN 1017793",
+      "use": "Command 60 temporary east wall offset check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 852198, BIN 1017791",
+      "use": "115 East 15th Street west adjacency and anchor check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/18dcp159m-eas.pdf#page=95",
+      "use": "NYC Department of City Planning, 110 East 16th Street EAS (2018 publication, capture date unknown). Photo 2.4-5 looking west. Red brick, three sash bays with projecting dark heads and sills, long parlor windows, left raised entrance and round dark canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/18dcp159m-eas.pdf#page=22",
+      "use": "NYC Department of City Planning, 110 East 16th Street EAS (2018 publication, capture date unknown). Photo 1.0-4. Right edge shows the left bay beside lot 12, wide door surround, potted stoop, divided lights and projecting cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/18dcp159m-eas.pdf#page=100",
+      "use": "NYC Department of City Planning, 110 East 16th Street EAS (2018 publication, capture date unknown). Photo 2.4-17. Narrow three-bay brick front between arched-window building and pale facade before Irving Place, small top windows under dark cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/generated/photo/2013/08/belmont-lounge-13776195724634.jpg/extralarge.jpg",
+      "use": "DNAinfo 2013, former Belmont Lounge. Dark curved stoop edge, black roll canopy on slender supports in front of pale base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rew-online.com/on-the-scene-avison-young-announces-tri-state-investment-sales-group-sale-of-3-2-million-putnam-development-site/",
+      "use": "Real Estate Weekly 2019 sale report identifies former Belmont Lounge at 117, parlor and ground restaurant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?bin=1017792",
+      "use": "NYC DOB NOW filing status only. M01330259-I1 demolition and M01352171-I1 replacement both show objections at review."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?bin=1017792",
+      "use": "NYC DOB issued permits check. November 2026 shed and scaffold, no completed demolition established."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394158–394160 columns 308779–308781. Narrow gray roof east of broad ducted roof, lighter spots around middle, shadowed rear and no obvious large tank. Small fixture types uncertain."
+    }
+  ]
+}
