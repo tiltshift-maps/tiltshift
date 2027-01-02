@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/256-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "256 Fifth Avenue, west side between W 28th and W 29th. Six-storey 1893 store and loft building. Projected BUILDING corners give 7.392 by 27.443 m at 61.1 degrees, retaining the south line with custom 254 (adjacent projection within 0.01 m) from local depth -13.405 to 10.748 (millimetre rounding, redundant collinear point omitted). PLUTO nominal 100 ft depth is longer. Roof 82.36 ft or 25.10 m agrees with the 25 m survey deck. CityGML registered about 0.74 m south and 0.55 m streetward from footprint, so both levels return to footprint lines with 2.79 m wide south roof houses shifted back with the deck, tops 28 and 27.5 m. 1.6 m square removes anchor at (-0.001,-0.008) only. 174 anchor (-6.69,-1.34) remains, its temporary ~0.72 m gap closes with batch 254. 176 anchor (11.12,1.57) stays, only generated intrusion from x about 2.96 to 3.70 within north edge clipped. Hotel behind clear by about 2.85 m. North wall varies from x 2.959 at street to 3.138 near rear. Cut confined to x 2.94 through the inside of our north wall. Estimated floor divisions, cream brick and terra cotta relief, simplified finials and arcades without former balcony. Dark portal with estimated shop glazing behind shutter line, unknown current fit-out. Rear windows, coping, vent count and equipment sizes inferred. No photographic geometry or textures.\n\nFinal wall check, 2027-01-02. The block includes 260 Fifth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 688131, BIN 1015731",
+      "use": "Target outline, center, roof height and year, BBL 1008300041.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300041",
+      "use": "Target lot address, O5 class, six floors and 1893 construction for DOITT 688131, BIN 1015731.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 688131, BIN 1015731",
+      "use": "Target BBL 1008300041. Roof levels and relative placement from 3/0_1/175.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 739653, BIN 1015730",
+      "use": "Batch custom 254 Fifth Avenue shared southern edge, BBL 1008300040.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 739653, BIN 1015730",
+      "use": "3/0_1/174 southern generated wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 718674, BIN 1015732",
+      "use": "3/0_1/176 northern generated wall intrusion and anchor clearance, BBL 1008300042.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/256-fifth-avenue/IMG_6337_resize.jpg",
+      "use": "Kenneth Grant, NewYorkitecture, 7 May 2015. Number 256 on left lobby transom, black stone shopfront, three rectangular bays above, two-storey triple arcade with pierced-looking spandrels, paired lights then five arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/256-fifth-avenue/IMG_6343_resize.jpg",
+      "use": "Kenneth Grant, NewYorkitecture, 7 May 2015. Upper detail shows round heads inside pointed hoods, slender colonnettes, metal cap, six brackets and leaf-like finials, raised end blocks and no projecting balcony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/256-fifth-avenue/",
+      "use": "NewYorkitecture, 2015. Address, historic style and removal of sixth-floor balcony."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12617/256-5-Ave-New-York-NY-10001/",
+      "use": "PropertyShark property listing cross-check of 256 5th Ave commercial identity and continued listing only. Its year conflicts with city records, so use city dating."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308782–308785 rows 394119–394121. Narrow grey roof just north of the roof with street-end glazing, two raised areas toward south edge and elongated mechanical cluster between. Taller mass against north flank, separation from hotel at back. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.newyorkitecture.com/wp-content/gallery/256-fifth-avenue/IMG_6352_resize.jpg",
+      "use": "Kenneth Grant, NewYorkitecture, 7 May 2015. Number above left doors, shutter to right, sculpted lower window frames and banded lower shafts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkrea.com/insights/nomad-commercial-office-building-at-256-fifth-avenue-sold-for-6-500-000",
+      "use": "BKREA sale account confirms NoMad commercial office identity at 256 Fifth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://zap-api-production.herokuapp.com/document/package/sites/nycdcppfs/dcp_package/2022M0352_Filed%20LU%20Package_1_93A5165379DBEC11A7B4001DD8052760/LR%203%20Project%20Description.pdf#page=3",
+      "use": "NYC Planning application 2022M0352, project description. Distinguishes nearby 262 construction from 256 in the larger development site."
+    }
+  ]
+}
