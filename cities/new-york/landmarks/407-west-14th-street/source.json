@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/407-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Only 407, the narrow eastern three bays of the matching 407–411 stucco fronts, formerly Manon. The 1876 date is from NYC records. PLUTO O5, four floors with a tall store base, 116 ft depth. Projecting the actual footprint in pack metres gives 6.973 by 35.384 m at -29.145286 degrees, using a rectangle to within 2 mm (nominal PLUTO 25 ft frontage is wider). Main roof 55.76 ft or 17.0 m. Tile -3_0 command 102 anchor (-0.022,0.002) alone in the 3 by 5 m mask. Custom 405 meets x=3.4865 through y=17.68 low and y=-0.08 high. Custom 409 meets x=-3.4865 to y=13.915 low and y=6.925 high (407 steps at y=6). Section differences up to 19 mm at street trim, generally under 1 cm. Generated stand-ins 101 and 103 sit about 0.73 m forward, with a temporary 405 gap of 0.53–0.57 m and 409 intrusion of 0.55–0.58 m. Behind 409, surviving command 106 rises 23.3 m and occupies 2.138 m² of the nominal wing on the compiled grid. Its edge runs from (-3.485,13.917) to (-2.915,13.917) then (-2.923,17.695), inset 0.57 to 0.562 m. Both meshes turn at y=13.915 and follow x=-2.910 to -2.920 through y=17.693, within 6 mm. Base, roof and coping follow the return, with the wing duct shifted 0.25 m inward. No cuts. Approximate rear step at local y=6 to 10.2 m, rear lights, roof equipment and street-end bulkhead to 19.35 m are interpretations, with no target CityGML tiers. Storefront based on historic photographs, current tenant and rear elevations unverified. Ornament, sash divisions, floor heights, finishes and occupancy estimated. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 116462, BIN 1012533",
+      "use": "407 West 14th Street plan, orientation, mask and roof height",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007120026",
+      "use": "407 West 14th Street identity, floor count, class and depth cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 213395, BIN 1012534",
+      "use": "405 West 14th Street shared east line check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 139810, BIN 1012532",
+      "use": "409–411 West 14th Street shared west line check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 213395",
+      "use": "405 generated roof offsets only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 139810",
+      "use": "409–411 generated roof offsets only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/14th_St_9th_Av_Hudson_St_td_(2019-01-03)_24_-_407-411_West_14th_Street.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2019-01-03. Right-hand smooth tan section beside numbered 405, three rows of two divided windows and one blind opening with pale keyed hoods and repeated cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.amazonaws.com/4urspace_location_images/location_1962/images/3025648b56d0359bd8267492d9185cae_xl.JPG",
+      "use": "4URSPACE, year unknown, Manon era. Left of red brick 405, tall charcoal grid with double transoms, brick infill under the blind stack and entry under the glazed portion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2015/04/hubba-clubba-calling-all-club-promoters-have-we-got-a-deal-for-you/",
+      "use": "Commercial Observer 2015 links Manon to 407 and explains mezzanine."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityfeet.com/cont/listing/407-w-14th-st-new-york-ny-10014/cs39693825",
+      "use": "CityFeet marketing listing reviewed January 2027, continued commercial building at 407 with upper floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394132–394135 columns 308729–308731. Narrow strip between broad pale west roof and stepped east roof, square street-end feature, longitudinal ducts and clusters of pale equipment toward rear. Shadows obscure changes in elevation."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 35121, BIN 1012538",
+      "use": "Rear adjoining building identification and plan check at command 106",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 35121",
+      "use": "Fit the service wing to the surviving 23.3 m wall of command 106 in 3/-3_0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
