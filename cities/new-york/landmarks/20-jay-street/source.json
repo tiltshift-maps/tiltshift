@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/20-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1909 Arbuckle Brothers warehouse, now offices. One eleven-story block. NYC footprint projected in pack metres at -2.56207 degrees gives 63.95 by 63.103 m, with collinear points simplified to millimetre tolerance. No party walls, adjoining models or planned abutters. Eight-metre square mask isolates the sole anchor within 2 cm of centre. In local axes CityGML skin centres about 0.16 m east and 0.9 m south, so use footprint for walls and shift roof features west and north accordingly. Footprint height 163.41 ft (49.81 m) summarizes a split roof. Use tile 46.4 m perimeter, 50.6 m central service level with east links and southeast projection, 51.2, 54.8 and 55.8 m bulkheads. Simplify link jogs, extend central deck finishes and estimate mechanical equipment, lower north plant, diagonal planting, blank sign frames and tank with peak at 59.4 m. Facade spacings, sash changes, dock and storefront arrangement, entrance canopy, cornice depths, colors and floor heights are estimates. Use one light decision per opening group at both scales. No images or lettering reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 122663, BIN 3000010",
+      "use": "Photogrammetric footprint for centre, rotation, facade lengths and mask, roof-height and year check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 122663, BIN 3000010",
+      "use": "Registered roof plates and heights, replacement anchor at new-york/3/0_-8/41.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000190001",
+      "use": "Brooklyn lot identity, single office building, floors and construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf#page=56",
+      "use": "NYC LPC DUMBO designation report (2007). Block 19 lot 1, 20-40 Jay, 145-165 Plymouth, 19-37 Pearl and 22-44 John. Higginson warehouse, concrete, nine and twelve bays, Jay infill, pilasters, cornices and removal of bridge to 10 Jay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dumboofficespace.com/20-jay-street-offices-dumbo-brooklyn",
+      "use": "Two Trees office listing checked 2027 for current address and use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/dumbo/plymouthst/05plymouth-jaynw.jpg",
+      "use": "Bridge and Tunnel Club, July 29 2004, NW corner of intersection. Light concrete triple lights, dark panelled wider glazing, bracketed crown and pronounced band over third floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/dumbo/plymouthst/06plymouth-jaywest.jpg",
+      "use": "Bridge and Tunnel Club, July 29 2004 looking west. Building at right with repeated broad loading openings, strong piers and projecting lower cornice. Historic base, current infill uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/dumbo/plymouthst/02bridge-jaywest.jpg",
+      "use": "Bridge and Tunnel Club, July 29 2004 from east. Tank raised on crossed steel above Plymouth end, deep shadows under top cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2025/04/image-19.png",
+      "use": "DUMBO Improvement District, uploaded 2025, capture unknown. Elevated view confirms divided sash, ninth floor pilasters, billboard structures and tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2023/03/20-Jay-St-office-space.jpg",
+      "use": "DUMBO Improvement District, uploaded 2023, capture unknown. Landscaped deck, rust colored planters and light paving."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, north up, level 20 columns 308783-308786 rows 394276-394279. Freestanding square between four streets. Southeast tank, southwest and west frames, two fans west of diagonal planted terrace and pale east bulkhead. Qualitative only."
+    }
+  ]
+}
