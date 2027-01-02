@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/229-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "229 Kent Avenue, Brooklyn. One S2 building, 1910 with a 2010 alteration per PLUTO. Two residences over a bar. Survey centroid and 126.13 square metre stepped plan, merging collinear vertices and centimetric jogs. Kent frontage 6.63 m, full-width section about 12.2 m deep, narrow 3.78 m rear wing extending about 12.2 m farther. Roof 33.58 ft (10.24 m), consistent with 10.3 m tile tier. Rear 4.6 m per CityGML. Corrected the registered roof shift (street corners about 0.12 m east and 0.90 m south of footprint) to the real footprint at both scales. Planned 227 shares 18.4 m on the northeast, its temporary generated wall intrudes roughly 0.68 m normally, including at the rear step. Left intact for replacement. Southwest endpoints meet command 41 within 3 cm of raw vertices. Only the command 42 anchor is masked, no cuts. Sashes, rear openings, fittings, cornice profiles, vent and hatch sizes and positions estimated. Storefront interprets the numbered sale photo, current tenant finishes uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 170785, BIN 3062561",
+      "use": "Target BBL 3023780005. Centroid, six principal corners, roof height and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023780005",
+      "use": "Target DOITT 170785, BIN 3062561. Address, vintage, uses, floors and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 170785, BIN 3062561",
+      "use": "Target BBL 3023780005. Tile 4_-5 command 42, upper roof and lower addition.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 845423, BIN 3062562",
+      "use": "227 Kent shared surveyed edge from adjacent parcel check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 845423, BIN 3062562",
+      "use": "Command 43 temporary overlap and adjacent roof steps.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 233343, BIN 3062579",
+      "use": "Command 41 opposite party wall endpoints and clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 959376, BIN 3379753",
+      "use": "Command 104 rear courtyard clearance only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://showcase.newyorkmultifamily.com/wp-content/uploads/2024/12/229-Kent-Avenue.jpg",
+      "use": "New York Multifamily, posted 2024, capture date unknown. 229 on left dark door beside 227, lantern, shuttered tavern entry and two lighter display lights, patterned fascia, russet brick and three pale sash bays with rose lintels on each upper floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/media/83353d84-3f6a-4cbd-86f5-2f731efe56aa",
+      "use": "SERHANT 229 Kent Avenue Retail listing, photo year unknown. Leafy street view with older pale second floor, left entrance and broad right storefront between red and blue-trimmed neighbors. Same three top windows and dark projecting cornice. Later numbered view preferred for finishes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenpointers.com/2026/08/12/pencil-factory-alums-opening-susus-in-williamsburg-next-month/",
+      "use": "Greenpointers 2026 identifies former Grand Ferry Tavern and new tenant at 229."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sususnyc.com/",
+      "use": "Susu’s own address confirms 229 Kent, checked January 2027."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394228–394230 columns 308847–308849. Light main roof with a small dark rectangular feature and edge projections, darker narrow rear beyond the continuous row. Rear fittings obscured in shadow. Qualitative comparison only."
+    }
+  ]
+}
