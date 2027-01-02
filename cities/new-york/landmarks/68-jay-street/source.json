@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/68-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "68 Jay Street, former Grand Union Tea / Jones Brothers factories occupying Brooklyn block 40. One survey building with six historical sections. PLUTO and footprint give 1914, LPC documents phases through 1915. Projected polygon simplifies to 62.802 by 61.15 m at -2.563 degrees (collinear points within 4 mm). PLUTO lot dimensions agree much better than its partial building dimensions. Used the CityGML 24.1, 29.9, 30.4 and 37.6 m levels over the single 120.96 ft (36.87 m) roof attribute. Shifted local GML divisions about 0.16 m west and 0.90 m north to fit surveyed street edges, regularized small breaks and represented narrow interior seams as continuous roofing. Mask 5 m square around sole local anchor (-0.03, 0.03), clear streets all around, no cuts or party walls. Bulkheads simplified up to surveyed 42.4 m. Estimated story spacing, return windows, masonry, shop fronts, mechanical details, roof patches, north roof shed, flue and open roof framing. Individual panes and roof uses uncertain. No signs or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 824733, BIN 3000090",
+      "use": "Photogrammetric perimeter, rotation, center and roof height cross-check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 824733",
+      "use": "CityGML roof divisions, heights and bulkheads from new-york/3/0_-8/36. Check mask against its representative point.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3000400001",
+      "use": "Brooklyn block 40 lot 1, one building, address, year and maximum story count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2279.pdf",
+      "use": "NYC LPC DUMBO designation report (2007), block 40 lot 1 descriptions. Six stories at 59–67 and 69–79 Pearl and 166–172 Water, eight at 153–157 Front and 58–66 Jay, ten at 68–72 Jay. Bay counts, loading openings, sill courses and corbelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/950284/68-Jay-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark address cross-check only, lot aliases include 141–163 Front, 156–176 Water, 57 A Pearl and 58–78 Jay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/neighborhood/dumbo/grand-union-tea-company-history-68-jay-street-dumbo-brooklyn/",
+      "use": "Brownstoner, 2015, former Grand Union Tea headquarters and office reuse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/buildings/",
+      "use": "Dumbo Improvement District, Grand Union and Jones Brothers names, commercial reuse and whole block identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dumbo.nyc/wp-content/uploads/2025/05/68-Jay-1024x683.jpg",
+      "use": "Dumbo Improvement District, 2025 upload, capture unknown. Street photograph from Jay and Front showing ten-story corner, broad divided factory lights between brick piers, narrower paired end lights, stepped wings and projecting roof timbers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.68jaystreet.com/",
+      "use": "68 Jay Street Lofts, current leasing and building name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.68jaystreet.com/__l5e/assets-v1/49a43769-d39e-4a08-a3ec-7bebd996d7df/facade.jpg",
+      "use": "68 Jay Street Lofts photograph, year unknown. Street corner looking up. Warm brick, shallow arched heads with tooth detail, dark sash, pale sills, tie plates and occasional air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.68jaystreet.com/__l5e/assets-v1/61d5b17c-eee1-4bd2-8f48-75612bf7a117/entrance.jpg",
+      "use": "68 Jay Street Lofts photograph, year unknown. Jay street-level view. Pale framed glass entry at 68 beside red double freight door, shutters and shop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.68jaystreet.com/__l5e/assets-v1/96d32f3b-9f08-4446-81f0-7cba4711de6e/aerial-rooftops.jpg",
+      "use": "68 Jay Street Lofts photograph, year unknown. Oblique view across Water. Pair of roof lights, tall cylindrical stack, low orange caps and stepped brick wings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394281–394284 columns 308783–308786. Isolated block, patched dark west roofs, orange central bulkheads, two lights on northeast roof and open frameworks along southeast terrace. Visual observations only."
+    }
+  ]
+}
