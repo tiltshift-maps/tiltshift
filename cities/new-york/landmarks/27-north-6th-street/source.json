@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/27-north-6th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Edge Community Apartments, pharmacy corner only, across North 6th from the separate 34 address. Both NYC records give 2007, PLUTO lists 96 apartments and nine floors. Modeled visible tiers as four, five and seven residential rows over shops plus the raised west core, not nine uniform floors. NYC polygon centroid, 1674 square metres in pack projection, rotated -39.495 degrees with 55.28 m North 6th and 41.69 m Kent frontages. Millimetre rounding and straight segments through collinear points. Nominal roof field 91.38 ft (27.85 m). CityGML roofs shifted about -0.66 x, +0.63 y in block axes from matched street and court edges, squared minor skews to NYC outline. Court 4.4 m, corner 17, link 19.7, middle 19.9 and west 25.1 m. Service forms simplified to rectangles reaching 22.9, 23.8, 24.3 and 28.4 m in both meshes. Three metre anchor square selects command 69 at (-0.01,-0.02) only. No adjoining custom mesh. Planned 34 North 7th meets west end and stepped north edges at footprint. Retain adjoining command 1 at (-29.71,21.18), clipping intrusion inside west edge (survey x -32.03 to -32.00 against -32.70), west return (y 1.82 against 2.445), north lines (23.62 and 26.85 against 24.263 and 27.47) and link side (-3.72 against -4.42). Estimate shop openings, canopy, window spacing and grilles, rear fenestration, simplified checker and stripe courses, finishes, small vents and occupancy. No lettering or graphics. Estimated parapets with deck 0.55 m below street roof edges. West core depth trimmed to 10.45 m for coping clearance.\n\nFinal wall check, 2027-01-02. The block includes The Edge North Tower. That model replaces the survey geometry that prompted 5 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1221839, BIN 3397389, BBL 3023247501",
+      "use": "Photogrammetric footprint, placement, roof field, year and constructed status",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1221839, BIN 3397389, BBL 3023247501",
+      "use": "CityGML tier outlines and heights, tile 3/4_-5 command 69 and mask anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 1221839, BIN 3397389, BBL 3023247501",
+      "use": "Brooklyn address, year, floor and apartment counts and condominium lot",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1202855, BIN 3397391",
+      "use": "Planned 34 North 7th Street shared lines from local adjacency evidence",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1202855, BIN 3397391",
+      "use": "Adjoining generated roof edges in 3/4_-4 command 1 checked for intrusions",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2017/05/Edge-Community-Apts-1-Cover.jpg",
+      "use": "Clinton Management, 2017 upload, capture year unknown. Kent pharmacy foreground with alternating single and tripartite windows, low dark ventilation grilles and checked panels over shops."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2017/05/Edge-Community-Apts-2.jpg",
+      "use": "Clinton Management, 2017 upload, capture year unknown. North 6th view along taller red section with narrow shop, glazed entry canopy, striped masonry seams and lighter bays beyond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.clintonmanagement.com/wp-content/uploads/2017/05/Edge-Community-Apts-3.jpg",
+      "use": "Clinton Management, 2017 upload, capture year unknown. Across intersection, red pharmacy corner behind restaurant, four residential rows and higher buff return with roof equipment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308854–308858 rows 394214–394218. Dark L-shaped roofs, corner terrace wrapping both streets, paired pale units on Kent, large west bulkhead, shared ends with lighter courtyard complex. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/27-north-6th-street-brooklyn-3023247501",
+      "use": "2026 HPD summary, continuing residential use, Edge Community Apts, aliases 15–39 North 6th and 142 Kent Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/27-north-6th-street-3397389",
+      "use": "Edge Community Apartments name and BIN association, 2026 activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cvs.com/store-locator/brooklyn-ny-pharmacies/27-n-6th-st-brooklyn-ny-11249/storeid%3D4958",
+      "use": "Pharmacy confirms 27 North 6th street address."
+    }
+  ]
+}
