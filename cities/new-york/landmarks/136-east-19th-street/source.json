@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/136-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Gramercy Mews, 136 East 19th Street (historical frontage 136–138). One five-unit condo, BIN 1017891. City records give 1852, unlike CityRealty's 1897. No dating inferred from appearance. Four street floors per PLUTO and photos with recessed fifth per CityRealty and survey step. Footprint in city metres 13.84 by 15.66, about 217 m², rotation -28.57°. Footprints reports 50 ft (15.24 m), tile 1_-1 command 121 has 15.2 m nominal but roof planes 14.2 and 16.4 m with 2.38 m setback, used here. Shift roof registration about -0.52 local X and +0.74 Y to align to footprint. At east use x=6.92 to meet planned 140, whose generated face sits 0.50–0.54 m farther east (temporary gap, no intrusion). West edge x=-6.89 at y=-3.99 to -6.945 at front to fit generated 134 within 3 cm of survey. No cuts. 5 by 6 m mask encloses local anchor (-0.008,-0.029), excludes adjoining (-10.61,2.45) and (10.66,-2.76). Estimated bay dimensions, obscured ground doors, railing motifs and planting, rear and penthouse glazing, roof finishes, skylights, decks and plant up to 17.21 m. No photographic dimensions or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 841568, BIN 1017891, BBL 1008747503",
+      "use": "Center, footprint, orientation, 50 ft roof attribute and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008747503",
+      "use": "Address, district, age, unit and floor counts",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 841568, BIN 1017891",
+      "use": "Matched roof tiers and setback from tile 1_-1 command 121",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 499840, BIN 1017890",
+      "use": "140 East 19th shared east boundary",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 499840, BIN 1017890",
+      "use": "Check generated eastern wall and roof offsets in command 117",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 686555, BIN 1017892",
+      "use": "Western shared wall fit to command 123, 134 East 19th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2e/2ed632ae3fb8c511e82726cb29b549ce9ac49292/gramercy-mews-136-east-19th-street-00.jpg",
+      "use": "CityRealty, capture year unknown. Oblique street view of six axes, pink stone courses, tall parlor sash, full planted iron balcony over partly hidden grade doors and barred windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://alchemy-properties.com/wp-content/uploads/2019/04/gramercy-mews.jpg",
+      "use": "Alchemy Properties, uploaded 2019, capture year unknown. Second street view looking up at dark projecting crown and shallow individual sills between pale houses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://alchemy-properties.com/alc-properties/portfolio/",
+      "use": "Alchemy Properties. Gramercy Mews Condo identity and five residences."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/gramercy-mews-136-east-19th-street/7700",
+      "use": "CityRealty, 2025. Current building name and address, conversion and five stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/gramercy-park/gramercy-mews-136-east-19th-street/review/7700",
+      "use": "CityRealty. Duplex, skylight and roof deck context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://a810-bisweb.nyc.gov/bisweb/BSCANJobDocumentContentServlet?passjobnumber=121342412&scancode=SC120622010#page=1",
+      "use": "NYC DOB archived document. Indexed historical list puts 136–138 between 134 and 140."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024. North up NYC Orthos level 20 columns 308787–308789 rows 394152–394154. Broad double frontage between narrow roofs, pale front strip, dark glazed rectangles and light equipment, rear deck areas facing garden trees."
+    }
+  ]
+}
