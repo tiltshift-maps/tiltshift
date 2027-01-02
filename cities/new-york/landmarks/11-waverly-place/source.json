@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/11-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "11 Waverly Place, 1929 corner apartments with retail. 12 street levels including stores, plus setback and service rooms. NYC footprint rotated -32.77 degrees, 17.17 by 40.06 m with 4.31 by 11.49 m rear notch. Rectified to centimetres. CityGML in tile 3/-1_-2 is displaced locally about +0.60 x and -0.71 y from NYC plan. Registered tiers back to plan at both scales. Planned 15 Waverly shares x=-9.086 from y=-18.92 to 9.66. Its temporary generated face x=-8.49 to -8.47 intrudes about 0.60 m up to 26.5 m. Preserve until replacement. At rear only, under command 14 roof, return to y=20.43 instead of 21.14 from x=-2.16 to Mercer through 25.9 m, preserving street plane and upper volume. No cuts. 4 m mask around command 11 anchor (-0.02,0.02), others over 30 m away. CityGML 26.4 west shoulder, 38.9 terrace, 42.4 setback, 46.4 service block and 50.2 m crown (prefer tier survey over single 156.71 ft / 47.76 m roof field). Estimate hip pitch, parapets, vents, fenestration away from streets, floor spacing, AC boxes, trim and awnings. Simplified terra cotta, no heraldry or text. Shop tenants and finishes may change.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 247117, BIN 1008838, BBL 1005480040",
+      "use": "Location, street edges, notch, overall roof check and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005480040, BIN 1008838, DOITT 247117",
+      "use": "1929 D6 lot, 12 stories and address",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 247117, BIN 1008838, BBL 1005480040",
+      "use": "Tile -1_-2 command 11, roof tiers and anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 810833, BIN 1008839",
+      "use": "Shared wall with planned 15 Waverly",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 810833, BIN 1008839",
+      "use": "Command 13 temporary wall offset",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 577443, BIN 1008836",
+      "use": "Command 14 rear contact under 25.9 m",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056937-ZUXVJ8CB6GFAVWCZNLMJ/11+Wav+-+HK0C2942_3_4_5_6_fused+C1+-+2MB+1.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Brick variation, projecting AC cases, iron guards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056942-NFZJWATC1T2KNMOP2V4C/11+Wav+-+HK0C3140_1_2_3_4_5_6_tonemapped+C1+PS_edited-2+2MB.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Seven Waverly bays with broad ends and neighbor 15, paired upper surrounds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056946-Y5UIRB5IYXG123D5EYQS/11+Wav+-+HK0C2692_3_4_5_6_fused+C1+-+2MB.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Blue tiled hoods with brackets on both street faces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056951-FCA1DJHVEZA210R4DKVF/11+Wav+-+HK0C2982_3_4_5_6_7_8_fused+C1+3+-+2MB+1.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Canopy reads Eleven Waverly Place, bronze double door, scalloped stone arch, globes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056961-CD03Z0VVTCR0QV1D302M/11+Wav+-+HK0C3147_48_49_50_51_52_53_tonemapped+C1+-+2MB.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Corner retail wraps below cream stringcourse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63acb189b0350a107947b190/1672262056966-XWV5SNO4YV81060D4RLQ/11+Wav+-+HK0C2751_2_3_4_5_6_7_fused+C1+-+2MB+1.jpg?format=1000w",
+      "use": "Kamen Tall Architects, 11 Waverly restoration gallery, capture year unknown (2022 upload timestamp). Mercer has three wide vertical accents separated by eight singles each side, flagstaff and raised roof room."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.kamentallarchitects.com/projects/11-waverly",
+      "use": "Kamen Tall Architects, restoration and twelve-story identification."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.openigloo.com/building/nyc/1008838-1005480040/manhattan-west-village-11-waverly-place-10003",
+      "use": "Openigloo building identity and continuing residential use, also 13 Waverly and odd 287–295 Mercer."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308763–308766 rows 394175–394178. Pale perimeter terrace, long inset roof, green hip near Waverly, small rear service clusters, lower west connection and rear court. Visual only."
+    }
+  ]
+}
