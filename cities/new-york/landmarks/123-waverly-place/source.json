@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/123-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Van Voorst, 123–125 Waverly Place, entrance 123. Projected NYC polygon about 350 m², frontage 14.33 m at -32.784 degrees, depth 30.28 m, main roof 100.82 ft (30.73 m). Use tile roof levels 30.4–30.5 m combined at 30.48 with street cornice to 30.73 and simplified stepped 32.9 m upper plane. Shift CityGML about -0.60 m along frontage and +0.70 m inward to align with the 13 footprint corners. Replace only command 427 by its central anchor. Keep 7.38 m party line for batch neighbor 121 even though temporary 426 starts about 0.6 m east. West cuts inside the two contact edges remove only rounding slivers of low 428 (about 1–2 cm). The supplied 121 custom silhouette meets the east wall with zero reported survey overlap. Floor spacing, trim, rear and east openings, roof equipment and dark wooden tank including supports and 40.21 m finial are estimates. No lettering. Both meshes retain the same roof heights, room pattern and balcony supports. Overview retains individual mid rails and flat sill faces in the close palette.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289986, BIN 1008951",
+      "use": "BBL 1005530041. Placement, all perimeter vertices, 100.82 ft roof and construction date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530041",
+      "use": "123 Waverly Place. Single nine-story D3 apartment house, 1917. Compare 47 by 98 ft building dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289986, BIN 1008951",
+      "use": "Tile -2_-2 command 427. Roof planes and anchor, corrected to the footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 157181, BIN 1008950",
+      "use": "121 Waverly Place shared east party wall, checked against the batch silhouette.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 157181, BIN 1008950",
+      "use": "Check temporary generated east wall and anchor of command 426.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 774648, BIN 1008933",
+      "use": "Check western low neighbor at command 428 for tile rounding and party wall alignment.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/06/15022906/Greenwich-Village-Historic-District-Designation-Reports-Vol-1-and-2.pdf#page=153",
+      "use": "NYC LPC Greenwich Village Historic District report (1969), Waverly Place north side entry. Historical name Van Voorst, range 123–125, nine stories, 1917."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/123-waverly-place/1981",
+      "use": "CityRealty 2026 listing confirms current 123 address and nine-story rental use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/1/10/10956d701e13373609db4f4ff6846d6adac71334/123-waverly-place.jpg",
+      "use": "CityRealty facade photo, capture year unknown. Entrance marked 123 with pediment below black canopy, semicircular pale heads, five lower axes, paired inner sash above, full third-floor balcony, narrower seventh-floor rail, framed top two floors and dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/11/03125756/Tashkent-378-Sixth-1400x1266.jpg",
+      "use": "Village Preservation, Sixth Avenue Silhouette, published November 2025. West face above low corner store has blind red front section, brown recessed court with staggered stair openings, darker rear brick, stacks and banded tank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2025/11/03/hidden-in-plain-sight-sixth-avenue-silhouette/",
+      "use": "Village Preservation 2025 identifies the exposed side as 123 Waverly Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto L20 rows 394165–394168 columns 308747–308750. Pale stepped roof with broad back and front, western notch above low corner store, round tank east of center toward rear, dark rectangular fixtures toward street, adjoining lower row to east. Visual checks only."
+    }
+  ]
+}
