@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/136-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Claret Commons, 136–140 West 23rd Street (residential entrance 140). NYC footprint centered at -73.99438128, 40.74326047 gives 19.03 by 29.894 m at -28.981 degrees, squared within 2 mm. PLUTO 62.5 by 98.75 ft, six floors. City 1950 year conflicts with documented earlier architecture and is unused. Tile 3/-1_0 command 249 anchor (+0.01,+0.03) inside 3 m square replacement, nearest other anchor over 12 m away. CityGML shifted about +0.56 x and -0.75 y in building axes, corrected to footprint at both levels. Planned 142 shares west edge, generated x -8.93 to -8.98 temporarily intrudes up to 0.59 m. Planned 134 shares front 27.12 m of east edge, generated x 10.04–10.10 leaves about 0.56 m gap. No cuts. Roof tiers 5.2 m rear shop, 19.1 m central return, 25 m main and 27.2 m west bulkhead per tile. Gable peak uses 88 ft footprint roof figure as approximation. Floor divisions, trim relief, glazing, canopy, rear openings, small roof forms and plant estimated. Blank storefront based on later glazing, current tenant fit-out uncertain. Original geometry, visual references only for qualitative facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 823460, BIN 1077832",
+      "use": "Target polygon, orientation, roof check and link to BBL 1007987503.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007987503",
+      "use": "One RM building, six floors, lot label and dimension cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 823460, BIN 1077832",
+      "use": "Roof tiers, rear return and representative anchor in tile -1_0 command 249.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 99406, BIN 1014808",
+      "use": "Shared east line with planned 134 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 99406, BIN 1014808",
+      "use": "Generated wall registration check in command 320.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 532897, BIN 1014810",
+      "use": "Shared west line with planned 142 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 532897, BIN 1014810",
+      "use": "Generated wall registration check in command 245.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/00/00274cbb37acc1f6413604a05358ee7e050afde4/claret-commons-140-west-23rd-street-00.jpg",
+      "use": "CityRealty, Claret Commons exterior, capture year unknown. Dark fascia over glass storefront, 140 at right, white mullions across five bays, paired tall central penthouse windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEyCI_4nT1b9izV7KvVgDjoxOuZfHM9iPyTY_T5nm6J2twYBXpstdinVqz-xEiEoLyxpqZ-sIqLAmtagwuL94xJ4hEQSM8di10u7QL7yNshhMgl0psIJFhwqgbIDE8CywjAVhxE-h_sjPd/s1600/136-140+west+23rd.JPG",
+      "use": "Daytonian in Manhattan, 2013 street photo. West canopy and older shop, banded edge piers, paired relief panels, vertical grooves, stepped cornice and shallow center gable with round inset."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/claret-commons-140-west-23rd-street/review/6413",
+      "use": "CityRealty review, undated. Former Artist-Artisan Institute, combined addresses and later sixth floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1007987503",
+      "use": "MICE NYC building history, 2025 energy reporting and 2026 activity support continued use as Claret Commons Condo at 136–140."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394126–394128 columns 308762–308764. Broad gray rear roof in shadow, light rectangular west roof house, central triangular front cap and smaller pitched forms. Large round tank belongs to west neighbor."
+    }
+  ]
+}
