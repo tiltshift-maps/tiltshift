@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/32-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "City of New York BUILDING and PLUTO. 32 Gansevoort Street, five stories with Sweetgreen Meatpacking at grade. LPC dates the original warehouse to 1893 despite the 1910 administrative year. Used photogrammetric corners (collinear points simplified to centimetres), 7.49 m north frontage turned 0.474 degrees, skew sides 23.26 and 23.51 m, roof 61.69 ft = 18.80 m. PLUTO nominal 89 ft depth exceeds this outline. Tile 3/-3_0 command 84 anchor about (-0.02,-0.03) alone inside 3 x 4 m replacement. No adjacent custom mesh. Retained common line with planned 34 on west at both scales. Its command 83 CityGML east edge reaches about 0.15 m inside and starts about 0.94 m south of frontage. Narrow interior cut removes only that intrusion. East low wings 86,85,82 stop roughly 0.1–0.2 m short, so no cut or extension. Estimated story spacing, buff street brick and darker returns, iron detail and stair projection, illustrative side and rear openings. OTI suggests pale flat roof with pyramidal light and scattered services. Equipment count, locations and heights conjectural, max 20.08 m both levels.\n\nFinal wall check, 2027-01-02. The block includes 34 Gansevoort Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 647771, BIN 1011673",
+      "use": "Target BBL 1006270008. Photogrammetric outline, origin, orientation, mask and roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006270008",
+      "use": "Target DOITT 647771, BIN 1011673. Lot address, O5 class and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257654, BIN 1011672",
+      "use": "Planned 34 Gansevoort common west wall.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 257654",
+      "use": "Generated roof edge clearance and intrusion check, tile -3_0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 501798",
+      "use": "Generated roof edge clearance and intrusion check, tile -3_0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 228648",
+      "use": "Generated roof edge clearance and intrusion check, tile -3_0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 845087",
+      "use": "Generated roof edge clearance and intrusion check, tile -3_0.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://admin.meatpacking-district.com/assets/transforms/thumbnails/_AUTOxAUTO_crop__100_none/9444/SWEETGREEN_STOREFRONT_1.webp",
+      "use": "Meatpacking District storefront photo, year unknown. Paired wood doors at viewer left, broad plate glass, black fluted piers and crossed iron railing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.happycow.net/venues/1024/14/33/hcmp143345_3196989.jpeg",
+      "use": "HappyCow photo 3196989, capture year unknown. Transom and divided wood leaves, grating supports and drop ladder over entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/636296b78783fe0dfc2f089a/t/68f699dd67ff0c096ae325a7/1760991709427/32%2BGansevoort%2BStreet.pdf#page=2",
+      "use": "Capricorn Retail Advisors 2025 brochure street photograph, page 2. Buff brick, four iron landings with diagonal flights, paired middle lights, stone heads, dark interrupted cornice, taller than red west neighbor and low white east shop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.sweetgreen.com/locations/meatpacking/",
+      "use": "Sweetgreen Meatpacking current street address 32 Gansevoort."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=71",
+      "use": "NYC LPC Gansevoort Market Historic District report, block 627 lot 8. Original warehouse identity, 1893 construction, iron shop and pressed metal crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308729–308731 rows 394141–394143. Narrow pale roof south of plaza between longer west property and low eastern wings. Square raised light nearer front, shadow and small darker features toward rear."
+    }
+  ]
+}
