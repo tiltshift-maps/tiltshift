@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/171-varick-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "175 Varick Street, the 1926 ten-storey office building at Charlton (PLUTO 171 Varick, O6, alteration year 2015). BIN 1009754, DOITT 467503, BBL 1005800065. Projected footprint centred at -74.00597922, 40.7274166, Charlton axis -6.97814 degrees, 45.095 m long by 22.447 m on Varick, widening to 29.946 m on west with a 7.499 m step. Collinear vertices combined, axes squared within 2 mm. Nominal PLUTO dimensions 75 by 149.83 ft. Used polygon over inconsistent stored shape_area. Footprint roof attribute 148.30 ft (45.20 m) near upper plant. Tile 3/-3_-3 command 57 distinguishes deck 39.8 m and 43.2, 43.9, 44.0 and 46.1 m enclosures. Corrected generated envelope by about -0.24 m along Charlton and +0.90 m up Varick to footprint, simplifying internal roof junctions. Mask 4 m square isolates anchor (0.03,0.04). West command 55 meets x -20.93 within tile rounding. Planned 183 Varick shares y 16.587 west to x -6.545. Retained the existing internal low rear cut at command 56 only (6.4 m high at y 15.69, enclosed below 39.8 m, temporary 0.90 m generated intrusion until planned replacement). Command 67 hotel, BIN 1088514, remains intact. Its registered south wall from (7.971,8.185) to (20.816,8.183) rises to 59.9 m. The former cut intercepted 14.653 m of edge and 11.61 square metres, exposing up to 20.1 m above deck. Both meshes step in locally 0.908 m to y 8.180 between x 7.970 and 20.820 including the stair back and parapet return, allowing up to 6 mm rounding clearance. Shifted the eastern court sash and sill 0.26 m east to clear the hotel, preserving its room seed. No adjacent custom surface in projection. Both levels retain the same plan, room seeds and estimated 51.99 m tank peak. Estimated 6.1 m shop base, 3.72 m floor spacing, sash and relief proportions, finishes, concealed court windows, rooftop plant, tank on core, three dark roof lights and planted deck. Simplified roof furniture and vents at distance. Store uses may have changed. No branding reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 467503, BIN 1009754",
+      "use": "Outline, bearing, origin, height and construction year of 175 Varick.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005800065",
+      "use": "171 Varick lot address, ten floors, O6, year and nominal frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 467503",
+      "use": "Tile -3_-3 command 57 roof elevations and bulkhead layout, replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 534563, BIN 1009752",
+      "use": "Common line at planned 183 Varick from local adjacent projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 534563",
+      "use": "Command 56 low north intrusion limit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1111450, BIN 1088514",
+      "use": "Identify adjoining hotel in tile lookup.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1111450",
+      "use": "Command 67 hotel south face, returns and tier heights for fitting shell and stair without clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 337319, BIN 1009751",
+      "use": "Check west boundary against command 55.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/records/pdf/DOB-Drawings_Finding-Aid_REC0074.pdf#page=44",
+      "use": "NYC Municipal Archives index, block 580 lot 65, NB 728/25. 175 Varick also 171–177 Varick and 59–69 Charlton."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://yourstudio.com/175-varick",
+      "use": "Studio by Tishman Speyer, current office identity and 1926 vintage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tishmanspeyer.com/properties/new-york/175-varick",
+      "use": "Tishman Speyer property listing confirms current 175 Varick Street name and renovated façade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.claddingcorp.com/sites/default/files/IMG_1999-web.jpg",
+      "use": "Cladding Corp, year unknown. Dark panel shop base wrapping corner, paired doors towards north and pale brick above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ecocladding.com/sites/default/files/styles/lightbox/public/projects/2026-11/175-varick-street-%E2%80%93-new-york-ny-photo-01.jpg?itok=6ysZ7L5b",
+      "use": "ECO Cladding photo 01, 2026 gallery path, capture year unknown. Tall shop glazing and louvres, narrow metal transoms and square spandrel insets with flanking bars."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ecocladding.com/sites/default/files/styles/lightbox/public/projects/2026-11/175-varick-street-%E2%80%93-new-york-ny-photo-04.jpg?itok=4LHHuXDr",
+      "use": "ECO Cladding photo 04, 2026 gallery path, capture year unknown. Four Varick bays, six broad Charlton bays plus narrow western trio, corbel pattern below pale coping and raised pier ends."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308728–308731 rows 394186–394189. North-up corner west of Varick north of Charlton, reentrant north court, lighter south terrace with greenery, three dark squares, central tank and clustered west plant distinct from hotel tank."
+    }
+  ]
+}
