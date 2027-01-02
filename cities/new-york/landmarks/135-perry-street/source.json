@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/135-perry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "135 Perry Street, West Village walk-up co-op. No separate facade address found. NYC photogrammetric vertices transformed into city metres about polygon centroid, rotated to a 7.20 m front at 11.106 degrees north of east. All 20 corners retained to millimetre rounding, 169.72 square metres, about 25.73 m deep. Prefer polygon to nominal PLUTO 25 by 84 ft. Roof 60.64 ft (18.48 m), five stories. City records say 1890, listings say 1900. Replacement selects only command 82 at (0.00,0.03), adjacent anchors (-7.75,0.59) and (10.25,2.66) excluded. West wall within 1 cm of generated 137. East contacts within 3 mm of planned 131 Perry line. Its generated shell starts about 0.91 m farther south and runs 5–7 cm inside this lot. Thin interior cuts along three contact segments only, preserving facade alignment and open wells. No adjacent custom surfaces reported. Estimated floor spacing, sash divisions, brownstone and buff hues, stoop, simplified carved details, ironwork, concealed rear and court openings. Pale membrane, small roof stair housing to 20.10 m, vents and glazed curbs interpreted by eye, functions and heights uncertain. No photo measurements or image content used.\n\nFinal wall check, 2027-01-02. The block includes 131 Perry Street. That model replaces the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 218736, BIN 1011865",
+      "use": "Photogrammetric ring, position, roof height and replacement of tile -3_-1 command 82.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006330030",
+      "use": "Single building, address, C6, five floors, 16 dwellings and recorded 1890 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 62968, BIN 1011864",
+      "use": "131 Perry shared line check against planned survey outline, command 86.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 62968",
+      "use": "Check generated east wall intrusion only, command 86.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 104018, BIN 1011866",
+      "use": "West party line check against command 61.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/28/28f83a2c33a45284c7deb4c489f26a60eb2b1662/135-perry-street.jpg",
+      "use": "CityRealty, 135 Perry Street, capture year unknown. Four upper bays, alternating dark iron flights, relief panels, raised fan cornice, paired entrance columns and light west return with recessed windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/9567f3b0ef06bd48ee505102c8db2012-se_large_800_400.webp",
+      "use": "StreetEasy via Zillow, 131 Perry street scene, year unknown. At left of tall arched tower the shorter narrow facade has a projecting dark crown and lighter upper stonework, next to low showroom. Partly obscured by trees."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/0/01/011c741a29789eec6ebb1ca112926a32afa17a78/131-perry-street-00.jpg",
+      "use": "CityRealty, 131 Perry view, year unknown. Right portion of 135 at left confirms barred base window, landing ladder and junction below the taller tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/135-perry-street-new_york?unit_type=sales",
+      "use": "StreetEasy building profile, current identity, restored facade, 16 apartments, five stories between Washington and Greenwich."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/west-village/135-perry-street/7192",
+      "use": "CityRealty co-op identification and alternate 1900 date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/137-perry-street-new_york",
+      "use": "StreetEasy identifies the one-story commercial neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308723–308725 rows 394157–394159. Narrow white roof between longer low skylit roof west and wide loft east, paired side recesses, central raised cluster, small rear mark, relatively clear front roof."
+    }
+  ]
+}

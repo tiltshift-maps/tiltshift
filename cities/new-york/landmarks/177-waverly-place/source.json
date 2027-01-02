@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/177-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "177 Waverly Place only. NYC photogrammetric polygon in pack metres rotated -77.55 degrees, 6.395 m frontage by 21.418 m overall, stepped side courts, 5.81 m rear. Collinear points merged to millimetre precision. PLUTO 20 by 70 ft nominal, C7, 10 residential of 11 units, 1890 as in both city records and Cole history despite StreetEasy's 1901. Roof 58.57 ft (17.85 m), estimated flue tops 18.94 m. Full tile 3/-2_-2/562 matches to grid precision, anchor (-.006,-.012) inside 2 m replacement. Both levels meet batch custom 179 at x about -3.268 for first 7.70 m. Generated 142 runs to x -2.37 to -2.34 and y -10.435 to -2.76, so clip only its roughly .9 m intrusion inside our front wing. Batch projection of 179 runs from x -3.274 to -3.272 along this edge within rounding of the common survey line. Its reported 0.021 square metre projected intersection includes overhangs. No custom mesh is cut. A thin strip of generated frontage beyond the parcel is left for the 179 replacement. South 556 shares x 3.128 for 4.94 m by NYC footprint, but generated CityGML starts at x 4.03, leaving a visible 0.90 m gap. No stretching or clipping there. Single numbered Waverly frontage confirmed by the photographed transom. No alternate facade address found. Estimated floor divisions, projections, colors, ornament, stairs and window sizes. Basement shop represented by dark low glazing and area rail without excavating street. Rear and court windows inferred. Pale flat roof with conjectural low skylights, stacks and coping, no clear tank. All photos qualitative only.\n\nFinal wall check, 2027-01-02. The block includes 181 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 780425, BIN 1010678, BBL 1006100041",
+      "use": "Photogrammetric outline, placement, roof height and replacement anchor for 177 Waverly Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006100041, BIN 1010678, DOITT 780425",
+      "use": "177 Waverly Place address, class, age, five floors and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 596080, BIN 1010679",
+      "use": "179 Waverly Place common wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 596080, BIN 1010679",
+      "use": "Generated north wall intrusion at 3/-2_-1/142 for clipping inside 177 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135850, BIN 1010698",
+      "use": "South side clearance check at 3/-2_-2/556 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135850, BIN 1010698",
+      "use": "Verify shared south front wall and start of recess against the generated surface.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/177-waverly-place-new_york",
+      "use": "StreetEasy rental identity, five stories and eleven units at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2019/05/james-w-coles-eclectic-1890-177-waverly.html",
+      "use": "Daytonian in Manhattan, 2019. James W. Cole, 1890, brownstone base and metal crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtXawtDsn-Mx0mw_8uy5RSLfF7RjzaHX906c-KDfSLECeqyZMpwCsOHa3G7Gxwh5owmNQYxbRudHheQAcfd5x104A4aZHj_QsSxSUWcakNKauyr-rB21D9_oXQattMBPcBg9giggV-eqA/s640/177+waverly+pl.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2019. Front elevation, 177 over left door, two round heads, three bays above and diagonal escape on left two."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCNrTXiiQM9_XHrfYinHzNHF-Vjfb-x-GW_8AqFf4GP3Go6xd1rPvO_YktetbpO0p6sModCpWi1_GOgzstcGckCv7MaBMprWxGW6dMShFiMC-WymXDpbkDcMQUxC4VjGGSfSt7LUisB_Q/s640/177+waverly+doorway.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2019. Door detail, tall transom over dark paired leaves, lamp on each pilaster."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQM9f6gGeNFuUOTeICXo3F7JMVdIwZDkLkTTQ22Y_XxZQf-NjiHFa5DHqftNtgRHOg_fNnkVj_9SdT_eiQX_YDhvpSPnv4ekQT-zlrAPxbhIdAhiWJAAW63GSTUJax9Ke18K5pAM7xC9s/s640/177+waverly+det.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2019. Low iron area fence, below-grade shop, planting at sills and rusticated courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd1hNZ_c4XeyuGq1fYsuAt-_Ui7ZwruMpHm5CwUhyxbHt0iL39Q63TLiyKDSNu7Q1zDpq9kYc2YnMR3vi5idc67le3714CH7Q7UbP4-iFSaLSIr2aO-5D-g0dxlOWKrASWxEb3ZBwz3wo/s640/177+waverly.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2019. Oblique view, balcony supports, right triangular window hood and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394161–394163 columns 308743–308745. Narrow light membrane immediately south of broad corner roof, pinched waist, widening back toward trees, scattered small dark and rectangular features. No conspicuous tower."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/118-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "118 Waverly Place (118 Waverly Pl), single ten-unit walk-up co-op. NYC records give 1842 and a 1987 alteration. Use the four PLUTO stories above a garden level as seen on the street. The projected polygon gives 6.62 m frontage by 21.295 m deep, 5.66 m at the garden, about 132.3 square metres. Prefer vertices over the inconsistent shape_area field and rounded PLUTO 22 by 68 feet. Keep the angled return and reduce collinear points to millimetre precision. Take 52.86 ft (16.11 m) as the parapet datum. Roof surface, skylight, vent boxes, chimney positions and tops to 17 m, rear windows, floor divisions, colors and trim are estimates. Both levels retain the same footprint, roof profile and room lighting. In street coordinates command 404 anchors near (-0.01,-0.02), alone inside the 2 m replacement. Batch custom 116 meets the eastern survey line near x=-3.494 for the first 8.13 m then opens into a court (projection intersection 0.002 m²). Individual preview still shows generated 402 about 0.59 m left and 0.74 m back. West neighbor 405 anchors at (6.35,-1.12). Its 16.4, 12.8 and 10.2 m tiers enter the survey plan by 7.03, 1.38 and 4.33 m² respectively. A cut would expose up to 0.68 m above the deck. No cuts. Keep full frontage for 0.683 m depth, then fit just this wall and parapet to the registered tier vertices x=2.494–2.514, ending at interpolated x=2.518 at the garden. Both meshes thus give about 119.6 m² and 5.05 m garden width. Shift two west chimney stacks inward 0.67 m to clear the parapet and limit garden surround and sill ends to x=2.50 without changing any panes. Coarser city tiles simplify adjoining buildings to footprint lines, so separation can appear at map distance.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 415813, BIN 1008903",
+      "use": "Target BBL 1005520148. Position, plan, front alignment, height and year. Tile 3/-2_-2 command 404.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520148",
+      "use": "Target DOITT 415813, BIN 1008903. Address, class, age, floors and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 150589, BIN 1008887",
+      "use": "116 Waverly Place, planned shared wall and court check against command 402.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 150589",
+      "use": "Check existing 402 offset from planned wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 627397, BIN 1008886",
+      "use": "Identify adjoining survey command 405 for west wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 627397",
+      "use": "Fit western edge to command 405 tier walls and preserve all neighboring roof faces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGEtEVjWAG5foDCL_9NfDiBrRAXLYmdbibhm9flDJxBT_Uhgr-d0MmwDYMEy0avPF9C5ZywbVrSLykQPPT73NmhjbrorSTvyYNCry_Amf84W7fmQycEfLyWoDHu76wgDoK3fJ4Scrkz8M/s1600/116+waverly-pl.JPG",
+      "use": "Daytonian in Manhattan, published February 2016, opening photograph of 116 Waverly Place. At right, 118 has flat brown heads, projecting sills, white divided sash and a bracketed air conditioner above the dark base. Its plain pale parapet sits below the Cecelia cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/d/d8/d86d76e08eb746725dcc6357bcbbedc35a5dddc7/118-waverly-place-00.jpg",
+      "use": "CityRealty, capture year unknown. Three bays of red masonry with diminishing pale divided sashes, left window air conditioner, plain light attic band, barred charcoal base and pediment over right entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/06/15031644/3965c509cbc82aad8390603e5a47f24b.jpg",
+      "use": "Village Preservation, 1980s photograph of 116. Partial 118 at right confirms lower flat pale crown, tall parlor window and red wall beside the taller arched neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/ia_image/112-118-waverly-place-l-to-r-1940/",
+      "use": "Village Preservation, 1940 row view. Fourth house after the studio and tall three-bay neighbor has earlier ornate window heads and cornice, omitted from modern interpretation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/118-waverly-place-new_york/1b",
+      "use": "StreetEasy, 2026 listing for 1B confirms continuing co-op use and Waverly address with garden apartment."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/118-waverly-pl-manhattan-ny-10011/281904527588738309/",
+      "use": "Compass, checked 2027. Abbreviated street identity and co-op name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos, level 20 rows 394167–394169 columns 308747–308749. White elongated roof immediately west of broad glazed rear structure at 116, dark square near middle, smaller rear feature and edge projections. Rear narrows toward garden beside stepped western roofs. Qualitative only."
+    }
+  ]
+}

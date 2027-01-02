@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/115-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "115 Waverly Place, an 1862 single-family townhouse in the Greenwich Village Historic District. Footprint projected into city metres at -32.78456 degrees, 5.637 by 17.981 m (party lines rounded to millimetres). PLUTO nominal 18 by 50 ft describes the main house better than full depth. Command 411 on 3/-2_-2 has a 17.4 m upper and 6.4 m garden tier. Registered the survey back by about 0.60 m toward 117 and 0.69 m away from street to fit NYC edges. Use 49.54 ft (15.10 m) for cornice and estimate rear enclosure up to 17.4 m, low extension last 2.27 m. Command 424 meets west edge up to court at local y=5. Command 410 starts around x=3.42, temporarily leaving 0.60 m to planned 113 at x=2.82. Both levels meet pending 117 and 113 along footprint. No neighbor cuts. Only anchor of 411 inside central 2 m mask, adjacent anchors x=-6.94 and 6.15. Estimated stoop, details, rear bays, terrace, enclosure and interpretation of dark oval as roof light. No image measurements or copied graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 692086, BIN 1008947",
+      "use": "Target footprint, origin, orientation, 49.54 ft roof and construction date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530037",
+      "use": "115 Waverly Place, single house, four floors, year and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 692086",
+      "use": "Command 411 main and garden roof split, height comparison and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578222, BIN 1008946",
+      "use": "113 Waverly Place shared east wall and survey anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 578222",
+      "use": "Command 410 east neighbor generated wall offset and rear transition.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 104064, BIN 1008948",
+      "use": "117 Waverly Place west shared wall and court return, command 424.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=6",
+      "use": "Village Preservation, 121 Waverly LPC submission dated December 2023, published 2024, capture year unknown. North side photo labelled #115 (PDF image 97). Brown stone, three bays above two tall parlor windows, right stoop and ironwork, bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=6&zoom=150,100,500",
+      "use": "Village Preservation, same 2023 presentation published 2024, distinct street photo labelled #113 (PDF image 98), capture year unknown. Left portion shows 115 from farther east, two-over-two sashes, arched dark entry and layered curved hood abutting red brick 113. Page 8 identifies four-story Italianate house, 1862."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/115-waverly-place-new_york",
+      "use": "StreetEasy current single-family address and four stories only. Prefer city and LPC year over listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308748–308750 rows 394167–394168. Narrow tan roof between pale roofs, planted-looking front margins, large dark elongated oval over middle, pale rear mass and short garden end. Visual reference only."
+    }
+  ]
+}

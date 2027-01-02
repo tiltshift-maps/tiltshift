@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/29-washington-square-w",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "29 Washington Square West, apartment building on the southwest corner of Waverly Place (also indexed as 100 Waverly). NYC records give 1927, one building and 15 floors. Interpret 15 park rows and a setback sixteenth level as in historical accounts. Projected footprint 37.09 m along park at 57.157 degrees, 23.55 m on Waverly and 27.38 m deep at south wing. Use coordinates over conflicting shape_area and nominal PLUTO dimensions. Keep court jogs, round millimetres and omit collinear points. Tile 3/-2_-2 command 390 alone masked at local (-0.01,0). CityGML outer lines near -19.36 and -11.61 vs -18.67 and -11.01 in footprint axes. Correct tiers by about +0.69,+0.60 m. Close south registration seam to actual custom 31 at -19.36 up to estimated adjoining heights 19.1/21.69/5 m, keeping street line. Alley to custom 106 Waverly retained. No cuts. Survey roof planes 47.6, 50.4, 51.4 and 66.8 m. Use highest plane for hip apex in both meshes vs footprint 215.36 ft (65.64 m). Original estimates include floor spacing, masonry tones, quoins, arch profiles, canopy, sash and AC placement, secondary and court openings, penthouse details, shaft and equipment, tower openings and hip pitch.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 138049, BIN 1008892",
+      "use": "Projected plan, orientation, placement and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520060",
+      "use": "Lot identity, address, floor count and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 138049, BIN 1008892",
+      "use": "Roof planes and elevations and replacement anchor from 3/-2_-2 command 390.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:29_Washington_Square_West_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Left door and right glazing below paired stone triplets, dark cable-hung marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:29_Washington_Square_West,_New_York,_NY.jpg",
+      "use": "Tkbrett, Wikimedia Commons, 2025. Existing corner, alternating quoins, Waverly narrow slots and paired pointed surrounds, projecting upper ornaments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/wp-content/uploads/2021/06/RooseveltApartment_SquareAD.jpeg",
+      "use": "Amanda Davis, NYC LGBTQ Historic Sites Project, 2016. Warm buff park face with repeated groups of three and pairs, tooth-like eave brackets, tall tower behind."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyclgbtsites.org/site/eleanor-roosevelt-residence/",
+      "use": "Corner address, apartment use and historical 16-storey description."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://parvizrealestate.com/blog/the-streets-of-manhattan-washington-square-west-greenwich-village",
+      "use": "100 Waverly Place alias for the park address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 rows 394168–394171 columns 308748–308751. Deep open western court, pale stepped L-shaped penthouse with darker housing on back return, brown terrace, isolated red pyramidal cap between lower south roofs. Narrow alley on Waverly and lower adjoining roof south."
+    }
+  ]
+}

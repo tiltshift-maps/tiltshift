@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/12-charles-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Alpha, 12 Charles Street (lot range 12–14), one six-story apartment house. NYC records give 1903, some rental sources give 1905. The photogrammetric ring rotated 10.95 degrees gives 11.90 m frontage and 25.20 m overall depth with a 7.77 m rear stem, retaining both notches and the diagonal return. Rounded to centimetres, merging collinear points. PLUTO's nominal 40 by 75 feet is a lot-file cross-check only. Use the 70.05 ft (21.35 m) roof with CityGML 21.8 m rim and 24.1 and 25.9 m two-stage bulkhead. Shift generated roof about +0.06 m across and +0.93 m streetward in building axes to register with the footprint, regularizing the roof junctions. Command 258 anchor near (0,0.02) alone in 2 m square replacement. East command 260 meets x=5.45, west 265 lies at x=-6.50 to -6.53, leaving survey tolerance of 5–9 cm. No planned or custom adjoining walls and no cuts. Floor spacing, six-bay fenestration, portico and ironwork dimensions, simplified ornament, colors, court and rear openings, roof finishes and minor vents estimated. Both meshes retain all floors, escape runs and room lighting. Photos used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 614714, BIN 1010846",
+      "use": "Placement, photogrammetric outline, roof height and mask for BBL 1006110051.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006110051",
+      "use": "Identity, residential use, year and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 614714, BIN 1010846",
+      "use": "Roof tiers and anchor check in 3/-2_-1 command 258.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 844395, BIN 1010847",
+      "use": "East wall clearance check only, command 260.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 806460, BIN 1078134",
+      "use": "West neighbor identification for clearance check, command 265.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 806460, BIN 1078134",
+      "use": "West generated wall check only, command 265.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/193309503@N03/52497101000",
+      "use": "Skye928 on Flickr, 16 October 2022, IMG_9303. Oblique entrance photo shows paired round columns on square plinths, carved entablature, red-brown door, iron area fences and horizontal joints in the pale base. Photo https://live.staticflickr.com/65535/52497101000_d06e1ba557_b.jpg"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/07/074a105ec73c4cbc35f37c359f5606e7517f0958/12-charles-street.jpg",
+      "use": "CityRealty, capture year unknown, listing updated 2026 at https://www.cityrealty.com/nyc/greenwich-village/12-charles-street/4860 . Upward view shows dark bracketed cornice, pale tan brick above warmer second story, triangular third-floor window hoods, central diagonal iron stairs and drop ladder on viewer right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308743–308745 rows 394157–394160. North-up view shows pale broad front on south side of street, offset stem extending back between open courts, dark stepped roof structures near throat, smaller roofs either side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1006110051",
+      "use": "MICE NYC, 2026 records. Historic name The Alpha and current address, BIN and residential identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/12-charles-street-manhattan-1006110051",
+      "use": "Pigeon, November 2026 HPD summary. Lot address range 12 to 14 Charles Street and continuing residential use."
+    }
+  ]
+}

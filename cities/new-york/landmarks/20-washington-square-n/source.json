@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/20-washington-square-n",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "20 Washington Square North, including its connected former stable. NYC city-frame centroid of 504.50 m² polygon. Frontage 15.10 m (PLUTO nominal 50.08 ft), side depths 38.56–39.58 m, street edge -32.70 degrees and long walls 61.16 degrees from east. 57.91 ft (17.65 m) roof attribute informs cornice spring. Use packed CityGML 18.5 and 9.2 m planes, estimated stair cap to 19.88 m. Matched tile -1_-2 command 116 anchor within 1 cm of origin. Registered roof shifted about +0.55,-0.75 m in local axes relative to footprint. Undo this at both levels, simplifying only internal seam jogs. Retain original exterior including 3.53 by 5.43 m west recess and stepped east court. No custom or planned adjoining walls reported. West 132/133 within 3 cm and rear 128/130 within tile rounding, no material intrusion. East 131 generated wall remains about 0.53 m beyond surveyed boundary and projects streetward, leave that registration seam to preserve true front and party line. Only replace central 3 m anchor square. No cuts. PLUTO 1920 treated as administrative, not original build date. Four main floors above basement. Estimated opening sizes, stoop, joinery, colors, blind party walls, court windows, six alley bays following historical account, escape, coping and mechanical forms. Original details, no copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 240115, BIN 1008851",
+      "use": "Photogrammetric outline, centroid and orientation, wall height reference, replacement anchor check for BBL 1005510008.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005510008",
+      "use": "Lot label, one W2 building, four floors and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 240115, BIN 1008851, BBL 1005510008",
+      "use": "Survey roof tiers and junction in new-york/3/-1_-2 command 116. Check registration and anchor against the surrounding generated map.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/20_Washington_Square_North.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011, west oblique. Red masonry above gray basement, projecting pale cornice with brackets, straight elevated stoop and iron rails."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/20_Washington_Square_North_from_east.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011, east view. Wide first interval of five bays, arched fourth floor tied by light band, keyed doorway with white double leaves, projecting AC boxes and rooftop cross."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 rows 394169–394171 columns 308752–308755. Dark broad front narrows between staggered courts, pale coping and small dark rooftop volumes, lighter rear roof across to alley. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greenwichhouse.org/wp-content/uploads/2026/11/DECEMBER-2026-PROGRAM.pdf#page=2",
+      "use": "Greenwich House December 2026 program confirms active use at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.op.nysed.gov/greenwich-house-inc-center-square",
+      "use": "NYSED Center on the Square address and Greenwich House identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2011/11/first-house-on-square-no-20-washington.html",
+      "use": "Tom Miller, 2011. Earlier mansion, Hardenbergh renovation and former Intercommunity Center use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report1_LPC_greenwich_village.pdf#page=113",
+      "use": "NYC LPC Greenwich Village report, MacDougal Alley south side. Rear converted stable belongs to No. 20, historically also called 18 MacDougal Alley, six windows across."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/9%20September%202019/19_WSN_Rear_LPC%20CB2_FINAL%20PRESENTATION%20%281%29.pdf#page=9",
+      "use": "Switzer CB2 presentation, 2019. Indexed alley context for No. 20 supports two floors, red brick, barred lower windows and escape. Web description only, exact modern sash count uncertain."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/114-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "City of New York survey, four stories over a low basement. Photogrammetric plan 6.622 by 17.548 m, front facing NE, local rotation 147.152 degrees. PLUTO 22 by 55 ft is a nominal check only. 54.47 ft roof interpreted as about 16.60 m to crest, terrace estimated at 15.65 m and access cap at 17.33 m. No matched roof planes for 403. Story divisions, shaped parapet, projections, rear glazing and shadowed roof details including the identity and heights of equipment are interpretations. Tile 3/-2_-2 anchor 403 near local zero alone replaced. Maintain surveyed wall x=3.311 for pending 116. Command 402 is about 0.58 m inside that line and starts about 0.71 m behind the front. Clip only the intruding strip within 114. Command 412 stops about 0.60 m short on the opposite side, leaving a temporary survey seam. Keep that building and 413 at the rear corner intact. No custom wall recorded against this lot.\n\nFinal wall check, 2027-01-02. The block includes 116 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 279260, BIN 1008888, BBL 1005520051",
+      "use": "Position, plan, orientation and roof height of 114, tile 3/-2_-2 command 403.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520051",
+      "use": "114 Waverly Place, age, class, floor count and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 150589, BIN 1008887",
+      "use": "116 Waverly Place, planned common wall, command 402.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 399498, BIN 1077269",
+      "use": "112 street building, check east clearance, command 412.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 550921, BIN 1077270",
+      "use": "Rear building on adjoining lot, check corner clearance, command 413.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 150589",
+      "use": "Inspect generated 116 planes to limit intrusion clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 399498",
+      "use": "Inspect generated east wall offset at 112.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villageview.nyc/2025/05/03/9089/",
+      "use": "The Village View, May 2025. Sale of the renovated townhouse formerly called Novogratz Place, four stories and 1826 origin."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villageview.nyc/wp-content/uploads/2025/05/PAPE-NOVOGRATZ-MAY25.jpg",
+      "use": "Brian J. Pape, The Village View, 2025. Pale yellow exterior, black gridded picture windows to right, narrow balconies to left, dark rails and paired lights flanking door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:114_Waverly_Place.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2015. Door marked 114, stoop at left, basement rails, three fanlights, five small openings below six-part arched studio window and scalloped crest. Former pink finish superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.tatlerasia.com/homes/home-tours/new-york-waverly-place-novogratz",
+      "use": "Tatler Asia renovation account corroborates golden exterior and usable rooftop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308748–308750 rows 394168–394170. Short rectangular roof between longer west neighbor and east rear gap, light open area behind street edge and narrower oblong elements towards garden. Access and service arrangement approximate."
+    }
+  ]
+}

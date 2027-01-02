@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/186-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Julius’ Bar Building, 155–159 West 10th Street aka 186–188 Waverly Place. One K4 lot and surveyed building, comprising the three-story 1826 corner as rebuilt, the lower three-story western house and their two-story connector. Original geometry. NYC footprint projected at 11.005366 degrees gives 22.777 m south, 22.718 m north and 6.270 m depth with a slight taper at Waverly. Roof datum 34.42 ft (10.49 m). Tile 3/-2_-1/249 has west, middle and east planes 9.5, 4.4 and 10.8 m. Retain 9.5 west and use 10.49 deck with 10.85 coping east. Estimate connector deck 6.61 from two-story reading and adjacent floor levels because 4.4 does not fit LPC views. Highest vent 11.365 m both scales. Shift survey divisions about +0.06 m along street and restore walls from generated y about -4.05 / 2.22 to footprint -3.134 / 3.136. Breaks at -4.66 and 0.44. Only anchor 249 (0.02,0.01) replaced. West 246 clears by about 3 cm, anchor (-15.74,9.69). Planned 190 Waverly shares north line from -6.705 to 0.809 and 4.023 to 11.344, leaving the light court. Clip only generated 250 intrusion inside lot from y 2.19 to shared line, retaining anchor (2.25,14.41). All wall openings, entry recesses, finishes, flags, coping, low plant, exhaust and pipe dimensions and exact positions estimated. Glazing divisions and equipment simplified at distance. No lettering, logos or borrowed images.\n\nFinal wall check, 2027-01-02. The block includes 190 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102386, BIN 1010833",
+      "use": "Photogrammetric perimeter, center, rotation, construction year and roof datum. BBL 1006110030.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006110030",
+      "use": "186 Waverly Place lot identity, K4, story count and individual landmark status for BIN 1010833, DOITT 102386.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102386, BIN 1010833",
+      "use": "3/-2_-1/249 roof heights, divisions and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 616667, BIN 1010832",
+      "use": "Check shared north boundary and notch at planned 190 Waverly Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 616667, BIN 1010832",
+      "use": "3/-2_-1/250 generated projection into parcel, cut limits and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 716558, BIN 1010834",
+      "use": "3/-2_-1/246 west wall clearance and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2663.pdf#page=7",
+      "use": "NYC LPC LP-2663 (2022), pp. 7–9 and 28. Alias range, block and lot, history, two houses linked by two stories, western doors, rear sash and exhaust. Facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2663.pdf#page=29",
+      "use": "Bilge Kose, NYC LPC, December 2022. Waverly street photo shows three divided sashes per upper floor, second-floor AC, rough tan stucco, dark gridded bar window and diagonal entry with pendant."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2663.pdf#page=30",
+      "use": "Bilge Kose, NYC LPC, December 2022. Corner photograph looking along West 10th shows paired upper windows, former gable picked out in trim, rainbow flags, blank lower link with arch and three-bay west block with contrasting lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.juliusbarny.com/",
+      "use": "Julius’ official site (2026 copyright), current operation at 159 West 10th Street and Waverly corner confirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394159–394161 columns 308741–308743. North-up corner south of dark roof row. Broad pale clear east deck, shadowed link with equipment, pale west roof with clutter toward shared wall, light court along north edge. Qualitative only."
+    }
+  ]
+}

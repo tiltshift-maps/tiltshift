@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/113-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "113 Waverly Place, BIN 1008946, DOITT 578222, BBL 1005530036. Single three-family house, four stories, 1842 per NYC records and LPC presentation. StreetEasy agrees on occupancy but gives 1900. Projected NYC footprint rounded to millimetres with collinear sides squared within 2 mm at -32.783346 degrees. Front 7.102 m, main depth 15.269 m, left rear wing 4.342 by 4.846 m, total depth 20.115 m consistent with PLUTO 66 feet. Chose 53.39 ft (16.27 m) main roof over CityGML 18.6 m given the lower cornice relative to 115. Kept CityGML 5.5 m rear tier and placed its break at the footprint notch, simplifying the roughly 0.46 m jog. Estimated parapets, chimney to 17.60 m, roof curbs, garden windows, trim, colors and floor spacing. The van obscures part of the fenced base. No copied imagery or ornament. In local axes CityGML street corners shift roughly +0.60 x and -0.70 y. Both levels return to the NYC front and planned shared walls with 115 at x -3.327 and 111 at +3.775. No existing adjoining custom mesh. Cut only the intrusion from generated 115 inside the western edge. Temporary sliver of space toward generated 111 until its replacement. Center mask captures 410 near (0,0.03) and excludes 409 and 411 at x 7.59 and -6.13.\n\nFinal wall check, 2027-01-02. The block includes 115 Waverly Place. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578222, BIN 1008946",
+      "use": "113 Waverly Place, BBL 1005530036. Photogrammetric plan, center, orientation, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530036",
+      "use": "113 Waverly Place. Residential class, floors, year and frontage and depth checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 578222",
+      "use": "Tile 3/-2_-2 command 410. Roof tiers, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 814011, BIN 1008945",
+      "use": "111 Waverly Place. East party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 692086, BIN 1008947",
+      "use": "115 Waverly Place. West party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 814011",
+      "use": "111 Waverly Place. Survey wall and anchor check, command 409.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 692086",
+      "use": "115 Waverly Place. Survey intrusion and anchor check, command 411.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=6",
+      "use": "Village Preservation, January 2024 LPC presentation, present-day #113 street photograph, capture year unspecified. Red three-bay facade over pale base, right-hand dark entrance with light fan surround, three arched heads and small iron guards."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=6&view=FitH",
+      "use": "Village Preservation, January 2024 LPC presentation, separate street photograph centered on #115, capture year unspecified. At right, 113 has a lower flat cornice, white divided sash and a pale rectangular panel above the iron guard. The high stoop belongs to 115."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=5",
+      "use": "NYC 1940 tax photograph with placard 553-37 via Village Preservation, 113 at right. Confirms individual projecting guards, keyed arch panels, belt and upper lintels. Historic door canopy omitted in favor of modern view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=8",
+      "use": "2024 LPC presentation via Village Preservation. Block comparison for address, age, story count and six-over-six sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/113-waverly-place-new_york",
+      "use": "StreetEasy building text only. Current name, four stories and three units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308749–308751 rows 394167–394169. Pale narrow flat roof between terrace and wider equipment roof, small light and dark interruptions, shadow toward the rear. Equipment identity and lower wing finish uncertain."
+    }
+  ]
+}

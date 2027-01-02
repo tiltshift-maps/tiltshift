@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/131-perry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "131 Perry Street (also 131–133), one residential loft conversion. NYC footprint simplified only along straight runs, rotated 10.829 degrees in pack coordinates. Front 15.68 m, west depth 26.88 m, east court 4.85 by 12.07 m. Retained surveyed shape over PLUTO nominal 50 by 95 ft. Nominal roof 98.57 ft (30.04 m). Six exposed street floors plus recessed seventh. CityGML command 86 shifted about 0.06 m east and 0.92 m north in building axes to register with the footprint. Interpreted 26.2/28.2 m lower roofs as deck and high street crown, rear west shoulder 28.9 m, penthouse 31.8 m, west overrun 34.7 m maximum. Simplified small jogs at overrun. Anchor near local zero alone replaced. Pending 135 and 129 Perry meet west x -6.96 and east x 8.717 where adjoining, no custom neighbors in check. Narrow cuts inside walls accommodate current generated edge intrusions up to about 0.08 m, leaving court and adjoining masses intact. Floor spacing, masonry relief, glazing, entrance details, rear and court elevations, parapets, roof fittings and skylight interpretation are estimates. Photos used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 129 Perry Street and 135 Perry Street. Those models replace the survey geometry that prompted 4 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 62968, BIN 1011864, BBL 1006330028",
+      "use": "Photogrammetric perimeter, position, alignment, court and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006330028",
+      "use": "Lot address, dimensions cross-check, 1905 date and seven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 62968, BIN 1011864",
+      "use": "Five roof regions and heights from command 86 in 3/-3_-1.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 218736, BIN 1011865",
+      "use": "135 Perry shared western boundary and command 82 wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 51259, BIN 1011863",
+      "use": "129 Perry shared eastern boundary and court check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 51259, BIN 1011863",
+      "use": "Command 89 eastern wall registration and intrusion limits.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9400/131-Perry-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 listing confirms continuing co-op identity and alternate 131–133 Perry address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/01/011c741a29789eec6ebb1ca112926a32afa17a78/131-perry-street.jpg",
+      "use": "CityRealty exterior, capture year unknown. Red brick, left glazed entrance, green beam and brackets, triplet windows between narrow side lights, high arched west parapet and pale exposed return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/06/15031616/ad4bc53b0c00f15e9585655cae338455.jpg",
+      "use": "Village Preservation, 131 Perry Street Part 2, 1940 tax photograph. Three deep segmental loading arches, masonry piers and four prominent supports below the projecting band. Historical doors superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308724–308726 rows 394157–394159. Light central roof with several dark rectangular features, west front box, dark terrace and recessed east side between narrow neighboring roofs."
+    }
+  ]
+}

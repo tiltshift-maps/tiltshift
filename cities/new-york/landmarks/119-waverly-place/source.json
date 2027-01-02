@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/119-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "119 Waverly Place, one 1844 five-story co-op on block 553 lot 39. NYC footprint in city metres, 7.298 m facing Waverly, axis 32.784 degrees east of north, 26.70 m deep with west return at 15.40 m and jog at 23.14 m. PLUTO nominal 23 by 88 ft. Roof 59.15 ft (18.03 m), estimated four-story rear at 14.6 m. Window sizes, stone tones, stoop, rear openings, chimney tops to 19.48 m, terrace planting and roof fittings are interpretive. Target command 425 anchor within 0.04 m of origin, adjacent 424 and 426 over 7 m away. Both levels meet pending 117 and 121 along footprint lines. 121 generated CityGML shifts about 0.58 m across and 0.68 m streetward. Clip only inside west edge for first 15.4 m and centimetre rounding on east shared segments. No custom neighbor here. Preview measured 4211 triangles and 3769 compressed bytes close, 2133 triangles and 2637 bytes overview. Three of fourteen front room windows lit at both levels.\n\nFinal wall check, 2027-01-02. The block includes The Margarita — 117 Waverly Place and 121 Waverly Place. Those models replace the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 42213, BIN 1008949",
+      "use": "119 Waverly Place, BBL 1005530039. Constructed outline, placement, year and roof height. Tile -2_-2 command 425.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005530039",
+      "use": "119 Waverly Place, DOITT 42213, BIN 1008949. Lot address, age, class, units and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 104064, BIN 1008948",
+      "use": "117 Waverly Place, BBL 1005530038. East party line and survey anchor check only, command 424.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 157181, BIN 1008950",
+      "use": "121 Waverly Place, BBL 1005530040. West party line and survey anchor check only, command 426.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 157181",
+      "use": "121 Waverly Place, BIN 1008950, BBL 1005530040. Check offset of generated planes for the inside cut at 119 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=6",
+      "terms": "reference-only",
+      "use": "Village Preservation, December 2023 presentation, capture year unspecified. North side photograph labeled #119 between shorter #121 and red four-bay #117. Three bays, warm brown smooth facing, descending sash heights, light bracketed cornice. Page 8 lists 9-over-1."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2024/01/25104520/121-Waverly-Place.pdf#page=2",
+      "terms": "reference-only",
+      "use": "Village Preservation, 2023 presentation, capture date unknown. Left street photograph of 121 includes west edge of 119 at right. Dark divided upper sash, plain projecting sill and flush stone trim."
+    },
+    {
+      "kind": "reference",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/11/08165151/17-Barrow-Street.pdf#page=12",
+      "terms": "reference-only",
+      "use": "Village Preservation, 2023, photo 01 labeled 119 Waverly Place, capture date unknown. Black gated steps between stone cheeks, paired planters and dark glazed door beneath lantern and transom."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/119-waverly-place-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy listing, address and continued residential co-op use, roof deck."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308748\u2013308750 rows 394166\u2013394168. Tan terrace with pale furnishings, planting at street end and small dark rectangular feature toward east. Narrow dark rear roof with scattered light vents between bright neighbors, no visible tank here. Qualitative only."
+    }
+  ]
+}
