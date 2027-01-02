@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/498-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "498 Broome Street, block 487 lot 6. NYC photogrammetric corners in city metres give 6.44 x 22.75 m at -32.676 degrees, intermediate collinear vertices omitted. PLUTO nominal 20 x 75 ft, 1885, D7, five floors. Interpret 71.57 ft (21.81 m) as main roof, with estimated 3.2 m penthouse behind front terrace. Five street levels plus setback reconciles six-level listing. Storefront after renovation, repeated three-bay sash, brick spandrels, escape flights, floor elevations, colors, roof equipment count, planters and parapets are visual estimates. Blind adjoining walls. Tile 3/-2_-4 command 228 anchor (-0.01,-0.02) in rotated coordinates inside 2 m square mask. Adjacent anchors 227 and 229 at x +6.15 and -5.89 m. Keep actual shared lines with planned 496 and 500 (generated encroachment under 0.02 m per side). At rear planned 375 West Broadway meets y 11.38 m, generated 246 CityGML wall at y 10.67-10.68 overlaps temporarily by approximately 0.70 m / 4.51 square metres at 24.4 m height. No cuts or party wall shifts. No adjacent custom meshes.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 377811, BIN 1007306",
+      "use": "498 Broome Street, BBL 1004870006. Placement, outline, orientation, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004870006",
+      "use": "498 Broome Street, DOITT 377811, BIN 1007306. Address, five floors, recorded age and mixed use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 383219, BIN 1007305",
+      "use": "496 Broome Street shared eastern wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 708983, BIN 1007307",
+      "use": "500 Broome Street shared western wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 432966, BIN 1007308",
+      "use": "375 West Broadway rear boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 432966",
+      "use": "375 West Broadway generated roof offset check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://news.artnet.com/app/news-upload/2020/09/Screen-Shot-2020-09-25-at-1.03.10-AM.png",
+      "use": "Artnet News, published 2020, capture unknown. Number 498 over left entrance, brown fluted posts and tall square transoms, paired asymmetrical doors around a display, three sash bays and half landing on right. 500 visible at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nychinatown.org/storefronts/broome/498broome_med.jpg",
+      "use": "Robert K. Chin, NY Chinatown, October 2008. Earlier Broome Street Gallery with raised entries, 498 at right and 500 beside it. Confirms surviving ribbed pilasters and patterned base beneath central display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://1.bp.blogspot.com/--lSS5O_PpUw/Xr-mQ0LtPRI/AAAAAAAA1iY/eX1caNW3In4N7B_2IggWB01Y9Ksqhh0sACLcBGAsYHQ/s1600/500%2Bbroome.jpg",
+      "use": "Daytonian in Manhattan, published June 2020, capture unknown. Oblique past 500 shows red brick 498 with repeated large triplet windows, dark fire escape flights to roof and corbelled brick crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/eas/13dcp024m_eas.pdf",
+      "use": "NYC Planning 13DCP024M, page 1, lot 6 between Wooster and West Broadway, existing five stories plus penthouse. Text only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/498-broome-street-new_york",
+      "use": "StreetEasy building description, four apartments including duplex with outdoor terrace, counting six levels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394202–394204 columns 308738–308740. Second strip from West Broadway between pale corner roof and shaded 496. Bright Broome terrace with planted edges, darker rear roof with concentrated condenser fans, transverse building behind."
+    }
+  ]
+}
