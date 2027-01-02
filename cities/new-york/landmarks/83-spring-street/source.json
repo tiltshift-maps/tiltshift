@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/83-spring-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "83 Spring Street Condominium, one five-story loft and retail building. Survey center -73.99811447, 40.72295514. Projected footprint ring gives 235.99 m², 8.11 m front skewed slightly against 29.34 and 28.93 m sides running 57.498 degrees from east. Used coordinates over inconsistent area field and lot dimensions. Simplified collinear intermediate points. CityGML gives 21.2 m deck (70 ft footprint height converts to 21.34 m) and 26.1 m high front west return about 3.85 by 2.74 m. Registered the tiers back to the footprint from a roughly 0.12 m east, 0.93 m south displacement. Only anchor 248 near local zero is replaced. Removed the west cut. Command 249 reaches 45.7 m at both ends and 49.4 m in the middle, exposing up to 28.2 m above the deck if clipped. Its actual intersection with the original plan is 17.82 m². Both meshes follow its three registered faces along the 29.31 m contact, moving the west edge inward 0.59–0.63 m to local x -3.434, -3.451, -3.411 and -3.454 from front to rear. Retained the street line and glazing stations, narrowed the left reveals, shortened bands and front bulkhead, fitted parapets and shifted the fan bank 0.43 m inward. East 247 stands about 0.60 m clear in isolation. The batch custom 81 Spring wall meets the original east line within the rounding of the supplied projection. Inferred pale iron profiles, floor spacing, stair and ladder layout, rear windows and night use. Plain top with parapets, estimated ribbed skylight, fans and long service run. Exact roof equipment and bulkhead finish uncertain in deep shadow. No adjacent towers, terraces or tanks included.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x1200/webp/8/81/810d3b61fb35c3888ff11da88be69122c1f49e3f/83-spring-street-00.jpg",
+      "use": "CityRealty 83 Spring Street exterior, capture year unknown. Pale fluted piers, three glazed shop divisions with high transoms, blind left opening above, projecting grating and pale ladder. Number 83 above central entrance between pale stone and red brick neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/55944f65e4b01ddade32ee1b/1435946457113-2F0NINN3D0KM39SJ18AG/Exterior.jpg?format=1000w",
+      "use": "Collaborative Construction Management, 81 Spring exterior, 2015 upload, capture year unknown. Street corner view includes right portion of 83 at left with stacked light-colored escape landings, squared tall windows and plain light upper band below the red corner building roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=144",
+      "use": "NYC LPC 1973, Spring north side block 497. Distinguishes 83 from 79–81. Berger 1886 refacing, four bays, colonnettes, panelled pilasters, removed main cornice. Later photographs show reopened windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/83-spring-street-new_york",
+      "use": "StreetEasy building listing, current condo identity, five stories between Crosby and Broadway. Prefer LPC for alteration date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/83-spring-street/",
+      "use": "PincusCo, condominium name and alteration activity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, level 20 columns 308751–308753 rows 394204–394206. Narrow shadowed roof behind Spring between tall Broadway mass and planted corner roof. Ribbed dark rectangular element near front and rows of pale equipment along sides. Visual comparison only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004977501",
+      "use": "83 Spring Street label, five floors, building count, class and date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 397558, BIN 1007570, BBL 1004977501",
+      "use": "BIN 1007570, BBL 1004977501. Roof tiers and street end bulkhead in 3/-1_-4/248.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 945846, BIN 1007568",
+      "use": "East common line with batch custom 81 Spring Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 945846",
+      "use": "Check existing east wall alignment in 3/-1_-4/247.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 790976",
+      "use": "BIN 1007561. Fit west wall to all three registered tier edges of 3/-1_-4/249 without clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 790976, BIN 1007561",
+      "use": "Identify west adjoining building in command 249.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 397558, BIN 1007570",
+      "use": "83 Spring Street, BBL 1004977501 (base BBL 1004970033). Site, footprint, 70 ft roof check and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
