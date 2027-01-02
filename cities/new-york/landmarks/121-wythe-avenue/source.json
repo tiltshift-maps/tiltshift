@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/121-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "121 Wythe Avenue, 1910 three-story S4 with four dwellings above Heatonist. NYC photogrammetric outline 7.75 x 14.92 m in city coordinates (about 116 m² from vertices, inconsistent shape_area attribute ignored), oriented -129.346 degrees, flat deck 35.37 ft or 10.78 m, estimated chimney caps 11.58 m both levels. Local y runs inland from -7.458. Tile 3/5_-5 command 104 has anchor (0.01,-0.02) inside the 2 m square mask. At right, pending 123 Wythe shares x 3.875 to 3.879. Its temporary command 103 at (7.60,-0.02) runs from x 3.847 to 3.903, up to 3 cm inside at front due to tile rounding. Retain common survey line. At left, taller unplanned command 105 (anchor -23.37,7.40) has 15.9 m face extending 0.62-0.64 m into the survey. Follow it at x -3.23 for y -6.81 to -0.49 and -3.25 for 2.38 to rear, keeping full frontage and projecting to the original edge in the light well. No cuts. Current storefront based on shop photos. Upper sash spacing, red brick tone, console cornice, left passage and survival of historic staggered escape estimated from tax view and partial modern views. Rear fenestration, parapets, vents, flues and small roof light are interpretive. No signage or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 546181, BIN 3061738, BBL 3023100003",
+      "use": "NYC plan, placement, orientation, height and mask for 121 Wythe.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023100003",
+      "use": "Brooklyn block 2310 lot 3, mixed-use address, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 395446, BIN 3061737",
+      "use": "123 Wythe adjoining survey boundary and replacement exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 303470, BIN 3061739",
+      "use": "Identify taller northeastern adjoining building and exclude its anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 303470, BIN 3061739",
+      "use": "Fit party wall against registered adjoining faces of tile 5_-5 command 105.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://heatonist.com/pages/heatonist-hot-sauce-store-brooklyn-ny",
+      "use": "Heatonist current Brooklyn flagship listing, 121 Wythe Ave since 2015."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/121-wythe-avenue/",
+      "use": "PincusCo reports July 2026 registration at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://heatonist.com/cdn/shop/files/heatonist-bk-storefront.webp",
+      "use": "Heatonist Brooklyn storefront, 2022 CDN version, capture year unknown. Black brick and steel, globe pair, divided glass door and light sills."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.untappedcities.com/content/images/size/w2000/wp-content/uploads/2015/04/heatonist-untapped-cities-williamsburg-brooklyn-nyc.jpg",
+      "use": "Christopher Inoa for Untapped Cities, April 2015. Open central door, narrow pale threshold and paired four-high casements on either side, hooks before globes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/36/03/ed/heatonist.jpg?h=-1&s=1&w=1200",
+      "use": "Tripadvisor Heatonist visitor photo, year unknown. Broad dark stepped fascia, reddish masonry above and an escape support toward the left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02310_0003.jpg",
+      "use": "NYC Municipal Archives tax photo via 1940s.nyc, 1939-41 series, slate 2310-3 BK. Three segmental heads per upper floor, offset escape, diamond cornice panels, left residential door, tall industrial neighbor at left. Historic shop superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308864–308866 rows 394215–394216. Pale grey rectangular roof between cream 123 roof and broad white industrial roof, small dark and light details by industrial side, scattered edge projections, yard behind. Visual checks only."
+    }
+  ]
+}

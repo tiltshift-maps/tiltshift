@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/144-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "NYC footprint DOITT 25789, BIN 3061733 on BBL 3023090025. One 1910 walk-up, four floors, eight dwellings. Use projected outline 7.643 by 16.625 m on 50.746 degree axis (millimetre rounding and collinear points simplified), roof 51.11 ft / 15.58 m over nominal PLUTO depth 55 ft. Central 3 by 5 m mask catches only anchor 98 (-0.02,0.02), flanked by 96 and 20 at x -7.44 and 7.69. Both planned shared walls follow NYC lines at ±3.82 m. Temporary tile rounding incurs up to 3 cm intrusion at 146 and 2 cm at 138, no CityGML shift or cuts. Estimated floor spacing, ironwork, retained bracket cornice, sash colours and AC distribution. Rear openings inferred, low curb and vents schematic up to 16.22 m. No lettering or photo material.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 25789, BIN 3061733",
+      "use": "Target outline, position, roof and date, tile 5_-5 command 98",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 615956, BIN 3061732",
+      "use": "Party wall check with planned 138 Wythe, command 20",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 142691, BIN 3061734",
+      "use": "Party wall check with planned 146 Wythe, command 96",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023090025",
+      "use": "144 Wythe lot label, building count, age, residential use and floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02309_0025.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 Brooklyn tax photo 2309/25. Four upper sash axes, center entry splitting bottom pairs, raised lintels and five cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02309/0025.jpg",
+      "use": "NYC Finance via 80s.nyc, 1980s Wythe Avenue tax photo 2309/25. Dark projecting cornice, individual sill blocks, tall second-floor sash and lower siding-clad neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02309_0024.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 adjacent lot view confirms exposed upper side and low iron enclosure at 144."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/05/Garry-Steinberg-Brett-Brownstein-146-Wythe-Avev-BK-credit-Lee-Associates.jpg",
+      "use": "Lee & Associates via Commercial Observer, published 2025, capture year unknown. Immediately right of numbered 146 is the left edge of 144 with bright red brick, reddish brown carved lintel, window guards, low black fence and AC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/144-wythe-avenue-brooklyn/3l",
+      "use": "StreetEasy 2025 listing corroborates residential identity and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 columns 308863–308865 rows 394214–394216. Pale uninterrupted rectangular roof with small central dark cap and scattered vents between lower roofs, backyard to northwest."
+    }
+  ]
+}

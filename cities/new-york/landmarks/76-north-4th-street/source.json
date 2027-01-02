@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/76-north-4th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Lewis Steel Building, 76 North 4th Street, Brooklyn. NYC footprint projected in pack metres and rounded to 136.88 by 17.79 m, local X from Berry to Wythe at 140.755 degrees. Tile 5_-5 command 230 has the same four corners within 5 cm and an anchor within 4 cm of center. Only that anchor falls in the 4 m square mask. No adjacent custom or planned mesh. Rear command 585, 6.4 m tall, runs from local X -68.47 to -0.43 at Y 8.909 to 8.891. Used Y 8.89 instead of 8.895 throughout, a 5 mm rounding adjustment at both levels, no cuts. NYC roof 58.72 ft (17.90 m) used for principal roof. Estimated 14.2 m brick shoulder, 21 m fifth floor peaks. PLUTO lists five floors, 83 residences and 1951, footprint lists 2015, history describes an older factory conversion. Estimated structural rhythm, lobby, window subdivisions, rear and Wythe elevations, slopes, roof rooms, mechanical and deck details. Street numbers checked via building and tenant listings. Original simplified geometry, no signs reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 216118, BIN 3062364, BBL 3023507502",
+      "use": "Photogrammetric perimeter, placement, mask and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023507502",
+      "use": "Brooklyn lot label, single building, floor count and residential unit check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1262910, BIN 3418134",
+      "use": "Rear low neighbor, tile 5_-5 command 585 shared edge check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lewissteelbuilding.com/",
+      "use": "Building leasing site confirms full block, current name and address between Berry and Wythe."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lewissteelbuilding.com/history",
+      "use": "Lewis Steel factory history and conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bluebottlecoffee.com/cafes/williamsburg",
+      "use": "Berry corner cafe listed as 76 N. 4th Street, Store A."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/578463b15016e1887f974198/02e982a0-32a9-4a37-8a9f-48547319cd79/Lewis+Steel+Building%2C+76+North+4th+Street%2C+Williamsburg+lofts+for+rent.jpg?format=1000w",
+      "use": "Lewis Steel Building leasing photograph, year unknown. Berry and N 4th signs, cafe, small stacked corner lights, pale frieze, red brick and white stepped upper rooms with sloped glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/9d0fd87b54092a226b063da53fc19584-full.webp",
+      "use": "Zillow listing photo, year unknown. Named lobby under rust canopy, ladder of narrow stair lights, industrial muntins and transition to raised brick fourth story with roof fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/49e45abfa7817799575bde6ab6d23f1b-full.webp",
+      "use": "Zillow listing photo, year unknown. Turf, dark rails and planters facing a separate white building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 19 columns 154428\u2013154430 rows 197112\u2013197114. Long NW-SE rectangle. Green split deck with pale central features toward Wythe, alternating pale projections and dark gaps toward Berry, equipment along rear."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/390-berry-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "390 Berry Street (also 83 South 8th), four-storey 1920 office building per PLUTO. NYC photogrammetric outline projected in pack metres, 28.16 by 24.04, east edge 8.13 degrees east of north. Preserve the footprint including the west join, fitting the southern 8.64 m to command 287 at x -14.053 to -14.088 (within 3 cm). CityGML is shifted about +0.26 east and -0.90 north in building axes. Recenter its tiers to footprint, with main parapet 17.6 m, SE tower 20.7 and NE bulkhead 20.4, in preference to single 53.28 ft (16.24 m) footprint height. Planned 84 Broadway shares y 12.02. Its generated 6.6 m wing reaches y 11.11\u201311.13, a temporary 0.89\u20130.91 m intrusion left intact pending replacement. Only 288 anchor (0.02,-0.03) in central mask, west and north anchors (-16.88,-7.68) and (4.37,28.75) excluded. No cuts. Estimated masonry relief, bay and floor spacing, blank infill, canopy, ramp, railings and plant. Unseen back and party faces simplified. Photo observations only, no tracing, lettering or image assets.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 362608, BIN 3059507, BBL 3021300021",
+      "use": "Survey polygon, placement, mask and nominal roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021300021",
+      "use": "Office class, address, four floors and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 362608, BIN 3059507, BBL 3021300021",
+      "use": "CityGML tiers and registration via tile 4_-7 command 288.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 169542, BIN 3335293",
+      "use": "84 Broadway shared north boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 169542",
+      "use": "Temporary intrusion of 84 Broadway wing at command 399.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 571043, BIN 3059508",
+      "use": "West party line fit at command 287.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/645eb5e3aa582c43a05b9f62/t/646de4944c833f6b394c4a76/1684923540724/390%2BBerry%2BStreet%2B-%2BSRE%2BSetup%2B5.24.23.pdf#page=1",
+      "use": "Sloan Real Estate 2023 leasing sheet, corner photo. Berry and South 8th signs and 390 entry, pale two-storey base on Berry, brick side with ramp and green canopy, paired and triple arches, raised corner crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static1.squarespace.com/static/645eb5e3aa582c43a05b9f62/t/646de4944c833f6b394c4a76/1684923540724/390%2BBerry%2BStreet%2B-%2BSRE%2BSetup%2B5.24.23.pdf#page=2",
+      "use": "Sloan Real Estate 2023, Main Entrance photo. Number 390 above projecting dark metal and glass hood, double doors, rusticated piers, paired round heads and wide segmental triplet above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308845\u2013308847 rows 394254\u2013394256. Light flat roof, southeast square tower, northeast raised equipment area, central line of equipment, north wing and narrow west court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/182020/390-Berry-St-Brooklyn-NY-11249/",
+      "use": "PropertyShark property report, 390 Berry also listed as 83 S 8th, identity check only."
+    }
+  ]
+}

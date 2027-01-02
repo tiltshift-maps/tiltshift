@@ -52318,6 +52318,107 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/110-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "110 Kent Avenue · Former Eugene Doherty Rubber Works",
+   "description": "Freestanding former Eugene Doherty Rubber Works at Kent and North 8th. PLUTO records one three-story O5 building, 1925 with 2005 alteration, nominal 50 by 100 feet. Age is an administrative value. Projected NYC vertices give 29.95 by 14.93 m after merging collinear points and rounding to cm, long axis -39.176 degrees. Roof field 39.8 ft (12.13 m) taken as parapet. Tile 3/5_-4 command 0 has an 11.8 m L and 6.4 m lower return. Its envelope is shifted about +0.67,-0.63 m in building axes relative to the current footprint. Registered both tiers back to footprint, retaining the 18.25 by 3.87 m lower roof. Anchor within 3 cm of origin, only one in 4 m square replacement. No adjoining walls, cuts or nearby custom masks crossing lot. Estimated window spacing and trim by eye, particularly inferred rear and park elevations, single tall openings below lower roof, fire escape layout, roof access core (14.77 m overall), equipment and height and material of the dark gridded deck cover. Simplified roof edges and service areas. No signage reproduced.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 25894, BIN 3061864, BBL 3023160049",
+     "use": "Photogrammetric outline, center, orientation, mask and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 25894, BIN 3061864, BBL 3023160049",
+     "use": "Split roof levels and notch in tile 3/5_-4 command 0, corrected to footprint.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023160049, DOITT 25894, BIN 3061864",
+     "use": "Brooklyn block 2316 lot 49, address, class, floor count, recorded age and nominal dimensions.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.crexi.com/assets/1637665/9a122a74da93469aa032e08a778fd0ba_716x444.jpg",
+     "use": "Crexi listing 1637665, undated street photograph, viewed 2027. Sunny oblique view confirms red brick, central upper blank, brown four-leaf opening and park railings on either side."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2022/06/110KentAvenue-WilliamsburgNewYork_Jon_Smilowitz_DouglasElliman_Photography_95490253_WEB.jpg",
+     "use": "Commercial Observer, Jon Smilowitz / Douglas Elliman, 2020 EXIF, published 2022. Kent and N 8th signs, stepped left door, two tall openings left and three right of broad opening, seven sash windows then six, tie plates and pale cap."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/gallery/doherty/P1160749.JPG",
+     "use": "Forgotten New York, Kent Avenue 2022 walk. Corner view shows side windows, projecting iron fire escape, ladder and upper roof projection."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/gallery/doherty/P1160750.JPG",
+     "use": "Forgotten New York, 2022 walk. Curved metal nameplate and brick dentil detail, lettering omitted."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/2023/06/kent-avenue-2022-part-1/",
+     "use": "Forgotten New York, 2023. Identifies former Eugene Doherty Rubber Works and Biba’s at 110, historical association with 112 Kent."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nmrk.com/properties/110-kent-avenue-williamsburg-lease",
+     "use": "Newmark listing, undated, reviewed 2027. Commercial property at 110 Kent, North 8th by Marsha P. Johnson Park, with roof deck."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.showcase.com/110-kent-ave-brooklyn-ny-11249/42293048/",
+     "use": "Marcus & Millichap via Showcase, 2026 sale offering. Continued presence as a commercial building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/2022/06/marceau-hotel-110-kent-avenue/",
+     "use": "Commercial Observer, 2022. Marceau was a proposed use, not assumed to be the present name."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394212–394214 columns 308858–308860. Independent park-side building, long dark gridded cover with central recess, pale Kent edge and lower southwest roof, light square feature near the elbow. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/110-kent-avenue/model.py",
+   "recipeSha256": "11bd259394f51fb6f323887c8eb71eefaf7ea4120b38a4fe0c8c577a034d6ec3",
+   "files": {
+    "landmarks/110-kent-avenue.bkm": "a5643497abb3d34e6102f3bbf83e62b6f7f5e3d94c664a6008aaa05f7286a69f",
+    "landmarks/110-kent-avenue-small.bkm": "0fb95cb65b9e5609801bae9729ebc5074a959da5f5ee1194f74d33de693a24fb"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2027-01-01",
    "id": "new-york/110-livingston-street",
    "name": "110 Livingston Street",
@@ -60001,6 +60102,113 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/121-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "121 Wythe Avenue · Heatonist Brooklyn",
+   "description": "121 Wythe Avenue, 1910 three-story S4 with four dwellings above Heatonist. NYC photogrammetric outline 7.75 x 14.92 m in city coordinates (about 116 m² from vertices, inconsistent shape_area attribute ignored), oriented -129.346 degrees, flat deck 35.37 ft or 10.78 m, estimated chimney caps 11.58 m both levels. Local y runs inland from -7.458. Tile 3/5_-5 command 104 has anchor (0.01,-0.02) inside the 2 m square mask. At right, pending 123 Wythe shares x 3.875 to 3.879. Its temporary command 103 at (7.60,-0.02) runs from x 3.847 to 3.903, up to 3 cm inside at front due to tile rounding. Retain common survey line. At left, taller unplanned command 105 (anchor -23.37,7.40) has 15.9 m face extending 0.62-0.64 m into the survey. Follow it at x -3.23 for y -6.81 to -0.49 and -3.25 for 2.38 to rear, keeping full frontage and projecting to the original edge in the light well. No cuts. Current storefront based on shop photos. Upper sash spacing, red brick tone, console cornice, left passage and survival of historic staggered escape estimated from tax view and partial modern views. Rear fenestration, parapets, vents, flues and small roof light are interpretive. No signage or textures.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 546181, BIN 3061738, BBL 3023100003",
+     "use": "NYC plan, placement, orientation, height and mask for 121 Wythe.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023100003",
+     "use": "Brooklyn block 2310 lot 3, mixed-use address, age and floor count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 395446, BIN 3061737",
+     "use": "123 Wythe adjoining survey boundary and replacement exclusion.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 303470, BIN 3061739",
+     "use": "Identify taller northeastern adjoining building and exclude its anchor.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 303470, BIN 3061739",
+     "use": "Fit party wall against registered adjoining faces of tile 5_-5 command 105.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://heatonist.com/pages/heatonist-hot-sauce-store-brooklyn-ny",
+     "use": "Heatonist current Brooklyn flagship listing, 121 Wythe Ave since 2015."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.pincusco.com/property/121-wythe-avenue/",
+     "use": "PincusCo reports July 2026 registration at this address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://heatonist.com/cdn/shop/files/heatonist-bk-storefront.webp",
+     "use": "Heatonist Brooklyn storefront, 2022 CDN version, capture year unknown. Black brick and steel, globe pair, divided glass door and light sills."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.untappedcities.com/content/images/size/w2000/wp-content/uploads/2015/04/heatonist-untapped-cities-williamsburg-brooklyn-nyc.jpg",
+     "use": "Christopher Inoa for Untapped Cities, April 2015. Open central door, narrow pale threshold and paired four-high casements on either side, hooks before globes."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/36/03/ed/heatonist.jpg?h=-1&s=1&w=1200",
+     "use": "Tripadvisor Heatonist visitor photo, year unknown. Broad dark stepped fascia, reddish masonry above and an escape support toward the left."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02310_0003.jpg",
+     "use": "NYC Municipal Archives tax photo via 1940s.nyc, 1939-41 series, slate 2310-3 BK. Three segmental heads per upper floor, offset escape, diamond cornice panels, left residential door, tall industrial neighbor at left. Historic shop superseded."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308864–308866 rows 394215–394216. Pale grey rectangular roof between cream 123 roof and broad white industrial roof, small dark and light details by industrial side, scattered edge projections, yard behind. Visual checks only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/121-wythe-avenue/model.py",
+   "recipeSha256": "adbca67e32074e4fd24dbfaabdef2140ceb6770b9ccc92d84752d754135b4d6b",
+   "files": {
+    "landmarks/121-wythe-avenue.bkm": "9b455a19cd82fe2aaf3c9b94e11647f5b7b2167d199818189cd870ee8fc9fc88",
+    "landmarks/121-wythe-avenue-small.bkm": "a514e122c7a3cdffaa29a7e9b762290d0243fdcb38ef071093fea5effaf22294"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/1211-avenue-of-the-americas",
    "name": "News Corp Building",
@@ -60882,6 +61090,113 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/123-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "123 Wythe Avenue · PopFuzz",
+   "description": "123 Wythe Avenue (123 Wythe Ave), PopFuzz storefront with apartments above. Brooklyn 2310 lot 2, built 1910, alteration recorded 2009. Three stories. PLUTO lists 25 by 50 ft but NYC photogrammetry governs the 7.448 by 14.916 m plan, 11.35 m roof and -129.34531 degree local rotation. Collinear breaks simplified at millimetre precision. Both meshes meet planned 121 and 125 on their NYC footprint lines. In local metres the current 121 generated edge runs from x=-3.755 to -3.699 (up to 0.025 m temporary intrusion, about 0.08 square metres). The 125 generated main body starts 0.66 m behind the street line at x=4.349 to 4.385, leaving a temporary 0.63 to 0.66 m gap. Neither side trimmed or cut. A 2 m square replacement selects only 103 at (0.002,-0.018), clear of 104 and 101 at (-7.592,-0.021) and (7.655,3.266). Interpret the historic upper windows, ladder and brackets as surviving, with the later glazed shop below. Estimated paint, sash and rail proportions, ramp, rear openings, roof curb, small stacks and hatch. Roof fittings reach 12.19 m in both meshes. No signage or photographic content reproduced.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 395446, BIN 3061737, BBL 3023100002",
+     "use": "Photogrammetric footprint, position, 37.23 ft roof height and replacement of tile 5_-5 command 103.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023100002",
+     "use": "Address, stories, mixed use, year and nominal dimensions.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 546181, BIN 3061738",
+     "use": "121 Wythe common line and anchor check, command 104.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 791192, BIN 3324782",
+     "use": "125 Wythe common line and anchor check, command 101.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 791192",
+     "use": "Check temporary adjoining generated faces at 125 Wythe only.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.loc8nearme.com/new-york/brooklyn/popfuzz/5066263/",
+     "use": "Loc8NearMe PopFuzz listing with September 2026 customer activity at 123 Wythe Avenue. Store identity and current use."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://s3.localdatacdn.com/ny/brooklyn/5066263/original/C1RddKmA9g.jpg",
+     "use": "Yelp contributor via Loc8NearMe PopFuzz gallery, capture year unknown. Glazed door with high transom, large right display glass and sloped dark double handrail. Modern ground floor supersedes the tax photograph."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02310/0001.jpg",
+     "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 125 corner has four bays and centered escape, distinguishing the right neighbor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02310/0002.jpg",
+     "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 123, Brooklyn block 2310 lot 2. Three rectangular upper bays per floor, long second-floor gallery, right stair and small high landing, projecting bracket cornice and separate left entry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02310/0003.jpg",
+     "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 121 has arched heads and a different stair, with the edge of 123 at right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.archives.nyc/blog/2019/5/3/the-1980s-tax-photographs",
+     "use": "NYC Department of Records and Information Services, 2019. Collection provenance and decade."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, OTI NYC Orthos 2024. Level 20, rows 394215–394217 and columns 308864–308866. Pale flat middle roof with small dark square toward 121 and projections along 125. Flush street edge and yard behind, shorter than corner building. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/123-wythe-avenue/model.py",
+   "recipeSha256": "ca62154752e9d12d3e17708490ef9c8e6a85488e7825d74438cb7ac4d940b022",
+   "files": {
+    "landmarks/123-wythe-avenue.bkm": "2c4d045da67f9d1b032dc45b5aca3cde7607f183158982e27d1a7d08d7d27cbe",
+    "landmarks/123-wythe-avenue-small.bkm": "78066490815e653f2857f8f4b600ab0ab3df3fa20c36211557bbe88ffeaf9390"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/124-east-40th-street",
    "name": "124 East 40th Street",
@@ -61293,6 +61608,107 @@
    "files": {
     "landmarks/125-park-avenue.bkm": "f0746d2c0417056c4430391df7f0eba6e42bf4af19810d5d3ab741a6ce8e0208",
     "landmarks/125-park-avenue-small.bkm": "12a69fcef6ab523d5b2541464d68ce07618e2f77bdc360ed12cb2200de047d41"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/125-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "125 Wythe Avenue",
+   "description": "1910 three-story mixed-use corner building, four dwellings and storefront. Use the residential and PLUTO address rather than imply Fat Goose still operates. NYC OTI footprint about 21.47 by 7.85 m at -39.38 degrees, roof 37.13 ft (11.32 m). DCP lists 25 by 50 ft building on 25 by 69.77 ft lot. Tile 5/-5 command 101 resolves the discrepancy with a 14.92 m main block and 6.55 m single-story rear section at 3.8 m. Shift the CityGML planes approximately -0.69 m along North 8th and +0.63 m toward 123 Wythe in local axes to match the photogrammetric front, side and break. Retain planned 123's common footprint line y=3.92 to 3.925 for both meshes despite temporary command 103 intrusion of about 3 cm at Wythe tapering to zero. At the other end fit the annex to command 106's x=10.707 to 10.732 instead of x=10.738 to 10.733, under 4 cm correction with street alignment retained. Centered 2 m square mask catches only 101 (anchor within 2 cm of origin), no cuts. Original simplified facade, estimated bay widths, sash heights, ironwork, canopy, colors and ornament. Upper rear openings, low wing service doors and small roof furniture inferred, chimney tops estimated 12.39 m. No lettering or artwork.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 791192, BIN 3324782, BBL 3023100001",
+     "use": "Photogrammetric plan, position, constructed status, shared edge and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 791192, BIN 3324782, BBL 3023100001",
+     "use": "Two roof tiers in 3/5_-5 command 101, registered to the current footprint.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023100001, 125 WYTHE AVENUE",
+     "use": "Check one building, use, age, primary address and floor count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 395446, BIN 3061737",
+     "use": "123 Wythe shared side checked against planned polygon and generated command 103.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 970415, BIN 3340609",
+     "use": "Fit low rear party wall to generated command 106.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://forgotten-ny.com/wp-content/gallery/wythe/P1090265.JPG",
+     "use": "Forgotten New York, North 8th Street, camera date 2020, published 2021. Wythe and N 8th street signs, Fat Goose corner shop with wraparound light fascia, iron escape, four uneven side bays, paired chimneys and ornate bracket course."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.unsplash.com/photo-1707095137213-22a2dae905dd?w=960",
+     "use": "Xuan Ma (@xuan_ma), Unsplash XdFKN-484hY, published 2024. Looking along red Fat Goose awning toward Wythe sign, matching stone segmental heads, pale sills and dark double hung sash, light awning edge and iron fence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north up level 20 columns 308864–308866 rows 394215–394217. Gray roof on corner beside pale 123, paired projections near long edges, small hatch-like marks and lower light roof in shadow before next gray roof. Qualitative observations only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://augrented.com/nyc/3023100001-125-wythe-avenue",
+     "use": "Address cross-check only. Also 85, 87 and 89 North 8th Street on the lot. Door numbering not individually confirmed."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/property/8756993-125-wythe-avenue-2f",
+     "use": "2026 listing confirms continued residential use under 125 Wythe Avenue."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://citimenus.com/Fat-Goose/4900",
+     "use": "Connect former Fat Goose storefront with 125 Wythe at North 8th."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/125-wythe-avenue/model.py",
+   "recipeSha256": "9103f051462186ee0e783c8e542a0687a4c7fc07a68f8cd4117906c7590e2bba",
+   "files": {
+    "landmarks/125-wythe-avenue.bkm": "b455cf7ef638d7c15ed68b7e43bd5767615c1e37ce4212d428ab092a6e3e8665",
+    "landmarks/125-wythe-avenue-small.bkm": "5c7ce448b9c46e2c7405c18ca8029a07f7f16298b737d2e5dbe1119e764cbaaa"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -62509,6 +62925,110 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/129-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "129 Wythe Avenue",
+   "description": "Original model of the 1910 three-family house at 129 Wythe Avenue between N 8th and N 7th. NYC footprint gives 7.99 by 12.71 m, frontage angle -129.459 degrees, roof 33.81 ft (10.31 m). Used measured polygon over PLUTO nominal 25 by 45 ft. Both meshes retain the Wythe plane and planned 131 common line at local x 3.994 to 3.998. Generated 131 command 97 starts at x 4.65 and y -5.69, temporarily leaving about 0.65 m clear. Command 100 on the 127 side rises to 14 m and intrudes 7.27 square metres. Fit only that side from survey x -4.00 to -3.38 front and -3.40 rear along its face, retaining 7.38 m facade width. No cuts. Two metre square mask selects command 99 at local (-0.04,0.002) alone. Sill levels, trim, colors and fence estimated. Rear openings inferred, balcony configuration unknown and omitted. Roof is in deep shadow, low parapet and two small vents estimated with maximum 10.86 m. Temporary scaffolding excluded. Identical illustrative occupancy in both meshes, one of six upper street windows and two of nine rear windows.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 155995, BIN 3061885",
+     "use": "Survey plan, placement, roof, mask and BBL 3023180004 cross-check",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023180004",
+     "use": "Address, age, class and stories for BIN 3061885, DOITT 155995",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 221915, BIN 3324815",
+     "use": "Identify generated neighbor on 127 side for fit",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 221915",
+     "use": "Check generated 14 m adjoining face and fit left wall",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1250739, BIN 3065475",
+     "use": "Check shared footprint boundary with planned 131",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1250739",
+     "use": "Check temporary gap to generated 131",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/eff90f3d969082eb81bda6c996fd2dbf-cc_ft_960.jpg",
+     "use": "Zillow 129 Wythe Ave listing 30618421, capture year unknown. Number 129 above oval-glazed left door beside 127, second white door, gridded glass block, red-brown brick and iron fence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/5629807a45d6c934ec898fd2b9af1da0-cc_ft_576.jpg",
+     "use": "Zillow listing 30618421, distinct view from North 8th, capture year unknown. Three octagonal lights above two rows of white sash frames, thin pale cap between higher brick and gray neighbors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394216–394218 columns 308863–308865. Narrow shadowed roof southwest of bright 127 and northeast of dark longer 131, aligned street edge and open rear yard. No large roof structure discernible."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/129-wythe-avenue-brooklyn/2a",
+     "use": "StreetEasy listing confirms address and three-family use, mentions balcony without establishing geometry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://bettervetters.com/whats-being-built/new-york-city-ny/street/wythe-avenue-brooklyn/",
+     "use": "Better Vetters, December 2026 supported scaffold permit B01493387-I1-SF at 129, continued building context."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/129-wythe-avenue/model.py",
+   "recipeSha256": "4b618931075ce0ca69e5a71df9a851e7848135b4e64d1f8626ecc4beb995702a",
+   "files": {
+    "landmarks/129-wythe-avenue.bkm": "fe368cbdfe4dc51f2345e8c00bcd4a45ce33208dde4c78799458de60adefe9d8",
+    "landmarks/129-wythe-avenue-small.bkm": "e400b6693c453c6b17a0794855fca53ec4b1b854aecd52de6bc559f01e3d0ada"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-23",
    "id": "new-york/1290-avenue-of-the-americas",
    "name": "1290 Avenue of the Americas",
@@ -63459,6 +63979,134 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/131-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "131 Wythe Avenue",
+   "description": "Original model of 131 Wythe Avenue, Williamsburg. 2011 six-unit condo, BBL 3023187501 (base BBL 3023180003). Four PLUTO stories plus a visible partial upper level. City scale projection about the footprint centroid, +X at 50.5224 degrees CCW. 7.84 m on Wythe by 19.41 m, tapering to 7.57 m over the last 5.62 m. Collinear vertices merged to centimetre precision. Footprint height 50.80 ft (15.48 m) is a check against the two lower CityGML roofs at 14.7 and 14.9 m. Main upper plane at 17.5 m, estimated rail top 18.745 m. Shifted GML breaks approximately +0.63 m in local X and +0.67 m toward Wythe to restore survey alignment at both levels. 129 meets X 3.90 from Y -3.04 to 9.67 (generated wall X 3.89 to 3.91 up to 10.3 m, temporary intrusion about 1 cm). 133 meets X -3.94 from Y -4.13 to 9.66 (generated face X -4.57 to 9.5 m high, temporary 0.63 m gap, low rear wing clear). Both planned. No cut. 2 m square mask around command 97 anchor (-0.02,0), adjacent anchors (7.94,3.31) and (-7.66,1.31) excluded. Floor spacing, screen, balcony depths, trim, rear glazing, simplified deck, roof strip and plant estimated. Four of twenty main window groups lit consistently. Public images used for visual facts only.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1250739, BIN 3065475",
+     "use": "Placement, footprint including rear taper, height cross-check, construction year and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1250739, BIN 3065475",
+     "use": "Tile 3/5_-5 command 97. Roof planes, heights, registration and mask.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023187501",
+     "use": "Check condo lot address, four recorded floors, six homes and 2011 year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 155995, BIN 3061885",
+     "use": "129 Wythe shared wall and anchor check, command 99.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 580612, BIN 3061884",
+     "use": "133 Wythe shared wall and yard step, command 513.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 580612, BIN 3061884",
+     "use": "Check existing 133 Wythe generated wall location and heights.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static.wixstatic.com/media/a865b6_16f059958dd04804ae0959d0edbeb627.jpg",
+     "use": "MDIM Wythe project, 22 May 2015 EXIF, straight street photograph. Pale coursed left bay with four lights across, timber screen and dark entrance under three recessed balconies and a terrace. Café Mogador to right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static.wixstatic.com/media/a865b6_b3e053d3806e47d1b2e6cea54c2552b5.jpg",
+     "use": "MDIM Wythe project, 22 May 2015 EXIF, oblique street photograph. Upper corner glass, exposed metal roof railing, black slab fronts and transparent guards over horizontal bars."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.olr.com/buildingphoto/35862.jpg",
+     "use": "OLR via Linecity, capture year unknown. Street view confirms asymmetric setback, dark right-hand entrance and privacy fence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.mdim.info/wythe",
+     "use": "MDIM project identification for the two photographs, 131 Wythe Avenue."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.linecity.com/building/131-wythe-ave-brooklyn",
+     "use": "Address associated with OLR exterior photo."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/131-wythe-avenue-brooklyn",
+     "use": "Current building identity and condo listings, four recorded stories and six units."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cafemogador.com/contact",
+     "use": "Williamsburg restaurant at 133 Wythe places the photographed condo immediately on the 129 side."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/129-wythe-avenue-brooklyn?unit_type=rentals",
+     "use": "129 Wythe is the lower three-story neighbor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC OTI Orthos 2024 level 20 columns 308863–308865 rows 394216–394218. Narrow darker roof between lower neighbors, recessed corner terraces, central elongated dark feature and scattered pale rooftop plant. Identity and appearance only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/131-wythe-avenue/model.py",
+   "recipeSha256": "db2a2f3ce21320825044e7eb62938af3099bf0fa467a8998069773c0e1fadc79",
+   "files": {
+    "landmarks/131-wythe-avenue.bkm": "7b2d65b24c4c89abfdcb4f2c0e9da92cd58e9a360209c535fde819d46da5327c",
+    "landmarks/131-wythe-avenue-small.bkm": "15a7fba82c74f477e5148b81323f7add4bb2712afa8dff0d833cd16745094ea3"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/132-east-19th-street",
    "audited": "2027-01-02",
    "name": "132 East 19th Street",
@@ -64104,6 +64752,116 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/133-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "Café Mogador Williamsburg · 133 Wythe Avenue",
+   "description": "1910 mixed building, three stories per PLUTO. Projected NYC vertices give 7.40 m on Wythe by 13.68–13.79 m with a 3.67 m wide rear stem reaching 18.82 m total depth. 30.42 ft roof (9.27 m) with estimated coping near CityGML 9.5 m and rear roof at CityGML 3.7 m. Command 513 lies about 0.63 m southwest and 0.69 m rearward in the street frame. Use footprint boundaries instead throughout, including the common 131 edge at local x -3.727 to -3.723. Planned 131 command 97 temporarily intrudes about 0.63 m there, heights 14.7–17.5 m. Opposite command 516 starts at x 3.71–3.72 against our 3.68. No cuts. Only 513 anchor (0,0.02) inside 3 by 4 m mask. Estimated sash sizes, repeating upper bays, parapet, stair, awning extension, rear openings and simplified roof plant up to 10.15 m. Aerial shadow limits roof identification. No photo measurements or artwork.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 580612, BIN 3061884",
+     "use": "Survey outline including rear stem, frontage, placement and roof height",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023180002, BIN 3061884, DOITT 580612",
+     "use": "133 Wythe Avenue identity, three floors, age and use",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 580612, BIN 3061884",
+     "use": "Roof tiers, command 513 and registration check",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1250739, BIN 3065475",
+     "use": "131 Wythe shared edge",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1250739, BIN 3065475",
+     "use": "Check temporary intrusion of command 97",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 453264, BIN 3324813",
+     "use": "Check southwest separation from command 516",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/b3/4d/8c/cafe-mogador.jpg?h=-1&s=1&w=1200",
+     "use": "Tripadvisor, Williamsburg guest exterior, year unknown. 133 over right entrance, two broad paired bays and narrower right sash, orange brick over deeper red base and offset escape."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://blog.looktour.net/bk/wp-content/uploads/2018/04/mogador_01.jpg",
+     "use": "JTB Look American Tours, April 2018. Oblique view of separate cafe door, brick pier, folding glazed front, narrow black fences, three lamps and blue cloth awning."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://onthegrid.city/imager/s3_amazonaws_com/onthegrid.city/assets/grid/brooklyn/north-williamsburg/cafe-mogador/CM2_299006722e285f47655d17d1c9136337.jpg",
+     "use": "On the Grid North Williamsburg, year unknown. Looking up under the hood shows open stair treads, projecting blade and dark lamp shades."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308863–308864 rows 394216–394218. Dark flat roof between light neighbors, rectangular central feature and smaller scattered projections toward a narrow rear section."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.cafemogador.com/contact",
+     "use": "Cafe Mogador lists Williamsburg at 133 Wythe distinct from East Village."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/meeting-notices/2026/SLA-Review-DCA-Committee-Meeting-Notice-02-25-26.pdf#page=3",
+     "use": "Brooklyn CB1 2026 renewal listing corroborates operating name and street address."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/133-wythe-avenue/model.py",
+   "recipeSha256": "942e23cdc8fcb1c3319dc942ec169574dab16f2cabfb8f9628b122bc9da01139",
+   "files": {
+    "landmarks/133-wythe-avenue.bkm": "4d0d516fe5a1cfbbf6f6e6174abd728f7927cdc51bfdbb1f127800a536888fb9",
+    "landmarks/133-wythe-avenue-small.bkm": "ba64810f96c1691aab05d08b4280d955ec9ae39dda1e9ee83c9341ba0fa3141f"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/134-charles-street",
    "audited": "2027-01-02",
    "name": "American Railway Supply Company Building",
@@ -64373,6 +65131,110 @@
    "files": {
     "landmarks/134-west-4th-street.bkm": "fc5cb4b6e942ed953ad65cb7e79df08db51c745900616beb60f7ff81f9dff5c1",
     "landmarks/134-west-4th-street-small.bkm": "b7b4954079f21f741ca89b76a187e1f537b8dd19d5850cc734db616c8775589c"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/134-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "The People’s Firehouse · Former Engine 212",
+   "description": "Former Engine Company 212, the People’s Firehouse at 134 Wythe Avenue. NYC footprint approximately 7.43 by 30.55 m, angle 50.75 degrees, roof 46.46 ft (14.16 m). PLUTO three floors, 25 by 100 ft lot, nominal 80 ft building depth consistent with taller portion. Use full footprint including low tail. Generated 3/5_-4 anchor 13 at local (0.01,0) alone in 2 m mask. GML outline displaced about -0.63 x and -0.68 y. Hold street at y -15.27, register steps to -3.88 and 10.16 at roof levels 14, 10.4 and 4.7 m. Fit nominal +/-3.71 sides to generated x -3.695 and 3.07 to 3.115, rear to y 14.57–14.60 against lower extension instead of 15.27. No cuts. Apparent 17.4 m front-right patch exactly matches adjacent roof, interpreted as spill across party line given continuous low parapet and small raised end in photos. Estimate flue cap assembly to 15.43 m. Window sizes, relief, door, colors, hidden rear windows, vents and roof edging estimated. Historic exterior without graphics, no proposed conversion assumed.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 832508, BIN 3061730",
+     "use": "Survey outline, orientation, placement and roof height for BBL 3023090022",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023090022",
+     "use": "134 Wythe Avenue, Brooklyn, three floors, Y1, single building",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 832508, BIN 3061730",
+     "use": "Registered roof tiers and generated wall fit at 3/5_-4 command 13 against commands 10 and 11",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1109947, BIN 3061729",
+     "use": "Check adjacent right and rear generated outline only",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1109947, BIN 3061729",
+     "use": "Fit to right and rear surfaces of command 10",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 171434, BIN 3061731",
+     "use": "Check left party wall against command 11",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2017/03/williamsburg-brooklyn-134-wythe-avenue-firehouse-activism-devlin-9-1-of-1.jpg",
+     "use": "Seán Devlin, Brownstoner 2017. Engine 212 identification, red panel door and side leaf, scrolled central block, paired lamps, angled pole and projecting belt."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/wp-content/uploads/2017/03/williamsburg-brooklyn-134-wythe-avenue-firehouse-activism-propertyshark.jpg",
+     "use": "Christopher Bride for PropertyShark, 2015 street photograph published by Brownstoner 2017. Full narrow pale facade, two banks of four with transoms, segmental head and bracket cornice, raised right end between low shed and taller red brick."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.thefirehousebk.org/mission",
+     "use": "The Firehouse North Brooklyn Community Center, undated. Former Engine 212, Northside Town Hall project and address. Renovation described as a goal."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.brownstoner.com/brooklyn-life/williamsburg-brooklyn-134-wythe-avenue-firehouse-north-brooklyn-community-center/",
+     "use": "Brownstoner 2017, People’s Firehouse name and identification of 134 Wythe."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308863–308865 rows 394213–394215. Slim dark roof with transverse changes between pale roofs, shaded rear, few obvious fixtures, larger mechanical units belong next door."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/134-wythe-avenue/model.py",
+   "recipeSha256": "83e769fe5087dc684b12f5a9fc168fd2c36c72d70a787f96a0a156b03f48ea66",
+   "files": {
+    "landmarks/134-wythe-avenue.bkm": "754b497fd8757bd1718e2dac397448619649befa4a223073ad90a4fe646fab02",
+    "landmarks/134-wythe-avenue-small.bkm": "7935443e2ce799160cf27bbe252278aae9aa5a891238167b118a5f15379d6aa4"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -65441,6 +66303,104 @@
    "files": {
     "landmarks/138-west-broadway.bkm": "54f8901e4d85e63b5f4890ca4ee93929e91714906c7be1aa3ad6d704d363d555",
     "landmarks/138-west-broadway-small.bkm": "a8d0f1612aef2b5f387ca8ea55c5fba3af4688332318efe6fd4574c01ede6695"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/138-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "138 Wythe Avenue",
+   "description": "138 Wythe Avenue, Williamsburg. One 1910 six-flat, three floors, no separate address found. NYC footprint projected in city axes gives 7.777 by 17.161 m at 50.761 degrees, versus nominal PLUTO 25 by 55 ft. Roof 39.64 ft (12.08 m) taken as ordinary coping, membrane estimated at 11.71 and flue top 12.73 m in both meshes. Retain the survey line to millimeters. At 144 Wythe it runs from local x -3.890 to -3.886 along 16.625 m with 0.536 m exposed behind. Generated wall x -3.911 to -3.874 gives a temporary 0.021 m gap to 0.012 m intrusion pending replacement. At 136 the matching survey vertices run from x 3.886 to 3.891. Generated x 3.908 to about 3.893 along our depth is within 0.022 m, no intrusion or adjustment. No CityGML correction or cut needed. Two metre square around tile anchor (-0.02,-0.01), neighbors centered near (-7.73,-0.25) and (7.80,6.71). Side openings partly screened by the low adjoining roof. Green cladding, sash details, guards and stoop interpreted from historic views, current finish uncertain. Rear openings, trim, roof fittings and elevations beyond survey are estimates. Photos consulted visually only.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 615956, BIN 3061732, BBL 3023090024",
+     "use": "Photogrammetric plan, center, roof height and replacement anchor, tile 5_-5 command 20.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023090024",
+     "use": "Address, building count, year, class, units, stories and nominal dimensions.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 25789, BIN 3061733",
+     "use": "144 Wythe shared wall extent and mask exclusion, tile 5_-5 command 98.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 171434, BIN 3061731",
+     "use": "136 Wythe, query base_bbl=3023090023. Shared vertices and low roof checked against tile 5_-4 command 11.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02309/0024.jpg",
+     "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 138 Wythe, center and right frontage. Three stories, mottled coursing, narrow double hung sash, raised door second from left, right air conditioner and shallow parapet steps."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02309/0025.jpg",
+     "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 144 Wythe, right edge shows the missing left bay of 138, barred lower sash and lower roof against four-story brick."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02309/0023.jpg",
+     "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 136 Wythe, left edge shows 138 right sill, projecting AC and two upper side openings above the low garage."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/engine212/0106-23-12.jpg",
+     "use": "Bridge and Tunnel Club, June 23 2012. Looking past 134 and low 136 at left, green patterned flank of 138 with dark trim and light inset double-hung sash."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI, 2024 orthophoto, level 20 rows 394214–394216 columns 308863–308865. Short white roof between longer low 136 and taller 144, central dark rectangle and smaller nearby features, sparse rear penetrations. Interpretation as skylight and vents uncertain."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/138-wythe-avenue-brooklyn",
+     "use": "StreetEasy building page, undated. Current rental building name, six units and three floors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/184406/138-Wythe-Ave-Brooklyn-NY-11249/",
+     "use": "PropertyShark 2026–27 property report, address and alias 138 Wythe Ave, residential use."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/138-wythe-avenue/model.py",
+   "recipeSha256": "35163f6f849aec7fef120246577c20dddc39558bf74092ae6c5757868f3eba89",
+   "files": {
+    "landmarks/138-wythe-avenue.bkm": "95f93760822c515d795e43f2e7e4eadbf3d2f4def31e0893fd4d5c9acb211ab6",
+    "landmarks/138-wythe-avenue-small.bkm": "ec7a7e4acbef31a29ce49594af9cebd68f44547982d6595cdf229eb3e6e38b94"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -67855,6 +68815,98 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/144-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "144 Wythe Avenue",
+   "description": "NYC footprint DOITT 25789, BIN 3061733 on BBL 3023090025. One 1910 walk-up, four floors, eight dwellings. Use projected outline 7.643 by 16.625 m on 50.746 degree axis (millimetre rounding and collinear points simplified), roof 51.11 ft / 15.58 m over nominal PLUTO depth 55 ft. Central 3 by 5 m mask catches only anchor 98 (-0.02,0.02), flanked by 96 and 20 at x -7.44 and 7.69. Both planned shared walls follow NYC lines at ±3.82 m. Temporary tile rounding incurs up to 3 cm intrusion at 146 and 2 cm at 138, no CityGML shift or cuts. Estimated floor spacing, ironwork, retained bracket cornice, sash colours and AC distribution. Rear openings inferred, low curb and vents schematic up to 16.22 m. No lettering or photo material.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 25789, BIN 3061733",
+     "use": "Target outline, position, roof and date, tile 5_-5 command 98",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 615956, BIN 3061732",
+     "use": "Party wall check with planned 138 Wythe, command 20",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 142691, BIN 3061734",
+     "use": "Party wall check with planned 146 Wythe, command 96",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023090025",
+     "use": "144 Wythe lot label, building count, age, residential use and floor count",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02309_0025.jpg",
+     "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 Brooklyn tax photo 2309/25. Four upper sash axes, center entry splitting bottom pairs, raised lintels and five cornice brackets."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02309/0025.jpg",
+     "use": "NYC Finance via 80s.nyc, 1980s Wythe Avenue tax photo 2309/25. Dark projecting cornice, individual sill blocks, tall second-floor sash and lower siding-clad neighbor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02309_0024.jpg",
+     "use": "NYC Municipal Archives via 1940s.nyc, 1939–41 adjacent lot view confirms exposed upper side and low iron enclosure at 144."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/05/Garry-Steinberg-Brett-Brownstein-146-Wythe-Avev-BK-credit-Lee-Associates.jpg",
+     "use": "Lee & Associates via Commercial Observer, published 2025, capture year unknown. Immediately right of numbered 146 is the left edge of 144 with bright red brick, reddish brown carved lintel, window guards, low black fence and AC."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/144-wythe-avenue-brooklyn/3l",
+     "use": "StreetEasy 2025 listing corroborates residential identity and address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north up level 20 columns 308863–308865 rows 394214–394216. Pale uninterrupted rectangular roof with small central dark cap and scattered vents between lower roofs, backyard to northwest."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/144-wythe-avenue/model.py",
+   "recipeSha256": "bb6113c1133d7321e9df1cdba4e3a236284451441c50b72bd80c92e9bf9af79a",
+   "files": {
+    "landmarks/144-wythe-avenue.bkm": "34553c791f8931d2dcc14b6e3577cdee2e04592ed721d3d051aa0077b5ee052f",
+    "landmarks/144-wythe-avenue-small.bkm": "b2cee8618013281b9ca759d44c39188e7629f7cfb1c178ea67ca2daa9adafe5a"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/145-duane",
    "name": "145 Duane Street",
@@ -68423,6 +69475,101 @@
    "files": {
     "landmarks/146-lawrence.bkm": "ed105d0da9e0856082d1a7c134a900c13e946e0d8567d87e4c8d583a056a142b",
     "landmarks/146-lawrence-small.bkm": "c77a6d044d55a9c9c5d34129c1a137b6c4dd7b360f4bdb1c03036d02b8c827a8"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/146-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "146 Wythe Avenue · Dolly’s Swing & Dive",
+   "description": "146 Wythe Avenue only, the 1910 four-storey corner at North 8th, now Dolly’s Swing & Dive. Surveyed sides 7.243 × 16.625 m at 50.761° CCW, retaining the slight skew and simplifying collinear vertices. Roof 49.11 ft (14.97 m), estimated equipment to 15.89 m. PLUTO nominal 25 × 55 ft does not override the footprint. A 2 m square selects command 96 within 2 cm of center. Planned 144 shares the full NE edge. Commands 96 and 98 have identical shared vertices, differing from survey by under 4 cm at each end (tile rounding, no CityGML offset or cut). Storefront relief, sash dimensions, upper trim and roof fixtures are estimates. North 8th and backyard openings and cornice treatment inferred without a complete side or upper elevation. No lettering or artwork.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 142691, BIN 3061734",
+     "use": "BBL 3023090026. Photogrammetric perimeter, position, orientation, height and replacement anchor for tile 5_-5 command 96.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023090026, BIN 3061734, DOITT 142691",
+     "use": "Brooklyn 146 Wythe Avenue, building count, age, use and four floors.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 25789, BIN 3061733",
+     "use": "144 Wythe boundary check only, tile 5_-5 command 98.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2025/05/Garry-Steinberg-Brett-Brownstein-146-Wythe-Avev-BK-credit-Lee-Associates.jpg",
+     "use": "Lee & Associates via Commercial Observer, published 2025. Right-hand door numbered 146, red masonry, four dark sashes, continuous stone sill and narrow window guard above old shop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://greenpointers.com/wp-content/uploads/2026/01/Dollys-Devin-Theresa-Storefront-2026-Williamsburg-Brooklyn-landscape-2-by-Julia-Moak.jpg",
+     "use": "Julia Moak, Greenpointers, January 2026. 146 transom beside recessed pair of glazed doors, two masonry aprons and projecting corner sign."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://greenpointers.com/wp-content/uploads/2026/06/IMG_4642-e1780514958781.jpg",
+     "use": "Dolly’s via Greenpointers, published 2026. Raised burgundy windows and shallow transoms below the dark fascia."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://greenpointers.com/2026/10/13/dollys-swing-and-dive-reopens-after-four-month-closure/",
+     "use": "Greenpointers, October 2026. Reopening and address after move from Kent."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commercialobserver.com/2025/05/dolly-parton-dive-bar-lease-146-wythe-avenue-williamsburg/",
+     "use": "Commercial Observer, May 2025. Corner location, former Kent premises and four floors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://patch.com/new-york/williamsburg/priced-out-brooklyn-bar-wrapped-gentrification-progress-caution-tape",
+     "use": "Patch, 2015. Earlier Nita Nita storefront identity only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.showcase.com/144-146-wythe-ave-brooklyn-ny-11249/33450608/",
+     "use": "Showcase, undated. Combined marketing address 144–146 checked for duplicates. Separate buildings in survey."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308863–308865 rows 394214–394216. Corner roof southwest of lighter adjoining roof, dark and grey patches, pale clustered equipment toward street and small rear projections. Types and count approximate."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/146-wythe-avenue/model.py",
+   "recipeSha256": "ca3315367dc18ad08f2931cbf7e7e37e459110cd69be510ae6cd71d167b5f1e2",
+   "files": {
+    "landmarks/146-wythe-avenue.bkm": "659b0a88f1d4021091669066586e9c3ab6fba1dfb5eb90ceafabe015bb811887",
+    "landmarks/146-wythe-avenue-small.bkm": "7d0c2db9ecaba6a0e75bd5d4bbb08ec9812ed82872876c1c6d19f3815192bac4"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -75440,6 +76587,119 @@
    "files": {
     "landmarks/185-montague-street.bkm": "5d203b87b9717c6ed828358ceef4e43b78b1ae281995a82fe4d017ca31c701d0",
     "landmarks/185-montague-street-small.bkm": "94df31aa9c49abfb3c95e1b76773ee3a72678cc5509a7e605b4891dd832d00f7"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/185-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "185 Wythe Avenue",
+   "description": "One 1946 E1 warehouse including The Brass Factory on floor two. NYC footprint on pack scale spans 71.15 by 60.71 m, rotated -39.295 degrees. Retain the slight skew, merge collinear vertices. The footprint's 54.03 ft (16.47 m) nominal height is close to the low roof. Use the matched survey's 15.6 and 19.1 m decks and 22.6 m headhouse. Register tile roof edges back to the footprint by -0.67 m along North 4th and +0.62 m along Wythe toward North 5th. East generated wall starts at local x 36.23 vs footprint 35.57, leaving about 0.66 m clearance. Keep the street lines and that seam, no cuts. Only command 231 has its anchor in the central 3 m square. No adjoining planned lots or intersecting custom masks. Four levels, with estimated floor spacing, sash divisions, colors, rounded portal, service doors, rear openings, coping, central plant housing and fan bank. Assume the historic ribbon composition survives, with newer office glazing. Loading and east elevations least certain. No lettering or artwork.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 479741, BIN 3062293",
+     "use": "Footprint, orientation, replacement center and nominal roof height check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023420001",
+     "use": "Brooklyn lot address, class, age, four floors and building count.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 479741, BIN 3062293",
+     "use": "CityGML tiers and step lines in tile 3/5_-5 command 231.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1257289, BIN 3256314",
+     "use": "Clearance check only against generated east neighbor command 236.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1257289, BIN 3256314",
+     "use": "Identity check of east neighbor in the tile, excluded from replacement.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02342/0001.jpg",
+     "use": "NYC Department of Finance tax photograph via 80s.nyc, 1980s, exact year unknown. Slate identifies 185 Wythe, Brooklyn block 2342 lot 1. Four stacked industrial ribbons turning the corner, pale heads, narrow vertical stair lights, lighter upper sash and brick spandrels."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://dpdk-cms-2025.live.dpdk.com/sites/default/files/styles/original/public/2025-09/DPDK_New%20York-1-min.jpg.webp?itok=ktIUCb5Z",
+     "use": "DPDK New York office photo, filed 2025, capture year unknown. 185 Wythe on right leaf. Black glazed pair, golden waist panels, transom, rounded red brick reveals and two shallow steps."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02342/0031.jpg",
+     "use": "NYC DOF via 80s.nyc, 1980s, exact year unknown. Historical 87 North 4th yard view shows banded side wall at left, before infill. Not used for present clearance."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.thebrassfactory.com/home",
+     "use": "The Brass Factory, undated, current second-floor office address at 185 Wythe Avenue."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/593601613a0411aacfd8f9a8/1514388302202-L2CBFCTV2DZ2IYO8SO6J/letsseeAK_008_DSC_4176.jpg",
+     "use": "The Brass Factory office interior, capture year unknown. Broad exterior glazing split by narrow uprights and a horizontal transom behind desks."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://leasemark.co/nyc/buildings/185-wythe-avenue-brooklyn",
+     "use": "LeaseMark, 2026/27 listing, alternate addresses 75–79 North 4th and 68–86 North 5th."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://buildings.mice.nyc/b/3023420001",
+     "use": "Mice NYC, 2024 benchmarking address 80 North 5th on this parcel."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC OTI 2024 orthophoto z20 columns 308857–308861 rows 394222–394227. Weathered pale Wythe deck with clustered fans, darker eastern field, central stepped white housings and narrow rear service space. Visual comparison only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/185-wythe-avenue/model.py",
+   "recipeSha256": "ab7d3752af31eb824526e412dcd1292e538bef525af9b7af24c16ae20e748257",
+   "files": {
+    "landmarks/185-wythe-avenue.bkm": "46ff85f0fbadea0e1f98d25503cbf0b0a031045c7e6d45f28212535db86af0a3",
+    "landmarks/185-wythe-avenue-small.bkm": "5aab0c3fb39c154a43a24c8c034dfcb51ca1afe88ce0719924b2c94c28bfe922"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -83248,6 +84508,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/221-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "58 Met",
+   "description": "58 Met / 58 Metropolitan Avenue, Williamsburg. PLUTO lists one seven-story building with 50 residences at 221 Kent Avenue (2008 versus footprint construction year 2011). Local axes rotated -38.31 degrees from the pack projection. Survey plan 1154.47 m² with 46.85 m on Kent, 20.60 m on Metropolitan and 23.22 m on North 1st plus a clipped corner. Collinear survey points combined. Roof 72.2813 ft (22.03 m) assigned to the seventh floor roof. Generated command 110 at the local origin is the only anchor in a 4 m square. North 1st neighbor command 45 is 8.4 m high, anchor about 22 m away. Follow its 28.59 m edge at the garage and southern wing (south corner within 0.011 m, moving outward up to 0.067 m at its north end), then return to the surveyed jog. No cuts. No adjacent custom or pending wall. Estimated court deck at 3.65 m, sixth roof 19.02 m, penthouse extents, stair and plant to 24.05 m, terraces, opening widths, apron colors, doors and planters. North 1st and court openings and garage placement inferred. No readable house numerals assumed. Night occupancy set by room_window at both scales.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1117257, BIN 3335746",
+     "use": "Target BBL 3023637502. Position, perimeter, height and construction record.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023637502",
+     "use": "221 Kent Avenue lot identity, floors, year and unit count for BIN 3335746.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 626767, BIN 3062433",
+     "use": "North 1st neighbor, tile 4_-5 command 45. Fit shared wall to generated edge.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.apartments.com/58-metropolitan-brooklyn-ny/x46x74m/",
+     "use": "Apartments.com, identity check linking 221 Kent with 58 Metropolitan, seven stories and 50 units."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/58-met",
+     "use": "StreetEasy, current condo name, Metropolitan Avenue address and listings."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/2f/2f9ef270a714a71f7f3297e7bb3a1e818f25e4f4/58-metropolitan-avenue-00.jpg",
+     "use": "CityRealty 58 Metropolitan Avenue gallery 49191, photo 00, capture year unknown. Kent view from Metropolitan shows alternating wider and narrower multi-light openings, bronze aprons, opaque base glazing, brick portal and raised planting."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/160ace52b758d3653e8d90f97beaff86-full.webp",
+     "use": "StreetEasy 58 Met unit 2B, Zillow photo hosting, capture year unknown. Metropolitan Avenue sign at the corner. Five bays across the short face, three at the upper step, Kent step starts farther down the block, thin dark coping."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/58-met/2b",
+     "use": "StreetEasy, listing identifying the corner photograph as 58 Metropolitan Avenue."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/03/03b55f4d39ceb99884aafcc00308eb913c32c58d/58-metropolitan-avenue-04.jpg",
+     "use": "CityRealty 58 Metropolitan Avenue gallery photo 04, year unknown. Paved roof seating area with terrace partitions."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308848–308851 rows 394226–394229. Kent spine, two returning arms around a lower east court, divided terraces, pale mechanical clusters toward Metropolitan and separate long pale roof on North 1st. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/221-kent-avenue/model.py",
+   "recipeSha256": "f823a79333be3eaa95c3bc256b5878bfac190875361ba4f617ab90025ecac3c5",
+   "files": {
+    "landmarks/221-kent-avenue.bkm": "a22df6ca3196a4d7a278b679fd73aac75ad835e475fdc3f4f3729bdbe08ae707",
+    "landmarks/221-kent-avenue-small.bkm": "c82f33ccc27612048428ccfe883a98bdb4c8d9269e59616a48c179690011c8b1"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-27",
    "id": "new-york/222-broadway",
    "name": "222 Broadway",
@@ -84624,6 +85973,143 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/227-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "227 Kent Avenue",
+   "description": "Three-storey 1899 mixed-use row house, two residences above a shop. 6.35 m oblique Kent front, 18.39 m south edge, 4.60 m surveyed back. NYC footprint projected in city metres with a redundant collinear vertex omitted. CityGML main deck 10.2 m and lower wing 7.9 m, coping to footprint roof height 10.53 m. Returned generated split (1.26,-5.29) to (1.16,-4.370) at fitted south wall. The registered 225 Kent wall (3/4_-5 command 44, 10.2 m) intrudes about 0.5–0.7 m across the NYC line from (-4.739,7.343) to (5.150,0.794), about 6.72 m². Both meshes retain the entire Kent front, turn at (-4.365,7.095) around the corner (-4.680,6.705) and follow that wall to (4.730,0.250) with under 1 cm clearance, including the white deck and mitred coping. The rounded 229 Kent custom silhouette from adjacent.json extends about 3–12 mm inside the south survey edge. Fitted the two end points within 19 mm, keeping the front on its line (6.34 m built), and shortened cornice and fascia ends by 30 and 10 mm respectively. Moved last upper rear sash 20 mm inward to clear the return. The silhouette is a projection across heights. In isolated preview command 42 stands about 0.68 m back across that wall. No cuts. Two metre square mask around command 43 anchor (0.01,0.02) excludes 42 and 44. Estimated storefront divisions, paint, sash sizes, trim, rear openings, curb and vent details. Historic tax views establish upper rhythm, contemporary shop photos inform changed glazing. No lettering or copied imagery.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 845423, BIN 3062562",
+     "use": "227 Kent Avenue footprint, position, 34.55 ft roof and construction year",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023780006",
+     "use": "227 Kent Avenue lot identity, three floors, mixed occupancy, 1899",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 845423",
+     "use": "Tile 4_-5 command 43, roof split and replacement anchor",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 170785, BIN 3062561",
+     "use": "229 Kent shared south wall",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 775756, BIN 3062563",
+     "use": "225 Kent shared north wall",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 170785",
+     "use": "229 Kent command 42 wall and mask clearance",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 775756",
+     "use": "225 Kent command 44 front return, party wall and coping fit, anchor check",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02378/0006.jpg",
+     "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph. 227 Kent, block 2378 lot 6. Three tall sash bays on each upper floor, warm masonry and continuous dark projecting cornice. Ground floor since changed."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02378/0005.jpg",
+     "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph. 229 Kent exposure shows rightmost bay of red 227 at left, adjacent pale facade, aligned roof edge and contrasting ground floors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://80snyc.bdon.org/photos/3/02378/0007.jpg",
+     "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photograph. 225 Kent exposure shows opposite edge of 227 at right, dark upper sash and brick pier beside siding."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://hyunah.coffee/pages/visit-us",
+     "use": "HYUNAH, Visit Us, 2026 site image, capture date unknown. Current shop at 227 Kent. HYUNAH_Williamsburg.jpg shows black transomed display window and 240 Kent opposite."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://cdn.theshopkeepers.com/IMG_5350_2_5312297424.jpg",
+     "use": "The Shopkeepers, Berry Home, date unknown. Former shop looking toward fenced garden through light framed tall rear glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://theshopkeepers.com/shops/berry-home/brooklyn-store/",
+     "use": "The Shopkeepers directory, undated. Former Berry Home address confirmation."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images1.showcase.com/d2/_ERImzWJnrhWn_lpUJSLWLNPh0v5dG2MGL7zdogY07o/document.pdf#page=1",
+     "use": "Olmsted Real Estate leasing sheet, undated. Text corroboration of glass retail frontage between North 1st and Grand."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC Office of Technology and Innovation 2024. North up z20 rows 394228–394230 columns 308847–308849. Third roof south of cross street, pale upper surface with darker rectangular patches, darker narrow rear run and yard. Skylight interpretation uncertain."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/185338/227-Kent-Ave-Brooklyn-NY-11249/",
+     "use": "PropertyShark 2026–27 report corroborates address alias 227 Kent Ave, block 2378 lot 6 and two residences with one commercial unit."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/227-kent-avenue/model.py",
+   "recipeSha256": "1f758e696469040f1ac1dae7cf2e7198973ddadaacac40ff270f2465e49c2caf",
+   "files": {
+    "landmarks/227-kent-avenue.bkm": "45e32e18b1b33fb4d4ae86c5fa539a127c920e997d044be2512bd6c7c3843a6d",
+    "landmarks/227-kent-avenue-small.bkm": "0d64712f898e75d13e9938ddd2d3c25e9bffa91c49e53bb64b891789460ca06e"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2027-01-01",
    "id": "new-york/228-5th-avenue",
    "name": "Victoria Building · 230 Fifth Avenue",
@@ -84890,6 +86376,119 @@
    "files": {
     "landmarks/229-10th-avenue.bkm": "60ae86a7350ffb34b98ebe0e92f9a253366dd631d523d3e84308cf4e4e944d90",
     "landmarks/229-10th-avenue-small.bkm": "1f092ac4ee659bd8818d5594346020d9344bca3278e1dece9725bce6f5b6c937"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/229-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "229 Kent Avenue",
+   "description": "229 Kent Avenue, Brooklyn. One S2 building, 1910 with a 2010 alteration per PLUTO. Two residences over a bar. Survey centroid and 126.13 square metre stepped plan, merging collinear vertices and centimetric jogs. Kent frontage 6.63 m, full-width section about 12.2 m deep, narrow 3.78 m rear wing extending about 12.2 m farther. Roof 33.58 ft (10.24 m), consistent with 10.3 m tile tier. Rear 4.6 m per CityGML. Corrected the registered roof shift (street corners about 0.12 m east and 0.90 m south of footprint) to the real footprint at both scales. Planned 227 shares 18.4 m on the northeast, its temporary generated wall intrudes roughly 0.68 m normally, including at the rear step. Left intact for replacement. Southwest endpoints meet command 41 within 3 cm of raw vertices. Only the command 42 anchor is masked, no cuts. Sashes, rear openings, fittings, cornice profiles, vent and hatch sizes and positions estimated. Storefront interprets the numbered sale photo, current tenant finishes uncertain.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 170785, BIN 3062561",
+     "use": "Target BBL 3023780005. Centroid, six principal corners, roof height and mask.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023780005",
+     "use": "Target DOITT 170785, BIN 3062561. Address, vintage, uses, floors and dimension cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 170785, BIN 3062561",
+     "use": "Target BBL 3023780005. Tile 4_-5 command 42, upper roof and lower addition.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 845423, BIN 3062562",
+     "use": "227 Kent shared surveyed edge from adjacent parcel check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 845423, BIN 3062562",
+     "use": "Command 43 temporary overlap and adjacent roof steps.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 233343, BIN 3062579",
+     "use": "Command 41 opposite party wall endpoints and clearance.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 959376, BIN 3379753",
+     "use": "Command 104 rear courtyard clearance only.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://showcase.newyorkmultifamily.com/wp-content/uploads/2024/12/229-Kent-Avenue.jpg",
+     "use": "New York Multifamily, posted 2024, capture date unknown. 229 on left dark door beside 227, lantern, shuttered tavern entry and two lighter display lights, patterned fascia, russet brick and three pale sash bays with rose lintels on each upper floor."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://media-production.lp-cdn.com/media/83353d84-3f6a-4cbd-86f5-2f731efe56aa",
+     "use": "SERHANT 229 Kent Avenue Retail listing, photo year unknown. Leafy street view with older pale second floor, left entrance and broad right storefront between red and blue-trimmed neighbors. Same three top windows and dark projecting cornice. Later numbered view preferred for finishes."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://greenpointers.com/2026/08/12/pencil-factory-alums-opening-susus-in-williamsburg-next-month/",
+     "use": "Greenpointers 2026 identifies former Grand Ferry Tavern and new tenant at 229."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.sususnyc.com/",
+     "use": "Susu’s own address confirms 229 Kent, checked January 2027."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394228–394230 columns 308847–308849. Light main roof with a small dark rectangular feature and edge projections, darker narrow rear beyond the continuous row. Rear fittings obscured in shadow. Qualitative comparison only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/229-kent-avenue/model.py",
+   "recipeSha256": "950a2a978371d355ec237b9f5ec64f504b089e22f89f51aad9a9de9e9b3514c2",
+   "files": {
+    "landmarks/229-kent-avenue.bkm": "7653b73e97607b550c075a1fe95f8aa259cfa58914d50bb6edeb8027c4f92f91",
+    "landmarks/229-kent-avenue-small.bkm": "869a3a45a4f705066d5c4207127d2eb4d08654ea853c3d045528acab0240084f"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -85927,6 +87526,119 @@
    "files": {
     "landmarks/234-fifth-avenue.bkm": "bc9b7e98d0d7d461e5009f94a55feaa44abea3ecd88e2a798b5fa0e0625e4ec1",
     "landmarks/234-fifth-avenue-small.bkm": "4814083275f786170ddd5ea678243d9f218e4e525938d053dbaa644f7680fec9"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/234-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "Green Desk at 240 Kent Avenue",
+   "description": "Green Desk at 240 Kent Avenue including the 234 corner storefront and The W Loft. PLUTO records one 1900 office building, altered 2008, four floors. NYC footprint projected at city scale and rotated 53.130102 degrees, omitting redundant collinear vertices. Kent runs 23.10 m plus 32.47 m with a 2.07 m jog. North 1st spans 29.93 m. The 36.13 ft (11.01 m) single roof field misses the stepped profile. Used the seven CityGML levels 6.1, 9.1, 12.4, 13.7, 16.6, 19.1 and 21.9 m, registering interior breaks about +0.65 m along and +0.65 m toward River in local coordinates (north corners 26.45,-16.17 and 24.37,13.68 versus 27.10,-15.51 and 25.02,14.35). Both meshes meet the planned 252 Kent line from -28.45,-12.24 to -28.25,8.42. Its temporary generated walls sit about 0.66 m away on the south side, no intrusion or cut. A 4 m square replacement captures only anchor 48 at local 0.01,0.02. Three main street levels plus partial fourth. Estimated south bay rhythm, portal and shop divisions, floor spacing, chimney, finishes, coping, rooftop equipment and terrace details. The aerial shows a lighter north deck, darker crosswise rear structures and long narrow southern roof. Surface colors, equipment and division of enclosed and open areas are approximate. The darker central rectangle is represented as a contrasting terrace finish, with uncertain function and extent. North-up comparison preserves the recess by the rear wing and the separate roof at 252 Kent. The street view keeps the corner and both sidewalks in frame with partial tree cover along Kent.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 553997, BIN 3251740, BBL 3023770012",
+     "use": "Site and stepped perimeter, compare roof field against tier survey",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 553997, BIN 3251740, BBL 3023770012",
+     "use": "Tier outlines and elevations from tile 4_-5 command 48, anchor and registration",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023770012",
+     "use": "Lot address, office class, age and four floors",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 387736, BIN 3251739",
+     "use": "Check planned 252 Kent common wall only",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 387736, BIN 3251739",
+     "use": "Check existing southern clearance and offset in command 47 only",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=153",
+     "use": "NYC Planning ZAP, 230 Kent Avenue Rezoning EAS (2023 publication, capture date unknown), G-2d photo 4. Number 234 over paired shop doors at North 1st, gray piers, dark spandrels, two office rows with silver four-part framing, raised parapet to left."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=149",
+     "use": "NYC Planning ZAP, 230 Kent Avenue Rezoning EAS (2023, exposure date unknown), G-2a photo 4. North 1st return has tall glazing, exposed services at base and a slender pale chimney toward River Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=150",
+     "use": "NYC Planning ZAP, same 2023 EAS G-2b photo 1. North elevation seen beyond vacant fenced site, wide divided bays and flat skyline with stack at right."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/river-ring/08-feis.pdf",
+     "use": "NYC Planning River Ring FEIS 2021 chapter 8 identifies 240 Kent as the converted four-story Green Desk warehouse."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://greendesk.com/coworking-spaces/brooklyn/240-kent-ave/",
+     "use": "Green Desk office listing, undated, checked 2027. Current 240 Kent Avenue identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.thewloft.com/wp-content/uploads/2018/01/WLoft-29-1030x687.jpg",
+     "use": "The W Loft, Meir Pliskin Photography, posted 2018. Pale terrace paving and dark parapet with single slender rail."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.thewloft.com/wp-content/uploads/2018/01/WLoft-26-1030x687.jpg",
+     "use": "The W Loft, Meir Pliskin Photography, 2016. Tall divided event room glass, white columns facing brick neighbors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308845–308848 rows 394227–394230. Light broad roof by North 1st, inset darker rectangle and pale hatches, long equipment strip toward Grand, lower irregular River wing and notch beside the next roof. Visual comparison only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/234-kent-avenue/model.py",
+   "recipeSha256": "ee6c628f06634be06471c13d359712a8c270882bbbbef4d59407bcf23db5276e",
+   "files": {
+    "landmarks/234-kent-avenue.bkm": "b419dc3dc934a10efe1ca9390d35c67e3682e5e0dc7e1fa3a4355b723f783e3a",
+    "landmarks/234-kent-avenue-small.bkm": "d6538fa97718066fabad10b28786ad43cb2694df143409dcc700afb50f3eea51"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -88009,6 +89721,107 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/252-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "252–254 Kent Avenue",
+   "description": "Single 1930 mixed warehouse and residential BIN. About 42.8 m on Kent, 50.5 m on River, 27.2 m diagonal Grand frontage. Footprint rotated -37.4 degrees, millimetre rounding and collinear points simplified. Use individual CityGML levels (8.2 m Grand hall, 6.1 m L, 12.6 m apartments) over the single 10.81 m footprint value. Registered tile corners around 0.65 m east and 0.66 m south in local axes relative to plan. Corrected exterior and internal breaks to plan registration. Planned 234 Kent shares local y 23.13 to 23.12 from x -7.41 to 13.26. Generated 48 temporarily projects about 0.67 m across that wall. No cut. Central 9 m square covers only anchor 47 (near 0,0), next anchor about 51 m north along block. Roof arrays, curbs, skylights and vents estimated. Grand and River industrial detailing based on historical views, shutters may have changed. Kent side least certain, shop divisions, entrance, apartment bay counts, finishes and unseen returns illustrative. Maximum 12.88 m both levels.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 387736, BIN 3251739",
+     "use": "Photogrammetric perimeter, 35.45 ft reference roof and BBL 3023770002.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023770002",
+     "use": "252 Kent Avenue, 1930, one E1 building, three floors, four residential units.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 387736, BIN 3251739, BBL 3023770002",
+     "use": "Roof divisions and levels from local tile 3/4_-5 command 47.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 553997, BIN 3251740",
+     "use": "Check common wall with planned 234 Kent Avenue.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 553997, BIN 3251740",
+     "use": "Check generated intrusion only at tile 3/4_-5 command 48.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/grandferrypark/10grandst-riverstne.jpg",
+     "use": "Bridge and Tunnel Club, June 2007. Across Grand and River: stepped red brick warehouse, four upper steel window banks on short River return, patched openings, unequal roll doors on Grand and concrete base."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1549339837292-QQP9J4JJMXX9DKA3BS0D/2019_01_26-260+Kent-DSC09679.jpg?format=750w",
+     "use": "Field Condition, January 2019, DSC09679 looking south on River to One South First. Same Grand corner, dark gridded industrial clerestory, light narrow metal fascia, brick infills and horizontal conduit."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308844–308847 rows 394228–394231. White trapezoidal Grand roof with vents, dark central roof with pale patches, apparent solar fields by north wall and two banks around four rooflights over Kent. Visual only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/185332/252-Kent-Ave-Brooklyn-NY-11249/",
+     "use": "PropertyShark 2026–27 report, block 2377 lot 2, alternate ranges 252–258/260 Kent, 29 Grand and 52–60 River. Exclude tower across Grand."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/meeting-minutes/combined-public-hearing-and-board-meeting-minutes-june-8-2021.pdf#page=72",
+     "use": "Brooklyn CB1 June 2021 item 12 explicitly identifies 254 Kent as 252 Kent."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/252-kent-avenue-brooklyn/4",
+     "use": "StreetEasy 2025 rental at 254 Kent #4 under 252 Kent, confirms three stories and continued residential use."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/252-kent-avenue/model.py",
+   "recipeSha256": "41dd8069e6d2d4aebcb70ed8138c7bfb9186d74d771a73ac76c668c9d48b16ee",
+   "files": {
+    "landmarks/252-kent-avenue.bkm": "fccf12deebc042b5d05b4a2e38eb17ca1913b6515104444cdb070e743ba9e3dd",
+    "landmarks/252-kent-avenue-small.bkm": "764ebbe2cfe9f8f5f38ff6c0e71711e70ac4aaca44986a7c0166e73ce67c8067"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/253-church-street",
    "name": "253 Church Street",
@@ -88085,6 +89898,113 @@
    "files": {
     "landmarks/253-church-street.bkm": "7460db50607c663b1e0e2d1aa8845d0dfc228cd2ff8e2f861dc0a1483a791dd4",
     "landmarks/253-church-street-small.bkm": "7cc48f3ea7eb96fc21704da080d7580a0f04af0071a54ba60d79f3b17677d012"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/253-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "253 Wythe Avenue",
+   "description": "1899 mixed-use corner at Wythe and North 1st. Survey polygon about 99 m², 5.23 m Wythe frontage widening to 6 m over 17.5–17.7 m. In axes rotated -33.75 degrees, command 10 CityGML front corners are displaced about +0.59 m along and -0.67 m across. Registered both roof tiers back to the footprint, dividing near x=2.52 m (11.3–11.8 m main run vs nominal 10.67 m PLUTO depth). Roof planes 8.8 and 3.9 m with estimated parapets to 9.55 m (31.32 ft footprint roof) and 4.22 m. Straight shared lines fitted to tile 7 and 9 faces within 4 cm, retaining the street lines and both higher neighbors. 1.6 m square mask around the target anchor (+0.02,-0.025 m east/north), nearest other anchor over 7 m away. No cuts. Approximate sash sizes, upper return rhythm, coping, minor rooftop boxes, back windows and extension service door. Street photographs establish shop details but do not fully show upper and rear elevations. No sign graphics.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 155998, BIN 3062585",
+     "use": "253 Wythe Avenue, BBL 3023790007. Position, exterior lines, mask and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 155998, BIN 3062585",
+     "use": "BBL 3023790007. Surveyed heights and tier break from tile 3/4_-5 command 10.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023790007",
+     "use": "Address, three floors, 1899 date, mixed use and building depth cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 117820, BIN 3062584",
+     "use": "Wythe party line and adjacent anchor check, tile 3/4_-5 command 7.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 715335, BIN 3062586",
+     "use": "Rear party line and adjacent anchor check, tile 3/4_-5 command 9.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://julianamalta.com/wp-content/uploads/2018/10/gentile-gelateria-best-icecream-ny-juliana-malta20.jpg",
+     "use": "Juliana Malta, 2018. 253 on the white wraparound fascia, separate white residential entrance, three Wythe sash windows, darker front brick versus orange return, lamps and AC."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://julianamalta.com/wp-content/uploads/2018/10/gentile-gelateria-best-icecream-ny-juliana-malta19-768x512.jpg",
+     "use": "Juliana Malta, 2018. Close view of layered white trim and dark metal shade over shop doors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.ctfassets.net/b2bmlns8ky31/4io6BtoV4AuGek1BGwcFTi/20102b9d629fb12cbd4aa581e73296f3/gelateria-gentile-11.jpg?w=800",
+     "use": "The New Brooklyn Times, 2023 feature updated 2026, capture year unknown. Twin metal kickplates and brass pulls below a single transom between brick piers."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.ctfassets.net/b2bmlns8ky31/5eTvxasLc32w3lrU99I8Un/b81ab0b599a8173f514557b421d9c460/gelateria-gentile-13.jpg?w=800",
+     "use": "The New Brooklyn Times, 2023 feature updated 2026, capture year unknown. White painted field on red brick, short bent vent and dark lamp on the return."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://nbktimes.com/en/food-and-drink/gelateria-gentile/",
+     "use": "The New Brooklyn Times, updated 2026. Williamsburg shop identity and 253 Wythe address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/185364/253-Wythe-Ave-Brooklyn-NY-11249/",
+     "use": "PropertyShark, 2026–27 property report. Alternate address 80 N 1st St on the same lot."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York OTI 2024 orthophoto, level 20 columns 308852–308853 rows 394230–394232. Pale narrow corner roof alongside Wythe row, little visible equipment, shadow at the rear transition into lower roofs. No large tower or terrace evident."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/253-wythe-avenue/model.py",
+   "recipeSha256": "06eaeacbac55cc16bbfa54262d7e450179ef9672b748c9c8a1e10e4505bca4a2",
+   "files": {
+    "landmarks/253-wythe-avenue.bkm": "ce1668d663fc79c2bb0b053de99cfccf4aefc0a34642b8554971a5fa43e971a8",
+    "landmarks/253-wythe-avenue-small.bkm": "8f85accdb07103234f293e5ddb898d5f9607c016ffd886fdd3e087c7a07fe2d6"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -89625,6 +91545,92 @@
    "files": {
     "landmarks/265-wythe-avenue.bkm": "e6ef0adf6ea1ddcb6dc5f506d7ff8805a609253dbdff6d77c770cfa40d0278cb",
     "landmarks/265-wythe-avenue-small.bkm": "f0ae0a2c94cbc2a9d4193b59a5afdf668dba3ca5afa523b33acbe84b64dbd68b"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/267-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "267 Kent Avenue",
+   "description": "267 Kent Avenue at South 1st, former industrial building in commercial conversion. The actual ring in the NYC pack projection gives 691.7 square metres, Kent 22.83 m and South 1st 30.06 m, consistent with nominal 75 by 100 ft. Used projected centroid, four corners after collapsing collinear points within 1 cm, rotation -20.9 degrees. Roof 27.1 ft (8.26 m) assigned to partial upper block. Command 39 in 3/4_-6 centered within centimetres of origin, sole anchor in 4 m square. Commands 19 and 25 share east and north edges at tile precision, no CityGML adjustment or cut. Nearest custom building mask over 25 m away. Estimated 4.98 m lower deck, roughly 12 by 10.6 m corner upper floor with diagonal recess, 18.2 m top of blank display including frame (postdates survey). Reconstructed renovated Kent bays, pale finish and dark reveals. Side openings, service shutters, concealed walls, roof ribs, skylights and exhausts are interpretive. Older aerial predates alterations. No advertising reproduced.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 758042, BIN 3335765",
+     "use": "BBL 3023900001. Photogrammetric plan, centroid, orientation, replacement and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023900001",
+     "use": "267 Kent Avenue, 1960, F4, one building, two floors and nominal dimensions.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 rows 394232–394234 columns 308844–308847. Dark ribbed hall with interrupted line of rooflights, small vents and raised southwest corner, bounded north and east by pale roofs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.northshoreneon.com/267-kent-ave/",
+     "use": "North Shore Neon project gallery, address and installation sequence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://b4771155.assetcdn.net/2.0/4771155/wp-content/uploads/2025/06/20250122_192237711_iOS.jpeg",
+     "use": "North Shore Neon, January 22 2025. Scaffold placard 267 Kent Avenue, diagonal steel frame with cross braces, ladders, single heavy mast and stepped upper wall."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://b4771155.assetcdn.net/2.0/4771155/wp-content/uploads/2025/06/20250119_154817605_iOS.jpeg",
+     "use": "North Shore Neon, January 19 2025. South First view during installation shows cantilevered members, open upper corner and retained end pier."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://traded.co/deals/new-york/retail/lease/267-kent-avenue-1/",
+     "use": "Traded / Tri State Commercial Yoga Joint lease at 267 Kent, renovated corner identity."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://d3a6q8f50538y6.cloudfront.net/0oyx21kxsttphj3nvw29213vfp23?content_type=image%2Fjpeg&vercelOptimize=false",
+     "use": "Traded / Tri State Commercial, lease photo, capture year unknown, after January 2025 installation. Kent and S 1st signs, pale panel joints, deep dark ribbed surrounds with transoms, narrow upstairs opening and tall display."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://buildnyc.ai/building/267-kent-avenue-brooklyn-3335765",
+     "use": "2026 alteration and Yoga Joint work on existing two-story building, address and BIN match."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images1.showcase.com/d2/NvnhyDb8kANBpgLhwasLr912ghdYeoHD6z-zOT_Vffs/document.pdf#page=2",
+     "use": "Tri State Commercial leasing description confirms two gates, skylights and partial second floor before fit-out."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/267-kent-avenue/model.py",
+   "recipeSha256": "fc4a5e35db6e570234e891adb27d5337506dfa9c7418af2536e3fce08ba86b5b",
+   "files": {
+    "landmarks/267-kent-avenue.bkm": "6f26c3d49adedbd9696e8d8c9b1a9d6789725e84a39eb77c621d01eca4408d49",
+    "landmarks/267-kent-avenue-small.bkm": "0651472b5286c0854184ae9a86a71c41382eedb0c8b7edb836e4afeb23edb46c"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -92261,6 +94267,104 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/291-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "291 Wythe Avenue",
+   "description": "291 Wythe Avenue at South 1st. BIN 3062898, DOITT 527458, BBL 3024040010. Survey trapezoid about 148 m², 9.00 m on Wythe narrowing to 5.98 m over 19.72 m at -18.64 degrees. Main roof 9.83 m and wing 4.0 m, maximum 10.36 m including estimated flashing. Tile 3/4_-6 command 12 has both roofs shifted roughly +0.4 m along and -0.84 m across the lot. Registered the split at 11.45 m from Wythe using CityGML, short of nominal PLUTO 40 ft. Kept street lines, adjusted southern wall about 0.01–0.03 m inward to meet the 12.3 m tall command 11 from local (-9.19,-3.77) to (2.26,-3.785). No cuts. Only command 12 anchored at local zero within 1.6 m square. No custom or planned adjoining mesh. Current residential use, with historic bay pattern interpreted from municipal tax photos. Survival of historic trim, ground openings after alterations, colors, floor divisions, parapet profiles, vents and chimney uncertain. Former commercial corner simplified to divided residential glazing. Concealed walls plain.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 527458, BIN 3062898",
+     "use": "BBL 3024040010. Photogrammetric outline, centroid, orientation and 32.235 ft roof.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 527458, BIN 3062898",
+     "use": "Roof split and heights in tile 4_-6 command 12, registration and replacement anchor.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3024040010",
+     "use": "Address, 1910 date, three floors and three residential units. Check main depth.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 379394, BIN 3062897",
+     "use": "Check party line against generated neighbor at command 11.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0010.jpg",
+     "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 10 board confirms corner. Three Wythe bays, paired South 1st center sash, bracketed cornice, former corner shop and low extension."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0009.jpg",
+     "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 9 view includes right side of 291 with paneled double door, transom and belt next to higher stoop."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0011.jpg",
+     "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 11 view shows end of lot 10 wing with divided window and stepped coping. Former neighboring house absent in 2024."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 north-up level 20 rows 394235–394237 columns 308849–308851. Tan main and lower east roofs with scattered pale fixtures, larger projection along north edge, adjacent dark roof south and gap east."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/185736/291-Wythe-Ave-Brooklyn-NY-11249/",
+     "use": "South 1st alias 60–66 is an address range, individual door numbers unconfirmed."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/291-wythe-avenue-brooklyn",
+     "use": "Building name and three-family residential use."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://newyorkdaily.net/building/bin-3062898",
+     "use": "Existing walk-up with alteration filings under target BIN."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/291-wythe-avenue/model.py",
+   "recipeSha256": "d67e6b11d6bca836fb1b5aea411fae23c37351b02c49bb83a659a5b41fe35f97",
+   "files": {
+    "landmarks/291-wythe-avenue.bkm": "181c91ebcc81b278bbe26c85bb54f274f850985ede50be0ee3a20479a092659e",
+    "landmarks/291-wythe-avenue-small.bkm": "b29592a0fc4520ab801a0566064df7b18e2fdcf1a605548b1f541f63e1274344"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/293-livingston-street",
    "audited": "2027-01-02",
    "name": "293 Livingston Street",
@@ -92465,6 +94569,128 @@
    "files": {
     "landmarks/295-livingston-street.bkm": "75ddffd8d9c7b8d128fa7ed6171f449c537fae4f98ddd86879373ee3059bf13d",
     "landmarks/295-livingston-street-small.bkm": "6105c3e062be02c73ab2cb6f91df05ba078303c0ac96fc939469b08c237ca7a9"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/296-wythe-avenue",
+   "audited": "2027-01-02",
+   "name": "296 Wythe Avenue",
+   "description": "Single full Wythe frontage between Grand and North 1st. Computed in pack metres from 5zhs-2jue vertices, 68.806 m on Wythe at 50.649 degrees north of east, 10.15 m on Grand and 26.45 m on North 1st. 22.25 m high roof. PLUTO gives six floors and 2021, footprint records construction in 2023. Estimated 4.5 m shops, 3.55 m apartments, stepped terraces, projecting piers, glazing divisions, balcony stacks, entrances, rear court over base, access houses and grouped machinery. Individual rear openings, rooftop heights and setback depths uncertain. No artwork. Mask 2 m square at command 119 anchor within 3 cm of origin. Retain shared 23.12 m survey line from (-7.36,13.20) to (6.83,31.45) east/north for planned 66 North 1st. Current command 36 projects about 12.1 square metres over it, endpoints displaced (+0.09,-0.91) and (-0.04,-0.78) m. No cuts. At Grand fit command 26 corner within 0.03 m to remove 0.07 square metre quantization overlap, keep surveyed bend beyond. Command 27 clears rear jog by about 0.03 m. No existing custom masks within 20 m.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1300641, BIN 3429536, BBL 3023780021",
+     "use": "5zhs-2jue object 1087603. Placement, full plan, anchor mask, 73 ft roof and 2023 construction record.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023780021, BIN 3429536, DOITT 1300641",
+     "use": "64uk-42ks Brooklyn block 2378 lot 21. Address, one building, six floors and D6 use.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 102325, BIN 3062566",
+     "use": "66 North 1st shared surveyed edge check, tile 4_-5 command 36.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 102325, BIN 3062566",
+     "use": "Generated roof offset comparison at planned adjoining wall only.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 283287, BIN 3062569",
+     "use": "Fit short rear edge at Grand against command 26.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 21278, BIN 3062570",
+     "use": "Check clearance at rear jog against command 27.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://rennit.nyc3.cdn.digitaloceanspaces.com/images/listings/5785419042/large_3.JPG",
+     "terms": "reference-only",
+     "use": "Rennit NYC listing 10461, year unknown. North 1st street sign, wrapped glass corner, paired three-level balcony stacks on both fronts, shorter section at red brick neighbor."
+    },
+    {
+     "kind": "reference",
+     "url": "https://rennit.nyc3.cdn.digitaloceanspaces.com/images/listings/5785419042/large_4.JPG",
+     "terms": "reference-only",
+     "use": "Rennit NYC listing 10461, year unknown. From Grand, three floors at front corner stepping up along Wythe, white brick fins, dark spandrels, metal guards, divided glass shops and paired doors."
+    },
+    {
+     "kind": "reference",
+     "url": "https://images.crexi.com/lease-assets/734330/fc03784ece2d4f7da445458a5bc9bb1b_3000x2000_resize.jpg",
+     "terms": "reference-only",
+     "use": "Crexi 734330, year unknown. Larger view of same Grand photograph for black transoms, dark plinths and thin concrete balcony plates."
+    },
+    {
+     "kind": "reference",
+     "url": "https://rennit.nyc/commercial/wythe-ave/10461",
+     "terms": "reference-only",
+     "use": "Rennit identifies these street photos as 296 Wythe commercial with Grand and North 1st returns."
+    },
+    {
+     "kind": "reference",
+     "url": "https://newyorkyimby.com/2022/10/286-wythe-avenue-nears-completion-in-williamsburg-brooklyn.html",
+     "terms": "reference-only",
+     "use": "New York YIMBY 2022 identifies 286 Wythe development on this block with white brick and dark spandrels."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.propertyshark.com/mason/Property/185344/296-Wythe-Ave-Brooklyn-NY-11249/",
+     "terms": "reference-only",
+     "use": "PropertyShark lists 286–306 Wythe address range for 296 Wythe."
+    },
+    {
+     "kind": "reference",
+     "url": "https://streeteasy.com/building/286-wythe-avenue-brooklyn/4a",
+     "terms": "reference-only",
+     "use": "StreetEasy apartment listing uses 296 Wythe under 286 Wythe address alias."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI 2024 orthophoto level 20 columns 308849–308853 rows 394229–394233. White roofs, gray and green street terraces, central equipment rows, deep shadow at rear and straight junction with North 1st neighbor. Qualitative only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/296-wythe-avenue/model.py",
+   "recipeSha256": "12ba7a51f64af9fcf16689ee11240a39a846d01ed829d8c101d38bc7b9273dee",
+   "files": {
+    "landmarks/296-wythe-avenue.bkm": "c21e6920da2db759219efbf29d1b6fb48ae9b9e079119068b0b39b5fc22c0bf3",
+    "landmarks/296-wythe-avenue-small.bkm": "04f9ee983d75b8b2b9da481d328a8bcb88c8469f827c24e8f2c23ebd91a4b379"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -101385,6 +103611,104 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/390-berry-street",
+   "audited": "2027-01-02",
+   "name": "390 Berry Street",
+   "description": "390 Berry Street (also 83 South 8th), four-storey 1920 office building per PLUTO. NYC photogrammetric outline projected in pack metres, 28.16 by 24.04, east edge 8.13 degrees east of north. Preserve the footprint including the west join, fitting the southern 8.64 m to command 287 at x -14.053 to -14.088 (within 3 cm). CityGML is shifted about +0.26 east and -0.90 north in building axes. Recenter its tiers to footprint, with main parapet 17.6 m, SE tower 20.7 and NE bulkhead 20.4, in preference to single 53.28 ft (16.24 m) footprint height. Planned 84 Broadway shares y 12.02. Its generated 6.6 m wing reaches y 11.11–11.13, a temporary 0.89–0.91 m intrusion left intact pending replacement. Only 288 anchor (0.02,-0.03) in central mask, west and north anchors (-16.88,-7.68) and (4.37,28.75) excluded. No cuts. Estimated masonry relief, bay and floor spacing, blank infill, canopy, ramp, railings and plant. Unseen back and party faces simplified. Photo observations only, no tracing, lettering or image assets.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 362608, BIN 3059507, BBL 3021300021",
+     "use": "Survey polygon, placement, mask and nominal roof.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3021300021",
+     "use": "Office class, address, four floors and year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 362608, BIN 3059507, BBL 3021300021",
+     "use": "CityGML tiers and registration via tile 4_-7 command 288.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 169542, BIN 3335293",
+     "use": "84 Broadway shared north boundary.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 169542",
+     "use": "Temporary intrusion of 84 Broadway wing at command 399.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 571043, BIN 3059508",
+     "use": "West party line fit at command 287.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static1.squarespace.com/static/645eb5e3aa582c43a05b9f62/t/646de4944c833f6b394c4a76/1684923540724/390%2BBerry%2BStreet%2B-%2BSRE%2BSetup%2B5.24.23.pdf#page=1",
+     "use": "Sloan Real Estate 2023 leasing sheet, corner photo. Berry and South 8th signs and 390 entry, pale two-storey base on Berry, brick side with ramp and green canopy, paired and triple arches, raised corner crown."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static1.squarespace.com/static/645eb5e3aa582c43a05b9f62/t/646de4944c833f6b394c4a76/1684923540724/390%2BBerry%2BStreet%2B-%2BSRE%2BSetup%2B5.24.23.pdf#page=2",
+     "use": "Sloan Real Estate 2023, Main Entrance photo. Number 390 above projecting dark metal and glass hood, double doors, rusticated piers, paired round heads and wide segmental triplet above."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto z20 columns 308845–308847 rows 394254–394256. Light flat roof, southeast square tower, northeast raised equipment area, central line of equipment, north wing and narrow west court."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/182020/390-Berry-St-Brooklyn-NY-11249/",
+     "use": "PropertyShark property report, 390 Berry also listed as 83 S 8th, identity check only."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/390-berry-street/model.py",
+   "recipeSha256": "655bb671b00b078f15464d5b5d0ab037045aaca95eb0d15f543cf3ec98a412f8",
+   "files": {
+    "landmarks/390-berry-street.bkm": "6767294ec65e1ca91354d75ef00a4954e1a5360429f2b55c98b90900226f247e",
+    "landmarks/390-berry-street-small.bkm": "0fcedce499d66f755efc38bb41ce875cf8edce93804496ea1d1996ce5f2930f7"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/390-fulton",
    "name": "390 Fulton Street",
@@ -101458,6 +103782,101 @@
    "files": {
     "landmarks/390-fulton.bkm": "2932773a458282911548ec2a7f62131d135d6558e6c08927926140663735458c",
     "landmarks/390-fulton-small.bkm": "92a10ed195fd2c4f86962b6c23ad01391501c233aba87b94a1defc0c9627d7e6"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/390-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "Kent Avenue Shops",
+   "description": "Kent Avenue Shops, 390 Kent Avenue. Only the 1953 municipal workshop south of the bridge, excluding the separate gabled bridge shop and future housing proposal. Six footprint corners at -18.780606 degrees, 107.02 m on Kent by 30.82 m, widening to 38.50 m for the southern 38.54 m. PLUTO building frontage of 423 ft disagrees with the surveyed outline, so the photogrammetric outline governs. Tile lower roof shifted back about 0.41 m west and 0.83 m north in building axes to match it, carrying the 15.5 by 46.15 m office along. CityGML tiers 8.7 and 11.7 m including estimated coping, versus footprint roof 11.53 m. Vent caps reach 12.34 m. Command 1 anchor within 0.02 m of origin, isolated 4 m square mask, no shared wall or cut. Dark replacement sashes follow the later Broadway view. Bay spacing, service doors, entrance shelter interpretation, unseen north and west openings, vents, air conditioners and parapet sections are estimates.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 813839, BIN 3063635",
+     "use": "BBL 3024670001. Photogrammetric outline, position, 1953 construction and 37.844 ft roof check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 813839, BIN 3063635",
+     "use": "Registered roof tiers and replacement anchor, new-york level 3 tile 3_-6 command 1.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3024670001",
+     "use": "390 Kent Avenue, Brooklyn block 2467 lot 1. Check E1 use, two floors, year and 2009 alteration.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/kentavenue/06-16-07/19s6thst-broadwaywest.jpg",
+     "use": "Bridge and Tunnel Club, June 2007. West side of Kent between South 6th and Broadway. South service yard, rolling shutters with projecting hoods, pale lower wall, brick and high glass block."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.flickr.com/photos/73452868@N04/7940398896/",
+     "use": "quiggyt4, Kent Avenue protected bike lane, uploaded 2012 (camera date 2010 uncertain). Looking north at Broadway to Williamsburg Bridge. Red brick on concrete, long divided dark high windows returning at south corner, exposed utility boxes and conduit."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.flickr.com/photos/nycmayorsoffice/54811984260/",
+     "use": "Michael Appleton, NYC Mayoral Photography Office, September 2025 via 6sqft. River side flat dark membrane, light coping, red brick raised offices with three-part and narrower windows and through-wall AC. Separate pitched shed under bridge."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.flickr.com/photos/cyberenvironmentalism/3938190153/",
+     "use": "Gregory Donovan, 2009. Bridge Painting sign also uses 390 Kent at the adjacent fenced bridge facility. Pitched roof distinguishes that structure from the assigned flat-roof shops."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "City of New York, NYC OTI 2024 orthophoto level 19 columns 154418–154420 rows 197123–197126. Central raised rectangle, dark perimeter roof with sparse vents, narrow linear feature along Kent, wider south wing, clear paved yards and separate bridge building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/html/records/pdf/govpub/829ad11_03u.pdf#page=215",
+     "use": "NYC DCAS FY 2004 AIMS text. Asset name Kent Avenue Shops and address."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/186642/390-Kent-Ave-Brooklyn-NY-11249/",
+     "use": "2026–27 listing for DFMCS Central Repair Shop, alternate addresses 374–394 Kent and 2–20 South 6th. Identity only."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://edc.nyc/press-release/city-announces-progress-creating-nearly-10000-new-homes-city-owned-sites",
+     "use": "NYCEDC 2025 redevelopment announcement. Proposed housing distinct from existing facility."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/390-kent-avenue/model.py",
+   "recipeSha256": "61baba112d7e464b98e3077d5d1a1f0c13017bb02aea99b2e74cce3356c5b5b3",
+   "files": {
+    "landmarks/390-kent-avenue.bkm": "c0244982ff8029588ef271982c1e9ffb9f405263132e12985f8c1c3d4494766e",
+    "landmarks/390-kent-avenue-small.bkm": "2d6b482481280ce4bd650ceeb4e473726cb2b7cdf688ae110556cab8c5bb1246"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -105665,6 +108084,110 @@
    "files": {
     "landmarks/428-west-14th-street.bkm": "94e9691226e2b5da39f6ff728fbbaf96c764833c41e4334d3853c1d26dac39d3",
     "landmarks/428-west-14th-street-small.bkm": "402832169258d4938116c8a7f61e76af7f96733bea59eb84d444fb8faa30166b"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/429-kent-avenue",
+   "audited": "2027-01-02",
+   "name": "The Oosten",
+   "description": "One full block, The Oosten (Oosten Condominium), 429 Kent Avenue including 60 South 8th Street. NYC polygon in pack metres is 7683 m², sides from SW 96.89, 72.49, 113.32 and 75.17 m, north edge bearing 8.72 degrees south of east. The 5 m square mask takes only command 26 (anchor within 0.02 m of centroid, nearest other generated anchor about 64 m, closest custom mask 35 m away). Freestanding, no boundary shifts or cuts. Use published 75 ft (22.86 m) as main roof over seven street levels and estimate a partial eighth to 26.32 m. PLUTO's nine floors and 2009 date disagree with exterior evidence, footprint year 2015 and 2016 completion photography. No CityGML tier in lookup. Interior court 64 by 32 m, landscaping, projecting fins, bay spacing, door positions, penthouse setbacks, guards and mechanical screens are original approximations. Small terrace furnishings and pool omitted. Photographs used only for visual understanding. Mechanical crown maximum 26.43 m at both levels. Close 9712 triangles and 6832 compressed bytes, overview 3268 triangles and 3241 bytes.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1264364, BIN 3396741",
+     "use": "NYC building outline, centroid, mask and 75 ft roof. Checked against level 3 tile 4_-7 command 26.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3021357508",
+     "use": "Brooklyn condo lot address, building and dwelling counts and floor count cross-check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/oosten-condominium",
+     "use": "StreetEasy, current listings checked 2027. Oosten, 216 units, eight stories, both 429 Kent and 60 South 8th."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.homes.com/building/the-oosten-brooklyn-ny/b-kfnmbcv7w9qr2/",
+     "use": "Homes.com building profile, undated. Kent lobby and South 8th secondary entrance."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://northgatereg.com/properties/429-kent-avenue/",
+     "use": "Northgate 2023 property profile. Former lot 35 and four bounding streets including Wythe and South 9th."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.fieldcondition.com/blog/2016/10/27/oosten",
+     "use": "Field Condition 2016 construction visit identifies corners, materials, address and two lobbies."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413587916-18U3MQYV2LSPRYIT16D0/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. Kent and South 8th glass corner with projecting roof cap and glass guard."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413648958-RE7VCDQ4H0DPWV7WP6W5/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. South 9th paired punched windows in reddish masonry alternating with four-storey divided glass projections."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413625263-XIAVG8PMHMV6YN3X8ALX/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. SE six upper glass tiers, dark fascia over brick plinth, roof setback."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413675777-8JQXDBR8RDSU2G5U7KY9/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. Wythe end bronze vertical casing and thin glass parapet."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413697609-ISI2QMT8HO60ZJ2WBLMM/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. Lobby dark portal with paired glazed doors."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1477413740751-E3NAFYQGB54R7WPNWK2E/image-asset.jpeg?format=1000w",
+     "use": "Field Condition, 2016. Court has pale masonry, repeated glass bays and planted center."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 NYC Orthos, level 19 rows 197127–197129 columns 154419–154421. Tapered full block around open garden. Pale roof suites north, rows of transverse equipment screens north and south, open end decks and shorter screens on both avenue wings."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/429-kent-avenue/model.py",
+   "recipeSha256": "d0aafb64abdcb0c39b9ad25678e1fda63527bbdb1aac3bb0c93f5a11fcafda11",
+   "files": {
+    "landmarks/429-kent-avenue.bkm": "4188f4caefce06c0c0753e8a94492c1b79d5d4588f34c0a95777e0f5bae0e528",
+    "landmarks/429-kent-avenue-small.bkm": "efa4f710b0afb2a190335ef3e124740e3c279c49c7434b3b74b8bb3ef90ed1d1"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -116194,6 +118717,86 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/52-north-1st-street",
+   "audited": "2027-01-02",
+   "name": "50 North 1st Street",
+   "description": "50 North 1st Street (50 North First, 50 N 1st), PLUTO label 52 North 1 Street. One 46-unit seven-story building. NYC records give 2008, CityRealty reports later completion. Survey centroid and outline in street axes rotated -32.95 degrees, about 31 by 36.5 m with open west court. 82.55 ft nominal roof (25.16 m). Tile 3/4_-5 anchor within 0.04 m of origin, isolated by 4 m square. CityGML corrected about -0.63 x and +0.71 y from rear corners to NYC footprint. Front and garden wings have 18.75/18.85 m terraces (simplifying 17.7–19 m faces), 22/22.2 m seventh floors and 24.9/25.1/25.8 m cores, connected at 3.7 m. Minor squaring of jogs, upper returns and balcony recesses estimated. West generated 105 face from (-15.57,3.52) to (-14.77,15.96) intrudes about 0.66 m. Fit lower west flank at x -15.46 to -14.70 up to 13.55 m above the 13.2 m neighbor, retain full upper outline and street line. No cuts or adjoining pending/custom meshes. Fenestration away from street, equipment locations and counts, rails, colors and opening depths estimated. Photos for visual facts only.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+     "use": "Outline, placement, nominal height and replacement.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+     "use": "CityGML tiers, connector and anchor in 3/4_-5 command 38.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "DOITT 1190187, BIN 3062564, BBL 3023780011",
+     "use": "Lot label, story count, unit count and year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 829865, BIN 3335757",
+     "use": "Check west wall contact against command 105.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.livingny.com/api/media/50-north-1st-0.jpg",
+     "terms": "reference-only",
+     "use": "Living New York, 50 North 1st project exterior, capture year unknown. Number 50 beside glazed lobby, dark garage to viewer right, broad central brick spine, paired balcony stacks with flush second floor."
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5d/5d8794b0cca91a012f14524f3d73cde65d39958f/50-north-1st-street.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty, 50 North 1st Street, page updated 2026, photo year unknown. Oblique street view shows staggered tall end windows, dark spandrels, brick balcony edges, glass guards and cut-back top floor."
+    },
+    {
+     "kind": "reference",
+     "url": "https://streeteasy.com/building/50-north-1-street-brooklyn/5m",
+     "terms": "reference-only",
+     "use": "StreetEasy 2026 rental history confirms current street address, seven floors and 46 units."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "City of New York OTI 2024 orthophoto level 20 columns 308848–308851 rows 394228–394231. Paired transverse roofs, central open court, light terraces, raised cores and equipment clusters toward ends. No imagery traced, measured or reproduced."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/52-north-1st-street/model.py",
+   "recipeSha256": "d52734ace24a9039aec5d234dc4ee5b65fc2581a0b7a8ccac5b50325645b2574",
+   "files": {
+    "landmarks/52-north-1st-street.bkm": "fb24d472203c774b8837f57a8fc72986283c29398ba1fe3b02b84bbb46e6264a",
+    "landmarks/52-north-1st-street-small.bkm": "892b41aee8d5fe54a6ba4cb6e179619d7b60329cc78a085c301098ae310c1b28"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/52-walker",
    "name": "52 Walker Street",
@@ -119557,6 +122160,89 @@
    "files": {
     "landmarks/549-broadway.bkm": "421a80f7c35a244531d5975a6b351aa2aea5277becbe3c199f6897adb665ea1a",
     "landmarks/549-broadway-small.bkm": "b949696337326149096820be39171f485ff67d56ec6ca300f52cb2cf0fa65672"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/55-berry-street",
+   "audited": "2027-01-02",
+   "name": "Berry Street Lofts",
+   "description": "Berry Street Lofts, 55 Berry Street, also 120–126 North 11th Street. NYC footprint in pack metres, about 1168 m², 29.56 by 29.98 m main block plus notched one-storey extension to 47.43 m depth. Local +X runs 39.01° south of east. Removed redundant nearly collinear points. CityGML shifted about +0.67 X and -0.63 Y against that outline, so moved its tiers back onto the footprint. Used 5.2 m garden roof, 26.2 m main roof (footprint reports 84 ft or 25.60 m), 28.6/29.3/29.7 m heads and 28.9 m L-shaped plant. East return alongside tile 5_-5 command 95 remains plain through its 21.5 m roof with about 0.02 m clearance. South low wing clears command 91 by 0.66 m. No cuts. Only command 67 in 5_-4 has its anchor in the small central mask. PLUTO gives 1900 and alteration 2005, accounts also give 1910. Design estimates include bay counts beyond the photographed sections, divisions, ornament, palette after reported 2021 work, hidden elevations, stack position and height, screens, deck partitions, planting and small plant. No photo dimensions used. Five broad bays per street face and a 31.05 m stack top are estimates. Both meshes keep that height and the same room sampling. Close 7653 triangles / 6416 compressed bytes, overview 2535 / 3569. All seven preview images reviewed. Corner, cornice, window grids and podium read in daylight. A tree partly screens the canopy. Orbit retains individual lit bays and uncut adjacent roofs. North-up comparison supports the stepped mass and division of terraces, with simplified mechanical equipment and uncertain details in garden shadow.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1115215, BIN 3388496",
+     "use": "Survey perimeter, center, orientation and 84 ft roof cross-check for 55 Berry Street.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 1115215, BIN 3388496",
+     "use": "Registered roof tiers and bulkhead plans from tile 5_-4 command 67.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3022977501",
+     "use": "Brooklyn lot 7501 block 2297, address, six floors, residential units and alteration year.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/1/1c/1c1367c6b71b320158b2a83f07ef3f0f4f070f8f/berry-street-lofts-55-berry-street-00.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty, Berry Street Lofts gallery, capture year unknown, reviewed 2027. Street elevation with paired bays of five white-framed lights in three tiers, buff brick spandrels, corbels and cornice below the sixth floor, low vents and individual doors."
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/01/018b457ca56462006b55183cd25564075701ebc0/berry-street-lofts-55-berry-street-10.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty, Berry Street Lofts gallery, capture year unknown, reviewed 2027. Number 55 visible on suspended glazed canopy over double doors, framed portal, twin lamps, pots and wide adjacent factory windows."
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/7/7b/7bfef0f555d313c5a4ab701de87d1f4e13df4d53/berry-street-lofts-55-berry-street-12.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty, Berry Street Lofts gallery, capture year unknown, reviewed 2027. Garden view back to triplets of separate windows, broad blind bay beside red cylindrical stack, timber pergolas and planters."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.cityrealty.com/nyc/williamsburg/berry-street-lofts-55-berry-street/review/43969",
+     "terms": "reference-only",
+     "use": "CityRealty, reviewed 2027. Corner alias, six floors, second floor garden, brick smokestack and conversion history."
+    },
+    {
+     "kind": "reference",
+     "url": "https://streeteasy.com/building/berry-street-lofts",
+     "terms": "reference-only",
+     "use": "StreetEasy, reviewed 2027. Condominium identity, 2026 transactions and reported 2021 facade and window renewal."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI 2024 orthophoto, level 20 columns 308872–308875 rows 394213–394216. Pale subdivided terraces on square corner mass, scattered white enclosures, narrow equipment strip and circular feature near rear. Shaded lower wing, separate nearby roofs."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/55-berry-street/model.py",
+   "recipeSha256": "290e1f4dc75033c8141140758274b125ffca336e149ff25623fe5ff32cf98b1e",
+   "files": {
+    "landmarks/55-berry-street.bkm": "12447b3ee7141dd0a62e01eed3a8f6a25ea92ece49f6c7b77efaeabc4cff4246",
+    "landmarks/55-berry-street-small.bkm": "3fef3ecbe5f63e9601d27be87c313bfbd8dc192c5f62e12f224bb85fd90eebb1"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -122949,6 +125635,119 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/60-broadway",
+   "audited": "2027-01-02",
+   "name": "The Gretsch Building",
+   "description": "The Gretsch Building (factory No. 4), 60 Broadway, Brooklyn. One 1916 industrial block with ten original levels and two setback residential floors. NYC BUILDING corners in city metres simplify to 77.98 by 23.09, rotated -8.564 degrees. Tile 3/4_-7 command 282 is offset about +0.25 along and -0.90 across in local axes. Recentered CityGML tiers on the footprint. Both meshes retain x=38.99 above 23.65 m (estimated joint limit just below the 23.7 m roof in command 399). Below that height the east wall follows the independent 84 Broadway custom sections at z=1.82 through 15.34 m. From rear to street, x=39.225, 39.255, 39.233, 39.220, 38.990 at y=-11.545, -6.41, -1.165, 10.65, 11.545. This closes a 23–28 cm registration gap to within 19 mm while clearing the placeholder core and tapering to the frontage. The 6.6 m rear wing ends south of y=-16, outside the joint. No cuts. The 5 m square mask takes only anchor 282 at local zero, excluding 399 at (44.29,-8.68). Survey main deck 44.8 m, east return 48.6, setbacks 49.4 and 53.8 (footprint roof 173 ft or 52.73 m), service volumes 50–58.8 m. Simplified minor notches, vents, terrace edges and rear projections. Tank form within highest tier, floor spacing, relief, finials, slate blue finish, shop divisions and obscured rear and side windows are estimates. Both scales retain room choices and roof profile. No graphics or lettering.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 917712, BIN 3059506",
+     "use": "BBL 3021307501. Placement, Broadway frontage and party line, mask and 173 ft roof check.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3021307501",
+     "use": "60 Broadway, 1916, one building, twelve floors and residential conversion.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 917712, BIN 3059506",
+     "use": "Tile 4_-7 command 282, roof levels and terrace setbacks registered to footprint.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 169542, BIN 3335293",
+     "use": "84 Broadway common line, east neighbor only.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 169542, BIN 3335293",
+     "use": "Check adjoining generated wall and anchor in command 399 only.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://brickandmortar.resoftsys.com/assets/uploads/property_images/60_broadway_4q_14.jpg",
+     "use": "Brick & Mortar via David Francis New York, October 2025 EXIF. Number 60 in glass beneath central bracketed lintel, flanking shop grids, horizontal rustication and divided pale sashes."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://d2787ndpv5cwhz.cloudfront.net/73e16a7b2ced65aee92f20406dc0e7e8e143a237.jpg",
+     "use": "Compass, The Gretsch, photograph undated. Berry Street approach shows the lighter upper east return above a separate rounded ochre neighbor, rooftop cylinder and pedimented corners."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://2.bp.blogspot.com/-8OIKgRJ_niM/UKmfwygTFoI/AAAAAAAAAGo/Js36rHt7jMc/s1600/60Broadway-TheGretsch.jpg",
+     "use": "Eric’s Building Blog, November 2012 publication. Broadway pier rhythm, split narrow lights, parapet finials and dark paint."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/559b3d1fe4b0167e53053fa2/1440104283042-DL25CWADEVPLBH76OAZX/RVH-1014_04.jpg",
+     "use": "Not So Modern Drummer walking tour, historic image undated. Original factory identification and Wythe end with two central pairs."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/22910161/60-Broadway-Brooklyn-NY-11249/",
+     "use": "The Gretsch, alternate frontages 54–82 Broadway and 409–415 Wythe Avenue, conversion with two added levels."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/the-gretsch",
+     "use": "Continuing residential identity and former ten-story musical instrument factory at 60 Broadway."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC Office of Technology and Innovation, 2024 orthophoto, level 20 rows 394251–394255 columns 308843–308847. North-up qualitative check of long south-side block, open west terrace, stepped pale central roof, round tank, paired rear units and separate rounded eastern building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/domino_sugar/08_feis.pdf#page=16",
+     "use": "NYC Planning historic resources, factory No. 4 identification, block and square parapet pinnacles."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/60-broadway/model.py",
+   "recipeSha256": "e645784f1ba6138a2be00c3180f7a1d09d18d54a9079d7f2be279554bb01301a",
+   "files": {
+    "landmarks/60-broadway.bkm": "7543ca17fd6ffd6d4bafec247f7f9962ff9c33de692bcbf709c0632ff9cefd2e",
+    "landmarks/60-broadway-small.bkm": "5be2323be3fe3412055b4e08fc0da75b187158b608e5a7268469d3380aa089c0"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2027-01-01",
    "id": "new-york/60-greene-street",
    "name": "60 Greene Street",
@@ -125110,6 +127909,98 @@
    "files": {
     "landmarks/66-madison-avenue.bkm": "af64541ad6257c37d4b714b9d8d3b5103ae8dbcdc51017a8b6ed325dd59b19e6",
     "landmarks/66-madison-avenue-small.bkm": "4f12788ecedafbc68e1eac5bbaed63ab77837d154e9df52f9b194c948566c3ae"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/66-north-1st-street",
+   "audited": "2027-01-02",
+   "name": "Factory Lofts",
+   "description": "Factory Lofts, 66–68 North 1st Street. Five residential floors following PLUTO and the roof steps, with loft-height openings and roof access (CityRealty counts six). Eight footprint corners in city metres rotated into a frame at -37.86 degrees, frontage 14.48 m, shared side 23.12 m, rear projection 7.45 m wide. Footprint roof field 67.79 ft (20.66 m) is a check only. Prefer matched CityGML elevations 19.5, 23.4 and 26.5 m. Generated east face sits 0.42–0.63 m too far toward Wythe, rear about 0.68 m too far back. Fit outer walls to footprint at both levels, shift internal roof features roughly -0.53,+0.68 m locally. Command 119 generated wall clears shared line by 0.03–0.04 m with zero area intrusion. Keep that line for planned 296 Wythe, no clipping. Two metre square mask covers only command 36 at about 0.02 m from origin. Estimate brick cornice at 14.41 m, fourth floor recess, loft spacing, framing, terrace guards, yard openings and finishes. Interpret surveyed high core as stair enclosure and lower plant stand with an illustrative condenser bank, retaining peak. Photos used for qualitative facts only.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 102325, BIN 3062566",
+     "use": "Photogrammetric perimeter, registration, roof comparison and base BBL 3023780017.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023787501",
+     "use": "One building, 66 North 1 Street, five floors, 21 apartments, 1910 with 2006 alteration field.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 102325",
+     "use": "CityGML tiers, roof core and setback from 3/4_-5/36.",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1300641, BIN 3429536",
+     "use": "Check only the shared line with planned 296 Wythe Avenue, command 119.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/04/042c921b83afc98d6c53a95e736560c29a2db7bb/factory-lofts-66-north-1st-street-00.jpg",
+     "terms": "reference-only",
+     "use": "CityRealty Factory Lofts photo 00, capture year unknown. Entrance marked 66 right of center in silver paneling, upper and lower glazing at base, shallow then round heads in two groups of three, anchor plates, toothed brick cornice and pale addition."
+    },
+    {
+     "kind": "reference",
+     "url": "https://80snyc.bdon.org/photos/3/02378/0017.jpg",
+     "terms": "reference-only",
+     "use": "NYC Department of Finance tax photograph via 80s.nyc, 1980s, exact year unknown. Brooklyn block 2378 lot 17, 68 North 1st caption partly cropped. Oblique view confirms three-story masonry factory shell, upper window rhythm, projecting roof edge and former large loading openings before conversion."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.condobooknyc.com/buildings/66-68-north-1st-street-brooklyn-cd070264.html",
+     "terms": "reference-only",
+     "use": "Condo Book, plan CD070264 (2007), combined 66–68 North 1st name."
+    },
+    {
+     "kind": "reference",
+     "url": "https://serhant.com/properties/66-n-1st-street-1a-brooklyn-ny-11249-rls10960803",
+     "terms": "reference-only",
+     "use": "SERHANT listing 1A, former Newco Ironworks, Factory Lofts conversion and vertical extension."
+    },
+    {
+     "kind": "reference",
+     "url": "https://www.cityrealty.com/nyc/williamsburg/factory-lofts-66-north-1st-street/43831",
+     "terms": "reference-only",
+     "use": "CityRealty, current name, address and 21 homes, alternative story count."
+    },
+    {
+     "kind": "reference",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "terms": "reference-only",
+     "use": "NYC OTI NYC Orthos 2024 level 20 columns 308849–308852 rows 394229–394231. North-up check of skew frontage, notched street terrace, central equipment cluster, gray rear deck and projecting tail between adjoining roofs."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/66-north-1st-street/model.py",
+   "recipeSha256": "75e258dc15a105482f6fb96201d7c99a331cc884e6bfa0ebc4c30248d74f210b",
+   "files": {
+    "landmarks/66-north-1st-street.bkm": "2e87397f598e277dd39efaded6ae1d680580fdd7137f2ec60fbdc94d6da83990",
+    "landmarks/66-north-1st-street-small.bkm": "f2cb54acbb09bf8f4300076c7d174f5f2dfc6e78bd608c870837a76c5226784a"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -130715,6 +133606,95 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/76-north-4th-street",
+   "audited": "2027-01-02",
+   "name": "Lewis Steel Building",
+   "description": "Lewis Steel Building, 76 North 4th Street, Brooklyn. NYC footprint projected in pack metres and rounded to 136.88 by 17.79 m, local X from Berry to Wythe at 140.755 degrees. Tile 5_-5 command 230 has the same four corners within 5 cm and an anchor within 4 cm of center. Only that anchor falls in the 4 m square mask. No adjacent custom or planned mesh. Rear command 585, 6.4 m tall, runs from local X -68.47 to -0.43 at Y 8.909 to 8.891. Used Y 8.89 instead of 8.895 throughout, a 5 mm rounding adjustment at both levels, no cuts. NYC roof 58.72 ft (17.90 m) used for principal roof. Estimated 14.2 m brick shoulder, 21 m fifth floor peaks. PLUTO lists five floors, 83 residences and 1951, footprint lists 2015, history describes an older factory conversion. Estimated structural rhythm, lobby, window subdivisions, rear and Wythe elevations, slopes, roof rooms, mechanical and deck details. Street numbers checked via building and tenant listings. Original simplified geometry, no signs reproduced.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 216118, BIN 3062364, BBL 3023507502",
+     "use": "Photogrammetric perimeter, placement, mask and roof height.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023507502",
+     "use": "Brooklyn lot label, single building, floor count and residential unit check.",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1262910, BIN 3418134",
+     "use": "Rear low neighbor, tile 5_-5 command 585 shared edge check only.",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.lewissteelbuilding.com/",
+     "use": "Building leasing site confirms full block, current name and address between Berry and Wythe."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.lewissteelbuilding.com/history",
+     "use": "Lewis Steel factory history and conversion."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://bluebottlecoffee.com/cafes/williamsburg",
+     "use": "Berry corner cafe listed as 76 N. 4th Street, Store A."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://images.squarespace-cdn.com/content/v1/578463b15016e1887f974198/02e982a0-32a9-4a37-8a9f-48547319cd79/Lewis+Steel+Building%2C+76+North+4th+Street%2C+Williamsburg+lofts+for+rent.jpg?format=1000w",
+     "use": "Lewis Steel Building leasing photograph, year unknown. Berry and N 4th signs, cafe, small stacked corner lights, pale frieze, red brick and white stepped upper rooms with sloped glazing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/9d0fd87b54092a226b063da53fc19584-full.webp",
+     "use": "Zillow listing photo, year unknown. Named lobby under rust canopy, ladder of narrow stair lights, industrial muntins and transition to raised brick fourth story with roof fence."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/49e45abfa7817799575bde6ab6d23f1b-full.webp",
+     "use": "Zillow listing photo, year unknown. Turf, dark rails and planters facing a separate white building."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 19 columns 154428–154430 rows 197112–197114. Long NW-SE rectangle. Green split deck with pale central features toward Wythe, alternating pale projections and dark gaps toward Berry, equipment along rear."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/76-north-4th-street/model.py",
+   "recipeSha256": "639902b72c1d4939f113edffd3f96154c34315a1e36d3acdb58bc245b0f9d6d4",
+   "files": {
+    "landmarks/76-north-4th-street.bkm": "dac6fa3016c13da93e62d2e7c6a0b7d42b9b79b48a962715c298bd166497d1ec",
+    "landmarks/76-north-4th-street-small.bkm": "49b62a07c15d38163d6fe056000e182bc8c2367e50f19e20899cd655c8895e7b"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "audited": "2026-12-24",
    "id": "new-york/767-third-avenue",
    "name": "767 Third Avenue",
@@ -135659,6 +138639,131 @@
    "otherInputs": []
   },
   {
+   "id": "new-york/84-broadway",
+   "audited": "2027-01-02",
+   "name": "84 Broadway (Former Manufacturers Trust Company)",
+   "description": "84 Broadway, Brooklyn (84–88 Broadway / 380–388 Berry Street), former Manufacturers Trust branch, later Signature Bank. One mixed-use building, 1920 per PLUTO. Local axes turned -8.53707 degrees. Projected NYC footprint 608.35 m² before fit, 15.14 by 26.67 m upper block with rounded corner, 28.16 by 6.78 m south bar and 5.32 m connecting neck. Collinear vertices simplified to millimetres. CityGML command 399 in 3/4_-7 gives 6.6, 23.7, 26.9 and 31.0 m tiers (prefer stepped survey to footprint 99 ft / 30.18 m). Local generated offsets about +0.25 x, -0.89 y from street edges. Re-register to footprint including south edge (-18.347,-16.839) to (9.813,-16.636) shared with planned 390 Berry. Temporary generated 288 starts 0.89–0.91 m farther south, no intrusion. West wall follows taller Gretsch 282 at x -5.081 to -5.035 over y -3.705 to 19.365, trimming 0.23–0.28 m locally and returning to true frontage. No cut. 3 m square mask selects 399 at (-0.016,0.026), excludes 282 and 288. Service rooms narrowed to fit. Floor divisions, arches, ornamental courses, colors, rear windows, annex treatments, condenser layout and fence estimated. Street and aerial photos used for visual facts only, no artwork or signage.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 169542, BIN 3335293",
+     "use": "Full outline and location, 99 ft roof field and 1920 year",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3021300017",
+     "use": "84 Broadway, block 2130 lot 17, D7, 5 floors and 20 residences",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 169542, BIN 3335293",
+     "use": "Tile 4_-7 command 399 roof tiers, anchor and registration",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 362608, BIN 3059507",
+     "use": "390 Berry Street shared southern footprint edge",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 362608, BIN 3059507",
+     "use": "Command 288 temporary generated wall check",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 917712, BIN 3059506",
+     "use": "Identify west neighbor for exclusion",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 917712, BIN 3059506",
+     "use": "Command 282 west party wall fit",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Gretsch_building.JPG",
+     "use": "Wikimedia Commons, Jajogluck, 2011. Intersection signs, two Broadway arches, paired Broadway bays and much taller adjoining west wall."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Williamsburg_Brooklyn_June_2022_016.jpg",
+     "use": "Wikimedia Commons, Kidfly182, 2022. Signature Bank panel, pink columns at bowed entrance, Berry arcade and three central groups with narrow sidelights."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Williamsburg_Brooklyn_April_2025_028.jpg",
+     "use": "Wikimedia Commons, Kidfly182, 2025. Corner sash, sill guards and bracketed cornice with smaller dentils."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/File:Williamsburg_Brooklyn_June_2026_09.jpg",
+     "use": "Wikimedia Commons, Kidfly182, 2026. Continued presence, light buff brick, pale beltcourse below attic and dark railing."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://commons.wikimedia.org/wiki/Category:Manufacturers_Trust_Company_(84_Broadway,_Brooklyn)",
+     "use": "Former Manufacturers Trust and Signature branch identity at Berry."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://www.propertyshark.com/mason/Property/182019/84-Broadway-Brooklyn-NY-11249/",
+     "use": "Address aliases for block 2130 lot 17, including 84–88 Broadway and 380–388 Berry Street."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto, level 20 rows 394253–394255 columns 308845–308848. Rounded northeast roof beside Gretsch, open light roof east of western plant, cluster of small units at southwest. Lower rear bar in shadow."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/84-broadway/model.py",
+   "recipeSha256": "7520c4a95f8c4ee1af04e92b2c44f33b169b3f21e12a5bfaea9e3f66820f0d2e",
+   "files": {
+    "landmarks/84-broadway.bkm": "4de24afd6330dfd85c346f6b472013b39d59a5f414891a07e6b82f1bebe1c1b4",
+    "landmarks/84-broadway-small.bkm": "ca17e3abf30b05d3673682254ac5cc923a4d45f687d1b9f2a0669d82229b3c36"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
    "id": "new-york/84-hudson-street",
    "audited": "2027-01-02",
    "name": "90 Hudson Street",
@@ -136373,6 +139478,116 @@
    "files": {
     "landmarks/85-mercer-street.bkm": "dd8e969f6bd84fd160e1dff2a0d3bd9f35f4a889562e8022cf9390107ba4b752",
     "landmarks/85-mercer-street-small.bkm": "0c2b638774d36216a15e4d330553b69c90b1483e82896088601b2b9a3be998a3"
+   },
+   "onDisk": true,
+   "rebuilt": true,
+   "recipeMatches": true,
+   "otherInputs": []
+  },
+  {
+   "id": "new-york/85-north-3rd-street",
+   "audited": "2027-01-02",
+   "name": "The Mill Building",
+   "description": "The Mill Building condominium and shops on Wythe and North 3rd (83–101, lot label 85). One 1910 building, altered 2006, six main storeys. NYC footprint in pack metres is 68.27 by 37.01 at -39.246 degrees. 72 ft nominal roof (21.95 m). Prefer the detailed 3/5_-5/229 CityGML tiers, interpreting the 23.5–23.9 m surfaces as deck, 25.9–29.7 m as setback structures and 33.4 m as the highest core. Simplified notches and terrace levels, lower central service area, estimated mechanical units, planting, screens and penthouse glazing. Brick rhythms, segmented heads, canopy depths, escape, rear bays and floor spacing are visual estimates. Generated shell offset +0.67 X, -0.65 Y corrected to footprint, retaining North Third and Wythe lines. Extend only east end x=34.135 to 34.80 at both levels to meet unplanned command 566 at x=34.801–34.807, y=-19.12 to 17.84, adjoining height 16.9 m. Command 585 starts beyond rear corner. No cut. 2 m square replacement catches 229 at (-0.002,-0.016), next anchor over 45 m away. No custom shared wall.",
+   "checked": "2027-01-02",
+   "license": "MIT",
+   "sources": [
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 837500, BIN 3392272, BBL 3023507501",
+     "use": "Target nyc-footprints survey for placement, height and roof comparison",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 837500, BIN 3392272, BBL 3023507501",
+     "use": "Target nyc-model survey for placement, height and roof comparison",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-pluto",
+     "record": "BBL 3023507501",
+     "use": "Lot address, floors, use and dates",
+     "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-model",
+     "record": "DOITT 641458, BIN 3335727",
+     "use": "Check generated adjoining wall and roof elevation",
+     "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 641458, BIN 3335727",
+     "use": "Adjacent tile anchor and extent check only",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "data",
+     "dataset": "nyc-footprints",
+     "record": "DOITT 1262910, BIN 3418134",
+     "use": "Adjacent tile anchor and extent check only",
+     "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+     "terms": "NYC-Open-Data",
+     "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+     "use": "NYC OTI 2024 orthophoto level 20 rows 394225–394229 columns 308855–308859. Red roofs wrapping a dark mechanical center, divided decks on three edges, taller pale cap near Wythe and pale adjoining warehouse."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/fc/fcb3358cc8155f9ac4fa3852aa5d3e0c9754af73/the-mill-building-85-north-3rd-street-00.jpg",
+     "use": "CityRealty gallery 00, capture year unknown. Red sash heads, stone sills, thin red parapet and glazed rooftop room with pale core."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://photos.zillowstatic.com/fp/aac6d7d74e176c6a6ee22a4314e68779-full.webp",
+     "use": "StreetEasy 402 listing, 2025, capture date unknown. Wythe corner, five upper rows, olive retail wrap, small awnings, raised bays and cornice farther along North Third."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://static1.squarespace.com/static/636296b78783fe0dfc2f089a/t/68011a577d9c8145efb31204/1744902746228/85%2BN%2B3rd%2BSt.pdf#page=1",
+     "use": "Capricorn Retail Advisors 2025 flyer cover, capture year unknown. Paired white storefront arches at 85, projecting entrance canopy and escape over white end bays."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://streeteasy.com/building/the-mill-building",
+     "use": "Condominium name, Wythe corner, current listings and 83/85 aliases."
+    },
+    {
+     "kind": "reference",
+     "terms": "reference-only",
+     "url": "https://twelvechairsgallery.com/contact/",
+     "use": "Tenant identifies 101 North 3rd entrance and Wythe access."
+    }
+   ],
+   "recipe": "cities/new-york/landmarks/85-north-3rd-street/model.py",
+   "recipeSha256": "7a277cd64cba87b6b19ca3e089c6295e109c00d06ce175e08700bdcfcd01b21e",
+   "files": {
+    "landmarks/85-north-3rd-street.bkm": "1670a5607199a602f037adab4f0ef061c98d0111661042bec755cfae25087e08",
+    "landmarks/85-north-3rd-street-small.bkm": "870f806551bdee9b1db5ad5cc2f03d99a318e92aa5c9ab73ac64a38cf14d0c24"
    },
    "onDisk": true,
    "rebuilt": true,
@@ -239507,7 +242722,7 @@
  },
  "live": {
   "date": "2027-01-02",
-  "cited": 1793,
+  "cited": 1843,
   "buildings": {
    "1000002": {
     "bin": "1000002",
@@ -247335,6 +250550,21 @@
     "construction_year": "1929",
     "height_roof": "517"
    },
+   "3059506": {
+    "bin": "3059506",
+    "construction_year": "1916",
+    "height_roof": "173"
+   },
+   "3059507": {
+    "bin": "3059507",
+    "construction_year": "1920",
+    "height_roof": "53.27807347"
+   },
+   "3059508": {
+    "bin": "3059508",
+    "construction_year": "1899",
+    "height_roof": "37.45588226"
+   },
    "3059801": {
     "bin": "3059801",
     "construction_year": "1911",
@@ -247360,6 +250590,56 @@
     "construction_year": "1950",
     "height_roof": "13.66"
    },
+   "3061729": {
+    "bin": "3061729",
+    "construction_year": "1900",
+    "height_roof": "71"
+   },
+   "3061730": {
+    "bin": "3061730",
+    "construction_year": "1910",
+    "height_roof": "46.46"
+   },
+   "3061731": {
+    "bin": "3061731",
+    "construction_year": "1950",
+    "height_roof": "19.63"
+   },
+   "3061732": {
+    "bin": "3061732",
+    "construction_year": "1910",
+    "height_roof": "39.64"
+   },
+   "3061733": {
+    "bin": "3061733",
+    "construction_year": "1910",
+    "height_roof": "51.11"
+   },
+   "3061734": {
+    "bin": "3061734",
+    "construction_year": "1910",
+    "height_roof": "49.11"
+   },
+   "3061737": {
+    "bin": "3061737",
+    "construction_year": "1910",
+    "height_roof": "37.23"
+   },
+   "3061738": {
+    "bin": "3061738",
+    "construction_year": "1910",
+    "height_roof": "35.37"
+   },
+   "3061739": {
+    "bin": "3061739",
+    "construction_year": "1910",
+    "height_roof": "50.44"
+   },
+   "3061864": {
+    "bin": "3061864",
+    "construction_year": "1925",
+    "height_roof": "39.8"
+   },
    "3061867": {
     "bin": "3061867",
     "construction_year": "1955",
@@ -247374,6 +250654,16 @@
     "bin": "3061882",
     "construction_year": "1930",
     "height_roof": "25.6"
+   },
+   "3061884": {
+    "bin": "3061884",
+    "construction_year": "1910",
+    "height_roof": "30.42"
+   },
+   "3061885": {
+    "bin": "3061885",
+    "construction_year": "1910",
+    "height_roof": "33.81"
    },
    "3062027": {
     "bin": "3062027",
@@ -247445,6 +250735,11 @@
     "construction_year": "1910",
     "height_roof": "51.55"
    },
+   "3062293": {
+    "bin": "3062293",
+    "construction_year": "1946",
+    "height_roof": "54.03"
+   },
    "3062358": {
     "bin": "3062358",
     "construction_year": "1914",
@@ -247459,6 +250754,11 @@
     "bin": "3062362",
     "construction_year": "1928",
     "height_roof": "58.9"
+   },
+   "3062364": {
+    "bin": "3062364",
+    "construction_year": "2015",
+    "height_roof": "58.72"
    },
    "3062385": {
     "bin": "3062385",
@@ -247490,10 +250790,70 @@
     "construction_year": "1910",
     "height_roof": "49.99"
    },
+   "3062433": {
+    "bin": "3062433",
+    "construction_year": "1920",
+    "height_roof": "27.42"
+   },
+   "3062561": {
+    "bin": "3062561",
+    "construction_year": "1910",
+    "height_roof": "33.58"
+   },
+   "3062562": {
+    "bin": "3062562",
+    "construction_year": "1899",
+    "height_roof": "34.55"
+   },
+   "3062563": {
+    "bin": "3062563",
+    "construction_year": "1899",
+    "height_roof": "34.72"
+   },
+   "3062564": {
+    "bin": "3062564",
+    "construction_year": "2008",
+    "height_roof": "82.55043155"
+   },
+   "3062566": {
+    "bin": "3062566",
+    "construction_year": "1910",
+    "height_roof": "67.7877143"
+   },
+   "3062569": {
+    "bin": "3062569",
+    "construction_year": "1950",
+    "height_roof": "23.87"
+   },
+   "3062570": {
+    "bin": "3062570",
+    "construction_year": "1960",
+    "height_roof": "17.19"
+   },
+   "3062579": {
+    "bin": "3062579",
+    "construction_year": "1910",
+    "height_roof": "31.90045384"
+   },
    "3062580": {
     "bin": "3062580",
     "construction_year": "1935",
     "height_roof": "31.5"
+   },
+   "3062584": {
+    "bin": "3062584",
+    "construction_year": "1899",
+    "height_roof": "33.17"
+   },
+   "3062585": {
+    "bin": "3062585",
+    "construction_year": "1899",
+    "height_roof": "31.32"
+   },
+   "3062586": {
+    "bin": "3062586",
+    "construction_year": "1959",
+    "height_roof": "15.14"
    },
    "3062606": {
     "bin": "3062606",
@@ -247509,6 +250869,16 @@
     "bin": "3062888",
     "construction_year": "1914",
     "height_roof": "147"
+   },
+   "3062897": {
+    "bin": "3062897",
+    "construction_year": "1899",
+    "height_roof": "40.24664108"
+   },
+   "3062898": {
+    "bin": "3062898",
+    "construction_year": "1910",
+    "height_roof": "32.23527984"
    },
    "3063067": {
     "bin": "3063067",
@@ -247529,6 +250899,31 @@
     "bin": "3063406",
     "construction_year": "2012",
     "height_roof": "119"
+   },
+   "3063635": {
+    "bin": "3063635",
+    "construction_year": "1953",
+    "height_roof": "37.84445222"
+   },
+   "3065475": {
+    "bin": "3065475",
+    "construction_year": "2011",
+    "height_roof": "50.8015503"
+   },
+   "3251739": {
+    "bin": "3251739",
+    "construction_year": "1930",
+    "height_roof": "35.45"
+   },
+   "3251740": {
+    "bin": "3251740",
+    "construction_year": "1900",
+    "height_roof": "36.13"
+   },
+   "3256314": {
+    "bin": "3256314",
+    "construction_year": "2009",
+    "height_roof": "82"
    },
    "3256316": {
     "bin": "3256316",
@@ -247558,6 +250953,21 @@
     "bin": "3319524",
     "construction_year": "1900",
     "height_roof": "27.37"
+   },
+   "3324782": {
+    "bin": "3324782",
+    "construction_year": "1910",
+    "height_roof": "37.13"
+   },
+   "3324813": {
+    "bin": "3324813",
+    "construction_year": "1910",
+    "height_roof": "29.83"
+   },
+   "3324815": {
+    "bin": "3324815",
+    "construction_year": "1910",
+    "height_roof": "43.57"
    },
    "3324854": {
     "bin": "3324854",
@@ -247629,10 +251039,30 @@
     "construction_year": "1925",
     "height_roof": "119.55718995"
    },
+   "3335293": {
+    "bin": "3335293",
+    "construction_year": "1920",
+    "height_roof": "99"
+   },
+   "3335727": {
+    "bin": "3335727",
+    "construction_year": "1920",
+    "height_roof": "53.47"
+   },
    "3335731": {
     "bin": "3335731",
     "construction_year": "2024",
     "height_roof": "74"
+   },
+   "3335746": {
+    "bin": "3335746",
+    "construction_year": "2011",
+    "height_roof": "72.28130383"
+   },
+   "3335765": {
+    "bin": "3335765",
+    "construction_year": "1960",
+    "height_roof": "27.1"
    },
    "3335796": {
     "bin": "3335796",
@@ -247714,6 +251144,11 @@
     "construction_year": "1935",
     "height_roof": "59.66501778"
    },
+   "3340609": {
+    "bin": "3340609",
+    "construction_year": "1900",
+    "height_roof": "34.72"
+   },
    "3343247": {
     "bin": "3343247",
     "construction_year": "2012",
@@ -247758,6 +251193,11 @@
     "construction_year": "1929",
     "height_roof": "135.55456105"
    },
+   "3379753": {
+    "bin": "3379753",
+    "construction_year": "1910",
+    "height_roof": "15.54"
+   },
    "3387676": {
     "bin": "3387676",
     "height_roof": "12.03485091"
@@ -247786,6 +251226,11 @@
     "bin": "3388462",
     "construction_year": "1920",
     "height_roof": "54.88583257"
+   },
+   "3388496": {
+    "bin": "3388496",
+    "construction_year": "1900",
+    "height_roof": "84"
    },
    "3388734": {
     "bin": "3388734",
@@ -247852,6 +251297,11 @@
     "construction_year": "1855",
     "height_roof": "52"
    },
+   "3392272": {
+    "bin": "3392272",
+    "construction_year": "1910",
+    "height_roof": "72"
+   },
    "3392968": {
     "bin": "3392968",
     "construction_year": "2005",
@@ -247891,6 +251341,11 @@
     "bin": "3395595",
     "construction_year": "1930",
     "height_roof": "43"
+   },
+   "3396741": {
+    "bin": "3396741",
+    "construction_year": "2015",
+    "height_roof": "75"
    },
    "3396768": {
     "bin": "3396768",
@@ -248073,6 +251528,11 @@
     "bin": "3418123",
     "construction_year": "2019",
     "height_roof": "120"
+   },
+   "3418134": {
+    "bin": "3418134",
+    "construction_year": "1920",
+    "height_roof": "21"
    },
    "3418263": {
     "bin": "3418263",
@@ -248370,6 +251830,11 @@
     "bin": "3429402",
     "construction_year": "2025",
     "height_roof": "235"
+   },
+   "3429536": {
+    "bin": "3429536",
+    "construction_year": "2023",
+    "height_roof": "73"
    },
    "3429537": {
     "bin": "3429537",

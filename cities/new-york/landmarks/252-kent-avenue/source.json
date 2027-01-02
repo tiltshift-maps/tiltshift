@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/252-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 1930 mixed warehouse and residential BIN. About 42.8 m on Kent, 50.5 m on River, 27.2 m diagonal Grand frontage. Footprint rotated -37.4 degrees, millimetre rounding and collinear points simplified. Use individual CityGML levels (8.2 m Grand hall, 6.1 m L, 12.6 m apartments) over the single 10.81 m footprint value. Registered tile corners around 0.65 m east and 0.66 m south in local axes relative to plan. Corrected exterior and internal breaks to plan registration. Planned 234 Kent shares local y 23.13 to 23.12 from x -7.41 to 13.26. Generated 48 temporarily projects about 0.67 m across that wall. No cut. Central 9 m square covers only anchor 47 (near 0,0), next anchor about 51 m north along block. Roof arrays, curbs, skylights and vents estimated. Grand and River industrial detailing based on historical views, shutters may have changed. Kent side least certain, shop divisions, entrance, apartment bay counts, finishes and unseen returns illustrative. Maximum 12.88 m both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 387736, BIN 3251739",
+      "use": "Photogrammetric perimeter, 35.45 ft reference roof and BBL 3023770002.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023770002",
+      "use": "252 Kent Avenue, 1930, one E1 building, three floors, four residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 387736, BIN 3251739, BBL 3023770002",
+      "use": "Roof divisions and levels from local tile 3/4_-5 command 47.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 553997, BIN 3251740",
+      "use": "Check common wall with planned 234 Kent Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 553997, BIN 3251740",
+      "use": "Check generated intrusion only at tile 3/4_-5 command 48.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/grandferrypark/10grandst-riverstne.jpg",
+      "use": "Bridge and Tunnel Club, June 2007. Across Grand and River: stepped red brick warehouse, four upper steel window banks on short River return, patched openings, unequal roll doors on Grand and concrete base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5164b16ae4b0cac6e79b081f/1549339837292-QQP9J4JJMXX9DKA3BS0D/2019_01_26-260+Kent-DSC09679.jpg?format=750w",
+      "use": "Field Condition, January 2019, DSC09679 looking south on River to One South First. Same Grand corner, dark gridded industrial clerestory, light narrow metal fascia, brick infills and horizontal conduit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308844–308847 rows 394228–394231. White trapezoidal Grand roof with vents, dark central roof with pale patches, apparent solar fields by north wall and two banks around four rooflights over Kent. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/185332/252-Kent-Ave-Brooklyn-NY-11249/",
+      "use": "PropertyShark 2026–27 report, block 2377 lot 2, alternate ranges 252–258/260 Kent, 29 Grand and 52–60 River. Exclude tower across Grand."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/meeting-minutes/combined-public-hearing-and-board-meeting-minutes-june-8-2021.pdf#page=72",
+      "use": "Brooklyn CB1 June 2021 item 12 explicitly identifies 254 Kent as 252 Kent."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/252-kent-avenue-brooklyn/4",
+      "use": "StreetEasy 2025 rental at 254 Kent #4 under 252 Kent, confirms three stories and continued residential use."
+    }
+  ]
+}

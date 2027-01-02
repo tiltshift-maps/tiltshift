@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/291-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "291 Wythe Avenue at South 1st. BIN 3062898, DOITT 527458, BBL 3024040010. Survey trapezoid about 148 m², 9.00 m on Wythe narrowing to 5.98 m over 19.72 m at -18.64 degrees. Main roof 9.83 m and wing 4.0 m, maximum 10.36 m including estimated flashing. Tile 3/4_-6 command 12 has both roofs shifted roughly +0.4 m along and -0.84 m across the lot. Registered the split at 11.45 m from Wythe using CityGML, short of nominal PLUTO 40 ft. Kept street lines, adjusted southern wall about 0.01–0.03 m inward to meet the 12.3 m tall command 11 from local (-9.19,-3.77) to (2.26,-3.785). No cuts. Only command 12 anchored at local zero within 1.6 m square. No custom or planned adjoining mesh. Current residential use, with historic bay pattern interpreted from municipal tax photos. Survival of historic trim, ground openings after alterations, colors, floor divisions, parapet profiles, vents and chimney uncertain. Former commercial corner simplified to divided residential glazing. Concealed walls plain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 527458, BIN 3062898",
+      "use": "BBL 3024040010. Photogrammetric outline, centroid, orientation and 32.235 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 527458, BIN 3062898",
+      "use": "Roof split and heights in tile 4_-6 command 12, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3024040010",
+      "use": "Address, 1910 date, three floors and three residential units. Check main depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 379394, BIN 3062897",
+      "use": "Check party line against generated neighbor at command 11.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0010.jpg",
+      "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 10 board confirms corner. Three Wythe bays, paired South 1st center sash, bracketed cornice, former corner shop and low extension."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0009.jpg",
+      "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 9 view includes right side of 291 with paneled double door, transom and belt next to higher stoop."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_3_02404_0011.jpg",
+      "use": "NYC Municipal Archives, Department of Finance tax photo via 1940s.nyc, circa 1940. Lot 11 view shows end of lot 10 wing with divided window and stepped coping. Former neighboring house absent in 2024."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 rows 394235–394237 columns 308849–308851. Tan main and lower east roofs with scattered pale fixtures, larger projection along north edge, adjacent dark roof south and gap east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/185736/291-Wythe-Ave-Brooklyn-NY-11249/",
+      "use": "South 1st alias 60–66 is an address range, individual door numbers unconfirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/291-wythe-avenue-brooklyn",
+      "use": "Building name and three-family residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkdaily.net/building/bin-3062898",
+      "use": "Existing walk-up with alteration filings under target BIN."
+    }
+  ]
+}

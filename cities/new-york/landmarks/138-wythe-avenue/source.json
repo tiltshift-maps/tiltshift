@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/138-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "138 Wythe Avenue, Williamsburg. One 1910 six-flat, three floors, no separate address found. NYC footprint projected in city axes gives 7.777 by 17.161 m at 50.761 degrees, versus nominal PLUTO 25 by 55 ft. Roof 39.64 ft (12.08 m) taken as ordinary coping, membrane estimated at 11.71 and flue top 12.73 m in both meshes. Retain the survey line to millimeters. At 144 Wythe it runs from local x -3.890 to -3.886 along 16.625 m with 0.536 m exposed behind. Generated wall x -3.911 to -3.874 gives a temporary 0.021 m gap to 0.012 m intrusion pending replacement. At 136 the matching survey vertices run from x 3.886 to 3.891. Generated x 3.908 to about 3.893 along our depth is within 0.022 m, no intrusion or adjustment. No CityGML correction or cut needed. Two metre square around tile anchor (-0.02,-0.01), neighbors centered near (-7.73,-0.25) and (7.80,6.71). Side openings partly screened by the low adjoining roof. Green cladding, sash details, guards and stoop interpreted from historic views, current finish uncertain. Rear openings, trim, roof fittings and elevations beyond survey are estimates. Photos consulted visually only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 615956, BIN 3061732, BBL 3023090024",
+      "use": "Photogrammetric plan, center, roof height and replacement anchor, tile 5_-5 command 20.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023090024",
+      "use": "Address, building count, year, class, units, stories and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 25789, BIN 3061733",
+      "use": "144 Wythe shared wall extent and mask exclusion, tile 5_-5 command 98.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 171434, BIN 3061731",
+      "use": "136 Wythe, query base_bbl=3023090023. Shared vertices and low roof checked against tile 5_-4 command 11.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02309/0024.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 138 Wythe, center and right frontage. Three stories, mottled coursing, narrow double hung sash, raised door second from left, right air conditioner and shallow parapet steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02309/0025.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 144 Wythe, right edge shows the missing left bay of 138, barred lower sash and lower roof against four-story brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02309/0023.jpg",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo, exact year unknown. 136 Wythe, left edge shows 138 right sill, projecting AC and two upper side openings above the low garage."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/brooklyn/williamsburg/engine212/0106-23-12.jpg",
+      "use": "Bridge and Tunnel Club, June 23 2012. Looking past 134 and low 136 at left, green patterned flank of 138 with dark trim and light inset double-hung sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, 2024 orthophoto, level 20 rows 394214\u2013394216 columns 308863\u2013308865. Short white roof between longer low 136 and taller 144, central dark rectangle and smaller nearby features, sparse rear penetrations. Interpretation as skylight and vents uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/138-wythe-avenue-brooklyn",
+      "use": "StreetEasy building page, undated. Current rental building name, six units and three floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/184406/138-Wythe-Ave-Brooklyn-NY-11249/",
+      "use": "PropertyShark 2026\u201327 property report, address and alias 138 Wythe Ave, residential use."
+    }
+  ]
+}

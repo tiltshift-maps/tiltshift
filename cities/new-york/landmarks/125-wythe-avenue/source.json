@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/125-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1910 three-story mixed-use corner building, four dwellings and storefront. Use the residential and PLUTO address rather than imply Fat Goose still operates. NYC OTI footprint about 21.47 by 7.85 m at -39.38 degrees, roof 37.13 ft (11.32 m). DCP lists 25 by 50 ft building on 25 by 69.77 ft lot. Tile 5/-5 command 101 resolves the discrepancy with a 14.92 m main block and 6.55 m single-story rear section at 3.8 m. Shift the CityGML planes approximately -0.69 m along North 8th and +0.63 m toward 123 Wythe in local axes to match the photogrammetric front, side and break. Retain planned 123's common footprint line y=3.92 to 3.925 for both meshes despite temporary command 103 intrusion of about 3 cm at Wythe tapering to zero. At the other end fit the annex to command 106's x=10.707 to 10.732 instead of x=10.738 to 10.733, under 4 cm correction with street alignment retained. Centered 2 m square mask catches only 101 (anchor within 2 cm of origin), no cuts. Original simplified facade, estimated bay widths, sash heights, ironwork, canopy, colors and ornament. Upper rear openings, low wing service doors and small roof furniture inferred, chimney tops estimated 12.39 m. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 791192, BIN 3324782, BBL 3023100001",
+      "use": "Photogrammetric plan, position, constructed status, shared edge and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 791192, BIN 3324782, BBL 3023100001",
+      "use": "Two roof tiers in 3/5_-5 command 101, registered to the current footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023100001, 125 WYTHE AVENUE",
+      "use": "Check one building, use, age, primary address and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 395446, BIN 3061737",
+      "use": "123 Wythe shared side checked against planned polygon and generated command 103.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970415, BIN 3340609",
+      "use": "Fit low rear party wall to generated command 106.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/wythe/P1090265.JPG",
+      "use": "Forgotten New York, North 8th Street, camera date 2020, published 2021. Wythe and N 8th street signs, Fat Goose corner shop with wraparound light fascia, iron escape, four uneven side bays, paired chimneys and ornate bracket course."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.unsplash.com/photo-1707095137213-22a2dae905dd?w=960",
+      "use": "Xuan Ma (@xuan_ma), Unsplash XdFKN-484hY, published 2024. Looking along red Fat Goose awning toward Wythe sign, matching stone segmental heads, pale sills and dark double hung sash, light awning edge and iron fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up level 20 columns 308864–308866 rows 394215–394217. Gray roof on corner beside pale 123, paired projections near long edges, small hatch-like marks and lower light roof in shadow before next gray roof. Qualitative observations only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://augrented.com/nyc/3023100001-125-wythe-avenue",
+      "use": "Address cross-check only. Also 85, 87 and 89 North 8th Street on the lot. Door numbering not individually confirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/8756993-125-wythe-avenue-2f",
+      "use": "2026 listing confirms continued residential use under 125 Wythe Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://citimenus.com/Fat-Goose/4900",
+      "use": "Connect former Fat Goose storefront with 125 Wythe at North 8th."
+    }
+  ]
+}

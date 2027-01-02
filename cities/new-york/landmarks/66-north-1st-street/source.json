@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/66-north-1st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Factory Lofts, 66–68 North 1st Street. Five residential floors following PLUTO and the roof steps, with loft-height openings and roof access (CityRealty counts six). Eight footprint corners in city metres rotated into a frame at -37.86 degrees, frontage 14.48 m, shared side 23.12 m, rear projection 7.45 m wide. Footprint roof field 67.79 ft (20.66 m) is a check only. Prefer matched CityGML elevations 19.5, 23.4 and 26.5 m. Generated east face sits 0.42–0.63 m too far toward Wythe, rear about 0.68 m too far back. Fit outer walls to footprint at both levels, shift internal roof features roughly -0.53,+0.68 m locally. Command 119 generated wall clears shared line by 0.03–0.04 m with zero area intrusion. Keep that line for planned 296 Wythe, no clipping. Two metre square mask covers only command 36 at about 0.02 m from origin. Estimate brick cornice at 14.41 m, fourth floor recess, loft spacing, framing, terrace guards, yard openings and finishes. Interpret surveyed high core as stair enclosure and lower plant stand with an illustrative condenser bank, retaining peak. Photos used for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102325, BIN 3062566",
+      "use": "Photogrammetric perimeter, registration, roof comparison and base BBL 3023780017.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023787501",
+      "use": "One building, 66 North 1 Street, five floors, 21 apartments, 1910 with 2006 alteration field.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102325",
+      "use": "CityGML tiers, roof core and setback from 3/4_-5/36.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1300641, BIN 3429536",
+      "use": "Check only the shared line with planned 296 Wythe Avenue, command 119.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/0/04/042c921b83afc98d6c53a95e736560c29a2db7bb/factory-lofts-66-north-1st-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty Factory Lofts photo 00, capture year unknown. Entrance marked 66 right of center in silver paneling, upper and lower glazing at base, shallow then round heads in two groups of three, anchor plates, toothed brick cornice and pale addition."
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/3/02378/0017.jpg",
+      "terms": "reference-only",
+      "use": "NYC Department of Finance tax photograph via 80s.nyc, 1980s, exact year unknown. Brooklyn block 2378 lot 17, 68 North 1st caption partly cropped. Oblique view confirms three-story masonry factory shell, upper window rhythm, projecting roof edge and former large loading openings before conversion."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.condobooknyc.com/buildings/66-68-north-1st-street-brooklyn-cd070264.html",
+      "terms": "reference-only",
+      "use": "Condo Book, plan CD070264 (2007), combined 66–68 North 1st name."
+    },
+    {
+      "kind": "reference",
+      "url": "https://serhant.com/properties/66-n-1st-street-1a-brooklyn-ny-11249-rls10960803",
+      "terms": "reference-only",
+      "use": "SERHANT listing 1A, former Newco Ironworks, Factory Lofts conversion and vertical extension."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/williamsburg/factory-lofts-66-north-1st-street/43831",
+      "terms": "reference-only",
+      "use": "CityRealty, current name, address and 21 homes, alternative story count."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI NYC Orthos 2024 level 20 columns 308849–308852 rows 394229–394231. North-up check of skew frontage, notched street terrace, central equipment cluster, gray rear deck and projecting tail between adjoining roofs."
+    }
+  ]
+}
