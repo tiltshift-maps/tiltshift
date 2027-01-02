@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/19-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "19 East 17th Street, Manhattan. Five-story 1882 store, the western member of a pair with 21. The Paragon Sports frontage is distinct from the Broadway premises. Survey center -73.99088735, 40.73757481. NYC footprint in city metres rotated -28.900515 degrees, 8.237 m street edge, 22.32 m west wall, 23.92 m maximum perpendicular depth, angled back and jog toward 21. Used the polygon over nominal PLUTO 25 by 89 ft building dimensions. Deck at 78.19 ft (23.83 m), gable peak about 25.8 m including trim. No separate roof planes for this BIN. Estimated story divisions, trim, stair runs, shop glazing, colors and rear openings. Interpreted dark rectangular roof outlines as a low central curb and small east rear enclosure, with approximate flues. No inferred tower or tank. At both details meet planned 21 on the straight then bent east boundary and planned 17 along the west line to local y 8.48. Checked tile 3/0_-1 anchors 214, 216 and 220. Replace only 216 at local (0.04,-0.01). Generated 17 extends about 0.55 m east over this lot and sits roughly 0.75 m streetward. Narrow shell cut inside the west edge to y 7.84 removes that intrusion only. Front remains at surveyed y -11.489. No cut at 21, where generated edges agree within tile rounding. Batch 867 Broadway silhouette clears the rear. Surface details and ornament are original simplifications, no photographic geometry or signage.\n\nFinal wall check, 2027-01-02. The block includes 17 East 17th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 38189, BIN 1016119",
+      "use": "Target BBL 1008460015. Position, perimeter, height and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008460015",
+      "use": "Target DOITT 38189, BIN 1016119. Address, K4 class, stories and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221418, BIN 1016118",
+      "use": "17 East 17th shared west wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221418",
+      "use": "17 East 17th generated roof intrusion check and interior cut limit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468150, BIN 1016120",
+      "use": "21 East 17th shared east wall and rear kink check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), printed p. 464, via local text. Block 846 lot 15, paired Silliman & Farnsworth stores, contrasting pilasters, iron gable, center paired lights and flanking single windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/09/1-00846-0016.XJMMgucg.jpg",
+      "terms": "reference-only",
+      "use": "Commercial Observer, published 2023, capture year unknown. Street photograph of 21 with 19 immediately left, dark Paragon fascia, central display flanked by doors, iron flights rising right opposite those of 21."
+    },
+    {
+      "kind": "reference",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flatiron_District_Manhattan_October_2025_003.jpg/1280px-Flatiron_District_Manhattan_October_2025_003.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Flatiron District Manhattan October 2025 003. Oblique street view confirms red upper masonry, lighter lower piers and projecting dark escape with rails up past cornice on west twin."
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/1/00846/0015.jpg",
+      "terms": "reference-only",
+      "use": "NYC Municipal Archives 1980s tax photo via 80s.nyc, exact year unknown. Lot board 846/15 independently identifies the west gable with right-rising fire escape beside taller flat facade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://storefinder.rossignol.com/en-gb/outdoor/2528/paragon-athletic-goods-co-llc",
+      "terms": "reference-only",
+      "use": "Rossignol retailer directory, undated. Paragon Athletic Goods association with 19 East 17th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308772–308774 rows 394148–394150. Dark roof between patchwork light roof to west and grayer companion to east. Skew rear, central raised outline, small bright points and darker box toward rear right. Reference only."
+    }
+  ]
+}
