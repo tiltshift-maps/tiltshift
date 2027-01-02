@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/75-leonard-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "75–77 Leonard Street, one 1866 store and loft building listed as 75 Leonard. PLUTO counts six floors. The conversion architect and visible exterior support five street stories, with a separate raised rear roof section. No extra street row inferred. NYC footprint in map metres 15.30 × 29.28 at -30.854°, 83.73 ft (25.52 m) roof used for cornice. PLUTO nominal building 50 × 95 ft. Tile 3/-3_-5/121 anchor (-0.01,0.02) alone in 2 m square mask. Matched CityGML front is 0.70–0.73 m streetward and east edge 0.56–0.59 m east of footprint. Keep footprint front and back, transfer roof depths (19.0, 7.4, 2.9 m) and elevations (24.3, 26.4, 7.6 m). Preserve east line x=7.65 for planned 79 Leonard in both meshes. Generated 123 leaves a temporary 0.56–0.59 m gap there, no intrusion or cut. At west, 73 Leonard custom projection overlaps original plan by 15.91 m². Fit side to its actual wall x=-7.10 to -7.08 instead of -7.65, leaving 14.75 m frontage. Rear Franklin roofs clear. Estimates include rear fenestration, projecting marble profiles, ironwork, steps, window equipment, color, occupancy, skylight sizes, roof fittings and interpretation of dark round form by west side. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 331573, BIN 1001888, BBL 1001740007",
+      "use": "Placement, perimeter, height and constructed status",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001740007, DOITT 331573, BIN 1001888",
+      "use": "Lot address, age, floor and building count cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 331573, BIN 1001888, BBL 1001740007 (3/-3_-5/121)",
+      "use": "Roof breaks, wing heights, anchor and registration check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49387, BIN 1001886",
+      "use": "Shared boundary with planned 79 Leonard",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49387, BIN 1001886 (3/-3_-5/123)",
+      "use": "Temporary survey seam check east",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 301936, BIN 1001889 (3/-3_-5/120)",
+      "use": "West survey registration compared with installed mesh",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2024/02/the-1866-75-77-leonard-street.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2024. Paired historic address, marble upper facade and blind balustrades."
+    },
+    {
+      "kind": "reference",
+      "url": "https://josephpelllombardi.com/?residential_page=75-leonard-street",
+      "terms": "reference-only",
+      "use": "Joseph Pell Lombardi Architect, undated. Five-story loft conversion at 75 Leonard."
+    },
+    {
+      "kind": "reference",
+      "url": "https://75leonardstreettribeca.com/about",
+      "terms": "reference-only",
+      "use": "75 Leonard Street TriBeCa, undated. Current property identity and cast iron frontage between Church and Broadway."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2QmcU41wuBc6enmDEqwDasw1EA2Z5OLs5-3PAKnKh1W1KZPN0fFvKfhp2Zlf1amEMHnt_3HnnEEzuY9fm4xcF-k3TL-bTMEKbozHvJzdLO5Z6TihqFi6jUQz0_eKjFDNEcej3j93t7Ay-3lyvI07Lmu_to4cPXrviQ4_cnVcQwhux_Buw6HMgo2mU7yc/s4032/IMG_3614.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2024, capture date unknown. Six bays, four progressively shorter upper rows, central iron flights descending right, dark bracketed crown."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKI2WxFkhfbR65agSGkPfKTVpTaYh23f7-OLcJ5qbexSsxU04-I0StFmqF5Z3C4pyN_olK2jz2PvVFdNAtUrJS6u3WCpTscHa14oTbaKEot970m_eUkv4qt8JkuJ4QQe3OLROe_NlCPjYGo4J0wRO2O2eVYvdP1Roae6VpbGqZmraPZWV-aoxbWYDaaiQ/s3930/IMG_3615.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2024, capture date unknown. Sash divisions, hood mouldings, window AC and turned blind balusters."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhazJSs8WDANDzBUchvkdrWvvjcNPemOhgxuKbwfrp5Tg13FuhxhyphenhyphenAmnPCnJOrL3k7rPd0B3xn79LVmkVA19WKQxeOXSU2EsGHkEDK5VMMV5f9TxpwvB29HiS7Ue2HZ2sqo_3aSeoGffpRaDlkbUOvGMEYKp1pQsQso9k_S7KLvwRb9LrpoyuxEL56noeA/s4032/IMG_3612.jpg",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2024, capture date unknown. Oblique between the narrow darker frontage and light neighbor, corner quoins and lowered escape over west storefront."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/57fcf2682e69cf0cdbfb8794/1605720950462-W4JPXOPMLGQXVJJBYFXC/75LeonardExterior1SiteImage-+Sinvin.jpg",
+      "terms": "reference-only",
+      "use": "Sinvin via 75 Leonard Street TriBeCa, 2020 upload, capture date unknown. Dark fluted columns, gridded freight transom, raised entry right of center and separate double doors at east."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308731–308733 rows 394224–394227. Pale roof between narrow dark 73 and bright white 79, paired long dark lights, small front fittings, transverse break and dark round west feature, shaded low rear strip. Qualitative only."
+    }
+  ]
+}
