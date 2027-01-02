@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/225-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "225 West 23rd Street only, the 1930 seven-story Chelsea apartment house with shops. Excludes the separate 24th Street building. NYC footprint in local map metres, aligned to 28.98 degrees clockwise and rounded to centimetres (40.27 m front, 25.82 m depth, 72.92 ft or 22.23 m roof). Retained stepped side recesses and rear slot. CityGML in the shipped tile is about +0.55 across and -0.75 m in depth relative to the footprint. Shifted its stepped entrance court, 3.8 m retail roof and four 25–25.2 m bulkheads back onto this plan, simplifying slight skew. Anchor (0.02,-0.02) alone replaced, adjacent anchors (32.14,4.69) and (-29.20,1.15) outside. Both levels meet planned 235 at x -20.13 for 8.44 m and 213 at x 20.135 for 8.52 m. Clip only the 0.58 m strip inside the west frontage occupied by displaced generated 235. Generated 213 temporarily starts about 0.57 m east of the line. No custom neighbor indicated. Estimated sash and retail spacing, brick relief, escape structure, rear and side openings, parapets, small roof vents and skylight caps. Skylight bars reach 25.52 m in both meshes. Camera pitch 39 and frame 320 keep the central entrance visible above the hotel across the street in portrait. Storefront scheme approximates Akelius photo and may have changed.\n\nFinal wall check, 2027-01-02. The block includes 235 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 608477, BIN 1014148",
+      "use": "Photogrammetric outline and orientation, center and roof height, replacement and clipping limits.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730027",
+      "use": "Check 225 West 23 Street, one 1930 D7 building and seven levels.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 608477",
+      "use": "Roof and court tiers and anchor from New York tile 3/-1_1 command 167.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 269287, BIN 1014149",
+      "use": "Shared east line with planned 213 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 269287",
+      "use": "Neighbor wall and anchor check, tile 3/-1_1 command 163.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 754222, BIN 1014147",
+      "use": "Shared west line with planned 235 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 754222",
+      "use": "Neighbor wall and anchor check, tile 3/-1_1 command 168.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/64/6450edb23094cc62c91af91d9fb55678e6da4dad/225-west-23rd-street.jpg",
+      "use": "CityRealty street photograph, capture year unknown. Number 225 at center, paired dark sashes, ribbed brick spandrels and escape runs on the side returns and deep back of the front recess."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mb.cision.com/Main/3302/2798336/1033090.pdf#page=67",
+      "use": "Akelius Residential Property AB 2018 annual report, published 2019, top street photograph on page 67, capture year unknown. Pale shop surround with narrow central door, outer iron escape stacks, six residential tiers, projecting tan vertical piers and flat parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.akelius-properties.us/225-west-23rd-220-west-24th/",
+      "use": "Akelius Chelsea rental complex lists this address jointly with 220 West 24th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/225-west-23rd-street-manhattan-1007730027",
+      "use": "2026 HPD summary, lot address range 221–233 West 23rd Street and continued residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394120–394123 columns 308756–308759. Two opposed stepped courts, four elongated capped roof structures with short inner projections on the rear pair, scattered vents. Pale neighbor west, green roof east and separate apartment block across the rear gap."
+    }
+  ]
+}
