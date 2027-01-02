@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "new-york/465-greenwich-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "465 Greenwich Street co-op, former warehouse. Footprint year 1885 agrees with historic attribution, PLUTO gives 1910. Projected polygon 1448.77 m² (used vertices over inconsistent shape_area), 53.83 m Greenwich, 30.68 m Desbrosses, 22.98 m Watts. Collinear runs straightened within 5 mm. PLUTO 175 by 100 ft corroborates. Tile 3/-3_-4 command 102 centroid anchor (0.005,-0.002) in block axes, 3 m square replacement. CityGML outer edges about 0.22 m east and 0.88 m south in those axes, shifted back and fitted to footprint including east notch. Adjacent generated 106 and 139 remain about 0.2 m beyond east walls with no intrusion, no pending or custom shared surface or cut. Court 8.1 m, roof 25.2 m (83 ft footprint), headhouses 29.1 and 29.6 m. Estimated bays, floor spacing, escapes, ironwork, steps, roof deck partitions, planting, vents and skylights. Watts elevation and courtyard openings inferred. Party sides plain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 953971, BIN 1002929",
+      "use": "City of New York. L plan and centroid, rotation, 83 ft roof cross-check and link to BBL 1002250001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002250001",
+      "use": "City of New York. Address, residential use, six floors and frontage check for BIN 1002929.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 953971, BIN 1002929",
+      "use": "City of New York. Roof heights, light court, bulkheads, registration and replacement anchor via tile 3/-3_-4 command 102. Checked clearance to generated commands 106 and 139.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:465_Greenwich_Street",
+      "use": "Historic warehouse conversion, DaCunha, 1884-85 and Greenwich address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/962833423/465-greenwich-street/",
+      "use": "Existing residential building, aliases 455–469 Greenwich Street, 18–22 Desbrosses Street and 125–129 Watts Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/building/465-greenwich-st-manhattan-ny-10013/281920070387535765/",
+      "use": "Co-op identity and recent sale under 465 Greenwich."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:465_Greenwich_Street_001_stitched.jpg",
+      "use": "Wikimedia Commons, 2010 Gryffindor photo series, stitched southwest view. Stone corner piers, stepped dark raised base, iron openings alternating with brick, three escape runs on Desbrosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:465_Greenwich_Street_003.JPG",
+      "use": "Wikimedia Commons, Gryffindor 2010, Greenwich close view. Four-window groupings, alternating flat and shallow arch heads, round top openings, long and short iron landings, paired brick corbels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:465_Greenwich_Street.jpg",
+      "use": "Wikimedia Commons 2011 composite of same corner series, reviewed for doorway, ramp and shop transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308718–308722 rows 394200–394204. L plan around lower eastern neighbors, dark internal slot, north deck and planting, south parallel roof divisions and scattered skylights. Visual only."
+    }
+  ]
+}

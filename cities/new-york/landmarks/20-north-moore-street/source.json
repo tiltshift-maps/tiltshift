@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/20-north-moore-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One nine-story 1895 warehouse converted to a co-op. Historic frontage 20–24 North Moore, now generally called 20 North Moore. The broader 20–26 alias does not extend this model onto the separate one-story extension at 26. NYC plan 22.32 by 27.53 m rotated -7.334 degrees, rear recess 3.73 by 4.31 m. Collinear survey subdivisions simplified to millimetre precision. CityGML command 235 sits about 0.24 m east and 0.89 m south in building axes. Shifted roof parts back west and north to footprint, retaining the street line and notch. Used its explicit 35.4 m deck, 38.7 m west and northeast masses and 40.2 m southwest bulkhead instead of uniform 41.03 m footprint roof attribute. Tank and curb estimated to 44.67 m total. Central 3 m replacement catches only anchor 235. Narrow in-plan shell cuts at both sides remove only tile rounding incursions (up to about 3 cm east and 1 cm west). Planned 132 Franklin has a rear separation, not a shared wall, with generated closest clearance about 0.26 m. Equipment types, tank proportions, parapets, openings away from street, floor spacing, arcade and sash profiles, doors, steps, materials and occupancy are approximations. Photos used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 812203, BIN 1002147",
+      "use": "Target outline, placement, orientation and roof height cross-check on BBL 1001890030.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001890030",
+      "use": "Target address, class, nine floors and construction year for BIN 1002147.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 812203",
+      "use": "Roof planes and relative bulkhead locations from tile 3/-3_-5 command 235.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 40435, BIN 1002148",
+      "use": "East wall adjacency and quantization intrusion at command 243.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 671376, BIN 1002146",
+      "use": "West extension wall and quantization intrusion at command 292.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 386342, BIN 1002128",
+      "use": "132 Franklin planned outline and rear separation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 386342",
+      "use": "Check generated rear clearance at command 234.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 483754, BIN 1002145",
+      "use": "Confirm command 293 lies beyond the extension.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 371128, BIN 1002144",
+      "use": "Exclude command 294 farther west.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371128",
+      "use": "Check generated western context outside mask at 294.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/20/209cc78f420c848e0effd1a4e4843893e42dd375/20-north-moore-street-00.jpg",
+      "use": "CityRealty 20 North Moore exterior 00, capture year unavailable. Oblique street view shows pale coursed double base, stepped left entrance with paired door lights and three tall glazed openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/9/97/9714ec22482bf8c4eee7b9f87b73c4bef3dfd727/20-north-moore-street-01.jpg",
+      "use": "CityRealty exterior 01, capture year unavailable. Upward front view shows six brick arcade levels, triplets with horizontal sash divisions, slim outer bays, attic oculi and dark bracket cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/20-north-moore-street/15062",
+      "use": "CityRealty gallery and current nine-story co-op identity. Used city records for date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/20_26-north-moore-street-new_york",
+      "use": "StreetEasy current listing address 20 North Moore and co-op alias 20–26."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=322",
+      "use": "NYC LPC Tribeca West report, indexed entries at PDF pages 322–323. Schickel warehouse frontage 20–24 and separate later extension on lot 29, segmental arcade heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394217–394219 columns 308724–308727. Open buff gray roof, central vents, small isolated roof boxes, long western equipment strip, northeast projection, southwest tank west of rear recess and separation from Franklin roofs."
+    }
+  ]
+}

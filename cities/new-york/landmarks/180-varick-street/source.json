@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/180-varick-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "180 Varick Street only. NYC BIN 1008117, DOITT 681264, BBL 1005190070. One 1929 office building. Footprint simplified along straight sides to 29.17 by 61.184 m at -6.477 degrees. Aligned CityGML to footprint by about -0.23 m across and +0.90 m along Varick in building axes, consolidating small jogs. Tile 3/-3_-3 command 74 anchor within 0.02 m of center, 4 m square replacement only. No custom or planned adjoining walls listed. Command 76 meets east at x 14.56–14.58 m near King within tile rounding, 73 begins at x 14.79–14.84 near Charlton leaving a survey seam of about 0.23 m. Preserve both neighbors unchanged, no cut. Use 46.8, 50.5, 53.6, 57.5, 61.4 and 65.2 m roof steps, 70.1 m stair and 77.1 m plant maximum from registered roof geometry over footprint height 76.63 m. Approximate the narrow internal roof recesses, risers, 12+5 story division, brick colors, shop use, window spacing and trim. East yard openings inferred. Fans, vents, court and equipment sizes and positions illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681264, BIN 1008117",
+      "use": "Target photogrammetric corners, center, alignment and 251.4 ft roof check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005190070",
+      "use": "Target lot name, 17 floors, 1929 and O6 office classification",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681264",
+      "use": "Roof tiers and anchor from tile 3/-3_-3 command 74",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 160248",
+      "use": "Check generated southeast neighbor edge and anchor only, command 73",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 107809, BIN 1008084",
+      "use": "Check generated northeast neighbor edge and anchor only, command 76",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://olmsteadinc.com/wp-content/uploads/2022/04/jvg7eiwwyujjlcmqnefi.jpg",
+      "use": "Olmstead Properties, April 2022 upload, capture unknown. Charlton corner photograph shows flag-flanked offset high portal, triplets of dark sash, tan brick ribs and dark freight openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2012/11/180-banner2_110x150.jpg",
+      "use": "Commercial Observer, 2012 publication, capture unknown. Small street photograph confirms pale continuous base and paired high projections flanking stepped shoulders."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.primemanhattan.com/mro/images/content/buildings/original/2026-12-17/varick-st/0180//180-varick-street-building-property-exterior.png",
+      "use": "Prime Manhattan, 2026 file path, capture unknown. King corner marketing view, possibly retouched. Five short-face groups, inset spandrels, tall dark loading door and pale crown accents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up level 20 columns 308730–308734 rows 394186–394189. Dark high roof with west returns and central service core, fans by east edge, blue court on lower southern terrace and low houses beyond rear."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://realgraph.co/buildings/180-varick-st-new-york-ny",
+      "use": "Realgraph address list, primary 180 Varick, also 174 and 188 Varick, 45 and 53 Charlton, 56 and 62 King."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nmrk.com/properties/180-varick-street-new-york-lease",
+      "use": "Newmark current retail listing identifies Varick and King entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2025/11/the-plan-180-varick-street/",
+      "use": "Commercial Observer 2025 reporting on former print use and Charlton freight access."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://olmsteadinc.com/test/",
+      "use": "Olmstead Properties lists 17 floors and renovated lobby at 180 Varick."
+    }
+  ]
+}

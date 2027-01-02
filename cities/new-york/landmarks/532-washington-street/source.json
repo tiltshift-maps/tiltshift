@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/532-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "St. John’s Terminal, 550 Washington Street. O3 office conversion of the 1933 freight terminal. The NYC polygon projected in pack metres is about 11,860 m² with a 171.78 m Washington edge, 79.30 m Houston return and 14.96 m southern step. Local axes rotated -8.465 degrees, collinear points merged. Command 78 is within 4 cm of the centroid, hence a 6 m square anchor mask. No shared wall or shift. Southern command 99 projected hull clears by about 0.87 m. No cuts. Survey 232 ft (70.71 m) taken as equipment high point. Twelve floors interpreted as three masonry levels to 21 m, a recessed fourth to 26 m, six glazed levels to 56 m and two lighter levels to 65 m. All intermediate heights, setbacks, planting, bay spacing, rail bed projections, southern service openings and roof equipment are visual estimates. South elevation inferred. Original unlettered geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 314145, BIN 1010356, BBL 1005960002",
+      "use": "Survey outline, position, orientation, 232 ft roof and replacement anchor for command 78 in tile 3/-3_-3.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005960002, BIN 1010356, DOITT 314145",
+      "use": "Manhattan block 596 lot 2, 532 Washington Street, 1933 O3 office, one building and 12 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1262801, BIN 1089625",
+      "use": "South neighbor only, command 99 clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1262801",
+      "use": "South neighbor only, checked hull of generated CityGML faces for clearance. No surfaces imported.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005967501",
+      "use": "Neighbor only, distinguish command 99 lot from terminal in survey lookup.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/167637204/532-Washington-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 report, identity only. 550 Washington includes 532–564 Washington, 331–359 W Houston and 322–342 West Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2024/02/google-opens-st-johns-terminal-headquarters-at-550-washington-street-in-hudson-square-manhattan.html",
+      "use": "New York YIMBY, 2024 opening account. Confirms Google tenancy, building distinct from 315 and 345 Hudson, main entrance on Houston and former tracks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cookfox.com/wp-content/uploads/2024/02/3313-St-Johns-Terminal-Mobile_01-750x650.jpg",
+      "use": "COOKFOX, image courtesy of Google, published 2024. Oblique overview from northwest. Broad tan industrial west flank, dark slot under new offices, glazed upper setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cookfox.com/wp-content/uploads/2024/02/3313-St-Johns-Terminal-Mobile_02-750x650.jpg",
+      "use": "COOKFOX, image courtesy of Google, published 2024. Street corner looking along Washington. Paired factory window tiers, triple register of double-height metal frames, six planted horizontal courses facing Houston."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cookfox.com/wp-content/uploads/2024/02/3313-St-Johns-Terminal-Desktop_06-2306x1164.jpg",
+      "use": "COOKFOX, image courtesy of Google, published 2024. Street entrance detail. Stairs before dark framed vestibule, deep soffit ribs and irregular projecting concrete track ends with vegetation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos, level 19 columns 154357–154361 rows 197090–197094. North-up. Tapered podium beside highway, inset garden and white service spine, dark arrays west and southeast, short row of fans toward east, gap before southern garage. Qualitative only."
+    }
+  ]
+}

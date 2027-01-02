@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/117-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "117–119 Hudson Street, also 52 North Moore, southwest corner. Jackson warehouse of 1888–89 converted to lofts. NYC photogrammetric vertices transformed with the pack scales give 30.178 by 15.343 m, about 463 m², rotated -6.906236 degrees. Used the ring instead of the inconsistent shape_area field. PLUTO nominal 50 by 100 ft and six stories. Footprint height 84.87 ft (25.87 m) used for parapet, CityGML 25.3 deck and 28.6 setback. Registered tile 3/-3_-5 command 262 by about -0.24,+0.90 m in building axes, squaring small quantization differences. Central 3 m square selects its anchor (0.02,-0.01), excludes 259 (2.18,-15.74) and 260 (-30.48,-4.96). Command 260 rises to 22.2 and 24.9 along the west boundary and projects up to 0.26 m east of it. A 0.32 m in-lot shell cut removes that sliver. Both meshes use the exact common south line y=-7.671 from x=-3.647 eastward with planned 111 Hudson, then face the yard. Generated 259 ends around y=-8.55 at 23.8/25.8, leaving a temporary gap until its replacement. No adjoining custom mesh. Estimated story divisions, six Hudson and ten North Moore upper bays, simplified terra cotta and ironwork, escape flights, dock canopy, glazing, seven dark roof lights, small southeast enclosure, vent sizes and stack tops at 30.07 m. No claim about current shop fittings. Original geometry, no image measurements or copied decorations.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 746030, BIN 1002118",
+      "use": "Photogrammetric outline, center and heading, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001870025",
+      "use": "Check 117 Hudson Street, floor count, class D7, age and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 746030",
+      "use": "Roof tiers and setback polygon from full detail tile -3_-5 command 262, plus replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 663928, BIN 1002119",
+      "use": "111 Hudson planned north wall and return at the courtyard.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 663928",
+      "use": "Command 259 north edge and elevations for party wall clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 668330, BIN 1002117",
+      "use": "Verify common western wall by matching both vertices.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 668330",
+      "use": "Command 260 east roof limits and elevations for intrusion clip.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=118",
+      "use": "NYC LPC Tribeca West designation report pp. 111–112. Lot 187/25, both Hudson numbers and 52 North Moore, Castree commission, six central shutter bays, iron returns and western loading dock."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/?residential_page=117-hudson-street",
+      "use": "Joseph Pell Lombardi Architect confirms residential conversion and penthouse setback."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://josephpelllombardi.com/wp-content/uploads/2010/05/117Hudson.jpg",
+      "use": "Joseph Pell Lombardi Architect, 2010 upload path, capture unknown. North Moore paired escape stacks, high narrow ground openings and suspended western canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2016/10/117-119-Hudson-by-Daytonian-in-Manhattan.jpg",
+      "use": "Tribeca Citizen, published 2016. Daytonian in Manhattan corner photograph. Red loft piers in two orders, pale mid band, six Hudson arches over square windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2016/10/117-119-Hudson-detail-by-Alice-Lum.jpg",
+      "use": "Tribeca Citizen, published 2016. Alice Lum. Dark divided sash, projecting capitals and relief panels between stone courses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2016/10/117-119-Hudson-ground-floor-by-Alice-Lum.jpg",
+      "use": "Tribeca Citizen, published 2016. Alice Lum. Stepped iron column feet and tall glazed storefront with transom grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2016/10/117-119-Hudson.jpg",
+      "use": "Tribeca Citizen, published 2016. Corner close-up. Stepped corbels, concentric arched surrounds and double projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/shopping/tribeca-issey-miyake/",
+      "use": "Historical retail address 119 Hudson at North Moore."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://activemyhouse.com/issey-miyake-store-nyc/",
+      "use": "2026 account of former tenant relocation. No brand represented."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394216–394218 columns 308720–308722. Southwest corner, terrace and row of dark roof openings north, mechanical clusters on irregular southern setback, adjoining west roof and recessed south neighbor. Visual comparison only."
+    }
+  ]
+}

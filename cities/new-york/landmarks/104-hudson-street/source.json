@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/104-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Borden House, former Borden condensed milk offices. BIN 1066469, DOITT 43375, BBL 1001897502. PLUTO 104 Hudson, historic 106–110 Hudson / 164–166 Franklin, residential entry 110. One 1904 ten-story structure. Footprint vertices in local metres rounded to cm, merging collinear points. Hudson 20.03 m, Franklin 23.19 m, NE recess 9.10 by 3.94 m, rotation -7.34°. Tile 3/-3_-5 anchor within 0.02 m of origin, isolated by 4 m square. CityGML outer walls about +0.23 X and -0.91 Y in these axes corrected to footprint at both levels, including north party wall at y=10.69 with 112 Hudson and east at x=12.18–12.19 with 160 Franklin. Batch custom wall projections meet both edges within centimetres. Generated east shell starts near 12.4 leaving temporary ~0.22 m seam, north matches within grid tolerance. No neighboring cut. Footprint 148 ft sets 45.1 m deck. Interpret 45.6 survey surface as parapet, 49.2 core, 47 south terrace and 48.7 eastern plinth. Ignore isolated 40.8 dip inconsistent with continuous street crown. Approximate floor intervals, ornament, paired Franklin layout, less documented rear windows, roof lights, equipment and tank to 53.14 m. Overview retains street sash bars, flared lintels, sill faces and courses at close scale. Photos for qualitative facts only.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x900/webp/0/09/092476f56692a9b5e25723b4ce4aa2449bdb34fa/the-borden-house-110-hudson-street-00.jpg",
+      "use": "CityRealty, Borden House exterior 00, capture year unknown. Five Hudson arches, north 110 entry, banded light ends, red center, projecting metal bays and green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecatrib.com/sites/default/files/images/raccoon-on%20building.jpg",
+      "use": "Carlos Milan via Tribeca Trib, December 2020. Street close-up of bank portico beside 110 entrance shows stepped return, pale banded columns and layered entablature."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecatrib.com/content/wily-raccoon-run-tribeca-defies-capture-efforts",
+      "use": "Tribeca Trib 2020 photo context, bank adjoining residential entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=109",
+      "use": "NYC LPC Tribeca West report, PDF pages 109–110. Historical addresses and Borden identity, four Franklin arches, central paired windows, Ionic order and oriels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/110-hudson-street",
+      "use": "Borden House condo identity and continued use, 110 residential address versus 104 billing label."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308721–308724 rows 394217–394219. Corner roof with broad gray street edges, inset north-east court, central raised square, eastern circular tank and scattered rooftop glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/the-borden-house-110-hudson-street/7566",
+      "use": "CityRealty, updated April 2026. Ten-story Borden House condominium at 110 Hudson, corner of Franklin."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 43375, BIN 1066469, BBL 1001897502",
+      "use": "Constructed plan, orientation, center, roof height and mask for BBL 1001897502.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001897502",
+      "use": "104 Hudson billing label, 1904 date, single ten-story building, lot size and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 43375, BIN 1066469, BBL 1001897502",
+      "use": "Roof plane heights and headhouse, shell displacement and replacement anchor in tile -3_-5 command 290.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 41936, BIN 1002134",
+      "use": "160 Franklin shared east wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 41936, BIN 1002134",
+      "use": "East neighboring roof and wall clearance, command 218.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 692305, BIN 1002136",
+      "use": "112 Hudson shared north wall and clearance, command 291.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

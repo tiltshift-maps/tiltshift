@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/350-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "350 Hudson Street, Manhattan. Single O6 building between King and Charlton. NYC polygon in pack metres centered at -74.00683372, 40.72765218, simplified collinear points to 45.314 by 61.115 m rotated -6.97749 degrees (millimetre rounding). PLUTO nominal 150 by 200 ft and nine floors, 1930 in city records vs architect's 1927. Used coordinates over inconsistent shape_area field. Command 54 anchor about (0.02,0) in rotated frame, isolated by 6 m square. Its 34.3 m CityGML outer tier centered (+0.22,-0.89) restored to footprint, matching command 55 at east x 22.65 to 22.67 within tile precision. No custom neighbor, planned lot or cut. Generated east building fills even the aerial courtyard so party face left plain. Retained surveyed inset 32.46 by 48.16 m tier at 39 m and central and northeast housings to 42.9 and 41.8 m rounded from tile, consistent with footprint roof field 139.31 ft (42.46 m) at mechanical level. Estimated tank and supports to 49.61 m, eastern condensers, terrace finish, nook details, storefront divisions, entry position, sashes and fluted arch profiles. Eight floors at street plus penthouse. Occupancy shared by bay across levels. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 420036, BIN 1009750",
+      "use": "Photogrammetric polygon, center, rotation, mask and height cross-check on BBL 1005800039.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005800039",
+      "use": "Lot address, single building, O6 class, nine floors, vintage and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 420036, BIN 1009750",
+      "use": "CityGML tiers and penthouses in level 3 tile -3_-3 command 54.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 337319, BIN 1009751",
+      "use": "East wall adjacency check only, level 3 tile -3_-3 command 55.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsonsquareproperties.com/properties/350-hudson",
+      "use": "Hudson Square Properties, undated. Current office identity, lobby and nine floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/919336631/350-hudson-street/",
+      "use": "SKYDB, undated. Alternate frontage ranges listed as 346–364 Hudson, 79–81 Charlton and 88–98 King. Individual door numbers uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lhparch.com/350-hudson",
+      "use": "LHP Architects, undated. Existing eight-story concrete frame plus office penthouse, lobby and retail conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/350hudson.jpg",
+      "use": "Hudson Square Properties, uploaded 2024, capture unknown. Charlton looking up at pale piers, fluted curved corner crowns, four-part black sashes with transoms, charcoal shopfront and tall louver stack."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/350-hudson-carousel-4.jpg",
+      "use": "Hudson Square Properties, uploaded 2024, capture unknown. King corner looking along Hudson. Nine long-front bays, seven on King with central grilles, projecting pier caps and setback from adjacent taller facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/350-hudson-carousel-4-1.jpg",
+      "use": "Hudson Square Properties, uploaded 2024, capture unknown. Detail of shallow sill and dark mullions with small inserted vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394185–394189 columns 308725–308729. Pale inset roof surrounded by darker terrace, tank west of central structures, line of plant toward northeast, adjacent wings flanking open court to east. Visual only."
+    }
+  ]
+}

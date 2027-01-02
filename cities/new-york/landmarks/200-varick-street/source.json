@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/200-varick-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One 12-story office building, 1926 in both city records (GFP reports 1927). NYC footprint centroid, axes -7.041 degrees, 79.72 by 60.24 m overall, west recess 0.80 m, court notch 53.21 by 32.50 m. Retain all turns, rounding straight runs to millimetres. PLUTO nominal 265 by 200 ft. Prefer distinct CityGML decks 30.3 and 49.4 m and housings 52.7–55.8 m to single footprint roof 171.65 ft (52.32 m). Register roof features about 0.22 m west and 0.90 m north in building axes by comparing street corners. Only anchor 77 at local origin replaced. No adjoining custom or planned models. Survey neighbors 61/62/63 on -3_-3 and 367 on -2_-3 meet within tile rounding, intruding up to about 3 cm. Narrow shell clips on our side only. Estimated bay divisions, pier and finial relief, mezzanine absorbed in shop height, awnings and marquee without graphics. Less visible yard windows inferred above low neighbors. Red east roof surface and twin clipped housings simplified, three tank profiles estimated on the surveyed elevated strip. Equipment, parapets and colors illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 226938, BIN 1008118",
+      "use": "Photogrammetric perimeter, centroid, roof datum comparison and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005207503",
+      "use": "Check address, single RC building, 12 floors, lot dimensions and age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 226938",
+      "use": "Tile 3/-3_-3 command 77 roof tiers, setback and penthouse positions registered to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 661839, BIN 1077778",
+      "use": "Adjoining survey command 61 only for shared wall and anchor clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 188114, BIN 1077783",
+      "use": "Adjoining survey command 62 only for shared wall and anchor clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 144877, BIN 1077785",
+      "use": "Adjoining survey command 63 only for shared wall and anchor clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 497114, BIN 1008119",
+      "use": "Adjoining survey command 367 only for shared wall and anchor clearance check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/properties/200-varick-street",
+      "use": "GFP Real Estate, current property, twelve floors, name, Film Forum tenancy and 2026 availability."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/200-varick-street-manhattan",
+      "use": "LeaseMark address cross-check only, also 204 Varick, 51–57 King and 209–227 West Houston."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://filmforum.org/map_directions",
+      "use": "Film Forum confirms cinema at 209 West Houston."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/08/withcoverage-sublease-200-varick-street/",
+      "use": "Commercial Observer August 2026 sublease confirms continued office use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/68b3.../68b3742f01e5553a041496487a9361b8beb1c23a830d9fc9f38ebe67cd76659c-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown. King corner view, tan masonry with pale stepped vertical crowns, tripartite industrial sash, inset middle of Varick, colored awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/d497.../d497bfebf0dadcde0863b1d6f04b183120b02d102a5b82f60433e9a28a0e0043-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown. Looking west on Houston, lower eastern wing ahead of recessed upper stories, garage opening and projecting theater marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.gfpre.com/plonk/4e69.../4e691bca1c930ca2d43a88e7dbce37837445772a9c770aff89fc77bdba49633b-large.jpg",
+      "use": "GFP Real Estate street photograph, capture year unknown. Cinema detail, dark door frames, glass block transoms, black louvers, geometric brick ornament."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up ortho, level 20 rows 394182–394187 columns 308731–308735. Pale L roof, dark central service runs, three circular tops in a row west of a red roof area with paired dark angular projections, setback on Houston. Qualitative only."
+    }
+  ]
+}

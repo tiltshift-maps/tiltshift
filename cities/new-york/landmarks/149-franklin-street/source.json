@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/149-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "149–151 Franklin Street, former Thomas J. Lipton Building. PLUTO labels the single 1889 six-story co-op 149 Franklin. Footprint projected with city scale gives 385.72 m², 18.03 m frontage rotated -7.05 degrees and 17.84 m east wall. Retain the skew rear and lower spur. Use the coordinate ring over inconsistent area metadata. The 89 ft (27.13 m) roof attribute is a cross-check. Matched roof planes give 25.8 m deck, 14.6 m rear, 27.6 m central rise, 28.2 and 30.3 m east housings. Shift registered plan features about 0.12 m west and 0.91 m north by corresponding street corners, square off small roof jogs and use the footprint perimeter on both meshes. Mask only command 287 at about (-0.02,-0.02) m. Trim the west generated 10.6 m neighbor intrusion (roughly 0.56 m normal) and east tile rounding (about 2 cm) inside our wall lines. Pending 143 Franklin meets the east wall. No custom overlap with 15 Leonard or cut at the rear (command 285 clears by roughly 0.57 m). Floor divisions, palette, portal and platform relief, metalwork, ladder, parapets, rear glazing, roof finishes, paving and equipment are estimates. Interpret central rise as a roof light. Occupancy illustrative, fine bars, sash, corbels and pavers simplified at distance.\n\nFinal wall check, 2027-01-02. The block includes 143–147 Franklin Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut. It retains a separate cut at another wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 580985, BIN 1002015",
+      "use": "Target on BBL 1001790061. Position, irregular footprint, constructed status, roof height and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001790061",
+      "use": "Target BIN 1002015, DOITT 580985. Verify address, single building, district, age and six floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 580985, BIN 1002015",
+      "use": "Target BBL 1001790061. Roof planes, rear wing and mechanical heights, tile 3/-3_-5 command 287 and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 758345, BIN 1002016",
+      "use": "143 Franklin shared east footprint line and generated anchor check, command 231.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 374975, BIN 1002014",
+      "use": "Identify west adjoining building and retain its anchor, command 289.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 374975, BIN 1002014",
+      "use": "Limit west clipping to intrusion of the shifted low roof on our side.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 718202, BIN 1002009",
+      "use": "Identify rear neighbor and check command 285 anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 718202, BIN 1002009",
+      "use": "Check projected clearance to rear low wing.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/149-franklin-street/3411",
+      "use": "CityRealty, updated 2025. Current six-story co-op, former warehouse, loading platform, iron window surrounds and skylights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2022/01/the-thomas-j-lipton-building-149-151.html",
+      "use": "Daytonian in Manhattan, 2022. Historical name and combined 149 and 151 frontage, Haight warehouse and loft conversion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEgghHartC4F2yJVBK4FRAhYJCW3xpYmIQj099G3tLDU4jRw8iB_OL4CSRy62iz3ZuUumdfn8OEqD05o60fdNjOVZOlo3KstvDxObtU0jz7qCvqAwHr6Qu-FkiLi1V33pfYLOqgujGFh0E0Rniz8Pg_Cj7XHEMhd_URjl3iPSzzrP-qPkFFKM_A6Yqd6=w526-h640",
+      "use": "Daytonian in Manhattan, published 2022, capture year unknown. First street view. Round stone portal at left with red double doors, granite feet, raised dark platform and separate stair openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEhWEv4OdFXYrAfU0nc7QrejonvI_4-DVjajwJ4_OqN4EdNiGqOr45oaCGF_XR9D_Tf5V8pftlWCETnFU5w87zDyRBUbretkjiCdaPTK9BJ9ZxOeGC6HFSG7COk9FZ9B20NMKKIMJQPxc5rbo4T2rdGSms6oJRtv42O2r_15FbAFm_rIfCezn6g1j_Wa=w516-h640",
+      "use": "Daytonian in Manhattan, published 2022, capture year unknown. Second oblique view. Pale warm brick piers, two paired floors under a short attic, red patterned spandrels between iron uprights, right-hand fire escape and exposed plain west return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308723–308725 rows 394219–394221. Skew rear edge behind Franklin, dark greenish field and light paver rows around angled central structure, long light cap along east against broad dark adjacent roof. Lower west roof across party wall. Qualitative only."
+    }
+  ]
+}

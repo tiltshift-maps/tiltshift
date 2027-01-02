@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/111-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "111 Hudson Street, six-storey loft condominium with former Jin Market commercial base. No separate street number confirmed for the shop. NYC outline in the pack projection gives 15.23 m frontage, 27.12 m depth and 8.38 by 3.25 m northwest recess at -6.91 degrees. Used the polygon rather than nominal PLUTO depth or inconsistent shape_area. Command 259 anchor (-0.014,-0.031) alone inside 3 m square. CityGML 23.8 m terrace and 25.8 m northeast volume (OTI roof 84.38 ft or 25.72 m). Moved roof layout about 0.24 m west and 0.89 m north in local axes to register to footprint. North wall y=8.04 meets planned 117. Cut only generated intrusion from near y=7.14 within the shared length. South wall y=-7.19 clears existing Powell custom edge at -7.21 to -7.25 by rounding distance without overlap. Estimated glass pavilion and gridded cap to 26.43 m, plants, services, parapets, rear and court windows, floor divisions, trim, colors and occupancy. Abstracted the vacant shop without temporary boards, shed, lettering or old awning. PLUTO and OTI report 1906, listing dates vary.\n\nFinal wall check, 2027-01-02. The block includes 117–119 Hudson Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 663928, BIN 1002119",
+      "use": "OTI outline, center, bearing and roof check for BBL 1001877503.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001877503",
+      "use": "DCP address, use, floors and frontage for BIN 1002119, DOITT 663928.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 663928, BIN 1002119",
+      "use": "BBL 1001877503. Roof levels and northeast enclosure from survey tile 3/-3_-5 command 259.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 746030, BIN 1002118",
+      "use": "117 Hudson planned north party line from the supplied adjoining footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 746030, BIN 1002118",
+      "use": "Command 262 in 3/-3_-5, south edge intrusion check and cut on 111 side only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/f/f9/f97b74398034582de164b680c9f95c0b1272f186/111-hudson-street.jpg",
+      "use": "CityRealty, undated street photograph. Three tripartite groups, square spandrel blocks, four rusticated piers with ornate brackets, slender attic divisions and green cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2022/06/111-Hudson-420x560.jpg",
+      "use": "Tribeca Citizen, June 2022. Oblique view confirms projecting AC units, light brick belt above brown market awning and red brick neighbor at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2025/10/111-Hudson-October-2025-768x816.jpg",
+      "use": "Tribeca Citizen, October 2025. Exposed brown steel beam, dark paired doors and transom lights above boarded panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/2026/01/08/the-sad-and-disappointing-saga-at-111-hudson-and-h-mart/",
+      "use": "Tribeca Citizen 2026, former market commercial unit and continued use of 111 address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/111-hudson-street/6335",
+      "use": "CityRealty 2026, six-storey condo and penthouse glass room on planted deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394216\u2013394219 columns 308720\u2013308722. Shadowed roof between Powell and skylight row of 117. Pale gridded area toward south, equipment toward northeast, darker open area west. Details uncertain in shadow."
+    }
+  ]
+}

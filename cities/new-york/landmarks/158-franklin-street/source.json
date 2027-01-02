@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/158-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "158 Franklin Street, Manhattan, the six-storey 1887 loft with a shop below five residential floors. No separate facade address found. The similar loft to the west is distinct. NYC footprint in city metres is 7.396 by 23.040, rotated -7.351 degrees. Use 75 feet (22.86 m) to the main roof. Preserve the Franklin line and west wall for planned 160 at both scales. Generated 218 projects about 0.24 m east and sits about 0.9 m south, so cut only within 158 along the shared length. East edge matches the existing 156 custom wall within a centimetre. Replacement covers only the centre of command 219. No rear connection to 38 North Moore. Estimated storey spacing, brick and iron colours, trim, raised threshold, fire escape, parapets, roof access, vents and roof finish changes. Rear openings and occupancy are illustrative. No extension beyond surveyed rear wall inferred from retail skylight references. All imagery used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes 160 Franklin Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137628, BIN 1002133",
+      "use": "Target plan, angle, position, 75 ft roof and replacement at 3/-3_-5/219",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001897504",
+      "use": "Target identity, six floors, mixed use, 1887 date",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 41936, BIN 1002134",
+      "use": "West common wall check against pending 160 Franklin",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 41936",
+      "use": "Check generated 218 east edge and limit clipping inside 158",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 219629, BIN 1002132",
+      "use": "East common line check against 156 Franklin custom wall and tile 221",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/4/4a/4aeb17096e5d2a57b533544122d3c138eadf5355/158-franklin-street.jpg",
+      "use": "CityRealty, photo undated, listing updated 2026. Right-hand facade has three broad bays divided by brown iron, red end piers with bands and grooves, a plain weathered crown and central escape with offset flights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mro.primemanhattan.net/images/content/spaces/franklin-st/158-franklin-st/103017//158-franklin-street-commercial-condo-for-sale-(11)_s.jpg",
+      "use": "Prime Manhattan Realty / Tribeca Real Estate listing 103017, year unknown. Frontal photo shows 158 over left and middle double doors, panelled display at right, two ringed teal columns and bracketed entablature."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mro.primemanhattan.net/images/content/spaces/franklin-st/158-franklin-st/103017//158-franklin-street-commercial-condo-for-sale-(12)_s.jpg",
+      "use": "Prime Manhattan Realty / Tribeca Real Estate, undated oblique street view. Raised black landing, central steps, side rails, panelled end pilasters and escape ladder above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/158-franklin-street/42144",
+      "use": "CityRealty 2026, current condo identity between Hudson and Varick, formerly industrial."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://listings.leapwise.ai/nyc/listing/158-franklin-street-cd89d4?space=7207349000955d00",
+      "use": "Leapwise / Atlantic Retail 2026, former Urban Archaeology storefront still marketed at 158 with double doors and rear skylight."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=293",
+      "use": "NYC LPC Tribeca West report via Architectural Trust, north-side address, separate Berger & Baylies loft from similar 162."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394217–394219 columns 308722–308724. Narrow roof east of uniform grey roof, light rear section, buff middle patch, darker front with square west enclosure and several small fixtures. Yard behind. Round tank farther west excluded."
+    }
+  ]
+}

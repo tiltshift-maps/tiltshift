@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/184-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "184 Franklin Street, the 1885 Louis Meyers tenement, now a co-op. Survey 3/-3_-5/256, DOITT 578434, BIN 1002112, BBL 1001870005. The city projection gives 6.449 by 21.22 m at -6.9062 degrees after merging collinear points. Used the full photogrammetric perimeter over nominal PLUTO building depth and 69.23 ft (21.10 m) roof. Six stories. Local anchor (0.004,-0.017) alone inside 2 m square mask. East command 255 at x=6.54 meets wall to tile precision. Planned west 186-188 Franklin shares x=-3.224. Command 257 anchor x=-10.96 remains, but its CityGML shell reaches x=-3.01 and projects about 0.92 m forward. Cut only within our westmost 0.25 m and retain our Franklin line at both scales. Floor intervals, sash and shop divisions, colors, pressed metal, escape, courtyard windows and occupancy are estimates. Interpret roof patches as decking, roof lights, stair head to 23.2 m and vents. Their forms, positions and elevations are approximate.\n\nFinal wall check, 2027-01-02. The block includes 186 Franklin Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578434, BIN 1002112",
+      "use": "Target footprint, location, angle and roof height on BBL 1001870005",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001870005",
+      "use": "Address, class, building count, six stories and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137724, BIN 1002113",
+      "use": "West party line check for planned 186 Franklin",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 137724",
+      "use": "Decoded west neighbor roof extent to isolate its intrusion into this footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 204170, BIN 1002111",
+      "use": "East party wall and anchor check for 182 Franklin",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/af/afb647f0410ed3cd6c9375f210cdce8f9325c4da/184-franklin-street-00.jpg",
+      "use": "CityRealty exterior 00, year unknown. Narrow red brick front, three sash openings on each upper level, dark hoods, paired cornice brackets and five iron platforms with diagonal stairs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/62bb4dcb3b579f37cec200dc_186%20Franklin%20Street_v11.pdf#page=1",
+      "use": "Kassin Sabbagh Realty, 2022 brochure cover, capture date unknown. Right edge shows 184 on the left entry beneath a high transom, dark fluted iron piers and projecting sill above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_Tribeca_West.pdf#page=298",
+      "use": "NYC LPC Tribeca West report, entry 184 Franklin, block 187 lot 5. Confirms Meystre, Meyers, 1885, iron base and neo-Grec pressed-metal details."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/661599/184-Franklin-St-New-York-NY-10013/",
+      "use": "PropertyShark lists Hampton House as an alternate name. Use the documented street number for display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/184-franklin-street-manhattan",
+      "use": "Linecity confirms current co-op address and six floors. Prefer LPC and city year to listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto L20 columns 308718–308720 rows 394217–394219. Narrow roof between broad western building and pale long eastern roof. Shorter at rear, dark front and back patches, light middle with small equipment and raised darker section."
+    }
+  ]
+}
