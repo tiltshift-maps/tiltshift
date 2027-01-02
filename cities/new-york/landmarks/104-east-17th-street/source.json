@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/104-east-17th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "104 East 17th Street (formerly No. 57), three stories over a raised basement. NYC footprint projected on the pack scale at -29.05955 degrees gives 8.11 m street width, main depth 14.32 m and 21.85 m overall including the chamfered 1888 addition. Shifted CityGML tier edges about 0.55 m west and 0.74 m toward street to register to BUILDING. Adopted 12.83 m BUILDING roof as deck and 13.9 m CityGML top as projecting cornice, 8 m rear tier. West edge adjusted 9 mm to local x -3.803 to meet existing Tammany Hall mesh. East edge x 4.299 meets planned 106, whose generated mesh temporarily starts at x 4.81–4.86. No clipping. 1.5 m square mask contains only command 91 at (0.025,-0.019). Roof fixtures, colors, trim, opening proportions, stoop and fence dimensions estimated. Rear fenestration inferred, areaway simplified at grade.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 479950, BIN 1017838",
+      "use": "BBL 1008720074. Position, footprint, street axis, 42.09 ft roof and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008720074",
+      "use": "104 East 17 Street, 1837, C5, three floors and six residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 479950, BIN 1017838",
+      "use": "Tile 0_-1 command 91. Main and extension roof tiers and junction.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 254174, BIN 1017837",
+      "use": "106 East 17th Street shared wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254174, BIN 1017837",
+      "use": "Command 64, check generated wall offset and clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/104_East_17th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Three red brick bays next to 106, pediment pair over parlor windows, pale sash, center AC and four cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/104_East_17th_Street_entrance.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. 104 visible on curved entrance crown and transom, dark inset door with fan glazing, brown stoop and iron newels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1976.pdf#page=35",
+      "use": "NYC LPC East 17th Street/Irving Place district report, printed p. 25. Lot 74, former number, raised basement, 1888 extension and altered cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/104-east-17-street-new_york/3r",
+      "use": "StreetEasy May 2026 rental history confirms current address and residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024, level 20 rows 394153–394155 columns 308780–308782. Dark flat deck immediately east of domed Tammany Hall, small rear service cluster and shadowed lower tail beside brighter roof of 106. Equipment identities uncertain."
+    }
+  ]
+}
