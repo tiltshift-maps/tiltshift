@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/484-broome-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Six-story corner loft at 484–490 Broome (59 Wooster). NYC footprint dated 1891 and PLUTO dated 1890. Local plan 30.239 by 22.750 m at -32.67638 degrees, straight edges rounded within 3 mm. Used the coordinate ring over the inconsistent shape_area attribute. Footprint roof 24.17 m, modeled CityGML deck 24.5 m with 6.2 m rear court and 28.2 m west and 28.1 m L-shaped east housings. Aligned command 204 back about 0.59 m west and 0.71 m rearward in local axes. Mask 2 m square around its (0,0.03) anchor. Both levels meet planned footprint lines. Interim 492 Broome command 226 at x -14.50 to -14.54 intrudes 0.58–0.62 m against x -15.12. Interim 375 West Broadway command 246 at y 10.65–10.67 intrudes 0.70–0.73 m against y 11.375, including raised section. Neither clipped. Bay spacing, sashes, simplified masonry relief, entrances, parapet steps, roof lights, utility boxes and apparent tank on west housing (32.79 m peak) are estimates. Individual shop fit-outs and concealed surfaces uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 556871, BIN 1007303",
+      "use": "Photogrammetric outline, orientation, placement and 79.3 ft roof height for BBL 1004870001.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004870001",
+      "use": "484 Broome lot identity, six floors, D0 class and 1890 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 556871",
+      "use": "Roof levels, service volumes and light court from command 204 in -2_-4.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 201066, BIN 1007304",
+      "use": "492 Broome shared west boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 432966, BIN 1007308",
+      "use": "375 West Broadway rear boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 201066",
+      "use": "Check interim 492 Broome generated wall and roof against shared line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 432966",
+      "use": "Check interim 375 West Broadway generated wall and roof against shared line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/Category:484_Broome_Street",
+      "use": "Wikimedia Commons address cross-check for 484–490 Broome and 59 Wooster, former warehouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/484_Broome_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 2012. Street signs confirm corner. Twin large arched halls, triple upper lights and two pairs of corner portals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Wooster_&_Broome_Sts_jeh.jpg",
+      "use": "Wikimedia Commons, jeh, 2012. Rounded corner shaft, blind attic arches, grouped small second-story openings and rusticated base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/SoHo_Manhattan_March_2025_064.jpg",
+      "use": "Wikimedia Commons, March 2025. Wooster brick flank with four central axes and taller end panels beside adjoining loft."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/SoHo_Manhattan_August_2025_195.jpg",
+      "use": "Wikimedia Commons, August 2025. Confirms continued existence, warm terracotta tones, dark metal spandrels and stout columns over great arches."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 level 20 columns 308739–308742 rows 394203–394205. North-up corner roof, rear notch, round tank-like cap at west rear, pale front strip, dark rectangular lights and tan bent housing. Neighbors abut west and rear. Qualitative only."
+    }
+  ]
+}
