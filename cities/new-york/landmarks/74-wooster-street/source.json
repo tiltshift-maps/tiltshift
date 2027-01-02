@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/74-wooster-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "74 Wooster Street, one S1 residence over retail, between the entrances numbered 76 and 72 (70 lot). No separate alias found. NYC BUILDING 59.05 ft gives 18.00 m taken as main roof. PLUTO lists six floors, nominal 25 by 99 ft building on 25 by 100 ft lot, 1869 and alteration 2014. Projected footprint 7.452 by 29.337 m with 0.857 m splayed south recess, local X at -32.758573 degrees, millimetre rounding and collinear vertices merged. Tile 3/-2_-4 command 251 alone inside 2 m square at origin, anchor (0.003,0.018). Both meshes keep north y 3.617 and south y -3.835 shared runs. Generated 76 y 3.602 to 3.633 within quantization, temporary 0.015 m intrusion at street. Generated 70 shifted about +0.62 X and -0.69 Y leaving temporary gap. No cuts. 67 Greene custom corner meets last 0.52 m at y -3.835 up to 7.1 m on both meshes. Five levels visible from street. Estimate sixth floor inset behind cornice with pool deck at 21.8 and service cap 22.74 m. No matched 3D roof planes for target. Roof layout, terrace furnishings, mechanical units, stair geometry, sash and ornament proportions, rear openings and colors approximate. Original geometry with qualitative photo checks only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 126657, BIN 1007283, BBL 1004860007",
+      "use": "Placement, notched perimeter, mask and main roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004860007",
+      "use": "Address, lot dimensions, 2014 alteration, class and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 681201, BIN 1007282",
+      "use": "Shared south boundary with planned 70 Wooster.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 681201",
+      "use": "Check temporary generated gap at 70 Wooster in tile -2_-4 command 248.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640506, BIN 1007284",
+      "use": "Shared north boundary with planned 76 Wooster and generated command 253.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/68d58bb348cfe219ac6363453f369c11-full.webp",
+      "use": "Coleman Real Estate Group via StreetEasy 2023 townhouse listing, capture date unknown. Number 74 between 76 and 72, four sash axes in red brick above black shop, pale lintels and bands, wide low landing, cross rails and dark corbel cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dodiee.com/cdn/shop/articles/20221102-DODIEE-STORE_1_cropped.jpg?crop=center&height=2048&v=1673970355&width=2048",
+      "use": "Dodiee 2022 pop-up street detail. Dark double leaves with raised lower panels, pull handles, transom, deep pilaster trim, overhead grating and adjacent pale brick."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dodiee.com/blogs/world-of-dodiee/dodiee-celebratory-cocktail",
+      "use": "Dodiee confirms SoHo pop-up address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/9771732-74-wooster-street-th",
+      "use": "StreetEasy listing describes penthouse, planted terraces and rooftop pool."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linkedin.com/posts/essentiel-antwerp_essentielantwerp-activity-7117498411536277504-C6qB",
+      "use": "Essentiel Antwerp 2023 store opening at 74 Wooster confirms retail identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thelocalartisanguide.com/soho-2026",
+      "use": "2026 SoHo directory check for continued retail address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308742–308744 rows 394202–394204. Narrow roof between dark lower north roof and broader pale south roof. Light street terrace, central gray raised structures, green rectangular pool feature and planted rear dining terrace facing interior gap."
+    }
+  ]
+}
