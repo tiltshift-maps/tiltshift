@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/31-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "31 West 26th Street, historically the Hilgert Bachelor Apartments. One six-story office and shop building. NYC footprint in city metres gives 7.634 by 25.716 m, angle -28.988 degrees. Used polygon over nominal PLUTO building depth. Roof 72.37 ft (22.06 m), with parapets to 23 m and a 6.9 m high rear wing about 6.16 m deep per CityGML. Corrected tile 3/0_1 command 60 by about -0.55 m across and +0.74 m inward in building axes to match the footprint. Both levels meet planned 33 and 29 along x +/-3.817. Generated 33 temporarily intrudes 0.56–0.58 m and generated 29 leaves 0.55–0.58 m. No cuts. Two metre square mask covers command 60 at (0.005,-0.012), excluding 63 and 59 at x -7.84 and +7.10. Estimated floor spacing, storefront divisions, stonework, parapet profile, small skylights and vents. Rear windows conjectural. No signage or lettering. Street appearance based on 2019–20 photos, current tenant finishes uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 30191, BIN 1015637",
+      "use": "Photogrammetric footprint, orientation, center and roof height. Shared edges checked with 33 West 26th (DOITT 230020, BIN 1015636) and 29 West 26th (DOITT 455993, BIN 1015638).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280015",
+      "use": "Block 828 lot 15, one six-story O5 building, frontage, address and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 30191, BIN 1015637",
+      "use": "Roof steps and registration from 3/0_1 command 60. Check party walls against 33 West 26th (DOITT 230020, BIN 1015636, command 63) and 29 West 26th (DOITT 455993, BIN 1015638, command 59).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2019/04/the-hilgert-bachelor-apts-31-west-26th.html",
+      "use": "Daytonian in Manhattan, 2019, opening photo IMG_0143.JPG and historical name. Number 31 over left door next to Von Hoffman, red brick, toothed cream borders, two dark divided sashes per upper floor and five cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/5fb424095f6747987cd870d5_31%20West%2026th%20Street_v1.pdf#page=1",
+      "use": "Kassin Sabbagh Realty, 2020 brochure cover, capture date unknown. Separate street photograph showing flanking display windows at restaurant entry, wider middle light on second floor with small transoms, splayed heads and paired sill supports above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.citychateausrealty.com/31-west-26th-st",
+      "use": "City Chateaus Realty, undated. Six-story office identity and address confirmed by lobby directory."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/31-west-26th-street-1015637",
+      "use": "BuildNYC, 2026 elevator filings and address check for continued existence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 columns 308775–77 rows 394121–23. Narrow pale roof between striped roof on west and darker roof with prominent raised rectangle on east. Small rectangular features, shaded rear step and no evident tank. Qualitative only, equipment identification uncertain."
+    }
+  ]
+}
