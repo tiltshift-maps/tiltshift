@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/186-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "186 Franklin Street, a converted six-story loft with showroom and separate residential entry between the large western block and 184. No separate alias established. NYC BUILDING and PLUTO both give 1890, some rental listings give 1921. PLUTO nominal 50 by 89 ft, modeled from the photogrammetric polygon instead, 15.43 by 23.44 m rotated -6.91 degrees, collinear breaks simplified within 5 mm. BUILDING roof field 80.4 ft (24.51 m) consistent with a raised parapet. CityGML main plane 23.1 m, southwest headhouse 26.2 m and central pavilion 26.5 m. Corrected tile extents x -7.50 to 7.93 and y -12.63 to 10.83 by about -0.22 and +0.90 m in building axes to align with the footprint. Replace only the central anchor (-0.02,0). Pending 184 meets x 7.715 up to y 9.50, generated wall x 7.696 to 7.706. Inward cuts for rounding there, west wall x -7.51 to -7.46 and low northwest return near x -7.02. Rear block begins at y 15.53. No adjacent custom mesh. Estimated story heights, relief, colors, escape, rear bays, deck, mechanical plant and pavilion glazing. No imagery measured or reproduced.\n\nFinal wall check, 2027-01-02. The block includes 184 Franklin Street and Tribeca Film Center. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts. It retains a separate cut at another wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137724, BIN 1002113",
+      "use": "Photogrammetric perimeter, orientation, center, constructed status and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001870006",
+      "use": "Lot address, D5 classification, dimensions and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 137724",
+      "use": "Tile 3/-3_-5 command 257, roof heights and plan of raised volumes, registered to BUILDING.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578434, BIN 1002112",
+      "use": "184 Franklin shared east wall and command 256 anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 392084",
+      "use": "West generated wall intrusion on this lot, command 258.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996320",
+      "use": "Northwest corner intrusion check, command 271.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 525731",
+      "use": "Rear separation check, command 261.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/62bb4dcb3b579f37cec200dc_186%20Franklin%20Street_v11.pdf#page=1",
+      "use": "Kassin Sabbagh Realty, June 2022 brochure, photo date unknown. Frontal view shows black-blue pilasters, left lobby doors, vent, paneled doors, display and right shop doors with transoms, then 184."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets-global.website-files.com/5984c80171c466000135086d/62bb4dcb3b579f37cec200dc_186%20Franklin%20Street_v11.pdf#page=2",
+      "use": "Kassin Sabbagh Realty, 2022 brochure, capture unknown. Oblique street photo shows grating projecting over the broad fascia and shallow stepped thresholds."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/df0b571203383564e3d50db74ad6f765-se_extra_large_1500_800.webp",
+      "use": "StreetEasy via Zillow, undated photo checked 2027. Red brick, 1-2-1-1-2-1 lights, low segmental heads on floors three and five, centered iron stair and ladder, brick corbels under thin dark cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/186-franklin-street-new_york",
+      "use": "StreetEasy, accessed 2027. Photo context, six stories, converted rental, seven units and conflicting build date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/2026/01/22/new-kid-on-the-block-tom-dixon/",
+      "use": "Tribeca Citizen January 2026 confirms current showroom at 186 between Hudson and Greenwich."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tribecacitizen.com/wp-content/uploads/2026/01/Tom-Dixon-6-270x192.jpg",
+      "use": "Tribeca Citizen January 2026, capture date unknown. Dark trim remains, illuminated display with doors either side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394217–394219 columns 308718–308720. Immediately east of large roof with long red ridge, broad pale inset roof, dark front terrace edge, strip along west, rear cluster of equipment and open decking on right. Visual comparison only."
+    }
+  ]
+}
