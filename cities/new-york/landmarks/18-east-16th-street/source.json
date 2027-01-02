@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/18-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One 1907 store and office loft at 18 East 16th Street (Breads Bakery, Union Square). NYC footprint in pack metres 11.44 by 51.36, rotated -28.665 degrees, collinear breaks simplified within 0.003 m. PLUTO lists 38 by 161 feet for the building. Used the polygon and five CityGML faces over the single footprint height of 81.44 ft (24.82 m). Decks 26.8 and 26.6 m, paired notched houses 29 m. The transverse 30.1 m survey volume is interpreted as a 29.46 m housing with a shallow round cover reaching 30.1 m, uncertain in shadow. Registered roof faces by about -0.54 x, +0.76 y in building axes. West generated face x -5.71 to -5.72 matches. Short east side infills to generated faces x 6.23–6.30 at y -25.68 to -16.85 and 3.12 to 24.27 close 0.51–0.58 m seams only at contacts. Court stays at 5.72, front finish near 25.68. Only command 166 anchored at local zero falls inside the 3 by 4 m mask. No cuts or adjoining custom surfaces. Both levels retain the same portico, curved head, four attic windows, court, roof heights and room lighting. Estimated 3.54 m loft pitch, trim and awning depths, colors, blind-side treatment, court and rear openings and minor plant. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 660775, BIN 1016076",
+      "use": "Plan corners, orientation, center, roof datum and replacement mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008430037",
+      "use": "Address, one seven-story office building, frontage and year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 660775, BIN 1016076",
+      "use": "Roof levels and registered rooftop volumes from tile 3/0_-1 command 166",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 45310, BIN 1078700",
+      "use": "Rear east contact at command 168",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275036, BIN 1087303",
+      "use": "Stepped east neighbor contact at command 170",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1301308, BIN 1091051",
+      "use": "West wall contact at command 174",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 433–434, block 843 lot 37. Levitan store and loft, limestone, terra cotta, iron and paired broken pediments. Used photographs for the four attic openings despite five in the text."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:18_East_16th_Street.jpg",
+      "use": "Beyond My Ken, April 2012. Number 18 within the recessed side entrance, paired oval portal ornaments, stepped relief panels, wider middle lights and scored pale piers. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/7%2C800%20SF%20-%2018%20East%2016th%20Street%20%28Entire%202nd%20Floor%29.pdf?hsLang=en#page=5",
+      "use": "Noah Real Estate flyer dated 2025, page 5, photo date unknown. Four attic sashes, deep dark bracket cornice, central key, five paired loft rows, light bakery awning and 18 by right doorway. Visual facts only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://restaurants.breadsbakery.com/en/bakery/new-york-16th-street/",
+      "use": "Breads Bakery current Union Square location confirms 18 E 16th St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto level 20 rows 394151–394154 columns 308769–308772. Long light roof beside stepped east neighbor and open court, front edge structures, narrow brown longitudinal ridge, pale equipment cluster and round form near rear division. Qualitative only."
+    }
+  ]
+}
