@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/16-east-30th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Best Western Premier Empire State Hotel, 16 E 30th Street. Tile 3/1_1/192. NYC ring 356.57 m², 11.824 by 30.157 m rotated -28.97 degrees, sub-centimetre collinear vertices simplified. The 2 m square picks only the centered hotel anchor. Retain the lot as low forecourt and rear deck with tower depth 19.51 m from PLUTO. Estimate 4.67 m forecourt, leaving 5.98 m at back. Use photogrammetric width over nominal 37.5 ft. Fit east edge to Sky House podium at x 5.896 (about 16 mm inside), its upper overhang behind y -11.98 clears the low deck. Church rear wall at y -15.09, small trim above deck. No pending shared lots. Garage 3/1_1/160 has a 1.9 m rear roof reaching x -5.375 to -5.363 and an 18.1 m wall from (-5.363,-10.831) to (-5.356,14.320), about 0.54–0.56 m inside the NYC hotel ring. Both meshes fit the deck, entry, canopy and lower west flank to x -5.35 (6–25 mm clearance), returning to survey width above 18.12 m with a closed soffit. Keep front plane, room centers and all upper setbacks. No cuts. Tile anchor 192 within 3 mm of center, next anchor 16.92 m away. Use the coordinate ring instead of inconsistent shape_area. Main roof 205 ft (62.48 m). PLUTO lists 23 floors and 2017, footprint records 2022, opening reported 2021. Interpret as lobby and 21 guest tiers per opening report, without inferring an extra occupied level. Estimated oriel, raking glass, terraces, stairs and ramp, rear bays, side joints, materials, occupancy and roof plant including two uncertain circular forms interpreted as tank housings to 68.31 m. No matched hotel CityGML. Photos for qualitative observations only.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bestwestern.com/en_US/book/hotel-details.33183.html",
+      "use": "Best Western, current listing checked 2027, hotel 33183 and street number 16."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/2021/12/best-western-premiere-empire-state-hotel-opens-at-16-east-30th-street-in-nomad-manhattan.html",
+      "use": "New York YIMBY, 2021 opening, Premiere spelling variant, 22 stories, flat rear and sloped upper setbacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2021/10/IMG-1581-Copy.jpg",
+      "use": "Michael Young, New York YIMBY 2021. Street view up the hotel above the black marquee. Deep projecting four-tier glass bay to viewer left, double horizontal spandrel lines and narrow vents."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2021/03/image00190-768x982.jpeg",
+      "use": "New York YIMBY March 2021, oblique street photograph. Recess between garage marked 10 East 30th and brick wing, broad canopy beams, dark flank of oriel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.trvl-media.com/lodging/70000000/69630000/69621900/69621866/c0762464.jpg",
+      "use": "Expedia / Travel Media, hotel 69621866 entrance photograph, capture year unknown, reviewed 2027. West sliding door, dark tiled portals, row of three planters, green glass canopy and exposed steel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308788–308790 rows 394118–394120. Shadowed narrow roof east of parked cars, receding street edge, rectangular central equipment with two round rear forms, separate from brighter roofs to south."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1283658, BIN 1090514",
+      "use": "Target plan, center, orientation, construction year, survey anchor and 205 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008590075",
+      "use": "Target lot address, hotel class, age, 23 floors, 37.5 ft frontage and 64 ft building depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 314007, BIN 1016944",
+      "use": "Identify adjoining garage at tile 3/1_1/160 for west boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 314007",
+      "use": "Fit west flank to generated garage wall and low rear roof without clipping either.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1107684, BIN 1087726",
+      "use": "Identify Sky House at east wall, 3/1_1/45. Existing custom mesh controls contact.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 416956, BIN 1016926",
+      "use": "Check rear church adjacency 3/1_1/157 against existing custom range.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
