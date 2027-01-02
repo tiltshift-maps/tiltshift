@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/526-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Only the narrow Matthew Marks Gallery at 526, distinct from 522 and the 520 boutique. Projected NYC vertices give 7.796 by 30.062 m (234.36 square metres), -29 degrees. Used the polygon over inconsistent shape_area metadata. The 1.5 m mask contains command 95 at local (-0.01,0.002) only. Its 8 and 4 m roof planes sit about +0.55 x and -0.74 y from the footprint. Restored both to survey edges, retaining 7.36 m rear tier depth. East and west wall taper follows commands 97 and 113 within 15 mm of footprint (front x 3.884 and -3.893, rear ±3.898), rear y -15.031 just clear of 112. No cuts. Interpreted 8.30 m roof height as ridge with estimated 7.15 m eaves and 8.51 m maximum including skylight bars. Roof pitch and extent, three lights, service boxes, rear treatment, facade relief, colors and glazing are estimates. Older divided storefront differs from gallery's own photo, followed latter. No artwork or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 546042, BIN 1012316",
+      "use": "Photogrammetric perimeter, center, direction and 27.22 ft roof height. BBL 1006930048.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006930048",
+      "use": "526 West 22 Street, two floors, K2, 1920 with 2004 alteration. Nominal 25 by 98 ft building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 546042, BIN 1012316",
+      "use": "CityGML tiers and registration check in tile -3_1 command 95.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 194327, BIN 1012315",
+      "use": "East wall fit to command 97.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 743520, BIN 1080299",
+      "use": "West wall fit to command 113.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 268239, BIN 1080298",
+      "use": "Rear clearance against command 112.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://matthewmarks.com/about",
+      "use": "Matthew Marks Gallery. Location listing with 2026–27 holiday notice distinguishes 526 from separate 522 West 22nd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.matthewmarks.com/online/526-west-22nd-street/_1000xAUTO_crop_center-center_none/Matthew-Marks-Gallery_526-W-22nd-St_2020-10-22-192239.jpg",
+      "use": "Matthew Marks Gallery, asset dated 2020. Frontal photograph, capture year unknown. Number 526 on right, broad undivided arched display, narrow side doors, upper paired panes and stepped dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.timeout.com/images/100215491/image.jpg",
+      "use": "Time Out New York, 2010 listing. Color street photograph on https://www.timeout.com/newyork/art/matthew-marks-gallery-1 (capture year unknown). Charcoal painted masonry, gable, concentric upper arches, pale divided lower frames and dark upper sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2021/05/P1100952.jpg",
+      "use": "Forgotten New York, 2021. Elevated street context only. Dark gable beyond low flat gallery, white pitched roof and taller western neighbor. Disregarded conflicting caption in favor of facade number and gallery listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024. North up level 20 rows 394110–394112 columns 308728–308730. Narrow shadowed strip east of wide pale two-light roof, series of rectangular lights along ridge, small objects to west and interrupted rear. Qualitative only."
+    }
+  ]
+}
