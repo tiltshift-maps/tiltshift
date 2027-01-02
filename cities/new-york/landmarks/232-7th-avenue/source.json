@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/232-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Synergy Chelsea, 232 Seventh Avenue (also marketed as 232–236), between W 23rd and W 24th. The 232 lobby is on the right. One mixed-use serviced apartment building. BUILDING polygon projected in pack metres, rounded to millimetres at 61.02 degrees, gives 297.95 m², 18.309 m frontage, 15.154 m main depth and 4.292 m wide north return to 19.928 m. Used coordinates over inconsistent shape_area and nominal PLUTO dimensions. 170 ft gives 51.82 m roof, 16 floors per PLUTO and offering. BUILDING construction year 2018 agrees with offering vs PLUTO 2015. Tile 3/-1_1 command 88 matches the outline and sits within 2 cm of local origin, only its anchor replaced. No adjoining custom or planned lots in supplied evidence. Both neighbors share the exact BUILDING lines. Generated CityGML faces displaced roughly -0.75 m along local x and -0.55 m in depth. No buildingCut. The former cut crossed 21.41 m of command 87 edges (14.91 m² plan) including a 40.2 m tier beside the 38.9 m terrace. Both meshes fit only the encroached north edge, from survey x 8.673 to x 7.941 at the facade, 7.930 at y -5.811, 7.920 at y 0.399 and 7.921 at the back. Restore full width independently above 37.5 m street, 40.2 m middle and 7.4 m rear. Keep the avenue plane, narrow the terminal bay, entry and fascia by 0.732 m at the right edge (17.577 m fitted base), trim side seams at the roof step. At the crown the fitted edge starts at y -5.1. South generated wall ends at x about -10.4, leaving a temporary seam to the true line -9.636. No extension into its parcel. Estimated 4.8 m retail, three narrow and eight wide window rows to 38.9 m, four upper floors inset 3.16 m, projecting balconies, silver panel joints and dark vent pattern. Rear fenestration, cladding, rail and pier dimensions, tank plinths, mechanical housings and tank peaks at 57.29 m interpret limited views. No lettering. Same room seeds and roof profile at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1288603, BIN 1090490",
+      "use": "Target outline, orientation, anchor and 170 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730044",
+      "use": "Target address, class and sixteen floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996646, BIN 1087068",
+      "use": "North shared line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 580644, BIN 1014154",
+      "use": "South shared line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996646",
+      "use": "Fit north edge to the three generated wall tiers in tile 3/-1_1 command 87 without clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 580644",
+      "use": "Check offset at generated south wall, command 165.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.discoverasr.com/en/synergy/united-states/synergy-chelsea-in-new-york-city",
+      "use": "Ascott / Synergy current property listing, undated. Operating name, address and roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://platform.reverecre.com/api/view-email/c643192e-b3c6-4bd8-a52d-054c40744c6e",
+      "use": "Cushman & Wakefield offering, undated. Address range, two retail units, floor count and delivery year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x1000/webp/f/f3/f3035fd9c583c3f143d032b49e873f357edb39d9/synergy-chelsea-232-seventh-avenue-00.jpg",
+      "use": "CityRealty exterior photo 00, capture year unknown. Oblique view shows thin dark balcony undersides, glass ends, metal side seams, projecting left shaft and tank above crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2022/08/09-BLP-Letter-to-SLA-re-232-7th-Avenue-Operation-Cousins-LLC..pdf#page=17",
+      "use": "Manhattan Community Board 4, 2022 application page 17 street photo, exact capture date unknown. 230 next door, right-hand 232 entry below black canopy, dark shops, three tight window rows, five wider bays with asymmetric black vents and four balcony fronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308759–308761 rows 394121–394123, north up. West side of avenue, slender rear return on uptown side, inset upper deck, paired round roofs arranged front to back and greenish rear plant on opposite side. Qualitative only."
+    }
+  ]
+}
