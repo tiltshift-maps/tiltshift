@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/108-montague-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Brooklyn Heights Historic District. NYC footprint rotated into a -20 degree street frame, 7.666 m wide by 17.41 m to the main rear wall with a 2.88 x 3.70 m easterly tail. Roof 59.037 ft (18.0 m). PLUTO 25 x 58 ft main building, four stories interpreted over a street-level shop basement including the mansard in the four. Estimated 3.4 m rear service wing, floor divisions, three intermediate bays per row, sash and lintel profiles, stoop projection, colors, rear openings, roof lights, plant and vent heights (18.95 m overall). The 2015 brown shingle appearance is approximate, later roofing changes unclear. Frontage kept at y 9.49. Both meshes use NYC footprint party walls with planned 106 and 110. Tile -1_-10 anchors in local metres: 445 (-0.01,0.03) alone inside 2 m square, 443 (-7.66,-3.62), 442 (7.66,-2.23). Generated roofs about 0.84 m behind street line. Clip just the 0.41–0.46 m intrusion of 106 inside west wall. Leave temporary east gap of about 0.44 m to generated 110, whose planned footprint meets the front corner and diverges by about 5 cm toward the rear. No custom neighbors present.\n\nFinal wall check, 2027-01-02. The block includes 106 Montague Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 400788, BIN 3002059",
+      "use": "108 Montague Street, BBL 3002480028. Six surveyed vertices, origin, alignment, height and replacement of tile -1_-10 command 445.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3002480028",
+      "use": "108 Montague Street, DOITT 400788, BIN 3002059. Single building, 1879, four stories, frontage and district check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 62245, BIN 3002058",
+      "use": "106 Montague common boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 62245",
+      "use": "Generated neighbor 106 Montague, tile -1_-10 command 443. Check survey roof projection and mask clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 302370, BIN 3002060",
+      "use": "110 Montague common boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 302370",
+      "use": "Generated neighbor 110 Montague, tile -1_-10 command 442. Check survey roof projection and mask clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/wp-content/uploads/2015/08/108-Montague.jpg",
+      "use": "Historic Districts Council, 2015 hearing photo. Two peaked dormers with deep cheeks, divided lights, brown shingled mansard and dark lower cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/testimony/hdc-testimony-lpc-hearing-august-18-2015/",
+      "use": "Historic Districts Council 2015, item 14. Confirms lot 28, converted brownstone and roofing alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.eatthisny.com/wp-content/uploads/2011/09/P1020142.jpg",
+      "use": "Eat This NY, published 2011. Lower black divided door at viewer left, wide adjoining display, stepped fascia and second large window above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://whereyoueat.com/r_gallery_images/rgallery-11309/Montague_Street_Bagels31.jpg",
+      "use": "WhereYouEat gallery 11309, capture year unknown. Oblique view up to iron stoop rail at left, raised entrance with molded hood and brown facing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bagelsbk.com/shop/",
+      "use": "Montague Street Bagels lists 108 Montague, the Hot Bagels and Deli storefront in older photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lemeraviglieart.com/where-we-are/",
+      "use": "Le Meraviglie Art confirms second floor at the same street number."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308760–308762 rows 394312–394314. Pale gray long flat roof between darker west and bright east roofs, several dark rectangular features near middle and rear, small rear projection toward east. Qualitative only."
+    }
+  ]
+}
