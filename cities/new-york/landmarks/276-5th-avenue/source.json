@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/276-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Holland House, former hotel now offices at 276 Fifth Avenue. NYC photogrammetric corners rounded to a 46.02 x 30.34 m rectangle at -28.9 degrees about their midpoint, consistent with PLUTO 150 x 99 ft building. City 1920 field differs from the reported 1892 hotel opening. PLUTO counts 11 floors. Followed ten visible window/storey tiers including the tall retail base and recessed attic, without inferring an additional exposed floor. Survey command 319 anchor within 2 cm of center, sole replacement in 4 m square. Corrected CityGML by -0.54,+0.74 m in block axes to the avenue and street footprint lines, including 10 m south cleft, 38.1 m roof well, 38.3 m shoulder, 40.1 m rear step and 43.3 m attic. No adjacent custom or pending wall. Church-side survey stops around y=-15.90 versus footprint -15.17, leaving a narrow registration gap, no cut or expansion. Simplified small returns. Used 152.26 ft (46.41 m) footprint roof figure as top envelope for estimated tank. Roof coverings, plant, glazing, rear openings, ornament, storey spacing, storefronts and bay spacing estimated, without signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 747891, BIN 1015765",
+      "use": "Photogrammetric plan, center, rotation, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008310042",
+      "use": "Office use, 11 floors, address, age field and frontage/depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 747891",
+      "use": "Roof elevations, setbacks and courts from registered CityGML in NYC 3/0_1 command 319.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/276-fifth-avenue-manhattan",
+      "use": "LeaseMark 2026 office alterations and same-lot aliases 274–280 Fifth Avenue and 2–6 West 30th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/276%20Fifth%20Avenue.jpg",
+      "use": "Noah & Co leasing photo, capture year unknown, viewed 2027. Numbered 276 stepped entrance between dark shops, four projecting three-part bays against pale stone beside church."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/65535/51259986221_ba2bb03132_b.jpg",
+      "use": "Flickr photo 51259986221, 2021. Four deep round arches with pierced aprons, smaller upper arches, square frieze lights and green bracketed eaves."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/1%2C652%20SF%20-%20276%20Fifth%20Avenue%20%28Partial%20Suite%20300%29.pdf?hsLang=en#page=1",
+      "use": "Noah & Co Suite 300 brochure, ca. 2025, photo undated. Holland House identity and historic opening. Corner photograph shows flatter paired openings and alternating narrow doors on West 30th, continuous green cornice and recessed top."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308783–308786 rows 394115–394118. Bright roof runs around dark slots, darker west strip beside round tank, two rectangular skylights, clustered equipment toward Fifth and pitched church roof south."
+    }
+  ]
+}

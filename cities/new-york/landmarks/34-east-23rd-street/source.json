@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/34-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One six-story O5 building, 1915. The NYC footprint projects to 6.836 by 27.238 m at -28.9315 degrees about its centroid, about 186 square metres. Use vertices over inconsistent shape_area and nominal PLUTO 22 by 94 ft. Roof height 81.76 ft (24.92 m) taken as high coping over 24.6 m rear deck. CityGML front deck 21.2 m deepens about 8.19 m from street to sixth-floor setback. Its local registration is about +0.55 x and -0.75 y, corrected to footprint on both levels. Pending 36 shares x=3.418 throughout, its generated wall at x=3.94 to 4.01 temporarily leaves a slit. West generated edge runs from -3.39 to -3.418, trimmed only inside our westmost 6 cm. No custom contact. Replacement covers only anchor near (0,0), excludes west (-7.75,-0.58) and east (7.13,0.15). Blank exposed flank, faceted iron bow and rusticated stone arch, separate lobby, no tenant graphics. Floor spacing, relief, colors, current shop finish, rear and setback glazing, parapets, low roof covers and vents estimated. No tank assigned.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 271789, BIN 1016292, BBL 1008510052",
+      "use": "Photogrammetric outline, centroid, orientation, roof height and status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510052, BIN 1016292, DOITT 271789",
+      "use": "Address, O5 use, age, six floors and nominal size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 271789, BIN 1016292, BBL 1008510052",
+      "use": "Roof split and elevations via tile 3/0_0 command 222.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 15122, BIN 1016291",
+      "use": "Shared east line check at pending 36 East 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 15122, BIN 1016291",
+      "use": "Command 223 east wall registration check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 337334, BIN 1016293",
+      "use": "Command 221 west wall and anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.solil.com/wp-content/uploads/2020/11/34-East-23rd-Street-Upper-Floors-Updated.pdf#page=1",
+      "terms": "reference-only",
+      "use": "Solil Management, January 2024 flyer, capture undated. Street photo between 36 and low shop shows three tiers of canted dark glazing, center pediment, arch blocks, three brackets, balcony and plain exposed side."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.solil.com/wp-content/uploads/2023/05/34-East-23rd-Street-Pizza-Space.pdf#page=1",
+      "terms": "reference-only",
+      "use": "Solil Management, May 2023 flyer, capture undated. Close street photo shows number 34, right lobby under short canopy, wider glazed restaurant on left, gray piers and dentil band."
+    },
+    {
+      "kind": "reference",
+      "url": "https://kebabexpressny.com/flatiron-location",
+      "terms": "reference-only",
+      "use": "Kebab Express Flatiron location confirms continued retail at 34 East 23rd Street after the pizza tenant. Undated."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 rows 394137\u2013394139 columns 308782\u2013308784. Narrow shadowed roof between broad low roof and tank-bearing neighbor. Stepped dark surfaces with lighter rectangular patch and small edge clutter, details uncertain."
+    }
+  ]
+}

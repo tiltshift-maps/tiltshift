@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/10-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Original six-storey model of 10–12 East 23rd Street. NYC BUILDING vertices reduced to collinear corners give 15.074 by 23.764 m at -28.932 degrees about the footprint centre. Prefer this plan, corroborated by tile 3/0_0, over PLUTO's nominal 50 by 96 ft building and 98.75 ft lot depth. Both city tables list 1910 but the cast-iron alteration is documented in 1892. BUILDING roof 72.54 ft (22.11 m) is near the cornice base. Follow CityGML decks 23.2 and 23.3 m, notched central rise 26.2 m and 3.22 by 3.14 m high box reaching 29.5 m at both levels. Correct generated surfaces by -0.56 m across and +0.74 m toward 23rd in local axes. Command 210 anchor (-0.03,-0.01) alone in 3 m square. No custom contacts. Keep planned west wall x=-7.537 from y=-9.70 to 8.94 for 5 East 22nd and east x=7.537 for full depth for 14 East 23rd. Command 206 at (-32.47,-8.37) reaches x=-6.99 from y=-10.42 to 8.21 so cut only inside our west edge. Command 211 at (11.48,-2.36) starts near x=8.10 leaving a temporary 0.56 m seam until aligned. Heights of individual floors, relief, historic awnings, colors, rear openings, mechanical units and vents are interpretations. No present tenant signage or claim of current storefront finishes. Photos used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes Madison Green. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 702116, BIN 1016303",
+      "use": "BBL 1008510063. Photogrammetric outline, placement, street line and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510063",
+      "use": "10 East 23 Street, BIN 1016303, DOITT 702116. One O5 building, six floors and administrative vintage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 702116, BIN 1016303",
+      "use": "Tile 3/0_0 command 210 anchor, roof heights and outline of the raised middle and upper enclosure.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289399, BIN 1016302",
+      "use": "Common east boundary with planned 14 East 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 367791, BIN 1016304",
+      "use": "Common west boundary with planned 5 East 22nd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 367791, BIN 1016304",
+      "use": "Command 206 anchor and east edge for clipping the generated intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289399, BIN 1016302",
+      "use": "Command 211 anchor and west wall for gap check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/popup.php?id=37",
+      "use": "Victorian Society New York, entry 37. Combined address, Le Brun 1892 cast-iron alteration over two older houses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg37_a.jpg",
+      "use": "Victorian Society New York, 2010 file metadata. Full street elevation, paired sets of four tall windows over three shop bays, narrow central entrance, black escape and individual air conditioners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.vicsocny.org/castironnyc/images/large/bldg37_b.jpg",
+      "use": "Victorian Society New York, undated detail. Pale nested arch mouldings, fine swag frieze and spaced block brackets beneath deep cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/08/55/20/71_big.jpg",
+      "use": "Wikimapia public photograph, year unknown. Oblique view shows light blank side strip by taller western building and ascending flights between projecting railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/08/55/20/72_big.jpg",
+      "use": "Wikimapia public photograph, year unknown. Shorter No. 14 on viewer left, balcony tower to right, two groups of six arched lights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/10-east-23rd-street-manhattan-1016303",
+      "use": "BuildNYC, 2026 activity and existing retail work at the single-number address confirm continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308779–308781 rows 394135–394137. Light front deck east of the large angled tower, crosswise cluster of raised forms with darker central equipment and shaded rear strip. Narrower neighboring roof to east. Rely on survey for tier limits in shadow."
+    }
+  ]
+}

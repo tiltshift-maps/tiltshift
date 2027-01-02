@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/31-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "31–37 West 27th Street, marketed as 31 West 27th Street. One 12-story office and retail loft, 1909 per PLUTO and the district history. NYC footprint projected at city scale gives 30.28 by 27.04 m, rotation -28.984 degrees, straight sides rounded to cm. NYC roof 177.39 ft (54.07 m), using CityGML 55.7 m top including crown with 57.1/57.2 m side runs, 58.8 m rear plant and 61.8 m northeast headhouse. Corrected local CityGML by approximately -0.55 m X and +0.75 m Y to register to footprint. West x -15.14 meets custom Senton at -15.15 within rounding. East x 15.14 matches NYC shared edge y -11.55 to 8.03. Generated neighbor starts at 15.66 leaving a temporary 0.52 m seam. No cuts. Four metre square mask selects only command 77 at (0.01,-0.03). Estimated floor divisions, relief, colors, side and rear lights, simplified mechanical runs, four skylights and tank to 63.74 m including estimated conical lid. No measured photo dimensions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 653266, BIN 1015680, BBL 1008290016",
+      "use": "Photogrammetric outline, centroid, rotation and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290016",
+      "use": "31 West 27 Street, O6 office, 12 floors, one building, 1909 and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 653266, BIN 1015680",
+      "use": "Tile 3/0_1 command 77, roof tiers and registration to footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 610904, BIN 1015681",
+      "use": "Verify east shared endpoints.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 610904, BIN 1015681",
+      "use": "Compare generated east wall at command 76 for clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 49949, BIN 1015679",
+      "use": "Compare superseded survey west wall command 80 with current Senton mesh.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 49949, BIN 1015679",
+      "use": "Confirm identical west wall endpoints with Senton Hotel.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://savannafund.com/portfolio/31-west-27th-street/",
+      "terms": "reference-only",
+      "use": "Savanna portfolio confirms marketing address and twelve floors. Approximate construction date there differs by one year."
+    },
+    {
+      "kind": "reference",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=118",
+      "terms": "reference-only",
+      "use": "NYC LPC Madison Square North report, 31–37 range, Cleverdon & Putzel loft built 1908–09."
+    },
+    {
+      "kind": "reference",
+      "url": "https://savannafund.com/wp-content/uploads/2022/03/31-West-27th-Best-Picture.jpg",
+      "terms": "reference-only",
+      "use": "Savanna, 2022 upload, capture date unknown. Street front with 37 at left, end portals, Equinox shop glazing, two levels of dark mullions, four groups of four lights and five heavy cornice consoles."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/07/31w27th_exteriors-8_fixed.jpg?crop=1&h=489&quality=80&w=763",
+      "terms": "reference-only",
+      "use": "Commercial Observer, 2017 publication, capture year unknown. Oblique street view above lower west neighbor shows reddish side brick and sparse openings, buff recessed sash reveals and dark sill courses."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024, level 20 columns 308776–308779 rows 394119–394121. Broad pale roof immediately east of Senton with two pairs of divided skylights, rear round tank, corner bulkhead and equipment along both sides."
+    }
+  ]
+}

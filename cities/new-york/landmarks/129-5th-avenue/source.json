@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/129-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One connected loft co-op, former Lord & Taylor premises. PLUTO's 129 5 Avenue and eight floors describe the main block. LPC distinguishes the 1902–03 avenue front from the five-story 1900–01 wing on East 20th (city records generalize to 1905). BUILDING projected in the city plane at -73.99070269, 40.73934492, rotated -28.823 degrees, merging collinear vertices. Main 13.534 by 30.56 m with 8.98 by 1.69 m court notch, cross wing 7.55 by 23.73 m. BUILDING 130.85 ft (39.88 m) checked against tile 3/0_0/90. Decoded CityGML planes shifted back about 0.54 m toward Fifth and 0.75 m toward 20th, snapping perimeter to BUILDING on both levels. Main deck 38.1 m and raised roof 40.7 m, simplified tank court deck at 38.1 instead of 37.6, wing 24.8 and 28.8 with 28.9 m bulkhead. Tank including cap estimated to 43.47 m. Roof equipment, terrace fittings, colors, floor spacing, openings and relief estimated, especially side and rear windows and the 20th Street ironwork and paint (historic description). No applied graphics. Replacement square around local command 90 anchor (-0.02,0.02) excludes 89 and 91. Planned 125 and 133 Fifth meet the surveyed walls at local y -7.84 and 5.694 respectively, with returns at x 9.653. Generated 89 stops around y -8.6, leaving a temporary seam, except its low rear corner. Generated 91 starts at 4.93–4.96. Narrow shell cuts inside our footprint catch only the intrusions there and at the two returns. No adjoining custom mesh reported.\n\nFinal wall check, 2027-01-02. The block includes 125–127 Fifth Avenue and 133 Fifth Avenue. Those models replace the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 659850, BIN 1016187, BBL 1008480074",
+      "use": "Site, full T outline, status and roof height check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "DOITT 659850, BIN 1016187, BBL 1008480074",
+      "use": "Lot address, co-op class, floor and frontage check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 659850, BIN 1016187, BBL 1008480074",
+      "use": "3/0_0/90 roof subdivisions and elevations, anchor and registration",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 299549, BIN 1016157, BBL 1008480004",
+      "use": "Adjoining wall and registration check against generated neighbor only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 299549, BIN 1016157, BBL 1008480004",
+      "use": "Adjoining wall and registration check against generated neighbor only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 274000, BIN 1016186, BBL 1008480073",
+      "use": "Adjoining wall and registration check against generated neighbor only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 274000, BIN 1016186, BBL 1008480073",
+      "use": "Adjoining wall and registration check against generated neighbor only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report, 1989, pp. 256–258 and 660–661, block 848 lot 74. Construction phases, department store link, keyed arches and sash groupings, neo-Grec three-bay iron facade, western entry, historic red and grey paint."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/129-5-avenue-new_york",
+      "use": "StreetEasy, undated, current co-op identity, listings under both 129 and 131, connected 4 East 20th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/97603d8606f06677495a2f0a9066bf3d-se_extra_large_1500_800.webp",
+      "use": "StreetEasy / Zillow, capture year unknown. Straight-on photograph shows two giant openings across in each of three diminishing tiers, green spandrels, six attic arches and the alignment with the narrower neighbor to viewer left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mcapny.com/wp-content/uploads/sites/37/2022/09/ArmaniExchange_Exteriors-5-683x1024.jpg",
+      "use": "Madison Capital, 2022 upload, capture date unknown. Oblique street photograph shows pale keyed jambs and heavy keystones, dark projecting cornice brackets, six storefront transoms and dark recessed entries."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308773–308775 rows 394141–394143. Light upper deck with terrace along south and Fifth, recessed patch, bright paired roof lights and circular tank toward junction. Darker cross wing and stepped southern court between separate neighbors. Visual comparison only."
+    }
+  ]
+}

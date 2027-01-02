@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/290-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "290 Fifth Avenue (290 5th Ave), single six-story commercial building. O5 and six floors from PLUTO. Historical account dates Birge design to 1908 despite 1900 in city tables. NYC plan rotated 61.306 degrees, rounded to cm and simplified along straight runs. 7.59 m frontage, 36.71 m straight sides then unequal chamfers to 38.42 m overall vs PLUTO nominal 25 by 121 ft. Roof 76.08 ft = 23.19 m. Estimated 5.87 m storefront zone, 3.23 m upper spacing, relief, metalwork, glazing and light-court and rear openings. Shaded aerial suggests low roof features, interpreted as central bulkhead to 25.17 m, rooflight and small plant, all estimated. Same profile at both scales. Only command 3/0_1/328 anchored at (-.03,-.01) replaced. Planned 286 meets x=-3.80 from y=-19.04 to -4.26 then steps away 2.45 m. Current 327 mesh lies about .74 m farther south and .55 m streetward, so temporary seam retained for that model. North 1_1/219 has the same lookup lot label but separate BIN and anchor, x=3.79 to 3.81 along contact. Rear 0_1/323 low wing at 12.6 m crosses chamfer and rear by up to .56 m, cut only inside plan. No adjoining custom meshes. No adjoining structures modeled.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 540233, BIN 1015787",
+      "use": "Target BBL 1008320043, plan, placement, height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008320043",
+      "use": "Target BIN 1015787, DOITT 540233. Address, commercial class, floor count and dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315609, BIN 1015786",
+      "use": "286 Fifth planned adjoining wall and rear court.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1292118, BIN 1090466",
+      "use": "North generated wall and separate anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 446221, BIN 1015784",
+      "use": "Rear neighbor identity for overlap check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 446221",
+      "use": "Rear low wing intrusion limit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315609",
+      "use": "Compare offset of generated 286 wall with planned common line.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-_WVjwi-PfyfV9LnN6GnNskK7Vu6ayi-9k-De6bCryrHe9mEJQIknwlNxj4dd6Fp31bplI2HygYG3p0GsDcLmQUZBSu8y5q031fhX7yCee0yl_96jLuBHZLc2zlpa-NTLhK6hJPVtWdq0VPiYZExzIkw-C9QeZ4bsf5WA_Ysl-fg4zG9mEKiDmI4uMc4/w480-h640/IMG_4485.jpg",
+      "use": "Daytonian in Manhattan, IMG_4485, published 2024, capture year unknown. Five tiers of dark metal tripartite glazing with transoms, patterned cream frame, seven square frieze motifs and plain dark cap."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7q8qFMSYNCYEhKGYAVb-9zdALocOEqw1KlLSu0KSvu53Yx4Y99s7WZpH913xfuHzsbbg-ngzNuC9cxh2uwhiL3fDVcbNMW_89_6OX07JuEThX8GND6nupQ6_MWfH-MBBHQ5Jf9r3Yu3TOYCFexxTGSjEkpoMgJTp7Ccsiw9UMZ5B8GLC35G-r1Zi8cMA/w530-h640/IMG_4483.jpg",
+      "use": "Daytonian in Manhattan, IMG_4483, published 2024, capture year unknown. Wider street view locates narrow facade between much taller walls, separate left entry, black fascia over right storefront and light sill band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2024/09/charles-e-birges-1908-290-fifth-avenue.html",
+      "use": "Daytonian in Manhattan 2024, identity, material and design history, distinction from 286–288."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.showcase.com/290-5th-ave-new-york-ny-10001/34425404/",
+      "use": "Showcase / CoStar office listing, address and continued office use check."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12676/290-5-Ave-New-York-NY-10001/",
+      "use": "PropertyShark address and alias check for 290 5th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto, level 20 rows 394114–394116 columns 308785–308787. Narrow shaded roof between taller buildings with pale rear field, long rectangular feature and darker front patches. South court opens behind shared front portion. Large round feature appears on north neighbor, excluded."
+    }
+  ]
+}

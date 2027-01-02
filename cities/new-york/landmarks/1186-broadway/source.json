@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/1186-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Ace Hotel New York (Hotel Breslin), 20 West 29th Street. NYC outline centered in pack coordinates, 1118 m² with a 26.56 m straight Broadway face, 25.46 and 22.37 m on 29th separated by a 2.39 m return. The 12 stories and penthouse reconcile the LPC description with PLUTO's 13. CityGML at 0_1/163 has 45.5 m street edges, 49 m inset roof (footprint attribute 49.12 m), 51.8 m rear bulkhead and 9.2 m southeast tail. Matched east and south corners to remove approximately +0.55 m along local X and -0.75 m along local Y in the roof survey. Both levels meet planned 1182 Broadway at y=-16.76 on the western leg. Generated 162 currently falls about 0.74 m short, and separate eastern annex 166 about 0.55 m short in full detail. No adjacent custom mesh. Leave gaps on their side pending replacement. Only the origin anchor (within 0.12 m across tile levels) is masked, no cuts. Faceted corner simplified through base, estimated sash spacing, paired east bays, stylized spandrels and cornices, rear openings, door depths, near-vertical metal penthouse and dormers. Copper cap to 51.6 m and paired tank-like roof forms to 52.93 m estimated, plant and ductwork schematic. No signage or artwork. At coarse city tile level 1 the simplified eastern neighbor projects about 0.37 m² over the edge, absent at levels 2 and 3. No cut across the common boundary. Tested frame 320 to avoid portrait obstruction. Near 11,429 triangles / 10,435 compressed bytes, far 3,605 / 5,331.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 705961, BIN 1015739, BBL 1008300054",
+      "use": "Photogrammetric polygon, placement and mask, hotel identity, 161.14 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300054",
+      "use": "1186 Broadway, H3 hotel, 1904, 13 floors including penthouse.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 705961",
+      "use": "Roof levels and breaks, street setbacks, rear service volumes and replacement anchor, tile 0_1 command 163.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 9810, BIN 1015725",
+      "use": "Check common south wall with planned 1182 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 9810",
+      "use": "Compare generated south wall alignment, 0_1 command 162 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 545887",
+      "use": "Check eastern generated neighbor and clearance for lot-line openings, 0_1 command 166.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://acehotel.com/new-york/",
+      "use": "Ace Hotel operator, current name and guest entrance at 20 West 29th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=56",
+      "use": "NYC LPC Madison Square North designation report, pp. 51–52. Hotel Breslin at 1186–1198 Broadway / 16–26 West 29th, Beaux Arts brick and limestone, nine and ten bays, 12 floors plus penthouse, lot-line openings and curved conical corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://live.staticflickr.com/6053/6308908299_cafdfebc78_b.jpg",
+      "use": "Dick Johnson on Flickr, Ace Hotel New York, photographed 3 November 2011. Low corner view shows pale green cap, projecting dark rail at base of rounded bay, slender secondary windows and setback on 29th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://1.bp.blogspot.com/-XMuhVB2pdUo/XoneVc-0cZI/AAAAAAAA0_w/WH7iIYUJ7AQvX0WXvYLwfGoearG0RdXPwCLcBGAsYHQ/s1600/breslin%2B.jpg",
+      "use": "Daytonian in Manhattan, Hotel Breslin article, April 2020 (capture year unknown). Frontal corner photo shows deep red brick panels, paired-story pilasters, carved pale spandrels and triangular top hoods."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://res.klook.com/klook-hotel/image/upload/w_750%2Cc_fill%2Cq_85/travelapi/3000000/2250000/2244300/2244255/38943931_z.jpg",
+      "use": "Klook hotel gallery, year unknown. 29th Street entrance photo shows dark gridded transoms, suspended marquee just west of facade step and paired windows east of it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394116–394119 columns 308780–308783. Dark U roof with two circular caps behind corner, three fans on east arm, central rectangular housings and narrow street ledge. Qualitative only."
+    }
+  ]
+}

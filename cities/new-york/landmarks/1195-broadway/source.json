@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/1195-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1201 Broadway, 1930 ten-storey office on the SW corner at W 29th. NYC footprint sides 31.86 m Broadway, 28.33 m cross street, 29.74 m west, 39.85 m south. Retain footprint corners to centimetre precision, with south endpoints projected to the Ritz podium line (under 1 cm change from rounded corners). No planned adjoining lots. Command 280 clears the west side. Only 115 anchors in the 4 m replacement square, near (-0.003,-0.030). No cut. Register CityGML to the footprint by moving its SW origin about 0.10 m west and 0.90 m north, squaring internal tiers to the party wall and fitting outer edges to the surveyed corners. Keep 5.1 m west court, 36.3 m deck, nominal 37.05 m parapet and 38.6, 38.8, 40.1, 40.7 and 41.1 m service roofs with small coping allowances. Interpret the facade as three base tiers and seven upper rows, twelve lights on Broadway and approximately ten on 29th. Bay spacing, side and rear openings, simplified relief, storefronts, AC units, roof patch, round vent interpretation and equipment are visual estimates. Historic tenant fit-outs may have changed. No photographic measurements or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 356734, BIN 1015740, BBL 1008300062",
+      "use": "NYC OTI four corners, centroid, alignment, 121.56 ft roof and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300062",
+      "use": "NYC DCP single O6 office, ten floors, 1930 and 1195 Broadway tax address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 356734",
+      "use": "CityGML roof tiers, low court and registered anchor in 3/0_1 command 115.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1296932, BIN 1090462",
+      "use": "Check south party alignment against command 118 and existing Ritz-Carlton projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1268240, BIN 1089455",
+      "use": "Check rear clearance and exclusion of command 280.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.propertyshark.com/mason/Property/12627/1201-Broadway-New-York-NY-10001/",
+      "terms": "reference-only",
+      "use": "PropertyShark address cross-check only, 1195–1203 Broadway and 28–30 W 29th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://1201broadway.com/",
+      "terms": "reference-only",
+      "use": "Colliers leasing site, current building identity, entrance across from Ace Hotel and ten floors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a836-pts-access.nyc.gov/care/datalets/datalet.aspx?LMparent=20&UseSearch=no&jur=65&mode=asmt_fin_2027&pin=1008300062&taxyr=2026",
+      "terms": "reference-only",
+      "use": "NYC Finance 2026–27 assessment confirms the continuing office property under the lot label."
+    },
+    {
+      "kind": "reference",
+      "url": "https://1201broadway.com/wp-content/uploads/1201broadwaybuilding0.jpg",
+      "terms": "reference-only",
+      "use": "Colliers 1201 Broadway, capture year unknown. Upward street photo shows tripartite sash, irregular AC boxes, stepped spandrels and raised parapet piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://1201broadway.com/wp-content/uploads/1201broadwaybuilding1.jpg",
+      "terms": "reference-only",
+      "use": "Colliers 1201 Broadway, capture year unknown. Oblique Broadway photo shows pale utilitarian side with sparse windows, paired outer bays, taller fluted base and pale frieze."
+    },
+    {
+      "kind": "reference",
+      "url": "https://1201broadway.com/wp-content/uploads/home-link-1-4.jpg",
+      "terms": "reference-only",
+      "use": "Colliers 1201 Broadway, capture year unknown. Street view of black 1201 entrance at south end, shop fascias and paired levels of glazing divided by dark metal panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, zoom 20 columns 308778–308781 rows 394115–394118. Trapezoid south of crosswalk west of Broadway, pale open street edge, light patch by avenue, darker clustered west and south services with round feature, lower rear strip and adjoining Ritz podium. Shadow limits equipment identification."
+    }
+  ]
+}

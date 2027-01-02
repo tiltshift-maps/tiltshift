@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/1181-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Baudouine Building, southwest corner of Broadway and West 28th. One 1896 office building on the 1181 Broadway tax lot. City projection of footprint vertices gives 233.58 square metres, 6.80 m straight Broadway face plus rounded corner, 18.14 m straight West 28th, 20.93 m south wall and a notched west return. Corner sampled to centimetre precision. Used the actual ring in preference to summary area and lot dimensions. Footprint roof field 170.36 ft (51.93 m). Tile 3/0_1 command 116 resolves 44.8 m cornice terrace, 47.9 m setback, 50.3, 51.4, 51.9, 52.5 and 53.9 m roof tiers. Corrected CityGML by approximately -0.11 m east and +0.93 m north from corresponding corners. Simplified tier joins and interpreted the high masses as service rooms, flue, roof pavilion and tank. Estimated floor spacing, party wall finish, ornament, shutter bays, pediment slopes, railing and tank supports. No signs or proposed alterations. Both levels keep the same silhouette and individual room lighting. Replacement centered on anchor (-0.02,0.005), clear of west (-15.71,-0.31) and south (-2.46,-9.31). Clip only the roughly 0.55 m wide west intrusion inside our footprint. Planned 1179 Broadway meets the south footprint line, with only about 2 cm tile rounding left inside the solid. No custom neighbor intersected.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 56554, BIN 1015698",
+      "use": "Photogrammetric perimeter, centroid, roof height and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290057",
+      "use": "Lot address, 1896 date, office use and eleven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 56554",
+      "use": "Roof tiers and representative point in New York tile 3/0_1 command 116.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 183169, BIN 1015697",
+      "use": "1179 Broadway common southern edge, command 114. Check anchor and quantization.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 353376, BIN 1015699",
+      "use": "West adjacency identity and anchor check for command 113.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 353376",
+      "use": "West generated wall intrusion to clip at 14.8 m roof, command 113.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Baudouine_Building_1181_Broadway.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Beyond My Ken, 2011. Address range 1181–1183 Broadway and alias 22 West 28th. Long facade has four grouped lower bays, eight upper windows, central pediment, rear tank and chimney."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Baudouine_Building_1181_Broadway_top.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Beyond My Ken, 2011. Upward view shows two temple fronts, lighter corner quoins, warm buff brick, dark relief friezes and sash divisions."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Baudouine_Building_(50224435351).jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Eden, Janine and Jim, 2020. Full corner from street level shows shuttered shops, wrapped fascia and three stories of tall metal-framed glazing below a projecting cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Baudouine_Building_(4192977655).jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Eden, Janine and Jim, 2009. Broadway has three bays, fan-like lintels and fluted columns."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261201/1181-Broadway.pdf#page=55",
+      "terms": "reference-only",
+      "use": "NYC LPC, bench architecture, December 2026 current conditions documentation. Confirms standing corner building and shuttered retail. Existing lot-line advertisements omitted. Used for facts only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308778–308780 rows 394118–394120. Light faceted corner roof, recessed central terrace, pale service strip against south wall, round tank near west end and separate long buff roof immediately south. Qualitative only."
+    }
+  ]
+}

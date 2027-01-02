@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/30-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Gabay Building, 30–32 East 20th Street. Main door numbered 30. One seven-story store and loft on block 848 lot 53. NYC footprint projected in pack metres is 12.20 by 25.174 at -28.89 degrees, area about 307 m². Used the photogrammetric polygon with collinear points collapsed and centimetre rounding instead of PLUTO nominal 86 ft depth. The 83.32 ft roof gives 25.40 m at the eaves. Tile 3/0_-1 command 17 anchor (0.018,-0.025) alone inside 3 by 4 m replacement. Registered roof divisions by subtracting about 0.56 m local X and adding 0.74 m Y from comparison of outer corners. Retained 10.3 m east and 19.5 m west court roofs, 28.6 m shaft and treated 27.4 m broad surface as ridges over the main loft. Estimated M profile, roof lights, dark rear cap and machinery. West batch mesh at 26 E 20th follows x=-6.10 within rounding. Shell cut inside that boundary only removes temporary generated intrusion near x=-5.53 through y=6.51, not custom geometry. East survey begins about 0.55 m beyond x=6.10, leaving a registration seam. Kept footprint and street line, no neighbor extension. Floor divisions, colors, trim, rear openings, simplified crest and sash details estimated. No lettering or photo assets.\n\nFinal wall check, 2027-01-02. The block includes Theodore Roosevelt Birthplace National Historic Site. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 222986, BIN 1016181",
+      "use": "Photogrammetric outline, center, heading and 83.32 ft roof height on BBL 1008480053.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480053",
+      "use": "30 East 20 Street, block 848 lot 53, one 1907 O6 building, seven floors and nominal 40 ft frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 222986, BIN 1016181",
+      "use": "BBL 1008480053. Matched roof subdivisions and elevations from full-detail tile 0_-1 command 17.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 777417, BIN 1016182",
+      "use": "West survey wall intrusion check at command 14 and limit of in-parcel shell cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 319969, BIN 1016180",
+      "use": "East generated wall clearance at command 19. No cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile report pp. 690–691. Block 848 lot 53, Gabay Building 30–32 East 20th, 1906–07, paired roof ridges, blank brick flanks, pilasters and banding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://alliedpsychotherapygroup.com/individual-therapy/",
+      "use": "Current tenant lists an in-person Flatiron office at 30 East 20th Street, suite 5RW."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://walter-samuels.com/wp-content/uploads/2021/09/30-East-20th-Street-flyer-JG-8.10.21.pdf#page=1",
+      "use": "Walter & Samuels, 2021 flyer, street photograph at left, capture date unknown. Number 30 on door transom, pale columns on square bases, curving crest, projecting cases and ventilation slats."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdlKP3WZJtivIzT0OoYiDC8wkBhb5sltECQFVbNFdv6Np6J8cwdQocg-pOk03MPsTt2OyHLJEL-JJNhbyfJuz8j9ppYpT0C4DHc9I26IDJK9at24ExIml9FSjmovRTWaCjQMp7Cs7jw2U3kxP9yIpmNY83RlmBV0z7Gzafns0MJ_Kar4w37K9eZxIc/w480-h640/IMG_2936%20(1).jpg",
+      "use": "Daytonian in Manhattan, published May 2023, capture date unknown. Frontal IMG_2936 (1), five sash axes, three rusticated levels, dark shopfront, outer doors and groupings of transoms. https://daytoninmanhattan.blogspot.com/2023/05/frederick-c-zobels-1907-gabay-building.html"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkdxcHScyc9jzxNx57BXyiIu2oJpC9P9zpy8_G8oHXfTNjuSLiMrU0agpcOYGxR0wqlj3DCly2En1u26kK6d09CZY8qG_ygM3b9D0NpiS86cloVjJ_02KElsO5k7BGaKVUSViBsxpZ3fQwMrjCx4XUi1qIFdejquyUGFGSSGn9b-Ctk0QlJStA34a2/w480-h640/IMG_2937.jpg",
+      "use": "Daytonian in Manhattan, published May 2023, capture date unknown. Oblique IMG_2937, low attic lights over sill blocks, dark green projecting cornice, tall upper piers, lower neighbor at number 34. https://daytoninmanhattan.blogspot.com/2023/05/frederick-c-zobels-1907-gabay-building.html"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394144–394146 columns 308778–308780. Immediately east of red museum roof, light transverse roof strips, central service cluster and recesses, dark rectangular rear east area. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 490968, BIN 1016208",
+      "use": "Opposite roof clearance for camera, tile 0_0 command 5.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 510493, BIN 1016228",
+      "use": "Taller opposite roof clearance for camera, tile 0_0 command 6.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

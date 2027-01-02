@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/38-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "38 East 23rd Street, Manhattan. One four-storey O5 building between 36 and 40. The shop names are tenants at the same street number. NYC footprint projected into pack metres at -28.93 degrees gives 8.24 m frontage, 22.744 m main depth and 4.14 by 7.258 m west rear extension. Use CityGML 18.0 and 10.2 m decks (footprint roof 58.62 ft or 17.87 m). Maximum including mechanical caps 18.855 m at both levels. Correct detailed tile registration approximately -0.55 m along frontage and +0.75 m toward street to the footprint. Keep planned 36 common west line x=-3.837 including exposure to its court. Clip only the strip inside 38 occupied by shifted generated west mass, including coarse rounding. Leave east neighbor intact with temporary roughly 0.55 m detailed tile seam, intermediate survey matches. No adjoining custom mesh. One metre mask centered on target covers its anchors across levels, adjacent anchors about 7.8 m away. Estimated opening, cornice, escape, storefront and parapet proportions, illustrative rear windows and small mechanical boxes in shadow. Tenant finishes simplified and unlettered.\n\nFinal wall check, 2027-01-02. The block includes 36 East 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 254420, BIN 1016290",
+      "use": "BBL 1008510050. Site, L plan, alignment and 58.62 foot roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510050",
+      "use": "BIN 1016290, DOITT 254420. Address, single O5 building and four floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254420, BIN 1016290",
+      "use": "BBL 1008510050. Tile 3/0_0 command 224 roof levels and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 15122, BIN 1016291",
+      "use": "West common line at planned 36 East 23rd and light court.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 15122, BIN 1016291",
+      "use": "Command 223 west generated intrusion and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468884, BIN 1016289",
+      "use": "East neighbor footprint comparison at intermediate detail.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 468884, BIN 1016289",
+      "use": "Command 226 east registration and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.solil.com/wp-content/uploads/2020/10/38-East-23rd-Street-Upper-Floors.pdf",
+      "use": "Solil Management, 2023 brochure p1 street photo, capture unknown. Between numbered 40 and 36, pale grey three by three sash grid, diminishing heights, projecting hoods, dark dentilled crown, escape across center and west bays with roof ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.solil.com/wp-content/uploads/2024/03/38-East-23rd-Street_EE-Space-2024.pdf",
+      "use": "Solil Management, 2024 brochure p1 street photo, capture unknown. Pale surround at east shop with inset glazing and projecting panel, dark narrow entry with transom immediately to its right beneath metal platform."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/wp-content/uploads/2025/04/Final_Q1-2025-Economic-Report.pdf",
+      "use": "Flatiron NoMad Partnership 2025 Q1 opening of Rooted at 38 E 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://toast.app/r/springbone",
+      "use": "Springbone ordering listing via Toast, undated. Confirms 38 E 23rd Street restaurant address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 NYC Orthos level 20 columns 308782–308785 rows 394137–394139. Narrow muted flat roof beside roof with round tank on west, dark roof east, small light service shapes near back and east edge. Shadow obscures lower tail. Visual comparison only."
+    }
+  ]
+}

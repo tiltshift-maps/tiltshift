@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/76-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "76 Madison (76 Madison Avenue), southwest corner at East 28th. NYC Open Data credits and terms retained. 1911 loft, 2006 alteration, 12 original floors plus two setback levels. Projected BUILDING ring simplified only along straight sides to 29.864 x 15.539 m at -29.41077 degrees. PLUTO nominal 95 x 49.58 ft. Survey roof 178 ft (54.25 m), using CityGML 47.3 m street roof, 42.3 m rear corner, 51.4/52.3/54.5 m setbacks and 57.6/62.1 m service roofs at both levels. Tile 3/1_1/44 anchor about (-.02,-.03) in rotated metres, isolated 3 m square. Corrected generated limits x -14.39 to 15.52, y -8.51 to 7.02 by roughly -.55,+.74 m and snapped plate edges. Batch mesh 72 Madison meets y -7.77 within 1 cm. Its generated north edge near -8.50 leaves a temporary gap in isolated preview. West command 3/0_1/147 overlaps 8.17 m² of the original rectangle. The 44.0 m neighbor stands 1.7 m above our low rear corner. No shell cut. Both meshes inset only the adjoining west edge by 0.53–0.59 m along the 44.0, 47.6 and 44.2 m tiers, from local (-14.403,-7.770) via (-14.392,-2.533) and (-14.347,3.878) to (-14.391,7.010), rounded to 5 mm. Return to full frontage for the last 0.76 m. Carry the fit up the west service wall and recenter its louvers. Nearest southern anchor y -15.22, rear anchor (-38.75,-20.43), no deployed mask contact. Approximate mechanical blocks, penthouse glazing, terrace planting, neutral party walls, floor spacing, trim, materials and room lights. Photos for observation only. No extracted geometry or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 240303, BIN 1087536",
+      "use": "Constructed footprint, orientation and 178 ft roof, MapPLUTO BBL 1008577501",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008577501",
+      "use": "76 Madison Avenue, one RM building, 14 floors, 1911 and 2006 alteration",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 240303, BIN 1087536",
+      "use": "3/1_1/44 roof plates, setbacks, heights and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 129849, BIN 1016892",
+      "use": "72 Madison common south wall checked against adjoining batch outline",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 129849, BIN 1016892",
+      "use": "3/1_1/2 south neighbor alignment check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 63187, BIN 1016894",
+      "use": "3/0_1/147 west party wall fit, tier heights and anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 63187, BIN 1016894",
+      "use": "Identify west neighbor for survey wall check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308786-308789 rows 394123-394125. Corner roof steps back from both streets with pale western deck, darker east service block and south-edge plant. Large round tank belongs to adjoining southern roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/637afe09ba2fec1824a482a6e7dca4b8-full.webp",
+      "use": "StreetEasy 76 Madison 10B via Zillow, photo year unknown. Corner with unobstructed storefronts, three pedimented openings around glazed bays, blue-green spandrels and contrasting black awnings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-cloud.corcoranlabs.com/PropertyAPI/NewTaxi/16336/mediarouting.vestahub.com/Media/124602330",
+      "use": "Corcoran building 6557, capture year unknown. Madison single flanks and central four, pale brick shaft, two enriched top rows, brackets and projecting dentils above scaffold."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/4/4b/4b626829ee2843f680222ff242f6829121e25102/76-madison-avenue-00.jpg",
+      "use": "CityRealty, capture year unknown. Looking up East 28th elevation, paired outer and three triplet inner groups, light sills and dark sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/1e/1e91c124d767d503f430daed585afd82a5acd725/76-madison-avenue-02.jpg",
+      "use": "CityRealty roof photo, year unknown. Pale parapet, planters and terrace facing uptown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/market-insight/carters-view/archives/conversion-madison-avenue-28th-street/182",
+      "use": "Southwest corner, two floors added to twelve."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/76-madison",
+      "use": "Current condominium name and address, 76 Madison."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://flatironnomad.nyc/2026/09/23/2026-fall-eats-and-treats-in-flatiron-nomad/",
+      "use": "2026 confirmation of Seven Grams Caffe at the same 76 Madison Avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/1104657-76-madison-8a",
+      "use": "76 Madison Avenue residential entrance on 28th Street."
+    }
+  ]
+}

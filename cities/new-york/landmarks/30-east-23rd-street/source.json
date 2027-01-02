@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/30-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "30 East 23rd Street (30 E 23rd St), Manhattan. One 1912 office building with retail and a separate lobby on 23rd. Post-alteration appearance, temporary work sheds omitted. NYC BUILDING ring at -28.94 degrees, 7.17 by 26.72 m, collinear intermediate vertices omitted. Prefer photogrammetric edges to nominal PLUTO 25 by 99 ft. Height_roof 151.05 ft (46.04 m) agrees approximately with the 45.8 m CityGML deck under a parapet. Tile 3/0_0 command 220 shows the main roof shifted about 0.55 m east along the frontage and 0.74 m back. Register to NYC walls, shift the stepped 49.8 m enclosure with it and square its small quantization jogs. Anchor (0.024,0.014) in local metres isolated with 2 by 3 m replacement. Low adjacent commands 219 and 221 meet the west and east sides to within about 3 cm, no cut or custom party wall. Estimated floor spacing, trim profiles, glazing, side and rear bays (especially unseen east and rear), equipment sizes and function of round rear feature. No historical front tank. Same occupancy and maximum height at both scales.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 285504, BIN 1016294",
+      "use": "Position, party walls, frontage, construction year and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510054",
+      "use": "Address, one O6 office building, twelve floors, 1912 and 2018 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 285504",
+      "use": "Tile 3/0_0 command 220 roof tiers, registration correction and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 669181, BIN 1016295",
+      "use": "West clearance check against generated command 219 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 337334, BIN 1016293",
+      "use": "East clearance check against generated command 221 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/491x/webp/b/ba/ba7108e11810c9a4826158e56b2c88262205f078/30-east-23rd-street.jpg",
+      "use": "CityRealty, published December 2017, wider street photograph. Slender high brick slab between low shops with the glass One Madison further west and a broad blank front return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/491x/webp/f/f0/f053308a5670e116e75997dd4fda31d7ae2aab7a/30-east-23rd-street.jpg",
+      "use": "CityRealty, published December 2017, closer oblique photograph. Vertical files of narrow punched openings in the west wall, pale outer piers and an older banded facade before alteration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/08/55/16/49_big.jpg",
+      "use": "Wikimapia public street photograph, capture year unknown, renovated state. Dark two-level stone portal, left lobby door, shop glazing and right door, ten upper rows of three divided lights with dark spandrels, buff piers and flat charcoal cap. Photograph only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.wikimapia.org/p/00/03/69/99/51_big.jpg",
+      "use": "Wikimapia public street photograph, year unknown. Earlier pale spandrels and front tank differ from the refurbished view. Historical comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/properties/30-east-23rd-street-12684396444",
+      "use": "Noah & Co office listing for 2026 confirms ongoing use at 30 East 23rd Street opposite the park."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/30-east-23rd-street-manhattan-1016294",
+      "use": "BuildNYC 2026 facade work and office identity at the same address and BIN."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up orthophoto level 20 rows 394136–394139 columns 308781–308784. Narrow flat roof above lower neighbors, bright central mass jogging east, dark plant to west, transverse front bank and apparent round form toward rear. Visual observations only."
+    }
+  ]
+}

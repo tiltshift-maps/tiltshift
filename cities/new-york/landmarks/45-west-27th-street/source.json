@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/45-west-27th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "45W27, historically 45–47 West 27th Street, 1909–10. One O6 office loft, 12 stories, 1910 in PLUTO. Original MIT geometry. City projection of BUILDING gives 15.15 by 27.17 m at -29 degrees, used over nominal PLUTO dimensions of 50 by 95 feet. Roof 145.67 ft (44.40 m), tile 3/0_1 command 95 gives 44.5 m deck and 48.6 m east bulkhead. Registered that plan back about 0.55 m west and 0.74 m away from street onto the surveyed rectangle. Target-only 3 m mask around local anchor (0.008,0.017). Planned 49 and 43 West walls follow shared footprint edges at both levels. Clipping strips inside our line remove only generated incursions (west to x -7.016 at front high step and -7.027 along lower roof, east rounding to x 7.553). Nearest anchors x -22.53 and 11.18 retained. No adjacent custom wall. Estimated tier spacing, relief, colors, rear sash pattern, parapets, west roof shed, four central lights, vents and tank supports and heights (55.32 m peaks). Simplified ornamental relief and shop fronts without signage or art. Photos for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes 43 West 27th Street and Radio Wave Building. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 808677, BIN 1015677",
+      "use": "Photogrammetric perimeter, center, roof height and party walls on BBL 1008290011.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008290011",
+      "use": "Address, single office building, 12 stories and year for BIN 1015677, DOITT 808677.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 808677",
+      "use": "Tile 3/0_1 command 95 roof levels and registered bulkhead plan.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 284817, BIN 1015676",
+      "use": "Check planned 49 West shared boundary, command 88.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 284817",
+      "use": "West neighbor survey intrusion against party line, command 88.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756360, BIN 1015678",
+      "use": "Check planned 43 West shared boundary, command 99.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 756360",
+      "use": "Check east neighbor roof edge for rounding intrusion, command 99.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://madisonsquareportfolio.com/",
+      "use": "Kaufman Madison Square Portfolio, undated. Current 45W27 naming and twelve floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.oscarwildenyc.com/contact",
+      "use": "Oscar Wilde, undated. Operating restaurant address 45 West 27th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2097.pdf",
+      "use": "NYC LPC Madison Square North designation report, 2001. Historic 45–47 address and Fuehrmann attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=121",
+      "use": "LPC report via Architectural Trust. 1909–10 loft, granite and iron base, brick piers and terra cotta detailing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2017/03/img_4854_2.jpg?w=670",
+      "use": "Commercial Observer March 2017 publication, capture unknown. Oblique view with scaffolding on right, repeated fluted olive spandrels, paired sash and projecting pilaster feet. Rounded bays belong to adjoining red building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2018/04/45w27-facade_.jpg?w=670",
+      "use": "Commercial Observer April 2018 publication, capture unknown. Frontal view after restaurant opening, office door on right, central double doors, rosette band, tripartite second floor windows, eight buff loft tiers and pale two-story crown with medallion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://madisonsquareportfolio.com/wp-content/uploads/2016/10/45W27-Roof-1.jpg",
+      "use": "Kaufman Madison Square Portfolio 2016 upload, capture unknown. Two hooped wooden tanks, one on black shaft and one on open steelwork. Glazed roof lanterns."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://madisonsquareportfolio.com/wp-content/uploads/2016/10/45W27-Roof-2.jpg",
+      "use": "Kaufman Madison Square Portfolio 2016 upload, capture unknown. Looking toward raised middle of parapet between dark enclosures, metal ribs and flattened lantern caps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York NYC OTI 2024 orthophoto, level 20 rows 394118–394120 columns 308775–308777. Light rectangular roof between broader notched west neighbor and narrow equipment-heavy east neighbor. Central row of rooflights, dark west front housing, long east housing and tandem tanks toward rear."
+    }
+  ]
+}

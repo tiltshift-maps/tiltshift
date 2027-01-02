@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/18-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "18 East 23rd Street (18 E 23rd St), five stories, 16 apartments over retail. PLUTO lists 1900, altered 1988, nominal 25 by 96 ft building. The photogrammetric outline controls instead, 7.70 by 31.90 map metres at -28.93 degrees with a skewed 4.69 by 3.22 m court. Command 213 anchor (-0.02,0.01) alone falls in the 2 m square replacement. CityGML edges are about +0.54 across and -0.76 along local axes. Restored the street line and rear, translating the 20.6 to 7.2 m step to y=-3.75. Used 65.33 ft (19.91 m) roof record for front deck and cornice, estimated parapets and set-back brick housing to 22.34 m total. Retained footprint opening through low roof despite continuous survey roof face. Pending No. 16 shares x=-3.832 to y=-10.69. Its generated wall reaches x=-3.27, y=-11.42 to 14.76, clipped only inside No. 18. East wall follows existing One Madison podium projection (x=3.855 to 3.971, up to 0.10 m adjustment) except final rear return. Both levels share walls, roof profile and room seeds. Storey heights, facade relief, entry splits, rear windows, roof fittings and colours estimated. No copied signs or photo geometry.\n\nFinal wall check, 2027-01-02. The block includes 16 East 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756986, BIN 1016300",
+      "use": "BBL 1008510060. Placement, outer and courtyard rings, roof height and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510060",
+      "use": "Address, nominal lot dimensions, age, five floors and residential over retail use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 756986, BIN 1016300",
+      "use": "BBL 1008510060. Survey tile 3/0_0 command 213 roof planes, height step and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 332429, BIN 1016301",
+      "use": "16 East 23rd Street shared west wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 332429, BIN 1016301",
+      "use": "Tile 3/0_0 command 212 projected wall intrusion limit for clipping only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/9f55134a453f60d83d995b2e38fbce63-se_large_800_400.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy / Zillow, 18 East 23rd Street #2A, undated former Chopt era before 2026. Four blue-framed banks of four windows with a taller penultimate row, projecting AC boxes and dark bracketed crown between glass podium and pale ornate No. 16."
+    },
+    {
+      "kind": "reference",
+      "url": "https://imageio.forbes.com/specials-images/imageserve/6998bcb72ef3c0a975367250/0x0.jpg?fit=bounds&format=jpg&height=900&width=1600",
+      "terms": "reference-only",
+      "use": "Forbes, Irene Levine article February 2026. Street photograph of PIADI with pale tile returns, red transom and kick panels, two glass door leaves and paired pulls."
+    },
+    {
+      "kind": "reference",
+      "url": "https://a.eu.mktgcdn.com/f/100004555/D3TmBwOHMXJhba9q5tuVIZL8K9-upeddF6D0LS4Es6k.jpg",
+      "terms": "reference-only",
+      "use": "PIADI La Piadineria business photo, opening era 2026, capture date unknown. Oblique close view confirms dark red entrance framing and warm interior."
+    },
+    {
+      "kind": "reference",
+      "url": "https://flatironnomad.nyc/2026/04/22/new-neighbor-roundup-wanglang-skewr-stone-soil-and-piadi/",
+      "terms": "reference-only",
+      "use": "Flatiron NoMad Partnership April 2026 confirms PIADI at 18 East 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://rew-online.com/retail-deal-offers-food-for-thought/",
+      "terms": "reference-only",
+      "use": "Real Estate Weekly, former Chopt rental storefront beside One Madison Park."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/18-east-23-street-new_york/3b",
+      "terms": "reference-only",
+      "use": "StreetEasy rental listing confirms park-facing front apartments and oversized glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308780–308782 rows 394136–394138. North-up narrow roof immediately west of the broad glass podium, pale front edge, dark strip with a small light rectangle and brighter middle roof area. Deep rear shadow leaves court and equipment uncertain."
+    }
+  ]
+}

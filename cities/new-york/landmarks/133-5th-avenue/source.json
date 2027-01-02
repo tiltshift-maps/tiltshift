@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/133-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "133 Fifth Avenue (also 2 East 20th Street), southeast corner. NYC footprint projected in city metres measures 30.560 along 20th by 8.058 on Fifth at -28.823 degrees, retaining the photogrammetric outline over nominal PLUTO dimensions. Roof field 124.85 ft (38.05 m), modeled at command 91 deck 38.3 m with 40.5 m eastern housing and 41.5 m stepped penthouse. Registered GML west and north edges -14.74 and 3.29 versus -15.28 and 4.029 locally. Shift raised forms about -0.55,+0.75 m, regularize edges and snap to common south wall. Planned 129 Fifth wraps south (y=-4.029) and east (x=15.28). Current generated faces stop at about -4.78 and 15.85 leaving temporary seams until integration. No intrusion or cut. Central 2 m square selects anchor (-0.007,-0.021) and excludes 90 at (5.61,-9.70). Nine street stories plus setback addition reconcile photo and PLUTO. Floor heights, limestone colors, arch profiles, display and door details, balcony ironwork, escape, roof glazing and machinery are illustrative estimates. Party elevations simplified. Photographs for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 274000, BIN 1016186",
+      "use": "Photogrammetric plan, placement, angle, constructed status and roof height for BBL 1008480073.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480073",
+      "use": "Address and one D7 building, 1899, 9.5 floors and 2008 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 274000",
+      "use": "CityGML main roof and two raised roof outlines and elevations via tile 3/0_0 command 91.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 659850, BIN 1016187",
+      "use": "Check shared south and east boundaries with planned 129 Fifth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 659850",
+      "use": "Compare generated edges and anchor of adjoining command 90 for mask and alignment only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/559eec3ae4b05066a05d2cb1/1436590127926-JZFI4GAWRQ3TYTW91T72/133_Exterior.jpg",
+      "use": "Juanita Wichienkuer project exterior, capture year unknown. Three Fifth Avenue openings per upper floor, corner balconies, segmental then round heads and bracketed crown. Pale alternating base blocks and flanking doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/8/8b/8b35defcdf4c98d8c797215fc98e911db95a9f59/133-fifth-avenue.jpg",
+      "use": "CityRealty exterior, capture year unknown. Five groups on 20th with paired windows above tripartite second floor glazing, projected shopfronts and dark eastern escape beside lower brick building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.wichienkuer.com/133-fifth-ave",
+      "use": "Project manager account of restoration, nine floors and penthouse addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.westouteast.com/contact",
+      "use": "West Out East lists its 133 Fifth Avenue showroom with duplex entrance on 20th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile, pp. 259–260 and 2 East 20th entry, block 848 lot 73. Limestone, bowed shops, sixth-story balconies and window hierarchy. Photos and corner description resolve inconsistent block heading and historical floor count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308773–308775 rows 394140–394143. Long pale raised roof behind a dark setback on 20th, thin linear detail, small separated eastern cap and equipment. Broad lighter roof and tank to south belong outside this narrow corner strip."
+    }
+  ]
+}

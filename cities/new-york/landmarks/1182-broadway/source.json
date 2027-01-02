@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/1182-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Centurian (Centurian Building), 1182–1184 Broadway. 1910 mixed condominium, PLUTO 17 interpreted as 16 plus penthouse. Projected NYC photogrammetric outline with redundant collinear points omitted, 15.57 m Broadway, 26.12 m south, 30.82 m north, 14.84 m rear. Footprint roof attribute 232.59 ft (70.89 m), using more specific tile 3/0_1 command 162 CityGML tiers 64.5, 69.5 and 72.1 m and estimated small mechanical caps to 72.58 m. Rectified setback edges in south wall axes after matching four survey corners (about -0.12 east, +0.92 north in metres). Anchor (0.02,0.01) alone replaced. Pending 1180 along south (161 anchor -3.86,-10.93, rounding contact at edge) and 1186 front and short rear sections along north (163 anchor 11.96,20.76, open court between). Both levels use common footprint lines. Inset northern cut limits temporary generated 1186 intrusion of about 9.7 square metres to the parcel side. No existing custom wall here. Original estimates for spacing, relief, palette, upper portal and canopy shapes, terrace and plant. Rear and court windows inferred, exposed southern pattern simplified. Photos qualitative only.\n\nFinal wall check, 2027-01-02. The block includes Ace Hotel New York. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 9810, BIN 1015725",
+      "use": "Photogrammetric plan, party lines, construction year and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008307501",
+      "use": "1182 Broadway mixed condominium lot, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 9810",
+      "use": "Roof tiers and registered plan comparison, tile 3/0_1 command 162.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 297713, BIN 1015726",
+      "use": "1180 Broadway southern shared edge and generated anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 705961, BIN 1015739",
+      "use": "1186 Broadway shared northern edge segments.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 705961",
+      "use": "Command 163 roof and party wall intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/5/5b/5b2769164c444bb25b7bdeebb75b5f6db0ebaf7d/the-centurian-building-1182-broadway-00.jpg",
+      "use": "CityRealty photograph 00, capture year unknown. Paired outer windows, separated middle lights, warm brick, pale stacked orders, deep modillion cornice and two wider south stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/4/46/4681ea7fc5af2a32edc68b8a91ef87e6339dbbc2/the-centurian-building-1182-broadway-01.jpg",
+      "use": "CityRealty photograph 01, capture year unknown. 1182 at right portal, fluted stone, curved bronze hood and double doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/5/5e/5ea8cedae9ba5316b368b4a22e39b7929b3e7802/the-centurian-building-1182-broadway-03.jpg",
+      "use": "CityRealty photograph 03, capture year unknown. Terrace with brick-backed pale balustrade and piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308779–308782 rows 394117–394119. Pale front deck, linear equipment behind it, dark stepped masses farther east. North light court and lower southern strip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=55",
+      "use": "NYC LPC Madison Square North report pp. 50–51, historic lot 26, name, facade range, 16 plus penthouse, six bays and classical carving."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/the-centurian",
+      "use": "Current residential identity, 39 units and 17 stories at 1182."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sla.ny.gov/june-2025-retailers#page=1777",
+      "use": "State Liquor Authority 2025 notice identifies 1184 as restaurant premises in the 1182–1184 range."
+    }
+  ]
+}

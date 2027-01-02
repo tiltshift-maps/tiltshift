@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/29-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "29–33 East 19th Street, signed Townsend building with portals 29 and 33. Survey rectangle 18.554 by 26.943 m at -28.888 degrees in city metres, redundant collinear points simplified. PLUTO 60 by 90 ft and eight floors. Adopted the more detailed CityGML main plane 38.4 m over the 116.72 ft (35.58 m) footprint attribute, with two L-shaped rooms at 40.8 and 41.3 and rear bar at 41.8. Translated roof layout about -0.55,+0.74 m locally to align the shifted tile outline to the footprint. Target anchor +0.01,-0.02 only in 3 m square. Generated west wall reaches x -8.70, clipped within west edge only up to y 11.51. Batch 890 Broadway wall runs along x -9.277 to y 12.22 within projection rounding, with a small end projection allowed for by a 0.107 by 0.092 m front corner relief and inset trim. East generated wall starts at x 9.80, leaving a temporary half metre seam outside the footprint. No east cut or shift of frontage. Estimates include story divisions, stone relief and simplified ornament, window and shutter layout (rear inferred), parapets, equipment, skylights and tank sizes and supports. Highest estimated cap 47.46 m in both meshes. Original MIT geometry, photos for observation only.\n\nFinal wall check, 2027-01-02. The block includes Lawrence A. Wien Center for Dance and Theater. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 525730, BIN 1016164",
+      "use": "Photogrammetric plan and placement, roof attribute and construction status for BBL 1008480023.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008480023",
+      "use": "29 East 19 Street, one eight-story O6 building, 1897, block 848 lot 23.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 525730, BIN 1016164",
+      "use": "Tile 3/0_-1 command 13 roof planes and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 271751, BIN 1016163",
+      "use": "Check generated west intrusion at command 10 for narrow inside cut.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 157012, BIN 1016165",
+      "use": "Check clearance at east generated building command 15.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile Historic District report (1989), pp. 599–601. Block 848 lot 23 heading and description confirm address range, six bays, pilasters and east infilled and shuttered stacks. Disregarded inconsistent 20th Street mentions in history."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/29-east-19-street-new_york",
+      "use": "StreetEasy, undated. Completed commercial address and eight stories only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/03/a-christmas-carol-physical-culture-and.html",
+      "use": "Daytonian in Manhattan, March 2020. Author photo series, identity, Townsend attribution and 1897 completion."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnm8WyC2qcCQ8Ygmk1Mfx83xSs8Kd1qdMyh1ux1VsPEehHwZm0KheFoKvN4seTl4srqwzp5Dnr23g9dU4cpzVFcg8_hlJptX3lf0zussQuFnnYWeRrI4jXbArYg0LP1fSlh-dv9_aC7Ss/s640/DSC_4916.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020, capture year unknown. Frontal view shows four iron-framed show windows above shop, pink pilasters and three balcony consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijWdGBSVdRZgXuFwgRU2oSeedUW82RFcJ55ctn7j7cjtQKBYPPJz1jRvHSqH6qAtRxv1C-_Mbp73TIjyG0VTqhgjmem4_rDX2elosAmKHT5Q8fNMB0hG72MDfX5nbSNfFnMtetIM9WCa8/s640/DSC_4915.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020, capture year unknown. East angle shows 33 portal, lower east neighbor and projecting roof brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8uS5LK-XPsGZ_3LJfLB7GcBPc4j0TiViUZNDIPWx79zpRJm0jqWKWbCRGQD6cSl8CyC4sjNYffimrltTjSgWPSrFJPJo2sWclQ07IQk-WbVczSoxBl0ybucR3FlN0uURxKaMPR_LCZAA/s640/DSC_4917.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020, capture year unknown. 29 entrance with disk molding, tall transom and triangular crown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZrXSjN5yq6_ycXIaRGw8qDCsFLuoU2lekNkXspF4_N03jqWj7qszRUnF9Jte0S3eYdxbKIo5gro_x7U_fD2Kps6RZNOQ1EVhTEzO-PquFpvOsub5xlGaEgUOqRQMOOdr-I9RnriiCNSE/s640/DSC_4925.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020, capture year unknown. West corner close-up shows rustication joints and architect attribution."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcjSB-XvLyQfrgmcH40Nv9MRrAhfUSQvs8BRqCIvg7fHFOeBQUusjMbD1H8837eXNbHd3Hz-y8XVTRiALPxPQWewYl4erGD-mW3B-x4POYhasP4oaiaVgkJ6iYuc72nbmLzVmWrOjr4jc/s640/DSC_4914.JPG",
+      "use": "Daytonian in Manhattan, Tom Miller, published 2020, capture year unknown. West angle shows the pair of pediments and dark transomed display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 orthophoto z20 columns 308777–308780 rows 394144–394147. Pale roof east of the broad dark Broadway roof, large tank on rear transverse room and smaller one west, opposing side rooms, central rectangular roof lights and front west plant cluster. Qualitative only."
+    }
+  ]
+}

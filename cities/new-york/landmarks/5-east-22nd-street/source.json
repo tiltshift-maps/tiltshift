@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/5-east-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Madison Green (Madison Green Condominiums), 5 East 22nd Street, with shops facing East 23rd and Broadway. NYC BUILDING and PLUTO give 1985 and PLUTO counts 29 floors. Modeled as retail, 27 apartment rows and inset upper level, allowing for different floor numbering in listings. City projection gives 47.19 m along 23rd and 44.89 m depth before balconies, rotated -28.93 degrees. Nine stacks occupy the footprint projections, with collinear points merged. The 285 ft (86.87 m) roof field is a nominal check. CityGML resolves 84.4 and 87.8 m roofs and 90.1, 93.1, 94.8 and 99.8 m plant tiers. Corrected the tile roof plan by -0.55,+0.74 m in street axes to match the footprint. East wall at local x 24.932 meets the supplied 10 East 23rd custom projection without overlap. Its generated predecessor starts around 25.49, leaving a temporary seam. Only command 206 has its anchor inside the 4 m square replacement. No cuts. Estimated floor spacing, bay and railing details, south entry and court elevations, colors, tank within roof well, equipment and occupancy. No imagery measured or reproduced. Continuous bronze panels behind every apartment bay remain in both meshes, with fine mullions and floor reveals reserved for close views.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 367791, BIN 1016304",
+      "use": "Building identity, position, full outline including balcony projections, roof height cross-check and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008517501",
+      "use": "Lot and address match, condominium class, year and 29 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 367791, BIN 1016304",
+      "use": "Level 3 tile 0_0 command 206, roof tiers and mechanical enclosure, anchor and horizontal registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 702116, BIN 1016303",
+      "use": "Level 3 tile 0_0 command 210, east neighbor survey clearance and mask check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:5_East_22nd_Street_Madison_Green_from_east.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. East 23rd has three balcony runs, dark spandrels, pale brick piers and vented retail heads. Sparse punched east flank."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:5_East_22nd_Street_Madison_Green_from_west.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Four Broadway stacks with metal pickets, light projecting roof caps and narrower windows around the southern corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.madisongreen.org/img/madison-green-5-east-22nd-street.jpg",
+      "use": "MadisonGreen.org, undated. South return has grouped paired windows and a single stack facing 22nd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.madisongreen.org/",
+      "use": "Madison Green listing site, current condominium identity and 22nd Street address, high floor lounge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.skydb.net/building/50271957/madison-green-condominiums/",
+      "use": "Madison Green Condominiums name and address ranges 3–9 East 22nd and 2–8 East 23rd only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394134–394138 columns 308778–308781. Angular L around open court, balcony tips, brown roof with pale edges, south trapezoid, circular cap in central enclosure and lighter east equipment, lower adjoining roof to east."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/12491/5-E-22-St-New-York-NY-10010/",
+      "use": "PropertyShark, address aliases only: 940–958 Broadway, 3–9 East 22nd and 2–8 East 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/madison-green-5-east-22nd-street/3529",
+      "use": "CityRealty confirms current name and use. Its 31-story description differs from the 29 floors recorded by PLUTO."
+    }
+  ]
+}

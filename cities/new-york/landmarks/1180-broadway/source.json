@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/1180-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1180 Broadway, Manhattan, the former Poland Springs Building. Five stories, 1870, commercial O5. NYC photogrammetric quadrilateral rounded to centimetres about its centroid, 8.38 m Broadway face, 23.03 and 26.12 m party walls, 7.79 m rear. Roof 68.59 ft (20.91 m). Tile 3/0_1 command 161 anchor (-0.025, 0.028) alone in 2 m square mask. No adjoining custom meshes in supplied check. Both levels meet planned 1182 Broadway at common NYC line. Clip only generated north intrusion inside 1180 (about 0.74 m normal, 18.76 square metres). South generated wall sits about 0.76 m away. Preserve surveyed lot and leave that registration gap. Estimated floor breaks, weathered paint, cast profiles, storefront as photographed in 2020 with blank fascia, rear openings and low roof fittings including inferred 22.33 m maximum. Current shop finish and exact equipment unknown.\n\nFinal wall check, 2027-01-02. The block includes The Centurian. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 297713, BIN 1015726",
+      "use": "1180 Broadway, BBL 1008300027. Photogrammetric outline, orientation, roof and replacement anchor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008300027",
+      "use": "1180 Broadway, BIN 1015726, DOITT 297713. Address, use, age and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 9810, BIN 1015725",
+      "use": "1182 Broadway shared line and north neighbor check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 9810, BIN 1015725",
+      "use": "Tile 3/0_1 command 162. Check generated intrusion at north wall for clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 387103, BIN 1015727",
+      "use": "Tile 3/0_1 command 160. Check generated clearance along south wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 387103, BIN 1015727",
+      "use": "South neighbor identification for tile check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://daytoninmanhattan.blogspot.com/2020/07/the-poland-springs-building-1180.html",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, July 2020. Historical Poland Springs name, Hatch and street identity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcYBNEHlMx4Hq2wLRh7suzTJhnZsIfVshIySHqbHFgAkeaVx1-CvNTUPGL5HrQUmvo025vHRQ2ZcE-Mj7yJzB7SsuH7c4ZRIH0d9ULQ-kqv064TWZFe1tCUcmStnbwGPCGDeJRsvJt9hI/s640/1180+broadway.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, exposure year unspecified. Frontal street photograph. Numbered left office door and right shutter under yellow fascia, three bays across four upper floors, repeated cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfhfqm2NCogAQxfVtxhNHNB2_4WDLKADERHGB06aBhExODOgy3pXeZ86MAcmsxkaRW6uqmpY14PxHjjVvivSpuC7Hi6f5UGfILW2H423MbjwKfhhmrlkHSFqrj-SMJRQ-yT6vASD-7NaU/s640/1180+bdwy.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, exposure year unspecified. Oblique street view. Projecting ledges, progressively shorter upper windows and alignment between tall columned 1182 and rounded pediment of corner neighbor."
+    },
+    {
+      "kind": "reference",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnFFz7uEwYVsjvBlzXpXKS9GPTyXjNdO94MRwiXmrpsDAKvxfcBC-YTBNFDf3QIRjkqVCUOp_OIts2EK39HomAWD-wXHbsfhkpN43X_rMypzHA4klq9Ld0gdz2RMjK8i-CU9H5m8EoDkk/s640/1180+broadway+%25282%2529.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, published 2020, exposure year unspecified. Detail photograph. Weathered cream cast iron, rounded sash shoulders, dark meeting rails, paired bosses on outer piers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://6tocelebrate.org/site/madison-square-north-historic-district-highlights/",
+      "terms": "reference-only",
+      "use": "Historic Districts Council. Five-story 1870 cast-iron building at this address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://buildnyc.ai/building/1180-broadway-1015726",
+      "terms": "reference-only",
+      "use": "BuildNYC. Address and BIN in recent building records including 2026 activity."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394118–394120 columns 308779–308782. Narrow buff flat roof just north of tan corner roof on West 28th, white rear patch with linear marks, small dark cap toward Broadway and smaller objects along north adjoining tower. Visual only."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/286-5th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One 1910 office building, also marketed as 286–288 Fifth Avenue. The photogrammetric centroid and 61.300276 degree rotation give 10.10 m frontage, 38.42 m depth and a 7.65 m rear wing after 14.78 m. Collinear edges combined to millimetre precision. CityGML 50.6 m roof with 54.3 and 54.6 m raised areas shifted about +0.74 m uptown and +0.55 m into the block to match OTI edges. Footprint height 52.0 m used at front parapet. Both levels meet planned 284 at x -4.378 despite the temporary 0.73 m gap to generated 325. The 290 custom edge meets x 5.72 along the front portion, leaving the 2.45 m court open behind. Replace only 327 at local (-0.004,-0.018). Trim the rear 0.56 m inside this footprint for generated 323 whose 22.9 m wall starts around y 19.96, keeping its anchor at (-3.34,24.30). Estimated floor intervals, rear and hidden windows, blank shop treatment, simplified stone relief, mechanical units and timber tank with estimated peak 60.02 m. No tenant identity assumed.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315609, BIN 1015786",
+      "use": "OTI photogrammetric outline, centroid, orientation, 170.59 ft roof and construction status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008320041",
+      "use": "DCP lot 41, address, O6 office class, 12 floors and 1910 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315609, BIN 1015786",
+      "use": "Tile 3/0_1 command 327 anchor, main roof and two raised planes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 797718, BIN 1015785",
+      "use": "284 Fifth Avenue planned common wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 540233, BIN 1015787",
+      "use": "290 Fifth Avenue shared frontage wall and court check against command 328.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 797718, BIN 1015785",
+      "use": "Command 325 temporary gap on 284 side.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 446221, BIN 1015784",
+      "use": "Command 323 rear intrusion extent and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-286-288-fifth-avenue/",
+      "use": "Optimal Spaces, address range 286–288 and lot identity only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://listings.wellspringsuites.com/locations/nyc-chelsea-penn",
+      "use": "Wellspring Therapy Suites, undated office listing confirms use of 286 Fifth Avenue at 30th in NoMad."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bkrea.com/insights/office-building-sold-for-8-500-000-at-286-fifth-avenue-and-30th-street-in-nomad-manhattan-nyc",
+      "use": "BKREA, article dated 2025, confirms the 286 Fifth Avenue office building between 30th and 31st. Right photograph in the paired street views looks along the block past the corner building, showing the arch, pale storefront panel and dark recessed entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/6605926c0f5c344a1366a27e/696fa2b23d2762f6eed328ce_286%20Fifth%20Avenue%20(1).avif",
+      "use": "BKREA, left photograph in paired views on 2025 article. Capture dates unknown for both. Oblique full-height view shows three pale framed bays, ornate shelves, narrow attic, dark sash and single punched side windows above the lower north neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308785–308787 rows 394114–394117. Shadowed long rear roof beside a court, two raised front areas with circular tank on the downtown side and paired equipment uptown. Rear fixtures uncertain. Qualitative inspection only."
+    }
+  ]
+}
