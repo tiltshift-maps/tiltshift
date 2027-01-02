@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/22-east-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single 1902 office and store building, 22 E 21st St. NYC footprint at -73.98912802, 40.73944593 rotated -28.9331 degrees in pack metres gives 7.744 x 24.756 m after collapsing collinear points, roof 85.79 ft (26.15 m). Prefer photogrammetry over nominal PLUTO dimensions. Eight floors include attic/penthouse above seven street levels. Tile 3/0_0 command 24 anchor (293.25,60.625) falls inside a 2 m square mask, nearest eastern anchor (302.44,52.75) outside. No CityGML shift or cuts. Adjacent custom projections in this frame put 902 Broadway at x -3.872 to -3.874 and rear y -12.380 to -12.376. Reserve 0.122 x 0.258 m at west front for its projecting trim. No. 24 meets x 3.872 down to y -1.76 (projected x 3.864 to 3.893, generated 3.868 to 3.892, within mesh rounding). Keep the court open below that return. No other lots replaced. Original simplified mouldings, aperture proportions, colors, storefront division and side windows are estimates. Roof arrangement uncertain in shadow, especially round tan feature interpreted as service vessel, low rear curbs and depth of glazed penthouse. Estimated maximum 29.13 m both levels.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 654280, BIN 1016223",
+      "use": "Placement, perimeter, construction year and roof height for 22 East 21st Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490060",
+      "use": "Lot identity, office use, floor count and age check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 126638, BIN 1016222",
+      "use": "Check shared eastern wall and light court against tile command 25 only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 398035, BIN 1016201",
+      "use": "Identify west and rear adjoining building at 902 Broadway for mesh contact check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008497506",
+      "use": "Distinguish neighboring lot in lookup 25 from target",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report pp. 760–761, block 849 lot 60. Zobel, NB 119-1902, brick and limestone, wide central second floor light, four rows of four sash, shallow arch, bracketed cornices, attic and inclined glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/22-east-21st-street-1016223",
+      "use": "BuildNYC 2026 filings for this BIN and address, including rear and roof work, support continued existence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/13080/22-E-21-St-New-York-NY-10010/",
+      "use": "PropertyShark cross-check of abbreviated 22 E 21st St and lot 849/60. Its 1910 date conflicts with LPC and city data, which take precedence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00849/0060.jpg",
+      "use": "NYC Department of Finance tax photograph via 80s.nyc, 1980s, exact year unknown. Lot board 849/60, full narrow pale front between taller neighbors, four stacked dark window groups, recessed upper lights and broad dark cap. Historical storefront only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mywalkinmanhattan.com/wp-content/uploads/2023/02/24-east-21st-street-4100974016-e1675600917225.jpg",
+      "use": "MywalkinManhattan, 2023 post about 2022 walk, capture year unconfirmed. Right edge immediately beside numbered 24 shows part of No. 22, pale coursed pier, black divided sash and small attic openings beneath deep dark brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/920_Broadway_at_Night_%2851388696320%29.jpg",
+      "use": "Eden, Janine and Jim via Wikimedia Commons, 2021. Left down East 21st beyond tall Broadway wing, partial oblique view of narrow lower building with bright second level, projecting belt and deep shadow below cap. Context only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto zoom 20 columns 308777–308780 rows 394140–394143. Narrow pale roof between broad tower wing and courtyard building, bright street end, small round tan form behind, interrupted pale rear surfaces. Large white cylinder west belongs to neighboring tower."
+    }
+  ]
+}
