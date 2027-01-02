@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/37-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "37 West 26th Street (37W26), the full 37–43 frontage, one 1908–09 Neville & Bagge loft. NYC footprint projected at city scale gives 30.242 by 27.484 m at -28.99 degrees, simplified to centimetre precision. PLUTO 12 floors, 1909. Footprint roof 183.79 ft (56.02 m) is a general height. Used the more specific 53.4, 57.2, 57.4 and 61.6 m CityGML planes, translated approximately -0.55 m across and +0.75 m back in building axes to register both levels to the survey. Tight 3 m square mask contains command 66 at (-0.002,0.032) only. Pending 35 shares x=15.12, current command 64 starts at x=15.65–15.69 leaving a temporary gap. West command 82 angles from x=-15.21 at front to -14.91 at rear of this building. Follow that wall where it intrudes by up to 0.21 m below 4.6 m only. Full line above. No cuts. Rear separation over 4 m. Estimated story subdivisions, ornament, shop divisions, colors, side and rear fenestration, rooftop fixtures and tanks (estimated peak 64.38 m). Roof planes are simplified, especially the side equipment areas. Original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 273953, BIN 1015634, BBL 1008280009",
+      "use": "Photogrammetric plan, bearing, position, roof height comparison and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008280009, BIN 1015634, DOITT 273953",
+      "use": "Lot label, 12 floors, office class, construction year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273953, BIN 1015634, BBL 1008280009",
+      "use": "Four registered roof planes and heights from 3/0_1 command 66.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 676475, BIN 1015635",
+      "use": "Shared east line with planned 35 West 26th Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 676475",
+      "use": "Check current generated wall offset at 3/0_1 command 64.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1260814, BIN 1088911",
+      "use": "Fit low west wall against generated command 82.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://37w26.com/",
+      "use": "Windsor Management, undated. 37W26 property identity and entrance photo context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marketplace.vts.com/building/37-west-26th-street-new-york-ny",
+      "use": "Windsor Management on VTS, undated. Active leasing, name and 12 stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report_LPC_madison_square_north.pdf#page=113",
+      "use": "NYC LPC Madison Square North designation report (2001), block 828 lot 9. 37–43, dates, architect, limestone, brick and terra cotta, lot-line windows and twin entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://img1.wsimg.com/isteam/ip/4cf808eb-5dbb-4378-b8ee-8b1424f69a45/MG5500.jpg",
+      "use": "Windsor Management 37W26, capture year unknown. Street photo shows number 37 on tall glazed entrance, paired gray columns, triangular pediment and rusticated masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://isteam.wsimg.com/ip/4cf808eb-5dbb-4378-b8ee-8b1424f69a45/MG5507.jpg",
+      "use": "Windsor Management 37W26, capture year unknown. Oblique street detail of flared capital, round shaft and projecting dentils."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/10/1-00828-0009.uaR3jsbF.jpg",
+      "use": "PropertyShark via Commercial Observer, published 2023, capture year unknown. Street view looking up five triplet bays, dark shops, diamond spandrel relief in central shaft bays, intermediate cornice and paired curved roof crests."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394120–394123 columns 308773–308776. Broad dark front roof, side machinery, pale stepped back with large round tank near center and smaller west cylinder. Narrow lower neighbor east and gap behind. Qualitative only."
+    }
+  ]
+}
