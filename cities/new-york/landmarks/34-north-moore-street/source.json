@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/34-north-moore-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "34–36 North Moore Street, one 1881 seven-storey Tribeca West loft co-op with paired entrances. PLUTO gives nominal 50 by 80 ft building dimensions. The mapped perimeter takes precedence, 15.59 by 25.38 m centered at -74.00783313, 40.71968631 with frontage -7.29 degrees from east. Roof reference 91.77 ft (27.97 m), CityGML main deck 26.9 m and notched upper volume 29.9 m. Tile 3/-3_-5 command 295 is about 0.23 m east and 0.91 m south in building axes relative to the footprint. Recentered its roof layout, keeping the north facade at y=12.69. West edge meets the installed 38 North Moore wall from x=-7.65 to -7.54 with a short relief to -7.44 for projecting trim at the north end. Its canopy remains intact. A 0.21–0.24 m masonry joint closes the gap to generated 294 up to 26.6 m only. No planned adjoining lots. Central 4 by 5 m mask selects only 295 at local (0.00,-0.03), clear of 294 and 296 at x=11.59 and -15.20. No cuts. Estimated storey divisions, iron stairs and grating simplified as landings, stone details, loading platform, rear openings, parapets, solarium glazing, terrace planting, deck and equipment, finishes and occupied rooms. Upper return inset for parapet. Photographs used qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 483079, BIN 1002143",
+      "use": "Photogrammetric perimeter, center, bearing, roof reference and year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001890025",
+      "use": "Lot address, floor count, class, construction year and size cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 483079",
+      "use": "Tile 3/-3_-5 command 295. Survey roof planes, raised outline and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 371128",
+      "use": "Tile command 294. Eastern generated party wall and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 830624",
+      "use": "Tile command 296. Western original survey party wall and anchor check against the installed custom mesh.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/34-north-moore-street",
+      "use": "Roebling Team, undated. Co-op identity, 34–36 range, seven floors and 1881 date consistent with PLUTO."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tokuyamasalon.com/locations/",
+      "use": "Tokuyama Salon, undated. Active commercial address at 34 N Moore."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/7b/7bf6e3dbf6fee02fa90dc06bbfacd3b5548c821d/34-north-moore-street-00.jpg",
+      "use": "CityRealty, photograph year unknown. Six bays of red brick loft sash above dark transoms with a striped center pier and stacked black escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/4e5a07bf0df44525be02543a879e10e6-full.webp",
+      "use": "StreetEasy via Zillow, photograph year unknown. Separate 34 and 36 doors, segmental middle window heads with pale springers, flat top and lower lintels, dentils under a red panel frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://d2qmiz65mnzlc7.cloudfront.net/rooms/279165/medium.jpg?v=1717533171",
+      "use": "Kid & Coe, photograph year unknown. Red loft between arched brick facade to east and pale neighbor with canopy to west. Six landings, diagonal flights rise toward west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308723–308725 rows 394216–394219. Dark roof immediately east of broad white roof, glazed grid on east side of center, dark western terrace and rear green rectangle, equipment along east, rear gap to Franklin Street buildings."
+    }
+  ]
+}
