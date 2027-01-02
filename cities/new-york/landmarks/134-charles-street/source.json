@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/134-charles-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "American Railway Supply Company Building, 134 Charles Street (also 134–36), West Village. Three storeys today, factory dating to 1912. NYC footprint projected in city metres gives 14.879 m frontage at 11.205 degrees, depth 26.649 m and southeast chamfer 2.624 by 3.895 m. Collinear breaks consolidated to millimetre precision. Used the polygon over PLUTO's nominal building dimensions. Registered the tile's CityGML steps to this outline by about +0.06 m local X and +0.94 m Y, retaining the central return and 6.3 and 9.4 m terraces. High roof about 15.2 m, coping at footprint height 50.13 ft (15.28 m). Only command 241 at local (-0.01,0) replaced. No adjacent custom surfaces. Command 239 clears west by about 5 cm. East command 244 runs from x 7.53 to 7.51 beside x 7.525, so a narrow inside cut trims only its rounding sliver. Planned 708 Greenwich and its generated form both clear the rear bevel. Bay dimensions, divided lights, side and garden elevations, finishes, parapets, planting and mechanical details estimated. Existing facade modeled, no proposed work, signs or sidewalk furniture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 209827, BIN 1011744",
+      "use": "Photogrammetric footprint, placement, orientation, roof height and construction year. BBL 1006310013.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006310013",
+      "use": "Lot address, class, age and floor count for BIN 1011744.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 209827, BIN 1011744",
+      "use": "Roof faces and levels in tile 3/-3_-2 command 241, also checking the replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 570808, BIN 1011745",
+      "use": "Eastern contact and rounding check against generated command 244 only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 779802, BIN 1011760",
+      "use": "Planned 708 Greenwich footprint clearance only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 779802, BIN 1011760",
+      "use": "Generated command 243 clearance at chamfer.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 606715, BIN 1011761",
+      "use": "Western generated wall check at command 239.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://americanrailwaysupplybuilding.com/American-Railway-Supply-Building/images/slideshow/Charles_Street_Facade.jpg",
+      "use": "American Railway Supply Building site, undated street photograph. Three groups across upper floors with double, quadruple and double lights. High plain parapet, interrupted belt and low basement grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://culturedmag.nyc3.cdn.digitaloceanspaces.com/az-culturedmag/img/library/smr04824-1681303293684.jpeg",
+      "use": "CULTURED, April 2023 publication, capture year unknown. Closer street photograph confirms number 134, white painted brick, dark bronze divided paired doors under glass transom, projecting sills and thin metal window bars."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://americanrailwaysupplybuilding.com/",
+      "use": "Building website, undated. Historic and current name, continued mixed use and private gardens."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20260714/134-Charles-Street.pdf#page=4",
+      "use": "Michael Zenreich Architect via NYC LPC, July 2026. Indexed text of existing conditions and window application for 134 Charles, historical address range and varied side window types. No plans used for dimensions."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394161–394164 columns 308723–308725. Pale rectangular roof at Charles, narrow central projection with small equipment behind, darker green garden areas on either side and lower south extension. Clear separation from larger diagonal neighbor."
+    }
+  ]
+}
