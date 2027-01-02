@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/5-east-16th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Geraldine Building, also Photo Arts Building, 5–7 East 16th Street. Former block 844 lot 6 matches the footprint base BBL 1008440006. One twelve-story structure, including the upper addition adjoining 85 Fifth. The footprint projects to 15.322 by 24.636 m, aligned -28.907 degrees. Collinear points consolidated within 2 mm. PLUTO's nominal 50 by 82 ft is a cross-check. The 178 ft roof (54.25 m) agrees closely with the adopted 54.1 m tile deck. Survey housings at 57.6 and 56.7 m simplified to square corners and a stepped east plan. CityGML edges x -7.13 to 8.22, y -13.06 to 11.58 corrected approximately -0.55, +0.74 m onto the footprint at both levels. At x -7.661 the full depth meets planned 85 Fifth whose generated wall x -7.11 to -7.08 temporarily intrudes 0.55–0.58 m up to 54.4 m. At x 7.661 planned 9 East 16th starts 1.67 m behind this front and extends past the back, with its generated x 8.20 to 8.23 temporarily leaving about 0.55 m. No cuts. A central 2 m square selects only command 183 at local (-0.03,0.01), adjoining anchors (-27.33,-3.57) and (15.47,1.43). Estimated 11 m two-story base and 4.23 m upper intervals, arch profiles, relief, trim, service hardware, rear openings and escape layout. Plain side brick inferred. Roof color, parapets, fans and tank with solid support and 61.12 m peak are estimates. The west front survey rise is hard to distinguish in the aerial. No adjacent tank or shared interiors modeled. Validated close 12,514 triangles / 11,652 compressed bytes and overview 2,791 triangles / 3,800 bytes. Both retain the tank peak and deterministic room lighting.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 316731, BIN 1016096",
+      "use": "Target outline, placement, 178 ft roof check and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008447501",
+      "use": "Single building, twelve stories, 1892, address and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 316731",
+      "use": "Roof levels and bulkhead plans, tile 0_-1 command 183 and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 789275, BIN 1016080",
+      "use": "85 Fifth Avenue common west boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 135780, BIN 1016082",
+      "use": "9 East 16th Street shared east line and front step.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 789275",
+      "use": "Check generated west neighbor wall and roof, command 177.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 135780",
+      "use": "Check generated east neighbor wall and roof, command 186.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "use": "NYC LPC Ladies’ Mile designation report (1989), pp. 419–420. Geraldine name and former lot, sandstone base, two-story orders, simpler four-story addition, historic connection west and rear six bays with east escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/flatiron-union-square/the-photo-arts-building-5-east-16th-street/6126",
+      "use": "CityRealty, updated 2025. Photo Arts Building alias and continued identification at 5 East 16th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/5-7_East_16th_St.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2010. Number 5 above left solid doors, fanlight, compound portals and slender paired arches over them. Central metal platform with ladder at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjLdFpfiFWRUWVA_VgtIiD7jhYPGienjH1dWMB0JWa1_GrO6NWCS6GDdHyqwi8jYHECT8OHmNRhv6HZ_FmLFOItGLoS0z5t-fG3Uqfq-Q25JEYwGEVbVgimQrawYM8kOxqj6TipFbVKY4tnDXlyD2csp9UtHNF9TfZNXZ1RGX-hZFJYCj7s1RZ0gp7S=w418-h640",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2021 (https://daytoninmanhattan.blogspot.com/2021/10/alfred-zuckers-1892-5-7-east-16th-street.html). Street view between red brick west and lower ornate east neighbor. Buff facade with four central windows flanked by singles and plain upper termination."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEi1hKnE8vduooBmUWbaFp4KPBymDs7LEUkICR3Tu7eYz1Sx79SjD9GaZvQ9yronqOYAxXAXJe6admQZjDLDU9cZW7EyIcd9lLuvSBI_3cwZgrKwVGachOYi7NtwwSeSOQmqho8qr7G4deDPZXPpUmPnPb1LhiQMxq52z941T6bKfUll7OnwvaP5UE3f=w640-h352",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2021 (https://daytoninmanhattan.blogspot.com/2021/10/alfred-zuckers-1892-5-7-east-16th-street.html). Alternating collars on engaged shafts and heavy bracketed intermediate cornices."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEg7YEnDHZv6qazw9O-sNC6hEXJh-BZXu2gWI2-8BhJjF8PZ9Xyj2FA5dcwyVqSNEJSSgm9bg081sJff5eUCOqciEZB-R7wS43-W0yb0PuPbXFkmV9dfQJzGV-8jxQDkSREGNDXEG7GoziKkfD6Ev1QJYHMvnV3winB9zPlAoEUhCdfEUPY2NSZVMT8k=w462-h640",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2021 (https://daytoninmanhattan.blogspot.com/2021/10/alfred-zuckers-1892-5-7-east-16th-street.html). Oblique full facade with dark shopfront, plain left doors, glazed right portal and rusticated lower piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308770–308772 rows 394149–394151. Pale deck between long Fifth Avenue roof and lower darker terrace, parking behind. Round tank and mechanical equipment concentrated east, center clear. Qualitative only."
+    }
+  ]
+}
