@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/122-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "122 Waverly Place (also 122 Waverly Pl), single townhouse. NYC footprint projected into pack metres is 6.44 by 16.69 at -32.843 degrees, with rear division 2.42 m from back. PLUTO nominal 22 by 60 feet is approximate. Use 60.14 ft (18.33 m) for main roof deck and CityGML 19.60 m for skylight maximum, 12 m for lower rear wing. Tile 3/-2_-2 command 406 anchor (-0.01,-0.016) alone within 1.5 m square. Generated front is displaced +0.59 east along facade and -0.69 in depth locally. Keep surveyed front y 8.345, back -8.345 and division -5.923. Unplanned west 414 reaches x -2.65 to -2.61 instead of -3.22, so fit x -2.64 to -2.59 (effective frontage 5.86 m). Retain east x 3.22 with recessed party return to 3.79–3.81 just inside 405 at 3.80–3.83, stepped below its 16.4/12.8/10.2 m roofs. Same in both meshes. No cuts. Floor spacing, brick and stone colors, ironwork, stoop, rear glass divisions, canopy, deck furnishings, skylight proportions and mechanical strip estimated. Simplified areaway at grade. Upper balcony follows close photo where wider shot has foliage. Visual references only, no image-derived measurements.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 535575, BIN 1008885",
+      "use": "Target outline, placement, constructed status and roof reference.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005520047",
+      "use": "Target address, five floors, single dwelling and nominal frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 535575, BIN 1008885",
+      "use": "Target roof steps and mask check against tile 3/-2_-2 command 406.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 627397, BIN 1008886",
+      "use": "East party wall contact only, command 405.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 480137, BIN 1077271",
+      "use": "West party wall fit only, command 414.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1000x/webp/a/af/afda2b9630035de7ac889992978c6e54cf21b226/122-waverly-place.jpg",
+      "use": "CityRealty 122 Waverly Place facade portrait, capture year unknown. Black bracketed balcony across top triple opening, small-pane transoms, shallow stoop, recessed glazed door on left and two base windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/1024x/webp/6/62/62117d6438414002db16f8a785a9ab8fe7868404/122-waverly-place-01.jpg",
+      "use": "Keller Williams NYC via CityRealty, published 2024, exposure date unknown. Street context shows 122 at left entry between red and ochre facades, 124 up adjacent stoop, dark metal crown, parlor rail and four brick tiers over scored brown base."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/122-waverly-place-new_york/house",
+      "use": "StreetEasy 2026 listing history confirms continuing residential identity, library terrace, garden and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.122waverlyplace.com/",
+      "use": "Nicole Gary Team address listing, date unknown. Five levels, tiered terrace, retractable and walkable skylights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north up, level 20 columns 308747–308749 rows 394167–394169. Between pale roofs, deck with light seating toward street, large and narrow parallel glazed areas, darker crosswise strip and lower terrace toward garden. Equipment count uncertain."
+    }
+  ]
+}
