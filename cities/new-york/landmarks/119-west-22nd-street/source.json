@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/119-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "119 West 22nd Street (also 121), former power facility converted to lofts. City records give 1925 and six floors, preferred over the photo captions for year. The projected NYC footprint simplifies to 11.97 by 28.194 m at -28.99 degrees, rounded to millimetres. Nominal 89 ft (27.13 m) gives way to distinct CityGML planes at 28.3 m main, 23.8 m rear terrace, 31.1 m street right room and 30.7 m rear east bulkhead. In street coordinates the generated edges run x -5.47 to 6.56, y -14.88 to 13.34. Shift roof divisions approximately -0.55 x and +0.75 y to register with surveyed walls. Anchor (0.03,0.005) alone inside 2 m replacement. Trim west survey intrusion to x -5.984 and shallow rear intrusion within parcel only. Retain planned common east line at x 5.985 with 695 Avenue of the Americas despite temporary gap to generated wall, and rear boundary toward 124 West 23rd. No adjoining custom mesh. Estimated opening sizes, stepped trim, blind arches, terrace finish, monitor and service details. Rear fenestration inferred, sides treated as party walls. The great window spans levels. Door numbering indistinct, address based on city lot, both photo records and property listings. No lettering or photo-derived measurements.\n\nFinal wall check, 2027-01-02. The block includes Citizen and Verde Chelsea. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 290089, BIN 1014813",
+      "use": "Constructed footprint, orientation, placement, 89 ft nominal roof and MapPLUTO link to BBL 1007987501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007987501",
+      "use": "119 West 22 Street, six floors, 1925, one building and 40 ft lot frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 290089, BIN 1014813",
+      "use": "Four roof levels and anchor of tile 3/-1_0 command 323.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1107081, BIN 1087724",
+      "use": "Command 318 west edge intrusion check and trim within target.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1249901, BIN 1088888",
+      "use": "Command 325 rear low wing intrusion check and trim within target.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 384463, BIN 1014802",
+      "use": "Command 326 east wall alignment check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:119_West_22nd_St.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, December 2010. Oblique street photograph shows white brick between brown and red buildings, west door with projecting lintel, smaller central opening, paired lights and tall gridded sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:119_West_22nd_Street_composite.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, February 2011. Street photo composite shows segmented arch with radial bars, narrow round headed side lights, triplets, corbel bands and high right parapet."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/119-west-22nd-street/118431",
+      "use": "CityRealty, 2026 listing text only. Continued loft use, former substation, 121 alias, skylights and penthouse terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11897/119-W-22-St-New-York-NY-10011/",
+      "use": "PropertyShark address index, undated. Address range 119–121 West 22nd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "New York City OTI 2024 north-up orthophoto, level 20 rows 394128–394130 columns 308763–308765. Narrow pale roof with central elongated ribbed skylight, dark street left deck, raised front right volume and small rear service forms between taller western block and long adjoining eastern strip."
+    }
+  ]
+}
