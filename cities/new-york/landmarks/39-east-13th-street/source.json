@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/39-east-13th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "39 East 13th Street (39 E 13th St), Manhattan. NYC 5zhs-2jue footprint projects to 11.322 by 16.294 m (184.5 m²), angle -29.776°, nominal roof 25.99 m. Use the corners instead of PLUTO frontage or the inconsistent area attribute. Seven stories per PLUTO and photos. Village Preservation dates the iron front to 1873 and the three silver floors to 2008, more specific than PLUTO 1900/2007. Tile 3/0_-1/2 roof planes shifted about -0.56 local X and +0.74 Y onto the footprint in both meshes. Straightened survey edges around 14 m well, 22.2 m west terrace, 26.3 m main roof and 29.6 m stepped plant enclosure. Estimated rim and vents reach 29.96 m. A 1 m square selects only the target anchor (-0.03,0). Planned 119 University Place meets x=-5.661, 44 East 14th meets x=5.661 and rear y=8.147. Their tile anchors (-11.29,0.04) and (17.85,24.13) stay outside. Clip generated west and rear encroachments within lot only (0.64 and 0.77 m strips). East survey wall still about 0.55 m away until planned replacement. No existing custom contact. Estimated floor breaks, iron profiles, shop colors and projection, west fenestration, terrace framing, roof finishes and small plant. Storefront represents photographic era, current tenant fit-out uncertain. No lettering or imagery reproduced.\n\nFinal wall check, 2027-01-02. The block includes 119–121 University Place and 4 Union Square South. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 46259, BIN 1009213",
+      "use": "BBL 1005650002. Photogrammetric corners, placement and 85.259 ft nominal roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005650002",
+      "use": "BIN 1009213, DOITT 46259. Address, O6 use and seven floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 46259",
+      "use": "Tile 0_-1 command 2. Anchor, stepped terrace, court and roof elevations and outlines.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 797619, BIN 1009214",
+      "use": "119 University Place shared west wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 173231, BIN 1009216",
+      "use": "44 East 14th Street shared east and rear boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 797619",
+      "use": "Tile 0_-1 command 3. West survey intrusion and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 173231",
+      "use": "Tile 0_-1 command 1. Rear intrusion, east clearance and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/39-east-13th-street/",
+      "use": "Village Preservation, 2023. Address and history of four original cast-iron floors and later glass addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/11/17152210/013-39-East-13th-Street.jpg",
+      "use": "Village Preservation, 2023 upload, capture unknown. Frontal street photograph. Seven narrow glazed bays, fluted bases, dark projecting cornices, two clear silver tiers and vertical screen above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/04/15071926/RobinsReportFinishingtheJob.pdf#page=17",
+      "use": "Anthony W. Robins report for Village Preservation, 2019, printed p.12 lower left photo, capture unknown. Upward view of 39 beside awning numbered 35. Bronze left shop, red projecting center, dark right doors and divided transoms, short shoulders below capitals."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hoodline.com/2026/07/union-square-side-street-snags-new-burger-joint-and-med-spa/",
+      "use": "Hoodline July 2026 lease report confirms continued commercial use at 39 E 13th St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI orthophoto 2024, level 20 rows 394159–394161 columns 308770–308772. Target in tile 308771/394160 between reddish corner roof and large complex with tanks. Open dark framed strip at west, raised pale east and rear roof with small fixtures. Neighbor tanks excluded."
+    }
+  ]
+}
