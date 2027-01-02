@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "cancun/secrets-the-vine",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Secrets The Vine Cancún, the tall cross-shore slab north of Hard Rock. Main axis from the long roof and the 2023 height ridge. The segmented roof includes part of the podium, so the tower is centered over the high ridge with the lower gallery and meeting wing wrapping the south courtyard. DENUE used only to identify the hotel. Paired projecting balconies, glazed crown, room spacing, the southern gallery setback from the adjacent access, height, service deck and lights are estimates. The stepped pool terraces and planting follow the seaward product sheet and are interpretive. Excludes detached structures and beach.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 8f5. 76HM36RJ+54X8 (-86.76963686, 21.09048009, confidence 0.7996), 76HM36RH+8X4W (-86.77004382, 21.09077213, confidence 0.6918), 76HM36RH+5WJP (-86.77022887, 21.09046656, confidence 0.7334), 76HM36RH+3WHV (-86.77014108, 21.09019670, confidence 0.7559), 76HM36RJ+425F (-86.76989384, 21.09026103, confidence 0.8314), 76HM36RJ+96F5 (-86.76944416, 21.09092896, confidence 0.9081), 76HM36RJ+95PV (-86.76955338, 21.09097283, confidence 0.8122).",
+      "use": "Project roof fragments into the local Cancun frame, check main axes and infer a simplified composition. Do not interpret fragments as property boundaries.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "ID 6385030, HOTEL SECRETS THE VINE, CLEE 23005721111001487001000000U3.",
+      "use": "Identify the resort along Boulevard Kukulcan. The access or lobby point is not a roof center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-ksobjyfvbau",
+      "record": "June 2023, UTM 16N, tile_kSobJYfvBAU.tif, adjacent to 76HM36RJ+54X8.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_kSobJYfvBAU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-tv48ncywcls",
+      "record": "June 2023, UTM 16N, tile_tV48ncYwCLs.tif, adjacent to 76HM36RJ+54X8.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4ec_2023_06_30/tile_tV48ncYwCLs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.absolutetravelspecialists.com/images/sevcu-fs.pdf#page=1",
+      "use": "Secrets The Vine Cancun product sheet, undated, cover. Sea-facing stepped twin fronts, high white frame, terraces and southern pool gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mercatum.fi/wp-content/uploads/2017/02/Mercatum_Exterior_Architecture.pdf#page=14",
+      "use": "Mercatum exterior architectural glass brochure, Rockwell Group project. Qualitative comparison of frosted gallery glazing, white trim and poolside timber shades. No pattern reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097762",
+      "use": "INEGI. Cancún orthophotography, August 2020, catalog 794551097762. Visual reference only. Compare the slender tower return, gallery and lower pool terraces. No image content reused."
+    }
+  ]
+}

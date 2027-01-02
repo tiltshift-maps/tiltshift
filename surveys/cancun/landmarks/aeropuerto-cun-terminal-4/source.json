@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "cancun/aeropuerto-cun-terminal-4",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Terminal 4, Cancún airport, Carretera Cancún–Chetumal km 22. Curving north head, angled south end, transfer spine and separate landside curb. The arc and southern tip are generalized from the height field. Subsequent expansion is outside this survey. Approximate 2023 arrangement aligned to the airfield at −33.7 degrees. Portal spacing, movable jet bridge positions and counts, mechanical units, roof details, materials and lights are interpreted at map scale. No graphics or aircraft. The contractor photographs show steel framing. The shallow folded roof profile, glazed ridge strips and entrance framing interpret that construction. The 2023 roof field fixes the outline but does not resolve individual folds. A search of Wikimedia Commons did not identify a current vertical view of the whole terminal. The January 2021 INEGI orthophoto predates ongoing expansion. Open Buildings Temporal presence and height grids were reviewed from above against the separate v3 footprints. The transport canopies, boarding marks and number of handling units are indicative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "Open Buildings v3 polygons, tile 8f5: 76HM24W8+MQ8M (-86.88305379, 21.04666588, confidence 0.8483), 76HM24W9+FR8R (-86.88043035, 21.04617496, confidence 0.8963), 76HM24W9+JJ32 (-86.88096106, 21.04650238, confidence 0.8070), 76HM24W9+V338 (-86.88232513, 21.04713417, confidence 0.8774), 76HM24W9+M8JJ (-86.88174368, 21.04671797, confidence 0.7738), 76HM24W9+QQC6 (-86.88061906, 21.04693269, confidence 0.8564), 76HM24X9+8H4F (-86.88105046, 21.04826343, confidence 0.7043), 76HM24W9+XR38 (-86.88045222, 21.04738121, confidence 0.8917).",
+      "use": "Estimate envelope, place individual wings and distinguish adjacent service buildings.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-nllm10axpqs",
+      "record": "30 June 2023 presence and height bands within 320 metres of [-86.881587488, 21.047260658].",
+      "use": "Resolve fragmented roof outlines and approximate roof levels.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4ec_2023_06_30/tile_nLlm10AXpqs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-f16d41-2021",
+      "record": "F16D41, pista_aviaci_a, IDENTIFICA 12031173, FID 1",
+      "use": "Airport apron relationship and orientation from parallel runway edges.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855057_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Topographic vectors 1:50,000 F16D41 2021. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.airportmaps.com/images/pdf/cun.pdf",
+      "use": "Identify terminal and distinguish landside from airside. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aldesa.com/en/projects/t4-aeropuerto-de-cancun/",
+      "use": "Aldesa works photographs for structural palette. No proposed geometry used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.poresto.com/quintana-roo/cancun/2026/9/9/obras-en-el-aeropuerto-de-cancun-continuaran-tres-anos-con-inversion-de-8-mil-mdp.html",
+      "use": "Identify ongoing work at the terminal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097670",
+      "use": "INEGI, January 2021 orthophoto, F16D41E3A. Shows the curved pier and bent opposite end, deep flat hall roofs, dark internal courts and covered forecourt. The north head and recessed service courts are simplified. Visual cross-check only."
+    }
+  ]
+}

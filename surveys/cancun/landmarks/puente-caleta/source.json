@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "cancun/puente-caleta",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Boulevard Kukulcán, Benito Juárez. Approximate 116 m vehicular span on the 2021 INEGI axis. Four lanes with concrete girders and raised outer walks. The span count, pier sections, deck width, vertical curve, pier footings, guardrails and lights are interpretive. At each bank the model returns to the regional zero datum. Statistical road lines bound the right of way only. The name follows the INEGI bridge record. Local usage can refer to the wider Nizuc area. Reviewed the crossing in plan against the INEGI bridge and roadway vectors. The January 2021 INEGI orthophoto shows the roadway at the crossing. It does not resolve the supporting substructure. Wing walls, reflector spacing and rail sections are schematic. Existing survey planting is retained outside the approach masks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-f16d41-2021",
+      "record": "F16D41, puente_l FID 13 IDENTIFICA 12031220, Caleta. carretera_l IDENTIFICA 12010748, num_carr 4.",
+      "use": "Establish the bridge endpoints, alignment and route.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855057_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Topographic vectors 1:50,000 F16D41 2021. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "Quintana Roo, 23e FID 34660.",
+      "use": "Check approach alignment against the statistical road layer. The network has gaps at water crossings.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.poresto.com/media/2025/12/25/impresocancun25122025_MASTER.pdf#page=16",
+      "use": "Distinguish older Calinda and Nizuc road bridges from the new crossing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097724",
+      "use": "INEGI, January 2021 orthophoto, F16D41E4B. Shows pale divided road decks and a straight crossing between dense vegetation along narrow water. Visual cross-check only."
+    }
+  ]
+}

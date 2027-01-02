@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "id": "cancun/hyatt-ziva",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Hyatt Ziva Cancún at Punta Cancún. The long stepped low-rise faces the northern cove. Two towers rise over the southern end of a shared podium with the diagonal wing set back. The east slab and lobby are independent roof detections and tower positions are refined by the 2023 elevation pattern. The DENUE location verifies the general complex only. Tower heights inferred from visual floor counts because the numerical height model overestimates both. Arrival roof, mechanical details, illuminated room distribution and setbacks are estimates. Pool corners, planting and terrace offsets are illustrative. Excludes lighthouse, other hotels and detached pavilions.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 8f5. 76HM47P5+FG7G (-86.74120217, 21.13616309, confidence 0.8924), 76HM47P5+6552 (-86.74202516, 21.13550155, confidence 0.8687), 76HM47M5+V3C8 (-86.74235852, 21.13468456, confidence 0.9144), 76HM47M4+XX89 (-86.74253514, 21.13490850, confidence 0.8638).",
+      "use": "Project roof fragments into the local Cancun frame, check main axes and infer a simplified composition. Do not interpret fragments as property boundaries.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "ID 6385537, HOTEL HYATT ZIVA CANCUN, CLEE 23005721111001007003000000U9.",
+      "use": "Identify the resort along Boulevard Kukulcan. The access or lobby point is not a roof center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-ksobjyfvbau",
+      "record": "June 2023, UTM 16N, tile_kSobJYfvBAU.tif, adjacent to 76HM47P5+FG7G.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_kSobJYfvBAU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-tv48ncywcls",
+      "record": "June 2023, UTM 16N, tile_tV48ncYwCLs.tif, adjacent to 76HM47P5+FG7G.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4ec_2023_06_30/tile_tV48ncYwCLs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newsroom.hyatt.com/media-gallery?cat=2774",
+      "use": "Hyatt Newsroom, Hyatt Ziva Cancun – Aerial, undated. Relative placement, tower cores, white return walls and dark bands on the low-rise."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://newsroom.hyatt.com/file.php/188974/Hyatt+Ziva+Cancun+-+Aerial_1000.jpg",
+      "use": "Hyatt Newsroom aerial, undated. Direct view of the two rear towers and northern cove. No logos or imagery reproduced."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.costcotravel.com/Hotels/Mexico/Cancun/CancunHyattZivaCancun",
+      "use": "Costco Travel. Names of the three hotel buildings and rooftop pool on the Turquoize tower."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097427",
+      "use": "INEGI. Cancún orthophotography, August 2020, catalog 794551097427. Visual reference only. Compare the stepped north and south basin groups and arrival side of the tower. No image content reused."
+    }
+  ]
+}

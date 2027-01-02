@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "cancun/torre-escenica",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Static observation ride at the southern tip of the Embarcadero, cabin shown raised to about 80 m. Position is estimated from the isolated compact high return in the 2023 surface. The directory point is about 48 m away within the complex and is not used as the shaft center. The ride height is reported by the operator. Mast extension, cabin profile and boarding deck are estimates. Original plain color bands replace graphics and logos. Excludes terminal buildings and boats. The INEGI overhead view confirms a circular ride between the helipad and bridge.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500010385007, 23m 15990",
+      "use": "Verify the point is inside the southern end of the block between the boulevard and channel.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM46V6+GPQC and 76HM46V6+JJQV",
+      "use": "Check separation from adjacent small roofs and the larger terminal block. Neither is the shaft.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1, 4854 m east and 3183 m north of the city origin.",
+      "use": "The compact footprint above 20 m is about 16 by 11 m. Use its center for the shaft. The surface cannot resolve full travel of the moving capsule.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "3654616 Torre Escenica de Cancun",
+      "use": "Identify the operator site within this block. The establishment point is offset from the compact tower return.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.xailing.com/es/torre-escenica/",
+      "use": "Xcaret Xailing. Cancún location and 80 m capsule rise."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://quintanaroo.quadratin.com.mx/www/wp-content/uploads/2022/05/WhatsApp-Image-2022-05-01-at-10.22.38-AM-1024x1024.jpeg",
+      "use": "Quadratín Quintana Roo, May 2022. Compare raised blue cabin, red shaft and signal mast near the bridge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097403_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, January 2021. Check the isolated circular ride, separate from the terminal buildings, on the channel side of the bridge approach, south of the helipad."
+    }
+  ]
+}

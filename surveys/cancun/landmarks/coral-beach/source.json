@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "cancun/coral-beach",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Grand Fiesta Americana Coral Beach Cancún. Twin curved suite wings and their north-facing end returns, central descending balconies, lobby and back-of-house roofs. Open Buildings resolves fragments of the lower blocks and returns. The 2023 height ridges show both arms between them. The DENUE position sits at the approach and was used only for identification. Estimated heights, seams, room depths, roof plant and amber illumination. The distinct beach pavilion roof east of the lobby is fitted to Open Buildings. The open lobby, setback terraces, east lift shaft, water and palms follow the oblique cover photo. Pool outlines and planting are illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "S2 8f5. 76HM47P4+F7QH (-86.74425780, 21.13621146, confidence 0.8932), 76HM47P3+HH7X (-86.74606757, 21.13642020, confidence 0.8812), 76HM47P3+7JQ4 (-86.74588777, 21.13570078, confidence 0.9374), 76HM47P3+9MG5 (-86.74578413, 21.13592888, confidence 0.8615), 76HM47P3+8QRC (-86.74562159, 21.13586479, confidence 0.8472), 76HM47P4+9223 (-86.74499108, 21.13587629, confidence 0.8983), 76HM47P4+83HW (-86.74475843, 21.13582435, confidence 0.8871), 76HM47P4+63FM (-86.74483155, 21.13556747, confidence 0.9091), 76HM47P4+8G8M (-86.74367705, 21.13579356, confidence 0.9098).",
+      "use": "Project roof fragments into the local Cancun frame, check main axes and infer a simplified composition. Do not interpret fragments as property boundaries.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "ID 6384522, FACB GRAND FIESTA AMERICANA CORAL BEACH CANCUN RESORT, CLEE 23005721111000887000023119S5.",
+      "use": "Identify the resort along Boulevard Kukulcan. The access or lobby point is not a roof center.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-ksobjyfvbau",
+      "record": "June 2023, UTM 16N, tile_kSobJYfvBAU.tif, adjacent to 76HM47P3+HH7X.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_kSobJYfvBAU.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-tv48ncywcls",
+      "record": "June 2023, UTM 16N, tile_tV48ncYwCLs.tif, adjacent to 76HM47P3+HH7X.",
+      "use": "Compare numerical height ridges and offsets against Open Buildings roof polygons. Values are estimates and these two cropped grids overlap.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4ec_2023_06_30/tile_tV48ncYwCLs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://directorio.posadas.com/fshoteles/grand/FACB.pdf",
+      "use": "Grupo Posadas. Grand Fiesta Americana Coral Beach Cancún, undated fact sheet, cover. Oblique aerial looking towards the two arcs from the water. Distinguish their unequal upper floors, balcony rhythm and standing circular core."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097427",
+      "use": "INEGI. Cancún orthophotography, August 2020, catalog 794551097427. Visual reference only. Compare the east lift and pavilion, scalloped basin and arms flanking the open lobby. No image content reused."
+    }
+  ]
+}

@@ -202,8 +202,10 @@ void main(){
     UV.y=p.z;
   }
   gl_Position=transform*vec4(P,1.);
-  // Leave a few depth units behind water at very high altitude.
-  if(M.x<.5)gl_Position.z+=.0000017*gl_Position.w;
+  // Increase ground separation only at long range. Keep near contact and world heights intact.
+  if(M.x<.5){
+    gl_Position.z+=mix(.0000017,.000045,smoothstep(400.,2400.,gl_Position.w))*gl_Position.w;
+  }
   // Mark water in the sign of the flat material ID. This keeps five
   // comparisons out of every fragment, including those over land.
   if(M.x==1.||M.x==2.||M.x==13.||M.x==31.||M.x==68.)M.x=-M.x;

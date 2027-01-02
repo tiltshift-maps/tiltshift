@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "cancun/estadio-andres-quintana-roo",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Open-ended stadium beside the baseball park. The paired end stands measure approximately 77 m each and the side banks span about 145 m. Their center lines place the pitch at the midpoint. The 105 by 68 m pitch, track, seating aisles, floodlight towers and entrance dimensions are original estimates. The press roof tops out near 19 m. The lower venue to the northeast is excluded. No branding, text or patrons. The circulation paths, gate canopies, turnstiles, outer stairways and press roof braces are approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500010370007, 23m 15988. Two venues share this block.",
+      "use": "Identify the statistical block and compare the surrounding road grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM5526+GCCM (0.825), 76HM5526+PMPM (0.912), 76HM5526+7938 (0.797), 76HM5526+2HG2 (0.738), 76HM5526+4RX2 (0.737). Lower confidence end and east segments were checked against the 2023 surface.",
+      "use": "Reproject the selected Open Buildings v3 roof envelopes to the local metric frame for plan and orientation.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1 height and presence values above 76HM5526+GCCM",
+      "use": "Independent returns fit a western roof axis at approximately 81 degrees and a northern grandstand near 9.6 m. Check the separate baseball diamond to the northeast.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cancunfc.com/pages/estadio.html",
+      "use": "Cancún FC. Identify the venue, seating arrangement and open corners."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cancunfc.com/assets/img/estadio/hero.jpg",
+      "use": "Cancún FC aerial. Observe turquoise fascia, gray stands, press roof profile, track and neighboring baseball park."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cancunfc.mx/blogs/news/cancun-fc-con-nuevo-brillo-de-cara-a-la-final-de-campeon-de-campeones",
+      "use": "Cancún FC. Reference for the LED lighting upgrade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097366_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, December 2020. Observe the east bank alongside the track and the open space to the north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097359_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, December 2020. Compare the four detached banks, open corners and west press canopy. The newer club photograph guides the current track and fascia colors."
+    }
+  ]
+}

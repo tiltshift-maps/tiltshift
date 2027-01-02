@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "cancun/aeropuerto-cun-terminal-2",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Terminal 2, Cancún airport, Carretera Cancún–Chetumal km 22. Western A satellite with a faceted roof and elevated connection, the B apron and the bus frontage. The satellite has weak polygon coverage. Its size and centre follow the Temporal presence and height returns. Approximate 2023 arrangement aligned to the airfield at −33.7 degrees. Portal spacing, movable jet bridge positions and counts, mechanical units, roof details, materials and lights are interpreted at map scale. No graphics or aircraft. The satellite is identified in the terminal diagram. Raised lantern, radial ribs, service banks and bus canopy lights are approximate. A search of Wikimedia Commons did not identify a current vertical view of the whole terminal. The January 2021 INEGI orthophoto predates ongoing expansion. Open Buildings Temporal presence and height grids were reviewed from above against the separate v3 footprints. The transport canopies, boarding marks and number of handling units are indicative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "Open Buildings v3 polygons, tile 8f5: 76HM24QG+R2H3 (-86.87489331, 21.03955025, confidence 0.8144), 76HM24QG+WGFH (-86.87369091, 21.03981374, confidence 0.9096), 76HM24QG+RG5C (-86.87365364, 21.03951141, confidence 0.8259), 76HM24RG+62RQ (-86.87497101, 21.04061518, confidence 0.8650), 76HM24QG+J9Q5 (-86.87400623, 21.03907743, confidence 0.8539), 76HM24RG+22P5 (-86.87490727, 21.04007946, confidence 0.8126), 76HM24QG+XR6X (-86.87296919, 21.03992354, confidence 0.8086), 76HM24RF+FVX4 (-86.87525849, 21.04122647, confidence 0.7593), 76HM24RF+CXRP (-86.87510270, 21.04111966, confidence 0.8890), 76HM24RG+2P9P (-86.87313887, 21.04004213, confidence 0.8949), 76HM24QG+XW6F (-86.87273597, 21.03991313, confidence 0.6849).",
+      "use": "Estimate envelope, place individual wings and distinguish adjacent service buildings.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-nllm10axpqs",
+      "record": "30 June 2023 presence and height bands within 320 metres of [-86.874368353, 21.03985449].",
+      "use": "Resolve fragmented roof outlines and approximate roof levels.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4ec_2023_06_30/tile_nLlm10AXpqs.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-topo-f16d41-2021",
+      "record": "F16D41, pista_aviaci_a, IDENTIFICA 12031173, FID 1",
+      "use": "Airport apron relationship and orientation from parallel runway edges.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/imagen_cartografica/1_50_000/889463855057_s.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Topographic vectors 1:50,000 F16D41 2021. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.airportmaps.com/images/pdf/cun.pdf",
+      "use": "Identify terminal and distinguish landside from airside. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Terminal_2_Cancun.jpg",
+      "use": "Terminal identity and octagonal satellite configuration."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:CUN-Terminal_2-bus_platforms.jpg",
+      "use": "Bus shelter construction and night appearance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=794551097670",
+      "use": "INEGI, January 2021 orthophoto, F16D41E3A. Shows the octagonal satellite and radial gates with a broad central roof and long paired curb shelters. The dense plant and roof layout are simplified. Visual cross-check only."
+    }
+  ]
+}

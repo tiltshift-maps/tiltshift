@@ -230,7 +230,7 @@ fn vertex_main(){
   }
   clipPosition=transform * vec4f(P,1.);
   if(M.x < .5){
-    clipPosition.z+=.0000017 * clipPosition.w;
+    clipPosition.z+=mix(.0000017,.000045,smoothstep(400.,2400.,clipPosition.w)) * clipPosition.w;
   }
   if(M.x == 1. || M.x == 2. || M.x == 13. || M.x == 31. || M.x == 68.){
     M.x= - M.x;

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "cancun/plaza-de-toros",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Covered entertainment venue at the junction of Bonampak and the route to the hotel zone. The near-circular 3,596 square metre roof matches the 2023 return within approximately 5 m. Exterior galleries, sloping white cover, open air bands and blue canopies use the operator aerial for appearance only. Depth of the galleries, individual storefronts, support spacing and crown height are approximate. No performances, logos or advertisements shown. The continuous central roof panel is darker than the outer fabric. Radial seams, stair locations and access bay dimensions are schematic.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500012964001, 23m 19170. Western edge of the entertainment complex.",
+      "use": "Identify the statistical block and compare the surrounding road grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM552H+3H3C (0.912).",
+      "use": "Reproject the selected Open Buildings v3 roof envelopes to the local metric frame for plan and orientation.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1 height and presence values above 76HM552H+3H3C",
+      "use": "Check the diameter of the roof above 9 m and the roughly 17 m crown against the independent footprint.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "Plaza de Toros tenants 6514591 and 7906502 east of the round hall.",
+      "use": "Check site identity only. Tenant points can refer to the entire complex.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://plazadetoroscancun.com.mx/laplaza/",
+      "use": "Plaza de Toros Cancún. Operator history and exterior aerial of the covered venue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://plazadetoroscancun.com.mx/wp-content/uploads/2022/03/RECORD-GUINESS-480x270.jpg",
+      "use": "Operator photograph. Used to judge roof profile, color bands and galleries."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097397_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, January 2021. Check the intact circular roof with pale outer cover, darker closed center, radial seams and continuous perimeter edge."
+    }
+  ]
+}

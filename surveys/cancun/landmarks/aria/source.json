@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "cancun/aria",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Bowed white Aria residential tower north of Shark Tower, with three banks of terraces overlooking the marina and four exposed service blades facing the pool deck. The older v3 footprint is irregular. The better defined high returns of 2023 control the axis, length and approximate height. Podium outline, private pergolas, service details, rooftop gardens and window placement are approximate. Boats, separate gates and dock excluded. Terrace balustrades, the arrival canopy and the roof pergola slats are approximate.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500013483025, 23m 19955.",
+      "use": "Identify the statistical block and compare the surrounding road grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM557R+M8PV (0.7645).",
+      "use": "Reproject the selected Open Buildings v3 roof envelopes to the local metric frame for plan and orientation.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1 height and presence values above 76HM557R+M8PV",
+      "use": "Use the curved 71 by 31 m high return, long axis 113.5 degrees counterclockwise from east. Approximate crown at 84 m.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inmobilia.mx/proyecto/aria-puerto-cancun?hsLang=es_MX",
+      "use": "Inmobilia. Developer photographs of both elevations, pool and ground level. Verify the tower beside Shark Tower under construction."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.puertorealty.com/aria.php",
+      "use": "Puerto Realty. Completed rear elevation and entrance court."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097373_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, January 2021. Compare bowed marina terraces, service cores on the concave side and the L-shaped pool terrace west of the tower."
+    }
+  ]
+}

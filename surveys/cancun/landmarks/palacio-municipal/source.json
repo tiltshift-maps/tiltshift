@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "cancun/palacio-municipal",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Palacio Municipal on the east side of the civic square. The 53 m western block aligns with the INEGI site point and three shorter rear bars. A two-storey white arcade fronts the plaza, with five bays to each side of a protruding central balcony. Rear windows, divisions between offices, mast heights and night lighting are estimates. The thin canopy-like dips of the parapet are modeled; lettering, emblems and public artwork are excluded. Estimate the entry paving, courtyard trees and warm lights behind the arcade.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500010116008, 23m 14101 and 23sip 3398 Ayuntamiento de Benito Juárez.",
+      "use": "Identify the statistical block and compare the surrounding road grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM556G+H33M (0.8653), 76HM556G+J4Q2 (0.8181), 76HM556G+G45M (0.7774), 76HM556G+H4H3 (0.9032).",
+      "use": "Reproject the selected Open Buildings v3 roof envelopes to the local metric frame for plan and orientation.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1 height and presence values above 76HM556G+H33M",
+      "use": "The main wing rises approximately 8 m and the highest strip along the eastern service wing about 12 m.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall,_Cancun,_Quintana_Roo,_Mexico.jpg",
+      "use": "Sharon Hahn Darlin, Wikimedia Commons. Counted arcade bays, observed curved parapets and protruding balcony. No image copied."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cancun.gob.mx/cancun/noticias/leer/3882",
+      "use": "Municipal reference for the illuminated facade. Use a neutral warm presentation instead of an event display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097373_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, January 2021. Compare the two planted courtyards, reddish roof sections, pale central link and open approach plaza to the west."
+    }
+  ]
+}

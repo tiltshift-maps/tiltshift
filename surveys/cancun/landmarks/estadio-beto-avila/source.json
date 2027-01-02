@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "cancun/estadio-beto-avila",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-29",
+  "description": "Baseball venue northeast of the football stadium. Separate 50 m outfield seating banks at right angles establish the local axes. The home stands turn around the southwest corner. Curvature, roof edges, light towers, wall, field dimensions and seating terraces are stylized estimates from the open roof traces and visible arrangement. No corporate, club or sponsor marks. The older INEGI overhead photograph predates the major renovation. Use the newer club view and 2023 heights for the present canopy and terraces. The backstop posts, dugouts, stairways and lighting braces are illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "inegi-mg-23-2025",
+      "record": "2300500010370007, 23m 15988. Two venues share this block.",
+      "use": "Identify the statistical block and compare the surrounding road grid.",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551196649/23_quintanaroo.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, Marco Geoestadístico EIC 2025, Quintana Roo. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "data",
+      "dataset": "open-buildings-8f5",
+      "record": "76HM5527+XG7V (0.909), 76HM5537+77F9 (0.9482), 76HM5527+R2P5 (0.7282), 76HM5526+WW68 (0.8846), 76HM5536+2WPC (0.8807), 76HM5527+P2X2 (0.8784), 76HM5527+P5PG (0.9275).",
+      "use": "Reproject the selected Open Buildings v3 roof envelopes to the local metric frame for plan and orientation.",
+      "url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/8f5_buildings.csv.gz",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings v3, tile 8f5 (CC BY 4.0). Footprint data adapted for approximate placement and dimensions. https://sites.research.google/gr/open-buildings/"
+    },
+    {
+      "kind": "data",
+      "dataset": "temporal-dv5vwfeghsi",
+      "record": "June 2023 2.5D Temporal v1 height and presence values above 76HM5527+XG7V",
+      "use": "Check the uncertain southwest grandstand against the continuous roof return of about 10 m. Outfield banks peak near 8 m, northern bank azimuth about 9 degrees clockwise from east.",
+      "url": "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8f4c4_2023_06_30/tile_dv5vwFeGhsI.tif",
+      "terms": "CC-BY-4.0",
+      "termsUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Google Research, Open Buildings 2.5D Temporal v1, 2023. Adapted under CC BY 4.0."
+    },
+    {
+      "kind": "data",
+      "dataset": "inegi-denue-23",
+      "record": "3655804 Estadio Beto Avila, southeast side of the sports grounds.",
+      "use": "Check site identity only. Tenant points can refer to the entire complex.",
+      "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_23_csv.zip",
+      "terms": "INEGI-Libre-Uso",
+      "termsUrl": "https://www.inegi.org.mx/inegi/terminos.html",
+      "credit": "Fuente: INEGI, DENUE, Quintana Roo, noviembre 2026. Adapted for illustrative placement. No INEGI endorsement."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.milb.com/news/gcs-209516464",
+      "use": "MiLB. Check stadium name, history and identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cancunfc.com/assets/img/estadio/hero.jpg",
+      "use": "Cancún FC. Baseball stadium visible beyond the football stands. Compare russet grandstand cover, pale outfield terraces and two dark screens."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/ortoimagenes/794551097366_t.zip",
+      "use": "INEGI, Cancún 20 cm orthophotography, December 2020. Check the baseball ground northeast of the football pitch, opposing outfield banks and older southwest seating."
+    }
+  ]
+}

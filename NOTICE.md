@@ -86,3 +86,13 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
 OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
+
+## Cancún regional survey proposal
+
+The separate [Cancún survey](docs/data/cancun.md) uses the following adapted layers. Its [input register](surveys/cancun/source.json) lists each publisher, use, terms, attribution and file fingerprint. Map coordinates, shapes, inferred heights and vegetation are approximate.
+
+* Fuente: INEGI. [Términos de libre uso](https://www.inegi.org.mx/inegi/terminos.html). Marco Geoestadístico 2025 and DENUE November 2026 for Quintana Roo, topographic sheets F16D41 and F16D51, and CEM 3.0 elevation data. Tiltshift reprojected and simplified the shoreline, hydrography, roads, docks, airport and terrain. DENUE supports site identification. INEGI has not endorsed this adaptation.
+* Google Research, [Open Buildings v3](https://sites.research.google/gr/open-buildings/) tile 8f5 and [Open Buildings 2.5D Temporal](https://sites.research.google/gr/open-buildings/temporal/) June 2023, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tiltshift selected, filtered and adapted polygons, presence and height estimates to build contextual roofs.
+* © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. [WorldCover 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tiltshift resampled and generalized the cover classes to estimate coastal sand, woodland, mangrove canopy and grass.
+
+Overhead photographs and appearance references remain with their publishers. No reference imagery is distributed in this contribution.
