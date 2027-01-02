@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/222-duffield-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Sheraton Brooklyn New York Hotel, lot label 222 Duffield, entrance range 222–228 (Marriott uses 228), separate from Aloft to north. NYC plan about 30.54 m deep by 28.41 m on Duffield, rotated -2.22 degrees. In aligned axes CityGML frontage x15.44 vs footprint 15.29, south y-15.10 vs -14.20. Re-register by about -0.15,+0.90 m for internal steps and roof features. Keep south x2.75 to 15.29 on shared 230 line at -14.20 in both meshes. Generated 230 currently leaves about 0.9 m clear there. Fit north edge to generated Aloft y13.28–13.38 instead of 14.22 (about 0.9 m intrusion), retaining east alignment. West service wing meets Avalon projection near x-15.24 at y-10.30 then follows its slight skew. No cuts. Two metre central mask around command 90 alone. CityGML street steps 8.8 to 25.6 m, rear 4 and 7.2, main decks 72.9 and 75.9, mechanical tiers up to 83 m consistent with 272 ft. Interpret PLUTO 25 floors with taller lobby and roughly 2.94 m room pitch. Estimated seven-bay glazing, spandrel depth, entrance and canopy, rear rhythm and blind flank finishes, plant and fan details. Simplify minor roof jogs and parapets. Photographs used only for visual facts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1109803, BIN 3424452",
+      "use": "BBL 3001450032. Position, perimeter, orientation and 272 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001450032",
+      "use": "222 Duffield Street hotel, 2007, 25 floors. BIN 3424452, DOITT 1109803.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1109803, BIN 3424452",
+      "use": "BBL 3001450032. Tier heights, roof plan and mask anchor via 3/1_-11 command 90.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1112630, BIN 3396736",
+      "use": "North party face fit from command 85 in 3/1_-11.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 307442, BIN 3000298",
+      "use": "Planned 230 Duffield common south line in local adjacency survey.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 307442, BIN 3000298",
+      "use": "Check temporary southern clearance via 3/1_-11 command 142.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flintlockllc.com/wp-content/uploads/2015/07/222DuffieldStreet_3.jpg",
+      "use": "Flintlock Construction Services, posted 2015, capture year unknown. Brown horizontal bands above ivory infill, broad divided room windows and glass stairs rising north."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flintlockllc.com/wp-content/uploads/2015/07/222DuffieldStreet_1.jpg",
+      "use": "Flintlock Construction Services, posted 2015, capture year unknown. View from north shows blue-green gridded low wing, flat metal canopy, secondary door and transition to differently banded adjacent hotel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flintlockllc.com/portfolio-posts/sheraton-hotel/",
+      "use": "Flintlock identifies Sheraton with 222 Duffield."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.talentronic.com/photos/employers/232898/541172_o.jpg",
+      "use": "Hospitality Online / Talentronic, undated. Dark projecting vestibule, alternating frosted piers and glass, notched canopy with three poles. Transom range ends in 228, first digits appear doubled."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.marriott.com/en-us/hotels/nycys-sheraton-brooklyn-new-york-hotel/overview/",
+      "use": "Marriott current name and guest address 228 Duffield."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/228-duffield-street/",
+      "use": "PincusCo reports the 222–228 address range."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 orthophoto level 20 columns 308790–308793 rows 394325–394327. East staircase of separate flat roofs, pale perimeter around long dark mechanical core with circular feature, equipment row west, small blue patch southwest, continuous north connection and lower roof south."
+    }
+  ]
+}
