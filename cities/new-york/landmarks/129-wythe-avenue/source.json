@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/129-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original model of the 1910 three-family house at 129 Wythe Avenue between N 8th and N 7th. NYC footprint gives 7.99 by 12.71 m, frontage angle -129.459 degrees, roof 33.81 ft (10.31 m). Used measured polygon over PLUTO nominal 25 by 45 ft. Both meshes retain the Wythe plane and planned 131 common line at local x 3.994 to 3.998. Generated 131 command 97 starts at x 4.65 and y -5.69, temporarily leaving about 0.65 m clear. Command 100 on the 127 side rises to 14 m and intrudes 7.27 square metres. Fit only that side from survey x -4.00 to -3.38 front and -3.40 rear along its face, retaining 7.38 m facade width. No cuts. Two metre square mask selects command 99 at local (-0.04,0.002) alone. Sill levels, trim, colors and fence estimated. Rear openings inferred, balcony configuration unknown and omitted. Roof is in deep shadow, low parapet and two small vents estimated with maximum 10.86 m. Temporary scaffolding excluded. Identical illustrative occupancy in both meshes, one of six upper street windows and two of nine rear windows.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 155995, BIN 3061885",
+      "use": "Survey plan, placement, roof, mask and BBL 3023180004 cross-check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023180004",
+      "use": "Address, age, class and stories for BIN 3061885, DOITT 155995",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 221915, BIN 3324815",
+      "use": "Identify generated neighbor on 127 side for fit",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 221915",
+      "use": "Check generated 14 m adjoining face and fit left wall",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1250739, BIN 3065475",
+      "use": "Check shared footprint boundary with planned 131",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1250739",
+      "use": "Check temporary gap to generated 131",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/eff90f3d969082eb81bda6c996fd2dbf-cc_ft_960.jpg",
+      "use": "Zillow 129 Wythe Ave listing 30618421, capture year unknown. Number 129 above oval-glazed left door beside 127, second white door, gridded glass block, red-brown brick and iron fence."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/5629807a45d6c934ec898fd2b9af1da0-cc_ft_576.jpg",
+      "use": "Zillow listing 30618421, distinct view from North 8th, capture year unknown. Three octagonal lights above two rows of white sash frames, thin pale cap between higher brick and gray neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394216–394218 columns 308863–308865. Narrow shadowed roof southwest of bright 127 and northeast of dark longer 131, aligned street edge and open rear yard. No large roof structure discernible."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/129-wythe-avenue-brooklyn/2a",
+      "use": "StreetEasy listing confirms address and three-family use, mentions balcony without establishing geometry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bettervetters.com/whats-being-built/new-york-city-ny/street/wythe-avenue-brooklyn/",
+      "use": "Better Vetters, December 2026 supported scaffold permit B01493387-I1-SF at 129, continued building context."
+    }
+  ]
+}
