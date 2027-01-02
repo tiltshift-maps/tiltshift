@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/123-wythe-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "123 Wythe Avenue (123 Wythe Ave), PopFuzz storefront with apartments above. Brooklyn 2310 lot 2, built 1910, alteration recorded 2009. Three stories. PLUTO lists 25 by 50 ft but NYC photogrammetry governs the 7.448 by 14.916 m plan, 11.35 m roof and -129.34531 degree local rotation. Collinear breaks simplified at millimetre precision. Both meshes meet planned 121 and 125 on their NYC footprint lines. In local metres the current 121 generated edge runs from x=-3.755 to -3.699 (up to 0.025 m temporary intrusion, about 0.08 square metres). The 125 generated main body starts 0.66 m behind the street line at x=4.349 to 4.385, leaving a temporary 0.63 to 0.66 m gap. Neither side trimmed or cut. A 2 m square replacement selects only 103 at (0.002,-0.018), clear of 104 and 101 at (-7.592,-0.021) and (7.655,3.266). Interpret the historic upper windows, ladder and brackets as surviving, with the later glazed shop below. Estimated paint, sash and rail proportions, ramp, rear openings, roof curb, small stacks and hatch. Roof fittings reach 12.19 m in both meshes. No signage or photographic content reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 395446, BIN 3061737, BBL 3023100002",
+      "use": "Photogrammetric footprint, position, 37.23 ft roof height and replacement of tile 5_-5 command 103.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023100002",
+      "use": "Address, stories, mixed use, year and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 546181, BIN 3061738",
+      "use": "121 Wythe common line and anchor check, command 104.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 791192, BIN 3324782",
+      "use": "125 Wythe common line and anchor check, command 101.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 791192",
+      "use": "Check temporary adjoining generated faces at 125 Wythe only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.loc8nearme.com/new-york/brooklyn/popfuzz/5066263/",
+      "use": "Loc8NearMe PopFuzz listing with September 2026 customer activity at 123 Wythe Avenue. Store identity and current use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s3.localdatacdn.com/ny/brooklyn/5066263/original/C1RddKmA9g.jpg",
+      "use": "Yelp contributor via Loc8NearMe PopFuzz gallery, capture year unknown. Glazed door with high transom, large right display glass and sloped dark double handrail. Modern ground floor supersedes the tax photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02310/0001.jpg",
+      "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 125 corner has four bays and centered escape, distinguishing the right neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02310/0002.jpg",
+      "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 123, Brooklyn block 2310 lot 2. Three rectangular upper bays per floor, long second-floor gallery, right stair and small high landing, projecting bracket cornice and separate left entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/3/02310/0003.jpg",
+      "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, exact year unknown. 121 has arched heads and a different stair, with the edge of 123 at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.archives.nyc/blog/2019/5/3/the-1980s-tax-photographs",
+      "use": "NYC Department of Records and Information Services, 2019. Collection provenance and decade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI NYC Orthos 2024. Level 20, rows 394215–394217 and columns 308864–308866. Pale flat middle roof with small dark square toward 121 and projections along 125. Flush street edge and yard behind, shorter than corner building. Qualitative only."
+    }
+  ]
+}
