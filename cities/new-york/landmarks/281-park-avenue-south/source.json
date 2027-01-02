@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/281-park-avenue-south",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Church Missions House, 281 Park Avenue South (formerly Fourth Avenue), southeast corner at East 22nd. One 1894 six-story building. NYC polygon in block axes turned -28.986 degrees, rounded to millimetres, 24.69 by 20.89 m with 4.23 by 9.41 m southeast recess. Footprint roof 112.71 ft (34.35 m). Generated CityGML tiers 26.4, 30.4 and 34.7 m guide cornice, deck and highest cross. The generated shell shifts about +0.55 and -0.75 m in block axes, so both meshes use the footprint with roof zones registered back to it. A 4 m square removes only command 56 at local (-0.03,0.02). South wall meets the chapel within tile rounding. East generated wall sits about 0.54 m beyond the footprint, left intact without extending onto its site. No pending or custom adjoining mesh, no cuts. Original interpretation of granite base, pale stone arcades, tile hips, dormers, skylight and copper crest. Pitches, floor divisions, porch projection, simplified uncarved pediments, service windows, roof plant and lighting are estimates. The lowest estimated south sills are raised to 14.75 m above the neighboring 14.3 m survey roof. Tested frame 320 facing the avenue at bearing 130 to avoid foreground towers. Close mesh 11583 triangles and 6473 compressed bytes. Overview 2228 triangles and 2866 compressed bytes, omitting fine arch moldings, mullions, individual balusters and fan caps but retaining supported crest and room lighting. Both peak at 34.7 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 815945, BIN 1018009",
+      "use": "Photogrammetric plan, placement, roof height, date and mask for BBL 1008770089.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008770089",
+      "use": "Address, six floors, age and class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 815945",
+      "use": "Roof zones and height tiers in tile 0_0 command 56.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 343837, BIN 1080804",
+      "use": "South neighbor anchor and extent check only (0_0 command 60).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 767004, BIN 1018008",
+      "use": "East neighbor identity and anchor check (1_0 command 13).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 767004",
+      "use": "Check adjoining generated roof extent and clearance only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://serhant.com/properties/281-park-ave-south",
+      "use": "SERHANT and Avison Young listing. Confirms southeast corner, landmark name, six floors and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1280/https://media-production.lp-cdn.com/media/zonwhlsbzbgwooy3erdo",
+      "use": "SERHANT listing photograph, capture year unspecified. Frontal view shows eight bays over four arches, twin small dormers flanking a cross-topped central gable and slender corner turrets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1280/https://media-production.lp-cdn.com/media/ru5yormace0y2oqslbfo",
+      "use": "SERHANT listing photograph, capture year unspecified. Street detail shows paired round doors, center shaft, oversized rough granite joints and dark storefront frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Fotografiska_New_York_(51710073919).jpg",
+      "use": "Wikimedia Commons, 2021. Corner view shows narrower single side arch, returning balustrades, side dormers and low church to south."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://en.wikipedia.org/wiki/Church_Missions_House",
+      "use": "Former Fourth Avenue address, Fotografiska use, granite and limestone, eight and seven bays, roof materials and central entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bisnow.com/news/new-york/office/airbnb-nyc-office-rfr-church-missions-house-park-ave-south-135362",
+      "use": "July 2026 report of Airbnb acquisition confirms surviving building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 level 20 columns 308784–308787 rows 394141–394143. Red hips along street fronts and south, green ridge parallel to Park, long mechanical rows on rear deck and distinct lower chapel roof south. Qualitative only."
+    }
+  ]
+}
