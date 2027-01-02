@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "new-york/36-east-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "36 East 23rd Street (36 E 23rd St), 1905 office loft. Projected coordinate ring gives 7.717 by 27.238 m overall, about 197 m² after the 3.258 by 4.094 m east court, rotated -28.93 degrees. Use ring over inconsistent area attribute and nominal PLUTO depth. CityGML in tile 3/0_0 has 35.5 m deck and 38 m high west service head (124.6 ft footprint height converts to 37.98 m). Register roof back to footprint at both scales, correcting approximately +0.55 m along 23rd and -0.74 m in depth. Command 223 anchor within 1 cm of origin, next anchors at -7.13 and +7.83 m across frontage. Two metre square replacement. Both custom neighbors 34 and 38 meet the long sides within rounding except the open court. Only cut the interior west strip where generated 222 extends into this lot. Generated 224 stands slightly east until replaced. Keep street line. Ten stories including high clerestory suite. Estimated floor divisions, sash and relief, rear and court windows, colors and roof fittings. Round tank inferred by court with guessed 39.95 m peak, pale hipped rear cover and dark front glazing are interpretations of shadowed aerial shapes. No sign text or artwork.\n\nFinal wall check, 2027-01-02. The block includes 34 East 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 15122, BIN 1016291, BBL 1008510051",
+      "use": "Photogrammetric ring, anchor, street line, east court, party walls and 124.6 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008510051, BIN 1016291, DOITT 15122",
+      "use": "36 East 23 Street, one O6 building, ten floors, 1905, lot frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 15122, BIN 1016291, BBL 1008510051",
+      "use": "Roof tiers and west bulkhead in 3/0_0 command 223. Compare adjacent generated edges at commands 222 and 224 for intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/2%2C400%20SF%20-%2036%20East%2023rd%20Street%20Sublease%20%28Entire%209th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate, 2024 flyer cover, photo date unknown. Front-on street photo confirms canopy number 36, dark two-story base, left entrance, projecting bay, pale brick, four sash bays, shallow arch, bosses and fan panels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/1%2C200%20SF%20-%2036%20East%2023rd%20Street%20%28Partial%20Suite%2010F%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate hosting 2018 penthouse flyer, photo date unknown. Oblique exterior with former retail tenant shows bowed sides, upper projecting course and narrow glazing under dark cap. Interior supports high tenth-story clerestory. Lower ornate neighbor and tank visible to left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/36-east-23-street-new_york",
+      "use": "StreetEasy listing checked 2027, completed ten-story commercial property at this address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-36-east-23rd-street/",
+      "use": "Optimal Spaces checked 2027 for abbreviated address alias only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto level 20 rows 394137–394139 columns 308782–308784. Narrow roof between lower neighbors, dark front, pale west feature, round brown tank near waist and gray pitched form toward rear. Separate lighter tank farther east. Shadows limit equipment identification."
+    }
+  ]
+}
