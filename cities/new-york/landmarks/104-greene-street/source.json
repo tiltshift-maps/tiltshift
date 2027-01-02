@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "id": "new-york/104-greene-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The SoHo Building (Charles Broadway Rouss Annex), 104–110 Greene / 123–125 Mercer, one through-block building. NYC 1908 record, 13 floors including the double retail zone on Greene. Footprint in local metres at 57.308 degrees, straight runs simplified to millimetre-rounded corners. Greene 26.27 x 30.64 m, Mercer 15.22 x 30.59 m. Nominal 49.16 m roof. Tile 431 anchor (-0.01,-0.02) alone replaced. Shifted CityGML roof breaks approximately +0.70 x and +0.60 y to meet the footprint, preserving 45.5/45.7/50.7 m Greene and 48.4/52.8 m Mercer tiers. Batch projections agree within about 1 cm along shared runs. 102 and 112 Greene meet x -13.87 and 12.40, 121 and 127 Mercer x -6.34 and 8.87. Generated 102 stops about 0.7 m short pending integration. 112 and 121 within grid rounding. Clip only the intrusion by 127 (x 8.13 to 8.87) inside our Mercer wall. Facade spacing, colors, escape, pediments, side glazing above adjacent roofs, parapets, terrace surface, skylights and mechanical equipment are visual estimates. The cut affects generated surfaces only. Both meshes reach 52.8 m. Overview keeps all 88 Greene shaft surrounds with flat stone sills, six simplified terrace doors and four hexagonal fan caps. No copied signs or textures.\n\nFinal wall check, 2027-01-02. The block includes 131 Mercer Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 137991, BIN 1007605",
+      "use": "Photogrammetric outline, location, 161.29 ft nominal roof, 1908 record and status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004990007",
+      "use": "One O6 building, 13 floors, age and lot address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 137991",
+      "use": "Tile 3/-2_-4 command 431 anchor and five CityGML roof planes.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 302121, BIN 1007615",
+      "use": "Shared edge check at 121-Mercer only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 658261, BIN 1007604",
+      "use": "Shared edge check at 102-Greene only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 114002, BIN 1007606",
+      "use": "Shared edge check at 112-Greene only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 82023, BIN 1007627",
+      "use": "Shared edge check at 127-Mercer only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 82023",
+      "use": "Command 433 intrusion check along 127 Mercer.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 658261",
+      "use": "Command 432 registration check along 102 Greene.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/6/6a/6a1f0636801c2305d505c2a1647ff6efbd66c741/110-greene-street.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty 110 Greene, capture year unknown. Three pairs of dark sashes, single outer bays, projecting sills, shallow pediments."
+    },
+    {
+      "kind": "reference",
+      "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iErQbfJjnul8/v1/-1x-1.webp",
+      "terms": "reference-only",
+      "use": "Bloomberg 2025 publication, Greene street view. Banded brick base with arched outer entries, three tall shop openings, pale belt and closely spaced upper brackets."
+    },
+    {
+      "kind": "reference",
+      "url": "https://3.bp.blogspot.com/-DD7rB-LDNmA/WHYuKeFRRrI/AAAAAAAAlFA/mstut-Ul88gOSLiDcUCs_Ve9Y6KSSy6tACLcB/s1600/DSC_1920.JPG",
+      "terms": "reference-only",
+      "use": "Daytonian in Manhattan, 2017 publication, Rouss Annex 123–125 Mercer. Narrow red facade with iron escape, fanlights, broad projecting cornice and light side masonry with grouped glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20230912/104-110-Greene-Street.pdf#page=26",
+      "terms": "reference-only",
+      "use": "NYC LPC presentation 2023, address and 104 and 110 door identification only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.bisnow.com/news/new-york/capital-markets/sl-green-selling-soho-building-for-223m",
+      "terms": "reference-only",
+      "use": "Bisnow sale report, continued use and current name at 110 Greene."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/downloads/pdf/fullboard_1999/09september1999.pdf#page=16",
+      "terms": "reference-only",
+      "use": "Manhattan CB2 1999, 123 Mercer alias for 110 Greene."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308747–308750 rows 394198–394201. Broad terrace around stepped gray roof with white mechanical pad, narrower Mercer wing with rectangular roof features. Visual only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.commercialsearch.com/news/sl-green-to-sell-manhattan-office-building-for-226m/",
+      "terms": "reference-only",
+      "use": "Commercial Property Executive, current use and SoHo Building name at 110 Greene."
+    },
+    {
+      "kind": "reference",
+      "url": "https://sohobroadway.org/wp-content/uploads/2018/08/LPC-SoHo-CastIron-Historic-District-Designation-Report_1973.pdf#page=108",
+      "terms": "reference-only",
+      "use": "1973 LPC historic district report, Rouss building and 123–125 Mercer cross-reference."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/1%20February%202016/104-110%20GREENE%20STREET%20CB2%20Submittal.pdf#page=9",
+      "terms": "reference-only",
+      "use": "Manhattan CB2 2016 submission, Greene door numbers 110 and 104 only."
+    }
+  ]
+}
