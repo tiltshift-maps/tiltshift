@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/27-east-20th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "27 East 20th Street, north side, block 849 lot 22. Original interpretation of the altered Greek Revival house, with three stories above a partly exposed basement (PLUTO 3.5). Footprint in pack metres is 7.087 x 25.280 at -28.933 degrees. The 45.78 ft roof field gives 13.95 m. Use the registered CityGML tiers of 14.7 and 5.4 m, including the high parapet, with the step at local y +1.35. Correct the tile's measured +0.55 x, -0.74 y offset to the footprint on both levels. Party walls at x +/-3.5435 meet planned 25 over y -12.18 to 9.75 and 29 over the full length. Pending replacement, generated 25 intrudes 0.52-0.56 m, while generated 29 leaves about 0.55 m. No cuts. Rear batch silhouette clears by 3.24 m. A 2 x 3 m mask catches only the target anchor (-0.012,-0.014), between x -6.62 and 6.77. Bay projection, sash sizes, stoop, seasonal blue enclosure, colors, rear windows, low-wing plant and small roof vents and hatch are estimates. No photo measurements, signage or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 828695, BIN 1016204, BBL 1008490022",
+      "use": "Photogrammetric outline, bearing, placement, roof height check and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008490022",
+      "use": "Verify address, block and lot, age and 3.5 floor count",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 828695, BIN 1016204",
+      "use": "Two roof levels and setback from matched CityGML in 3/0_0/1",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "Check common west line at 25 East 20th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848159, BIN 1016203",
+      "use": "Check generated west wall and extension at 3/0_0/0",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 315042, BIN 1016205",
+      "use": "Check common east line at 29 East 20th",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 315042, BIN 1016205",
+      "use": "Check generated east wall and extension at 3/0_0/2",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1609.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC, Ladies’ Mile designation report (1989), pp. 670–671. Block and lot identity, altered dwelling c.1845–47 and 1885 shop bay, historic sash arrangement and cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2014/04/27-east-20th-street-1.jpg",
+      "terms": "reference-only",
+      "use": "Commercial Observer, April 2014 publication. Number 27 on older canopy, red masonry, canted left bay with two levels of large sashes, three top openings, dark dentil cornice and raised right entry."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Rezd%C3%B4ra_NYC.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, Rezdôra NYC, 30 November 2023. Black lower bay, glazed blue winter vestibule and iron stair rails up to red door. Older striped awning omitted."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.rezdora.nyc/",
+      "terms": "reference-only",
+      "use": "Rezdôra, current restaurant site. Restaurant confirms 27 East 20th Street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI, NYC Orthos 2024. Level 20 rows 394142–394144 columns 308778–308780. Pale flat street roof between light neighbors, small dark fittings and square feature, shadowed rear beyond. No obvious tank here. Rear equipment uncertain."
+    }
+  ]
+}
