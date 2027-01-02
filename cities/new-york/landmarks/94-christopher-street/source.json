@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/94-christopher-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "94 Christopher Street, the 1854 four-storey S3 house between 96 and the 92 Christopher / 328 Bleecker corner. One shop with three residential units per PLUTO. Use the street number rather than a tenant name. NYC footprint in city metres gives 5.696 m frontage, parallel sides 5.564 m apart, depths 21.73 and 22.95 m and a 0.859 m notch for the last 4.39 m. CityGML command 506 has 14.1 and 4.5 m tiers. Its street corners sit about 0.13 m east and 0.90 m south of the footprint. Registered both tiers back to footprint, putting the break 12.70 m down the east wall. Main deck at 13.74 m (45.07 ft), parapet 14.10 m, estimated flue top 14.715 m. Generated 505 leaves about 0.24-0.26 m west gap, 577 intrudes about 0.02-0.03 m east side, temporary pending both adjoining models. Meet both planned footprints exactly within rounding. No custom contact, no cut. 1.4 m mask around 506 alone. Estimate three upper bays, trim, color, ironwork, rear openings, vent and skylight arrangements. Only the ends of the shared landings are included. Upper facade informed by designation account, not fully visible in street closeups. All geometry original, photos for qualitative observations only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 199109, BIN 1010042",
+      "use": "Target BBL 1005880059, plan, roof height and construction date",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005880059",
+      "use": "Lot class, age, floor count and address",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 199109",
+      "use": "CityGML roof tiers and replacement check in -2_-2 command 506",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 716272, BIN 1010041",
+      "use": "Shared western boundary check at 96 Christopher",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 716272",
+      "use": "Check generated western wall and roof offset in command 505",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 449525, BIN 1010043",
+      "use": "Eastern boundary check against 328 Bleecker in command 577",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5c4baee18ab7227874ca8548/1705679006748-1AZ4INDTB1GNPN8C65Y5/image-asset.jpeg?format=1000w",
+      "use": "Kid Meets City, Bleecker Trading, published January 2024, capture unknown. Green 94 awning over a divided glazed door immediately left of the neighboring shop, dark brown fascia, step, iron grille and shared escape underside."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s.yimg.com/ny/api/res/1.2/._xKD0v7Vv2T6o.n21TNGg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xODAwO2NmPXdlYnA-/https%3A/s.yimg.com/os/creatr-uploaded-images/2025-07/3ea0daa0-6d91-11f0-bbec-31c2dacd3bb8",
+      "use": "Yahoo Sports, A new era for Bleecker Trading, 2025, capture unknown. Other storefront left of the matching green awning and yellow step edge. Broad transomed plate glass, narrow right light, lantern on left jamb, dark door beside the residential entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://bleeckertrading.com/",
+      "use": "Merchant lists West Village location as 96. Distinguish shared branding from 94 entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://studyres.com/doc/7965815/greenwich-village-historic-district?page=185",
+      "use": "1969 Greenwich Village Historic District report, Christopher Street south side entries 92 and 94 and adjoining 96. Italianate brick row, French openings, transoms, iron guards, simple stone trim, wood crown and shared fire escape."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://westviewnews.org/2018/05/09/in-and-out-24/gcapsis/",
+      "use": "WestView News 2018 identifies former Havana Alma de Cuba at 94."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 ortho, level 20 columns 308733-308735 rows 394165-394167. Second narrow light roof west of corner block, skew front, dark square interruption and small edge features, darker lower rear partly in shadow. No clear tank."
+    }
+  ]
+}
