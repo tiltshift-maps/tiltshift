@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/1-university-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One University Place (also 27 Waverly Place), Manhattan. NYC footprint DOITT 751242, BIN 1008832 on BBL 1005480001. Rotated -32.73 degrees, 42.675 m along Waverly by 24.457 m on University, 31.559 m at east. Collinear vertices consolidated within 3 mm. PLUTO 21 floors, footprint roof 210.641 ft (64.20 m). Tile 3/-1_-2 command 16 gives more specific CityGML surfaces. Shifted those contours about -0.61 m along Waverly and +0.70 m uptown to fit the city outline. Retained 24.2 m eastern shelf, 47.4/48.3 m first setbacks, 53.8 m shoulders, 59.8 to 63.4 m terraces, 66.9 m roof, 69.8 and 71.4 m service blocks and 81.5 m tower peak. Interpreted the last as a shallow hip within the survey envelope. Estimated floor spacing, trim, balcony curves, shop divisions, courtyard and rear openings, crown relief and vents. The 3 m square mask catches only command 16 at local (-0.024,0.001). Planned 25 Waverly (15) meets x=19.776, currently generated about 0.60 m away. Planned 5 University (93) follows the jog at y=10.867 and 17.969 with return x=-0.268. Its generated 29.7 m section temporarily intrudes about 0.7 m (27.24 square metres in projection). Kept common footprint lines on both meshes without cuts. No shared custom wall found.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 751242, BIN 1008832",
+      "use": "Photogrammetric footprint, orientation, position, year and roof-height cross-check for 1 University Place.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 751242",
+      "use": "Registered CityGML surfaces in tile 3/-1_-2 for roof profile and adjoining wall offset checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 699826, BIN 1008835",
+      "use": "Adjoining planned footprint for common wall verification only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 699826",
+      "use": "Registered CityGML surfaces in tile 3/-1_-2 for roof profile and adjoining wall offset checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 169996, BIN 1080105",
+      "use": "Adjoining planned footprint for common wall verification only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 169996",
+      "use": "Registered CityGML surfaces in tile 3/-1_-2 for roof profile and adjoining wall offset checks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005480001",
+      "use": "Lot identity, 1930, residential D6, one building and 21 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.cityrealty.com/nyc/greenwich-village/1-university-place/1652",
+      "terms": "reference-only",
+      "use": "CityRealty, undated. Corner location, 21 stories, base and enclosed water tank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://parvizrealestate.com/blog/the-streets-of-manhattan-university-place-greenwich-village-and-union-square",
+      "terms": "reference-only",
+      "use": "Parviz Real Estate, 27 Waverly Place alias and campanile identification."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/1-university-place-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy, current residential identity and corner location."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/3d/3d54a7dbf5b678ae23d503604d79686e6220ddb1/1-university-place.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty, capture year unknown. University elevation with two stacks of alternating balconies, projecting high cornice between raised ends and three tower openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://photos.zillowstatic.com/fp/5ae9e060677bc06e87388ced0e0de827-full.webp",
+      "terms": "reference-only",
+      "use": "StreetEasy via Zillow, 1 University Place unit 8P listing, capture year unknown. Green One University Place canopy, 29 Waverly Place shop, dark awnings, bowed iron guards on wide bays, brown-gray masonry, pale paired pilasters and arched tower arcade."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI, 2024 orthophoto level 20 columns 308760–308763 rows 394174–394177. Dark hipped corner tower, pale terraces descending to both streets, offset northern wings around court, angular service rooms and low eastern strip. Visual observations only."
+    }
+  ]
+}
