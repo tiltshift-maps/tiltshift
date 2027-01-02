@@ -39,6 +39,36 @@ export function displacement(keys:MotionKey[],seconds:number):Vec3 {
   return [mix(a[1],b[1],t),mix(a[2],b[2],t),mix(a[3],b[3],t)];
 }
 
+/** Keep the eye on the same side of a narrow street when a tall viewport
+ * would otherwise force a landmark past the host's default zoom limit.
+ * At the limit the eye is farther from the target. Reduce its pitch just
+ * enough to hold its horizontal distance, leaving the bearing unchanged.
+ * Hosts with a deliberately lower zoom limit keep their own framing. */
+export function fitStreet(view:View,maxZoom=21.5):View {
+  if(view.zoom<=maxZoom||maxZoom<21.5)return view;
+  const pitch=Math.asin(Math.sin(view.pitch*rad)*2**(maxZoom-view.zoom))/rad;
+  return {...view,pitch,zoom:maxZoom};
+}
+
+/** A standalone map can focus above the ground. First slide the target
+ * down the optical axis, preserving the actual shot until we hit ground.
+ * Only the distance still unaccounted for needs a different pitch. */
+export function fitLandmark(city:CityManifest,view:View,focal:number):View {
+  if(view.zoom<=21.5)return view;
+  if(view.altitude<=0)return fitStreet(view);
+  const p=view.pitch*rad,b=view.bearing*rad;
+  const distance=focal*groundScale(city)/2**view.zoom;
+  const extra=distance*(2**(view.zoom-21.5)-1);
+  const travel=Math.min(extra,view.altitude/Math.cos(p));
+  const forward=travel*Math.sin(p);
+  const [x,y]=toLocal(city,view.center);
+  const u=x+forward*Math.sin(b),v=y+forward*Math.cos(b);
+  const altitude=Math.max(0,view.altitude-travel*Math.cos(p)+
+    groundAt(city.relief,x,y)-groundAt(city.relief,u,v));
+  const zoom=travel===extra?21.5:view.zoom-Math.log2(1+travel/distance);
+  return fitStreet({...view,center:toGeo(city,[u,v]),altitude,zoom});
+}
+
 export function sanitized(city: CityManifest, v: View): View {
   const [x,y] = toLocal(city, v.center);
   if (![x,y,v.zoom,v.bearing,v.pitch,v.altitude].every(Number.isFinite))

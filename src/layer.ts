@@ -14,7 +14,7 @@ import {Pointer,type PositionMarkerOptions} from './gl/pointer';
 import type {MarkerStyle} from './gl/pointer/pose';
 import {navigationMesh,type NavigationModel} from './gl/pointer/vehicle';
 import {LngLat as Position,type CustomLayerInterface,type Map as Host,type Marker} from 'maplibre-gl';
-import {Camera,clamp,displacement,ease,mercator,mix,rad,toGeo,toLocal} from './camera';
+import {Camera,clamp,displacement,ease,fitStreet,mercator,mix,rad,toGeo,toLocal} from './camera';
 import {crowd,gather,type Member,type Site} from './neighbors';
 import {compact,loadCatalog,loadRegion,local,pose,rootURL,sample,streetView,type Catalog,type Region,type Handover} from './catalog';
 import {begin,end,Composite} from './gl/composite';
@@ -437,7 +437,7 @@ export class TiltshiftLayer extends EventTarget implements CustomLayerInterface 
       view.altitude+=h+groundAt(live.relief,x,y)-groundAt(live.relief,x+a,y+b);
     }
     const f=canvas.clientHeight*.5/Math.tan(this.host().getVerticalFieldOfView()*rad*.5);
-    const target=streetView(view,r,f);
+    const target=fitStreet(streetView(view,r,f),this.host().getMaxZoom());
     target.altitude+=lotGround(this.host(),r,target.center)??0;
     return {region:r,view:target};
   }
