@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/430-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "430–432 West 23rd Street, the joined Fitzroy co-op including the former Giraud house. One constructed footprint and one C6 building on the 33.5 ft PLUTO lot. The 17 ft building frontage field describes roughly half of the combined frontage. Four principal floors above basement. Administrative 1920 date differs from historic accounts. Center from footprint, collinear edges simplified to 10.22 by 21.634 m at -29.06 degrees. Nominal 70 ft (21.34 m) roof. Decoded tile 3/-2_1 command 406 has 18.2 m street cornice, 22.1 m high center, 18.1 m rear deck and 14 m garden end. Corrected local CityGML shift of about +0.55 x and -0.74 y using footprint corners and shared edges. Breaks near y 5.79, -0.37 and -8.8. Both levels meet pending 434 west from y -5.86 forward and 428 east full depth. No adjacent custom surfaces. Replace only anchor (0.019,0.025), excluding (-8.706,2.468) and (7.686,-0.002). Narrow in-footprint cut for 434's shifted generated edge up to x -4.54, including its offset rear corner. Pending 428 leaves about 0.55 m temporary clearance east. Estimated facade proportions, fanlights, hood profiles, stoops, rails, colors, rear openings, terrace planting and roof lights. Two door-like street bays modeled from frontal photo, current operation of east entrance uncertain. Photography used only for visual facts. Estimated capped vents and setback clerestories. Portrait frame 320 and steeper pitch clear the tall opposite block. Three of 22 street room openings lit using pane position, consistent at both levels.\n\nFinal wall check, 2027-01-02. The block includes 434 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 970377, BIN 1012701",
+      "use": "430–432 West 23rd Street, BBL 1007200063. Placement, perimeter and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200063",
+      "use": "430 West 23 Street lot label, frontage, building count, class and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 970377",
+      "use": "Tile -2/1 command 406, roof elevations, setbacks and registration.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 575182, BIN 1012703",
+      "use": "434 West 23rd Street shared western boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 962166, BIN 1012700",
+      "use": "428 West 23rd Street shared eastern boundary.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 575182",
+      "use": "Command 407 intrusion and west wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 962166",
+      "use": "Command 405 registration and east wall check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/the-fitzroy-townhouse-complex-430-west-23rd-street/3860",
+      "use": "CityRealty 2026 update and January sale, current Fitzroy Townhouse Complex name, co-op, ten units and four floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/ba/ba81845eb02354f7464900b87e43029ed963daf2/the-fitzroy-townhouse-complex-430-west-23rd-street-00.jpg",
+      "use": "CityRealty exterior, capture year unknown. Light cream upper stories, dark continuous cornice above neighbor and wood entrance in second bay from west."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/b/bc/bc25758354fe6a66770ef5bfbbe89fe69e83da99/the-fitzroy-townhouse-complex-430-west-23rd-street-08.jpg",
+      "use": "CityRealty terrace, year unknown. Planted edges and slender railings, furniture omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2017/08/the-1855-giraud-house-432-west-23rd.html",
+      "use": "Daytonian in Manhattan, Tom Miller, 2017. Giraud House at 432 joined to 430 in 1993. Text reports converted entrance at 430 despite door-like appearance in frontal photo."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZVEN9i2R4YVYTXxodc4CkMrsjo_v31vZ8OT98F9FMhZPhT9lmznrgk7LmLErdoBmO5xlIYcAElSBw9D9LLZ4I2EZ7mBILH1KOUqXrTPZKOq2sABsfnYjly19dNImKNhBBgbMDokrcnR97/s640/DSC_2378.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2017. Oblique view shows channelled base and iron guards at tall second tier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVQMnaA3GFYhJA_oS_6Fz9T3HrvtkpewTZh98BVxl6i4eAN8iiRE3SubZVG-BDV-oUoKaAPo9h4SZLwXtsHcvdDeN2o0uH6YfAeSU1CJqgrZa0cyyMr5nFooK_9Ihs-0AHFieiv0a1l7CX/s640/DSC_2380.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2017. Entrance close-up shows fanlight, stepped surround, keystone and timber trim."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHm_jClgfXArAR6nm5Pipqk5U2Uk536bj08vdoB2k-GrnqcirMQchjLyEYF3C3AIlJUm9cbX_7UGP3JOirUMpN3EBRvloKpIsWnciM81bBecaaiJxdM6OqwRn0hxQWLEFiKj9RiKaO_pfN/s640/DSC_2385.JPG",
+      "use": "Tom Miller, Daytonian in Manhattan, published 2017. Frontal view confirms six bays with paired sash, three levels of shallow curved hoods and dark openings at first and fifth arches from left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308738–308740 rows 394112–394114. North-up south side of 23rd, doubled width between shorter western and narrow eastern roofs. Bright roof with spaced rectangular lights and darker planted rear terrace. Small roof fixtures uncertain."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/e/e1/e1abc3c130103cfd6bf8394f1ae25a68a3c926a5/the-fitzroy-townhouse-complex-430-west-23rd-street-01.jpg",
+      "use": "CityRealty, undated interior looking onto terrace. High horizontal glazing above doors. Placement on setback face illustrative."
+    }
+  ]
+}
