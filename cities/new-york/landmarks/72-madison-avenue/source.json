@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/72-madison-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "72 Madison Avenue, 1911 loft offices between East 27th and 28th. NYC photogrammetric footprint in pack metres 29.87 deep by 14.90 along Madison, axis -29.3975 degrees, rounded to cm. Footprint roof 151.35 ft (46.13 m). Decoded NYC CityGML main deck 46.3 m, 2.5 m rear step at 41 m and 5.14 by 9.52 m bulkhead at 50.2 m. Corrected the tile shell about -0.55 m along local X and +0.74 m along Y to the footprint. Anchor near (0.009,-0.001), isolated with a 3 m square. Both versions meet the 76 Madison custom wall at y=7.45 along their common run. Temporary generated 76 starts at y=6.695 to 6.730, about 0.72 to 0.76 m into this lot (21.70 m² across the surveyed rectangle). Its 42.3 to 57.6 m tiers remain intact until replacement. No buildingCut. The old strip also clipped 0.504 m² across 0.96 m of the rear neighbor, opening 3 m above the apron. Fitted the rear only to command 147 in both meshes, recovering 8.32 m² of neighbor plan at ground. Its 44 m face runs from x=-14.348 at y=-5.077 to -14.400 at y=6.730 then -14.399 at y=7.45, about 0.53 to 0.58 m forward of the footprint. South end meets x=-14.360 until z=9.4 then returns to x=-14.93 above that wing. Omit buried panes and trim, retain the exposed bay above that roof and full top row with unchanged room keys. Fit within millimetre rounding of the 5 mm mesh grid. Polygon area about 445 m², using coordinates over inconsistent shape_area and nominal PLUTO depth. South edge extended by about 1 cm to y=-7.46 against the built 66 Madison mesh at -7.457, leaving its few cm of projecting trim intact. Street piers at x=14.93 with inset glazing. Estimated storey divisions, colors, simplified ornament, doors, blank fascia, rear sash grid and individual occupancy. Roof lights, vent details and tank including estimated 54.99 m peak are illustrative. Visual references used by eye only.",
+  "sources": [
+    {
+      "kind": "reference",
+      "url": "https://www.moinian.com/72-madison",
+      "terms": "reference-only",
+      "use": "Moinian Group property and lobby images, undated. Current 12-story office identity and lobby number 72 between 27th and 28th."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.ctfassets.net/5npcn9fnorqc/2JK4PbtFpPCcKaP5RqAX3h/ae5b96369a07571654f7153ffb29a780/_65A3230_72_madison.jpg?w=850",
+      "terms": "reference-only",
+      "use": "Moinian Group, street elevation, capture year unknown. Dark brick to the left, lighter neighbor on right. Seven rows of paired loft bays with wider middle lights, pale relief piers and a deep green cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.noahre.com/hubfs/Flyers/Clean%20Flyers/5%2C354%20SF%20-%2072%20Madison%20Avenue%20%28Entire%202nd%20Floor%29.pdf?hsLang=en#page=2",
+      "terms": "reference-only",
+      "use": "Noah & Co hosted 2024 leasing brochure page 2, photo dates unknown. Left street photo shows the two outer entries, dark restaurant windows, rusticated base, second floor row and paired arches. Center upward street photo shows diamond relief on the piers, layered sill edges and projecting cornice brackets. Right lobby photograph visibly identifies 72 Madison Ave."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.roccosteakhouse.com/roccos-madison-ave",
+      "terms": "reference-only",
+      "use": "Restaurant confirms 72 Madison Avenue as its street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.pincusco.com/property/74-madison-avenue/",
+      "terms": "reference-only",
+      "use": "PincusCo parcel listing associates 74 Madison with the same parcel and 72 Madison office property."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308786–308788 rows 394123–394126. White roof between darker roof with paired tanks to south and terrace to north. Gray circular top on the raised rear structure, long narrow roof light near north wall and smaller central rectangle."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 129849, BIN 1016892, BBL 1008570062",
+      "use": "Target photogrammetric outline, center, bearing, roof height and identity.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008570062, DOITT 129849, BIN 1016892",
+      "use": "72 Madison Avenue, one O6 building, 1911 and 12 floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 129849, BIN 1016892, BBL 1008570062",
+      "use": "Roof levels and setbacks from 3/1_1 command 2, verified against the generated anchor for replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 240303, BIN 1087536",
+      "use": "76 Madison Avenue shared north boundary checked against the adjoining custom projection.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 240303, BIN 1087536",
+      "use": "Temporary intrusion of 76 Madison Avenue in 3/1_1 command 44, left intact pending custom replacement.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 63187, BIN 1016894",
+      "use": "Rear neighbor identity at 3/0_1 command 147.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 63187, BIN 1016894",
+      "use": "Fit to the registered 44 m and 9.4 m adjoining faces of 3/0_1 command 147 without clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 149336, BIN 1016888",
+      "use": "South party boundary check against the installed 66 Madison Avenue custom building.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
