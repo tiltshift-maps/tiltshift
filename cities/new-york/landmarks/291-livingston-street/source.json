@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/291-livingston-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The Livingston, JdV by Hyatt, 291 Livingston Street through to Grove Place. Photogrammetric L plan about 310 m², 6.15 m widening to 11.91 m over 37.89 m, rotated -26.97 degrees. Survey roof 215 ft (65.53 m) taken as plant screen maximum. PLUTO 22 floors, 20 by 125 ft lot. Ignore stale footprint year 1920 and do not infer opening from PLUTO 2019. Estimated canopy depth 9.22 m, lobby 4.05 m, room levels 2.73 m, roof slab 61.38 m, balcony depths, rear bays and rooftop plant. Simplified blank side panels omit artwork and signage. Tile 1_-11 command 31 anchor at local (0.01,-0.02), 2 m square mask only. Both Hanover meshes have a 7.9 m podium at x -1.583 to -1.571, return y 2.769 to 2.722 and outer x -7.571 to -7.364. Match within centimetres, allowing 0.20 m at 7.90–8.31 m for projecting coping. East wall x 4.57 matches planned 293 within 1 cm. Current command 6 sits 0.49–0.54 m away and about 0.76 m towards Livingston, no intrusion, no cut. Heights and equipment above individual setbacks are interpretive.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 146800, BIN 3000479",
+      "use": "Target outline, center, axis, street edges, anchor check and 215 ft roof for BBL 3001610061.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001610061 (DOITT 146800, BIN 3000479)",
+      "use": "291 Livingston Street, H3, one building, 22 floors. Check lot dimensions and frontage.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 662085, BIN 3000478",
+      "use": "Check common boundary with pending 293 Livingston.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 662085",
+      "use": "Check both offset roof sections of generated 293 in tile 1_-11 command 6.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1299683, BIN 3429691",
+      "use": "Hanover House adjacency checked via the built custom podium in both tile meshes.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/lgajl-the-livingston",
+      "terms": "reference-only",
+      "use": "Hyatt, checked 2027. Current name, 291 Livingston Street, hotel and private balconies."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/04/image00211-scaled.jpeg",
+      "terms": "reference-only",
+      "use": "Michael Young, New York YIMBY, 2022. Oblique view shows round corner posts, plain side and elevated mechanical screen."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/wp-content/uploads/2022/04/image00216-scaled.jpeg",
+      "terms": "reference-only",
+      "use": "Michael Young, New York YIMBY, 2022. Frontal view shows narrow paired bays, two open levels per projecting bay and offset brow."
+    },
+    {
+      "kind": "reference",
+      "url": "https://hotelandcapital.com/storage/2026/3/the-livingston-hotel-downtown-brooklyn_optimized.jpg",
+      "terms": "reference-only",
+      "use": "Hotel & Capital, March 2026 publication. 291 on dark sloping glass canopy, downlights, planting and recessed glazed doors."
+    },
+    {
+      "kind": "reference",
+      "url": "https://newyorkyimby.com/2022/05/291-livingston-streets-exterior-nears-completion-in-downtown-brooklyn.html",
+      "terms": "reference-only",
+      "use": "New York YIMBY, 2022. Grove Place rear balconies and location. Use city roof height over reported tower figure."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308798–308801 rows 394336–394339 north up. Gray front roof behind lower entry, crossed framing around central plant and wider rear abutting Hanover podium beside white narrow roof."
+    }
+  ]
+}
