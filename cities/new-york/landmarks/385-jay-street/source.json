@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/385-jay-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Original three-story commercial row building, formerly a Bier Stube. NYC plan 6.245 by 15.817 m, depth at -2.625 degrees from east, west facade kept at local x -7.908. PLUTO nominal 20 by 58 ft differs from photogrammetry. Used the latter and 12.49 m roof height. PLUTO year may reflect alterations. Tile 0_-11 anchor 285 is 0.03 m from center, alone inside 3 by 2 m mask. Both meshes fit north edge to 44 Willoughby (383 Jay) from y 3.067 to 3.147 instead of 3.122, shifts -5.5 to +2.5 cm. South follows shared y -3.123 from x -6.82 eastward with planned 387 Jay. Generated 270 edge sits about 0.88 m south and west end about 0.15 m east of its survey start, leaving a temporary gap without intrusion. No cuts. Estimated 14.05 m false gable peak, floor divisions, sash depths, braces, colors, unsigned storefront, roof access bulkhead and vents. Rear openings not established, treated as plain masonry. Tenant finishes may have changed. Occupancy illustrative.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 542209, BIN 3000388",
+      "use": "Target placement, outline, 40.99038702 ft roof, bearing and replacement anchor on BBL 3001510021.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001510021",
+      "use": "385 Jay Street address, single three-floor K4 building, 1920 assessment year and 1980 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843355, BIN 3000387",
+      "use": "387 Jay shared south boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843355",
+      "use": "Compare generated 387 Jay roof edge to common survey line only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 579517, BIN 3000389",
+      "use": "44 Willoughby north party wall context via registered custom mesh.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/04/385-Jay-St.-S.Spellen-1.jpg",
+      "use": "Suzanne Spellen, Brownstoner, published 2015. Street context between numbered 383 and 387, narrow stair door left of wide glass shop and projecting sign bands."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2015/04/385-Jay-St.-S.Spellen-2.jpg",
+      "use": "Suzanne Spellen, Brownstoner, published 2015. Closer oblique view shows cream brick piers, four dark sash bays, wine-colored rakes and paired curved braces."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/neighborhood/downtown-brooklyn/building-of-the-day-385-jay-street-once-an-old-german-rathskeller-with-style/",
+      "use": "Brownstoner, 2015. Address and former restaurant history, possible earlier row house fabric."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(lNoUSbtyAsdX6uYPQDqejz)_(mapboy)_2024-04-04_15H02M27S427.jpg",
+      "use": "mapboy via Wikimedia Commons, April 2024. Gable, tall upper glazing and projecting light sign remain immediately south of brown corner building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308784–308785 rows 394323–394325. Pale flat roof south of dark corner roof, shadow at street ridge, raised forms near east end and isolated central fixtures. Equipment functions uncertain."
+    }
+  ]
+}
