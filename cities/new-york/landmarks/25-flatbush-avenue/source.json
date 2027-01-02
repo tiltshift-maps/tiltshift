@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "new-york/25-flatbush-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Flatbush Lofts, a five-storey commercial frontage at 25 Flatbush (also 21–25, within the 19–27 range). NYC footprint projected on city axes gives centroid -73.97996626, 40.68803178, 648.1 m², frontage 27.1 m at -61.05 degrees from east, depth 22 to 27.5 m. PLUTO's 87.5 by 95 ft is nominal. Retain plan steps and side notch. Flat roof 20.8 m and irregular central headhouse 24.8 m from the packed CityGML survey, consistent with a 21.30 m footprint height near the cornice. From street edge and south notch differences shift headhouse -0.85 m along frontage and +0.34 m inward. Use footprint perimeter directly, fitting south edge within about 2 cm to both compiled 66 Rockwell podium meshes and rounding the rear nib by 1 cm near the 570 Fulton corner contact. Northern survey neighbor meets at street, diverges by up to 0.26 m toward back. Keep original line. 3 m square replacement around anchor (0,-0.017) only, no cuts. 66 Rockwell's existing mask already replaces its generated garden. Estimate floor spacing, rear openings, far left bay obscured or cropped, cornice relief, colors, vents and storefront configuration based on undated views. Tenants and shades may have changed. No image measurements or textures. Both meshes start at local street grade 0 m. The 36 ft ground elevation is a site datum, with no measured step at the frontage. The coordinate ring controls area because the raw shape_area field disagrees with it.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 23857, BIN 3059164, BBL 3021060024",
+      "use": "Outline, centroid, bearing, replacement anchor, 36 ft ground elevation and 69.87 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021060024",
+      "use": "Check 25 Flatbush Avenue, 1925 office building, five floors, frontage and depth.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 23857, BIN 3059164, BBL 3021060024",
+      "use": "Roof tiers and headhouse plan in 3/2_-12 command 78.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1303548, BIN 3429402",
+      "use": "Check separation from planned 570 Fulton, 3/2_-11 command 4.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279371, BIN 3424472",
+      "use": "Check northern party line and anchor, 3/2_-11 command 5.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1259198, BIN 3412935",
+      "use": "Identify 66 Rockwell along south and rear boundaries.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1259198, BIN 3412935",
+      "use": "Check podium and garden edge against already replaced command 92 in 3/2_-12.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.25flatbushave.com/",
+      "use": "The Flatbush Lofts leasing site, current name, 25 Flatbush Avenue and continuing commercial use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/181668/25-Flatbush-Ave-Brooklyn-NY-11217/",
+      "use": "PropertyShark address range 19–27 Flatbush."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tristatecr.com/properties/21-25-flatbush-avenue-brooklyn-ny-11217-BOcWKVidvlDWSpvNeDJM",
+      "use": "Tri State Commercial leasing alias 21–25 Flatbush Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.25flatbushave.com/assets/building-facade-D86gVsjJ.jpg",
+      "use": "The Flatbush Lofts, photo year unknown. Frontal street photograph shows pink brick, banded lower piers, broad second floor glass, paired windows left and wider singles right, tripartite upper sash and a narrow entry below a single bay."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/63e15a30083776056f1417a5/825b99ed-c9c2-4bf6-afca-7241d55ee4b4/16-29%2BF%2Bave_Page_10.jpg?format=1000w",
+      "use": "Pioneer Windows, 66 Rockwell project street photo, year unknown. Green bracketed cornice with diamonds and dark pockets, striped and red awnings ending beside gray louvered podium with 29 entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308804–308807 rows 394338–394340. Pale membrane with seam across roof, small dark fixtures, darker stepped central enclosure, indented side by shaded Rockwell garden, adjacent excavation toward Fulton. Visual observations only."
+    }
+  ]
+}
