@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/463-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "The combined 461–463 West 22nd Street cooperative only. One constructed footprint and one six-unit C6 lot, listed under 463 and also marketed as 461. Two original Pindar houses, excluding 465. LPC dates them to 1854 despite the city tables' 1900 field. Projected NYC polygon with collinear splits simplified to 10.139 x 16.901 m at -29.063 degrees, centered at -74.00356411,40.74677773. PLUTO 33.33 x 54 ft is a cross-check. Footprint roof field 62.48 ft (19.04 m). Use finer USGS-derived tile steps 17.1 street, 19.9 central and 14.2 garden at local y -2.65 and +5.61. Estimated vents reach 20.53 m at both levels. Four floors interpreted above an English basement from PLUTO, the parlor listing and shell height. The LPC account describes three upper rows historically. The fourth above the base is inferred, with the taller roof volume set back. Upper rows, molding simplification after conversion, console colors, low stoop, enclosure depth, rear sash and balcony extent, terrace finish, lights and roof equipment are estimates. The historic description predates conversion and the street photos best resolve only the lower levels. Tile -2_1 target 329 anchor (-.02,-.01) alone within 1 m square. West command 330 anchor (-10.319,-.015). Its registered east wall advances 0.52–0.55 m into the footprint from the surveyed x -5.07. Follow x -4.523 at the true front through -4.545 at y -2.813, -4.540 at 2.196, -4.534 at 3.343 and -4.529 at 7.708, then return to the survey for the final 0.742 m. Roof tiers 17.7/20.2/17.4 m leave up to 3.2 m exposed above the low rear and 3.1 above the front near its setback. Removed the previous shell cut entirely (about 17.74 m edge and 8.57 m² in the wall diagnostic). Both meshes fit the western wall and coping, trim the western ends of the facing and terrace rail and bring the end console, basement opening and setback sash inward for clearance. Keep front y -8.45 despite generated fronts about 0.72 m forward. East batch 459 silhouette x 5.073–5.075 meets x 5.0695 within rounding. Standalone command 328 anchor x 10.048, wall x 5.61–5.64 leaves temporary daylight pending replacement. Overview retains three of eleven uprights and both returns per parlor balcony. Visual references only, no measurements from photographs.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 2855, BIN 1012674",
+      "use": "City of New York, constructed outline, placement, 62.48 ft roof field and parcel cross-check. BBL 1007200016.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200016",
+      "use": "City of New York, block 720 lot 16, C6, floors, six units, address and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "District -1_0, tile -2_1, command 329, BIN 1012674",
+      "use": "Data available from U.S. Geological Survey, National Geospatial Program. Tile 329 roof elevations and breaks.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/NY_NewYorkCity/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 737333, BIN 1012675",
+      "use": "Planned 459 party line check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 130823, BIN 1012673",
+      "use": "West adjoining identity for survey wall check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 737333",
+      "use": "Generated command 328, eastern clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 130823",
+      "use": "Registered tile -2_1 command 330 east wall bends, roof heights and rear return for western party wall fit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=34",
+      "use": "NYC LPC 1981 Chelsea Historic District Extension, printed p.24. Pindar group 461 through 465, original segmental heads, tall parlor openings, basement arches, paired cornice panels and consoles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/461-west-22nd-street",
+      "use": "Roebling Team, reviewed 2027. Two houses combined into one six-apartment cooperative."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/463-west-22-street-new_york",
+      "use": "StreetEasy, reviewed 2027. Continuing 463 building profile and 461 unit aliases, four stories."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/93175adc30d8cc60807e07474d964f61-se_large_800_400.webp",
+      "use": "StreetEasy / Douglas Elliman unit A, listing withdrawn 2024, capture year unknown. Shared wood double door, shallow steps and long iron approach, pink rusticated base with radiating joints and black round-headed divided sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/ebe9c9ca9b0d92bfec0e2861253ed470-se_large_800_400.webp",
+      "use": "StreetEasy / Compass unit C, 2024 listing photo 18, capture year unknown. Wider spring view confirms parlor balconettes, segmental heads, brown belt and paired arches beside central entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/8b55074bf277361dcd1371a39cdc20a1-se_medium_500_250.webp",
+      "use": "StreetEasy / Compass unit C, 2024 listing photo 17, capture year unknown. Rear terrace with black horizontal rail and balcony overhead."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, OTI 2024 north-up imagery, level 20 columns 308736–308737 rows 394112–394114. Pale central roof with two dark skylight-like rectangles, small pale fittings, darker split street terrace and shadowed garden side in continuous row."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/463-west-22-street-new_york/garden",
+      "use": "StreetEasy / Compass, 2025 closing under 463 with 461 in the apartment description."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/463-west-22-street-new_york/a",
+      "use": "StreetEasy / Douglas Elliman, 2023 listing. Unit A marketed as 461 within the 463 co-op, double-wide brownstone."
+    }
+  ]
+}
