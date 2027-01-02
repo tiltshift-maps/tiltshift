@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/6-charles-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "6 Charles Street (lot range 6–8), one residential building. NYC records give six stories, 1902, nominal 40 by 80 ft, and 68.52 ft (20.885 m) roof. Use city scale at footprint centroid and 10.974 degrees CCW, simplifying straight edges to a 11.742 m street head, asymmetric shoulders 6.896 and 7.815 m deep, 8.154 m rear stem and 24.963 m overall depth. Command 44 anchor within 3 cm of origin, isolated by 3 m square. Matched generated outline about 0.06 m west and 0.94 m back in building axes. Register the west roof pair to footprint, simplify clipped corner and use surveyed 24.1 and 26.4 m tiers in both meshes. Interpret 21.6 m as cornice/parapet. At the street head the generated east neighbor reaches x 5.61 to 5.63 instead of 5.693, so clip that intrusion inside the footprint only. West neighbor at about -6.04 to -6.06 meets -6.049 to survey precision. Both rear light courts retained. No adjacent custom or pending lot in supplied evidence. Floor spacing, trim, steps, ironwork, colors, unseen court and rear elevations, roof finishes, vents and small roof lights estimated. Abstract relief and simplify treads, grilles, lamps and moldings at distance. No photographic textures or lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 845524, BIN 1010848",
+      "use": "BBL 1006110054. Position, orientation, stepped plan and roof datum.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006110054",
+      "use": "6 Charles Street, BIN 1010848, DOITT 845524. Residential class, floor count, construction year and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 845524, BIN 1010848",
+      "use": "BBL 1006110054. Roof tiers and generated anchor in tile 3/-2_-1 command 44, party wall checks against commands 45 and 260.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://pigeon.iuxta.app/buildings/6-charles-street-manhattan-1006110054",
+      "use": "Pigeon, 2026 HPD summary. Address range 6 to 8, six floors and residential identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/6-charles-street-new_york",
+      "use": "StreetEasy, checked 2027. Current rental identity, address 6 and six floors between Greenwich Avenue and Waverly Place. Prefer city year over listing year."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdngeneral.rentcafe.com/dmslivecafe/3/484692/2.jpg",
+      "use": "RentCafe, 2014 file date. Six bays above four base windows, paired enriched side frames, central black escape with repeated diagonal flights, dark bracket cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdngeneral.rentcafe.com/dmslivecafe/3/484692/1%285%29.jpg",
+      "use": "RentCafe, 2014 file date. Number 6 on glass, wood double door, pale projecting round arch with pinkish columns, brass kick plates, dark step treads, lamps and basement railings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/3851.jpg",
+      "use": "Linecity / OLR, year unknown. Oblique view confirms portico depth, narrow return and stair orientation, ornamented outer windows and lower neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/3/3a/3a9a58b3f7c1759feb68f1106e16f2880bd25334/6-charles-street.jpg",
+      "use": "CityRealty, undated tighter view of front. Splayed center lintels, dark sash, stone belt and short hanging ladder."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/d035a7eabf13431924a2b105239eed71-se_large_800_400.webp",
+      "use": "StreetEasy / Zillow, undated. Same frontal composition as RentCafe, confirms facade for listing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 NYC Orthos, level 20 rows 394157–394159 columns 308744–308746. North up. Broad pale street head with darker strip, west raised core on narrower rear run, pale flat rear and dark details near ends. Visual comparison only."
+    }
+  ]
+}
