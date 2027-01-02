@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/52-grove-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "52 Grove Street, Bar Pisellino corner and apartments. One S9 building, three floors, 1933 per PLUTO (historic date uncertain). NYC photogrammetric vertices in city metres give 33.20 m Seventh Avenue South, 1.64 m chamfer, 24.17 m Grove and 24.40 m blind side. Roof field estimated at 11.92 m inside 12.30 m survey roof line (40.36 ft), estimated plant to 12.90 m. No CityGML join. Tile -2/-2 command 470 anchor within 0.03 m of origin, only one within 2 m square mask. At planned 315 Bleecker use common survey edge from (-11.045,4.248) to (-9.536,0.623), tile 462 rounding under 0.02 m. Along 463 meet generated face at (-2.035,-17.367) in place of (-2.055,-17.340), taper to survey junction within 0.01 m there. No cuts or custom overlap. Retain both street lines. Estimated openings, Grove bay spacing and portal location, store divisions after expansion, colours, Deco stone drops, canopy depths, parapet and service units. Photos for visual facts only, no lettering or imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 144036, BIN 1010183",
+      "use": "Target on BBL 1005910010. Photogrammetric outline, placement, mask and roof elevation above grade.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005910010",
+      "use": "Target DOITT 144036, BIN 1010183. Lot address, building count, floors, class and recorded year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 638348, BIN 1010182",
+      "use": "Check shared line with planned 315 Bleecker Street, BBL 1005910009.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 652846, BIN 1010181",
+      "use": "Check generated adjoining wall south of 315 Bleecker, BBL 1005910006.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.newyorkwelcome.net/ecms/image/pisellino-bar.jpg",
+      "terms": "reference-only",
+      "use": "New York Welcome, undated winter photograph. Narrow single windows on the chamfer, warm variegated brick, green sash groups, stepped parapet ornaments and barred lower window."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5500b66be4b0f6069c5ebb84/1582824804494-W8VX7FI36IH2W5APYOIJ/Pisellino_Photography_Building_Grove_01_72dpi.jpg",
+      "terms": "reference-only",
+      "use": "Louise Fili Ltd, Grove photograph online by 2020, capture year unknown. 52 Grove Street on awning, diagonal glass door, separate second shop opening, grilles and downpipe."
+    },
+    {
+      "kind": "reference",
+      "url": "https://cms.typenetwork.com/media/original_images/Pisellino_Photography_Building_7th-Ave_01_72dpi.jpg",
+      "terms": "reference-only",
+      "use": "Type Network, Seventh Avenue photograph, capture year unknown. Address on black valance, stone stool with stepped pendants, triplets of transomed windows and window air conditioner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/55/26/7e/nice-west-village-location.jpg?h=1100&s=1&w=1100",
+      "terms": "reference-only",
+      "use": "Tripadvisor visitor photograph, year unknown. Wraparound awning with small bulbs over the corner door and granite kick panels."
+    },
+    {
+      "kind": "reference",
+      "url": "https://barpisellino.squarespace.com/",
+      "terms": "reference-only",
+      "use": "Bar Pisellino, current address check for 52 Grove and 92 Seventh."
+    },
+    {
+      "kind": "reference",
+      "url": "https://ny.eater.com/2024/12/18/24323409/bar-pisellino-expansion-west-village",
+      "terms": "reference-only",
+      "use": "Eater NY, December 2024. Expansion into three storefronts around the corner."
+    },
+    {
+      "kind": "reference",
+      "url": "https://slam.beta.nyc/address/?id=1010183",
+      "terms": "reference-only",
+      "use": "SLAM address index, text only. 92, 98, 100 and 100A Seventh Avenue South aliases for the same building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/html/mancb2/downloads/pdf/lpc_plans/6%20June%202019/06.13.2019_LANDMARK%20APPLICATION.pdf",
+      "terms": "reference-only",
+      "use": "Ackert Architecture via Manhattan CB2, 2019. Existing conditions, eight avenue bays and separate stone residential portal with double doors. Qualitative facts only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308736–308738 rows 394165–394168. North-up pale wedge with clipped northeast corner, dark equipment clustered near northwest join and southern tip, broad clear center."
+    }
+  ]
+}
