@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/73-irving-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Southwest corner of Irving Place and E 19th. NYC footprint 7.652 by 27.601 m in pack coordinates, long axis bearing 29.06048 degrees. PLUTO's 64 ft depth matches the 19.5 m five-story portion, a further 8.1 m to the south is only two stories. Use the two CityGML roof planes 18.2 and 7.4 m (footprint roof 18.09 m). In local axes the decoded high roof spans x -3.29 to 4.39, y -6.45 to 13.08. Correct approximately -0.55 x and +0.73 y on both roofs to the photogrammetric perimeter. Target-only 2 m anchor mask around origin (decoded center within 0.1 m at levels 1–3). West neighbor command 235 crosses the NYC boundary x -3.825 by 0.516–0.582 m. Removed the entire old cut (about 10.706 m²) to keep the 20.7 m central tier closed above our 18.2 m roof and its 18.2 m south end closed above our 7.4 m wing. Both meshes follow the registered level 3 wall from y -6.025 through 0.804 and 5.588 to 13.085, returning to the survey line at both ends. Coping follows the same fit and the west vent shifts 0.34 m east for clearance. Coarse district proxies differ from the full wall by up to about 0.63 m. Keep both street lines and south wall y -13.8005 against 71 Irving Place (batch silhouette within 1 cm there). Standalone command 233 ends near -14.54, leaving a temporary 0.74 m gap. Use same walls and roof fixtures at both detail levels. Sash heights, arch profiles, shop divisions and entrances, planting, south return fenestration, parapets, mechanical positions and heights including 19.61 m flue tops are interpretations. No sidewalk enclosures, signs or lettering. NYC data via Open Data, original geometry only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 548006, BIN 1017899",
+      "use": "NYC OTI outline, orientation, center, 59.36 ft roof and BBL 1008740065.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008740065",
+      "use": "NYC DCP lot 65 on block 874, 73 Irving Place, C9, 5 stories, 25 by 64 ft main building on 25 by 92 ft lot.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 548006, BIN 1017899",
+      "use": "NYC OTI CityGML via tile 3/0_-1 command 234, roof split, heights and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 243875, BIN 1017900",
+      "use": "Command 235, registered east wall and end returns at 18.2 and 20.7 m for west edge fit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848803, BIN 1017870",
+      "use": "Command 233, south wall registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848803, BIN 1017870",
+      "use": "Shared line check with adjacent 71 Irving Place batch model.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 243875, BIN 1017900",
+      "use": "West party line check against coarser map shell.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:73_Irving_Place.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, May 26 2011. Corner identification, five floors, three arched bays on 19th and irregular Irving bays with wide paired lights and a missing upper window. Deep dark bracketed cornice on both faces. Earlier commercial treatment superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/61e5cfcdb0dfcd59e3ee1e2d/1dd27404-0ccd-4402-8a2e-24908cff6c53/IMG_4759.JPG?format=750w",
+      "use": "Caffè Panna, Our Story, capture year unspecified. Irving and E 19th street blades, muted red painted surrounds, black two-level commercial frame with corner glazing, brown wrap canopy, gray upper shades and external AC units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/66d7869bf573520141db9910/1760203565190-88ZM9IDFGAQK2CA4P7FC/gramercy-park-manhattan-friend-of-a-farmer-exterior-02.jpg?format=750w",
+      "use": "Ben James Taylor, Gramercy neighborhood spotlight, 2025 upload, capture year unknown. Green awning under a dark projecting belt, tall glazed restaurant frontage with planter boxes toward 71."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.caffepanna.com/",
+      "use": "Caffè Panna Manhattan storefront at 77 Irving Pl."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildings.mice.nyc/b/1008740065",
+      "use": "Building Biography links the lot label and BIN to Caffe Panna, Friend of a Farmer and Hutch & Waldo. Distinct from 120 East 19th and 71 Irving."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.realtyhop.com/building/122-east-19th-street-new-york-ny-10003",
+      "use": "RealtyHop cross-lists 122 East 19th Street with 73 Irving Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI, NYC Orthos 2024, level 20 columns 308784–308786 rows 394150–394152. Southwest corner, narrow light roof along Irving stepping down south, separate roof to west, dark spaced features near street parapet and diagonal runs at south end. Lower surface partly shaded. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/73-irving-place-manhattan-1017899",
+      "use": "77 Irving Place alternate address for BIN 1017899."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.friendofafarmer.com/",
+      "use": "Gramercy restaurant address at 77 Irving Place."
+    }
+  ]
+}
