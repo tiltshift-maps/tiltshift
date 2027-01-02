@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "new-york/132-franklin-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "140 Franklin Street, former D.S. Walton & Co. building. The 132 Franklin lot label covers one condo building at 132–142 Franklin / 1–9 Varick. Use municipal 1888 date over conflicting secondary dates. Footprint mappluto_bbl matches PLUTO, historic base BBL 1001890001. Projected vertices give 37.03 m along Franklin at -7.35 degrees, 30.62 m on Varick and a 21.93 by 6.69 m rear omission. Ignore inconsistent shape_area field. Retain NYC outline to centimetre precision. Generated command 234 anchor within 3 cm of origin, only anchor replaced. Its 25.3 m roof outline lies about +0.25,-0.90 m in building axes relative to footprint. Shift roof layout back by -0.25,+0.90 m. West wall x=-19.635 meets 144 Franklin, return x=2.29 meets 20 North Moore above y=12.78, leaving 2.38 m court behind west section. Clip only narrow strips inside these boundaries where generated neighbors extend to x=-19.38 and x=2.54 respectively. Northern buildings beyond y=18.06 clear rear edge at 17.09. Batch projections agree with both shared wall lines within 1 cm. At 20 North Moore a local projection of about 0.18 m beyond the return at y=14.04–15.50 is treated as trim, not a wall shift. Cuts affect generated buildings only. Six street floors to 25.3 m plus set-back L penthouse to 28.8 m, close to 96 ft (29.26 m) footprint height. Central 30/30.8 m roof features and 32.6 m high rim interpreted from CityGML, with simplified glazing and mechanical structures. Estimated tank and supports, upper terrace insets, west equipment, planting, parapet slots, rear windows, door layout, course heights, moldings, corner cap, colors and lighting. Photographs for visual facts only.\n\nFinal wall check, 2027-01-02. The block includes 144–146 Franklin Street and 20 North Moore Street. Those models replace the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 386342, BIN 1002128",
+      "use": "Target 132–142 Franklin Street. Position, six-corner plan, constructed status and 96 ft roof field.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1001897507",
+      "use": "Target lot label, one building, RM class, 6.5 floors, 1888 and 1999 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 386342",
+      "use": "Tile 3/-3_-5 command 234. Roof planes and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 530565, BIN 1002129",
+      "use": "144 Franklin common western wall from survey footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 530565",
+      "use": "Command 230. Western survey intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 812203, BIN 1002147",
+      "use": "20 North Moore common return and courtyard gap from survey footprint.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 812203",
+      "use": "Command 235. Return survey intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 40435, BIN 1002148",
+      "use": "Command 243. Northern clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 119032, BIN 1002149",
+      "use": "Command 244. Northern clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 119032",
+      "use": "Command 244. Check nearest generated roof edge behind Varick wing.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/1150/132-142-Franklin-St-New-York-NY-10013/",
+      "use": "PropertyShark 2026–27 property report. Current address and both frontage aliases match Manhattan block 189 lot 7507."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/tribeca/140-franklin-street/5592",
+      "use": "CityRealty, 2026 transactions and description confirm standing condominium, Walton history, terraces and cream masonry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/c/c8/c8ec1b7adb0e228b4ff2e74d656b50a1c646427c/140-franklin-street-00.jpg",
+      "use": "CityRealty exterior 00, capture year unknown. Three giant Franklin arches, two on Varick, flanking narrow triplets with two tiers of round heads, dark transomed shops and striped piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Franklin_St_vc.jpg",
+      "use": "Jazz Guy via Wikimedia Commons, Franklin St vc, 2009. Across subway entrance, dark three-part frames, terracotta corner corbel below projecting attic detail, alternating solid and pierced parapet, tank above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394217–394220 columns 308724–308727. NW corner of Franklin and Varick. Pale perimeter terraces, two planted roof volumes around central dark mechanical well, glazed strips, northeast tank and narrow rear gap. Separate tank to northwest belongs to neighbor."
+    }
+  ]
+}
