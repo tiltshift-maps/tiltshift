@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/433-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "433 Broadway, Cubico at the northwest corner of Howard. PLUTO and footprint year 2012, architect reports 2015 completion. Rotated -32.926 degrees in city metres, 29.56 along Howard by 22.27 along Broadway. Command 166 anchor (-0.01,-0.02) alone within 4 m square mask. CityGML edges shifted about +0.62,-0.72 m locally from footprint, so internal steps translated back and exterior snapped to survey. West side fitted by up to 0.02 m to command 234 from x -14.76 to -14.79 through y 8.88. North y 11.136 extended 0.08 m to planned 441 footprint y 11.21–11.22. Temporary generated 246 reaches y 10.52 (about 0.70 m intrusion at 24.8 and 8.1 m), retained without cuts pending replacement. Both meshes use 8.2 m court, 28.3 m terrace, 31.8 m setback and 36.4 m headhouse from matched planes in preference to single 35.36 m roof field. Original estimated floor spacing, cladding, canopy supports, door configuration, court windows, terrace vents and mechanical plant. Photo observations only, no imagery reused.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1257099, BIN 1090587",
+      "use": "Survey polygon, placement, 116 ft roof attribute and mask",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002310014",
+      "use": "Address, seven floors, office use and recorded year",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1257099",
+      "use": "Roof elevations, step outlines and registration from tile -2_-5 command 166",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445827, BIN 1003024",
+      "use": "441 Broadway north boundary check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 445827",
+      "use": "Generated north wall intrusion check, command 246",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 324415, BIN 1003015",
+      "use": "West wall contact check, generated command 234",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2025/03/cbcfca47f3e542d4bb387611c6d043ba.jpg",
+      "use": "Albert Vecerka/Esto, Architect Magazine, 2016. Day Broadway view shows six bays, projecting pale blades and low glazing bars beside narrow dark neighbor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2025/03/2d3968480cd944af804deeacc3ab71dc.jpg",
+      "use": "Albert Vecerka/Esto, Architect Magazine, 2016. Dusk frontal view shows doors in alternate storefronts, grilles, asymmetric lights and four projecting canopy sections."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2025/03/ba05f2f1e9a049e2b7c822a97925faa7.jpg",
+      "use": "Albert Vecerka/Esto, Architect Magazine, 2016. Corner view shows eight Howard bays, dark plinth and western lobby canopy, continuous white spandrels wrapping the corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.architectmagazine.com/project-gallery/433-broadway/",
+      "use": "RKTB project gallery, 2016. Modern commercial building, corner identity and completion date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cubico.co/433-broadway-st/",
+      "use": "Cubico, undated. Operating name and office entrance at 46 Howard Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024, level 20 columns 308741–308744 rows 394214–394217. Pale wraparound street edge, open terrace on both streets, notched upper roof, west bulkhead, clustered equipment and dark court toward narrow northern neighbor."
+    }
+  ]
+}
