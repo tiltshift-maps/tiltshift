@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/41-flatbush-ave",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Pioneer Building, formerly Pioneer Warehouses, 41 Flatbush Avenue through to Rockwell Place. NYC constructed footprint and PLUTO agree on 1920 (administrative year), ten floors per PLUTO, altered 2015. The photogrammetric ring projects to about 1,851 m² with 46.6 m on Flatbush and 45.7 m on Rockwell. Use exterior coordinates rather than the inconsistent stored shape_area. Roof 137.64 ft (41.95 m) with parapet at the 42.8 m CityGML plane and upper tiers 45.9, 46.7 and 48.3 m. Shifted upper survey faces about 0.11 m west and 0.90 m north to register with the footprint. Tight replacement at local (0.02,0.01). Three cuts within the north edge remove generated intrusion only from 33 Flatbush (anchor -12.80,25.89), retaining the full stepped line including the return shared with that planned model. Southern generated wall sits about 0.9 m away due to the same registration bias, left intact with no extension across the lot line. Estimated floor spacing, trim relief, storefront partitions, Rockwell bay rhythm and glass, terrace, skylights, duct runs and modern roof plant. Projecting ornaments simplified to plain wedges. No lettering or artwork.\n\nFinal wall check, 2027-01-02. The block includes Metropolitan Exchange Building. That model replaces the survey geometry that prompted 3 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 769920, BIN 3059161",
+      "use": "Constructed footprint, site, height and orientation, mapPLUTO BBL 3021067504",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021067504",
+      "use": "Brooklyn address, age, alteration and ten floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 769920, BIN 3059161",
+      "use": "CityGML roof tiers, registration and replacement anchor in 3/2_-12/76",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 789116, BIN 3059162",
+      "use": "Check stepped shared boundary with planned 33 Flatbush",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 789116, BIN 3059162",
+      "use": "Check 3/2_-12/77 projected intrusion for clipping at common line",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 113777, BIN 3059160",
+      "use": "Check south clearance and anchor in 3/2_-12/203",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pioneerbuilding.com/",
+      "use": "Pioneer Building property site, current office and retail identity at 41 Flatbush, roof terrace."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pioneerbuilding.com/imgs/home/home-1.jpg",
+      "use": "Pioneer Building property gallery, undated street photograph. Fluted banded columns, black door frame and high glazed semicircle interrupting a pale storefront lintel."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pioneerbuilding.com/imgs/home/home-2.jpg",
+      "use": "Pioneer Building property gallery, undated full street photograph. Nineteen upper bays including blind third stack from left, four rusticated strips, off-center portal, pale attic and deep projecting cornice above paired brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2020/12/apple-store-employee-lounge-manhattan-pioneer/",
+      "use": "Commercial Observer 2020 confirms 80 Rockwell Place alias."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://infohub.nyced.org/docs/default-source/default-document-library/deis__ecf_80_flatbush_avenue_part2.pdf#page=105",
+      "use": "80 Flatbush environmental review, historic resources text excerpt. Pioneer Warehouses, 37–53 Flatbush and 74–92 Rockwell Place, red brick and double-height arches on Rockwell."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI, City of New York, 2024 orthophoto level 20 columns 308805–308808 rows 394339–394343. Broad light wedge between diagonal Flatbush and Rockwell, northwest terrace and paired long roof lights, dense mechanical group toward northeast, darker adjacent roof north and tall block immediately south. Visual observations only."
+    }
+  ]
+}

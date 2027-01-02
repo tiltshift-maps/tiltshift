@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/653-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Harvey Theater at BAM Strong (formerly Majestic), 651 Fulton with 653 gallery addition, stage door 212 Ashland. One 1903 J3 footprint, 1987 alteration per PLUTO. Projected NYC outline ~1523 m², 12.60 m angled frontage, 30.77 m rear and 36.47 m Ashland wall, omitting collinear points. 84.79 ft (25.84 m) assigned to fly roof, estimated plant top 26.95 m. Estimated auditorium 18.7 m, vestibule 15.6–16.55 m, terrace 5.1 m and service roofs 12.6/15.7 m. Four PLUTO floors interpreted locally on service range. Roof divisions, ductwork, blind elevations, stair runs, openings, colors and trim are qualitative approximations. Blank blade and canopy end within this frontage. Café and tower belong to 230 Ashland. Eastern survey line retained at both levels. Command 93 clears it by 0.047 m. Rounded batch projection at 230 Ashland differs along this line by under 1 cm (reported 0.026 m²), within rounding tolerance. Replacement 3 m square catches command 62 at (+0.008,-0.005) m alone. Command 61 anchor (-28.37,17.93) remains. Registered western neighbor crosses the survey by ~0.46 m at Fulton (8.73 m²) and ~0.97 m at the notch (7.43 m²). Both meshes follow its angled face and short return below 13.2 m, trimming only hidden west ends on the unchanged front plane. Full vestibule width resumes above it. Inset the auditorium notch along the 23 m registered wall, preserving the 4.3 m rise above the 18.7 m roof. No building cuts. Allow several millimetres for mesh rounding. Close 6,126 triangles / 6,982 compressed bytes and overview 3,528 / 5,403, both 26.95 m. Packed geometry clears both command 61 tiers through their respective heights. Trimmed west ends include the outer arch stones and a rear corner of the canopy.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 547060, BIN 3058612",
+      "use": "Target perimeter, centroid, 84.79 ft roof and 1903 year, BBL 3020950045. Tile 3/2_-11 command 62.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3020950045, DOITT 547060, BIN 3058612",
+      "use": "Check 653 Fulton lot label, one four-floor J3 theater, construction and alteration years.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105527, BIN 3393804",
+      "use": "Compare command 93 at 230 Ashland with the eastern connector and batch silhouette.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 517756, BIN 3058597",
+      "use": "Check western neighbor identity and anchor at tile 3/2_-11 command 61.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 517756",
+      "use": "Fit west vestibule and auditorium to registered 13.2 and 23 m CityGML faces of BIN 3058597, command 61.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bam.org/accessibility",
+      "use": "BAM current venue name and main entrance at 651 Fulton."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hrcg.com/projects/brooklyn-academy-of-music/",
+      "use": "Hunter Roberts distinguishes 653 infill and connection from adjoining 230 Ashland café."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://aia_tri-state_awards.secure-platform.com/a/gallery/rounds/14/details/1310",
+      "use": "BAM Strong project description, former Majestic, sculpture terrace and shared marquee."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://michaelminn.net/newyork/theatres/movie-theatres/majestic-theatre-brooklyn/2020-04-05_17-04-58-cropped.jpg",
+      "use": "Michael Minn, 2020. Dark rusticated arch and upper cornices with segmental crown, vertical blade and narrow gallery at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://michaelminn.net/newyork/theatres/movie-theatres/majestic-theatre-brooklyn/2020-04-05_16-50-15.jpg",
+      "use": "Michael Minn, 2020. 212 Ashland stage door in painted red masonry beside roll shutter."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://michaelminn.net/newyork/theatres/movie-theatres/majestic-theatre-brooklyn/2020-04-05_16-50-41.jpg",
+      "use": "Michael Minn, 2020. External steel stairs, pale infills, projecting ACs, taller south return and blind patchy brick fly house."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mitchellgiurgola.com/wp-content/uploads/2019/10/BAM-News-800x800.jpg",
+      "use": "Mitchell Giurgola, 2019 publication. Fanlight glazing, radial stones and thin canopy soffit."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hrcg.com/wp-content/uploads/2023/01/BAM_s1_30-1-585x329.jpg",
+      "use": "Steve Shilling Media via Hunter Roberts, 2023 upload, capture date unknown. Pale flank and roof plant, distinction from curved tower at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 NYC Orthos level 20 columns 308807–308811 rows 394335–394339. North-up: dark northern roof with bent silver ducts, broad pale middle, narrow lower east and southeast plant roofs, shadowed angled connector distinct from corner tower. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bam.org/visit",
+      "use": "Current BAM Strong venue listing and Harvey Theater directions at 651 Fulton."
+    }
+  ]
+}

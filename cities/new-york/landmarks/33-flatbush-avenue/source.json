@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/33-flatbush-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Metropolitan Exchange Building, former Metropolitan Exchange Bank. NYC projected centroid and 536.29 m² concave plan with collinear vertices simplified, 15.32 m Flatbush frontage and 15.01 m Rockwell return. PLUTO counts eight floors. Seven visible tiers follow the photographs and sale listing, including the two tiers of bank glazing. No separate rear number assumed. Footprint roof 28.15 m is close to the cornice. Use tile roof levels instead, main 29.4 m, west housing 32.6, two middle housings 33.4, east strip 30.2 and stepped east plant 36.1/38.1. Tile west corners differ from footprint by about +0.14 east, -0.91 north, so move roofs about 0.13 west and 0.90 north, fitting perimeter to footprint and simplifying jogs. Preserve north joint to custom 66 Rockwell within projection rounding, south joint to planned 41 Flatbush on common footprint (about 2 cm projection difference). Temporary narrow southern gap follows generated offset. Clip only the tiny triangular Pioneer intrusion at the east return, about 0.09 m². Mask at (-0.02,0.03) survey anchor excludes Pioneer (12.79,-25.84). Estimated colours, window spacing and trim, simplified mechanical covers, vents, court openings, exposed north row, rear doors and brickwork. No interior, lettering, artwork or temporary scaffolding. Lighting illustrative. Photos used qualitatively only.\n\nFinal wall check, 2027-01-02. The block includes Pioneer Building. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 789116, BIN 3059162",
+      "use": "Photogrammetric outline, center, orientation, bank frontage, wall lines and 92.34 ft roof check for BBL 3021060016.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3021060016",
+      "use": "33 Flatbush Avenue, O6, single building, recorded year 1920 and eight floors checked against visible elevations.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 789116, BIN 3059162",
+      "use": "Seven roof planes and replacement anchor from full tile 2_-12 command 77.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 769920, BIN 3059161",
+      "use": "Adjoining Pioneer footprint from plannedAdjoiningLots to check common line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 769920, BIN 3059161",
+      "use": "Tile 2_-12 command 76, southern generated wall offset, rear sliver and separate anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1259198, BIN 3412935",
+      "use": "Check north interface to existing 66 Rockwell as projected in adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2012/03/46.met_.excnahge.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten NY, Downtown Brooklyn, published 2012. Number 33 at left entry, right door, four central openings, three broad transomed windows, pale pilasters and narrow rust trim."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2012/03/44.pioneer.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten NY, published 2012. At left of Pioneer the bank has pale brick, four rows of plain dark punched windows and an arched attic with a projecting dentil course."
+    },
+    {
+      "kind": "reference",
+      "url": "https://forgotten-ny.com/wp-content/uploads/2012/03/47.met_.excnahge.jpg",
+      "terms": "reference-only",
+      "use": "Forgotten NY, published 2012. Close street view of dark metal framing and narrower lateral lights. Artwork excluded."
+    },
+    {
+      "kind": "reference",
+      "url": "https://platform.reverecre.com/project/1a62de29-37c7-4bb0-ba5b-51d2e0eaf315",
+      "terms": "reference-only",
+      "use": "Avison Young via Revere, undated offering reviewed 2027. Existing seven-story Metropolitan Exchange Building through to Rockwell Place, former bank."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308805–308808 rows 394338–394342. Shadowed narrow through roof above the broad bright Pioneer roof, below tower court. Raised pale equipment toward Rockwell, round tower tank belongs to northern neighbor. Deep shadow limits identification."
+    }
+  ]
+}

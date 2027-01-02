@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/468-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "468–470 Fulton Street, south side between Hoyt and Elm Place. One five-story retail building, shown in the white Flight 23 fit-out without branding. Current occupancy uncertain given the leasing offer. NYC BUILDING gives 70.086 ft (21.36 m) roof height, 1940 vs PLUTO 1900, age unresolved. Use photogrammetric corners in pack metres (11.63 by 21.68 m, frontage -26.565 degrees), not nominal PLUTO 40 by 70 ft. Use CityGML 21.6 m main roof and 24 m stepped east bulkhead. In street coordinates the generated walls span -5.32 to 6.34 and -11.60 to 10.09 m vs footprint ±5.816 and ±10.84. Shift roof detail -0.52 along street and +0.77 toward Fulton. Both levels meet planned 466 and 472 at common footprint edges. Clip only the in-lot west strip to clear 466's temporary overlap including high rear return. Leave the temporary east gap to pending 472. Small central replacement covers anchor (-0.01,0), excludes adjacent anchors at -11.69 and 11.17. No custom intersection with 11 Hoyt. Estimates include cladding, blind infill, sill and cornice relief, parapets, roof equipment and seams. Unseen rear window arrangement and night use are illustrative. No photo measurements.\n\nFinal wall check, 2027-01-02. The block includes 464–466 Fulton Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410609, BIN 3000448",
+      "use": "BBL 3001570018. Photogrammetric corners, center, roof height and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001570018",
+      "use": "468 Fulton Street, Brooklyn. Check K4 use, single building, five stories and nominal dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 410609",
+      "use": "Tile 3/1_-11 command 132. Roof levels, stepped bulkhead polygon and registration check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 524950, BIN 3000447",
+      "use": "466 Fulton planned west party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 70147, BIN 3000449",
+      "use": "472 Fulton planned east party line check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 524950",
+      "use": "Command 133 west roof intrusion and bulkhead check for clipping.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 70147",
+      "use": "Command 131 east wall offset and height check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/120978/468-470-Fulton-St-Brooklyn-NY-11201/",
+      "use": "PropertyShark 2026 tax profile text. Address range and block/lot cross-check only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.commercialsearch.com/commercial-property/us/ny/brooklyn/468-fulton-street/",
+      "use": "CommercialSearch December 2026. Existing commercial space marketed for lease."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/EHniti2-U-1kW6qGg8f5l9_8J9C5R64wSFnG_5ecXJg/document.pdf",
+      "use": "Botsaris Morris leasing sheet p.2, undated. South side, Foot Locker history and four levels above retail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/directory/",
+      "use": "Downtown Brooklyn Partnership directory, undated. Flight 23 at 468 between Aldo 466 and ABC 472."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.downtownbrooklyn.com/wp-content/uploads/2023/03/Flight-23-at-Footaction-1024x526.jpg",
+      "use": "Downtown Brooklyn Partnership, 2023 upload, capture unknown. Oblique street photograph shows white brick sign field, panel seams below and pale recessed upper infill beside ornate 466."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://kenlu.net/wp-content/uploads/2017/02/jordan-brand-flight-23-at-footaction-brooklyn-store-4.jpg",
+      "use": "Kenlu February 2017 opening coverage, night street photo. Paired apertures, pale center pier, horizontal grille at viewer left and transomed entry at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailrestaurantfb.com/brooklyn-bound/amp/",
+      "use": "Retail & Restaurant Facility Business, Brooklyn Bound. Identifies earlier US Polo store as 468 Fulton."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://retailrestaurantfb.com/wp-content/uploads/2015/03/bebf89c95e24b542d8e6e7cd35397146.jpg",
+      "use": "Retail & Restaurant Facility Business, 2015 upload. Older full elevation photo shows paired blind arches, grouped triplets of blocked openings and projecting modillion cornice. Assume upper structure retained."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308791–308793 rows 394330–394332. Middle gray roof between lighter adjoining roofs, transverse seams, stepped structure toward east behind center, smaller boxes at east front, west middle and rear. Qualitative only."
+    }
+  ]
+}

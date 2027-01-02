@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/496-fulton-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "One through-block building at 486–496 Fulton (490 retail and dorm address, 243–253 Livingston). City footprint simplified along collinear edges in the pack projection, 37.19 by 89.29 m with slight skew at -27.585 degrees. PLUTO nominal 125 by 293.5 ft used for comparison only. Roof 81.10 ft (24.72 m) represented by coping above 24.5 m CityGML deck. CityGML is displaced about +0.53 m along Fulton and -0.75 m along Bond in local axes. Restored outline and registered the two western heads back to footprint (tops 27.5 and 27.4 m). Replace only anchor near local zero. Command 39 anchor (0.013, 0.010) m, nearest competing anchors outside the 3 m square. No buildingCut. The former cut took about 47.14 m² from command 43 and opened its 26.5 m wall 2 m above the deck. Both meshes now follow the registered west neighbor from grade through coping. Local west edge x runs from -18.022 at Livingston to -18.083 at y -2.604 (23 m tier), -18.045 at y 23.507 (26.5 m tier), then -18.100 at y 43.857 (4.7 m tier). About 0.49–0.56 m inside surveyed line. Short return to full Fulton width along the low wing end. Rear bands and outer shutter stop short of the join, rear sash datum unchanged. The encoded corners agree with the tier junctions within 3 mm on the 5 mm mesh grid. Both meshes reach 27.5 m. No adjacent custom or pending wall recorded. Estimated 14 m wide courts down to second-floor roof, shallow Bond setback and service ledge, machinery groups, piers, arch profiles, floor divisions, doors, finishes and night use. Livingston and concealed walls inferred, shop mix simplified across photo dates. No signs reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 323790, BIN 3000454",
+      "use": "Photogrammetric perimeter, centre, bearing and roof height for BBL 3001597501",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3001597501",
+      "use": "496 Fulton lot label, single 1920 building and five floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 323790, BIN 3000454",
+      "use": "Tile 3/1_-11 command 39 anchor, roof and two headhouses",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 410039, BIN 3000452",
+      "use": "Command 43 western party wall and roof tiers for intrusion check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410039, BIN 3000452",
+      "use": "Identify retained western survey neighbor via command 43",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.ripcony.com/wp-content/uploads/2024/07/490-Fulton-Street-MP-20240730-JH-v8_compressed.pdf#page=12",
+      "use": "RIPCO 490 Fulton, 2024 brochure, street photo capture unknown. Blue grey masonry over two glazed floors, three bands of grouped sash with vents, clipped glass corner entry, arched top lights and equipment ledge on Bond."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ohnodobro.com/wp-content/uploads/2025/05/2025-05-24-lidl-opening-dobro-06-768x512.jpg",
+      "use": "Oh No DoBro, Dann, May 2025. Fulton grocery entrance has horizontal wood cladding, dark door frame, pale side returns and exposed metal top rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ohnodobro.com/2025/05/29/discount-grocery-store-lidl-open-downtown-brooklyn/",
+      "use": "2025 opening and 490 storefront address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto L20 rows 394332–394336 columns 308792–308797. White membrane with two deep courts, southern one longer, western headhouses, grouped vents and narrow Bond equipment strip. Visual only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/2026/04/gindi-capital-sale-brooklyn-fulton-street/",
+      "use": "April 2026 retail sale confirms occupied Fulton and Bond property and address range, distinct from 25 Elm Place."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://decisions.courts.state.ny.us/10jd/nassau/decisions/index/index_new/warshawsky/2009oct/008417-09.pdf#page=1",
+      "use": "2009 NY court decision pairs Fulton and Livingston address ranges."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/brooklyn-life/490-fulton-stre-1/",
+      "use": "Upper three floors associated with LIU dorm conversion at 490."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sitecorewww.liu.edu/campus-life/residence-life/residence-halls",
+      "use": "LIU residence directory checked January 2027 confirms 490 Fulton as the housing address."
+    }
+  ]
+}
