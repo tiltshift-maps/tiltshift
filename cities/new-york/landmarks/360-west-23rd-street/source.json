@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/360-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One mixed-use building at 360 West 23rd Street (360 W 23rd St), the Westside Tavern storefront and four flats. NYC PLUTO S4, five floors, 1910, nominal 25 by 89 ft. City-scale projection of the photogrammetric ring gives 7.947 m across the street face, 27.086 m deep, narrowing by 1.677 m on the east after 13.483 m. Aligned at -28.31 degrees with sub-mm straightening. Roof 60.66 ft (18.49 m), assumed continuous over rear given area and no separate surveyed roof tier. Both levels reach an estimated 20.14 m including flues. Estimated cream painted brick, three sash bays repeated up the partly seen upper floors, restrained cornice, gold-edged dark folding shop windows, right house entrance, abstract blue blade, rear and court openings, parapet, skylight, hatch and flue locations and sizes. No photo measurements or lettering. Tile 3/-2_1 command 183 anchor local (0.017,0.020) alone in 2 m square mask. West command 180 anchor (-7.158,1.479) stays, only its intrusion to x -3.022 at the 14.4 and 4.5 m tiers clipped inside west edge -3.602 from y -10.54 to 12.04. East command 187 anchor (7.95,1.24) stays. Its generated wall x 4.85 to 4.89 and front y 12.00 leave temporary daylight. Planned 358 shares x 4.345 from y -0.739 to 12.744 per NYC footprints, held on both models of detail without shifting facade. Custom projections at 204 and 206 Ninth clear by over 2.4 m.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 521339, BIN 1013373, BBL 1007460074",
+      "use": "Target outline, placement, party lines, roof height and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460074, DOITT 521339, BIN 1013373",
+      "use": "Target identity, frontage and depth cross-check, use, age and floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 592268, BIN 1013378",
+      "use": "358 West 23rd Street shared boundary at the east front.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756020, BIN 1076132",
+      "use": "West neighbor identity for generated wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 756020, BIN 1076132",
+      "use": "Tile 3/-2_1 command 180 west intrusion extent at two heights.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 592268, BIN 1013378",
+      "use": "Tile 3/-2_1 command 187 east offset check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.westsidetavern.com/",
+      "use": "Westside Tavern gives 360 West 23rd St as its address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nyontap.com/bars/1732/westside-tavern/",
+      "use": "New York on Tap 2026 check of continuing tavern use at 360."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.westsidetavern.com/westside/wp-content/uploads/2014/07/west-side-tavern-0a-1920.jpg",
+      "use": "Westside Tavern, 2014 upload path, exposure year unknown. Central shop door between dark gold-lined folding glazed groups with solid kick panels. Separate house door on right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:23rd_St_9th_Av_td_(2018-11-23)_05_-_Westside_Tavern.jpg",
+      "use": "Tdorante10 via Wikimedia Commons, 2018. Blue projecting blade between first two upper windows, illuminated dark fascia, black divided sashes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/pictures/otherlistingfiles/25218CL_other229695769.pdf#page=1",
+      "use": "Heller Organization via OLR, 2024 flyer, photograph undated. Oblique street view past 362 shows pale three-bay front between red and dark neighbors, blade and projecting lamps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/c/c0/c08656955f916124885bd6ba58e2e9b0c5ee358a/358-west-23rd-street.jpg",
+      "use": "CityRealty, year unknown. Right edge beside red 358 confirms pale painted brick and shallow light lintels above tavern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308743–308745 rows 394115–394117. South row east of Ninth, pale long roof between short dark roof and narrower pale roof, east notch, dark rectangular feature toward west front, small perimeter projections and rear yard. No clear tank."
+    }
+  ]
+}
