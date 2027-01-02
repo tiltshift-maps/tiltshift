@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/234-kent-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Green Desk at 240 Kent Avenue including the 234 corner storefront and The W Loft. PLUTO records one 1900 office building, altered 2008, four floors. NYC footprint projected at city scale and rotated 53.130102 degrees, omitting redundant collinear vertices. Kent runs 23.10 m plus 32.47 m with a 2.07 m jog. North 1st spans 29.93 m. The 36.13 ft (11.01 m) single roof field misses the stepped profile. Used the seven CityGML levels 6.1, 9.1, 12.4, 13.7, 16.6, 19.1 and 21.9 m, registering interior breaks about +0.65 m along and +0.65 m toward River in local coordinates (north corners 26.45,-16.17 and 24.37,13.68 versus 27.10,-15.51 and 25.02,14.35). Both meshes meet the planned 252 Kent line from -28.45,-12.24 to -28.25,8.42. Its temporary generated walls sit about 0.66 m away on the south side, no intrusion or cut. A 4 m square replacement captures only anchor 48 at local 0.01,0.02. Three main street levels plus partial fourth. Estimated south bay rhythm, portal and shop divisions, floor spacing, chimney, finishes, coping, rooftop equipment and terrace details. The aerial shows a lighter north deck, darker crosswise rear structures and long narrow southern roof. Surface colors, equipment and division of enclosed and open areas are approximate. The darker central rectangle is represented as a contrasting terrace finish, with uncertain function and extent. North-up comparison preserves the recess by the rear wing and the separate roof at 252 Kent. The street view keeps the corner and both sidewalks in frame with partial tree cover along Kent.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 553997, BIN 3251740, BBL 3023770012",
+      "use": "Site and stepped perimeter, compare roof field against tier survey",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 553997, BIN 3251740, BBL 3023770012",
+      "use": "Tier outlines and elevations from tile 4_-5 command 48, anchor and registration",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3023770012",
+      "use": "Lot address, office class, age and four floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 387736, BIN 3251739",
+      "use": "Check planned 252 Kent common wall only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 387736, BIN 3251739",
+      "use": "Check existing southern clearance and offset in command 47 only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=153",
+      "use": "NYC Planning ZAP, 230 Kent Avenue Rezoning EAS (2023 publication, capture date unknown), G-2d photo 4. Number 234 over paired shop doors at North 1st, gray piers, dark spandrels, two office rows with silver four-part framing, raised parapet to left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=149",
+      "use": "NYC Planning ZAP, 230 Kent Avenue Rezoning EAS (2023, exposure date unknown), G-2a photo 4. North 1st return has tall glazing, exposed services at base and a slender pale chimney toward River Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://zap-api-production.herokuapp.com/document/artifact/sites/nycdcppfs/dcp_artifacts/2022K0391_Certified%20EAS_23DCP075K_1_75C0D852E13DEE11BDF4001DD804EB39/23DCP075K_Certified_EAS_08172023.pdf#page=150",
+      "use": "NYC Planning ZAP, same 2023 EAS G-2b photo 1. North elevation seen beyond vacant fenced site, wide divided bays and flat skyline with stack at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/river-ring/08-feis.pdf",
+      "use": "NYC Planning River Ring FEIS 2021 chapter 8 identifies 240 Kent as the converted four-story Green Desk warehouse."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://greendesk.com/coworking-spaces/brooklyn/240-kent-ave/",
+      "use": "Green Desk office listing, undated, checked 2027. Current 240 Kent Avenue identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thewloft.com/wp-content/uploads/2018/01/WLoft-29-1030x687.jpg",
+      "use": "The W Loft, Meir Pliskin Photography, posted 2018. Pale terrace paving and dark parapet with single slender rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thewloft.com/wp-content/uploads/2018/01/WLoft-26-1030x687.jpg",
+      "use": "The W Loft, Meir Pliskin Photography, 2016. Tall divided event room glass, white columns facing brick neighbors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308845–308848 rows 394227–394230. Light broad roof by North 1st, inset darker rectangle and pale hatches, long equipment strip toward Grand, lower irregular River wing and notch beside the next roof. Visual comparison only."
+    }
+  ]
+}
