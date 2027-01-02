@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/541-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "541 Broadway / 112 Mercer Street. One 1869 five-story D4 loft, the northern half of the Beekman pair. NYC plan in pack metres about 11.63 by 62.06 at 56.6913 degrees, southwest court recesses 3.16 by 8.11 and 3.23 by 8.02 m. Used photogrammetric vertices over nominal PLUTO dimensions. Roof 88.9 ft (27.10 m), modeled deck 27.0 per CityGML, Mercer bulkhead to 29.2. Relative to plan, command 407 is displaced about -0.69 local X and -0.61 Y. Registered bulkhead back to plan. Only anchor near zero replaced (405 and 409 at x -11.96 and +9.22). Pending 543 meets the straight x 5.48 to 5.50 wall at both levels. Narrow in-plan cut for generated 409 extending to x 4.77, leaving its street projections outside the plan alone. At 537–539 narrow recessed party backing spans the registration gap to generated 405 near x -6.84 only between court openings, leaving street faces on plan. Cast iron profiles, sash and floor divisions, partial common pediment, anonymous shop awnings, court glazing, vents, patches and curbs estimated. Mercer base simplified, uncertain basement and escape omitted. Street photos span different retail periods, current shop treatment uncertain. No photo geometry or textures. Local validation at frame 348. Close 13,579 triangles / 12,339 compressed bytes. Overview 3,120 triangles / 6,596 bytes. Both retain the 29.2 m maximum and the same room selections, including two lit Broadway bays of sixteen.\n\nFinal wall check, 2027-01-02. The block includes 543 Broadway / 114 Mercer Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 254041, BIN 1007580",
+      "use": "Position, rotation, outline with two courts, roof datum and year for BBL 1004980018.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1004980018",
+      "use": "Address, single building, class D4, five stories and 1869 date for DOITT 254041, BIN 1007580.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 254041",
+      "use": "Tile 3/-2_-4 command 407, matched roof levels, offset and mask anchor for BIN 1007580, BBL 1004980018.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 128482, BIN 1007579",
+      "use": "543 Broadway shared straight party line from planned adjoining outline.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 128482",
+      "use": "Command 409 intrusion extent and anchor, 543 Broadway.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 621950",
+      "use": "Command 405 adjacent twin wall alignment, matching court openings and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:541_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Right double door, rusticated jambs, two blue awnings, baluster frieze, round columns, rosettes and radiused window heads."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:537_%26_541_Broadway.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2012. Four darker right bays of eight, four loft tiers above shops, triangular crown divided between twins and segmental crown over third bay of 541."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/1/14/143233fc75469ba51b4e6f54f416ace791eab5ec/541-broadway-04.jpg",
+      "use": "CityRealty gallery, undated, checked 2027. Mercer side beside brick neighbor, five narrower bays, tall raised base, deep lintels and plain horizontal cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/soho/541-broadway/review/3885",
+      "use": "CityRealty through-block alias and Mettam attribution. Followed PLUTO and visible tiers for floor count."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/112-mercer-street-new_york",
+      "use": "StreetEasy building listing confirms continuing mixed use, 112 Mercer alias and five floors. Used city records for age."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2016/11/the-1869-s-beekman-co-bldg-nos-537-541.html",
+      "use": "Daytonian in Manhattan, 2016. Historical Beekman designation and separate identities behind common facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394201–394204 columns 308748–308752. Dark through roof alongside pale twin, two paired courts, Mercer end enclosure, small central equipment and pale areas toward Broadway. Tank pair appears on taller adjoining roof."
+    }
+  ]
+}
