@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/518-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "H. Wolff Book Manufacturing Co. factory (1909–10), now the West Chelsea Building's 526 entrance, 518–534 W 26th. Excludes the 508 annex. NYC footprint in city metres rotated -28.91 degrees, 68.30 by 25.98 m with 2 by 2.16 m SW return. PLUTO 225 by 98 ft building figures differ, so plan follows photogrammetry. Straightened millimetric deviations. 3 m square mask around 3/-2_2/81 anchor (0.03,0.01), no cuts. CityGML about +0.56 along street and -0.75 back in local axes. Registered roof features back to footprint, retaining street front and planned 536 common x=-34.073 (generated wall within 1 cm). Extended east party edge from x=34.24 to 34.80 up to y=12.29 to meet both levels of custom 508. NYC 137.12 ft nominal roof, survey deck 42 m with 38.8 and 38.1 m front ledges, 45.3 m central houses and 46.4/46.3 m flank houses. Estimated 3.87 m typical pitch, tower finials, rustication, sash, rear windows, distribution of loading bays, stairs and glass canopy. Simplified vents, skylights, central tank to 50.92 m and paired smaller tanks to 46.62 m, probable stack at return to 54.08 m maximum both levels. Equipment dimensions, colors and positions approximate. West wall obscured by current survey neighbor. No signage.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 105916, BIN 1012386",
+      "use": "Target footprint, origin, bearings, rear projection and nominal roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006970047",
+      "use": "Target 518 West 26 Street, age, office class, ten floors and single building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 105916",
+      "use": "Target CityGML roof tiers, service houses, registration and replacement anchor in 3/-2_2/81.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1285662, BIN 1089424",
+      "use": "Check shared west boundary with planned 536 West 26th Street, 3/-3_2/41.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 774460, BIN 1012385",
+      "use": "Identify eastern annex 508 West 26th Street, excluded from mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 774460",
+      "use": "Check east party edge in 3/-2_2/80 against the installed annex mesh.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2302.pdf#page=119",
+      "use": "NYC LPC West Chelsea designation report (2008), Christopher D. Brazee figure 17, capture year unspecified. Street view from west shows buff piers, banded base, paired end windows, raised steps, red flank and projecting crowns. Pages 51–52 confirm address range, block and lot, central triples and later tenth floor."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://westchelseabuildingartistsassociation.org/images/contact_images/WCFOA_526W26th_door_color_550px.jpg",
+      "use": "West Chelsea Building Artists Association, undated street photo viewed 2027. 526 on teal glass doors under a suspended glass canopy between grooved buff piers, steel stair beside it."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.broadwayworld.com/industry/article/West-Chelsea-Artists-Open-Studios-Will-Return-in-May-With-Free-Public-Event-20260410",
+      "use": "BroadwayWorld 2026 Open Studios announcement identifies West Chelsea Building lobby at 526."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://davidkrutprojects.com/david-krut-projects-new-york",
+      "use": "David Krut Projects identifies current eighth-floor gallery at 526, West Chelsea Building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI orthophoto 2024, level 20 columns 308732–308736 rows 394099–394103. Pale roof between lower west neighbor and higher annex, small dark roof lights, central rear tank and west pair near long stack shadow. Visual checks only."
+    }
+  ]
+}
