@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/258-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "258 Tenth Avenue at West 25th, former Joe’s Tavern storefront. NYC photogrammetric plan 6.121 by 18.044 m rounded to mm, depth heading -28.973392 degrees from east. PLUTO 19 by 59 ft is approximate. Photos show three residential rows above commercial grade despite the three-floor record. Main deck 11.8 m, crown to footprint roof 40.25 ft (12.27 m), estimated vent maximum 12.83 m. CityGML rear roofs 3.4 and 6 m. Corrected tile depth +0.55 m and cross-block -0.75 m bias to footprint, placing step at x 3.79 and rear split y 0.98. Shared south edge y -3.061 matches planned 256 at both levels. Its generated roof ends near -3.81 and east neighbor starts near x 9.54, leaving temporary registration gaps. No cuts. Central 3 by 2 m mask selects anchor (-0.01,0.006) alone. Estimated bay sizes, AC positions, console profiles, blank blade, side door and lower wall treatment, unseen rear windows, flues and minor roof fittings. Occupancy illustrative. No copied graphics.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 98722, BIN 1012821, BBL 1007220074 (258 Tenth Avenue). DOITT 230493, BIN 1012822, BBL 1007220075 (256 Tenth Avenue).",
+      "use": "Photogrammetric corners, orientation, height and shared line with 256.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220074 (DOITT 98722, BIN 1012821)",
+      "use": "Lot label, class S3, 1910 record, dimensions and conflicting floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 98722, BIN 1012821, BBL 1007220074 (target). DOITT 230493, BIN 1012822, BBL 1007220075 (south). DOITT 129663, BIN 1012820, BBL 1007220073 (east).",
+      "use": "Roof planes, steps and checks against neighboring generated walls in new-york/3/-2_2 commands 9, 8 and 12 respectively.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2022/12/joestavern3.jpg",
+      "use": "Ephemeral New York, November 2022. Three bays, stone sills and projecting lintels, black sash and boarded storefront with twin address marks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2022/12/joestaverntoday.jpg",
+      "use": "Ephemeral New York, November 2022. Red brick corner with blind openings on West 25th, angled green blade and paired cornice brackets."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/joes/P1260538.JPG",
+      "use": "Forgotten NY, published 2025. Three window rows above store, shorter upper windows, darker cornice next to pale cornice of 256."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/joes/P1260540.JPG",
+      "use": "Forgotten NY, published 2025. Patinated corner sign housing, contrasting sash and wall AC."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/2025/06/10th-avenue-chelsea/",
+      "use": "Forgotten NY 2025 identifies former Joe’s Tavern and 258 address on this corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/258-10-avenue-new_york/3",
+      "use": "StreetEasy 2026 apartment listing links 464 West 25th Street to 258 10th Avenue and supports continued residential use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/10281/258-10-Ave-New-York-NY-10001/",
+      "use": "PropertyShark 2026–27 property report, alternate street address confirmation only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 rows 394105–394107 columns 308737–308739. Dark corner roof with two dark projections near south line and small opposite vent, lower shadowed back section between main mass and West 25th row, pale roof immediately south. Visual only."
+    }
+  ]
+}
