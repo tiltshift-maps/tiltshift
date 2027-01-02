@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/160-varick-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1927 commercial loft, twelve floors. NYC outline in pack metres rounded to millimetres with collinear points consolidated. Varick 60.39 m, Charlton 29.47 m and Vandam 40.22 m, rotated -6.5833 degrees. CityGML edges about +0.23 X and -0.90 Y in these local axes adjusted to footprint throughout. Command 50 anchor within 2 cm of origin. Commands 49 and 51 meet east walls within tile rounding (projected intersection about 0.001 and 0.06 square metres respectively), with open court retained and no cut. Footprint roof field 175 ft (53.34 m). More specific roof planes give ledges 46.7, deck 49.8, service rooms 53 to 53.9 and high shaft 58.3 m. Tier lengths regularized to facade bays. Estimated storey spacing, parapet peaks, east windows, loading and shop divisions, plant and twin tank profiles on surveyed 55 m zone. No claim of exact service layout. Final preview at frame 420 shows the entrance and most of Varick in portrait with the far end cropped. Close 10,358 triangles and 7,637 compressed bytes, overview 2,004 triangles and 3,433 bytes. Both retain the 58.3 m shaft, gables and paired tanks.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 58132, BIN 1007825",
+      "use": "Exact outline, built year, roof height and position. MapPLUTO BBL 1005067501, base BBL 1005060061",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 188618, BIN 1007843",
+      "use": "Check shared east edge by Vandam against tile 3/-3_-3 command 49",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 653154, BIN 1007827",
+      "use": "Check Charlton party wall and courtyard against command 51 in the same tile",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005067501",
+      "use": "Address, class RB, one structure, 1927 and twelve floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 58132, BIN 1007825",
+      "use": "Tile 3/-3_-3 command 50 roof planes, tier heights and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://leasemark.co/nyc/buildings/160-varick-street-manhattan",
+      "use": "Leasemark, 2026 records. Same lot ranges 44–54 Charlton, 31–41 Vandam and 160–172 Varick. Recent office fit-out filings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.hudsonsquareproperties.com/properties/160-varick",
+      "use": "Hudson Square Properties, accessed 2027. Current display address and office use, former printing district loft with renovated lobby."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.metro-manhattan.com/buildings/160-170-varick-street-10-hudson-square/",
+      "use": "Metro Manhattan, accessed 2027. Alternate 160–170 Varick and 10 Hudson Square."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/160varick.jpg",
+      "use": "Hudson Square Properties 2024 upload. Vandam corner, four vertical sash divisions, warm grey brick, fluted piers, ornamental baluster panels and stone frieze."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5b6388ae55b02c5817f87ddd/1589907670315-DLMBVH56EAQVWQAJQ44P/Exterior%2Bbuilding%2BVarick%2BSt_B%26W.jpg",
+      "use": "GW Architecture, 2020 upload, capture year unknown. Ten bays along Varick, center gable offset with three intermediate bays north and four south, canopy across three ground bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://costar.brightspotcdn.com/dims4/default/93fde30/2147483647/strip/true/crop/4000x2668%2B0%2B0/resize/2100x1401%21/quality/100/?url=http%3A%2F%2Fcostar-brightspot.s3.us-east-1.amazonaws.com%2F34%2F13%2F1bb2e4a141409ea3fd46aba7f1b5%2F160-varick-costar.jpg",
+      "use": "CoStar, undated photo viewed 2027. Five Charlton bays, middle louver panels, arched triplets and paired roundels, deep entrance surrounds and high corner gables."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.bizj.us/view/img/12446434/160-varick-street%2A1200xx1417-1063-85-0.jpg",
+      "use": "Hudson Square Properties via Business Journals, capture year unknown, viewed 2027. Southwest corner shows pale rusticated retail base, vents and darker service openings on Vandam."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation 2024 NYC Orthos level 20 columns 308730–308733 rows 394189–394192. North up. Wider south wing with paired tank caps, pale irregular central rooms and exposed pipes toward two northern plant banks. Stepped east court beside lower roofs."
+    }
+  ]
+}
