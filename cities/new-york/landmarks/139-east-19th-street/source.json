@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/139-east-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Frederick Sterner House, 139 East 19th Street only. NYC projected outline 6.898 by 16.934 m at -28.558 degrees, collinear splits merged to millimetre precision. PLUTO 23 by 53 ft and footprint height 55.97 ft (17.06 m) are checks. Four street levels including the low entry. Both meshes use the five CityGML planes at 14.4, 16.8, 18.5, 21 and 13.9 m from front through rear, with the high narrow volume on the west. Survey corners run about 0.55 m east along the row and 0.75 m toward the street relative to NYC footprints. Translated tiers back and squared centimetre rounding to the footprint. Shared sides meet planned 137 and 141 on footprint lines, with the last roughly 0.85 m beyond 141 exposed. No custom wall here. One metre mask covers command 76 at local (0.015,0.035), excluding anchors at -7.00 and 6.46 m. West cut x -3.448 to -2.858, y -8.465 to 7.765 trims only generated 137 intrusion within 139. Keep temporary east gap until 141 is registered. Estimates include sash and floor heights, stucco and shutter colors, abstract portal palette without art or numbers, 0.72 m recess with below-grade steps omitted, planting, eave pitch and projection, garden windows and rooftop light and machinery. Roof equipment purpose and concealed rear treatment uncertain.\n\nFinal wall check, 2027-01-02. The block includes 137 East 19th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 260918, BIN 1017922",
+      "use": "Target outline, rotation, centre, roof cross-check and mask for BBL 1008750034",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008750034",
+      "use": "139 East 19 Street, A4 single dwelling, four floors, 1843, frontage and depth check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 260918",
+      "use": "Tile 3/1_-1 command 76 anchor and five roof elevations and steps",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 386030, BIN 1017921",
+      "use": "Shared west wall with planned 137 East 19th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 660276, BIN 1017923",
+      "use": "Shared east wall with planned 141 East 19th Street",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 386030",
+      "use": "Command 77 west anchor and encroachment to trim inside 139 only",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 660276",
+      "use": "Command 75 east anchor and check temporary gap",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3vn7-qMZ-qcK5x50WcGgn5rrSW2VZmpTiUFEquoha5gxuOePh6_TLKXTSY8AOhb7hAiGhR6hLR7m6I1fgdcadrW2iRbdV61EzSzeGX5RRkx-Og8smGm3R4g8oXQ4ro4VSOPQcye3jW-s/s1600/Untitled-1+for+blog.jpg",
+      "use": "Michael Padwee, Architectural Tiles, Glass and Ornamentation in New York (2012 publication, capture unknown), left photograph. Number 139 in a colorful tile band over dark recessed opening. Historical facade at right shows low entrance on right. No plans used."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2017/01/19thstreet139.jpg",
+      "use": "Ephemeral New York, 2017. Numbered entrance under right bay, light warm stucco, three rows of three divided sashes shortening upward, grey-green panel shutters with louvered heads, projecting tiled eave and rafters, shrubs above and below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arch.columbia.edu/books/reader/370-preservation-and-the-new-data-landscape",
+      "use": "Columbia GSAPP identifies 139 as Frederick Sterner's own 1908 redesign of an 1842–43 house."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto z20 columns 308788–308790 rows 394151–394153. Red street edge, dark planted strip, pale crosswise edge, blue-grey rectangle behind to west, long light western rooftop volume and small units farther back. Row runs between dark and pale adjacent eaves. Qualitative only."
+    }
+  ]
+}
