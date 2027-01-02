@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/103-waverly-place",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Washington Square Hotel (Hotel Earle), 101–105 Waverly Place. PLUTO label and hotel mailing address 103, entrance globes 105 and 101. One 1902 building with later expansions and a lower corner annex. Southwest front origin, -32.79 degrees. NYC polygon in city metres rounded to centimetres, straight runs consolidated, 26.52 by 31.87 m overall (PLUTO building 87 by 105 ft, lot frontage 87.42 ft), two courts and west recess. Used 742.45 m² projected polygon coordinates over inconsistent shape_area attribute. Nine levels, nominal 105 ft roof. Registered CityGML tiers 32.7 m and 29.6 m behind, 12.3 m annex. Keep smaller court open per footprint despite a 13.3 m survey infill, imply its rim at upper levels. Undo roughly +0.60 x and -0.70 y CityGML displacement by fitting tiers to footprint. Replace only anchor near (13.81,15.08). Batch neighbor 107 meets x=0 within about 1 cm on both projecting sections. Retain west cuts only within the 32.7 m tower for temporary generated intrusion of 0.58–0.63 m up to 18.6 m front and 14.9 m rear. Preserve the recessed gap. No north cut. The old cut exposed 12.3 m of the 24.6 m wall above the annex. Fit both annex meshes to command 183 from local (26.52,31.1465) to (16.7522,31.1691), then along its chamfer to (15.96,31.87). This shortens the MacDougal side and its trim by 0.72 m while preserving every sash and the Waverly alignment. About 7.19 m² of survey overlap before fitting. Rear tank peak 37.90 m estimated. Upper sash layouts away from Waverly, doors, floor spacing, projecting trim, stair, roof plant, rear tank and flue sizes and positions are estimates. Original blank marquee, no lettering or artwork.\n\nFinal wall check, 2027-01-02. The block includes Asaph Stone House · 107 Waverly Place. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 452902, BIN 1080117",
+      "use": "Hotel perimeter, courts, orientation, roof height, position and construction status. MapPLUTO BBL 1005537501.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1005537501",
+      "use": "Lot identity, one building, age, floor count and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 452902, BIN 1080117",
+      "use": "Roof tiers and registration from tile -1_-2 command 105.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 410462, BIN 1008943",
+      "use": "Shared footprint edge with planned 107 Waverly, BBL 1005530033.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 410462, BIN 1008943",
+      "use": "Check west survey intrusion at command 407 of -2_-2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://washingtonsquarehotel.com/",
+      "use": "Washington Square Hotel, current hotel identity and 103 Waverly Place address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://washingtonsquarehotel.com/img/exterior.jpg",
+      "use": "Washington Square Hotel street photograph, capture year unknown. Four wide tripartite bays, pale quoins, alternating bands, upper balustrade and narrow attic windows. Buff three-storey annex with grouped central openings and high relief frieze. Recessed side windows and orange flue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/11/07142322/image-7.png",
+      "use": "CurbedNY photograph via Village Preservation, published there 2025, capture year unknown. Rounded black suspended canopy, globe posts marked 105 and 101, bronze double doors and rusticated arch."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2025/11/07/the-times-they-are-a-changin-the-evolution-of-the-washington-square-hotel/",
+      "use": "Village Preservation 2025, Hotel Earle history, 105 expansion, ninth storey and 101 annex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/38936359/103-Waverly-Pl-New-York-NY-10011/",
+      "use": "PropertyShark address range 101–105 only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308749–308752 rows 394167–394170 north up. White tall roof with plant along front and middle, round rear feature, dark wells, tan corner wing with transverse duct and edge equipment. Narrower separate building to west and taller neighbor north."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 240721, BIN 1087531",
+      "use": "Registered north party face and chamfer, tile -1_-2 command 183 at 24.6 m, BBL 1005537502.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://karenqs.nyc/2026/12/30/lovely-rita-art-she-made/",
+      "use": "Karen’s Quirky New York, December 2026. Hotel Earle name, 103 address and 101 and 105 entrance markers."
+    }
+  ]
+}
