@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/142-west-26th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "1911 twelve-story Chelsea co-op and retail loft. Photogrammetric outline 13.073 by 26.963 m at -28.981 degrees, straight segments consolidated within 4 mm. Use CityGML roof 48.0 m and 51.5 m east headhouse (3.08 by 6.48 m) in preference to the footprint's 151.18 ft (46.08 m) attribute for consistency with adjoining roof surveys. Recenter CityGML by -0.57 m along the street and +0.74 m toward the facade. Both detail levels meet planned 146 and 134 at x +/-6.536 m. Generated 146 temporarily extends 0.55-0.58 m inside west wall to 32.9 m and locally 35.4 m. Generated 134 begins 0.54-0.58 m outside east wall, with a slightly shorter rear. Both await replacement. No cuts. Only anchor (0.012,0.008) inside 3 m square. Floor spacing, finishes, entrance spacing, rear fenestration, parapets and equipment estimated. Two dark round roof features interpreted as tanks, with conjectural framing and caps to 53.92 and 55.72 m. No confirmed tank dimensions or rear elevation photography.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 548591, BIN 1015026, BBL 1008010065",
+      "use": "Footprint, orientation, placement, mask and roof height check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008010065",
+      "use": "Street address, 1911 date, floor count and use.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 548591, BIN 1015026, BBL 1008010065",
+      "use": "CityGML tiers and headhouse, tile -1_1 command 0. Checked shared edges against 146 W 26 (DOITT 945929, BIN 1015027) and 134 W 26 (DOITT 126349, BIN 1015025).",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/e/e3/e325f1433790a0a52600df8b78cdcc75a343677d/142-west-26th-street-00.jpg",
+      "use": "CityRealty, capture year unknown, gallery updated 2026. Street view up the tan brick facade, three large multi-light groups per story, contrasting sash, recessed panels, bracketed ledges below attic and over metal second story."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mylifeonandofftheguestlist.com/wp-content/uploads/2020/12/2nd-STREET-Opens-Chelsea-Location3_www.mylifeonandofftheguestlist.com_.jpg",
+      "use": "My Life on and off the Guest List, Chelsea opening, 2020. Black double shop doors between broad display panes with low kickplates and a divided transom band."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://mylifeonandofftheguestlist.com/2020/12/05/2nd-street-opens-chelsea-location/",
+      "use": "December 2020 opening report identifies photographed storefront as 142 W 26th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.connectcre.com/stories/2nd-street-usa-sets-up-shop-in-chelsea/",
+      "use": "Connect CRE corroborates the ground floor tenant and address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/142-west-26-street-new_york",
+      "use": "Current co-op identity at 142 West 26th Street, 12 stories, 13 residences, 1911."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394118-394120 columns 308765-308768. Narrow light roof between lower stepped west neighbor and broad pale east roof. Long eastern enclosure, central equipment cluster and dark circular features near middle and back. Visual observations only."
+    }
+  ]
+}
