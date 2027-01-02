@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/783-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Three-story 1849 brick residence at 783 Washington Street / 95 Jane Street, altered 2003. NYC outline via pack projection about 7.50 m by 16.31–16.63 m, SW (-8.41,-3.70), NW (-8.06,3.80), NE (8.25,3.72), SE (8.22,-3.78). Footprint height 35.91 ft (10.95 m). Tile 3/-3_-1 command 219 puts the cornice at 11 m, then steps down to 3.7 m after roughly 12.3 m (PLUTO main depth 42 ft). Survey tile corners shift about 0.10–0.13 m east and 0.89–0.95 m south. Keep Washington and Jane on footprint lines. Both meshes shorten frontage to 6.60 m to meet existing custom 785 south wall at y 2.89–2.77 including its bends, extending rear east about 0.11 m to meet command 223 at x 8.32–8.38. No planned shared lots or cuts. Only 219 anchor (0.002,0.019) inside 1 m square, excluding 220 (0.19,7.46) and 223 (19.50,6.46). Estimated trim, colors, floor spacing, garage, rear openings, terrace furniture, vents and chimney terminals to 12.31 m. Both levels use the same room choices, including two of six Washington upper windows.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 253870, BIN 1012131, BBL 1006420038",
+      "use": "Outline, centroid, street lines, age and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006420038, DOITT 253870, BIN 1012131",
+      "use": "Single residence, age, alteration, address, floor count and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 253870, BIN 1012131, BBL 1006420038, tile 3/-3_-1 command 219",
+      "use": "Roof heights and step, registration and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 317543, BIN 1012132, BBL 1006420039, tile 3/-3_-1 command 220",
+      "use": "North wall registration checked against existing 785 custom wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 835903, BIN 1012152, BBL 1006420070, tile 3/-3_-1 command 223",
+      "use": "East abutment and exclusion of adjacent anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg",
+      "use": "Village Preservation, 2019 comparison sheet, upper street photograph. Red brick, dark stepped cornice, three Washington sash bays, three large transomed lights and corner door. Single upper stack on Jane with a second door toward the low addition."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/23ff128de7f84b88a86d77965e5af37f/resources/783-795%20Washington%20Street__1555598336467__w1920.jpg#historic",
+      "use": "NYC Landmarks Preservation Commission via Village Preservation, circa 1965, lower street photograph. Same three-bay house and returning cornice with flues, corner shop and single Jane window tier. Earlier closed shopfront superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394145–394147 columns 308723–308725. Pale flat corner roof south of ribbed neighbor, dark projections on Jane edge, small north equipment, lower east terrace with apparent table before neighboring garden roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://architecturaltrust.org/wp-content/uploads/2013/06/Report2_LPC_greenwich_village.pdf#page=198",
+      "use": "NYC LPC Greenwich Village designation report, 1969, Jane north side entry 95. Confirms Washington alias, 1849 construction, later single-story rear extension."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9603/95-Jane-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 property text confirms continued three-story single-family identity, both addresses and lot 38. Municipal and LPC date preferred over listing year."
+    }
+  ]
+}

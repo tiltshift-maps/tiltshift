@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/777-washington-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "777 Washington Street, single West Village residence on the southeast corner of Jane. NYC footprint projected about its centroid, six corners to centimetres including 4.66 by 5.95 m SE notch, 26.66 m Jane and 21.35 m Washington fronts. PLUTO 3 floors. 13.99 m footprint height, using matched CityGML 14.3 m primary deck, 8.8 m west terrace, 1.9 m court, 17.6 m square service tower roof. Registered internal breaks about 0.13 m west and 0.92 m north from tile to surveyed outline. Retained street lines and lot limits. Generated south and east walls lie roughly 0.94 and 0.12 m outside respectively, leaving narrow seams, no encroachment or adjoining custom walls. Only anchor (-0.02,0) in 4 m replacement square. Full west screen above garden follows photos. Estimated bays, reveals, cellar lights, Jane entrance, parapet, landscaping, skylights, six vents and stacks to 18.53 m. Rear glazing, garden and shadowed court finishes interpretive. No imagery incorporated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 342411, BIN 1012079",
+      "use": "Placement, notched plan, 45.89 ft roof and anchor check on BBL 1006410036",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006410036",
+      "use": "BIN 1012079, DOITT 342411 lot identity, 1948, A4 and three floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 342411, BIN 1012079",
+      "use": "Tile 3/-3_-1 command 198, roof steps and core, BBL 1006410036",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 120929, BIN 1012096",
+      "use": "South contact check only, command 197, BBL 1006410075",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 699002, BIN 1012080",
+      "use": "East contact check only, command 209, BBL 1006410039",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/9580/777-Washington-St-New-York-NY-10014/",
+      "use": "PropertyShark 2026–27 text only, one residence and alternate addresses 777–781 Washington and 94–98 Jane, block 641 lot 36."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2023/08/03162944/829-Greenwich-Street_08-03-23.pdf#page=14",
+      "use": "Village Preservation, BAAO 2023 presentation, upper middle photo labelled 777 Washington. Direct west view shows broad black door and transom, offset middle bay and narrow-wide-narrow trio. Capture year unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2022/04/15163041/145-Perry-Street-1.pdf#page=12",
+      "use": "Village Preservation, Leroy Street Studio 2017 presentation, capture year unknown. Lower left photo 23 shows paired tall corner lights, basement grilles, Jane entrance, thin coping, rail and stacks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2022/04/15163041/145-Perry-Street-1.pdf#page=11",
+      "use": "Village Preservation, Leroy Street Studio 2017 presentation, capture year unknown. Right photo 23 shows grey sill beneath deep hedge opening, rooftop planting and ribbed enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 columns 308723–308725 rows 394146–394148. Two pale north rectangles, line of small units, west service cluster, dark southwest grid and recessed southeast space. Qualitative only."
+    }
+  ]
+}

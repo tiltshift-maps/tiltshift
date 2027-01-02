@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "new-york/420-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "420–424 West 14th Street, one six-story store-and-loft on block 646 lot 30. LPC dates construction to 1903–04 versus administrative year 1900. PLUTO nominal 50 by 103 ft. Projected footprint about 447 m², width 14.655 m, depth 30.40 m plus narrow 1.13 m rear return, angle -29.078°. Used polygon coordinates over inconsistent shape_area. Footprint roof 88.99 ft (27.12 m) is a summary. Retained tile 3/-3_0 #52 CityGML levels 25.4 m street, 28.8 main, 25.3 rear east, 32.2 west bulkhead. Registered tiers about -0.56 m along street and +0.75 m toward street in local axes to fit footprint. East x=7.35 meets pending 418 throughout. Current #114 starts near 7.9, leaving a temporary gap. West #53 meets x=-7.31 within tile precision. Rear #49 ends near y=-17.01 beyond return. Central 4 m mask selects only #52 near (0.02,0.02), no cuts. Estimated floor spacing, sash, escape, finishes, rear openings, canopy, roof curbs and equipment from qualitative evidence. Upper facade follows 2010 appearance, retail simplified using 2025 detail, current paint and tenant fit-out uncertain. No graphics reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 691452, BIN 1012231",
+      "use": "Target BBL 1006460030. Photogrammetric outline, orientation, placement, roof height and date check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460030",
+      "use": "Address, six floors, lot and building dimension cross-check, class and year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 691452, BIN 1012231",
+      "use": "Tile 3/-3_0 command 52 roof heights and tiers, alignment and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650203, BIN 1088856",
+      "use": "Pending 418 shared east wall, common footprint edge.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650203, BIN 1088856",
+      "use": "Command 114 generated east wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 244537, BIN 1012230",
+      "use": "Command 53 west neighbor wall and anchor clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 214611, BIN 1012241",
+      "use": "Identify rear neighbor at command 49.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 214611, BIN 1012241",
+      "use": "Rear roof and anchor clearance at command 49.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/emilio_guerra/4486084117",
+      "use": "Emilio Guerra, March 27 2010, Flickr photo 4486084117. Weathered pale paint over red masonry, paired outer windows flanking three singles, arched top, right-hand iron platforms widening below, dark bracket cornice and suspended canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/wp-content/uploads/sites/9/2025/10/Amended-Questionnaire-Fellini-Meatpacking-Corp-dba-Fellini-420-424-W-14th-St_Redacted.pdf#page=11",
+      "use": "Fellini Meatpacking Corp via Manhattan CB2, 2025 filing p.11, capture year unknown. Store 2 exterior has silver framed glazing, a high transom and dark paneled iron pier at the edge."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb2/event/outdoor-dining-working-group-valerie-de-la-rosa-chair-stella-fitzgerald-vice-chair-25/",
+      "use": "Manhattan CB2 April 2026 agenda confirms ongoing retail use of 420 address for Fellini application."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123052/Gansevoort-Market-Historic-District-NYC-LPC-Designation-Report.pdf#page=234",
+      "use": "NYC LPC, 2003 Gansevoort Market report, block 646 lot 30. Full range, six floors, Thomas H. Styles, Fink loft history, limestone trim and metal cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 columns 308726–29 rows 394134–36. Pale roof between narrow white 426 and broader 418, shadow at front step, long west service strip, dark square openings east and equipment in rear east recess. Qualitative only."
+    }
+  ]
+}

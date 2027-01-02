@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/12-little-west-12th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One surveyed building at Nos. 8, 10 and 12 Little West 12th Street. PLUTO labels it 12 and lists 1899, though preservation history dates the houses earlier. The city projection reduces the collinear ring to 18.546 by 12.344 m at -28.978 degrees, consistent with the nominal 61 by 40 ft. 36 ft roof taken as 10.97 m deck. Estimated 11.36 m coping and 13.94 m vent peak. Store colors follow the 2025 offering, tenant fit-outs may change. Bay spacing, ironwork, story splits, roof housing and HVAC sizes estimated. Rear glazing is conjectural and yards excluded. No matched CityGML or adjoining custom models. Two metre square replacement centered on command 21 (anchor -0.021,-0.009 local). West wall meets the lower market at survey precision (tile rounding leaves 15–20 mm). East alley open except last 0.65 m at rear where command 33 rounds about 26 mm into footprint. Inside-only cut x 9.168 to 9.272, y -6.171 to -5.515 trims that sliver. No shift to street wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 578490, BIN 1012190",
+      "use": "BBL 1006440051. Placement, survey ring and orientation, 36 ft roof and representative mask at tile -3_0 command 21.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006440051",
+      "use": "Single three-story K4 building, 12 Little West 12 St lot label, frontage and depth check, 2018 alteration.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 340272, BIN 1012189",
+      "use": "West wall clearance only, generated command 22 in -3_0.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 703279, BIN 1084973",
+      "use": "Rear east corner contact and quantization check only, generated command 33 in -3_0.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://villagepreservation.org/2025/02/06/taking-a-walk-through-time-along-little-west-12th-street/",
+      "use": "Village Preservation, February 2025. Identity and history of the three surviving row houses at 8, 10 and 12."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://media.villagepreservation.org/wp-content/uploads/2025/02/06144413/Gansevoort-6.jpg",
+      "use": "NYC LPC designation photograph, 2003 via Village Preservation. Nine upper openings per story, flat heads and two long iron platforms with crossed panels. Historical storefronts."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.capricornre.com/properties/little-w-12th",
+      "use": "Capricorn Retail Advisors 2025 offering distinguishes 8 and 10–12 from the adjoining 14–20 market."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/636296b78783fe0dfc2f089a/d869e1b7-76aa-41f0-a449-afa19404d782/Little+W+12th-+CRA6.jpg?format=1000w",
+      "use": "Capricorn Retail Advisors 2025 brochure p.5, capture year unknown. Street photo shows red brick, dark divided sash, pale caps, blue doors and yellow fascia on left, green pairs with wood entries and cream boards to right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/636296b78783fe0dfc2f089a/9fcce02e-ee34-4eaf-b1ef-4483896af7ac/Little+W+12th-+CRA4.jpg?format=1000w",
+      "use": "Capricorn Retail Advisors 2025 brochure p.3, capture year unknown. Opposite oblique shows blind west return and separate low canopy belonging to adjacent market."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://sdk.fevo.com/about-us",
+      "use": "FEVO office address at 12 Little West 12th corroborates continued use of the lot label."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 rows 394140–394142 columns 308726–308728. Flat dark roof with pale central raised square, plant at west rear and smaller dark angular equipment east. Lower neighbor west, passage east, yard behind. Qualitative only."
+    }
+  ]
+}

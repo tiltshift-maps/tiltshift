@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/34-gansevoort-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "34 Gansevoort Street, Manhattan, BIN 1011672, DOITT 257654, BBL 1006270007. NYC BUILDING perimeter rounded to cm, 8.26 m north frontage by 26.7–26.95 m deep, about 221 square metres. Used polygon over PLUTO nominal 25 ft width. Five stories per PLUTO and four sash rows over shop despite L3's four-story summary. PLUTO reports 1870. Used matched CityGML tier heights 9, 19.3 and 21.4 m over single 58.9 ft (17.95 m) roof field. Tile 3/-3_0 command 83 anchor (+0.02,-0.01) alone replaced. Roof front at y=12.49 vs footprint 13.39–13.43, sides about 0.13 m east. Registered tiers back to perimeter with rear step near -2 m and roughly 2.85–3 x 6.9 m NW enclosure. East edge meets the batch mesh for 32 Gansevoort through y=-9.84 within about 1 cm, also consistent with command 84. West command 81 projects 0.14–0.17 m into the surveyed perimeter (about 4.12 m²). Its 25.9 m tier between y=-5.825 and 8.175 stands 16.63 m above the low parapet locally. The 22.9 m tier continues to both ends of the contact. Both meshes fit the west walls, low coping and roof house to these faces on a 5 mm grid and return at y=12.49 to preserve the front 0.90 m and full street frontage. Upper rear coping shortened 5 mm at its west end for wall slope. No shell cuts. Both distances retain tier heights, canopy and individual room choices. Floor spacing, trim, canopy projection, colors, rail, rear windows and mechanical forms estimated. Shop simplified from pre-renovation photos, current fit-out uncertain. No signage or textures.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 257654, BIN 1011672, BBL 1006270007",
+      "use": "Photogrammetric perimeter, site, 58.9 ft roof attribute and constructed status.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006270007",
+      "use": "Address, one building, five floors, class and reported age.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 257654, BIN 1011672",
+      "use": "CityGML tiers and registration via tile -3_0 command 83.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 647771, BIN 1011673",
+      "use": "East party line check against 32 Gansevoort, command 84.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 197166, BIN 1011671",
+      "use": "West adjoining survey identity for command 81.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 197166, BIN 1011671",
+      "use": "Registered west wall bends, front termination and heights for fit to command 81.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://static1.squarespace.com/static/62a74ca622e37e3ffae2075f/t/649dd3cfe74c93368f47c2df/1688064976939/ARNYC%2B-%2BRetail%2BBrochure%2B-%2BNYC%2B-%2BMeatpacking%2B-%2B34%2BGansevoort%2BStreet.pdf#page=1",
+      "terms": "reference-only",
+      "use": "Atlantic Retail NYC, June 2023 brochure, capture date unspecified. Cover street photo shows four rows of three sash windows, dark stepped heads, central AC boxes and modillion cornice between tan fire escape building and wider grid facade. Page 2 shows paired rear glazing."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.l3capital.com/wp-content/uploads/002_NYC_34GANSEVOORT_A-crop-2-scaled.jpeg",
+      "terms": "reference-only",
+      "use": "L3 Capital portfolio street photograph, circa 2023 listing, photo year unknown, earlier Rebecca Taylor tenancy. Number 34 above double door to right of shop, slim pilasters, suspended corrugated canopy and shades. Number 32 on adjoining tan building."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.twomindsnyc.com/pages/contact-us",
+      "terms": "reference-only",
+      "use": "Two Minds current store address check, 2027 review."
+    },
+    {
+      "kind": "reference",
+      "url": "https://shopping.yahoo.com/style/clothing/articles/two-minds-back-old-store-155645320.html",
+      "terms": "reference-only",
+      "use": "WWD via Yahoo, October 2026. Return to 34 after renovation, 68 Gansevoort was temporary."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "City of New York OTI 2024 orthophoto, level 20 rows 394141–394144 columns 308728–308731. Narrow dark roof between large pale western roof and white 32 roof, raised NW rectangle, light transverse break and equipment on lower south part. Visual comparison only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.l3capital.com/property-portfolio/34-gansevoort-st/",
+      "use": "L3 Capital portfolio identification of 34 Gansevoort and differing floor count."
+    }
+  ]
+}

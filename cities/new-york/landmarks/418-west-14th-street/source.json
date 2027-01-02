@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/418-west-14th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One office and retail building on Manhattan block 646 lot 32, joining the older 414 and 416–418 fronts. PLUTO uses 418, the architect uses 414. NYC footprint simplified only at collinear points, 22.78 m frontage at -29.074 degrees, 24.95 m main depth with 14.96 by 6.28 m rear extension to 31.23 m. PLUTO 75 by 103 ft and six floors agree with five street levels plus penthouse. Use CityGML tiers over nominal 78 ft roof field. At tile 3/-3_0 the west and east sides near -10.27 and 12.49 and front y 13.94 imply about +0.55 east and -0.75 streetward-axis displacement in block coordinates. Shift back to shared footprint walls x -10.84 and 11.95 and facade y 14.69 in both meshes. Narrow in-parcel cut removes only 420's generated intrusion at west until replaced. Leave temporary east gap for 415 West 13th. No adjoining custom walls. Three metre square replacement around 114 anchor within 0.12 m of origin at all three building scales. Retain rear tiers 14.7/18.1 m and front 18.6/21.5 m with a continuous 21.5 m cornice. Approximate slanted setback as 3.79 m, main roof 25.3 m, south screen 27.8 m and stepped west core 28 m. Estimate canopy depth, arch profiles, storefront divisions, rear glazing, equipment counts and parapets. Plain party walls. Visual references used qualitatively, no texture, tracing, lettering or logo.\n\nFinal wall check, 2027-01-02. The block includes 420–424 West 14th Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 650203, BIN 1088856, BBL 1006460032",
+      "use": "Target ring, center, block angle, roof height cross-check and mask.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006460032",
+      "use": "418 West 14 Street lot label, office class, single building, six floors and dimension checks.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 650203, BIN 1088856, BBL 1006460032",
+      "use": "Roof tiers, terrace depths, mechanical court and anchor from tile 3/-3_0 command 114.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 691452, BIN 1012231",
+      "use": "420 West 14th west party line and survey intrusion check, command 52.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 266450, BIN 1086105",
+      "use": "415 West 13th east party line and registration check, command 64.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 691452, BIN 1012231",
+      "use": "420 West 14th west party line and survey intrusion check, command 52.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 266450, BIN 1086105",
+      "use": "415 West 13th east party line and registration check, command 64.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://ma.com/414-west-14th.html",
+      "use": "Morris Adjmi Architects, 2008 project. Combined historic factory fronts, restored false front, shared canopy and setback penthouse. Photograph capture years unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/hero-images/assets/uploads/414w14th_01_hero_desktop.jpg?w=1200&q=60&auto=compress",
+      "use": "Morris Adjmi Architects, 2008 project, undated frontal photograph. Three eastern and six western bays, different fourth floor arch heads, pale sills, short attic windows and five canopy ties."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://m-maa.imgix.net/img/content-images/assets/uploads/414w14th_04_full_width.jpg?w=960&q=60&auto=format,compress",
+      "use": "Morris Adjmi Architects, 2008 project, undated oblique street photograph. Red brick above lower dark eastern neighbor, dark gray penthouse, deep stepped cornice with corbels and projecting thin canopy."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.calzedonia.com/us/stores/new_york/new_york_county/new_york_414_w_14th_st/CDI1.html",
+      "use": "Calzedonia store directory, current retail use at 414 W 14th Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto level 20 rows 394134–394136 columns 308727–308729. Light central flat roof, dark western core with south equipment enclosure, strip terrace facing street between pale west roof and lower mechanical roof to east."
+    }
+  ]
+}
