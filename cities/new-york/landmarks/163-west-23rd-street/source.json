@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "new-york/163-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Traffic Building, 163 West 23rd Street. NYC photogrammetric rectangle rounded to 8.125 by 30.24 m at -28.9845 degrees, centered on opposite corners. Roof 73.47 ft (22.39 m), PLUTO six floors, 1931, altered 2019. Polygon takes precedence over nominal PLUTO frontage and depth. No target CityGML in lookup. Both levels meet planned 165 and 161 at x = -4.0624 and +4.0624 m. Temporary generated 165 intrudes 0.53–0.58 m, 161 leaves 0.51–0.55 m, their fronts about 0.76 m streetward. No cuts or shifts. Central 2 m square catches command 116 at (0.014,-0.009), excludes 115 and 117 over 7 m away. Estimated storefront proportions, sash, brick relief, blank frieze, rear openings, colors, parapet peak 24.31 m plus coping and roof plant to 24.93 m. Roof structures and equipment counts approximate, no surveyed setbacks. Later bare storefront favored over older diner awning. Photos consulted for visual facts only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 252648, BIN 1014945",
+      "use": "Traffic Building, BBL 1007990009. Registered outline, placement, shared boundaries, roof datum and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007990009",
+      "use": "163 West 23 Street, BIN 1014945 on DOITT 252648. Office class, date and six stories.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 107893, BIN 1014946",
+      "use": "161 West 23rd Street shared east line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 836112, BIN 1014944",
+      "use": "165 West 23rd Street shared west line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 107893, BIN 1014946",
+      "use": "161 West 23rd Street generated surface offset check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 836112, BIN 1014944",
+      "use": "165 West 23rd Street generated surface offset check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://rtl-re.com/properties/163-west-23rd-street/163-west-23rd-street.pdf#page=1",
+      "use": "RTL Real Estate, 2026 flyer, p. 1. 163 on left glass vestibule, ochre surround, dark divided display, low vent and separate door at right. Sign mockup omitted. Photo date unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/3%2C493%20SF%20-%20163%20West%2023rd%20Street%20Sublease%20%28Entire%204th%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Raise via Noah Real Estate, 2026 flyer, p. 1. Traffic Building name on second-floor frieze, older diner canopy, reddish herringbone spandrels and three pairs of windows beneath pointed skyline with blind arcade. Photo date unknown."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI orthophoto 2024. Level 20, columns 308761–308763 rows 394123–394125. Pale narrow roof behind peak between lower roofs, front raised block, central mechanical cluster and two lighter ribbed rear rectangles interpreted as skylights. No tank assigned."
+    }
+  ]
+}
