@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "id": "new-york/371-flatbush-avenue-ext",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Brooklyn Paramount and LIU Metcalfe Building. One constructed footprint, two PLUTO units. PLUTO lists 371 Flatbush Avenue Ext, 1929, altered 2022 and 11 storeys. The theater opened in 1928 and reopened at 385 in 2024. Interpreted as ground, nine window tiers and a partial loft. Projected survey area before north fit 3959.55 square metres, Flatbush face 58.81 m, north 60.65 m, rotation 6.706 degrees. Retain street lines and corner chamfer, simplifying collinear vertices to centimetres. Footprint roof field 155.425 ft (47.37 m), prefer differentiated CityGML tile heights 22.3 service recess, 25.4 rear, 32.4 auditorium, 36 and 36.6 raised parts, 42.5 office and 49.1 maximum T loft at both scales. Registered roof subdivisions shifted about +0.92 m local Y to fit matching north and south edges and snapped to footprint breaks. Only command 103 anchored at local zero is replaced. The surveyed north line is local y=32.701. Generated campus walls start 0.91–0.95 m farther south. Fit both meshes to the actual south faces of 105 (13 m) and 106 (13.6, 30.1 and 24.4 m), y=31.756–31.787. The 22.22 m middle run rises 4.7 m above the rear roof by nominal heights. Removed the entire north cut and backing screen so all neighboring wall columns survive. Shorten the office, rear deck and east stair return only at this junction, ending the Flatbush line 0.92 m earlier and moving its last upper window stack 0.64 m south to keep full sill clearance. Retain original occupancy seeds, street alignment, roof plant and camera. East link 3/2_-11/206 is a separate 13.1 m generated annex. Its west face runs from (29.641, -28.466) to (29.605, -25.567) in local metres, about 3 cm from the auditorium masonry at tile precision. The estimated 0.18 m thick canopy at east bay 2 (zero-based) overlapped the annex by 1.754 m² in plan at z=3.616 m. Omit that inferred door, frame and canopy only, keeping the surveyed wall jog and all other exits. No cuts. No planned adjoining customs. Inferred details include rear fenestration, bay spacing, AC boxes, piers, muted brick palette, blank auditorium walls and exits, marquee curve and bulbs, roof finishes, cooling plant, secondary headhouse and vents. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2024/03/downtown-brooklyn-paramount-385-flatbush-avenue-extension-marqee-march2024-sdevries-brownstoner-12.jpg",
+      "use": "Brownstoner, Susan De Vries photography. March 2024 opening night. Blue display wings and raised gold scalloped crest above the corner ticket windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2024/03/downtown-brooklyn-paramount-385-flatbush-avenue-extension-marqee-march2024-sdevries-brownstoner-2.jpg",
+      "use": "Brownstoner, Susan De Vries photography. March 2024 oblique entrance. Deep soffit studded with bulbs over grouped glazed doors with transoms."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/wp-content/uploads/2023/07/brooklyn-paramount-theater-long-island-university-385-flatbush-avenue-extension-072023-sdevries-2.jpg",
+      "use": "Brownstoner, Susan De Vries photography. July 2023 before reopening. Brown brick vertical piers with pale projecting tips, dark divided sashes, scattered AC units, one chamfer bay and a recessed upper tier."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brownstoner.com/interiors-renovation/brooklyn-paramount-opens-interior-restoration/",
+      "use": "Brownstoner 2024. Opening dates, renovation and context for exterior photos."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.brooklynparamount.com/visit",
+      "use": "Venue visitor information, current public entrance 385 Flatbush Avenue Extension."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.liu.edu/About/History",
+      "use": "LIU history identifying Metcalfe and the former gymnasium as parts of the Paramount."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308801–308804 rows 394328–394332. White auditorium roof with four vents, staggered row of three fan units, dark raised plant, narrow west block with light roofs and a north campus junction. Visual reference only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102872, BIN 3338887",
+      "use": "BBL 3020857501. Footprint vertices, centroid, orientation, roof field, construction year and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 3020857501, DOITT 102872, BIN 3338887",
+      "use": "Tax address, 11 floors, year, alterations and building count for BIN 3338887.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102872, BIN 3338887",
+      "use": "Tile 3/1_-11/103 anchor and roof planes for tiers and setbacks.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1115643, BIN 3347309",
+      "use": "Shared northern boundary verification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1115643, BIN 3347309",
+      "use": "Check north wall intrusion and preserve adjoining roof, tile 3/1_-11/105.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 950066, BIN 3346312",
+      "use": "Shared northern boundary verification.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 950066, BIN 3346312",
+      "use": "Fit rear deck and east stair to three registered wall segments of tile 3/1_-11/106, preserving the higher campus wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1264313, BIN 3795013",
+      "use": "Tile 3/2_-11/206 west face and 13.1 m generated height for east connector clearance.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}
