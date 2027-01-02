@@ -72,6 +72,14 @@ class MonterreySourcesTests(unittest.TestCase):
             upstream_cover["N24W102"],
         )
 
+    def test_rebuilding_the_register_preserves_survey_uses_and_grid_spacing(self):
+        survey = ROOT / "surveys" / "monterrey"
+        config = json.loads((survey / "city.json").read_text())
+        record = json.loads((survey / "source.json").read_text())
+        self.assertEqual(config["terrainStep"], monterrey.TERRAIN_STEP)
+        self.assertIn(f"{monterrey.TERRAIN_STEP} m BH01", record["datasets"]["inegi-cem3-19"]["use"])
+        self.assertEqual(monterrey.build_source_record(checked=record["checked"]), record)
+
     def test_provenance_register_and_landmark_validation_fail_closed(self):
         with TemporaryDirectory() as tmp:
             mty = Path(tmp) / "monterrey"

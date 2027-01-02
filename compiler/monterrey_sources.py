@@ -2,7 +2,7 @@
 
 Every dataset listed here carries its reviewed publisher URL, grant evidence,
 required attribution text, and archive SHA-256 fingerprint. provenance.py checks
-cities/monterrey/source.json against this register without opening a wildcard
+surveys/monterrey/source.json against this register without opening a wildcard
 grant on INEGI or cloud storage hosts.
 """
 
@@ -43,7 +43,7 @@ class Source(NamedTuple):
     default_use: str
 
     def register_entry(self, use: str | None = None) -> dict:
-        """Build a cities/monterrey/source.json dataset entry."""
+        """Build a surveys/monterrey/source.json dataset entry."""
         return dict(
             name=self.name,
             url=self.url,
@@ -158,7 +158,7 @@ def _inegi_topo(sheet: str, year: int, title: str, filename: str, digest: str) -
 
 
 SOURCES: dict[str, Source] = {
-    # Regional terrain: INEGI Continuo de Elevaciones Mexicano 3.0 (15 m native, resampled to 32 m BH01).
+    # Regional terrain: INEGI Continuo de Elevaciones Mexicano 3.0 (15 m native, resampled to 64 m BH01).
     "inegi-cem3-19": Source(
         name="INEGI, Continuo de Elevaciones Mexicano 3.0 (CEM 3.0), Nuevo León, 15 m",
         url="https://www.inegi.org.mx/app/geo2/elevacionesmex/DownloadFile.do?file=CEM_V3_20170619_R15_E19_TIF.zip&res=15&entidad=19",
@@ -167,7 +167,7 @@ SOURCES: dict[str, Source] = {
         credit="Fuente: INEGI, Continuo de Elevaciones Mexicano 3.0, Nuevo León, 15 m. Reproyección y remuestreo propios. No INEGI endorsement.",
         sha256={"cem3.zip": "1b8357dadc41dbe9f928181e090623b3f8780f875d5e4d5425b7a9bb0e631afa"},
         category="terrain",
-        default_use="Primary 15 m regional elevation grid across Nuevo León, resampled to 32 m BH01 terrain.",
+        default_use="Primary 15 m regional elevation grid across Nuevo León, resampled to 64 m BH01 terrain.",
     ),
     "inegi-cem3-05": Source(
         name="INEGI, Continuo de Elevaciones Mexicano 3.0 (CEM 3.0), Coahuila, 15 m",
@@ -276,7 +276,7 @@ SOURCES: dict[str, Source] = {
     ),
 }
 
-# 7 INEGI 1:50,000 topographic vector sheets covering the 63.488 km metropolitan frame.
+# 7 INEGI 1:50,000 topographic vector sheets used in the metropolitan survey.
 for _key, _source in (
     _inegi_topo(
         "G14C15",
@@ -522,6 +522,25 @@ LOT_SOURCE_KEYS = (
 )
 
 
+# These three inputs were reviewed specifically for Estación San Juan.
+# Preserve the limits of the measurements when regenerating the register.
+_LOT_USES = {
+    "inegi-lidar-mds-g14c27e3": (
+        "Surface for the independent 2008 LiDAR height comparison. Use as coarse historical context "
+        "only."
+    ),
+    "inegi-lidar-mdt-g14c27e3": (
+        "Bare earth for the independent 2008 LiDAR height comparison. Use as coarse historical "
+        "context only."
+    ),
+    "open-buildings-temporal-86634-2023-san-juan": (
+        "Independent estimate of extant roof, alignment, occupied ends and general height. The "
+        "approximately 4 m resolution does not determine individual posts or openings. No image or "
+        "basemap used in the fit."
+    ),
+}
+
+
 def _add_lot_sources() -> None:
     catalog = json.loads(Path(__file__).with_name("lot_surveys.json").read_text())
     for key in LOT_SOURCE_KEYS:
@@ -531,7 +550,7 @@ def _add_lot_sources() -> None:
         SOURCES[key] = Source(
             entry["name"], entry["url"], entry["terms"], entry["termsUrl"],
             entry["credit"], entry["sha256"], "landmark-survey",
-            "Verify landmark placement and dimensions from the original lot survey.",
+            _LOT_USES.get(key, "Verify landmark placement and dimensions from the original lot survey."),
         )
 
 
