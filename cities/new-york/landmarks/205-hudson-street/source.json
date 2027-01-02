@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/205-hudson-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "205 Hudson Street, 1928 twelve-storey O6 loft, including Hunter MFA and Tribeca Rooftop. Six corners after dropping collinear NYC points, 2260 m² in pack projection, Desbrosses 50.28 m, Hudson straight run 22.30 m, bevel 12.50 m, diagonal Canal run 34.68 m, short return 16.30 m and west party line 53.83 m. Local axes rotated -7.48148°. Compared with CityGML in these axes the footprint is about 0.25 m west and 0.91 m north. Used the footprint throughout, moving roof features back into register. Replacement centered around command 100 anchor (-0.03,0.01) east/north, well clear of 101 (-29.47,7.38). No planned or custom adjoining mesh. West survey wall at local x -22.11 to -22.06 intrudes past x -22.33 at heights 12.6 and 15.1 m. Narrow shell cut inside footprint to x -22.02 ends at neighbor's north extent, preserving its mass and its south extension outside this footprint. CityGML deck 49.3 m, SW corner 37.1 m, service roofs 53.3/53.4/58.2 m. NYC roof 172.75 ft (52.65 m) used as high parapet datum. Interpreted 45.7 m inner face as space below event skylight, estimated glazed cover at 52.64 m. Tank and support estimated to 62.61 m in both meshes. Roof machinery and terrace furniture simplified. Floor spacing, pier profiles, sandstone colors, shop layouts, rear fenestration above adjoining roof and loading positions are artistic estimates, with greatest uncertainty on west and south. No lettering.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 100625, BIN 1002933",
+      "use": "Target BBL 1002250008. Survey plan, registration, roof height cross-check and construction year.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1002250008",
+      "use": "Target DOITT 100625, BIN 1002933. Address, class O6, date and floor count.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 100625, BIN 1002933, BBL 1002250008",
+      "use": "Tile 3/-3_-4 command 100. Roof levels, service volumes, setback and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 579729, BIN 1002932, BBL 1002250006",
+      "use": "Adjoining west building only. Command 101 shared wall intrusion and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hudsonsquareproperties.com/properties/205-hudson/",
+      "use": "Hudson Square Properties current listing. Confirms address, 1928, 12 floors, loft windows, rooftop venue and two loading bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cms.hudsonsquareproperties.com/wp-content/uploads/2024/09/205hudson.jpg",
+      "use": "Hudson Square Properties street detail, uploaded 2024, capture unknown. Raised three-light corner, brown brick ribs, pale stone caps, subdivided top floor and green-grey frames."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commercialobserver.com/wp-content/uploads/sites/3/2023/11/205-Hudson-Street-PropertyShark-1-00225-0008.Sm7oYHih.jpg?quality=80&w=1024",
+      "use": "PropertyShark via Commercial Observer, published 2023, capture unknown. Street corner shows two pale base floors, narrow bevel, five wide banks on portal side plus narrow end window, broad bays on Hudson."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.huntermfastudio.org/media/general/205-Hudson-Facade.jpg",
+      "use": "Hunter MFA photograph with 2016 file date. Canal entrance bears 205, pointed fanlight with nested moldings, dark awnings, five-part industrial glazing, ribbed brick piers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.huntermfastudio.org/visiting-205-hudson-street",
+      "use": "Hunter MFA identifies gallery entrance on Canal."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.huntermfastudio.org/rules-and-procedures",
+      "use": "Hunter MFA identifies loading dock at 6 Desbrosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.nyc.gov/assets/manhattancb1/downloads/pdf/committee-agendas/23-03.pdf#page=3",
+      "use": "Manhattan Community Board 1 lists Tribeca Rooftop at 2–10 Desbrosses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308721–308724 rows 394201–394204. Pale terrace wraps dark ribbed skylight north of service core. Round tank south, plant southeast, stepped southwest corner and long lower neighboring roof tight against west edge. Visual reference only."
+    }
+  ]
+}
