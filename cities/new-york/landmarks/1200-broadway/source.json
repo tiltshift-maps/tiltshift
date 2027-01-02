@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/1200-broadway",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Gilsey House, former Gilsey House Hotel, now residential with shops. NYC footprint object 1029441 projects to about 1194 m\u00b2 (computed ring, not the inconsistent shape_area field), Broadway 16.04 m, corner 5.10 m, West 29th sections 14.36, 5.95 and 22.23 m. PLUTO dimensions are lot summaries. Two collinear splits simplified. Roof 122.81 ft (37.43 m) from footprint, tile gives 36.1 m deck and 39.0\u201340.6 m raised roofs, used in preference to one uniform height. CityGML shell about 0.13 m east and 0.91 m south of footprint at corresponding corners. Use footprint at both levels and translate bulkheads -0.13,+0.90 m. Only anchor near (-0.01,0.01) replaced. Planned 1204 Broadway meets both segments of broken north line up to (2.698,15.4681), narrow inside cuts for centimetre quantization intrusion from generated 272. East generated 330 stands about half a metre clear due to its registration, no extension off footprint. No custom neighbor in adjacent check. Estimated 25.4 m cornice, 2 m mansard inset, dormers, three grouped bays per long section and single chamfers, modern retail divisions and entry positions, rear openings, slate, iron profiles, solarium, equipment and tank (43.55 m peak). Simplified roof planting, railings and secondary ornament. Photos qualitative only. The tank is estimated at local (5, 3) m with a 1.58 m radius plinth and a closed underside extending to the 2.07 m radius drum at 38.38 m. Both levels include the cap soffit. Four raised hoops are near detail only.\n\nFinal wall check, 2027-01-02. The block includes 1204\u20131210 Broadway. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 756976, BIN 1015759",
+      "use": "Photogrammetric exterior ring, placement, roof datum, year and lot match to BBL 1008310020.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1008310020",
+      "use": "1200 Broadway, 1871, eight floors, D0, alteration and landmark status.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 756976, BIN 1015759",
+      "use": "3/0_1/164 roof planes and elevations, bulkhead layout, registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 41081, BIN 1015758",
+      "use": "1204 Broadway shared line check against adjacent projection and 3/0_1/272.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 459668, BIN 1085000",
+      "use": "East clearance check only against 3/0_1/330 generated surfaces.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=16",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, 2021\u201324 conditions. West street view: three grouped bays, triple arches on centre axis, white cast iron and dark slate with low dormers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=17",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, 2021\u201324 conditions. Upward corner street photo: splayed glass entry, rectangular upper openings, arch at fifth level, prominent ledges."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=14",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, 2021\u201324 conditions. North brick return with staggered openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=15",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, 2021\u201324 conditions. East red brick parapet and slate roof."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=18",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, photo date unspecified. Broadway storefront, grouped columns and arched door."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=20",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, photo date unspecified. South shop, three small dark canopies."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=21",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, photo date unspecified. South raised entrance flanked by display windows."
+    },
+    {
+      "kind": "reference",
+      "url": "https://home4.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20261020/1200-Broadway.pdf#page=8",
+      "terms": "reference-only",
+      "use": "MVN Architect / NYC LPC, 2026 Gilsey House maintenance presentation, photo date unspecified. Oblique photograph: tank with warm cap, light terrace, solarium and multiple bulkheads. Capture date unspecified."
+    },
+    {
+      "kind": "reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Gilsey_House_from_down_29th_St.jpg",
+      "terms": "reference-only",
+      "use": "Wikimedia Commons, 2010. Street photo shows clock on slate pavilion, projecting dormer pediments, double rows of grouped sash and narrow upper dormers."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.nyc.gov/assets/bsa/downloads/pdf/bulletins/bulletin_volume_105_2020.pdf#page=401",
+      "terms": "reference-only",
+      "use": "NYC BSA 2020, lot 20 on block 831 also addressed 17\u201327 West 29th Street."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1039.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC designation report, 1979. Former hotel, two chamfers, setback and central entrance axes."
+    },
+    {
+      "kind": "reference",
+      "url": "https://en.wikipedia.org/wiki/Gilsey_House",
+      "terms": "reference-only",
+      "use": "Former Gilsey House Hotel name and eight stories."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto L20 columns 308780\u2013308783 rows 394114\u2013394118. White stepped street edge, dark east roof strip, tan round tank cap, light roof terrace to west and lower glazed neighbor to north."
+    }
+  ]
+}
