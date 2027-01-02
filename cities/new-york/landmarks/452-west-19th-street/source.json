@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/452-west-19th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "452 West 19th Street (452–454 in property indexing, 452 on canopy, 454 visible on separate brick neighbor), five-floor Chelsea condominium. NYC outline in city metres about 15.44 by 26.94, street edge at -29.19 degrees, collinear vertices simplified to centimetre precision. PLUTO lists 50 by 86 ft. Footprint height 61 ft (18.59 m), using tile roof 18.7 m and highs 21.7 and 22.2 m plus estimated low equipment to 22.73 m in both meshes. Corrected CityGML by about -0.55 across and +0.74 toward street to fit footprint. Command 44 anchor within 3 cm of center, replaced alone. West command 72 overlaps the footprint approximation by 11.80 m². Its 4.3, 37.2 and 24.4 m tiers account for 5.32, 3.85 and 2.63 m² respectively. A shell cut would expose up to 18.5 m above our roof. No cut remains. Both meshes inset just the west run by 0.52–0.58 m between local y -9.03 and 12.605, following the registered walls to within 5 mm with returns to the original rear and street corners. West coping follows the fit. East command 67 sits about 0.55 m beyond surveyed wall, leaving its registration gap without expanding onto that lot. No pending shared wall, batch 136 Tenth Avenue clears by 1.4 m. Front trim, step and escape projections, colors, rear fenestration, central casing, skylights, parapets and fan unit are illustrative estimates. No reference photography incorporated.",
+  "sources": [
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/758c71d4af4356f8308d934903ad8bd2-full.webp",
+      "use": "StreetEasy / Corcoran listing 3A, capture year unknown. Street photograph shows cream six-bay face, ribbed cornice, diagonal escape, raised eastern bulkhead, gray base and flanking planters. Balconies belong to the next building. Canopy reads 452, neighboring brick entrance reads 454."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://corenyc.com/wp-content/uploads/2023/12/The-New-York-Times-452-West-19th-Street-D1-February-8-2018-1.pdf",
+      "use": "Brad Dickson for The New York Times via CORE, February 2018 page 1 street photograph. Number 452 above right-of-center steps, four iron landings, arched fifth floor, small grille pattern and projecting lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/38936459/452-W-19-St-New-York-NY-10011/",
+      "use": "PropertyShark alternate street range 452–454."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/452-west-19th-street/32384",
+      "use": "CityRealty active condominium listing and five-story identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto L20 rows 394120–394122 columns 308730–308732. Pale rectangular roof beside terraced roof to east and higher brown neighbor west, street-end east enclosure, irregular central rise and two dark rear squares interpreted as skylights."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/452-west-19-street-new_york",
+      "use": "Current residential identity and five stories with 20 units."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 27161, BIN 1012566, BBL 1007167502",
+      "use": "Constructed outline, orientation, center and 61 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007167502",
+      "use": "452 West 19 Street, R4, five floors and 20 units, recorded 1920.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 27161, BIN 1012566, BBL 1007167502",
+      "use": "Tile 3/-3_1 command 44 anchor, main roof, eastern stair and central raised roof.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1114996, BIN 1088185",
+      "use": "Command 72 west party wall faces and tier heights for local fit, preserving the entire generated neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 711213, BIN 1083209",
+      "use": "East generated wall clearance at command 67.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

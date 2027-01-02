@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/350-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Modern 23 Condominium, 350 West 23rd Street. The 1910 city date and 2007 alteration are historical fields. Current eight-story appearance follows the completed development. City projection yields about 354.6 square metres, 15.47 m sloping frontage, 20.72–21.95 m side runs and an off-centre 4.90 m garden wing. Retained the city outline with millimetre rounding and collinear simplification, rotated -28.32 degrees. Matched GML corners to that plan (about -0.55 m local X, +0.76 m Y), straightening interior breaks. Kept 16 and 19.1 m garden steps, 21.7 and 22.1 m front shoulders, 25.2 m wings, 29.8 and 32.6 m core against a nominal 32.31 m footprint height. Estimated the small upper glazed room and projecting screen from the street appearance, also floor spacing, balcony depths, panels, rear openings, railings, planting and equipment. Both levels use the same envelope and room selection. Tile 3/-2_1 anchor 199 near local zero is alone in the 3 m square. Planned 348 and 354 meet at surveyed side lines. No adjacent custom mesh. East 273 clears by about a centimetre. West 194 crosses by 0.53–0.58 m at 10.8 and 16.7 m heights, so a narrow internal shell cut removes that strip only. No street shift. Area computed from projected vertices because the shape_area field disagrees. Overview groups the planter foliage and Juliet boxes, spaces the posts farther apart and omits gaskets, fine grilles and fan details.\n\nFinal wall check, 2027-01-02. The block includes 354 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105840, BIN 1087987",
+      "use": "Modern 23 plan, location, party walls and 106 ft roof check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007467507",
+      "use": "350 West 23 Street, residential class, eight floors and alteration year.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1105840",
+      "use": "Roof components and elevations from 3/-2_1 command 199.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640677, BIN 1013371",
+      "use": "354 West 23rd Street shared west boundary check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640677",
+      "use": "West generated encroachment check, command 194.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 361382, BIN 1013368",
+      "use": "348 West 23rd Street common east wall check, command 273.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/78/789afba4b9e0313acbad8cac75d2025cdda5e835/modern-23-350-west-23rd-street-00.jpg",
+      "use": "CityRealty Modern 23 gallery photo 00, undated. Oblique street view shows nine staggered solid gray balcony fronts over five levels, glass corners and a planted setback on the right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/f5ef1a9cddecf6c6fb21a170e3e85258-full.webp",
+      "use": "StreetEasy / Zillow Modern 23 building photograph, undated. Frontal view shows rusty narrow inserts between blue panes, framed orange lobby light beside entrance, low white west wall, projecting dark upper screen and tall silver core. Neighbor tank excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/modern-23-350-west-23rd-street/review/39401",
+      "use": "CityRealty review, undated. Current building name, 350 address, eight stories, 2008 completion, rear balconies and terraces. 350-52 appears in the developer name, no separate 352 entrance established."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://home4.nyc.gov/assets/taxcommission/downloads/pdf/2025%20TC%20Actions.pdf#page=21",
+      "use": "NYC Tax Commission 2025 actions, indexed entry confirms Modern 23 Condominium at 350 West 23 Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI Orthos 2024 north up, level 20 columns 308744–308746 rows 394115–394118. Narrow raised central strip between side roofs, rows of equipment and pale terrace bands stepping toward a small garden projection. Lower roofs on both sides. Visual checks only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/71127922/350-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark address index, undated. Also listed as 350–352 W 23rd St. Address range only."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/132-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "132 Tenth Avenue, also 132 10th Ave, Chelsea. NYC footprint projected on the pack scale at -29.14656 degrees, simplified only for collinearity and millimetre rounding. Frontage 6.893 m and depth 22.941 m agree approximately with PLUTO 22 by 74 ft. The 18.852 m main block rises to 10.24 m (33.6 ft, tile 10.2), then the final 4.089 m widens south by 1.56 m under a 4.1 m roof. Command 41 anchor (-0.008,0.022) east/north is isolated from 42 (6.49,4.46) and 62 (-4.19,-6.10). Registered CityGML front is about 0.55 m too far back and walls about 0.74 m south in block axes. Both levels use common NYC lines with pending 134 north and 130 south, including the return. Only the intrusion strip inside the north edge is cut from generated shells. A temporary seam to 130 is expected until its correction. White painted brick and shop treatment follow the 2026 flagship publicity image, potentially retouched, over older red brick views. Bay spacing, canopy curvature, trim, plants, rear sash pattern, parapets, equipment, assumed skylight and bulkhead (estimated peak 12.03 m) are interpretive. No lettering or photo content reproduced.\n\nFinal wall check, 2027-01-02. The block includes 134 Tenth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629002, BIN 1012553",
+      "use": "Photogrammetric stepped plan, position, constructed status and 33.6 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007160002",
+      "use": "132 10 Avenue, 1910 K4, three floors and building dimensions cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629002, BIN 1012553, BBL 1007160002",
+      "use": "Matched roof faces in full-detail tile -3_1 command 41, main and low rear roof elevations and break.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 643834, BIN 1012554",
+      "use": "Shared north wall only, 134 Tenth Avenue (BBL 1007160003).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 513063, BIN 1078439",
+      "use": "Stepped south party line only, 130 Tenth Avenue (BBL 1007160001).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 643834",
+      "use": "Command 42 survey wall intrusion extent at 134 Tenth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 513063",
+      "use": "Command 62 survey wall offset and roof junction check at 130 Tenth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lihihod.com/nyc-flagship/",
+      "use": "Lihi Hod current flagship address and use at 132 10th Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.spinabride.com/",
+      "use": "Spina Bride lists its second floor salon here between West 18th and 19th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://artguide.artforum.com/uploads/guide.004/id28422/press_release.pdf",
+      "use": "Alexander and Bonin press release identifies its former gallery at 132 Tenth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.lihihod.com/wp-content/uploads/2026/12/nyc-flagship-store-1000x0-c-default.jpg",
+      "use": "Lihi Hod, published December 2026, capture date unknown. Frontal storefront between numbered 134 and 130, pale brick, black stepped cornice, two rows of three sashes with separate dark hoods and rounded full-width canopy, left dark doorway and glazed right side."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/photo/2017/8/1501779823-306050/extralarge.jpg",
+      "use": "DNAinfo, August 2017. Oblique street photo at 130 includes the right portion of 132 at left, older exposed red brick, paired wall ties and projecting shop head next to buff stucco."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cloudfront-us-east-1.images.arcpublishing.com/thedailybeast/RU2TWKMJNVNBXGVUBG56UDSLJA.jpg",
+      "use": "The Daily Beast, La Lunchonette closing era circa 2015, exact year unknown. At left the adjoining facade of 132 has star anchors beside a recessed dark divided sash and metal framed glazing below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 columns 308728–308730 rows 394120–394122. Second roof north of West 18th on east side of Tenth. Pale membrane between party walls, grouped equipment near avenue, isolated darker rectangle, larger shadow-casting form toward rear south and shadowed lower back. Details at back uncertain."
+    }
+  ]
+}

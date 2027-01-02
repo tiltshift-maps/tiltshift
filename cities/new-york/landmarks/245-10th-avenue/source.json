@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "new-york/245-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "245 Tenth Avenue (245–247 Tenth, also 505 West 24th), a single 11-storey condominium with gallery space. NYC footprint projected in city metres, rotated into block axes at -29 degrees, retaining corner skew and simplifying collinear points. The supplied ring encloses about 489 m² despite the conflicting shape_area field, confirmed by the union of command 82 roof polygons. Avenue frontage 11.94 m and 24th frontage 8.34 m. NYC roof 128 ft (39.01 m), constructed record year 2007. CityGML levels 6.6 m gallery, 38.6 and 39.3 m terraces, 43.8 m plant deck, 45.1 m riser and 47.9 m U screen. Translated roof divisions approximately -0.55 m across and +0.76 m up the block to restore footprint boundaries. Anchor near local (0.02,0.01) alone replaced. Command 32 north neighbor retained with only its roughly 0.77 m incursion inside this outline cut. Both levels meet the planned 503 West 24th on the footprint along the south avenue wing and east gallery edge, leaving the court open. Centimetre differences with command 30 are within tile rounding. High Line clear. Estimates include west lean, bay divisions and glass pattern, ground doors, floor spacing, parapets, terrace trellises, fans and screen detailing. Photographs consulted qualitatively only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105205, BIN 1088748",
+      "use": "Target outline, orientation, origin, 128 ft roof and constructed status. MapPLUTO BBL 1006967502, historic base BBL 1006960033.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006967502",
+      "use": "245 10 AVENUE, one RM building, eleven floors, 18 residential and 20 total units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1105205, BIN 1088748",
+      "use": "Tile -2_2 command 82. Roof subdivision, levels, relative registration and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 619435, BIN 1012371",
+      "use": "Northern common boundary verification only, BBL 1006960035.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 619435, BIN 1012371",
+      "use": "Command 32, north wall intrusion and anchor exclusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279513, BIN 1090212",
+      "use": "503 West 24th shared edges, BBL 1006967503. Check command 30 and pending outline.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279525, BIN 1090214",
+      "use": "High Line side clearance and anchor only, command 85.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1260400, BIN 1089477",
+      "use": "Northwest clearance and anchor only, command 83.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/245-tenth-avenue/35761",
+      "use": "CityRealty July 2026 building profile and April sale confirm continued condo use, alternate Tenth and 24th addresses and steel cladding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/245-10th-avenue-new_york",
+      "use": "StreetEasy building profile confirms 245 Tenth name and Della Valle Bernheimer design."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/245_Tenth_Avenue.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011 street oblique. Narrow glazed stack on west wing end, isolated openings near crown of the inner metal wall and dark screen above. Old corner gas station is not part of the building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_01_1156x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Avenue street elevation with nine unevenly filled glass columns above black base, small canopied door and wide gallery glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_03_526x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Park walkway view shows the notch, tall dark plant screen and terrace shade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_04_441x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Detail of punched patterned metal, thin joints and divided vision glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_05_533x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. High Line view shows lower west slope and interrupted window stack on the return."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_06_533x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Looking up in the recess, glazed corners flank a narrow vertical metal strip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_07_1067x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Close-up confirms diamond relief."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://front.global/wp-content/uploads/2014/03/245W10th_08_1067x800.jpg",
+      "use": "Front, 2014 upload, capture year unknown. Stamped surface varies in density, approximated with tonal changes."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto, level 20 columns 308734–308737 rows 394104–394107. West terrace beside High Line, lower dark extension towards 24th, separate paved avenue terrace, enclosed central fans and recess beside green-roofed corner neighbor."
+    }
+  ]
+}

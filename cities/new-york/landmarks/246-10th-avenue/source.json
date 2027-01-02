@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "new-york/246-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "246 Tenth Avenue, Chelsea. Southern half of the paired 246–248 frontage. The numbered 246 doorway and Bottino dining room are here, 248 and its takeout shop excluded. NYC footprint 30.982 by 7.548 m, long axis -28.97334 degrees, centered on the projected corner mean. Collinear breaks retained as straight walls to millimetre rounding. PLUTO 25 by 86 ft building figures do not capture the full covered rear extent. C7, six floors, built 1910, alteration listed 2003. Roof field 60.58 ft (18.46 m), use matched CityGML 18.6 m main roof and 15.9, 12.4 and 3.6 m steps. From tile 3/-2_2 command 4, front x about -14.94 and sides y -4.53 and +3.01 versus footprint -15.491 and ±3.774. Shift roof vertices roughly -0.55 along depth and +0.76 across, snap perimeter to footprint at both scales. Replace only the anchor near (0.003,0.014). Local adjacent projections place 244 at y -3.77 to x 0.42, 248 at +3.78 to x 13.01 and 459 West 24th at rear x 15.49 up to y -1.08. Match these lines, including half the shared platforms. Generated commands 3 and 10 stop short, command 5 intrudes to y 3.00 so clip only the interior strip y 2.99 to 3.773 over its run. Custom neighbors unaffected. Estimated floor spacing, slate pitch, window and balcony proportions, rear openings, roof covers, skylights and mechanical details including a 1.12 m access housing (19.72 m overall). No tank inferred. Original simplified details, no signage.\n\nFinal wall check, 2027-01-02. The block includes 248 Tenth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 713369, BIN 1012782",
+      "use": "246 Tenth Avenue outline, orientation, centroid, 60.58 ft roof check and 1910 date.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220003",
+      "use": "246 10 Avenue lot label, C7, six floors, 1910 and 2003 alteration, frontage and depth cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 713369",
+      "use": "Tile 3/-2_2 command 4 anchor and four roof tiers registered to the target footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 88322, BIN 1012783",
+      "use": "Identify 248-Tenth for adjacent anchor exclusion only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 88322",
+      "use": "Check 248-Tenth generated roof boundary against target and preserve neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 695482, BIN 1012781",
+      "use": "Identify 244-Tenth for adjacent anchor exclusion only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 695482",
+      "use": "Check 244-Tenth generated roof boundary against target and preserve neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 359619, BIN 1012785",
+      "use": "Identify 459-West-24th for adjacent anchor exclusion only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 359619",
+      "use": "Check 459-West-24th generated roof boundary against target and preserve neighbor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bottinonyc.com/",
+      "use": "Bottino official public site, checked 2027. Restaurant identity and current 246 Tenth Avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://besenpartners.com/wp-content/uploads/2022/12/246-10th-ave.png",
+      "use": "Besen Partners, December 2022 upload, capture year unknown. Oblique street photograph of the pair. Right half has three brick bays, shared iron decks, projecting bracket cornice and a broad lower dormer beside a recessed balcony. Older full-width awning."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/aedf9a2b678169d290722bea8cc3aa06-full.webp",
+      "use": "StreetEasy / Zillow, 246 10th Avenue #5R listing, 2024 listing period, capture year unknown. Frontal street photo shows 248 on left and 246 at center seam, charcoal trim, pale sills, three pedimented upper openings on 246, right-hand short canopy and large shop glazing. Used this storefront state."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/246-10-avenue-new_york/5r",
+      "use": "StreetEasy rental listing, source context for frontal photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://besenpartners.com/property/246-248-10th-avenue-462-west-25th-street/",
+      "use": "Besen Partners transaction page. Combined 246–248 marketing name and photo context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 columns 308736–308739 rows 394106–394108. Third frontage north from West 24th, between blue-covered roof and paired gray roof. Small dark square and longer dark curb on gray field, clustered pale equipment toward irregular rear, lower pale garden cover toward trees. Qualitative checks only."
+    }
+  ]
+}

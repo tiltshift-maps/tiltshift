@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/359-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "359 West 22nd Street alone, the western of the two brick-faced Huber houses marketed together as 357-359. NYC 1872 date agrees with LPC rather than StreetEasy's 1910. Footprint corners in pack projection give 5.853 by 19.202 m at -28.762 degrees, preferred over nominal PLUTO 19 by 60 ft. Roof 48.57 ft (14.80 m). Commands 176, 177 and 179 share corners within 0.03 m of the projected survey and use footprint geometry without a CityGML offset. Both levels meet the east wall of the custom model at 361 to the west and planned 357 east at NYC lines. The supplied 361 projection differs by millimetres along the shared wall and extends forward at the street. No adjustment or cut. Center mask catches 177 within 1 cm of origin, adjoining anchors about 5.6 m away. Four upper tiers over garden openings follow photographs. Estimated sash divisions, stone steps, ironwork, copper-green cornice, rear openings, low coping, flues and right-of-center roof access interpreting the aerial shadow (estimated top 16.91 m). Individual window AC units omitted. View aimed at the street facade with a 320 frame to avoid occlusion by London Towne House.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843615, BIN 1013343, BBL 1007460007",
+      "use": "Center, plan, orientation, roof height, construction year and replacement anchor (3/-2_1/177).",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460007",
+      "use": "Address, class, four floors, unit count, age and frontage check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468099, BIN 1013342, BBL 1007460006",
+      "use": "Verify west party line with 361 and exclude command 176.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 74847, BIN 1013344, BBL 1007460008",
+      "use": "Verify east party line with 357 and exclude command 179.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/1/00746/0007.jpg",
+      "terms": "reference-only",
+      "use": "NYC Municipal Archives, Department of Finance 1980s tax photograph via 80s.nyc, block 746 lot 7. Three bays, elevated right door and straight stoop, shortening upper windows, green cornice and garden openings."
+    },
+    {
+      "kind": "reference",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/7/72/7291f1cd3bedc6ec401edf209f2944fe86a6c54c/361-west-22nd-street-00.jpg",
+      "terms": "reference-only",
+      "use": "CityRealty exterior 00 of 361, undated. 359 at right of pale projecting bay, red-orange facing, very dark sashes, thin belt and grille at garden level, window AC units."
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/1/00746/0006.jpg",
+      "terms": "reference-only",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photo. 361 projecting bay confirms transition to brick at right."
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/1/00746/0008.jpg",
+      "terms": "reference-only",
+      "use": "NYC Municipal Archives via 80s.nyc, 1980s tax photo. 357 adjoining stoop and continuation of paneled cornice."
+    },
+    {
+      "kind": "reference",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf",
+      "terms": "reference-only",
+      "use": "NYC LPC Chelsea Historic District Extension report (1981), pp. 12-13. Huber row 355-361, false brick, four brackets and three panels, historical perimeter sash divisions and retained stoops."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/359-west-22-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy 2026 rental activity, four stories and five units under 359."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/359-west-22-street-new_york/garden",
+      "terms": "reference-only",
+      "use": "StreetEasy, June 2026 garden rental under 359. The listing markets 357–359 together as separate walk-ups."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto z20 rows 394116-394118 columns 308743-308745. Western of matching pale roofs between dark ones, uninterrupted party lines, shadow beside central roof feature and small rear projections. Visual only."
+    }
+  ]
+}

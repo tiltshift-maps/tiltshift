@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "new-york/555-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "The Cortland, 555 West 22nd Street. One through-block condominium. NYC polygon about 3151 m², 69.22 m on 23rd by 52.94 m along Eleventh with 14.79 m entrance leg extending to 61.09 m depth, local rotation -29.18°. Use polygon over nominal PLUTO 225 by 173 ft or inconsistent shape_area. Tile -3_2/4 anchor local (0.01,0.02), 4 m square replacement only. No CityGML in target record. Retain avenue and 23rd lines, close the east seam from x38.80–38.95 to x39.27–39.38 against existing 536 West 23rd custom west face at both scales. South edge meets command 0, commands 12 and -3_1/83 clear the returns. No planned neighbors or cuts. NYC roof 250 ft (76.2 m) including modeled fans. PLUTO 26 floors and 2019, footprint 2022. Interpret RAMSA 25 stories as visible levels, estimate 14 on lower wing. Estimated floor spacing, arch, drive clearances, setbacks, balcony layout, colors, hidden returns, penthouses and roof plant within survey envelope. Simplified glazing and trims at distance.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1296254, BIN 1012322",
+      "use": "The Cortland footprint, location, wall bearings, roof height, year, and replacement of tile -3_2 command 4",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006947502",
+      "use": "Address, residential class, floor count and frontage cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/expertise/project/cortland",
+      "terms": "reference-only",
+      "use": "Robert A.M. Stern Architects, 2022 project. Identity, 25 stories, brick and rusticated stone."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/sites/default/files/02_14.jpg",
+      "terms": "reference-only",
+      "use": "RAMSA project gallery, 2022 project, capture year unspecified. Photograph shows north corner and shorter wing, offset terraces and tall glass shoulders. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/sites/default/files/04_14.jpg",
+      "terms": "reference-only",
+      "use": "RAMSA project gallery, 2022 project, capture year unspecified. Photograph shows street detail of stone courses, banded brick and metal framed canopy. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/sites/default/files/05_14.jpg",
+      "terms": "reference-only",
+      "use": "RAMSA project gallery, 2022 project, capture year unspecified. Photograph shows riverfront stepped crown, double-height lights, dark paired oriels and small railings. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/sites/default/files/06_13.jpg",
+      "terms": "reference-only",
+      "use": "RAMSA project gallery, 2022 project, capture year unspecified. Photograph shows street-level Eleventh Avenue view, twin three-bay low wings framing a lower center. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.ramsa.com/sites/default/files/07_13.jpg",
+      "terms": "reference-only",
+      "use": "RAMSA project gallery, 2022 project, capture year unspecified. Photograph shows 22nd Street entrance, projecting canopy left of round motor arch and view through court. Visual reference only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://nyc.urbanize.city/project/cortland-555-west-22nd-street",
+      "terms": "reference-only",
+      "use": "Urbanize New York 2026 completed status and address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://www.sec.gov/Archives/edgar/data/4457/000000445717000032/ex1061.htm",
+      "terms": "reference-only",
+      "use": "SEC filing, historical zoning-lot names including 548 and 552 West 23rd and 170 Eleventh. 536 is separate surviving garage."
+    },
+    {
+      "kind": "reference",
+      "url": "https://extapps.dec.ny.gov/data/DecDocs/C231101/Report.BCP.C231101.2019-11-20._SMP%20FINAL%20Compiled_Stamped.pdf#page=15",
+      "terms": "reference-only",
+      "use": "NYS DEC 2019 site report excerpt, historic two-section proposal with shorter 14-story wing and taller 23 plus bulkhead. Context only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 orthophoto, level 20 rows 394105–394109 columns 308725–308729. North up. Western pale stepped roof with twin fans at north, linear dark eastern service enclosure, narrow south entrance and internal court. Visual reference only."
+    }
+  ]
+}

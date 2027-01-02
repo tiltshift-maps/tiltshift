@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/459-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "459 West 24th Street House (Isaac Dayton House), western end of Chelsea Terrace. Only No. 459, not paired No. 457 or adjoining 461. City of New York OTI footprint projected into pack metres at -28.97 degrees, 6.32 by 13.41 m main house and 2.53 by 4.86 m rear extension on the east. PLUTO 1850, three floors above a visible garden level. Use tile CityGML 11.2 and 9.0 m roofs in preference to single footprint 35.41 ft (10.79 m) figure. Re-register both plans to NYC outline as tile main corners are about +0.55 X and -0.75 Y off in block axes. Replacement includes only command 10 anchor (0,0.014). Commands 7 and 11 meet the -3.40 and +2.92 walls within tile quantization. At west rear retain planned 246 Tenth line x=-3.396 from y=2.85 to 5.545, clipping only inside No. 459 where command 4 low roof encroaches to x=-2.84 starting near y=2.08. Keep its legitimate low return and all adjacent mass. Entry, private fence and stair depth, colors, trim, sash sizes, rear openings, small roof lights, vents and capped flues (estimated peak 12.17 m) are interpretations. Roof wing shaded by trees, paint and equipment may have changed. Original shapes, no photo geometry.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 359619, BIN 1012785",
+      "use": "OTI plan, placement, orientation, height check, internal clip boundary and replacement anchor",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007220006",
+      "use": "DCP address, block and lot, residential use, age and three principal floors",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 359619, BIN 1012785",
+      "use": "Tile 3/-2_2/10 roof tiers and plan offset check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 713369, BIN 1012782",
+      "use": "246 Tenth Avenue planned shared line only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 713369, BIN 1012782",
+      "use": "Tile 3/-2_2/4 generated low return intrusion check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 122980, BIN 1012784",
+      "use": "Tile 3/-2_2/7 west wall contact check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 27655, BIN 1012786",
+      "use": "Tile 3/-2_2/11 east wall contact check",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/0689.pdf",
+      "use": "NYC LPC LP-0689, block 722 lot 6, official house name, paired stoop and cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/459-west-24-th-street-house/house",
+      "use": "StreetEasy property history, 2025 listing and four-level townhouse identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://theclio.com/tour/2962/2",
+      "use": "Clio, 2025, Chelsea Terrace collective name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2012/08/the-1850-isaac-dayton-house-no-459-west.html",
+      "use": "Daytonian in Manhattan, 2012. Isaac Dayton House alias and street photos below. Publication year, capture dates unconfirmed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi73zrgAFpy17zE8TSB337-SF_Zd7oaH_Vjc3rEdKI5dQ2UGQSz_Itc3wVBx3GCZN45ChILt-FmMLR4EnItl7BGLGGRqIgtH3ihwo5Ns-2_n6Rm5ifRRF9icBEJVUz_XYwj-QqWFlspwih2/s640/HPIM9818.JPG",
+      "use": "Daytonian in Manhattan street photograph, published 2012. White paneled right door with small dark light, sidelight and transom, bowed iron guard."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAayeReXY5g5M8n2b5KgV8Hihytf0RzYAlZ79Blf7DxOJnFXgVnsgHgcE1U-1VI8oVHoRRSiLo-dLDdl_kQj0Kg3Ehi4nvRI-EBa9mgtHeic7MOyd5pogkOf-yUv27dOrCDBAKgYTwL4-g/s640/P1010569.JPG",
+      "use": "Daytonian in Manhattan street photograph, published 2012. Pale three-bay house at left sharing cornice rhythm with red 457."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYdnlrQnZ3cCJ15knFKc-85LMnKgDzlQFXi5IFoBLRpWzeZzVthzY8MYVWxQ_i0-GoPOAy9WwSxZuSuvylWDmgSgcpwnONLhKAPhMN9QO-dnXqCryOiO6mNT5g516RvKE9Lb-qMYqPhVwb/s640/HPIM9815.JPG",
+      "use": "Daytonian in Manhattan street photograph, published 2012. Pink brown stone stoop with black rails, tall parlor sash, AC on left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijsZTDhfiVXCdA2QB2aJ3-0TlVx2g8KBB6RAx1wGYZMwxhkpah2yP0_keQGirGiFBc8QBh_0mNWxOLIzAsWvMxZrSlgvG46VG5ynVNo5sLdrFm2XSHhGWkb3lRyYZUZrb8rC6VM2RZxiud/s640/P1010568.JPG",
+      "use": "Daytonian in Manhattan street photograph, published 2012. Lower garden windows under a dark base course, paired stairs and contrasting lower neighbor at left."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394106–394108 columns 308737–308739. Pale roof immediately west of charcoal roof, small dark and light projections near edges, narrow rear largely obscured by canopy. Qualitative only."
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-trees",
+      "record": "Tile 3/-2_2, tree point in the private forecourt of BIN 1012785 at local (-0.224,-10.682)",
+      "use": "Check yard clearance against map planting. Substitute a reduced illustrative tree inside the gate for camera visibility.",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    }
+  ]
+}

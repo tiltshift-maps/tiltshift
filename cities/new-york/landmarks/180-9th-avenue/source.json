@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "id": "new-york/180-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "1848 George Clark House, 180 Ninth Avenue / 361 West 21st Street. Four stories with Qanoon storefront. NYC footprint vertices give 7.638 by 18.132 m at -28.901 degrees along 21st, about 138.5 square metres (used polygon rather than inconsistent shape_area). PLUTO building 25 by 60 ft. Roof 46.8 ft (14.26 m), with stepped parapets around CityGML's 14.7 m level. Retain 4.5 m rear wing, about 4.56 m deep. In local axes command 269 spans x -8.56 to 9.65 and y -4.58 to 3.05. Recenter the split and walls on the footprint at both details. Planned 182 meets y 3.819 for the full depth. Command 270 shares the shifted edge y 3.03 to 3.07, so trim generated intrusion inside our north edge. Rear 268 begins at x 9.65 in full detail, leaving a temporary registration seam, but simplified tile 1 rounds to x 8.79 so also trim within the east edge. No custom mesh abuts yet. Replace only the center anchor (within 0.04 m, next anchors over 7 m away). Estimated floor breaks, sash divisions, colors, vents, chimney sizes (15.86 m maximum both levels), skylights, rails and shop projections. Rear windows, tree-obscured side entrance and low wing fittings are interpretive. Roof tone and small fixtures judged qualitatively. No image geometry, signs or outdoor dining furniture.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 263590, BIN 1013278",
+      "use": "Four corners, orientation, roof datum, age and placement of 180 Ninth Avenue",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007450001",
+      "use": "Address, four floors, 1848 date and 25 by 60 ft building cross-check",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 263590",
+      "use": "Roof split, heights and replacement check in tile 3/-2_1 command 269",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 275174, BIN 1013279",
+      "use": "182 Ninth Avenue common edge only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275174",
+      "use": "Command 270 wall offset and intrusion limit at 182 Ninth",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 563355, BIN 1013282",
+      "use": "Rear neighbor anchor and boundary check in simplified tiles",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 563355",
+      "use": "Rear neighbor command 268 clearance check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://daytoninmanhattan.blogspot.com/2017/09/the-1848-george-clark-house-180-ninth.html",
+      "use": "Daytonian in Manhattan (2017), identification and history of the 1848 house and store at the northeast corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuO06rLrMEGk3KqWEgLdnv6PoWS26v10n15VnHUN_a2BaCcYI5VmO3vb7GU81JVX8SLFlP9SGWhG1n_ErhZAqgyTGMOsaZaxnYG7XMkLbWU-jBhZuuNSmqUVqNdd5rK39g0QdIUKrnZJ87/s640/DSC_2662.JPG",
+      "use": "Daytonian in Manhattan, published 2017. Three front bays, shorter attic sashes, green bracket cornice and under-window grilles."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9DRS1bNdlFfPyLmpws1Wp30WKoM4B-9LUW7G2z5TxFd_ixeajEPmrtLUN2Ncx-qTmy0Sj6LDNx7gddI1KA1zJfyG9qlkMimvVniuIEUJfPkUB4Vd3bIvRXdscYY5lpv8l3hC2bNK2R_d1/s640/DSC_2663.JPG",
+      "use": "Daytonian in Manhattan, published 2017. Paired openings on 21st, molded hoods, stepped parapet, chimney and roof rail."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://qanoonnyc.com/",
+      "use": "Qanoon current restaurant website lists 180 Ninth Avenue in Chelsea."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/8511557-180-9-avenue-1f",
+      "use": "StreetEasy associates the apartments with 361 West 21st Street and 180 Ninth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images.squarespace-cdn.com/content/v1/5da3f6af0e31e4217191e1ea/1571033431336-GIC6YF3URTZB5SQZLKGQ/LWS_3746%2Bcopy.png?format=750w",
+      "use": "Qanoon, Our Story, 2019 upload, capture year unknown. Unequal divided shop lights flank a dark recessed double door. Green drain beside 182."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://platform.ny.eater.com/wp-content/uploads/sites/6/chorus/uploads/chorus_asset/file/21893850/QanoonExterior.jpg?w=800",
+      "use": "Eater NY, published 2020. Black awning wraps short corner return. Red base below muted brick and sparse side openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, level 20 columns 308740–308742 rows 394118–394120. Pale main roof with two rectangular skylight-like forms, dark edge stacks and small central vent, darker rear break and adjoining darker roof at 182."
+    }
+  ]
+}

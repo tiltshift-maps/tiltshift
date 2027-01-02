@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "new-york/354-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "354 West 23rd Street, single five-story C6 co-op, PLUTO year 1900 and 13 residences. NYC footprint rotated -28.30488 degrees, 7.81 m street frontage at local y 10.097, 19.09 m depth increasing to 21.35 m over the west 3.61 m. Millimetric wall taper squared off. Footprint roof 57.57 ft (17.55 m) used for front parapet. Tile 3/-2_1/194 gives 16.7 m main roof, 10.8 m stepped rear and 19.4 m west bulkhead. Corrected roof layout by about -0.54 m along street and +0.76 m toward street from registered CityGML. Shared sides x -3.795 and 4.015 meet planned 356 and 350 footprints respectively. No adjoining custom meshes present. Generated 356 crosses west line to x about -3.25, so only the in-parcel strip to x -3.22 is cut. Generated 350 starts about 0.54 m beyond east line until replaced. Two-metre square mask selects 194 at (0,-0.03), clear of 191 (-7.65,-1.38) and 199 (11.82,-1.68). Facade proportions, cornice relief, ironwork, planting, roof fittings and rear fenestration are estimates. Rear sunroom simplified into surveyed return. Photos consulted visually only.\n\nFinal wall check, 2027-01-02. The block includes 356 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 640677, BIN 1013371",
+      "use": "BBL 1007460071. Position, orientation, full stepped plan and roof height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460071, BIN 1013371, DOITT 640677",
+      "use": "Address, class, floor count and age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 640677, BIN 1013371, BBL 1007460071",
+      "use": "Tile -2_1 command 194 roof planes, heights and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 96282, BIN 1013372",
+      "use": "356 West 23rd Street planned common wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1105840, BIN 1087987",
+      "use": "350 West 23rd Street planned common wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 96282, BIN 1013372",
+      "use": "Command 191 west wall intrusion limits and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1105840, BIN 1087987",
+      "use": "Command 199 east wall clearance and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/354-west-23rd-street/26964",
+      "use": "CityRealty, 2026 listing update. Active address, five stories, limestone cooperative, rear garden duplex."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/81/81187aca08043ffe475a8cf2efeef689c8fd464d/354-west-23rd-street-00.jpg",
+      "use": "CityRealty exterior, capture year unknown. Three straight-headed bays, progressively shorter windows, supported sills and dark cornice with paired brackets. Glass neighbor on viewer’s left, segmental heads at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/0/08/083dad9190b81941cacca972477260f177b60263/354-west-23rd-street-01.jpg",
+      "use": "CityRealty entrance, capture year unknown. Door marked 354, dark glazing, stone pilasters, shallow canopy and lanterns, coursed base behind iron garden gate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 orthophoto, zoom 20 rows 394115–394117 columns 308744–308746. Narrow shadowed roof immediately west of taller complex across from trees, rear breaks toward gardens. Shadow obscures individual equipment, so roof steps follow CityGML."
+    }
+  ]
+}

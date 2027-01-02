@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/360-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "London Towne House, Chelsea. The 1965 city records give one building, 16 floors and 217 residences. CityRealty also uses London Town House and dates it to 1963. The numbered entrance is on West 22nd, shops on Ninth. Projected footprint about 1388 m², 57.36 by 30.45 m overall, rotated -28.91 degrees at its centroid. Retained steps and chamfers to centimetre rounding, combining collinear segments. Moved CityGML roof breaks about -0.55 x and +0.74 y in block axes to match current footprint edges. Main and east roofs 44.2 and 33.8 m, front and rear terraces 6.8 and 3.8 m, service volumes 46.9 and 49.9 m, screen 53.8 m. Estimated tank cap reaches the footprint record's 179 ft (54.56 m) at both levels. 3 m square mask isolates command 167 at local (0.03,-0.02). Rear wall y -15.90 meets 186 Ninth (projected edge -15.91 to -15.90 and tile command 272 ends at -15.90), no cut or planned party wall. Interpret lower wing as 12 floors including ground. Estimated 2.64 m residential spacing, window widths and divisions, rear and blind-side openings, storefront divisions, garage opening, canopy, trim, deck furnishings, vents, parapets and tank profile. Photographs used only for visual facts. No lettering or artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289692, BIN 1013332",
+      "use": "BBL 1007457502 (base BBL 1007450071), object 1082264. Constructed outline, orientation, centroid and 179 ft height.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007457502",
+      "use": "Lot label, class RM, 1965, one building, 16 floors and 217 residential units.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289692, BIN 1013332",
+      "use": "Tile 3/-2_1 command 167, registered roof steps, service core and replacement anchor. Neighbor clearance checked against rendered geometry.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://nycbuildingreport.com/buildings/manhattan/360-west-22-street",
+      "use": "NYC Building Report, 2026 activity and same-building aliases, even numbers 352–364 West 22nd and 188–196 Ninth Avenue."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/london-towne-house-360-west-22nd-street/review/4777",
+      "use": "CityRealty review, corner, spelling variant, white brick and stepped street elevation."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/8/8e/8ea677f833bfcb602c4bdfacc295817f2a4981ec/london-towne-house-360-west-22nd-street-00.jpg",
+      "use": "CityRealty photograph 00, year unknown. Tall projecting corner with paired outer and single inner lights, recessed runs, glazed avenue shops under temporary scaffolding."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.compass.com/m/9/7d0c9e3d-bec9-49db-9e81-f818b0001672/origin.jpg",
+      "use": "Compass street photograph, year unknown. Lower inset wing between taller mass and projecting end, broad grouped windows, pale ground surround and planted strip."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.zillowstatic.com/fp/5d7a2320d930072b0bf1c1fb8d9c76fa-full.webp",
+      "use": "StreetEasy / Zillow, unit 8N gallery, 2025 listing, capture year unknown. Number 360, dark polished entrance panel, projecting silver hood, divided metal sashes and little vents beneath."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto, level 20 columns 308741–308744 rows 394117–394120. Corner projection, pink deck along street wrapping a white screened round tank, white rear roof with equipment and separate pale east roof with a dark street edge. Rear meets the low Ninth Avenue row."
+    }
+  ]
+}

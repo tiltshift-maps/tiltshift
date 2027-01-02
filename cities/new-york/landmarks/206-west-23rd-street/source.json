@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/206-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "206 West 23rd Street, Jake's Saloon with commercial floors above. One 1920 K4 building. The six survey vertices simplify to a 7.856 by 25.016 m rectangle at -28.98348 degrees about the diagonal midpoint. Prefer projected vertices over nominal PLUTO 25 by 93 ft building dimensions. Tile 3/-1_1 command 155 gives 17.2, 11.1 and 7.4 m roof planes, front to back. Correct the roughly +0.54 x and -0.73 y CityGML displacement to the footprint, placing the drops 13.648 and 18.288 m behind the street. Interpret 58.79 ft as 17.92 m to the parapet. Both scales meet the supplied custom 204 and 208 party walls at x +/-3.928 within projection rounding (about 1 cm). Anchor near (0,0.02) alone replaced. Generated 208 runs to x -3.34 so only a 0.65 m strip inside the west edge clips its intrusion. Generated 204 starts around x 4.5 and leaves a temporary gap in isolation. No extension into it. Side walls treated as shared. Rear openings, colors, sash and storefront dimensions, sign support, coping and roof machinery are estimates. Small roof details simplified at distance. No lettering or photo materials.\n\nFinal wall check, 2027-01-02. The block includes The Carteret. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 848201, BIN 1014128",
+      "use": "Photogrammetric outline, orientation, center, roof height and construction year",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007720052",
+      "use": "Single K4 building, five floors, lot address and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 848201",
+      "use": "Roof levels and setbacks in New York tile -1_1 command 155",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 112664",
+      "use": "Command 151 west generated intrusion limit and anchor check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 273353",
+      "use": "Command 145 east generated wall and anchor check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.noahre.com/hubfs/Flyers/C/1%2C600%20SF%20-%20206%20West%2023rd%20Street%20%28Entire%203rd%20Floor%29.pdf?hsLang=en#page=1",
+      "use": "Noah Real Estate 2025 flyer cover, capture year unknown. Front view confirms 206 beside Jake's Saloon, four broad five-light rows, split second and fourth lights, tan brick spandrel panels and dark projecting blade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jakessaloonnyc.com/gallery/data/images/jakes_23_(01).jpg",
+      "use": "Jake's Saloon Chelsea gallery, year unknown. Oblique street photograph shows polished reddish wood folding panels, transoms and thin contrasting border around dark fascia."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.jakessaloonnyc.com/gallery/index.html",
+      "use": "Operator identifies Chelsea location as 206 W. 23rd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.optimalspaces.com/rent-office-206-west-23rd-street/",
+      "use": "Address text only. Also listed as 206 A W 23rd St. No separate A confirmed on facade."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/206-west-23rd-street-manhattan-1014128",
+      "use": "2026 activity under this address and BIN supports continued commercial building identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto level 20 rows 394123–394125 columns 308757–308759. Narrow pale roof west of broad dark corner roof, long strip along west, scattered small features toward rear break and darker descending roofs in deep shade between neighbors. Equipment types uncertain."
+    }
+  ]
+}

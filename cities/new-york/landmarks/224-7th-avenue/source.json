@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/224-7th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "224 Seventh Avenue, also 201–205 West 23rd Street. NYC Open Data, City of New York. PLUTO 1880 K4, altered 1989, four floors, one building. At the footprint centroid in the city projection, local X follows 23rd at -29 degrees. Centimetre-rounded outline 25.10 m long, 7.86 m avenue end, western 8.67 m wing recessed 1.13 m. Footprint height 45.33 ft (13.82 m) used for deck, CityGML 14.2 m for crown and 4.8 m for low wing. Tile 3/-1_1 command 157 roof offset about +0.54,-0.74 m locally corrected to footprint on both tiers. Anchor near (0.02,0.03) alone replaced. Narrow internal cuts remove only generated 158 extending south to y=3.00 and 161 east to x=-12.41. The batch 209 West 23rd library edge follows x=-12.98 within rounding. No planned adjoining lots or custom clipping. Photos qualitative only. Dark retail fit-out simplified without branding. Sash dimensions, floor divisions, door positions, escape and cornice profiles, west openings, roof fittings and low wing finishes estimated. Peak 14.58 m with estimated fan caps at both detail levels. Plain north party wall. No claim of exact tenant divisions.\n\nFinal wall check, 2027-01-02. The block includes Muhlenberg Library. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut. It retains a separate cut at another wall.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 843203, BIN 1014151",
+      "use": "Survey outline, position, height and constructed status on BBL 1007730040.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730040",
+      "use": "Four floors, age, lot label and commercial class.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 843203, BIN 1014151",
+      "use": "Two roof tiers, split and replacement anchor in 3/-1_1/157.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 328374, BIN 1014152",
+      "use": "North neighbor tile 158 intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 423869, BIN 1014150",
+      "use": "West neighbor tile 161 intrusion check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11372/224-7-Ave-New-York-NY-10011/",
+      "use": "PropertyShark alias check: 201–205 W 23rd St."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://locations.tacobell.com/ny/new-york/224-7th-ave.html",
+      "use": "Taco Bell Cantina current location check at 224 7th Ave."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bridgeandtunnelclub.com/bigmap/manhattan/midtown/23rdst/sixth-hudson/0523rd-seventhnw.jpg",
+      "use": "Bridge and Tunnel Club, 18 March 2004. Northwest corner, red brick, three avenue sashes over broad divided second floor, four spaced side bays with blank red field, iron platforms and dark bracketed cornice. Historical storefront superseded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:No_Kings_NYC_(October_2025)_49.jpg",
+      "use": "Wikimedia Commons, October 2025. Across the street behind the foreground bank at right, red wall with dark escape rails, dark storefront band and pale tenant sign by subway entrance. Partial view."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308758–308760 rows 394122–394124. Northwest corner by crosswalks, charcoal cap with pale scattered units, bent pale run near west end, lighter lower connecting roof against library and lower neighboring avenue roof north. Positions and equipment types approximate."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "new-york/509-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Marianne Boesky Gallery, 509 West 24th Street, including the 511 west entrance but excluding the separate 507 gallery and High Line. NYC BUILDING projected at -74.00424187,40.74884743 gives a 18.20 m street line at -29.015 degrees, flaring to 18.41 m over 30.02 m. Use projected polygon rather than inconsistent shape_area. PLUTO 60 by 98.75 ft, two floors, 2006. CityGML command 72 shifted back about 0.56 m west and 0.75 m inland in block axes, snapping outer walls to BUILDING. 6.5 m rear and east return, main deck 11.9 m (39 ft), housing 14.9 m and dogleg 15.8 m maximum. Treat 12 m patch under housing as integral. Mask only anchor (-0.013,-0.037). No shell cuts. In block axes the unadjusted BUILDING polygon intersects registered 73 by 14.17 m², 74 by 0.126 m² and 85 by 0.072 m². Follow 73 east face from x -8.58 at the corrugated frontage to -8.626 at y -7.959 (13.7 m high), then -8.607 at y 11.206 (10.4 m). Adjust just the west perimeter about 0.53–0.58 m including deck edging and dogleg, returning to x -9.151 beyond that corner. Keep street depths. Fit north hall to 74 at y 14.98 to 14.96 (9.4 m neighbor), east toe to 85 at x 9.02 tapering back over 5.29 m (7 m neighbor). Allow millimetres inward for 5 mm mesh rounding at both detail levels. Preserve the exposed upper walls above the 6.5 m hall. No planned adjoining lot or High Line intersection. Recess depths, door and pane divisions, planting, terrace, roof glazing, services, parapets, concealed surfaces and occupancy illustrative. Two of sixteen central lights/door bays lit (one upper pane and middle gallery door), one of five terrace panes. Original surfaces only.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 996631, BIN 1087472, BBL 1006960026",
+      "use": "Constructed outline, origin, bearing and 39 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 996631, BIN 1087472, BBL 1006960026",
+      "use": "Registered roof tiers and alignment of command 72 in 3/-2_2.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 473907, BIN 1012368",
+      "use": "West party wall fit at the 13.7 and 10.4 m tiers in 3/-2_2/73.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 473907, BIN 1012368",
+      "use": "Identify the adjoining west building for command 73.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 162071, BIN 1012374",
+      "use": "North wall fit to command 74, 9.4 m.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1279525, BIN 1090214",
+      "use": "East return fit to command 85, 7.0 m.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1006960026",
+      "use": "2006, two floors, one residence, address and 60 by 98.75 ft dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://marianneboeskygallery.com/about/",
+      "use": "Gallery lists current Chelsea addresses 509 and 507 individually and shows distinct entrances."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static-assets.artlogic.net/w_750,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0074/usr/exhibitions/images/feature_panels/137/509-w-24th-street_photocredit_eduard-hueber_01.jpg",
+      "use": "Marianne Boesky Gallery, Eduard Hueber, undated. Frontal street photo shows high projecting white rectangle, paired crossbars, narrow west door, tripartite east glazing and lower grey wing by tracks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:509_West_24th_Street.jpg",
+      "use": "Beyond My Ken, Wikimedia Commons, 2011. Oblique street view shows 511 and 509, vertically ribbed metal around two small slots, deep four-light reveal and planting behind coping."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tenberke.com/project/marianne-boesky-gallery/",
+      "use": "TenBerke project account confirms glazed brick, corrugated metal, concrete block and skylit north room."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.galerie.honestny.co/manhattan-art-dealer-marianne-boesky-opens-her-doors/",
+      "use": "Galerie, apartment above the Chelsea gallery."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394104–394107 columns 308733–308736. Three bright square lanterns in a row behind higher roof west of tracks, planted borders, pale western housing, dark dogleg with glazing and front terrace. Qualitative only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://artdealers.org/gallery/boesky-gallery",
+      "use": "ADAA lists the Boesky Gallery name and 509 address, with expansion into the adjacent space."
+    }
+  ]
+}

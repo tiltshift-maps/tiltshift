@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/457-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "Single Chelsea rental row house, also written 457 W 21st St. NYC records give 1854 and five floors. Listing year and unit counts vary, so use PLUTO. Projecting the photogrammetric vertices at city scale gives 6.219 by 18.208 m at -28.97658 degrees, about 113.2 m². Collapse collinear points and fit the west edge as detailed below. PLUTO nominal 20 by 54 ft and the footprint shape_area field do not reproduce the polygon. Use NYC roof height 52.85 ft (16.11 m) as cornice spring, CityGML 17.4 m maximum and 9.3 m rear roof, with break 13.45 m from facade. Main deck at 16.85 m estimated. Low west curb at 17 m beside the adjoining roof, east coping at 17.4 m. Frame 355 to keep the full facade visible on phones. Tile 3/-2_1 anchor 317 is at local (-0.035,0.007), alone in 1 m replacement square. Registered faces shift roughly +0.56 m across and -0.75 m along, corrected to footprint at both levels. No custom or planned abutters. No buildingCut. Command 318 anchor (-5.809,-0.404) stays. Its 17.1 m wall runs from x -2.583 at front to -2.544 at y -0.882. A 20 m tier continues to (-2.554,4.684), then 17.1 m to (-2.563,7.537). The old cut could expose 10.7 m above the low roof. Follow those faces at both detail levels, returning to survey width behind the neighbor. Inset 0.53–0.57 m over 16.64 m, fitted plan 104.06 m², 5.692 m street width. Keep front plane, entry and lighting seeds. Shift west street and upper rear openings 0.36 m inward, shorten cornice and copings, turn low curb at rear jog and move west flue group 0.32 m inward. Command 316 at (6.120,-0.014) begins near x 3.65, leaving a temporary 0.54 m survey seam east. Neither facade nor east wall extended to compensate. Three bays inferred through foliage, lower grilles, sash divisions, entry panels, brickwork, cornice details and colors estimated. Rear openings, low flues and rooflight illustrative. No photo measurements or copied imagery.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 788970, BIN 1012616",
+      "use": "Constructed footprint, center, street bearing, party lines, roof height and year, BBL 1007190009.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007190009, DOITT 788970, BIN 1012616",
+      "use": "457 WEST 21 STREET, five residential levels, C1 class, lot and building age check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 788970, BIN 1012616",
+      "use": "Tile 3/-2_1 command 317 roof levels, break and registration against footprint.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 489228, BIN 1012615",
+      "use": "Tile 3/-2_1 command 318 wall vertices, rear end, anchor and both roof tiers for west party fit.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 126455, BIN 1012617",
+      "use": "Tile 3/-2_1 command 316 east clearance and anchor check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/457-west-21st-street-manhattan",
+      "use": "Linecity, undated. Current rental identity and five floors, links the OLR facade photograph to 457."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/12494.jpg",
+      "use": "OLR via Linecity, capture year unknown. Street view of 457 with pale painted brick, shallow arched openings, taller parlor windows, projecting light sills, deep dark eaves and trees screening the left bays."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.olr.com/buildingphoto/12493.jpg",
+      "use": "OLR via Linecity, capture year unknown. Separate photograph centered on 455 shows adjoining 457 at left, dark square-headed low right entrance under the end sash stack, in contrast to the raised arched entry at 455."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.linecity.com/building/455-west-21st-street-manhattan",
+      "use": "Linecity, undated. Confirms adjoining address of second photograph."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 orthophoto, level 20 rows 394114–394116 columns 308733–308735. North-up West 21st row facing the large pitched roofs across the street. Narrow contiguous pale flat roofs and short rear sections facing trees, scattered small edge features. Shadows and overlap obscure exact equipment and roof breaks. Use survey for relief."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/457-west-21-street-new_york",
+      "use": "StreetEasy 2026 rental history for 2D and 3E supports continued residential use at 457. Five stories, ten units. Listing year conflicts with city records."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "new-york/182-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "182 Ninth Avenue (182 9th Ave), second frontage north of West 21st, one four-storey mixed-use condo with salon unit #1 and three homes. NYC records give 1854 and alteration in 2005. Listings also report 1910, so original date is uncertain. PLUTO lot 24.67 by 60 ft. NYC polygon in pack metres is 7.516 by 18.132, centered at -74.00189464, 40.74527035, depth heading -28.90117 degrees from east. Millimetre rounding absorbs the collinear rear vertex. Footprint roof 48 ft (14.63 m). Tile 270 gives 14.7 m over front 13.58 m and 4.5 m over rear 4.56 m. Registered face edges run about 0.55 m too far back and 0.73 m toward 180. Rebased to footprint at both levels with step at local x 4.51. Replace square covers only 270 anchor near (0.01,0.03). Planned 180 and 184 meet at y -3.758 and +3.758 respectively. Generated 180 ends around -4.54 leaving a temporary seam. Clip generated 184 only inside our north strip from y 2.991 to 3.757 (its wall runs near 3.03). Rear survey starts beyond x 9.60. No adjacent custom surfaces. Estimated sash and store divisions, stone colors, floor spacing, rear openings, terraces, rails, planters, roof access and condensers. Maximum estimated 17.10 m including cap at both levels. No branding or artwork.\n\nFinal wall check, 2027-01-02. The block includes 184 Ninth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 275174, BIN 1013279, BBL 1007457504. Adjoining checks at 180 (DOITT 263590, BIN 1013278), 184 (DOITT 483987, BIN 1013280) and rear (DOITT 563355, BIN 1013282).",
+      "use": "Location, footprint, avenue and party lines, roof height and anchor separation.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007457504, BIN 1013279, DOITT 275174",
+      "use": "Address, building class, four floors, alteration year, units and lot dimensions.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 275174, BIN 1013279, BBL 1007457504. Tile 3/-2_1 command 270. Context commands 269 (DOITT 263590, BIN 1013278), 271 (DOITT 483987, BIN 1013280), 268 (DOITT 563355, BIN 1013282).",
+      "use": "Roof step and heights, generated wall registration and 184 intrusion.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/182-ninth-avenue/18801",
+      "use": "CityRealty, 2026 overview. Condo identity, three residences, private terrace and roof deck."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/0x0/webp/2/29/2902b2d8ea37bc3cb277530d094591540e0bf8d2/182-ninth-avenue.jpg",
+      "use": "CityRealty street photo, capture year unknown. Number 182 above right lobby door, pale pink stone, three tiers of three dark sash windows diminishing upward, plain darker crown with setback rail, dark storefront and shrubs."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.roecorp.com/chelsea",
+      "use": "Roe Corporation project account, undated. Restored six-over-six windows, retail and three residential units."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://static.wixstatic.com/media/e13ea1_04e11c8031bb475c9624798bf23f2379~mv2_d_1920_1484_s_2.jpg/v1/fill/w_768,h_598,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/HORNER_ODO_07080_3636P.jpg",
+      "use": "Roe Corporation, HORNER_ODO_07080_3636P, year unknown. Salon entry close-up showing dark paneled base, recessed central glass door, paired upper lights over broad display glass."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.crexi.com/properties/2487649/new-york-182-9th-avenue-1-new-york-ny-10011",
+      "use": "Marcus & Millichap via Crexi. Commercial unit #1 salon and parcel match, northeast corner context, conflicting historical date."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up orthophoto level 20 columns 308740–308742 rows 394118–394120. Second roof from corner between light roof at 180 and dark roof at 184, darker front and plank-like middle, small pale fixtures and raised dark rectangle toward rear, narrow lower space behind. Qualitative only."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/220-west-24th-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Only the six-storey 1930 north building, 220 West 24th (214–226), in the complex shared with 225 West 23rd. The latter remains across the courtyard. NYC plan centred at -73.99626654, 40.74500602, rotated -29 degrees, 40.09 by 26.24 m overall, projected area about 865 m² from the polygon. PLUTO 131 by 86 ft. Collinear points consolidated at centimetre precision. Entry court narrows from 8.67 to 4.43 m. Roof deck 21.21 m, parapet to 21.9 m from tile, four roof structures 24.6–24.9 m plus estimated skylight trim to 25.115 m at both levels. Corrected tile roof offset by -0.56 m along street and +0.74 m toward street from corresponding corners. Simplified the small L returns. West front meets command 172 within tile rounding over the forward 5.7 m, then opens at its notch. East command 177 has a 0.56 m registration gap, retained the NYC edge and left that taller neighbor untouched. No custom or pending adjoining meshes. Two metre square replacement at local anchor (0.01,0) excludes both neighboring anchors (-24.08,0.15) and (37.88,1.05). No cuts. Floor spacing, outer bays beyond the crop, secondary openings, trim, planting, fire stairs, skylights and vents are estimates. Photo observations only, no copied material. Used the geographic ring for area because the supplied shape_area field disagrees with the projected geometry. All four escapes retain solid end posts, side returns and five intermediate balusters per overview landing (19 in detail).",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 570654, BIN 1014159",
+      "use": "Photogrammetric plan, centroid, orientation, construction year and 69.6 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007730056",
+      "use": "220 West 24 Street, 1930 D1 apartment building, six floors, 118 residences, frontage and depth check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 570654, BIN 1014159",
+      "use": "Registered roof planes and heights via new-york/3/-1_1/170.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 59953, BIN 1014160",
+      "use": "West shared edge check via tile -1_1 command 172.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1108004, BIN 1087205",
+      "use": "East generated wall clearance via tile -1_1 command 177.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1108004, BIN 1087205",
+      "use": "East neighbor identification and anchor check in command 177.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/11380/220-W-24-St-New-York-NY-10011/",
+      "use": "PropertyShark identifies the alternate range 214–226 West 24th."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/220-west-24-street-new_york",
+      "use": "StreetEasy, 2026 listing history and shared complex with 225 West 23rd."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.akelius-properties.us/225-west-23rd-220-west-24th/",
+      "use": "Akelius Chelsea property listing confirms management and both street addresses."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resource.rentcafe.com/image/upload/x_0,y_0,w_1024,h_875,c_crop/q_auto,f_auto,c_limit,w_1200/s3/3/611681/chelsea%20front%2024th(3).jpg",
+      "use": "Akelius via RentCafe, Chelsea gallery 2, capture year unknown. Street view of the 24th Street entrance, pale painted base, buff fluted brick spandrels, dark sash pairs and double lights, twin court escapes and recessed glazed doors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1200/s3/2/92601/courtyard.jpg",
+      "use": "Akelius via RentCafe, Chelsea gallery 1, capture year unknown. Ground-level photograph between 220 and 225 showing both rear elevations, painted lower brick, narrow openings, iron escape galleries and planted paved passage. No left/right attribution assumed."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 north-up photography, level 20 rows 394119–394122 columns 308756–308759. Northern of paired H forms with a stepped north entry, narrow rear opening, paired rectangular roof lights on each wing, scattered vents and open yard before the southern companion."
+    }
+  ]
+}

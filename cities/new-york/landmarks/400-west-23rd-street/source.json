@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "new-york/400-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "400 West 23rd Street, six-story Chelsea co-op at Ninth Avenue (also indexed as 207 9th Ave). PLUTO records 1920 and alteration in 1988. The projected NYC outline encloses 661 m², on a -29.0646 degree axis. Millimetric departures from straight square corners simplified. The 16.98 by 18.19 m block adjoins a 30.36 by 11.60 m lower hall. NYC footprint roof field 88.69 ft (27.03 m) is a single summary. Both meshes follow CityGML tiers of 7.5 and 24.4 m and the 28.6 m dogleg bulkhead. Tile 3/-2_1 anchor 391 near local (0,0) alone is replaced. CityGML east edge 12.63 vs footprint 12.055 and north edge 16.30 vs 17.027 indicate a local shift of about -0.57,+0.74 m to register the roof. Hold both planned 410 party lines at x=-4.927 and y=-1.158. Two in-footprint shell cuts trim generated 397 reaching x=-4.36 and y=-1.93, leaving its anchor (-19.38,7.97) alone. South building 71 ends near y=-13.5 leaving about 0.74 m to the low wing in the current tile. No extension across that gap. No adjacent custom mesh in the provided check. The photo references inform color and character only. Story spacing, sash and vent distribution, 23rd Street and rear bays, canopy, escape runs, shop divisions, parapet steps, low roof and screening, skylight interpretation and mechanical details are estimates. Temporary scaffolds omitted. A single flush party face at the cut closes the exposed section from 7.5 to 22.3 m without projecting into 410. Portrait frame 365 keeps the corner in front of foreground obstructions.\n\nFinal wall check, 2027-01-02. The block includes 410 West 23rd Street. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 501066, BIN 1012697",
+      "use": "Photogrammetric footprint, placement, orientation and roof height cross-check for BBL 1007200047.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200047",
+      "use": "One D4 building, six floors, 1920 record, 1988 alteration and West 23rd Street address.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 501066",
+      "use": "Tile 3/-2_1 building 391. Three CityGML roof faces, headhouse outline and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445604, BIN 1012698",
+      "use": "Check the two common footprint edges with planned 410 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 445604",
+      "use": "Tile 3/-2_1 building 397. Limit clipping to the registered wall intrusion inside 400.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1095213",
+      "use": "Tile 3/-2_1 building 71. Check separation from the generated mass south of the low wing.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.citymd.com/sites/default/files/2023-01/CityMD-Chelsea.jpg",
+      "use": "CityMD Chelsea, January 2023 publication path, capture date unknown. Door numbered 400 at the corner, broad pale glazing in white surrounds, vented fascia and projecting dark fire escape above."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.bers.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20240924/413-415-West-22nd-Street.pdf#page=37",
+      "use": "K–DA Architecture + Interiors via NYC LPC, September 2024 presentation p. 37, Ninth Avenue mock-up photographs, capture date unknown. Wide view shows five upper rows, dark sash, intermittent vents and raised parapet step. Separate close view shows pale projecting sills, low screened roof and owners sign at 400. Only existing surroundings considered."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chelseacommunitynews.com/wp-content/uploads/2019/09/rail_line_almost_square.jpg",
+      "use": "Chelsea Community News, September 2019 publication, capture date unknown. Former diner corner with mottled brown facing, rectangular vent and open iron platform. Superseded storefront excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024 north-up orthophoto, level 20 rows 394114–394116 columns 308740–308743. Dark corner roof beside pale adjoining roof, dark framed rectangular features on west and south edges, small vents nearer centre and deeply shaded low return toward the next taller avenue building."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.propertyshark.com/mason/Property/10210/400-W-23-St-New-York-NY-10011/",
+      "use": "PropertyShark, alternate 207 9th Avenue address and ongoing co-op tax record."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/400-west-23-street-new_york",
+      "use": "StreetEasy building listing text confirms current residential name and six levels with 16 apartments."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.citymd.com/urgent-care-locations/ny/chelsea",
+      "use": "CityMD current Chelsea storefront address on West 23rd Street."
+    }
+  ]
+}

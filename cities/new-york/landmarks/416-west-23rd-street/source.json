@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/416-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "416 West 23rd Street (also 418), one D1 apartment building, six stories and 24 units. NYC footprint projected in city metres about -74.00218245, 40.74660125, angle -29.064365 degrees. Front 14.729 m, depth 18.185 m on east with a 1.993 m rear extension across western 8.173 m. PLUTO nominal 48.5 by 62 ft is a check only. Roof field 76.74 ft (23.39 m) used for parapet, CityGML deck 22.4 m and stepped headhouse 24.5 m maximum at both levels. Commands 397, 403 and 404 on 3/-2_1 show about +0.55 m along local X and -0.75 m in Y versus the footprint. Corrected shell and headhouse back to footprint. Planned 410 and 420 walls meet at x about 7.55 and -7.18 respectively. Until adjoining models land, generated 410 leaves a narrow gap. Cut only the intruding generated 420 strip inside west edge, preserving its low front and tall rear. Replacement square contains target anchor near (0.03,-0.015) and excludes neighbors (22,0.61) and (-18.78,-2.97), also checked at levels 1 and 2. No adjoining custom mesh in supplied evidence. Bay sizes, floor spacing, ironwork, colors, rear windows, roof lights, stacks and vents are estimates. Street photography and aerial used only for visual facts.\n\nFinal wall check, 2027-01-02. The block includes 420 West 23rd Street Condominium. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 805697, BIN 1012699",
+      "use": "Target outline, origin, orientation, roof height and constructed status",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200055",
+      "use": "Lot label, units, floor count, class and nominal dimensions",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 805697",
+      "use": "Tile 3/-2_1 command 403 roof planes and bulkhead corrected to footprint",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 445604, BIN 1012698",
+      "use": "410 shared east wall",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 687277, BIN 1012691",
+      "use": "420 shared west wall",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 445604",
+      "use": "Command 397 east neighbor offset check",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 687277",
+      "use": "Command 404 west neighbor intrusion and stepped wall heights",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/416-west-23rd-street/84347",
+      "use": "CityRealty, updated 2026. Current rental identity at 416, alternate 418 West 23 Street and six floors."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/3/39/3921a8d09607f94181c74cba748fde3d09762b94/416-west-23rd-street-00.jpg",
+      "use": "CityRealty building gallery, 416 West 23rd Street, capture year unlisted. Five upper window groups including two pairs, diagonal black escape, recessed central entry, four circular parapet openings."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/2/26/26fb24207b9b7eeffbbdb0c6ce74d01aca90b842/420-west-23rd-street-00.jpg",
+      "use": "CityRealty, 420 West 23rd Street street photograph, year unknown. At left, 416 has red brown brick, dark sashes, under-window sleeves and wide ground glazing immediately beside the low arched base of 420."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://dc2nzxe4zztjf.cloudfront.net/CORCORAN/CORCORAN-9159251/property_photo_872f78cb0ea4857cff245b22447682e94052a8d4_1644253982.jpg",
+      "use": "Corcoran via Brownstoner, 420 West 23rd Street AGF, file dated 2011, capture year unknown. Far left shows the exposed plain west return of 416 in front of the taller balcony stack next door."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC OTI 2024 orthophoto level 20 columns 308739–308742 rows 394113–394115. Between tank roof to west and broad pale roof east, light membrane with dark crosswise raised core, small dark rectangles fore and aft and longer western rear portion. Visual only."
+    }
+  ]
+}

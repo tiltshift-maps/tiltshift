@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "new-york/459-west-22nd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "One connected co-op, advertised at 457 and assessed at 459. NYC footprint center -74.00346036, 40.74673388, 9.912 by 16.901 m in pack coordinates, -29.063425 degrees, ignoring under 2 mm of skew. Four levels with a raised entry and rooftop rooms. Nominal 65.8 ft (20.06 m) gives way to the more specific CityGML 18.5/21.1/18.6 m front/center/back planes, with estimated lights to 21.23 m. Tile 3/-2_1/328 spans roughly -4.41 to +5.52 and -9.18 to +7.71 in this frame. Corrected about -0.56 and +0.73 m to align both LODs to the footprint, breaks at -2.08 and +4.08. Center mask 2 m square includes only 328 near (0.02,0.01). Planned 463 shares x=-4.956, anchor 329 near -10.05, generated wall within about 4 cm of line (tile rounding). East anchor 327 near +7.52, its generated wall starts around +5.48, leaving a temporary half metre seam. No extension across lot lines or shell cut. Estimates include colors, bay spacing, stoop run, floor heights, ironwork, rear openings, balcony extent, roof finishes, skylights, equipment and terrace details. Occupancy illustrative. No reference imagery reproduced.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 737333, BIN 1012675, BBL 1007200018",
+      "use": "Photogrammetric footprint, axis and placement, 65.8 ft nominal roof and mask anchor.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007200018, BIN 1012675, DOITT 737333",
+      "use": "459 West 22 Street lot label, four floors and single six-unit C6 building.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 737333, BIN 1012675, BBL 1007200018",
+      "use": "Three roof elevations and relative depth divisions in tile -2_1 ordinal 328.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 2855, BIN 1012674",
+      "use": "Verify common west party line with planned 463 and exclude anchor 329.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 447207, BIN 1012676",
+      "use": "Check east generated wall clearance at ordinal 327 only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/property/7686383-459-west-22-street-a",
+      "use": "StreetEasy garden apartment at 457 grouped under 459 West 22nd Street."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://barnes-newyork.com/home-search/listings/6105748118309416942-457-W-22nd-Street-C",
+      "use": "BARNES New York listing RLS20122798, October 2026, 457 unit C spans two townhouses. Source page of Compass photos below."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://api.cotality.com/trestle/Media/Property/2006147374647/MzM2Ny8yMTY3LzIw/MjAvMTAyNjUvMTc5ODc2NTYzMQ/5-kObEp19IRNLPTTbkli-LhgZBtugFGapP0ujpweq58",
+      "use": "Compass via BARNES / Cotality, 2026 listing photo 12, capture year unknown. Rear balcony with dark pickets, brick surround and dark sash."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://api.cotality.com/trestle/Media/Property/2006150850528/MzM2Ny8yMTY3LzIw/MjAvMTAyNjUvMTc5ODc2NTYzMQ/e06eAuavHAUFGIu0KMzPK1Csn3eTEvRGIGdEQUW48fY",
+      "use": "Compass via BARNES / Cotality, 2026 listing photo 13, capture year unknown. Street entrance numbered 457, paired dark doors with brass bases, fanlight, paired lights, rusticated stone and short railed steps."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://api.cotality.com/trestle/Media/Property/2006150850527/MzM2Ny8yMTY3LzIw/MjAvMTAyNjUvMTc5ODc2NTYzMQ/UatLMZmcnGypct9mMZOXw1KjRhq8DPN5w265c5-ce9U",
+      "use": "Compass via BARNES / Cotality, 2026 listing photo 14, capture year unknown. Street view looking up at muted pink brownstone, four tall bays with shallow segmental heads, iron guards on lower rank and dark bracketed cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308736–308738 rows 394113–394114. Site tile 308737/394114 at north edge. Pale middle roof with dark rectangular features, darker cluttered terraces toward street and garden, abutting broader pale roof west and narrow stepped roof east. Functions of small objects inferred."
+    }
+  ]
+}

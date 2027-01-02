@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "id": "new-york/130-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "130 Tenth Avenue at West 18th Street, Chelsea Square Market (formerly La Lunchonette). StreetEasy links 461 West 18th Street to this address. The city records one S4 building, 1910, 4.5 floors. Photos show four full levels on the corner and two in the connected rear wing. NYC footprint in pack metres from the street corner, rotated -29.146586 degrees, rounded to mm with collinear points merged. 8.016 by 22.942 m with a 4.089 by 1.56 m party-wall notch. CityGML command 62 gives 12.2 m (also 40 ft in BUILDING) and 6.2 m roofs with split about 11.06 m from avenue after removing roughly +0.56 m along 18th and -0.75 m along Tenth in local axes. Only its anchor at (11.15,3.92) is replaced. Both levels follow the shared NYC footprint with pending 132 Tenth, including the step. Two interior strips clip only command 41's displaced edge. No custom neighbor present. Command 70 starts about 0.55 m beyond the rear line, left as surveyed. Estimated lower connecting terrace to the 13.268 m footprint vertex, rear openings, floor spacing, ironwork, arch profiles, storefront, colors, roof hatches, vents, equipment and railing (peak 13.11 m). Plain stucco in place of artwork. No sign text or imagery.\n\nFinal wall check, 2027-01-02. The block includes 132 Tenth Avenue. That model replaces the survey geometry that prompted 2 temporary wall cuts. This revision removes those cuts.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 513063, BIN 1078439",
+      "use": "Corner origin, bearing, stepped perimeter, year, nominal roof height and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007160001",
+      "use": "Lot address, 1910 date, S4 mixed use and 4.5 floor cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 513063, BIN 1078439",
+      "use": "Tile 3/-3_1 command 62 roof split, heights and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 629002, BIN 1012553",
+      "use": "132 Tenth Avenue shared stepped boundary check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 629002, BIN 1012553",
+      "use": "Command 41 intrusion and adjacent roof check for narrow cuts.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1076582, BIN 1087907",
+      "use": "Command 70 rear clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI 2024, level 20 rows 394121–394123 columns 308728–308730. North-up corner opposite crosswalk, pale roof with dark transverse strip near avenue, service cluster toward party side, narrow break to smaller roofs behind."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://assets.dnainfo.com/photo/2017/8/1501779823-306050/extralarge.jpg",
+      "use": "DNAinfo 2017 street photo. Narrow separate entrance beside market glazing, double glass doors and fabric valance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.dnainfo.com/new-york/20170803/chelsea/la-lunchonette-10th-avenue-chelsea-square-market/",
+      "use": "DNAinfo 2017 storefront succession and corner address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/jaygalvin/52955896266/",
+      "use": "Jay Galvin on Flickr, February 2023 street photo. One sash per landing, three iron platforms, seven large console brackets and a metal shutter beyond the tall section. Artwork excluded."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/professorbop/54867172396/",
+      "use": "Professor Bop on Flickr, October 2025. Low connecting parapet, paired blind arches flanking a glazed arch on the brick wing, market still on corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/193309503@N03/52493989128/",
+      "use": "Flickr 2022, IMG_9027. Three pale sash bays across Tenth, green-gray projecting cornice, roof rail and dark red shop base wrapping corner."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.flickr.com/photos/urbanphotoz/32057998668/",
+      "use": "UrbanphotoZ on Flickr 2018. Side elevation with stepped-down roof and small terminal windows."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://commons.wikimedia.org/wiki/File:459_W_18_May_2017_01.jpg",
+      "use": "Wikimedia Commons 2017. Ochre pre-mural finish and blank wall around escape. File name alone is not taken as a door number."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/130-10-avenue-new_york/1",
+      "use": "StreetEasy July 2026 rental links 461 West 18th Street to 130 Tenth Avenue, confirming continued residential use."
+    }
+  ]
+}

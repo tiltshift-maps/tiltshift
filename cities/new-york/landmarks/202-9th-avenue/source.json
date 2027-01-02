@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "new-york/202-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "202 Ninth Avenue (202 9th Ave, The Canuck at street level). NYC footprint in city metres rotated -28.76636°, 7.75 m front and 29.58 m total depth with a 6.82 by 2.57 m south rear notch. PLUTO lists 24.67 by 56 ft, useful for the principal dwelling block only. Used the CityGML split at 15.63 m and extension roof at 6.30 m. Main deck at 20.49 m from 67.21 ft BUILDING height, cornice to 20.80 m per higher survey plane, estimated flues to 21.88 m. Corrected tile registration (+0.55 m into block, -0.74 m along avenue in local axes) back to footprint for both levels. Replace only command 170 near local zero. No existing custom neighbor. Pending 204 shares north edge, cut only generated 171 inside that edge. Pending 200 shares south run to notch and 363 W 22nd meets notch, leaving temporary survey gaps there. 361 W 22nd meets rear without intrusion. No cut on these sides. Upper white finish, sash and ironwork informed by historic description, current changes uncertain. Three bays, opening sizes, floor spacing, stair runs, cornice color, rear windows, skylights, stacks and equipment estimated. Original simplified trim with no lettering or artwork.\n\nFinal wall check, 2027-01-02. The block includes 204 Ninth Avenue. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 295605, BIN 1013339",
+      "use": "Photogrammetric perimeter, placement and roof height of 202 Ninth Avenue.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460003",
+      "use": "202 9 Avenue, five floors, 1860, mixed use S4, four dwellings.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 295605, BIN 1013339",
+      "use": "Tile 3/-2_1 command 170 roof split, height comparison and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 830102, BIN 1013340",
+      "use": "Adjoining boundary check at number 204 in adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 830102, BIN 1013340",
+      "use": "Generated roof and party wall registration check at number 204.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 563380, BIN 1013338",
+      "use": "Adjoining boundary check at number 200 in adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 563380, BIN 1013338",
+      "use": "Generated roof and party wall registration check at number 200.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 242201, BIN 1013341",
+      "use": "Adjoining boundary check at number 363 in adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 242201, BIN 1013341",
+      "use": "Generated roof and party wall registration check at number 363.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 468099, BIN 1013342",
+      "use": "Adjoining boundary check at number 361 in adjacent.json.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/202-9-avenue-new_york",
+      "use": "StreetEasy building listing, completed mixed-use walk-up, four homes and alternate Ninth Avenue spelling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.thecanucknyc.com/",
+      "use": "The Canuck operator confirms 202 9th Ave frontage and continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cdn.prod.website-files.com/622fb8b06269361f00b5449c/623a5b84718cbc3886de7f5e_Canuck%20Awning.jpg",
+      "use": "The Canuck, 2022 street detail. Deep red pointed hood against pale upper masonry with a dark window and projecting light sill."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://alumni.cornell.edu/cornellians/wp-content/uploads/sites/2/2025/02/IMG_7388-A.jpg",
+      "use": "Cornell University, Cornellians, 2025 exterior. Projecting canopy over center door with lights underneath, paired wood-framed glazing, brick and pale banding with blue and ochre trim. Omit temporary scaffolding and winter enclosure."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=50",
+      "use": "NYC LPC Chelsea Historic District Extension report, 1981, No. 202. White resurfaced brownstone, two-over-two windows, eight evenly spaced metal consoles and seven panels, three upper iron balconies."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC OTI 2024 north-up orthophoto L20 columns 308742–308744 rows 394115–394118. Third frontage up from W 22nd. Pale flat roof shorter than north neighbor, dark rectangular feature near back and small clutter on lower extension. Shadow limits identification."
+    }
+  ]
+}

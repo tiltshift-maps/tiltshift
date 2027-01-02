@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/204-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "204 Ninth Avenue (204 9 Avenue), east side between W 22nd and W 23rd. Single C7 building, 1841 with three stories added in 1885. The footprint vertices in city metres give 7.323 by 29.578 m at -118.767 degrees, about 217 square metres. Used the polygon over inconsistent scalar area and PLUTO 24.67 by 75 ft building dimensions. Tile 3/-2_1 command 171 puts roof planes at 20.3 and 4.5 m. Shifted both about 0.75 m uptown and 0.55 m toward Ninth to register on the footprint including its collinear vertex at 21.348 m from front. Used 68.01 ft (20.73 m) for crown and estimated vent tops at 21.23 m. Both levels meet pending 202 along the full south line and 206 up to the north notch. Generated 202 ends about 0.75 m short, 206 agrees within tile rounding. No adjoining custom mesh or significant intrusion. Only anchor near local (0.04,-0.01) replaced, neighbors over 7 m away. Estimated 3.04 m upper spacing, detailing, colors, rear openings, escape geometry, parapets, roof lights and services. Storefront interprets earlier restaurant frontage without signage or temporary fencing. Current finish and tenant uncertain.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 830102, BIN 1013340",
+      "use": "BBL 1007460004. Photogrammetric boundary, origin, alignment, roof datum and replacement.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460004",
+      "use": "204 9 Avenue, C7, one six-story building, age and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 830102, BIN 1013340",
+      "use": "BBL 1007460004. Tile 3/-2_1 command 171, main and extension heights, split and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 295605, BIN 1013339",
+      "use": "202 Ninth Avenue, BBL 1007460003, planned south party line.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 295605, BIN 1013339",
+      "use": "202 Ninth Avenue, BBL 1007460003. Check generated south wall and roof steps in command 170.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 366499, BIN 1013376",
+      "use": "206 Ninth Avenue, BBL 1007460079. North wall, rear notch and anchor check against command 172.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://80snyc.bdon.org/photos/1/00746/0004.jpg",
+      "use": "NYC Department of Finance 1980s tax photograph via 80s.nyc, block 746 lot 4. Three window axes, escape to viewer left, warm masonry between dark and pale neighbors, strong cornice."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2022/03/05-BLP-Letter-to-SLA-re-204-9th-Avenue-Italian-101-Inc..pdf#page=20",
+      "use": "Manhattan Community Board 4, 2022 application street photo. Paired partly glazed leaves on left beneath former pizza fascia with gridded transom and shop window at right."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://cbmanhattan.cityofnewyork.us/cb4/wp-content/uploads/sites/10/2022/03/05-BLP-Letter-to-SLA-re-204-9th-Avenue-Italian-101-Inc..pdf#page=21",
+      "use": "Manhattan Community Board 4, 2022 notice close-up. Recessed rectangular lower panels and narrow upright pull beside glazing."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf",
+      "use": "NYC LPC Chelsea Historic District Extension, 1981 entry for 204. Vertical addition, brick, stone bands, sash, five console brackets, separate apartment entry."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://buildnyc.ai/building/204-9th-avenue-1013340",
+      "use": "BuildNYC DOB records, July 2026 inspection confirms six stories and construction fence at 204. Restaurant filing names are not building aliases."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York OTI NYC Orthos 2024, level 20 columns 308742–308744 rows 394115–394118. Fourth frontage north from 22nd, pale long roof, darker rectangular features near edge and middle, lower service roof behind and step next to 206. Qualitative only."
+    }
+  ]
+}

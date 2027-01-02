@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "new-york/186-9th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "186 Ninth Avenue (186 9th Ave), east side between West 21st and 22nd, Pastai below apartments. NYC photogrammetric outline about 8.04 x 15.38 m (124 m²), rotated -118.899 degrees, centered on footprint rather than PLUTO point. Collinear north vertex simplified and corners rounded to millimetres. Roof 47.85 ft (14.58 m) taken at cornice and coping, estimated membrane 14.24 and vent tops 15.03 m at both levels. PLUTO nominal 25 x 50 ft, four floors, one building. Only command 272 has an anchor in the central 1.4 m square. Pending 184 and London Towne House meet this model on NYC footprint lines. Decoded CityGML at 184 falls about 0.74 m short and starts about 0.52 m behind, leaving a temporary seam. At 360 W 22nd the generated wall starts about 0.53 m behind the surveyed setback and intrudes 0.75 m. Clip that strip only within 186, preserving the exposed front return and all neighboring anchors. No custom neighbors in adjacency file. Original interpretation of scored brownstone, stepped bracket cornice and shop. Sash survival, colors, storefront symmetry and door locations, floor spacing, rear openings and roof fittings are estimates. No lettering or imagery reproduced.\n\nFinal wall check, 2027-01-02. The block includes London Towne House. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 684416, BIN 1013281",
+      "use": "Photogrammetric perimeter and placement, 47.85 ft roof height, construction date and replacement of tile 3/-2_1 command 272.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007450004",
+      "use": "Verify lot address, four floors, S5 mixed use and 1852 date.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 483987, BIN 1013280",
+      "use": "184 Ninth Avenue south party line only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 289692, BIN 1013332",
+      "use": "360 West 22nd Street north party line and front setback only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 289692",
+      "use": "Check offset of tile 3/-2_1 command 167 and bound clipping to intrusion on 186.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 483987",
+      "use": "Check offset of command 271 against southern party wall.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://photos.1940s.nyc/720-jpg/nynyma_rec0040_1_00745_0004.jpg",
+      "use": "NYC Municipal Archives via 1940s.nyc, circa 1940 tax photograph marked 745 lot 4. Left of 184, three progressively shorter upper tiers of three divided windows with projecting sills, four heavy cornice brackets and a separate left entry. Historical shop omitted."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://irs1.4sqi.net/img/general/width960/49736771_Q1C9F4nv2qzJLWtfEoR_gwgmu69EJOWofFrpzEE6Efg.jpg",
+      "use": "Foursquare user 49736771 via GayCities, Pastai street photo, year unknown. Slate gray paneled base below broad plate glass, divided transom, molded upright and glazed door to left of display."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pastainyc.com/",
+      "use": "Pastai restaurant, accessed 2027. Current storefront identity and 186 9th Avenue address."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/1088.pdf#page=47",
+      "use": "NYC LPC Chelsea Historic District Extension designation, 1981, Ninth Avenue east side, No. 186. Fowler building of 1852 with scored stucco, square openings and six-over-six windows, cornice related to 184. Distinguishes London Towne House at 188–196."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, 2024 orthophoto, level 20 columns 308741–308742 rows 394118–394120. Northernmost small row roof just south of the tall white complex. Pale avenue coping, weathered gray front, central rectangular feature and vent cluster, dark rear facing yard. Visual comparison only."
+    }
+  ]
+}

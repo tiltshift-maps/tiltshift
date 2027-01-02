@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "new-york/180-10th-avenue",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "Single connected west range of the former General Theological Seminary, including the High Line Hotel, Hoffman Hall and attached West 21st range within DOITT 798139, BIN 1088996, BBL 1007187502. NYC Open Data geometry projected at city scale about its 1534.42 square metre polygon centroid, rotated -29.05 degrees. North bar 66.58 by 11.91 m, total depth 56.32 m, south frontage 21.49 m. Retain the curved return and chamfers to millimetre rounding. The stored shape_area differs from the actual supplied polygon, so use the vertices. Take 78 ft (23.77 m) as the highest point at both levels. PLUTO's 1931 and eight floors are administrative figures inconsistent with the historic architecture. Interpret four hotel storeys plus attic, taller refectory glazing, 15.2 m typical eaves and 21.27 m hall ridge. All intermediate heights, roof slopes, dormers, chimneys, vents, window and entrance positions, small projecting bays and hidden court details are design estimates. No lettering or art. Tile -3,1 command 29 anchor (-0.017,0.008) in rotated frame, removed by 1 m square only. East end meets tile -2,1 command 69 (anchor 52.74,13.01) within 3 cm tile rounding at both endpoints, no offset correction or cut. No adjoining custom meshes or pending shared walls. Remaining seminary and other neighbors stay generated.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 798139, BIN 1088996",
+      "use": "NYC footprint vertices, centroid, orientation, mask and 78 ft roof datum for BBL 1007187502",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007187502",
+      "use": "Lot address, floor and age cross-check for DOITT 798139, BIN 1088996",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1303253, BIN 1083573",
+      "use": "Check shared east end against adjacent generated footprint only",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thehighlinehotel.com/faqs/",
+      "use": "Hotel operator confirms current name and entrance address at 180 Tenth between West 20th and 21st."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mcrhotels.com/hotels/the-high-line-hotel/",
+      "use": "MCR Hotels identifies Hoffman Hall, former seminary housing and 1895 hotel fabric."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://hdc.org/testimony/hdclpc-testimony-for-december-9-2025/",
+      "use": "Historic Districts Council identifies 444–450 West 21st Street alias and adjacent campus at 440."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://slam.beta.nyc/address/?id=1088996",
+      "use": "BIN identity cross-check including former Desmond Tutu Center name."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/gts/P1260554.JPG",
+      "use": "Forgotten NY, 2025 article, capture year unknown. West 21st corner, paired lancets around tall central flue, large rectangular hall lights, ridge lantern."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://forgotten-ny.com/wp-content/gallery/gts/P1260565.JPG",
+      "use": "Forgotten NY, 2025 article, capture year unknown. West 20th corner, paired stone arches, projecting end bay and multiple groups of chimney pots behind dormers."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/General_Theological_Seminary_Desmond_Tutu_Center.jpg",
+      "use": "Wikimedia Commons, 2010 Tenth Avenue frontage, faceted tower, four tiers of dark single and grouped sash, setback door and two gables."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/MMDA-Photos_-_2018-10-25_-_1900_Hoffman_Hall%2C_Chelsea%2C_NYC.jpg",
+      "use": "Wikimedia Commons, 2018 Hoffman projecting glazed bay with battlement and stone apron."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/General_Theological_Seminary_courtyard.jpg",
+      "use": "Wikimedia Commons, 2011 campus court, grouped windows and arched entries as context for less visible elevations."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/General_Theological_Seminary_21st_Street.jpg",
+      "use": "Wikimedia Commons, 2010 other seminary frontage along 21st, gabled brick bays and horizontal stone trim for campus context."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "City of New York, NYC Office of Technology and Innovation, 2024 north-up sheet, level 20 rows 394114–394119 columns 308731–308735. Long slate hall ridge and small central lantern, narrower slopes bordering pale and dark flat strips, repeated triangular roof breaks, equipment in the elbow, T-shaped south end, open gardens and flat adjoining east roof. Qualitative observations only."
+    }
+  ]
+}

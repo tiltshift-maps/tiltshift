@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "new-york/463-west-21st-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "463 West 21st Street (historic 27 Chelsea Square North), six-home Greek Revival co-op. NYC footprint projects to 7.894 by 15.056 m at -28.9765 degrees, about 119 m², preferred over nominal PLUTO dimensions. Main roof 18.12 m. Four full levels and attic lights. All facade divisions, peaked heads, stoop, fence, trim, palette and rear sash pattern estimated, rear unseen. Inferred dark front membrane with twin lights, tan rear terrace with low blocks and central vent cluster, functions uncertain. Estimated high point 19.01 m both levels. Tile 3/-2_1 anchor 320 at local (-0.005,-0.002) alone inside 2 m square. East anchor 319 at (6.58,1.14), wall x 3.95 to 3.97 within tile rounding. West anchor 321 at (-6.80,0.02), CityGML wall x -3.40 to -3.36 oversteps x -3.947 by 0.54 to 0.58 m, front projects 0.79 m. Clip only that incursion inside 463 through y 6.77, preserve projecting front and both west roof tiers. No planned or custom adjoining walls.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 253731, BIN 1012613",
+      "use": "Photogrammetric corners, placement, constructed status and 59.45 ft roof. Tile 3/-2_1 command 320.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007190006",
+      "use": "One 1836 C6 building, 4.5 floors, six residences, 463 WEST 21 STREET. Nominal 25 by 52 ft building used as cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 66415, BIN 1012614",
+      "use": "Command 319 east wall and anchor clearance check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 131933, BIN 1012612",
+      "use": "Command 321 west neighbor identity and anchor check only.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 131933, BIN 1012612",
+      "use": "Registered west neighbor generated roof edges for narrow intrusion clip within 463.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://szehonvoyage.wordpress.com/2024/02/11/historic-chelsea-nyc/",
+      "use": "Szehon Voyages, Historic Chelsea (2024), photo captioned 465 left and 463 right. Historic number 27 Chelsea Square North, taller brick house with green double door, three short attic lights and pale dentilled cornice. McVickar association. Capture year unspecified."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.6sqft.com/wp-content/uploads/2023/01/04151638/1_463W21stSt_Unit3_57_FrontView_HiRes.jpg",
+      "use": "Al Siedman/VHT for The Corcoran Group, 2022 photo published by 6sqft in 2023. Oblique street view shows coursed stone base, pilastered left portal, planter, iron fence, taller second tier of divided sash and peaked brown lintels."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.pincusco.com/property/463-west-21-street/",
+      "use": "PincusCo reports July 2026 registration for the same six-unit cooperative confirming continued use."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.theroeblingteam.com/buildings/463-west-21st-street",
+      "use": "Roebling Team building profile confirms current name, cooperative and Greek Revival identity."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/20/394115/308734",
+      "use": "City of New York OTI 2024 north-up orthophoto, center of 3 by 3 sheet. Survey center projects into dark roof with paired street-side skylights and tan rear area between narrower adjoining houses, pale longer roof to east. Compact light objects and dark rear edge features. Visual observations only."
+    }
+  ]
+}

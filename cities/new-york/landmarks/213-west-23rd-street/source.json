@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "id": "new-york/213-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-02",
+  "description": "213 West 23rd Street loft condominium, former McBurney YMCA (also 215), separate from the former residential annex behind it and the Hotel Chelsea across the street. NYC BUILDING footprint projected into pack metres, collinear vertices combined to within millimetres. Front 22.705 m at -28.9795 degrees, depth 35.419 m, rear width 16.365 m, 3.21 m wide low east court. PLUTO 75 ft lot front, ten floors, 1900 administrative date and 2004 alteration. Eight main street registers including tall lower windows and paired attic arches, then setback levels. Tile 3/-1_1 command 163 anchor near local (0,0.04) alone replaced. CityGML faces displaced about +0.56 m along street and -0.75 m in depth relative to footprint. Moved roof breaks back and snapped perimeter to footprint at both levels. Survey levels 6.5, 36.7, 37, 40.8, 41.1, 43.5, 44 and 46.9 m take precedence over the single 150 ft roof field. Estimated skylight curb takes maximum to 47.09 m including rim and glazing bars. Batch 209 meets the east footprint line x=10.707 through y=6.63 (temporary generated clearance 0.52–0.59 m). Batch 225 follows the west line x=-11.998 through y=-8.37 with an all-height projection about 0.095 m across it, possibly trim. Individual preview retains only the existing west internal cut for command 167 (0.55–0.58 m intrusion to y=-9.09, 22.3 m high under the continuous 36.7 m wall). No cut against rear annex BIN 1087205. Both meshes fit its registered command 177 face from x=-8.328 to 7.499 at y=17.766–17.784, 0.74–0.76 m inside the footprint, retaining the uncovered 0.54 m west tip. This avoids about 11.92 m² of overlap. Annex tiers rise to 41.1, 38.2 and 9.3 m west to east against the 37 m terrace. Removed substitute rear flashing, shortened east coping and moved the two rear window stacks with their wall, keeping their original lighting. Terrace finish, equipment, facade depths, intermediate heights, secondary glazing, balcony and portico details are estimates. A 355 px camera frame keeps the portico visible past the opposite block in portrait. Original unlettered geometry with no advertising or artwork.\n\nFinal wall check, 2027-01-02. The block includes 225 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 269287, BIN 1014149",
+      "use": "Target outline, location, party lines and roof-height cross-check. Target condominium BBL 1007737502.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007737502",
+      "use": "Lot identity, ten floors, class, conversion year and frontage cross-check.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 269287",
+      "use": "Roof faces and registration of tile 3/-1_1 command 163.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 423869, BIN 1014150",
+      "use": "Shared line with planned 209 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 608477, BIN 1014148",
+      "use": "Shared line with planned 225 West 23rd Street.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 423869",
+      "use": "East survey wall clearance, command 161.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 608477",
+      "use": "West survey intrusion, command 167.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 1108004",
+      "use": "Rear survey interface, command 177.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 1108004, BIN 1087205",
+      "use": "Identify rear annex separately from the target for the command 177 wall fit.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://thumbs.cityrealty.com/assets/smart/x424/webp/a/aa/aae0ad636b5ef1d1411e4892356f52399977d6af/213-west-23rd-street-00.jpg",
+      "use": "CityRealty, photo 00, capture year unknown. Oblique street view shows the five brick bays with quoined edges, two taller rows then three shorter rows, paired round heads and setback above. Blank front portion of east flank above library."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/McBurney_YMCA_entrance_215_West_23rd_Street.jpg",
+      "use": "Beyond My Ken via Wikimedia Commons, 17 January 2012. Street close-up shows brown tapered columns on pale plinths, entrance stair, round fanlight, urns, iron balcony and segmental pediment. Visual observations only."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/213-west-23rd-street/29923",
+      "use": "CityRealty building profile, undated. Current condominium name and alternate addresses including 215 and former YMCA."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://streeteasy.com/building/213-west-23-street-new_york",
+      "use": "StreetEasy building history, undated. Former YMCA, loft conversion and limestone, brick and terra cotta materials."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.cityrealty.com/nyc/chelsea/213-west-23rd-street/review/29923",
+      "use": "CityRealty, Carter Horsley, undated. Distinguish rear annex, east library and hotel opposite."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://images1.showcase.com/d2/6rn8od4nxlOSHKzkHqndkKYaUTzvwzMBpLKYXsl9UBU/document.pdf#page=11",
+      "use": "Showcase property offering, undated. Commercial gym use at main portal and continued presence of classical entrance."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "use": "NYC Office of Technology and Innovation, NYC Orthos 2024, level 20, columns 308757–308760, rows 394120–394123. Green broad rear terrace and narrow front strips between library and western block, dark raised central roof with pale strip, shadowed east recess, white annex roof beyond. Qualitative only."
+    }
+  ]
+}

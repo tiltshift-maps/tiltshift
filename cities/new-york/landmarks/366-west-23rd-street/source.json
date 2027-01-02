@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "id": "new-york/366-west-23rd-street",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2027-01-01",
+  "description": "366 W 23rd St, the five-storey mixed-use walk-up just east of the corner diner. No separate building name confirmed. NYC plan in city metres rotated -28.31 degrees, 7.21 by 13.18 m main block over shops and 6.47 by 7.33 m rear extension inset 0.74 m on west. Followed photogrammetry over nominal PLUTO depth. CityGML main and rear planes 17 and 3.6 m, using BUILDING 16.91 m for main roof. Corrected tile offset about +0.55 x and -0.74 y to footprint including front and planned 368 common wall. Only 175 anchor (0.01,0) replaced. West anchor (-8.65,1.44) stays, clipped its intrusion up to 0.58 m inside main block only. Rear west recess stays open. East anchor (7.32,-0.25) untouched, generated east wall lies roughly 0.55 m beyond footprint, no expansion onto it. Estimates include muted grey masonry, window and stair dimensions, historical wide second-storey opening retained by inference, market canopy and bins, rear windows, cornice relief and roof features including possible stair enclosure with rooflight to 19.36 m and low mechanical boxes. Current shop detailing uncertain. No lettering or copied imagery.\n\nFinal wall check, 2027-01-02. The block includes 368 West 23rd Street. That model replaces the survey geometry that prompted the temporary wall cut. This revision removes that cut.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 102814, BIN 1013374",
+      "use": "BBL 1007460077. Photogrammetric six-vertex outline, position and 55.47 ft roof.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-pluto",
+      "record": "BBL 1007460077",
+      "use": "366 West 23 Street, 1910, C7 and five floors.",
+      "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 102814, BIN 1013374, BBL 1007460077",
+      "use": "Tile 3/-2_1 command 175, roof split, heights and replacement anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-footprints",
+      "record": "DOITT 450894, BIN 1013375",
+      "use": "368 West 23rd Street planned west party wall check.",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 450894",
+      "use": "Command 173 west wall intrusion and anchor.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "data",
+      "dataset": "nyc-model",
+      "record": "DOITT 617200",
+      "use": "Command 198 east generated neighbor heights and edge check.",
+      "url": "https://data.cityofnewyork.us/d/tnru-abg2",
+      "terms": "NYC-Open-Data",
+      "termsUrl": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "kind": "reference",
+      "url": "https://80snyc.bdon.org/photos/1/00746/0077.jpg",
+      "terms": "reference-only",
+      "use": "NYC Department of Finance via 80s.nyc, 1980s tax photo Manhattan block 746 lot 77. Three top bays, wider glazing below, dark cornice band, narrow right doorway and diagonal fire escape across right two bays."
+    },
+    {
+      "kind": "reference",
+      "url": "https://img.brunchatsnackchat.com/d30/2509/137239399116738.webp",
+      "terms": "reference-only",
+      "use": "Brunch at Snack Chat, Chelsea Square Diner street photo, capture year unknown. At left edge 366 has grey masonry, prominent dark rectangular window hoods, black iron platforms and stair, green canopy below market sign."
+    },
+    {
+      "kind": "reference",
+      "url": "https://images.squarespace-cdn.com/content/v1/5424ba9ee4b0c69384ec83e1/a150e575-59b0-42f6-9591-c1773c9bcf85/Chelsea%2BSquare%2BRestaurant.jpg?format=750w",
+      "terms": "reference-only",
+      "use": "Squarespace hosted diner portrait, year unknown. Partial older view of 366 at left shows pale projecting rail and ladder above narrow entry, contrasting with dark iron in market view."
+    },
+    {
+      "kind": "reference",
+      "url": "https://streeteasy.com/building/366-west-23-street-new_york",
+      "terms": "reference-only",
+      "use": "StreetEasy 2026 rental listing context confirms continued residential use and street address."
+    },
+    {
+      "kind": "reference",
+      "url": "https://opengovus.com/new-york-state-liquor/6052152",
+      "terms": "reference-only",
+      "use": "Nature Valley Market at 366 W 23rd St, storefront identification only."
+    },
+    {
+      "kind": "reference",
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "terms": "reference-only",
+      "use": "NYC OTI 2024 north-up level 20 columns 308742\u2013308744 rows 394115\u2013394117. Second roof east from Ninth Avenue next to diner, pale flat surface, elongated raised element with dark spot toward east, transverse objects at rear, darker low back roof, below taller western mass."
+    }
+  ]
+}
